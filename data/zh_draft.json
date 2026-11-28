@@ -30028,5 +30028,47 @@
   "zh_oneliner": "Superhive 黑五促销期间，Vertex Wizards 全线产品 65 折，包含 Barcane、Dewmancy 与扫描素材库。",
   "en_title": "Vertex Wizards Cyber Sale: 35% off Barcane, Dewmancy, Realistic Glass Shader 2 and the scan libraries",
   "en_oneliner": "Vertex Wizards offers 35% off all its products, including Barcane, Dewmancy and the scan libraries, during the Superhive Cyber Sale until December 2."
+ },
+ "https://gamedev.net/blogs/entry/2298754-two-low-frame-rate-bugs-we-only-found-by-recording-our-3d-game-on-a-slow-computer": {
+  "zh_title": "在慢电脑上录制 3D 游戏才发现的两个低帧率 bug",
+  "zh_oneliner": "作者在无 GPU 的机器上以每秒 3 到 5 帧录制自家 3D 小游戏，顺带揪出共享运行时的两个通用 bug，复盘低帧率如何暴露平时看不见的问题。",
+  "en_title": "Two low-frame-rate bugs we only found by recording our 3D game on a slow computer",
+  "en_oneliner": "Recording a small 3D game at 3-5 fps on a GPU-less machine exposed two real bugs in the shared runtime, and the author walks through what low frame rates reveal that normal testing hides."
+ },
+ "https://gamedev.net/blogs/entry/2298755-reframing-a-forest-ambush-and-a-transformation-for-a-phone-screen": {
+  "zh_title": "为手机屏幕重构森林伏击与变身镜头",
+  "zh_oneliner": "同一段过场在手机上和大屏上讲的故事不一样，作者分享剪辑《The Last Of Morvein》两个短场景时如何按镜头意图分别裁切。",
+  "en_title": "Reframing a forest ambush and a transformation for a phone screen",
+  "en_oneliner": "The same cutscene tells a different story on a phone, so the author re-cropped two short scenes from The Last Of Morvein to fit what each shot is asking the viewer to notice."
+ },
+ "https://dev.to/flirtworks/we-made-a-multiplayer-browser-game-with-no-game-server-p5a": {
+  "zh_title": "我们做了款没有游戏服务器的多人浏览器游戏",
+  "zh_oneliner": "《Super Nova Arena》是一款 8 人同场竞技的浏览器 PvP 小游戏，作者详解它如何完全不用游戏服务器跑起多人对战。",
+  "en_title": "We made a multiplayer browser game with no game server",
+  "en_oneliner": "Super Nova Arena is a small browser PvP game for up to 8 players, and the author explains the plumbing that lets it run multiplayer with no game server at all."
+ },
+ "https://dev.to/arhan_khan/build-a-tic-tac-toe-game-with-javascript-4k1i": {
+  "zh_title": "用 JavaScript 做一个井字棋游戏",
+  "zh_oneliner": "九宫格、双人轮流、八种赢法，不到一百行代码讲清状态管理、事件处理与胜负判定，适合当作第一个 JavaScript 游戏练手项目。",
+  "en_title": "Build a Tic Tac Toe Game with JavaScript",
+  "en_oneliner": "Nine cells, two players, eight ways to win - a beginner-friendly walkthrough that teaches state, event handling, and win detection in under a hundred lines of JavaScript."
+ },
+ "https://dev.to/arhan_khan/build-a-snake-game-with-javascript-1ap7": {
+  "zh_title": "用 JavaScript 做一个贪吃蛇游戏",
+  "zh_oneliner": "规则一句话就能讲完，却能练到画布、游戏循环、键盘输入与碰撞检测，是学完基础语法后的理想第二个 JavaScript 游戏项目。",
+  "en_title": "Build a Snake Game with JavaScript",
+  "en_oneliner": "The rules fit in one sentence, but the code covers the canvas, the game loop, keyboard input, and collision detection - a solid second JavaScript game project for beginners."
+ },
+ "https://dev.to/arhan_khan/build-a-memory-card-game-with-javascript-1jf1": {
+  "zh_title": "用 JavaScript 做一个记忆翻牌游戏",
+  "zh_oneliner": "翻两张牌找配对，规则简单却能练到洗牌、DOM 操作、状态追踪与计时器，做完就是一款能分享给朋友的完整小游戏。",
+  "en_title": "Build a Memory Card Game with JavaScript",
+  "en_oneliner": "Flip two cards and find the matching pair - a simple game that teaches shuffling, DOM manipulation, state tracking, and timers, ending in a finished game you can share."
+ },
+ "https://gamedevjs.com/games/hadal-browser-game-hull-pressure-audio": {
+  "zh_title": "为什么 HADAL 让你先听到危险再看到它",
+  "zh_oneliner": "这款深海潜水浏览器游戏用船体声响、电量储备与黑暗营造紧张感，文章拆解其声音设计与 Phaser 实现细节，并附免费试玩。",
+  "en_title": "Why HADAL lets you hear danger before you see it",
+  "en_oneliner": "This deep-sea diving browser game uses hull sounds, battery reserves, and darkness to build tension - a look at its audio design and Phaser implementation, with a free demo to try."
  }
 }
