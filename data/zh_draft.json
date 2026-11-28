@@ -30340,5 +30340,35 @@
   "zh_oneliner": "《深海迷航 2》首个大型更新下周上线，带来体型大到令人不安的新利维坦、源自初代虾套装改版的两栖机甲服等内容，抢先体验玩家又有了新目标。",
   "en_title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
   "en_oneliner": "Subnautica 2's first big update arrives next week, adding a leviathan too big for comfort, an amphibious mech suit reworked from the first game's prawn suit, and more for early-access players to explore."
+ },
+ "https://gamedev.net/blogs/entry/2298756-special-offer-for-igor-the-penguin": {
+  "zh_title": "《Igor the Penguin》限时免费领取活动",
+  "zh_oneliner": "前 25 名注册用户可免费领取《Igor the Penguin》及 Master Levels 扩展，名额有限先到先得。",
+  "en_title": "Special Offer for Igor the Penguin",
+  "en_oneliner": "The first 25 users to register get a free copy of Igor the Penguin and its Master Levels expansion — first come, first served."
+ },
+ "https://gamedev.net/blogs/entry/2298757-speical-offer-for-master-levels-for-igor-the-penguin": {
+  "zh_title": "《Igor the Penguin》Master Levels 扩展限时免费领取",
+  "zh_oneliner": "注册即有机会免费获得《Igor the Penguin》的 Master Levels 扩展，前 25 名直接领取。",
+  "en_title": "Speical Offer for Master Levels for Igor the Penguin",
+  "en_oneliner": "Register for a chance to claim the Master Levels expansion for Igor the Penguin for free — the first 25 registrants get a copy."
+ },
+ "https://gamedev.net/blogs/entry/2298759-dragengine-135-released": {
+  "zh_title": "Drag[en]gine 1.35 发布",
+  "zh_oneliner": "Drag[en]gine 1.35 改进了文本渲染、游戏开发工具与本地多人支持，适合关注开源引擎的开发者试用。",
+  "en_title": "Drag[en]gine 1.35 Released",
+  "en_oneliner": "Drag[en]gine 1.35 improves text rendering, game development tools, and local multiplayer support — worth a look if you follow open-source engines."
+ },
+ "https://dev.to/lucashooghof/i-have-finished-the-marrow-roadmap-7j": {
+  "zh_title": "我完成了 MARROW 引擎的路线图",
+  "zh_oneliner": "开发者分享了自研游戏引擎 MARROW 的完整路线图，梳理了一个好引擎应有的功能清单，可作自研引擎规划的参考。",
+  "en_title": "I have finished the MARROW Roadmap",
+  "en_oneliner": "The developer shares the full roadmap for MARROW, a homebrew game engine, laying out the features a solid engine needs — useful reference if you're planning your own."
+ },
+ "https://dev.to/_9848c5582063b42abecb7/heat-signature-give-one-locked-door-two-different-risks-55pm": {
+  "zh_title": "《Heat Signature》设计谈：同一扇锁门，两种不同风险",
+  "zh_oneliner": "以《Heat Signature》的一扇锁门为例，拆解如何用两条风险不同的路线制造有意义的玩家抉择。",
+  "en_title": "Heat Signature: Give One Locked Door Two Different Risks",
+  "en_oneliner": "Using one locked door in Heat Signature as an example, this piece breaks down how two routes with different risks can turn a simple choice into a meaningful player decision."
  }
 }
