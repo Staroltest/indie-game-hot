@@ -30238,5 +30238,29 @@
   "zh_oneliner": "用四行线性插值代码让 2D 浏览器游戏的相机跟随更顺滑，告别生硬抖动的锁定视角。",
   "en_title": "The 4-Line Camera Lerp Formula Every HTML5 & AI Game Developer Needs",
   "en_oneliner": "A four-line linear interpolation formula that makes camera follow in 2D browser games smooth and cinematic instead of rigid and jittery."
+ },
+ "https://www.indiedb.com/games/devran/news/devran-is-in-open-beta-real-time-1v1-spinning-top-duels-in-the-browser": {
+  "zh_title": "Devran 开启公开测试：浏览器里的实时 1v1 陀螺对决",
+  "zh_oneliner": "免费无广告的浏览器陀螺对战游戏开启公开测试，支持英语和土耳其语，实时 1v1 玩法现已可玩。",
+  "en_title": "Devran is in open beta: real-time 1v1 spinning top duels in the browser",
+  "en_oneliner": "A free, ad-free browser game about real-time spinning-top duels enters open beta in English and Turkish, with 1v1 matches playable now."
+ },
+ "https://www.indiedb.com/games/nawak/news/nawak-is-here": {
+  "zh_title": "Nawak 来了：小国王持枪带爪的卡通动作游戏",
+  "zh_oneliner": "卡通动作游戏免费 Alpha 已上线，扮演手持格洛克与利爪的迷你国王挑战 15 个关卡，每关结尾都有 Boss。",
+  "en_title": "Nawak is here !",
+  "en_oneliner": "A cartoon action game starring a tiny king with a Glock and a pair of claws launches its free alpha with 15 levels, each ending in its own boss."
+ },
+ "https://www.indiedb.com/games/caleria/news/caleria-microsoft-store-announcement": {
+  "zh_title": "Caleria 登陆微软商店：12 月 10 日发售 1.3 版",
+  "zh_oneliner": "Caleria 将于 12 月 10 日登陆微软商店，同步推出 1.3 新版本。",
+  "en_title": "Caleria Microsoft Store Announcement",
+  "en_oneliner": "Caleria launches on the Microsoft Store on December 10 at 1:00 PM CST, featuring the new Version 1.3."
+ },
+ "https://dev.to/idlecultivation/a-cultivation-idle-rpg-grows-a-third-resource-3139": {
+  "zh_title": "修仙放置 RPG 新增第三种资源：兼顾离线体验的界面思考",
+  "zh_oneliner": "一款修仙放置 RPG 的开发日志：新增第三种可消耗资源，并让游戏在玩家离线时不再打扰，聊的是界面如何兑现对注意力的承诺。",
+  "en_title": "A cultivation idle rpg grows a third resource",
+  "en_oneliner": "A devlog for a cultivation idle RPG that gains a third spendable resource and learns to leave players alone while they are away, reflecting on what an interface promises when it asks for attention."
  }
 }
