@@ -29986,5 +29986,17 @@
   "zh_oneliner": "独立科幻动作 RPG《V.E.T.O.R — A Ruptura》团队分享自研引擎的做法：在预渲染 60fps 视频层上叠加实时 HTML5 Canvas 交互逻辑，并用叙事静默节拍调度演出节奏。",
   "en_title": "Staging \"The Cabin That Shouldn't Be There\": Syncing 60fps Video Layers, Canvas HUD, and Narrative Silence Beats",
   "en_oneliner": "The team behind indie sci-fi action-RPG V.E.T.O.R — A Ruptura shares how its custom engine layers real-time HTML5 Canvas logic over pre-rendered 60fps video and paces the scene with narrative silence beats."
+ },
+ "https://dev.to/chromaticpact/decks-de-100-cartas-vs-30-cartas-por-que-grimorios-grandes-deixam-card-games-muito-mais-2d6c": {
+  "zh_title": "100 张牌组 vs 30 张牌组：为什么大牌库让卡牌游戏更具策略性",
+  "zh_oneliner": "同样是卡牌对战，20 张的小牌组几局下来套路就固定了，而 100 张的大牌库让每局的抽牌与抉择都不同：作者结合实战体验，聊牌组规模怎样放大卡牌游戏的策略深度。",
+  "en_title": "Decks de 100 Cartas vs. 30 Cartas: Por Que Grimórios Grandes Deixam Card Games Muito Mais Estratégicos",
+  "en_oneliner": "Small 20-card decks settle into the same opening lines after a few matches, while a 100-card deck makes every draw and decision different — the author draws on hands-on play to show how deck size shapes a card game's strategic depth."
+ },
+ "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans": {
+  "zh_title": "Team Ninja 制作人：仁王工作室用 AI 精简流程，但“如何做游戏、什么才好玩，必须由人决定”",
+  "zh_oneliner": "Team Ninja 制作人谈工作室如何用 AI 精简部分开发流程，同时强调做游戏的判断与乐趣标准必须掌握在人手里，AI 本身绝不是目标。",
+  "en_title": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'",
+  "en_oneliner": "Team Ninja's producer explains how the Nioh studio uses AI to streamline parts of development, while insisting that judgments about how to craft a game and what makes it fun must stay human — AI itself should never be the goal."
  }
 }
