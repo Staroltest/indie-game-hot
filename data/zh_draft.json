@@ -29962,5 +29962,29 @@
   "zh_oneliner": "Eurogamer 的剧透向报道，推测《GTA 6》两位主角 Jason 与 Mandy 之间或许早有渊源。",
   "en_title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
   "en_oneliner": "A spoiler-heavy Eurogamer piece suggesting GTA 6's Jason and Mandy may share a history."
+ },
+ "https://www.gcores.com/articles/222877": {
+  "zh_title": "从科隆到TGA，《燕云十六声》距离国际奖项“大满贯”还有多远？",
+  "zh_oneliner": "《燕云十六声》获 TGA 2026 最佳移动游戏提名，回顾它从科隆展到 TGA 的奖项之路，以及提名公布后玩家社区的拉票热潮。",
+  "en_title": "From Cologne to TGA: How Far Is Where Winds Meet from an International Awards Grand Slam?",
+  "en_oneliner": "Where Winds Meet earned a Best Mobile Game nomination at TGA 2026 — a look at its awards journey from Cologne to the big stage and the fan voting buzz that followed."
+ },
+ "https://www.gcores.com/articles/222883": {
+  "zh_title": "【会员抽奖】《饥饿游戏：收获日出》正在影院热映中，“被迫入局”版后告公布",
+  "zh_oneliner": "电影《饥饿游戏：收获日出》热映期间发布“被迫入局”版后告，机核同步开启会员抽奖活动。",
+  "en_title": "[Members Lottery] The Hunger Games: Sunrise on the Reaping Is in Theaters as the 'Forced Into the Arena' Poster Drops",
+  "en_oneliner": "A members lottery runs alongside the theatrical release of The Hunger Games: Sunrise on the Reaping, with a new poster spotlighting Haymitch's forced entry into the arena."
+ },
+ "https://www.indiedb.com/games/a-better-gun/news/a-better-gun-devlog-five-new-levels-the-sapper-and-gun-stats": {
+  "zh_title": "《A Better Gun》开发日志：五张新关卡、工兵职业与枪械数据面板",
+  "zh_oneliner": "本周构建加入五张新关卡与工兵职业，重做了泰坦，并为每个职业加上段位与枪械数据面板，视频用维基风格渲染图展示了地图与枪械。",
+  "en_title": "A Better Gun devlog: five new levels, the Sapper and gun stats",
+  "en_oneliner": "This week's A Better Gun builds bring five new levels, the Sapper class, a reworked Titan, ranks for every class and a Gun Stats panel, shown off with wiki-style renders of the maps and guns."
+ },
+ "https://dev.to/jonie_rangel_051969a0f3fe/staging-the-cabin-that-shouldnt-be-there-syncing-60fps-video-layers-canvas-hud-and-narrative-3o4g": {
+  "zh_title": "搭建“本不该存在的小屋”：60fps 视频层、Canvas HUD 与叙事静默节拍的同步",
+  "zh_oneliner": "独立科幻动作 RPG《V.E.T.O.R — A Ruptura》团队分享自研引擎的做法：在预渲染 60fps 视频层上叠加实时 HTML5 Canvas 交互逻辑，并用叙事静默节拍调度演出节奏。",
+  "en_title": "Staging \"The Cabin That Shouldn't Be There\": Syncing 60fps Video Layers, Canvas HUD, and Narrative Silence Beats",
+  "en_oneliner": "The team behind indie sci-fi action-RPG V.E.T.O.R — A Ruptura shares how its custom engine layers real-time HTML5 Canvas logic over pre-rendered 60fps video and paces the scene with narrative silence beats."
  }
 }
