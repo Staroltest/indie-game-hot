@@ -30196,5 +30196,35 @@
   "zh_oneliner": "无人深空 PS5 版将改用索尼新的 QSSR 超分辨率技术，开发者称画面提升效果非常明显。",
   "en_title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
   "en_oneliner": "No Man's Sky on PS5 is switching to Sony's new QSSR upscaling tech, and a Hello Games developer says the visual jump is dramatic."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked": {
+  "zh_title": "从未登陆 PC 的每款 GTA 游戏排名",
+  "zh_oneliner": "盘点从未登陆 PC 的 GTA 作品并逐一排名，顺带调侃了一下 GBC 版 GTA 2 的 4K 120 帧移植梦。",
+  "en_title": "Every GTA game that never came to PC, ranked",
+  "en_oneliner": "A ranked rundown of every GTA game that never made it to PC, with a tongue-in-cheek wish for a 4K 120fps port of GTA 2 on Game Boy Color."
+ },
+ "https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home": {
+  "zh_title": "忧伤水滴鱼的地铁回家路：手绘风 Blender 动画",
+  "zh_oneliner": "一部全程用 Blender 制作的手绘风短片，讲一条忧伤的水滴鱼坐地铁回家，是一部迷你剧集的首集。",
+  "en_title": "Painterly Blender Animation of a Sad Blobfish's Subway Ride Home",
+  "en_oneliner": "A painterly short made entirely in Blender about a sad blobfish riding the subway home, the first episode of an upcoming miniseries."
+ },
+ "https://dev.to/saurabh_pathak394/i-made-a-game-where-you-debug-a-broken-rag-pipeline-from-a-terminal-34mc": {
+  "zh_title": "我做了个在终端里修坏掉的 RAG 流水线的小游戏",
+  "zh_oneliner": "免费的浏览器小游戏《AI On-Call》，让你在终端里排查已上线却答错不断的客服机器人，练的是教程不会教的排障真功夫。",
+  "en_title": "I made a game where you debug a broken RAG pipeline from a terminal",
+  "en_oneliner": "A free browser game, AI On-Call, where you debug a live support bot that keeps giving wrong answers from a terminal — practice for the troubleshooting tutorials never teach."
+ },
+ "https://dev.to/v1no/how-can-we-surf-web-pages-on-playdate-and-other-retro-game-consoles-2p23": {
+  "zh_title": "怎么在 Playdate 和其他复古游戏机上浏览网页？",
+  "zh_oneliner": "回顾 1989 到 2015 年间自带联网功能的主机浏览器，实测它们能否被“升级”到现代浏览器的水平，结论是基本没戏。",
+  "en_title": "How can we surf web-pages on Playdate and other retro-game consoles?",
+  "en_oneliner": "A 26-year chronicle of game consoles with native internet access, auditing their browsers to see whether any could ever be upgraded to a modern engine — spoiler: no."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe": {
+  "zh_title": "GTA 6 刷钱漏洞 5 分钟赚 100 万美元，简单到随时可能被修",
+  "zh_oneliner": "GTA 6 里一个藏包复制漏洞能 5 分钟刷出 100 万美元，操作简单到随时可能被官方修复，想试就趁现在。",
+  "en_title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
+  "en_oneliner": "A stash-bag dupe in GTA 6 can earn you $1M in five minutes — so easy it will probably be patched soon, so try it while you can."
  }
 }
