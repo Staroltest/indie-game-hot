@@ -30124,5 +30124,29 @@
   "zh_oneliner": "Eurogamer 透露普莱斯队长“很可能”会在《使命召唤》电影里登场，游戏改编电影的选角动态值得留意。",
   "en_title": "Call of Duty movie will \"probably\" feature Captain Price",
   "en_oneliner": "Eurogamer reports Captain Price will \"probably\" appear in the upcoming Call of Duty film, a casting note worth watching for developers tracking game-to-film adaptations."
+ },
+ "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet": {
+  "zh_title": "《植物学家与翻译官》：Team Cherry 发行的星球级植物解谜游戏，出自《丝之歌》大黄蜂配音演员之手",
+  "zh_oneliner": "《空洞骑士：丝之歌》中大黄蜂的配音演员 Makoto Koji 操刀的手绘解谜新作，玩家要在外星行星上解开一场与植物有关的谜团，由 Team Cherry 发行。",
+  "en_title": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet",
+  "en_oneliner": "A hand-drawn puzzle game about solving a plant mystery across an alien planet, made by Makoto Koji — the voice of Hornet in Hollow Knight: Silksong — and published by Team Cherry."
+ },
+ "https://dev.to/aplusgamesstudio/social-vr-and-multiplayer-vr-development-explained-3h26": {
+  "zh_title": "社交 VR 与多人 VR 开发详解",
+  "zh_oneliner": "从联网化身、空间语音到房间管理与安全工具，这篇教程拆解了多人 VR 的五大支柱，并给出了从小型原型到大型社交平台的成本区间。",
+  "en_title": "Social VR and Multiplayer VR Development Explained",
+  "en_oneliner": "A practical breakdown of the five pillars of multiplayer VR — networked avatars, spatial voice, synchronised objects, room management and safety tools — with realistic cost ranges from a small prototype to a large social platform."
+ },
+ "https://dev.to/gideonsterling9643/where-to-store-ai-generated-images-and-thumbnails-with-signed-urls-and-lifecycle-cleanup-4oe1": {
+  "zh_title": "AI 生成图片与缩略图该存哪：签名 URL 与生命周期清理方案",
+  "zh_oneliner": "用私有对象存储加内容哈希键与短期签名 URL 存放 AI 生成的图片与缩略图，再以生命周期规则自动清理一次性衍生图，文章还以 Node.js 游戏后端为例讲清了留存与恢复的关键。",
+  "en_title": "Where to store AI-generated images and thumbnails with signed URLs and lifecycle cleanup",
+  "en_oneliner": "Store AI-generated images and thumbnails in private object storage with content-hash keys and short-lived signed URLs, and let lifecycle rules clean up throwaway derivatives — with retention and restore, not bytes, as the real constraint."
+ },
+ "https://dev.to/mango7777/marvel-rivals-drops-40-gb-in-latest-update-proving-texture-compression-still-has-teeth-52ml": {
+  "zh_title": "《漫威争锋》最新更新瘦身 40GB，证明纹理压缩依然大有可为",
+  "zh_oneliner": "网易在 9.5 赛季通过全平台纹理资源压缩让《漫威争锋》安装体积直降 40GB 且宣称画质无损，这是一次值得其他服务型游戏借鉴的工程实践。",
+  "en_title": "Marvel Rivals Drops 40 GB in Latest Update, Proving Texture Compression Still Has Teeth",
+  "en_oneliner": "NetEase cut Marvel Rivals' install size by 40 GB with a cross-platform texture compression overhaul it claims costs no visual fidelity — an engineering win other live-service studios should study."
  }
 }
