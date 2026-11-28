@@ -30286,5 +30286,23 @@
   "zh_oneliner": "Undertale 主美 Temmie Chang 的新作《Of The World》以异世界梦境为舞台，玩法致敬塞尔达，适合在等 Deltarune 更新的间隙体验。",
   "en_title": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
   "en_oneliner": "Lead Undertale artist Temmie Chang's new game Of The World is a dreamy, otherworldly Zelda-like adventure — a good pick while waiting for the next Deltarune chapter."
+ },
+ "https://www.indiedb.com/games/a-night-with-august/news/building-the-house-environment-atmosphere-level-design": {
+  "zh_title": "《与奥古斯特共度一夜》造屋手记：环境、氛围与关卡设计",
+  "zh_oneliner": "开发者复盘恐怖游戏《与奥古斯特共度一夜》的房屋搭建过程：在 Unity 里直接做关卡、用 Blender 建资产，再靠夜空、雨水与灯光调出阴森氛围。",
+  "en_title": "Building the House — Environment, Atmosphere & Level Design",
+  "en_oneliner": "The developer walks through building the house in horror game A Night With August — designing levels directly in Unity, modelling assets in Blender, and shaping the dark mood with night skies, rain and careful lighting."
+ },
+ "https://www.indiedb.com/games/landlubber/news/landlubber-playtest-6-axes-maps-and-weather": {
+  "zh_title": "《Landlubber》第六次公开测试：斧头、地图与天气",
+  "zh_oneliner": "新版加入燧石斧砍树、桦树皮纸手绘地图，以及天气效果和更真实的阴影，岛屿生存的画面质感又上了一个台阶。",
+  "en_title": "Landlubber Playtest 6: Axes, Maps and Weather",
+  "en_oneliner": "The new playtest adds a flint axe for felling trees, hand-drawn maps on birch paper, and weather effects with more realistic shadows, giving the island-survival game a noticeably richer look."
+ },
+ "https://dev.to/david_harbold_6e5a61fea53/i-made-my-first-two-game-asset-packs-heres-whats-inside-23bc": {
+  "zh_title": "我做了头两个游戏素材包，里面都有什么",
+  "zh_oneliner": "一人小店 Nova Sky Creative 的店主公开首批两个素材包的全部内容：传送门特效动画与音效包的帧数、音效和授权细节，实打实不带水分。",
+  "en_title": "I made my first two game asset packs — here's what's inside",
+  "en_oneliner": "The solo creator behind Nova Sky Creative opens up his first two asset packs and shows exactly what is inside — frame counts, sound cues and licence details for the portal VFX pack, with no hype attached."
  }
 }
