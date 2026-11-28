@@ -30262,5 +30262,23 @@
   "zh_oneliner": "《芝加哥冰球主教练模拟器》更新加快了中场节奏，补了 176 条战术预览，免费试玩版也同步升级。",
   "zh_title": "《芝加哥冰球主教练模拟器》更新：中场休息更快，战术更清晰",
   "en_oneliner": "The Chicago Hockey Head Coach Simulator update sped up intermission pacing, added 176 tactics previews, and upgraded the free demo in sync."
+ },
+ "https://dev.to/juegostudiosofficial/sharing-one-unity-repo-with-a-co-development-team-in-india-branching-lfs-and-build-rules-to-agree-2lia": {
+  "zh_title": "与印度联合开发团队共用一个 Unity 仓库：第一天就要定好的分支、LFS 与构建规则",
+  "zh_oneliner": "两支相隔五个半时区的团队共用同一仓库时，真正的摩擦点不在工作本身，而在仓库管理，作者梳理了分支、LFS 与构建规则这些第一天就该谈妥的约定。",
+  "en_title": "Sharing One Unity Repo With a Co-Development Team in India: Branching, LFS and Build Rules to Agree on Day One",
+  "en_oneliner": "When two teams five and a half time zones apart share one repo, the real friction isn't the work itself but the repository — the author lays out the branching, LFS and build rules to agree on day one."
+ },
+ "https://dev.to/ammarsstudio/dawn-sands-a-22-minute-animated-film-made-alone-in-godot-1ngb": {
+  "zh_title": "《黎明之沙》：一个人在 Godot 里做出的 22 分钟动画电影",
+  "zh_oneliner": "一位开发者独自用 Godot 完成了一部 22 分钟的动画电影，讲述沙漠城市 Saraab 围绕 Fajr 之石运转的故事，分享了单人长片的制作历程。",
+  "en_title": "Dawn Sands: a 22-minute animated film made alone in Godot",
+  "en_oneliner": "One developer finished a 22-minute animated film alone in Godot — the story of desert city Saraab and its Fajr Stone — and shares what it took to complete a solo feature-length project."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be": {
+  "zh_title": "Rockstar 知道 GTA 6 玩家可能“拒绝”道德系统，但相信它“改变了 GTA 的可能”",
+  "zh_oneliner": "Rockstar North 联合工作室负责人表示，道德系统是为愿意参与其中的玩家设计的，工作室相信它能改变 GTA 的玩法边界。",
+  "en_title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
+  "en_oneliner": "Rockstar North co-studio head Rob Nelson says the morality system was designed for players who choose to engage with it — and the studio believes it changes what GTA can be."
  }
 }
