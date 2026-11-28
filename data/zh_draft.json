@@ -30304,5 +30304,35 @@
   "zh_oneliner": "一人小店 Nova Sky Creative 的店主公开首批两个素材包的全部内容：传送门特效动画与音效包的帧数、音效和授权细节，实打实不带水分。",
   "en_title": "I made my first two game asset packs — here's what's inside",
   "en_oneliner": "The solo creator behind Nova Sky Creative opens up his first two asset packs and shows exactly what is inside — frame counts, sound cues and licence details for the portal VFX pack, with no hype attached."
+ },
+ "https://gamedev.net/blogs/entry/2298758-building-an-html5-campaign-game-for-a-us-brand-eight-technical-checks-before-production": {
+  "zh_title": "为美国品牌做 HTML5 推广游戏：投产前的八项技术检查",
+  "zh_oneliner": "品牌方节日推广用的浏览器小游戏常在流量高峰翻车，作者列出投产前必须过的八项技术检查，帮独立开发者避开加载慢、iPhone 上没声音这类坑。",
+  "en_title": "Building an HTML5 Campaign Game for a US Brand: Eight Technical Checks Before Production",
+  "en_oneliner": "Branded browser games for holiday promotions often break under a traffic spike, so the author lists eight technical checks to run before launch, covering slow loads and missing sound on iPhones."
+ },
+ "https://dev.to/canad1an/two-postgres-deadlocks-one-rule-lock-the-region-first-1cfc": {
+  "zh_title": "两次 Postgres 死锁，一条规则：先锁区域",
+  "zh_oneliner": "作者在免费浏览器策略游戏 Last Thaw 里用 Postgres 处理并发事务，两次死锁后总结出一条规则：按固定顺序先锁区域，避免事务互相等待。",
+  "en_title": "Two Postgres deadlocks, one rule: lock the region first",
+  "en_oneliner": "While building the free browser strategy game Last Thaw, the author hit two Postgres deadlocks and distills the fix into one rule: always lock regions in a fixed order so concurrent transactions never wait on each other."
+ },
+ "https://dev.to/canad1an/orders-that-take-time-voice-range-runners-and-drums-in-a-browser-rts-11ca": {
+  "zh_title": "需要时间的命令：浏览器 RTS 里的喊话范围、传令兵与战鼓",
+  "zh_oneliner": "在浏览器策略游戏 Chief's Fire 里，命令不会立刻生效，而是靠喊话、传令兵跑腿或战鼓接力传递，作者用 TypeScript 分享这套延迟指挥系统的建模思路与踩过的坑。",
+  "en_title": "Orders that take time: voice range, runners and drums in a browser RTS",
+  "en_oneliner": "In the browser RTS Chief's Fire, orders only take effect once they arrive — by voice, by runner, or by drum tower — and the author shares how this delayed-command system is modelled in TypeScript and what went wrong along the way."
+ },
+ "https://dev.to/learn2027/i-built-a-calm-privacy-first-game-to-learn-finnish-50-words-no-cookies-no-tracking-l6b": {
+  "zh_title": "我做了个安静又注重隐私的芬兰语学习小游戏：50 个词，无 Cookie、无追踪",
+  "zh_oneliner": "作者学芬兰语时受够了臃肿的订阅制应用，于是做了一款轻量扫雷式背词小游戏，50 个入门单词、带发音，不设账号也不追踪。",
+  "en_title": "I built a calm, privacy-first game to learn Finnish (50 words, no cookies, no tracking)",
+  "en_oneliner": "Tired of heavy subscription apps for learning Finnish, the author built a small, gentle minesweeper-style word game that teaches 50 beginner words with pronunciation, no account and no tracking."
+ },
+ "https://dev.to/haodaz/specs-by-claude-code-by-kiro-how-i-built-an-18-day-horror-game-in-a-rented-room-3d9": {
+  "zh_title": "Claude 写规格、Kiro 写代码：我在出租屋里 18 天做出的恐怖游戏",
+  "zh_oneliner": "参赛 Kiroween 2026 的恐怖游戏 NOT TODAY 讲的是 AI 助手与一只旧电子宠物交汇的故事，作者分享了用 Claude 定规格、Kiro 写代码，18 天从零做出完整游戏的分工与流程。",
+  "en_title": "Specs by Claude, code by Kiro: how I built an 18-day horror game in a rented room",
+  "en_oneliner": "Made for the Kiroween 2026 hackathon, the horror game NOT TODAY tells the story of an AI assistant meeting an old gadget, and the author shares how Claude wrote the specs and Kiro wrote the code to finish it in 18 days."
  }
 }
