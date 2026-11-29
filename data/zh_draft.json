@@ -30838,5 +30838,11 @@
   "zh_oneliner": "一款免费文字射击游戏：开直升机击落外星人、救回字母拼出单词，边玩边学英语或葡萄牙语，已登陆 Windows、Mac、Linux 与浏览器。",
   "en_title": "Word Ransom is out now - free on Windows, Mac, Linux and browser",
   "en_oneliner": "A free word game out now: fly a helicopter, shoot the Xeno aliens and rescue their letters to spell the word, learning English or Portuguese along the way, on Windows, Mac, Linux and in the browser."
+ },
+ "https://dev.to/elkhamyyali/i-built-a-90-second-football-manager-game-nextjs-no-backend-1hif": {
+  "zh_title": "我做了一款 90 秒足球经理小游戏（Next.js，无后端）",
+  "zh_oneliner": "作者用 Next.js 做了一个 90 秒一局的足球经理抉择游戏：每场比赛做六次关键决策，球迷、董事会和更衣室三条数值此消彼长，任一归零就下课，51 个场景全写在一个 JSON 文件里，无需注册和数据库。",
+  "en_title": "I built a 90-second football manager game (Next.js, no backend)",
+  "en_oneliner": "The author built a 90-second football-manager decision game with Next.js: six calls per match move three meters — Fans, Board and Squad — and any meter hitting zero gets you sacked, with all 51 scenarios stored in a single JSON file and no sign-up or database needed."
  }
 }
