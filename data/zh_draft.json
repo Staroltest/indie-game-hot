@@ -30868,5 +30868,11 @@
   "zh_oneliner": "一篇关于《GTA 6》的观点文章，质疑\"画面越逼真就越美\"的共识，探讨保真度如何反过来塑造了游戏设计本身。",
   "en_title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
   "en_oneliner": "An opinion piece on GTA 6 that questions the idea that higher fidelity means more beauty, exploring how fidelity itself has started shaping game design."
+ },
+ "https://dev.to/atelier10e/how-to-make-palette-swaps-colour-variants-of-pixel-art-sprites-aseprite-gimp-krita-and-godot-3mn6": {
+  "zh_title": "像素画精灵调色板替换教程：用 Aseprite、GIMP、Krita 与 Godot 着色器做配色变体",
+  "zh_oneliner": "这篇教程讲如何用调色板替换给像素画精灵换配色，形状与明暗不变，覆盖 Aseprite、GIMP、Krita 与 Godot 着色器四种做法。",
+  "en_title": "How to make palette swaps (colour variants) of pixel-art sprites: Aseprite, GIMP, Krita and Godot shaders",
+  "en_oneliner": "This tutorial shows how to recolor pixel-art sprites with palette swaps—keeping shapes and shading intact—across Aseprite, GIMP, Krita, and Godot shaders."
  }
 }
