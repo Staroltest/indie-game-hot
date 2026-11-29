@@ -30658,5 +30658,17 @@
   "zh_oneliner": "精密平台跳跃《Love Eternal》作者 Toby Alden 的新作：一艘没有武器的迷你飞船，每天在尖刺迷宫里拖一颗会摆动的星星回家，还有个无视物理的猎手在后面追。",
   "en_title": "Love Eternal dev drops daily spaceship nightmare Today's Star Is free on Itch.io",
   "en_oneliner": "Love Eternal co-creator Toby Alden's new free game is a daily spaceship nightmare: pilot an unarmed ship through spike-filled corridors, drag a swinging star home with a tractor beam, and dodge a hunter that ignores physics entirely."
+ },
+ "https://dev.to/mango7777/hoyoverses-nodusfall-ditches-gacha-for-monster-hunter-style-co-op-action-3lcm": {
+  "zh_title": "米哈游新作《Nodusfall》放弃抽卡，转向怪物猎人式多人合作动作玩法",
+  "zh_oneliner": "米哈游在科隆游戏展亮相免费合作动作新作《Nodusfall》，玩家组队狩猎巨兽且无需抽卡，彻底跳出抽卡变现的老路子。",
+  "en_title": "HoYoverse's Nodusfall Ditches Gacha for Monster Hunter-Style Co-op Action",
+  "en_oneliner": "HoYoverse showed off Nodusfall, a free co-op action game about hunting giant monsters with friends, with no gacha pulls at all — a deliberate break from the studio's usual monetization playbook."
+ },
+ "https://dev.to/livexdonovan/explicit-agents-instead-of-black-boxes-simulating-emergence-you-can-inspect-2ifl": {
+  "zh_title": "不用黑盒：用可审查的显式智能体模拟涌现行为",
+  "zh_oneliner": "作者介绍 LIVEX 的做法：智能体按需求、记忆与信念驱动的显式机制行动，行为全程可读、可测、可解释，涌现过程不再是黑盒。",
+  "en_title": "Explicit agents instead of black boxes: simulating emergence you can inspect",
+  "en_oneliner": "The author explains how LIVEX agents run on explicit, inspectable mechanisms driven by needs, memory and beliefs, so emergent behavior stays readable, testable and explainable instead of a black box."
  }
 }
