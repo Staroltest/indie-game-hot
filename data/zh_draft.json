@@ -31090,5 +31090,17 @@
   "zh_oneliner": "作者从上世纪 90 年代末的实验讲起，探讨用企业级关系数据库加触发器与存储过程来承载一个持续演进的模拟游戏世界。",
   "en_title": "Devlog #001: Can a Database Become a Living World?",
   "en_oneliner": "Starting from a late-1990s experiment, this devlog explores whether an enterprise relational database could power a living, simulated game world."
+ },
+ "https://dev.to/sherotree/best-image-to-pixel-art-converters-5aif": {
+  "zh_title": "最好用的图片转像素画工具",
+  "zh_oneliner": "对比多款把照片或插画转成像素风格的浏览器工具，从像素尺寸、调色板、本地处理到导出格式逐项核对，适合拿来做原型或定美术风格，但成品精灵仍需手绘。",
+  "en_title": "Best image-to-pixel-art converters",
+  "en_oneliner": "A comparison of browser tools that turn photos or illustrations into pixel art, checking pixel size, palettes, local processing and export formats — handy for prototypes and art direction, though finished sprites still need hand-drawing."
+ },
+ "https://dev.to/jaehyun_cho_0dff271e0d2e5/free-tools-for-indie-and-solo-game-developers-sorted-by-step-2026-2i4k": {
+  "zh_title": "独立与单人游戏开发者免费工具大全，按开发步骤整理（2026）",
+  "zh_oneliner": "按引擎、美术、动画、音效、宣发等步骤梳理 solo 开发者可用的免费工具清单，附作者自制的小工具，适合一个人做游戏时按图索骥。",
+  "en_title": "Free tools for indie and solo game developers, sorted by step (2026)",
+  "en_oneliner": "A step-by-step roundup of free tools for solo developers, covering engines, art, animation, audio and launch prep, with a few small browser tools the author built to fill the gaps."
  }
 }
