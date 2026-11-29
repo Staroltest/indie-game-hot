@@ -30928,5 +30928,41 @@
   "zh_oneliner": "这款新的 Blender 插件能把名字、零件号、版本号等文字以凸起或雕刻的形式打到 3D 打印件的任意表面上。",
   "en_title": "Emboss & Deboss Text Tool: stamp raised or engraved text onto any face of a model in Blender, ready to print",
   "en_oneliner": "This new Blender add-on stamps names, part numbers or short labels as raised or engraved text onto any face of a 3D-printed part."
+ },
+ "https://www.gcores.com/radios/222592": {
+  "zh_title": "我在这里干什么呢，我不属于这：读书节目《虚拟偶像爱朵露》Vol.1",
+  "zh_oneliner": "读威廉·吉布森的赛博朋克小说《虚拟偶像爱朵露》，聊奇点前夜摇滚明星爱上网络智能的高科技低生活世界，适合想从科幻里找灵感的开发者。",
+  "en_title": "What Am I Doing Here? I Don't Belong: Reading William Gibson's 'Idoru', Vol. 1",
+  "en_oneliner": "A reading of William Gibson's cyberpunk novel Idoru, on rock stars falling for network-born intelligences in a high-tech, low-life world on the eve of the singularity — good listening for developers hunting inspiration in sci-fi."
+ },
+ "https://dev.to/aplusgamesstudio/mobile-game-performance-optimization-where-to-start-16k": {
+  "zh_title": "手游性能优化从何下手",
+  "zh_oneliner": "先在真实低端机上定位瓶颈是处理器、显卡还是内存，再逐项砍掉最大开销，并从立项起就给帧率定预算，因为卡顿和长加载最伤首日留存。",
+  "en_title": "Mobile Game Performance Optimization: Where to Start",
+  "en_oneliner": "Profile on a real low-end phone first to find whether the CPU, GPU or memory is the bottleneck, then cut the biggest cost and measure again — and set a frame budget from day one, since stutter and long loads hurt first-session retention most."
+ },
+ "https://dev.to/iammofidul/how-i-prove-every-level-in-my-puzzle-game-is-solvable-bfs-over-every-mirror-state-1bj9": {
+  "zh_title": "我如何证明解谜游戏的每一关都有解（用 BFS 穷举全部镜面状态）",
+  "zh_oneliner": "作者用广度优先搜索穷举每关全部镜面状态，证明关卡可解并算出最短解法，聊聊如何给激光迷宫上保险，让玩家只骂难度不骂死关。",
+  "en_title": "How I prove every level in my puzzle game is solvable (BFS over every mirror state)",
+  "en_oneliner": "The author runs breadth-first search over every mirror state to prove each level is solvable and find its shortest solution — a look at insuring a laser-maze puzzle so players curse the difficulty, never a broken level."
+ },
+ "https://dev.to/david_harbold_6e5a61fea53/i-challenged-an-ai-to-build-a-pokemon-game-from-scratch-she-played-it-before-she-shipped-it-2k05": {
+  "zh_title": "我让 AI 从零做一款宝可梦游戏，它先自己玩通了才交货",
+  "zh_oneliner": "一位作者让两位 AI 搭档各自从零做一款宝可梦同人游戏，对比之下聊 AI 做游戏的真实水平与翻车现场，给想用 AI 做游戏的人提个醒。",
+  "en_title": "I challenged an AI to build a Pokémon game from scratch. She played it before she shipped it.",
+  "en_oneliner": "An author had two AI collaborators each build a Pokémon fan game from scratch and compares the results — a candid look at what AI can really do in game-making, and where it trips, for anyone thinking of trying it."
+ },
+ "https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam": {
+  "zh_title": "逆向重写游戏服务器，纯为好玩（2023）",
+  "zh_oneliner": "一场 2023 年的旧 talk，讲逆向重写老游戏服务器的做法与乐趣，适合对网络协议和游戏考古感兴趣的开发者。",
+  "en_title": "Reimplementing game servers for fun and giggles (2023)",
+  "en_oneliner": "A 2023 talk on reverse-engineering and reimplementing old game servers, just for the fun of it — worth a watch for developers curious about network protocols and game archaeology."
+ },
+ "https://www.pocketgamer.biz/unreal-drops-blueprints-and-why-the-games-industry-needs-d2c-estimates-week-in-mobile-games-podcast": {
+  "zh_title": "Unreal 放弃蓝图与游戏行业为何需要 D2C 估算 | 每周手游播客",
+  "zh_oneliner": "本期播客聊 Unreal 放弃蓝图的动向与手游直销（D2C）估算的行业意义，适合关心引擎路线与发行策略的开发者。",
+  "en_title": "Unreal drops Blueprints and why the games industry needs D2C estimates | Week in Mobile Games podcast",
+  "en_oneliner": "This episode discusses Unreal dropping Blueprints and why the games industry needs direct-to-consumer estimates — useful listening for developers tracking engine roadmaps and publishing strategy."
  }
 }
