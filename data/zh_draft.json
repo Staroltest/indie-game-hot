@@ -30730,5 +30730,17 @@
   "zh_oneliner": "一篇趣味考据：从 1790 年代的炼铁高炉出发，沿着托尔金、萨鲁曼与早期战棋杂志的链条，追溯火球术如何走进 RPG。",
   "en_title": "How the Industrial Revolution Gave RPGs Their Fireballs",
   "en_oneliner": "A playful piece of games history tracing the fireball from 1790s blast furnaces through Tolkien, Saruman and an early wargame zine into the RPG spellbook."
+ },
+ "https://dev.to/vidripapp/a-free-party-game-where-your-face-is-the-controller-showdev-49jd": {
+  "zh_title": "免费派对游戏：用你的脸当手柄",
+  "zh_oneliner": "免费派对小游戏合集，用前置摄像头捕捉表情当输入：摇头转向、张嘴触发动作，100 多个小游戏全程本地处理不上传人脸，值得参考的另类输入设计。",
+  "en_title": "A free party game where your face is the controller (showdev)",
+  "en_oneliner": "A free party minigame collection controlled by your face via the front camera — tilt your head to steer, open your mouth to act — with 100+ minigames processed on-device, a fun case study in alternative input design."
+ },
+ "https://dev.to/simulatedsphere/how-much-does-it-cost-to-make-a-game-from-simple-mobile-game-to-gta-6-noi": {
+  "zh_title": "做一款游戏要花多少钱？从简单手游到 GTA 6",
+  "zh_oneliner": "按游戏类型分档估算开发成本，从 500 美元的简单手游到 GTA 6 的天价预算，并对照已公开数据，适合立项前做预算参考。",
+  "en_title": "How Much Does It Cost to Make a Game? From Simple Mobile Game to GTA 6",
+  "en_oneliner": "A tiered cost breakdown from a $500 simple mobile game up to GTA 6’s blockbuster budget, cross-checked against published figures — a handy reference before scoping your next project."
  }
 }
