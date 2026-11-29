@@ -31186,5 +31186,35 @@
   "zh_oneliner": "作者分享如何只用日期作种子、在浏览器本地约 2 毫秒生成每日数独谜题，配唯一解校验与模拟人类解题逻辑的难度评级，零后端也能实现每日挑战与连胜统计。",
   "en_title": "A daily Sudoku with no server: seeded RNG, uniqueness checks and a human-style difficulty grader",
   "en_oneliner": "The author shows how to generate a daily Sudoku in the browser in about 2 ms using only the date as a seed, with a uniqueness check and a human-style difficulty grader — daily challenges and streaks with zero backend."
+ },
+ "https://www.indiedb.com/games/morelife-simulator/news/morelife-simulator-demo-out-now-a-life-simulator-in-your-browser-english-german": {
+  "zh_title": "MoreLife Simulator 试玩版已上线——浏览器里的人生模拟器（支持英文与德文）",
+  "zh_oneliner": "德国独立开发者 Lebenswerk 做的文字版人生模拟，点击一下就长大一岁，从上学、工作到恋爱成家都由你决定，试玩版已可在浏览器里直接玩，支持英文与德文。",
+  "en_title": "MoreLife Simulator demo out now – a life simulator in your browser (English + German)",
+  "en_oneliner": "A text-based life sim by German solo developer Lebenswerk: one click ages you a year as you decide on school, work, love and family, with the demo playable right in your browser in English and German."
+ },
+ "https://dev.to/hleliofficiel/ember-horde-a-free-survivors-like-you-can-play-in-the-browser-770": {
+  "zh_title": "EMBER HORDE：免费的浏览器幸存者类小游戏",
+  "zh_oneliner": "免费快节奏幸存者类游戏，直接在浏览器里玩，不用安装也不用注册，武器自动开火，收集宝石升级，撑过十分钟黑夜等天亮。",
+  "en_title": "EMBER HORDE: A Free Survivors-Like You Can Play in the Browser",
+  "en_oneliner": "A free, fast survivors-like that runs right in your browser with no install or sign-up: weapons fire on their own while you dodge, collect gems and level up to survive ten minutes until dawn."
+ },
+ "https://dev.to/hleliofficiel/loaded-dice-a-pocket-size-dice-roguelite-you-can-play-in-the-browser-561j": {
+  "zh_title": "LOADED DICE：口袋大小的骰子 Roguelite，浏览器直接玩",
+  "zh_oneliner": "免费短篇 Roguelite，围绕扑克式骰子组合展开，掷五颗骰子、保留想要的再重掷，凑出牌型得分，在手数用完前打过每轮目标。",
+  "en_title": "LOADED DICE: A Pocket-Size Dice Roguelite You Can Play in the Browser",
+  "en_oneliner": "A free, short roguelite built around poker-style dice hands: roll five dice, hold the keepers, reroll the rest, and score chips times multiplier to beat each round’s target before you run out of hands."
+ },
+ "https://dev.to/hleliofficiel/starjar-a-free-planet-merge-puzzle-that-runs-in-your-browser-k3f": {
+  "zh_title": "STARJAR：免费的行星合成益智小游戏，浏览器直接玩",
+  "zh_oneliner": "免费的浏览器益智小游戏，把行星丢进罐子，两个相同的一碰就合成更高级的行星，从尘埃一路合到太阳，别让罐子溢出来。",
+  "en_title": "STARJAR: A Free Planet-Merge Puzzle That Runs in Your Browser",
+  "en_oneliner": "A small, free browser puzzle: drop planets into a jar, and when two of the same kind touch they merge into the next one up, climbing from Dust to Star and growing a Sun before the jar overflows."
+ },
+ "https://gamesbymason.com/blog/2026/porting-nyc-to-macos": {
+  "zh_title": "我用一天时间把 Vulkan 游戏引擎移植到了 macOS",
+  "zh_oneliner": "开发者只花一天就把自己的 Vulkan 游戏引擎搬上了 macOS，记录了移植过程中用到的办法和踩过的坑。",
+  "en_title": "I ported my Vulkan game engine to macOS in one day",
+  "en_oneliner": "A developer ported their own Vulkan game engine to macOS in a single day, sharing the approach used and the pitfalls hit along the way."
  }
 }
