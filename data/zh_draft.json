@@ -30976,5 +30976,53 @@
   "zh_oneliner": "一款八波塔防小游戏的拆解：触屏操作尽量简单，玩法规则用 TypeScript 单独写、加载与游戏流程分开，并附实测性能表现。",
   "en_title": "Petal Ward keeps the controls small and the loading separate",
   "en_oneliner": "A breakdown of an eight-wave tower-defence game: touch controls kept simple, gameplay rules written separately in TypeScript with loading kept apart from the game flow, plus reported performance."
+ },
+ "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag": {
+  "zh_title": "据传泄露画面曝光 EA 已取消的开放世界星战游戏 Orca",
+  "zh_oneliner": "一段疑似泄露的实机画面在网上流出，展示了 EA 已取消的开放世界星战项目 Orca 的早期面貌。",
+  "en_title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+  "en_oneliner": "Footage said to show Orca, EA's cancelled open-world Star Wars game, has surfaced online."
+ },
+ "https://dev.to/kandomc/keeping-frame-rates-high-with-custom-interactive-blocks-in-fabric-1211-neoforma-devlog-3bc9": {
+  "zh_title": "用自定义交互方块在 Fabric 1.21.1 里保持高帧率（NeoForma 开发日志）",
+  "zh_oneliner": "作者分享了 NeoForma 模组如何在 Fabric 1.21.1 上实现可交互的现代家具，同时避免装饰一多就拖垮帧率。",
+  "en_title": "Keeping Frame Rates High with Custom Interactive Blocks in Fabric 1.21.1 (NeoForma Devlog)",
+  "en_oneliner": "The NeoForma devlog explains how the mod delivers interactive modern furniture in Fabric 1.21.1 without letting heavy decoration tank frame rates."
+ },
+ "https://dev.to/flansee/ai-agents-keep-breaking-my-game-projects-so-i-gave-them-linters-24d0": {
+  "zh_title": "AI 智能体总在搞坏我的游戏项目，于是我给它们写了检查器",
+  "zh_oneliner": "作者发现 AI 编程助手写代码很强，却总在游戏引擎的格式与规则上翻车，于是把反复交代的规范写成 linter，还实测了这招到底有没有用。",
+  "en_title": "AI agents keep breaking my game projects, so I gave them linters",
+  "en_oneliner": "Tired of AI coding agents breaking game projects on engine-specific rules, the author replaced repeated prompt reminders with linters — and measured whether it actually helped."
+ },
+ "https://dev.to/brendanc822/i-built-a-daily-trivia-game-that-rewards-knowing-how-sure-you-are-690": {
+  "zh_title": "我做了个每日问答游戏，奖励的是你对答案有多确信",
+  "zh_oneliner": "这款每日数字问答不只看猜得准不准，还要玩家为自己的答案设定信心区间，区间越窄、猜中得分越高。",
+  "en_title": "I built a daily trivia game that rewards knowing how sure you are",
+  "en_oneliner": "A daily trivia game where every answer is a number and your score depends on how confidently you bracket your own guess."
+ },
+ "https://dev.to/arhan_khan/build-a-hangman-game-with-javascript-323h": {
+  "zh_title": "用 JavaScript 做一个猜词游戏 Hangman",
+  "zh_oneliner": "一篇新手向教程，手把手用 JavaScript 实现经典猜词游戏，顺带讲清数组、字符串处理、键盘输入和游戏状态管理。",
+  "en_title": "Build a Hangman Game with JavaScript",
+  "en_oneliner": "A beginner-friendly tutorial that builds the classic Hangman word-guessing game in JavaScript while teaching arrays, strings, keyboard input, and game state."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-1-60-journey-is-wonderful-but-itll-need-to-get-its-endgame-itemisation-right-to-be-completely-whole": {
+  "zh_title": "《魔兽世界：Forever》的 1–60 升级之旅很精彩，但终局装备还得打磨",
+  "zh_oneliner": "作者认为 WoW: Forever 的 1–60 体验相当出色，只是终局装备系统仍需调整，整个版本才能真正完整。",
+  "en_title": "WoW: Forever's 1-60 journey is wonderful, but it'll need to get its endgame itemisation right to be completely whole",
+  "en_oneliner": "WoW: Forever's 1–60 journey is wonderful, but its endgame itemisation still needs work to make the experience feel complete."
+ },
+ "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000": {
+  "zh_title": "育碧在加勒比海真埋了价值 50 万美元的宝藏，等玩家去找",
+  "zh_oneliner": "为配合《刺客信条：黑旗 重制版》，育碧在加勒比海藏了一个价值 50 万美元的真实宝箱，向玩家发起寻宝挑战。",
+  "en_title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
+  "en_oneliner": "To promote Assassin's Creed Black Flag Resynced, Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean for fans to find."
+ },
+ "https://gamedevjs.com/tutorials/browser-game-saves-persistence-recovery": {
+  "zh_title": "浏览器游戏存档：让进度在下次访问时还在",
+  "zh_oneliner": "一篇教程讲如何用 localStorage 或 IndexedDB 给网页游戏做可靠存档，包括版本管理、失败处理和数据恢复。",
+  "en_title": "Browser game saves: make progress survive the next visit",
+  "en_oneliner": "A tutorial on making browser game saves reliable with localStorage or IndexedDB, covering versioned data, failure handling, and recovery."
  }
 }
