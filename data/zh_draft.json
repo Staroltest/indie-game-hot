@@ -31024,5 +31024,35 @@
   "zh_oneliner": "一篇教程讲如何用 localStorage 或 IndexedDB 给网页游戏做可靠存档，包括版本管理、失败处理和数据恢复。",
   "en_title": "Browser game saves: make progress survive the next visit",
   "en_oneliner": "A tutorial on making browser game saves reliable with localStorage or IndexedDB, covering versioned data, failure handling, and recovery."
+ },
+ "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-november-2026": {
+  "zh_title": "特辑：2026 年 11 月 Switch eShop 三款最佳游戏",
+  "zh_oneliner": "Nintendo Life 盘点 11 月 eShop 最值得入手的三款游戏，并逐一给出点评，适合想看看同期独立游戏市场表现的开发者参考。",
+  "en_title": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026",
+  "en_oneliner": "Nintendo Life rounds up the three best Switch eShop games of November 2026, with a short take on each, a handy snapshot of what stood out in the month's indie lineup."
+ },
+ "https://dev.to/andystanly/buy-the-booster-that-matches-the-problem-not-the-one-you-wanted-4o7k": {
+  "zh_title": "别买你想要的强化道具，买能解决当前问题的那一个",
+  "zh_oneliner": "消除类游戏里强化道具最容易被白白浪费，作者按关卡症状把四种道具一一对应到具体问题，教你先看清瓶颈再花资源。",
+  "en_title": "Buy the Booster That Matches the Problem, Not the One You Wanted",
+  "en_oneliner": "Boosters are the easiest resource to waste in a puzzle game, so the author maps each of the four in-level boosters to the specific board problem it actually solves, urging players to diagnose first and spend second."
+ },
+ "https://dev.to/kornilovconstru/auditing-licensing-and-asset-provenance-in-commercial-game-binaries-built-with-compile-time-code-35ae": {
+  "zh_title": "审计编译期代码执行构建的商业游戏二进制文件中的授权与资产来源",
+  "zh_oneliner": "用编译期执行把资源直接烘进单文件可执行程序很干净，却也抹掉了授权检查的边界，作者拆解了这条供应链里藏着的合规风险。",
+  "en_title": "Auditing Licensing and Asset Provenance in Commercial Game Binaries Built with Compile-Time Code Execution",
+  "en_oneliner": "Baking assets straight into a single binary with compile-time execution looks clean but erases the boundaries where license checks happen, so the author traces the hidden compliance risks in that supply chain."
+ },
+ "https://dev.to/pyxl/we-built-daily-word-help-hints-for-todays-wordle-connections-and-strands-one-step-at-a-time-5bln": {
+  "zh_title": "我们做了 Daily Word Help：给当日 Wordle、Connections 和 Strands 的渐进式提示",
+  "zh_oneliner": "作者做了个每日猜词提示小工具，按提示、更大提示、更多、答案四步逐步揭示，帮玩家卡住时只拿刚好够用的提示而不被剧透。",
+  "en_title": "We built Daily Word Help: hints for today's Wordle, Connections and Strands, one step at a time",
+  "en_oneliner": "The author built a hints tool for the day's Wordle, Connections and Strands that reveals help in four graduated steps, so stuck players get just enough of a nudge without being spoiled."
+ },
+ "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap": {
+  "zh_title": "RuneScape 开发商 Jagex 确认数据泄露，敦促玩家尽快改密码",
+  "zh_oneliner": "Jagex 确认玩家邮箱泄露，哈希密码与验证器信息也可能受影响，提醒所有玩家尽快更换密码并检查账号安全。",
+  "en_title": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
+  "en_oneliner": "Jagex has confirmed a data breach exposing player email addresses, with hashed passwords and authenticator data possibly affected, and is urging everyone to change passwords promptly."
  }
 }
