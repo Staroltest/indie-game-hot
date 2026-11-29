@@ -30544,5 +30544,17 @@
   "zh_oneliner": "为 9 Kings 1.0 的跨王国自定义卡组做了一个免费免登录的配装规划器，把建筑邻接增益建模成图并用 URL 编码分享阵容，详解协同图与编码的实现。",
   "en_title": "Building a Zero-Backend 3x3 & 5x5 Adjacency Synergy Graph + URL Codec for 9 Kings Version 1.0",
   "en_oneliner": "A free, login-free build planner for 9 Kings 1.0 that models building adjacency bonuses as a synergy graph and encodes loadouts in shareable URLs, with the graph model and codec explained in detail."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/build-a-boss-database-not-a-diary-62-encounters-five-edge-types-and-a-patch-date-on-every-page-26a": {
+  "zh_title": "打造 Boss 数据库而非日记：62 场遭遇战、五种边缘类型，每页都标注补丁日期",
+  "zh_oneliner": "作者把《影之刃零》的攻略做成可按区域检索的 Boss 数据库，62 场遭遇战各有字段与补丁日期，版本一变也能快速对上号。",
+  "en_title": "Build a Boss Database, Not a Diary: 62 Encounters, Five Edge Types, and a Patch Date on Every Page",
+  "en_oneliner": "The author turns a Phantom Blade Zero guide into a searchable boss database, with 62 encounters indexed by region and a patch date on every page so it stays useful as the game gets updated."
+ },
+ "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled": {
+  "zh_title": "泄露画面曝光 EA 已取消的星战游戏“Orca”早期版本：本想复用上一款被砍星战游戏的素材",
+  "zh_oneliner": "一段泄露视频展示了 EA 已取消的《星球大战》项目 Orca 的早期画面，它原计划复用另一款被砍星战游戏的资产，却最终让位于第三款同样被取消的星战游戏。",
+  "en_title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+  "en_oneliner": "Leaked footage offers an early look at Orca, EA's canceled Star Wars game that would have reused assets from a previous canceled Star Wars title before being dropped in favor of yet another Star Wars game that was also canceled."
  }
 }
