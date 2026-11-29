@@ -30466,5 +30466,17 @@
   "zh_oneliner": "八款浏览器小游戏全托管在 GitHub Pages 上，其中一款靠分享链接就能双人对答，作者拆解了用种子同步回合、零后端实现双人玩法的做法。",
   "en_title": "How I built a two-player browser game without a backend",
   "en_oneliner": "Eight browser games hosted entirely on GitHub Pages, one of them a two-player quiz played through a shared link — the author shows how seeded rounds sync both browsers with no server or database at all."
+ },
+ "https://dev.to/andystanly/the-tray-is-the-only-scoreboard-that-actually-decides-the-level-6md": {
+  "zh_title": "托盘才是真正决定关卡成败的记分牌",
+  "zh_oneliner": "消除类解谜游戏的关键不在屏幕上的目标，而在托盘里未配对的道具数量——这篇开发日志聊聊如何用这一个数字掌控关卡节奏。",
+  "en_title": "The Tray Is the Only Scoreboard That Actually Decides the Level",
+  "en_oneliner": "In match-style puzzle games, the number that really decides a run isn't the on-screen objective but how many unmatched items sit in the tray — this devlog explores designing around that single number."
+ },
+ "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it": {
+  "zh_title": "别想了，《异形：隔离2》里你杀不掉异形：“逃不掉，也杀不掉”",
+  "zh_oneliner": "续作确认异形依然无法被杀死，只能躲避与周旋，这篇报道聊聊这种“无力感”设计对恐怖氛围意味着什么。",
+  "en_title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+  "en_oneliner": "The sequel confirms the alien still can't be killed — only evaded — and this piece looks at what that deliberate powerlessness means for the horror design."
  }
 }
