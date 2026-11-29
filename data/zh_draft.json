@@ -30700,5 +30700,35 @@
   "zh_oneliner": "一篇 Kiroween 2026 黑客松参赛手记，复刻 2000 年代初浏览器抛物线炮术游戏的乐趣，并让人类玩家与 AI 智能体在同一风力条件下对决，独立开发者可借鉴其复古玩法与 AI 对战的设计。",
   "en_title": "Resurrecting Plug-in-Era Browser Artillery for Kiroween 2026 — Where Humans and AI Agents Share the Same Wind",
   "en_oneliner": "A Kiroween 2026 hackathon write-up reviving early-2000s browser parabolic artillery games, pitting human players against AI agents under the same wind — a handy reference for retro gameplay and AI-opponent design."
+ },
+ "https://dev.to/colonyflownotes/colony-flow-level-517-walkthrough-why-the-tray-fills-with-3-orange-stacks-4a3n": {
+  "zh_title": "Colony Flow 第 517 关攻略：托盘为什么总被 3 叠橙色方块塞满",
+  "zh_oneliner": "作者用两段实测通关录像拆解了这关真正的难点——不是配色，而是托盘容量管理，讲清了开局两种打法为什么不能混用。",
+  "en_title": "Colony Flow level 517 walkthrough: why the tray fills with 3 orange stacks",
+  "en_oneliner": "Using two verified clear recordings, the author breaks down why this level really stalls — not color matching, but tray capacity management — and why the two openings must not be mixed."
+ },
+ "https://dev.to/mympgames/following-one-shot-through-my-8-ball-pool-engine-from-cue-to-referee-e7": {
+  "zh_title": "跟着一杆击球走完我的 8 球台球引擎：从出杆到裁判判罚",
+  "zh_oneliner": "作者沿着一次击球的完整流程，讲清了台球引擎里比物理更难的部分——犯规判定、分组归属与黑 8 提前落袋等规则如何落地，核心代码在浏览器与 Node 共用同一模块。",
+  "en_title": "Following one shot through my 8-ball pool engine, from cue to referee",
+  "en_oneliner": "Tracing a single shot from cue release to the next turn, the author shows why the rules — fouls, group ownership, an early 8-ball — were harder than the physics, all in one module shared by browser and Node."
+ },
+ "https://dev.to/richicodes/week-in-the-lab-css-learns-to-roll-dice-52be": {
+  "zh_title": "实验室周记：CSS 学会了掷骰子",
+  "zh_oneliner": "Firefox 161 终于跟进 random() 函数，三大浏览器至此全部支持 CSS 内置随机数，作者顺手演示了它在自家小游戏里的用法。",
+  "en_title": "Week in the lab: CSS learns to roll dice",
+  "en_oneliner": "With Firefox 161 shipping random(), all three major browsers now support built-in randomness in CSS, and the author demos it in the lab’s own little games."
+ },
+ "https://dev.to/david_gao_04307f5e5d33650/how-i-built-9-zero-login-daily-browser-games-deterministic-seeds-rare-answer-loops-instant-play-57l": {
+  "zh_title": "我是怎么做 9 款免登录每日浏览器小游戏的：确定性种子、稀有答案循环与即开即玩",
+  "zh_oneliner": "作者分享了上线 9 款每日解谜小游戏的经验：不用登录、两秒内开玩，靠确定性种子与稀有答案循环保证每天都有新谜题。",
+  "en_title": "How I Built 9 Zero-Login Daily Browser Games (Deterministic Seeds, Rare-Answer Loops & Instant Play)",
+  "en_oneliner": "The author shares how nine daily puzzle games shipped with no login and under-two-second play, using deterministic seeds and rare-answer loops to keep each day fresh."
+ },
+ "https://dev.to/mango7777/how-the-industrial-revolution-gave-rpgs-their-fireballs-42o5": {
+  "zh_title": "工业革命如何给了 RPG 火球术",
+  "zh_oneliner": "一篇趣味考据：从 1790 年代的炼铁高炉出发，沿着托尔金、萨鲁曼与早期战棋杂志的链条，追溯火球术如何走进 RPG。",
+  "en_title": "How the Industrial Revolution Gave RPGs Their Fireballs",
+  "en_oneliner": "A playful piece of games history tracing the fireball from 1790s blast furnaces through Tolkien, Saruman and an early wargame zine into the RPG spellbook."
  }
 }
