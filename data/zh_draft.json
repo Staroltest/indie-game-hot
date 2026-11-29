@@ -31216,5 +31216,11 @@
   "zh_oneliner": "开发者只花一天就把自己的 Vulkan 游戏引擎搬上了 macOS，记录了移植过程中用到的办法和踩过的坑。",
   "en_title": "I ported my Vulkan game engine to macOS in one day",
   "en_oneliner": "A developer ported their own Vulkan game engine to macOS in a single day, sharing the approach used and the pitfalls hit along the way."
+ },
+ "https://dev.to/foundrybell/ten-rooms-one-verb-you-us-me-in-tiny-loop-jam-81i": {
+  "zh_title": "十个房间，一个动词：《you us me》亮相 Tiny Loop Jam",
+  "zh_oneliner": "这款为 Tiny Loop Jam 2026 制作的小游戏只用一个“按压”动词贯穿十个房间，每个房间都有不同的天气与回应，静止时它也会倾听。",
+  "en_title": "Ten rooms, one verb: you us me in Tiny Loop Jam",
+  "en_oneliner": "Made for Tiny Loop Jam 2026, this tiny game builds ten rooms around a single verb — press — each with its own weather and response, and it listens back when you stay still."
  }
 }
