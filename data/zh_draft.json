@@ -30610,5 +30610,35 @@
   "zh_oneliner": "免费 HTML5 游戏站 Tongport 的运营者分享实战经验：首页只放十个分类、每类保证内容充实，让玩家落地三十秒内就能点进一款游戏。",
   "en_title": "How I Organize a Free HTML5 Games Site So Players Find a Game in Seconds",
   "en_oneliner": "The operator of free HTML5 games site Tongport shares hands-on lessons: ten categories on the front door, each kept full, so a visitor finds something worth clicking within thirty seconds of landing."
+ },
+ "https://www.indiedb.com/games/mimirs-roulette/news/next-from-the-mimirs-roulette-team-yggdra-path-of-relics-free-demo-live": {
+  "zh_title": "《Mimir's Roulette》团队新作：YGGDRA: Path of Relics，免费试玩版已上线",
+  "zh_oneliner": "《Mimir's Roulette》团队的下一款 YGGDRA 系列作品，回合制 Roguelite 构筑卡牌游戏，每位女武神自带一套牌组，12 月登陆 Steam，免费试玩版现已上线。",
+  "en_title": "Next from the Mimir's Roulette team: YGGDRA: Path of Relics — free demo live",
+  "en_oneliner": "The team behind Mimir's Roulette returns with the next YGGDRA game, a turn-based roguelite deck-builder where each Valkyrie brings her own deck; it arrives on Steam this December and the free demo is live now."
+ },
+ "https://www.indiedb.com/games/obscurity-unknown-threat/news/community-content-highlights-feedback-appreciation": {
+  "zh_title": "《Obscurity: Unknown Threat》社区内容精选：感谢玩家反馈",
+  "zh_oneliner": "开发团队整理了一批玩家自制的视频内容，感谢社区的实况与评测为游戏打磨提供了关键反馈。",
+  "en_title": "Community Content Highlights (Feedback Appreciation)",
+  "en_oneliner": "The developers round up community-made videos that helped shape the game, thanking players whose streams and feedback pushed development forward."
+ },
+ "https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c": {
+  "zh_title": "我在浏览器里做了一款带在线联机的 3D 方程式赛车游戏，Bug 差点把我逼疯",
+  "zh_oneliner": "作者用浏览器复刻方程式赛车：22 辆车同场、轮胎磨损、DRS、天气变化与在线联机全都有，点开链接就能玩，并复盘了开发中差点失控的 Bug。",
+  "en_title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me",
+  "en_oneliner": "The author built a full 3D Formula-style racer that runs in the browser — 22 cars, tyre wear, DRS, weather and online multiplayer — and recounts the bugs that nearly broke the project."
+ },
+ "https://dev.to/srk_webstudio_d4955e7f517/i-built-a-word-game-that-challenges-you-to-think-fast-meet-lexinexa-4np0": {
+  "zh_title": "我做了一款考验反应速度的单词游戏：LexiNexa",
+  "zh_oneliner": "一款把多种单词玩法装进一个 App 的安卓游戏，限时组词是核心玩法，玩家可以自定义挑战规则，和时间赛跑。",
+  "en_title": "I Built a Word Game That Challenges You to Think Fast: Meet LexiNexa",
+  "en_oneliner": "An Android word game that packs several word puzzles into one app, built around timed word-building challenges players can customize."
+ },
+ "https://dev.to/emma019_kagra/i-started-building-a-game-engine-that-humans-dont-need-to-touch-1a98": {
+  "zh_title": "我开始做一款人类不用碰的游戏引擎",
+  "zh_oneliner": "作者受 Pyxel 启发，嫌现有引擎太重、轻量引擎又只支持 2D，于是决定自己写一个引擎，并记录了半年来的探索思路。",
+  "en_title": "I Started Building a Game Engine That Humans Don't Need to Touch",
+  "en_oneliner": "Inspired by Pyxel, the author found existing engines too heavy and lightweight ones 2D-only, so they set out to build their own engine and share half a year of exploration."
  }
 }
