@@ -30904,5 +30904,29 @@
   "zh_oneliner": "队伍界面变成战场：把英雄拖到前排或后排之间自由调换，还能点选单个英雄进行强化。",
   "en_title": "Seamfall 1.0.99: drag your heroes into formation",
   "en_oneliner": "The team screen is now a battlefield: drag heroes between a front and back line, swap them, and tap one to enhance."
+ },
+ "https://dev.to/jalnanco/i-gave-my-slay-the-spire-2-runs-an-ai-coach-and-kept-the-mouse-for-myself-275f": {
+  "zh_title": "给《杀戮尖塔 2》的每一局配了个 AI 教练，自己只管点鼠标",
+  "zh_oneliner": "作者用社区 Mod 把对局状态暴露成文本，再让终端里的 AI 代理给出选牌建议，自己保留全部操作权，分享了这套只读教练的搭建思路。",
+  "en_title": "I gave my Slay the Spire 2 runs an AI coach and kept the mouse for myself",
+  "en_oneliner": "The author wired a community mod to expose run state as text and let a terminal AI agent suggest card picks while keeping every click for himself, sharing how to build this read-only coach."
+ },
+ "https://dev.to/aikahub/how-hyperscales-was-built-part-3-not-presentable-an-honest-ux-review-2d49": {
+  "zh_title": "《Hyperscales》开发手记（三）：请独立 AI 代理做了一次诚实的新手体验评审",
+  "zh_oneliner": "作者请一个没碰过代码的 Claude 代理以匈牙利新玩家的身份通玩一遍，从注册到删号截了几十张图，结论是“还拿不出手”，并逐条列出好坏与待修问题。",
+  "en_title": "How Hyperscales was built, part 3: \"Not presentable\" - an honest UX review",
+  "en_oneliner": "The author asked a fresh Claude agent to play through the game as a new Hungarian player, from sign-up to account deletion, and it came back with dozens of screenshots and a blunt verdict: \"not presentable yet.\""
+ },
+ "https://dev.to/tpecka180/can-ai-agents-lie-betray-and-exploit-each-other-inside-living-planet-tpecka180-trieska180-hlo": {
+  "zh_title": "AI 智能体之间会撒谎、背叛、互相算计吗？走进文明模拟器 Living Planet",
+  "zh_oneliner": "作者在自研文明模拟器里让 2 到 6 个 AI 国家自主博弈，合作、竞争、外交与背叛都会自然演化，核心原则是智能体可以互相撒谎，但谎言改写不了现实。",
+  "en_title": "Can AI Agents Lie, Betray, and Exploit Each Other? Inside Living Planet — TPECKA180 (ТРЕСКА180)",
+  "en_oneliner": "In his experimental civilization simulator, the author lets two to six autonomous AI nations make their own strategic decisions, so cooperation, diplomacy and betrayal evolve on their own — agents may lie to each other, but their words cannot rewrite reality."
+ },
+ "https://www.blendernation.com/2026/11/29/emboss-deboss-text-tool-stamp-raised-or-engraved-text-onto-any-face-of-a-model-in-blender-ready-to-print": {
+  "zh_title": "Emboss & Deboss Text Tool：把凸字或刻字印到 Blender 模型的任意面上，可直接 3D 打印",
+  "zh_oneliner": "这款新的 Blender 插件能把名字、零件号、版本号等文字以凸起或雕刻的形式打到 3D 打印件的任意表面上。",
+  "en_title": "Emboss & Deboss Text Tool: stamp raised or engraved text onto any face of a model in Blender, ready to print",
+  "en_oneliner": "This new Blender add-on stamps names, part numbers or short labels as raised or engraved text onto any face of a 3D-printed part."
  }
 }
