@@ -31162,5 +31162,17 @@
   "zh_oneliner": "借着 GTA 6 发售前的热度，《荒野大镖客 2》的 Steam 同时在线人数创下历史新高，老西部又火了一把。",
   "en_title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
   "en_oneliner": "Riding the pre-launch buzz around GTA 6, Red Dead Redemption 2 just set its highest Steam concurrent player count ever, giving the old West another moment in the sun."
+ },
+ "https://www.indiedb.com/mods/neonloop/news/neonloop-brings-a-new-look-and-a-little-extra-help-to-2064": {
+  "zh_title": "NeonLoop 为《2064》带来新外观与贴心辅助",
+  "zh_oneliner": "免费模组为《2064》加入可选探索提示、更清晰的对话、54 种画面滤镜和三条原声带，让重访新旧金山更顺手。",
+  "en_title": "NeonLoop brings a new look and a little extra help to 2064",
+  "en_oneliner": "A free mod that adds optional exploration hints, clearer dialogue, 54 graphics filters and three soundtracks to make revisiting Neo-San Francisco smoother."
+ },
+ "https://dev.to/timur_sharapudin_db08a63f/wrong-answers-make-the-best-flashcards-a-1-3-7-day-review-loop-for-learning-apps-3e9a": {
+  "zh_title": "答错的题才是最好的闪卡：学习类应用的 1-3-7 天复习循环",
+  "zh_oneliner": "用答错的题目驱动复习：这篇开发笔记分享 1-3-7 天间隔复习循环的做法，帮学习类应用把错题变成记忆锚点。",
+  "en_title": "Wrong answers make the best flashcards: a 1-3-7 day review loop for learning apps",
+  "en_oneliner": "A dev note on using wrong answers to drive review: a 1-3-7 day spaced-repetition loop that turns mistakes into memory anchors for learning apps."
  }
 }
