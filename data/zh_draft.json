@@ -30640,5 +30640,23 @@
   "zh_oneliner": "作者受 Pyxel 启发，嫌现有引擎太重、轻量引擎又只支持 2D，于是决定自己写一个引擎，并记录了半年来的探索思路。",
   "en_title": "I Started Building a Game Engine That Humans Don't Need to Touch",
   "en_oneliner": "Inspired by Pyxel, the author found existing engines too heavy and lightweight ones 2D-only, so they set out to build their own engine and share half a year of exploration."
+ },
+ "https://gamedev.net/blogs/entry/2298760-building-an-online-ludo-game-for-indian-players-seven-decisions-before-development-starts": {
+  "zh_title": "为印度玩家做在线飞行棋：开发前要先定好的七个决策",
+  "zh_oneliner": "印度人人都懂飞行棋规则，做线上版反而更难糊弄：作者梳理了实时对战、弱网 4G、省电等七个开发前就得定好的技术与产品决策。",
+  "en_title": "Building an Online Ludo Game for Indian Players: Seven Decisions Before Development Starts",
+  "en_oneliner": "Everyone in India knows Ludo, so an online version gets judged harshly — the author walks through seven technical and product decisions, from real-time play to patchy 4G and battery drain, to settle before development starts."
+ },
+ "https://dev.to/kevin8023/how-i-verify-gta-6-pc-port-claims-before-they-go-on-my-tracker-2j79": {
+  "zh_title": "在把 GTA 6 PC 版传闻放进追踪器之前，我是这样核实的",
+  "zh_oneliner": "GTA 6 PC 版传闻满天飞、真假难辨：作者分享自己搭建传闻追踪器时核实截图、帧数数字与仓库来源的一套方法。",
+  "en_title": "How I Verify GTA 6 PC Port Claims Before They Go on My Tracker",
+  "en_oneliner": "Rumors about a GTA 6 PC port spread fast and are hard to check, so the author shares how his tracker verifies screenshots, FPS claims and repo sources before listing them."
+ },
+ "https://dev.to/mango7777/love-eternal-dev-drops-daily-spaceship-nightmare-todays-star-is-free-on-itchio-o4f": {
+  "zh_title": "《Love Eternal》开发者新作：每天一局飞船噩梦《Today's Star Is》，Itch.io 免费玩",
+  "zh_oneliner": "精密平台跳跃《Love Eternal》作者 Toby Alden 的新作：一艘没有武器的迷你飞船，每天在尖刺迷宫里拖一颗会摆动的星星回家，还有个无视物理的猎手在后面追。",
+  "en_title": "Love Eternal dev drops daily spaceship nightmare Today's Star Is free on Itch.io",
+  "en_oneliner": "Love Eternal co-creator Toby Alden's new free game is a daily spaceship nightmare: pilot an unarmed ship through spike-filled corridors, drag a swinging star home with a tractor beam, and dodge a hunter that ignores physics entirely."
  }
 }
