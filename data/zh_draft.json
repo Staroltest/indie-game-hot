@@ -31120,5 +31120,23 @@
   "zh_oneliner": "独立 RPG《Queen's Domain》别具一格的配乐出自一位首次为游戏作曲的新人之手，文章聊了这段合作是如何促成的。",
   "en_title": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
   "en_oneliner": "Indie RPG Queen's Domain got its one-of-a-kind soundtrack from a composer scoring a game for the first time — the piece tells how that collaboration came about."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/build-60-fps-2d-particle-explosions-in-10-lines-of-vanilla-js-with-ai-194m": {
+  "zh_title": "用 10 行原生 JS 和 AI 打造 60 FPS 的 2D 粒子爆炸效果",
+  "zh_oneliner": "不用重型物理引擎，十行原生 JavaScript 加一段精准的 AI 提示词，就能做出满帧的爆炸粒子效果。",
+  "en_title": "Build 60 FPS 2D Particle Explosions in 10 Lines of Vanilla JS With AI",
+  "en_oneliner": "Ten lines of vanilla JavaScript plus a well-crafted AI prompt are all it takes to build a buttery-smooth 60 FPS particle explosion, no heavyweight physics engine required."
+ },
+ "https://dev.to/yousef_remli_127f1997b71b/my-comfyui-art-pipeline-has-a-review-loop-here-is-what-actually-runs-46dc": {
+  "zh_title": "我的 ComfyUI 美术管线带审稿循环，实际跑起来是这样的",
+  "zh_oneliner": "本地 ComfyUI 工作流批量出图、自动做技术检查并拼成样张，再由人工审稿决定去留，作者分享了这套像素美术管线的真实运转方式。",
+  "en_title": "My ComfyUI Art Pipeline Has a Review Loop. Here Is What Actually Runs.",
+  "en_oneliner": "A local ComfyUI workflow generates candidates, runs technical checks, and lays them out as contact sheets for human review — the author walks through how this pixel-art pipeline actually runs in practice."
+ },
+ "https://dev.to/tk999999/tk999-game-5gmh": {
+  "zh_title": "TK999 游戏平台介绍",
+  "zh_oneliner": "介绍 TK999 在线娱乐游戏平台的玩法与功能。",
+  "en_title": "TK999 Game",
+  "en_oneliner": "An overview of the TK999 online gaming platform and its features."
  }
 }
