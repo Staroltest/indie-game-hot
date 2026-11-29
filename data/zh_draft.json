@@ -31138,5 +31138,17 @@
   "zh_oneliner": "介绍 TK999 在线娱乐游戏平台的玩法与功能。",
   "en_title": "TK999 Game",
   "en_oneliner": "An overview of the TK999 online gaming platform and its features."
+ },
+ "https://dev.to/tpecka180/when-ai-gets-it-wrong-building-a-reliable-living-planet-ai-simulation-tpecka180-trieska180-3l28": {
+  "zh_title": "当 AI 出错时：打造可靠的“活星球”AI 模拟",
+  "zh_oneliner": "独立开发者分享用本地大模型驱动文明模拟的实战教训：让 AI 产出策略不难，难的是让它在卡死、输出无效数据、自相矛盾时依然可靠。",
+  "en_title": "When AI Gets It Wrong: Building a Reliable Living Planet AI Simulation — TPECKA180 (ТРЕСКА180)",
+  "en_oneliner": "An indie dev shares hard-won lessons from running a civilization sim on local LLMs: getting AI to produce strategies is easy — keeping it reliable when it stalls, outputs invalid data, or contradicts itself is the real challenge."
+ },
+ "https://www.blendernation.com/2026/11/29/cg-cookie-cyber-sale-inner-circle-core-and-superhive-courses": {
+  "zh_title": "CG Cookie 黑五促销：Inner Circle、CORE 与 Superhive 课程",
+  "zh_oneliner": "CG Cookie 黑五促销持续到 12 月 2 日，Inner Circle 年费立减 100 美元，Blender 5.2 LTS 的 CORE 课程与 Superhive 独立课程均打七折左右。",
+  "en_title": "CG Cookie Cyber Sale: Inner Circle, CORE and Superhive courses",
+  "en_oneliner": "CG Cookie's Cyber Sale runs until December 2: $100 off an Inner Circle annual membership, plus around 35% off the CORE course for Blender 5.2 LTS and standalone Superhive courses."
  }
 }
