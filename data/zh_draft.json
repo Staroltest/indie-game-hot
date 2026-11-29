@@ -31180,5 +31180,11 @@
   "zh_oneliner": "针对跨地域 Unity 手游团队，分享一套让每夜安卓构建稳定可复现的八点检查清单，从锁定编辑器版本、脚本化构建到签名密钥管理，帮分布式小团队少丢反馈日。",
   "en_title": "Automating Nightly Unity Android Builds for a Team in India: An Eight-Point CI Checklist",
   "en_oneliner": "An eight-point checklist for distributed Unity mobile teams to keep nightly Android builds stable and reproducible, covering pinned editor versions, scripted builds, and signing-key management so no feedback day is lost."
+ },
+ "https://dev.to/cx858888prog/a-daily-sudoku-with-no-server-seeded-rng-uniqueness-checks-and-a-human-style-difficulty-grader-1ljh": {
+  "zh_title": "无服务器的每日数独：种子随机数、唯一性校验与拟人化难度评级",
+  "zh_oneliner": "作者分享如何只用日期作种子、在浏览器本地约 2 毫秒生成每日数独谜题，配唯一解校验与模拟人类解题逻辑的难度评级，零后端也能实现每日挑战与连胜统计。",
+  "en_title": "A daily Sudoku with no server: seeded RNG, uniqueness checks and a human-style difficulty grader",
+  "en_oneliner": "The author shows how to generate a daily Sudoku in the browser in about 2 ms using only the date as a seed, with a uniqueness check and a human-style difficulty grader — daily challenges and streaks with zero backend."
  }
 }
