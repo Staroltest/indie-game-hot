@@ -30574,5 +30574,35 @@
   "zh_oneliner": "Zenaria 团队放出 x4 RANK 玩法的实机预告，展示已上线客户端的游戏世界，作者还顺带聊了 macOS 原生客户端与排位系统的开发进展。",
   "en_title": "Zenaria x4 RANK trailer",
   "en_oneliner": "The Zenaria team released a gameplay trailer for the x4 RANK mode, showing off the worlds already shipped in their clients, with notes on the native macOS client and ranked play."
+ },
+ "https://dev.to/jia_liyuan_ea34a53df6db8c/i-turned-planet-zoos-zoopedia-into-a-queryable-dataset-three-modelling-mistakes-i-had-to-undo-2k5e": {
+  "zh_title": "我把《Planet Zoo》的动物图鉴做成了可查询数据集——不得不推翻的三个建模错误",
+  "zh_oneliner": "作者把《Planet Zoo》动物图鉴里散落的数值整理成可查询数据集，复盘了建模时踩过的三个坑，对做模拟经营类数值设计的开发者很有参考价值。",
+  "en_title": "I turned Planet Zoo's zoopedia into a queryable dataset — three modelling mistakes I had to undo",
+  "en_oneliner": "The author turned Planet Zoo's scattered zoopedia stats into a queryable dataset and walks through three modelling mistakes worth avoiding when designing simulation-game data."
+ },
+ "https://dev.to/charlielz/rebuilding-the-classic-48-tribute-survival-arena-simulator-for-390px-mobile-screens-1eib": {
+  "zh_title": "把经典 48 人生存竞技场模拟器重做到 390px 手机屏上",
+  "zh_oneliner": "作者把经典的 48 人生存竞技场模拟器移植到手机小屏，聊了窄屏下重做界面与交互的取舍，做小屏适配的开发者可以参考。",
+  "en_title": "Rebuilding the Classic 48-Tribute Survival Arena Simulator for 390px Mobile Screens",
+  "en_oneliner": "The author rebuilds the classic 48-tribute survival arena simulator for 390px phone screens, sharing the layout and interaction trade-offs of going small-screen."
+ },
+ "https://dev.to/juegostudiosofficial/tuning-an-arcade-game-loop-input-difficulty-and-leaderboard-checks-for-small-uk-teams-4oif": {
+  "zh_title": "打磨街机游戏循环：输入响应、难度曲线与排行榜校验，小团队实战谈",
+  "zh_oneliner": "一篇面向小团队的街机循环调校笔记，讲输入响应、难度曲线和排行榜防刷的检查清单，街机向开发者可以直接照着核对。",
+  "en_title": "Tuning an Arcade Game Loop: Input, Difficulty and Leaderboard Checks for Small UK Teams",
+  "en_oneliner": "A hands-on tuning note for small teams on arcade loops — input responsiveness, difficulty curves and leaderboard cheat checks, ready to use as a checklist."
+ },
+ "https://dev.to/dzakimaulidh/my-browser-fighting-games-models-resample-saved-nothing-meshopt-saved-59-3j6h": {
+  "zh_title": "我的浏览器格斗游戏模型：重采样没省多少，meshopt 省了 59%",
+  "zh_oneliner": "作者用 Three.js 做了款浏览器 2.5D 格斗游戏，实测重采样几乎没压缩模型，最后靠 meshopt 砍掉 59% 体积，网页游戏优化值得一看。",
+  "en_title": "My browser fighting game's models: resample saved nothing, meshopt saved 59%",
+  "en_oneliner": "The author built a 2.5D browser fighting game with Three.js and found resampling barely shrank the models — meshopt cut 59%, a useful data point for web-game optimisation."
+ },
+ "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now": {
+  "zh_title": "《雷曼 2》《雷曼 3》复刻有可能，但目前没有计划",
+  "zh_oneliner": "育碧表示不排除复刻《雷曼 2》《雷曼 3》的可能，但眼下并无具体计划，经典 IP 复刻的动向值得留意。",
+  "en_title": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
+  "en_oneliner": "Ubisoft says Rayman 2 and 3 revivals are possible but nothing is planned right now — a useful signal for anyone watching classic-IP revivals."
  }
 }
