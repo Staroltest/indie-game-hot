@@ -31054,5 +31054,41 @@
   "zh_oneliner": "Jagex 确认玩家邮箱泄露，哈希密码与验证器信息也可能受影响，提醒所有玩家尽快更换密码并检查账号安全。",
   "en_title": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
   "en_oneliner": "Jagex has confirmed a data breach exposing player email addresses, with hashed passwords and authenticator data possibly affected, and is urging everyone to change passwords promptly."
+ },
+ "https://dev.to/aplusgamesstudio/vr-arcades-and-location-based-vr-a-developer-guide-3h8c": {
+  "zh_title": "VR 街机与线下 VR：开发者指南",
+  "zh_oneliner": "线下 VR 靠的是家里头显给不了的东西——大空间、朋友同场、体感效果和零上手门槛，文章按成本和场馆形式拆解了这类内容该怎么做。",
+  "en_title": "VR Arcades and Location-Based VR: A Developer Guide",
+  "en_oneliner": "Location-based VR wins by offering what a home headset can't — a big shared space, friends together, physical effects and zero setup — and this guide breaks down formats and costs for building venue content."
+ },
+ "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion": {
+  "zh_title": "《天国：拯救 2》主设计师 Prokop Jirsa 谈游戏时长与填充内容",
+  "zh_oneliner": "《天国：拯救 2》主设计师聊了自己电脑里的游戏和影响 Warhorse 的那款 MMO，并直言自己极度讨厌填充内容，认为如今的游戏已经够长了。",
+  "en_title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
+  "en_oneliner": "Kingdom Come: Deliverance 2 lead designer Prokop Jirsa talks through the games on his PC, the MMO that shaped Warhorse's RPG, and why he hates filler content — games, he says, are long enough already."
+ },
+ "https://dev.to/jasonguo/building-zero-install-html5-strategy-puzzle-games-that-run-smoothly-on-chromebooks-1ljo": {
+  "zh_title": "打造零安装 HTML5 策略与解谜游戏，在 Chromebook 上流畅运行",
+  "zh_oneliner": "浏览器游戏前三秒定生死，文章总结了几条轻量 WebGL 与 Canvas 架构约束，让策略解谜游戏在低配 Chromebook 上也能稳定流畅运行。",
+  "en_title": "Building Zero-Install HTML5 Strategy & Puzzle Games That Run Smoothly on Chromebooks",
+  "en_oneliner": "Browser games live or die in the first three seconds, so this piece distills the lightweight WebGL and Canvas architecture constraints that keep strategy and puzzle games smooth on low-power Chromebooks."
+ },
+ "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing": {
+  "zh_title": "Supermassive 并未放弃恐怖游戏，招聘信息透露未公布的心理恐怖冒险新作",
+  "zh_oneliner": "一则招聘信息显示 Supermassive Games 正在开发一款未公布的心理恐怖冒险游戏，恐怖路线仍在继续。",
+  "en_title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+  "en_oneliner": "A job listing suggests Supermassive Games has another psychological horror adventure in the works — the studio hasn't given up on horror."
+ },
+ "https://dev.to/antoni_blender/im-a-3d-animator-not-a-developer-i-built-a-daily-puzzle-game-anyway-20pa": {
+  "zh_title": "我是 3D 动画师不是开发者，但我还是做了一款每日解谜游戏",
+  "zh_oneliner": "一位 Blender 动画师分享了自己几乎不懂网页开发、却做出一款每日解谜小游戏的经历，顺带帮学 Blender 的人把术语记牢。",
+  "en_title": "I'm a 3D Animator, Not a Developer. I Built a Daily Puzzle Game Anyway",
+  "en_oneliner": "A Blender animator with almost no web development experience shares how he built a daily puzzle game anyway — and what he learned along the way."
+ },
+ "https://gamedev.net/blogs/entry/2298763-devlog-001-can-a-database-become-a-living-world": {
+  "zh_title": "开发日志 #001：数据库能变成一个活生生的世界吗？",
+  "zh_oneliner": "作者从上世纪 90 年代末的实验讲起，探讨用企业级关系数据库加触发器与存储过程来承载一个持续演进的模拟游戏世界。",
+  "en_title": "Devlog #001: Can a Database Become a Living World?",
+  "en_oneliner": "Starting from a late-1990s experiment, this devlog explores whether an enterprise relational database could power a living, simulated game world."
  }
 }
