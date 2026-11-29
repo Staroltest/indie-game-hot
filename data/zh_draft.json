@@ -30796,5 +30796,47 @@
   "zh_oneliner": "Rockstar 透露《GTA 6》漫长开发的原因之一，是杰森和露西娅拿取物品的互动方式太多，每种交互都要做三个版本。",
   "en_title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
   "en_oneliner": "Rockstar says one reason GTA 6 took so long is the sheer number of ways Jason and Lucia can hold things, with three versions made for every item interaction."
+ },
+ "https://gamedev.net/blogs/entry/2298762-getting-a-pc-game-ready-for-steam-deck-eight-checks-before-you-ask-valve-to-review-it": {
+  "zh_title": "让 PC 游戏为 Steam Deck 做好准备：送审 Valve 之前的八项检查",
+  "zh_oneliner": "Steam Deck 已悄悄成为不少小型工作室的发售平台，作者梳理了 Valve 兼容性审核最常卡住的八个点，帮你在送审前一次性自查到位。",
+  "en_title": "Getting a PC Game Ready for Steam Deck: Eight Checks Before You Ask Valve to Review It",
+  "en_oneliner": "The Steam Deck has quietly become a launch platform for many small studios, so the author lists the eight checks Valve's compatibility review most often trips on, letting you self-audit before submitting."
+ },
+ "https://dev.to/tpecka180/bringing-living-planet-to-10-languages-with-github-pages-tpecka180-trieska180-46l0": {
+  "zh_title": "把《Living Planet》带到 10 种语言：用 GitHub Pages 搭国际化门户",
+  "zh_oneliner": "作者为自己的 AI 文明模拟器做了十语种支持并用 GitHub Pages 建了国际门户，复盘了当模拟逻辑由自主 AI 智能体驱动时，本地化为何远不止翻译界面。",
+  "en_title": "Bringing Living Planet to 10 Languages with GitHub Pages — TPECKA180 (ТРЕСКА180)",
+  "en_oneliner": "The author added ten-language support to his AI civilization simulator and built an international portal on GitHub Pages, reflecting on why localization goes far beyond translating the UI when autonomous AI agents drive the simulation."
+ },
+ "https://dev.to/antgamesai/how-auto-design-works-in-our-free-warship-builder-game-want-and-avoid-picks-eight-layouts-and-a-1fbd": {
+  "zh_title": "免费战舰建造游戏里的自动设计是怎么工作的：偏好与排除、八种布局与转向检查",
+  "zh_oneliner": "作者拆解了自家浏览器战舰建造游戏的自动设计功能：如何按玩家的偏好与排除规则在瞬间拼出一艘船，以及为何必须加一条转向规则它才值得一战。",
+  "en_title": "How AUTO DESIGN works in our free warship builder game: WANT and AVOID picks, eight layouts and a steering check",
+  "en_oneliner": "The author breaks down the auto-design feature in his free browser warship builder: how it assembles a ship in a fraction of a second from the player's wants and avoids, and why one steering rule had to be added before its ships were worth fighting."
+ },
+ "https://dev.to/instant_games/a-practical-checklist-for-mobile-browser-games-built-with-html5-5bgo": {
+  "zh_title": "HTML5 手游实战清单：让浏览器游戏在手机上真正好玩",
+  "zh_oneliner": "桌面端跑通 HTML5 游戏不难，难的是在手机浏览器里手感过关，作者按触控输入、滑动判定、画布适配等环节整理了一份可直接照做的检查清单。",
+  "en_title": "A Practical Checklist for Mobile Browser Games Built With HTML5",
+  "en_oneliner": "Getting an HTML5 game running on desktop is easy; making it feel good in a mobile browser is the hard part, so the author shares a hands-on checklist covering touch input, swipe detection, canvas sizing and more."
+ },
+ "https://dev.to/sabari_sabari_91bcee4bbd7/building-the-cursed-house-a-cinematic-horror-game-with-kiro-36pf": {
+  "zh_title": "用 Kiro 做一款电影感恐怖游戏：《The Cursed House》的开发手记",
+  "zh_oneliner": "作者用 Kiro IDE 从零做出一款浏览器恐怖解谜游戏：不用下载、打开就能玩，每间房一道公平谜题，复盘了全程的开发思路与工具用法。",
+  "en_title": "Building The Cursed House, a cinematic horror game, with Kiro",
+  "en_oneliner": "The author built a cinematic horror puzzle game entirely in the Kiro IDE: playable in a browser tab with no install, one fair riddle per room, and a full write-up of how the game and its tooling came together."
+ },
+ "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home": {
+  "zh_title": "被《MindsEye》开发商起诉的 YouTuber 称：哪怕赢了官司也可能失去房子",
+  "zh_oneliner": "遭 Build a Rocket Boy 起诉的 YouTuber 表示，即便最终胜诉，高昂的诉讼成本也可能让他失去住所，折射出独立创作者面对大厂诉讼时的现实压力。",
+  "en_title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+  "en_oneliner": "The YouTuber sued by MindsEye developer Build a Rocket Boy says he will likely lose his home even if he wins, a stark look at the legal costs independent creators face when a studio sues."
+ },
+ "https://www.indiedb.com/games/word-ransom/news/word-ransom-is-out-now-free-on-windows-mac-linux-and-browser": {
+  "zh_title": "《Word Ransom》现已免费发售：开直升机打外星人，拼出单词学英语",
+  "zh_oneliner": "一款免费文字射击游戏：开直升机击落外星人、救回字母拼出单词，边玩边学英语或葡萄牙语，已登陆 Windows、Mac、Linux 与浏览器。",
+  "en_title": "Word Ransom is out now - free on Windows, Mac, Linux and browser",
+  "en_oneliner": "A free word game out now: fly a helicopter, shoot the Xeno aliens and rescue their letters to spell the word, learning English or Portuguese along the way, on Windows, Mac, Linux and in the browser."
  }
 }
