@@ -30478,5 +30478,17 @@
   "zh_oneliner": "续作确认异形依然无法被杀死，只能躲避与周旋，这篇报道聊聊这种“无力感”设计对恐怖氛围意味着什么。",
   "en_title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
   "en_oneliner": "The sequel confirms the alien still can't be killed — only evaded — and this piece looks at what that deliberate powerlessness means for the horror design."
+ },
+ "https://www.indiedb.com/games/cursed-arsenal/news/devlog-vibration-bugs-quieter-achievement-popups-and-a-clearer-card-screen": {
+  "zh_title": "开发日志：修震动 Bug、调低成就弹窗音量、让卡牌界面更清晰",
+  "zh_oneliner": "《Cursed Arsenal》开发日志：修掉只有别人试玩时才会冒出来的震动 Bug，把成就弹窗调安静，并让卡牌界面更一目了然。",
+  "en_title": "Devlog: vibration bugs, quieter achievement popups, and a clearer card screen",
+  "en_oneliner": "Cursed Arsenal devlog: fixing vibration bugs that only surfaced in other people's playtests, quieting achievement popups, and making the card screen easier to read."
+ },
+ "https://dev.to/webq3gaming/how-we-sandbox-html5-game-builds-on-a-browser-game-platform-with-two-csp-headers-4583": {
+  "zh_title": "仅用两个 CSP 响应头，给浏览器游戏平台上的 HTML5 游戏构建做沙箱隔离",
+  "zh_oneliner": "WEBQ3 Gaming 分享实战经验：如何只用两个 CSP 响应头，就把平台上运行的第三方 HTML5 游戏构建安全地沙箱隔离起来。",
+  "en_title": "How we sandbox HTML5 game builds on a browser game platform with two CSP headers",
+  "en_oneliner": "WEBQ3 Gaming shares how two CSP headers are enough to safely sandbox third-party HTML5 game builds running on a browser game platform."
  }
 }
