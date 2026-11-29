@@ -30556,5 +30556,23 @@
   "zh_oneliner": "一段泄露视频展示了 EA 已取消的《星球大战》项目 Orca 的早期画面，它原计划复用另一款被砍星战游戏的资产，却最终让位于第三款同样被取消的星战游戏。",
   "en_title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
   "en_oneliner": "Leaked footage offers an early look at Orca, EA's canceled Star Wars game that would have reused assets from a previous canceled Star Wars title before being dropped in favor of yet another Star Wars game that was also canceled."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/diddy-kong-beats-luigi-what-the-pop-culture-current-in-a-fan-made-krillion-game-shows-about-fandom-o68": {
+  "zh_title": "迪迪刚打败路易吉：同人版 Krillion 问答游戏折射出的流行文化与粉丝生态",
+  "zh_oneliner": "一篇以同人问答游戏 Krillion 为切口的观察，聊流行文化潮流如何渗透进粉丝自制游戏，以及这类小众玩法背后的社群动力。",
+  "en_title": "Diddy Kong Beats Luigi: What the Pop Culture Current in a Fan-Made Krillion Game Shows About Fandom",
+  "en_oneliner": "A look at the fan-made trivia game Krillion, exploring how pop-culture currents flow into fan-made games and what drives the community behind such niche play."
+ },
+ "https://dev.to/jeramos/building-a-game-using-kotlin-multiplatform-36j8": {
+  "zh_title": "用 Kotlin Multiplatform 做游戏",
+  "zh_oneliner": "作者分享用 Kotlin Multiplatform 开发抽盒模拟游戏 VibeBorn 的实践：离线优先的小玩具镇、宝石开盒玩法，以及一套代码跑通 iOS 与 Android 的经验。",
+  "en_title": "Building a game using Kotlin Multiplatform",
+  "en_oneliner": "The author shares building VibeBorn, a cozy offline-first blind-box simulator, with Kotlin Multiplatform — a little toy town, gem-bought 3D box openings, and one codebase shipping on iOS and Android."
+ },
+ "https://dev.to/zenaria_x40/zenaria-x4-rank-trailer-324o": {
+  "zh_title": "Zenaria x4 RANK 预告片",
+  "zh_oneliner": "Zenaria 团队放出 x4 RANK 玩法的实机预告，展示已上线客户端的游戏世界，作者还顺带聊了 macOS 原生客户端与排位系统的开发进展。",
+  "en_title": "Zenaria x4 RANK trailer",
+  "en_oneliner": "The Zenaria team released a gameplay trailer for the x4 RANK mode, showing off the worlds already shipped in their clients, with notes on the native macOS client and ranked play."
  }
 }
