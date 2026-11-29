@@ -30454,5 +30454,17 @@
   "zh_oneliner": "indienova 本周 itch 游戏汇（下）：继续盘点 11 月 16 日至 22 日 itch.io 上可免费网页试玩的新作，供开发者快速扫一遍本周新面孔。",
   "en_title": "itch Weekly Game Roundup: Nov 16–22 (Part 2)",
   "en_oneliner": "indienova's weekly itch.io roundup (part 2): more free browser-playable picks from Nov 16–22 — a quick scan of the week's new indie releases."
+ },
+ "https://dev.to/andystanly/five-slots-not-ten-reading-the-character-customization-page-properly-4777": {
+  "zh_title": "五个槽位，不是十个：正确读懂角色自定义页面",
+  "zh_oneliner": "补丁说明写上线版本、Wiki 写当前版本，两边一脱节玩家就被误导，作者以 Hytale Wiki 的角色自定义页为例，拆解了该如何把规则写清楚。",
+  "en_title": "Five Slots, Not Ten: Reading the Character Customization Page Properly",
+  "en_oneliner": "Patch notes describe the launch build while the wiki describes the current one, so players get misled when the two drift apart — the author uses Hytale Wiki's customization page to show how to document the rules clearly."
+ },
+ "https://dev.to/ruslanty/how-i-built-a-two-player-browser-game-without-a-backend-1445": {
+  "zh_title": "我如何不用后端做了一款双人浏览器游戏",
+  "zh_oneliner": "八款浏览器小游戏全托管在 GitHub Pages 上，其中一款靠分享链接就能双人对答，作者拆解了用种子同步回合、零后端实现双人玩法的做法。",
+  "en_title": "How I built a two-player browser game without a backend",
+  "en_oneliner": "Eight browser games hosted entirely on GitHub Pages, one of them a two-player quiz played through a shared link — the author shows how seeded rounds sync both browsers with no server or database at all."
  }
 }
