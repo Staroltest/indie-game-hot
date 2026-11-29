@@ -30772,5 +30772,29 @@
   "zh_oneliner": "任天堂生活发起盒绘对决，邀玩家票选《星之卡比：触摸！卡比》东西方版本封面哪张更出彩。",
   "en_title": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?",
   "en_oneliner": "Nintendo Life pits the regional box arts of Kirby: Canvas Curse against each other and asks readers to vote for the best cover."
+ },
+ "https://www.rockpapershotgun.com/the-sunday-papers-838": {
+  "zh_title": "周日读物",
+  "zh_oneliner": "RPS 每周日的游戏好文合集，本期从经营珠宝店的平静日常写起，结尾却是一场持枪抢劫的荒诞转折。",
+  "en_title": "The Sunday Papers",
+  "en_oneliner": "RPS's weekly Sunday roundup of good games writing, opening with the quiet routine of running a jewellery shop and ending in an armed robbery."
+ },
+ "https://dev.to/dismality/how-i-built-a-victorian-horror-mystery-game-with-kiro-kiroween-2026-57fd": {
+  "zh_title": "我用 Kiro 做了一款维多利亚恐怖解谜游戏（Kiroween 2026）",
+  "zh_oneliner": "作者参加 Kiroween 2026 黑客松，用 Kiro 做了一款浏览器端维多利亚恐怖解谜游戏，玩家扮演 1891 年的墓园守墓人，白天查墓碑、核对教区账本，夜里躲避亡者直至指认真凶。",
+  "en_title": "How I Built a Victorian Horror Mystery Game with Kiro (Kiroween 2026)",
+  "en_oneliner": "A devlog from the Kiroween 2026 hackathon on building a browser-based Victorian survival-horror mystery in which you play an 1891 gravekeeper, checking gravestones by day and surviving the dead by night until you name the culprit."
+ },
+ "https://dev.to/didacsandra/one-state-machine-ten-creatures-how-i-built-a-reusable-animated-3d-creature-pack-4708": {
+  "zh_title": "一个状态机、十只生物：我是怎么做可复用的 3D 动画生物包的",
+  "zh_oneliner": "作者分享做 10 只风格化生物包的经验：让所有四足生物共用同一套骨骼布局和 13 个同名动画片段，一套状态机就能管全部生物，玩法改动不用重复十遍。",
+  "en_title": "One state machine, ten creatures: how I built a reusable animated 3D creature pack",
+  "en_oneliner": "A devlog on building a pack of ten stylized, rigged and animated creatures around one shared skeleton layout and thirteen identically named clips, so a single state machine drives them all."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain": {
+  "zh_title": "《GTA 6》做这么久，部分原因是主角拿东西的方式太多：简直是场噩梦",
+  "zh_oneliner": "Rockstar 透露《GTA 6》漫长开发的原因之一，是杰森和露西娅拿取物品的互动方式太多，每种交互都要做三个版本。",
+  "en_title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+  "en_oneliner": "Rockstar says one reason GTA 6 took so long is the sheer number of ways Jason and Lucia can hold things, with three versions made for every item interaction."
  }
 }
