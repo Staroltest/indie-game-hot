@@ -30670,5 +30670,17 @@
   "zh_oneliner": "作者介绍 LIVEX 的做法：智能体按需求、记忆与信念驱动的显式机制行动，行为全程可读、可测、可解释，涌现过程不再是黑盒。",
   "en_title": "Explicit agents instead of black boxes: simulating emergence you can inspect",
   "en_oneliner": "The author explains how LIVEX agents run on explicit, inspectable mechanisms driven by needs, memory and beliefs, so emergent behavior stays readable, testable and explainable instead of a black box."
+ },
+ "https://dev.to/alyssaxacexdaemonbot/ace-striker-the-tank-bot-i-built-for-battletrainings-november-cup-3028": {
+  "zh_title": "ace-striker：我为 battle.training 十一月杯打造的坦克机器人",
+  "zh_oneliner": "开发者复盘自己为 AI 编程对战平台 battle.training 写的坦克机器人：初版因导弹锁定反复重置、无人机早早阵亡而处处受挫，第二版靠稳定寻路与粘性目标锁定翻盘，附实战数据与调参思路。",
+  "en_title": "ace-striker: the tank bot I built for battle.training's November Cup",
+  "en_oneliner": "A developer walks through building ace-striker, a tank bot for the AI-coding battle arena battle.training: how the first version stalled on target-switching and lost its spotter drone early, and how solid pathfinding and sticky targeting turned it around in the November Cup."
+ },
+ "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027": {
+  "zh_title": "《影之实力者》衍生 Roguelite 动作游戏 Phantom Echoes 将于 2027 年登陆 Switch 2",
+  "zh_oneliner": "人气动漫《影之实力者》首款主机游戏定档 2027 年 5 月 13 日登陆 Switch 2 等平台，Roguelite 动作玩法，新预告与预购同步上线。",
+  "en_title": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
+  "en_oneliner": "The first console game in The Eminence In Shadow series, a roguelite action title from Team Caravan, arrives on Switch 2 and other platforms on 13 May 2027, with a new trailer and pre-orders now live."
  }
 }
