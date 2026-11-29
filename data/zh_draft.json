@@ -30520,5 +30520,29 @@
   "zh_oneliner": "浏览器游戏里进度标记与真正落盘是两回事，文章讲如何在存档写入失败时给玩家明确反馈，避免进度悄悄丢失。",
   "en_title": "A completed move is not always a saved move: handle browser storage failures",
   "en_oneliner": "In a browser game, finishing a move and persisting it are two different states — the post explains how to handle storage failures so progress isn't silently lost."
+ },
+ "https://dev.to/marlonferreira1800hue/fazendinha-2d-a-cozy-pixel-art-farming-game-in-godot-4-that-runs-in-your-browser-35k0": {
+  "zh_title": "Fazendinha 2D：Godot 4 打造的治愈像素风种田游戏，浏览器直接玩",
+  "zh_oneliner": "用 Godot 4.7.2 做的像素风种田小游戏，四季轮换、钓鱼养动物、还有自动种田演示，无需安装，浏览器打开即玩。",
+  "en_title": "Fazendinha 2D: a cozy pixel art farming game in Godot 4 that runs in your browser",
+  "en_oneliner": "A cozy pixel-art farming game built with Godot 4.7.2, with four seasons, fishing, animals and an auto-farmer demo — playable right in the browser with no install."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/one-gesture-two-opposite-meanings-designing-a-stealth-game-around-a-single-input-1mmp": {
+  "zh_title": "一个手势，两种含义：围绕单一输入设计潜行游戏",
+  "zh_oneliner": "这款浏览器潜行小游戏把移动与隐身绑在同一个手势上：按住拖动会发光暴露，松手则融入地砖颜色，借此拆解单一输入如何同时承担移动、可见性与风险三重设计。",
+  "en_title": "One Gesture, Two Opposite Meanings: Designing a Stealth Game Around a Single Input",
+  "en_oneliner": "A browser stealth game that ties movement and invisibility to a single gesture — hold to run and glow, release to blend into the tile — and unpacks how one input can carry movement, visibility and risk at once."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/scoring-a-crowd-guess-game-with-six-tiers-one-static-file-and-no-backend-1lga": {
+  "zh_title": "六档计分、无后端、单文件：给猜众游戏做计分系统",
+  "zh_oneliner": "一份静态 HTML 文件、零后端零登录的每日猜谜小游戏，靠六档计分梯度衡量答案与大众答案的接近程度，作者详解计分与状态管理的实现思路。",
+  "en_title": "Scoring a Crowd-Guess Game With Six Tiers, One Static File, and No Backend",
+  "en_oneliner": "A daily crowd-guess game built as a single static HTML file with no backend or login, scored on a six-tier ladder that rewards how close an answer is to the most common one — with the scoring and state design explained in detail."
+ },
+ "https://dev.to/aweineverdie7/building-a-zero-backend-3x3-5x5-adjacency-synergy-graph-url-codec-for-9-kings-version-10-49fp": {
+  "zh_title": "零后端 3×3 与 5×5 邻接协同图加 URL 编码：为 9 Kings 1.0 做配装规划器",
+  "zh_oneliner": "为 9 Kings 1.0 的跨王国自定义卡组做了一个免费免登录的配装规划器，把建筑邻接增益建模成图并用 URL 编码分享阵容，详解协同图与编码的实现。",
+  "en_title": "Building a Zero-Backend 3x3 & 5x5 Adjacency Synergy Graph + URL Codec for 9 Kings Version 1.0",
+  "en_oneliner": "A free, login-free build planner for 9 Kings 1.0 that models building adjacency bonuses as a synergy graph and encodes loadouts in shareable URLs, with the graph model and codec explained in detail."
  }
 }
