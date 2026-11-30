@@ -31570,5 +31570,29 @@
   "zh_oneliner": "一张坏掉的图集不会报错，只会悄悄播错帧，作者给出五项浏览器内快速检查，帮你在发版前揪出图集错位问题。",
   "en_title": "Five checks I run before a sprite sheet ships — in the browser, in five minutes",
   "en_oneliner": "A broken sprite sheet never throws an error, it just plays the wrong frame. The author shares five quick in-browser checks to catch atlas mistakes before shipping."
+ },
+ "https://www.indiedb.com/games/happy-two-player-mahjong/news/happy-two-player-mahjong-seven-rare-hand-win-effects-and-solo-discard-hints": {
+  "zh_title": "《Happy Two-Player Mahjong》更新：七种稀有和牌胜利特效与单人弃牌提示",
+  "zh_oneliner": "11 月 17 日更新加入七种稀有和牌的胜利动画、一次性的国士无双开局，以及可选的单人弃牌提示。",
+  "en_title": "Happy Two-Player Mahjong — Seven Rare-Hand Win Effects and Solo Discard Hints",
+  "en_oneliner": "This update adds win animations for seven rare hands, a one-time Thirteen Orphans opening, and optional hints for solo discards."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/montana-leads-and-the-trench-is-empty-the-shortest-prompt-in-this-fan-made-krillion-game-2bl2": {
+  "zh_title": "粉丝自制 Krillion 问答游戏：最短提示词玩法解析",
+  "zh_oneliner": "一篇关于粉丝自制冷门答案问答游戏 Krillion Unlimited 的短文，讲它如何用最短提示词出题，并声明与官方 Krillion 无关。",
+  "en_title": "Montana Leads and the Trench Is Empty: The Shortest Prompt in This Fan-Made Krillion Game",
+  "en_oneliner": "A short write-up on the fan-made rare-answer trivia game Krillion Unlimited, how it poses questions with the shortest prompts, and its disclaimer of any link to the official Krillion."
+ },
+ "https://dev.to/sugukavi/how-to-keep-your-yoroll-characters-looking-the-same-in-every-shot-the-character-sheet-method-3o11": {
+  "zh_title": "如何让 Yoroll 角色在每个镜头里保持一致：角色表方法",
+  "zh_oneliner": "Yoroll 系列第四篇，介绍用角色表让 AI 生成的角色在不同镜头中保持形象统一，并附免费速查表与入门包。",
+  "en_title": "How to keep your Yoroll characters looking the same in every shot: the character sheet method",
+  "en_oneliner": "The fourth entry in a short Yoroll series, showing how a character sheet keeps AI-generated characters looking consistent across shots, with a free cheat sheet and starter pack linked."
+ },
+ "https://dev.to/diannian1337/hollow-lantern-building-an-ai-werewolf-game-where-only-you-remember-with-kiro-2ic7": {
+  "zh_title": "《Hollow Lantern》：用 Kiro 打造一款只有你记得一切的 AI 狼人杀",
+  "zh_oneliner": "Kiroween 2026 黑客松参赛作品复盘：如何用 Kiro 做一款单人社交推理游戏，除你之外的每个座位都是 AI。",
+  "en_title": "Hollow Lantern: building an AI werewolf game where only you remember, with Kiro",
+  "en_oneliner": "A Kiroween 2026 hackathon write-up on building a single-player social-deduction game where every other seat is an AI, and how Kiro turned the idea into a playable game."
  }
 }
