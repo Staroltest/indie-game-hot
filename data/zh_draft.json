@@ -31870,5 +31870,59 @@
   "zh_oneliner": "主打微缩世界与轻社交探索的二游《开放空间》宣布停运，制作人在直播中落泪告别，玩家集体送别。",
   "en_title": "Producer Weeps on Livestream as Players Say a Collective Goodbye: Open-World Game Shuts Down — Journey’s End",
   "en_oneliner": "The micro-world, light-social exploration game Open Space announced its shutdown, with the producer in tears on livestream as players said goodbye together."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes": {
+  "zh_title": "GTA 6 迎来迄今最大更新，修复内容一览",
+  "zh_oneliner": "GTA 6 在 PS5 与 Xbox Series X/S 上推送了发售以来最大的一次补丁，修复清单值得做开放世界项目的开发者对照参考。",
+  "en_title": "GTA 6 receives its biggest update yet, and here's what it fixes",
+  "en_oneliner": "GTA 6 has received its biggest patch yet on PS5 and Xbox Series X/S, and the fix list is worth a look for developers working on open-world projects."
+ },
+ "https://www.nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time": {
+  "zh_title": "玩家把《塞尔达传说：时之笛》Switch 2 故障模型“Lank”做成了实体手办",
+  "zh_oneliner": "《时之笛》在 Switch 2 上的模型故障意外走红，有玩家把拉长版林克“Lank”做成了真实手办，堪称玩家社区二创的又一范例。",
+  "en_title": "Random: Someone Made An Actual Figure Of 'Lank' From Zelda: Ocarina Of Time",
+  "en_oneliner": "A fan turned 'Lank', the stretched-out Link glitch from Ocarina of Time on Switch 2, into a real physical figure — another fun example of community creativity."
+ },
+ "https://www.pcgamer.com/games/puzzle/book-nook-is-the-perfect-cozy-game-to-play-as-the-winter-nights-start-to-roll-in": {
+  "zh_title": "《Book Nook》是适合冬夜的治愈系新作",
+  "zh_oneliner": "这款以温馨灯光与手工制作为卖点的休闲解谜小品，正适合想研究 cozy game 氛围营造的开发者参考。",
+  "en_title": "Book Nook is the perfect cozy game to play as the winter nights start to roll in",
+  "en_oneliner": "This cozy puzzle game built around warm lighting and crafting is a handy reference for developers studying how cozy games create atmosphere."
+ },
+ "https://www.pocketgamer.biz/the-worlds-top-game-makers-revealed-in-our-top-50-global-and-top-30-regional-guides": {
+  "zh_title": "全球 Top 50 与地区 Top 30 游戏厂商榜单出炉",
+  "zh_oneliner": "PocketGamer.biz 联合 Xsolla 发布全球及各地区头部游戏厂商指南，梳理了当下最活跃的游戏产业中心与关键玩家。",
+  "en_title": "The world's Top Game Makers revealed in our Top 50 Global and Top 30 Regional guides",
+  "en_oneliner": "PocketGamer.biz and Xsolla have published global and regional guides to the top game makers, mapping the most vibrant industry hubs and their key players."
+ },
+ "https://www.pocketgamer.biz/get-key-insights-on-the-worlds-top-games-industry-hubs-with-our-region-reports": {
+  "zh_title": "PocketGamer.biz 推出全球游戏产业中心深度报告",
+  "zh_oneliner": "这组地区报告深入剖析了全球主要游戏产业中心的构成，对想了解区域市场格局的开发者是不错的参考。",
+  "en_title": "Get key insights on the world's top games industry hubs with our region reports",
+  "en_oneliner": "These regional reports dig into the makeup of the world's leading games industry hubs, a useful reference for developers sizing up regional markets."
+ },
+ "https://kenney.nl/assets/animated-characters-protagonists": {
+  "zh_title": "Kenney 上新：Animated Characters 主角 3D 角色包",
+  "zh_oneliner": "Kenney 的 Animated Characters 系列新增主角 3D 角色包，包含滑板少年、赛博格、罪犯、冒险家等 10 个角色，可免费用于原型开发。",
+  "en_title": "Animated Characters Protagonists",
+  "en_oneliner": "Kenney's Animated Characters series gains a new protagonists 3D pack with 10 characters — skater, cyborg, criminal, adventurer and more — free to use for prototyping."
+ },
+ "https://dev.to/samellis/how-we-decide-which-streets-a-photo-scavenger-hunt-can-actually-use-ilb": {
+  "zh_title": "照片寻宝游戏如何判定哪些街道真正可用",
+  "zh_oneliner": "一篇实战开发手记，讲照片寻宝玩法如何筛选街道、保证线索照片真实存在，避免玩家站在路边无从下手。",
+  "en_title": "How we decide which streets a photo scavenger hunt can actually use",
+  "en_oneliner": "A hands-on dev note on how a photo scavenger hunt picks usable streets so every photo clue actually exists in the real world."
+ },
+ "https://dev.to/trendzbetagames/game-design-lessons-from-idbs-car-towing-simulator-on-android-2c9d": {
+  "zh_title": "从《IDBS 拖车模拟器》看移动端游戏设计课",
+  "zh_oneliner": "这款安卓拖车模拟游戏不奖励速度、奖励耐心，文章拆解了它用简单核心循环留住玩家的设计思路。",
+  "en_title": "Game Design Lessons from IDBS Car Towing Simulator on Android",
+  "en_oneliner": "This Android towing simulator rewards patience instead of speed, and the article breaks down how its simple core loop keeps players engaged."
+ },
+ "https://www.pocketgamer.biz/level-up-interactive-and-techtown-launch-syrias-first-game-jam-with-10000-in-prizes": {
+  "zh_title": "叙利亚首届游戏创作节 ChamJam 启动，奖金 1 万美元",
+  "zh_oneliner": "大马士革的 TechTown 联合 Level Up Interactive 发起叙利亚首个游戏创作节，参赛团队有四天时间围绕叙利亚主题做出可玩游戏。",
+  "en_title": "Level Up Interactive and TechTown launch Syria's first game jam with $10,000 in prizes",
+  "en_oneliner": "Damascus-based TechTown and Level Up Interactive have launched ChamJam, Syria's first game jam, offering $10,000 in prizes for games built around a Syrian theme in four days."
  }
 }
