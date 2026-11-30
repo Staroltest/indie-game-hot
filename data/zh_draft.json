@@ -31552,5 +31552,23 @@
   "zh_oneliner": "PUBG 开发商 Krafton 首次公开自家开源大语言模型 Raon-1 Mini，文章把它放在中美 AI 竞赛、韩国奋力追赶的背景下解读。",
   "en_title": "Big Game Studios Rush Into AI as PUBG Maker Krafton Unveils Open-Source LLM 'Raon-1 Mini'",
   "en_oneliner": "PUBG maker Krafton has unveiled its first open-source large language model, Raon-1 Mini, framed against the US-China AI race and South Korea’s push to catch up."
+ },
+ "http://www.gamelook.com.cn/2026/11/607505": {
+  "zh_title": "爆卖240万套！这款“AI当内鬼”的游戏，竟然荣获“国家级大奖”？",
+  "zh_oneliner": "KRAFTON《红色沙漠》销量突破240万套，并包揽韩国游戏大奖八项大奖，聊聊它靠 AI 驱动的 NPC 背叛玩法做出的差异化。",
+  "en_title": "Red Desert Sells 2.4 Million Copies and Sweeps the Korea Game Awards with Its 'AI Traitor' Twist",
+  "en_oneliner": "KRAFTON's Red Desert passed 2.4 million copies sold and took eight Korea Game Awards, powered by AI-driven NPC betrayal mechanics."
+ },
+ "https://dev.to/jeon_pilgoo_e3b2c5df94af8/how-i-mathematically-verified-500-pure-logic-nonogram-stages-so-players-never-have-to-guess-4fd5": {
+  "zh_title": "我如何用数学方法验证500个纯逻辑数织图关卡，让玩家永远不用猜",
+  "zh_oneliner": "作者分享如何用数学方法验证500个数织图关卡全程可纯逻辑解出，杜绝靠猜的死局，给做解谜关卡的开发者一套可复用的验证思路。",
+  "en_title": "How I Mathematically Verified 500 Pure-Logic Nonogram Stages So Players Never Have to Guess",
+  "en_oneliner": "The author shares how to mathematically verify 500 Nonogram stages so every one is solvable by pure logic, giving puzzle developers a reusable validation approach."
+ },
+ "https://dev.to/yirenlabs/five-checks-i-run-before-a-sprite-sheet-ships-in-the-browser-in-five-minutes-3h5b": {
+  "zh_title": "精灵图上线前的五项检查：浏览器里五分钟跑完",
+  "zh_oneliner": "一张坏掉的图集不会报错，只会悄悄播错帧，作者给出五项浏览器内快速检查，帮你在发版前揪出图集错位问题。",
+  "en_title": "Five checks I run before a sprite sheet ships — in the browser, in five minutes",
+  "en_oneliner": "A broken sprite sheet never throws an error, it just plays the wrong frame. The author shares five quick in-browser checks to catch atlas mistakes before shipping."
  }
 }
