@@ -31402,5 +31402,29 @@
   "zh_oneliner": "陶德·霍华德透露《上古卷轴6》已有大量内容完成、团队每天都在实际游玩测试，不过离发售显然还早。",
   "en_title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
   "en_oneliner": "Todd Howard says The Elder Scrolls 6 already has a lot built and the team plays it every day — but don't hold your breath for a release date yet."
+ },
+ "https://www.gcores.com/articles/222175": {
+  "zh_title": "在音乐与故事之间，寻找“韵律”的可能性：机核专访《韵律源点》开发团队",
+  "zh_oneliner": "机核专访 lowiro 团队，聊《Arcaea》如何把三维音符轨道、多样曲风与叙事结合，走出一条近十年的音乐游戏之路。",
+  "en_title": "Between Music and Story, Finding the Possibilities of Rhythm: Gcores Interviews the Arcaea Development Team",
+  "en_oneliner": "Gcores interviews the lowiro team on how Arcaea wove 3D note tracks, a diverse soundtrack and story into a nearly decade-long rhythm-game journey."
+ },
+ "https://dev.to/kajian_du_5c58aead7d2bc8e/how-to-prove-peel-match-puzzles-are-100-solvable-with-bounded-dfs-blind-bot-curves-23ch": {
+  "zh_title": "如何证明剥层消除谜题 100% 可解：有界 DFS 与盲测机器人曲线",
+  "zh_oneliner": "用有界深度优先搜索与盲测机器人曲线，验证剥层消除类休闲谜题的关卡必然可解，避免玩家卡死在不公平的死局里。",
+  "en_title": "How to Prove Peel-Match Puzzles Are 100% Solvable with Bounded DFS & Blind-Bot Curves",
+  "en_oneliner": "A method using bounded DFS and blind-bot playtesting curves to prove layered peel-match puzzle levels are always solvable, so players never hit an unfair dead end."
+ },
+ "https://www.youxituoluo.com/535100.html": {
+  "zh_title": "蛮啾《蓝色星原：旅谣》制作人自曝：游戏流水破亿、PC端贡献超65%",
+  "zh_oneliner": "《蓝色星原：旅谣》制作人在内部信中披露累计流水破亿、PC 端收入超六成，并坦言公测后的半年是争取全球用户的关键窗口。",
+  "en_title": "Blue Stella: Travel Ballad Producer Reveals Revenue Past 100 Million Yuan, PC Contributing Over 65%",
+  "en_oneliner": "In an internal letter, the producer of Blue Stella: Travel Ballad discloses revenue past 100 million yuan with PC accounting for over 65%, and says the six months after launch are the key window to win global players."
+ },
+ "http://www.gamelook.com.cn/2026/11/607420": {
+  "zh_title": "CDPR放出“豪言”！《巫师4》要当下一个GTA，索尼欣然押注",
+  "zh_oneliner": "CDPR 放话要把《巫师 4》做成下一个 GTA 级别的超级大作，索尼也已押注；文章聊的是 GTA 6 搅动 3A 格局之后，谁能接过这杆大旗。",
+  "en_title": "CDPR Makes a Bold Claim: The Witcher 4 Aims to Be the Next GTA, and Sony Is Betting on It",
+  "en_oneliner": "CDPR says The Witcher 4 aims to be the next GTA-scale blockbuster, with Sony backing the bet — a look at who can carry the AAA torch after GTA 6."
  }
 }
