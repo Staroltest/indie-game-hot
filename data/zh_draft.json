@@ -31732,5 +31732,53 @@
   "zh_oneliner": "对比同一版本技能树的升级前后快照，看清一次升级到底改了什么、该洗掉哪些点数。",
   "en_title": "Test a skill-tree upgrade as a state transition",
   "en_oneliner": "Compare two snapshots of the same tree version to see exactly what an upgrade changes and what to refund."
+ },
+ "https://80.lv/articles/become-an-assassin-for-lenny-kravitz-in-hitman-world-of-assassination-s-latest-elusive-target": {
+  "zh_title": "在《杀手：暗杀世界》最新限时目标中为 Lenny Kravitz 当刺客",
+  "zh_oneliner": "格莱美得主 Lenny Kravitz 将以《007 First Light》中海盗王 Bawma 的身份为你指引任务。",
+  "en_title": "Become an Assassin for Lenny Kravitz in HITMAN World of Assassination's Latest Elusive Target",
+  "en_oneliner": "Grammy winner Lenny Kravitz will guide you through the mission as Pirate King Bawma, his character from 007 First Light."
+ },
+ "https://80.lv/articles/gameplay-from-ea-s-canceled-star-wars-game-codenamed-orca-surfaced-online": {
+  "zh_title": "EA 已取消的《星球大战》游戏“Orca”实机画面流出",
+  "zh_oneliner": "这段三分钟片段展示了该项目多样化的战斗玩法。",
+  "en_title": "Gameplay from EA's Canceled Star Wars Game Codenamed Orca Surfaced Online",
+  "en_oneliner": "The three-minute clip shows the project's varied combat."
+ },
+ "https://dev.to/claicity/how-we-built-clai-city-a-3d-ai-city-that-runs-in-any-browser-1nlk": {
+  "zh_title": "我们如何打造 CLAI City：一座能在任何浏览器里运行的 3D AI 城市",
+  "zh_oneliner": "CLAI City 是一座无需下载、无需应用商店、直接在浏览器里运行的鲜活 3D 城市，作者分享了它的搭建思路。",
+  "en_title": "How we built CLAI City: a 3D AI city that runs in any browser",
+  "en_oneliner": "CLAI City is a living 3D city that runs in any browser with no download and no app store, and its creators explain how they built it."
+ },
+ "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6": {
+  "zh_title": "等不到 GTA 6 的 PC 玩家涌向《荒野大镖客 2》，Steam 同时在线人数创历史新高",
+  "zh_oneliner": "在 GTA 6 热度正盛之际，《荒野大镖客 2》在 Steam 上刷新了自己的历史最高同时在线纪录。",
+  "en_title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+  "en_oneliner": "With GTA 6 dominating attention, Red Dead Redemption 2 has just broken its all-time peak concurrent player record on Steam."
+ },
+ "https://www.pocketgamer.biz/6438542": {
+  "zh_title": "Pocket Gamer Awards 2027 获奖名单将在伦敦现场揭晓",
+  "zh_oneliner": "第十三届年度 Pocket Gamer Awards 正在进行中，公众投票已经开放，获奖者将在伦敦现场公布。",
+  "en_title": "See the Pocket Gamer Awards 2027 winners announced live in London",
+  "en_oneliner": "The 13th annual Pocket Gamer Awards are underway, with public voting open and the winners set to be revealed live on stage in London."
+ },
+ "https://www.blendernation.com/2026/11/30/makeflow-cad-v1-19-3-free-opencascade-b-rep-solid-modeling-beta-for-blender-5-2": {
+  "zh_title": "Makeflow CAD v1.19.3：面向 Blender 5.2 的免费 OpenCASCADE B-Rep 实体建模测试版",
+  "zh_oneliner": "这款免费抢先体验扩展把基于 OpenCASCADE 的直接 B-Rep 实体建模带进了 Blender 5.2。",
+  "en_title": "Makeflow CAD v1.19.3: Free OpenCASCADE B-Rep Solid Modeling Beta for Blender 5.2",
+  "en_oneliner": "This free Early Access extension brings direct OpenCASCADE-based B-Rep solid modeling to Blender 5.2 and later."
+ },
+ "https://www.thegamebusiness.com/p/20-years-of-nintendo-wii-10-behind": {
+  "zh_title": "任天堂 Wii 二十周年：10 则幕后故事",
+  "zh_oneliner": "与亲历者一起聊聊这台改变了一切的任天堂主机。",
+  "en_title": "20 Years of Nintendo Wii: 10 Behind The Scenes Stories",
+  "en_oneliner": "A conversation with the people who were there about the Nintendo console that changed everything."
+ },
+ "https://dev.to/foundrybell/iron-leg-runs-the-endless-street-56oh": {
+  "zh_title": "IRON LEG：一条铁腿跑向无尽街道",
+  "zh_oneliner": "只有一条铁腿，街道却无穷无尽，这款小游戏可以免费游玩。",
+  "en_title": "IRON LEG runs the endless street",
+  "en_oneliner": "One iron leg, an endless street — a small free game to try out."
  }
 }
