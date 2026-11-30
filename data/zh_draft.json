@@ -32596,5 +32596,11 @@
   "zh_oneliner": "作者把自己打磨过的 Unity 交互系统整理成开源框架 GP01 首版发布，拿来就能给游戏里的各类交互逻辑复用。",
   "en_title": "Building a Reusable Interaction Framework in Unity — GP01 V1 Release",
   "en_oneliner": "The author has packaged the Unity interaction system he refined through testing into GP01, a reusable open framework now out in its first public release."
+ },
+ "https://dev.to/ggamehost/running-a-vintage-story-dedicated-server-a-practical-checklist-for-your-group-37gh": {
+  "zh_title": "为小团体搭建《Vintage Story》专属服务器的实用清单",
+  "zh_oneliner": "一份面向小团体的《Vintage Story》专属服务器搭建清单，覆盖从开服到长期维护的实用步骤，帮一群人稳定地共建同一个世界。",
+  "en_title": "Running a Vintage Story Dedicated Server: A Practical Checklist for Your Group",
+  "en_oneliner": "A practical checklist for setting up a Vintage Story dedicated server for a small group, covering everything from launch to long-term upkeep so friends can build one shared world together."
  }
 }
