@@ -32728,5 +32728,41 @@
   "zh_oneliner": "Steam 更新了 2027 年二月新品节的安排，谈到新品节如何帮玩家发现待发游戏、帮开发者在发售前触达受众，参展者可据此调整试玩版与页面准备。",
   "en_title": "An update on February 2027 Next Fest",
   "en_oneliner": "Steam has shared an update on the February 2027 Next Fest, explaining how the event helps players discover upcoming games and developers reach an audience before launch."
+ },
+ "https://80.lv/articles/metatailor-3-0-wants-to-make-skin-weighting-3d-clothes-a-thing-of-the-past": {
+  "zh_title": "METATAILOR 3.0 想让 3D 服装蒙皮权重成为过去",
+  "zh_oneliner": "METATAILOR 3.0 带来实时刚性笔刷、物理绘制、更快的服装分层，以及 Blender 插件和支持 MCP 的命令行工具，让 3D 服装制作少花时间在蒙皮权重上。",
+  "en_title": "METATAILOR 3.0 Wants to Make Skin Weighting 3D Clothes a Thing of the Past",
+  "en_oneliner": "METATAILOR 3.0 adds a real-time rigidity brush, physics painting, faster clothing layers, a Blender plugin, and an MCP-ready CLI, cutting the time spent on skin weighting for 3D clothes."
+ },
+ "https://gamedev.net/blogs/entry/2298770-designing-a-carrom-game-for-mobile-physics-aim-assist-and-fairness-decisions-for-indian-players": {
+  "zh_title": "为手机做卡鲁姆棋游戏：物理、瞄准辅助与面向印度玩家的公平性设计",
+  "zh_oneliner": "一篇面向印度小团队的工程规划，讲如何在中端安卓机上为家庭和办公室玩家做在线卡鲁姆棋，兼顾物理手感、瞄准辅助与公平性。",
+  "en_title": "Designing a Carrom Game for Mobile: Physics, Aim Assist and Fairness Decisions for Indian Players",
+  "en_oneliner": "An engineering planning pass for small Indian teams building an online carrom game for family and office players on mid-range Android phones, covering physics feel, aim assist, and fairness."
+ },
+ "https://dev.to/cx858888prog/no-guessing-allowed-a-60-line-line-solver-that-gates-every-nonogram-board-on1": {
+  "zh_title": "不许猜：一个 60 行的行求解器，守住每一块数织棋盘",
+  "zh_oneliner": "用 60 行代码写一个行求解器，在玩家看到棋盘之前先用纯逻辑通关验证，保证每块数织棋盘都有唯一解，再也不用靠猜。",
+  "en_title": "No guessing allowed: a 60-line line solver that gates every nonogram board",
+  "en_oneliner": "A 60-line line solver that verifies every nonogram board by pure logic before a player sees it, guaranteeing a unique solution so nobody ever has to guess."
+ },
+ "https://dev.to/juegostudiosofficial/writing-automated-playmode-smoke-tests-with-the-unity-test-framework-a-starter-checklist-4dm1": {
+  "zh_title": "用 Unity 测试框架写自动化 PlayMode 冒烟测试：新手清单",
+  "zh_oneliner": "一份面向小团队的新手清单，教你用 Unity 测试框架在每次 Steam 或主机提交前跑自动化 PlayMode 冒烟测试，拦住主菜单打不开、存档损坏这类低级问题。",
+  "en_title": "Writing Automated PlayMode Smoke Tests With the Unity Test Framework: A Starter Checklist",
+  "en_oneliner": "A starter checklist for small teams to run automated PlayMode smoke tests with the Unity Test Framework before every Steam or console build, catching broken menus and save slots early."
+ },
+ "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well": {
+  "zh_title": "小岛曾考虑给 OD 特别版附赠纸尿裤：它会让人“不光尿，还拉”",
+  "zh_oneliner": "小岛秀夫透露曾考虑给恐怖游戏 OD 的特别版附赠纸尿裤，理由是它吓人到让人失禁，一则开发花絮。",
+  "en_title": "Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
+  "en_oneliner": "Kojima reveals he once considered bundling diapers with OD's special edition, because the horror game is scary enough to make players lose control — a development anecdote."
+ },
+ "https://aftermath.site/valve-cancel-next-fest-steam": {
+  "zh_title": "Valve 取消二月 Steam 新品节，称因提交延迟与曝光问题",
+  "zh_oneliner": "Valve 取消了二月的 Steam 新品节，理由是提交延迟和曝光效果不佳，并称此举是为了让以后的新品节办得更好，独立开发者需留意后续档期调整。",
+  "en_title": "Valve Cancels February's Steam Next Fest, Citing Submission Delays And Discoverability Issues",
+  "en_oneliner": "Valve has cancelled February's Steam Next Fest, citing submission delays and discoverability issues, saying the move should make future editions better — indie developers should watch for new dates."
  }
 }
