@@ -31798,5 +31798,29 @@
   "zh_oneliner": "不用装任何软件，浏览器自带的 Gamepad API 就能读手柄按键和摇杆，作者据此做了个在线手柄测试器并讲了核心实现。",
   "en_title": "Reading a game controller in the browser with the Gamepad API",
   "en_oneliner": "No install needed — the browser's Gamepad API can already read controller buttons and sticks, and the author built a small online tester around it, explaining the core implementation."
+ },
+ "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing": {
+  "zh_title": "RuneScape 开发商 Jagex 遭遇数据泄露，提醒玩家改密码并警惕钓鱼",
+  "zh_oneliner": "Jagex 确认发生数据泄露，玩家邮箱、哈希密码与验证器信息可能已被未授权第三方获取，工作室提醒玩家尽快改密码并警惕钓鱼邮件。",
+  "en_title": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing",
+  "en_oneliner": "Jagex has confirmed a data breach that may have exposed players' email addresses, hashed passwords and authenticator details, and is urging players to change passwords and watch for phishing attempts."
+ },
+ "https://dev.to/arcadegamenotes/scoring-a-wordle-guess-in-javascript-and-the-double-letter-trap-p12": {
+  "zh_title": "用 JavaScript 给 Wordle 猜测计分（以及双字母陷阱）",
+  "zh_oneliner": "一篇实操教程拆解 Wordle 计分逻辑的难点：字母重复出现时，如何正确处理绿黄灰三色判定。",
+  "en_title": "Scoring a Wordle Guess in JavaScript (and the Double-Letter Trap)",
+  "en_oneliner": "A hands-on tutorial on the tricky part of Wordle scoring: how to assign green, yellow and grey correctly when a guessed letter appears more than once."
+ },
+ "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals": {
+  "zh_title": "精选一批最划算的 Cyber Monday Switch 2 优惠",
+  "zh_oneliner": "黑五期间各大零售商清仓，本文汇总了 Switch 2 硬件方面值得留意的折扣信息，全天持续更新。",
+  "en_title": "Here's A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
+  "en_oneliner": "A roundup of the Switch 2 hardware discounts worth noting as retailers clear stock for the holidays, updated throughout the day."
+ },
+ "https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-outfit7-original-unity-azur-dream-bit-odd-and-more": {
+  "zh_title": "人事动态：Outfit7、Original、Unity、Azur、Dream、Bit Odd 等公司的变动与晋升",
+  "zh_oneliner": "汇总近期手游行业的人事变动与晋升消息，涵盖 Outfit7、Unity、Voodoo、Scopely 等多家公司。",
+  "en_title": "Jobs digest: moves and promotions at Outfit7, Original, Unity, Azur, Dream, Bit Odd and more",
+  "en_oneliner": "A roundup of recent hires, moves and promotions across mobile games, covering Outfit7, Unity, Voodoo, Scopely and more."
  }
 }
