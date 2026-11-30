@@ -31372,5 +31372,17 @@
   "zh_oneliner": "贝塞斯达总裁回应黑曜石项目调整传闻，称团队转投《辐射》并非被迫，工作室仍有自主选择权。",
   "en_title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
   "en_oneliner": "Bethesda's president pushes back on reports that Obsidian was forced off an Avowed sequel onto Fallout, insisting nobody is made to build something they don't want to build."
+ },
+ "https://www.gcores.com/articles/222895": {
+  "zh_title": "《我带过的最差一届》销量破百万",
+  "zh_oneliner": "顽核社的 8 人非对称派对游戏销量突破一百万份，从 Steam 新品节黑马一路走到百万销量，团队还承诺继续优化联机并推出新内容。",
+  "en_title": "The Worst Class I've Ever Taught Tops One Million Copies Sold",
+  "en_oneliner": "Wanhe Studio's eight-player asymmetric party game has passed one million copies sold, going from a Steam Next Fest hit to a breakout success, with more content and online improvements on the way."
+ },
+ "https://dev.to/arcadegamenotes/how-a-one-tap-game-like-coreball-works-rotation-collision-and-timing-3ga4": {
+  "zh_title": "一键小游戏 Coreball 是如何运作的：旋转、碰撞与时机",
+  "zh_oneliner": "作者拆解了 Coreball 的核心玩法，用原生 JavaScript 复现旋转圆心、发射与碰撞判定，适合想练游戏循环与角度计算的开发者参考。",
+  "en_title": "How a One-Tap Game Like Coreball Works: Rotation, Collision and Timing",
+  "en_oneliner": "The author breaks down Coreball’s core loop and rebuilds it in plain JavaScript, covering the rotating core, pin firing and collision checks — a handy reference for developers practicing game loops and angle math."
  }
 }
