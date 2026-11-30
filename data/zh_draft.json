@@ -32056,5 +32056,107 @@
   "zh_oneliner": "一套包含 50 款古埃及风格浮雕贴花的 Blender 资源，附带方尖碑、石碑与神庙大门的示例场景。",
   "en_title": "Ancient Egypt Decal Pack: 50 Relief Designs for Blender",
   "en_oneliner": "A pack of 50 Egyptian-inspired relief decals for Blender, with PNG maps and example scenes for an obelisk, a tablet, and a temple gateway."
+ },
+ "https://dev.to/joelson91/developing-retro-games-with-python-and-pyxel-part-3-user-input-movement-and-object-oriented-1i0i": {
+  "zh_title": "用 Python 与 Pyxel 开发复古游戏（三）：用户输入、移动与面向对象编程",
+  "zh_oneliner": "本篇讲游戏循环里的 update 函数，教你用 Pyxel 捕捉键盘鼠标输入、让元素在屏幕边界内移动，并用面向对象的方式告别全局变量的混乱。",
+  "en_title": "Developing Retro Games with Python and Pyxel - Part 3: User Input, Movement, and Object-Oriented Programming",
+  "en_oneliner": "This part covers the update() function in the game loop, showing how to capture keyboard and mouse input with Pyxel, move elements within screen bounds, and replace messy global variables with object-oriented structure."
+ },
+ "https://www.pocketgamer.biz/arena-brawler-meme-wars-takes-top-spot-during-the-big-indie-pitch-at-pgc-nordics": {
+  "zh_title": "竞技乱斗游戏 Meme Wars 夺得 PGC Nordics 独立游戏 Pitch 大赛冠军",
+  "zh_oneliner": "YoYo Studios 的 Meme Wars 在 Pocket Gamer Connects Nordics 的 Big Indie Pitch 上拿下第一，这场速配式路演是独立开发者向发行商展示作品的重要舞台。",
+  "en_title": "Arena brawler Meme Wars takes top spot during the Big Indie Pitch at PGC Nordics",
+  "en_oneliner": "YoYo Studios' Meme Wars took first place at the Big Indie Pitch during Pocket Gamer Connects Nordics, a speed-dating-style showcase where indie developers pitch their games to publishers."
+ },
+ "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects": {
+  "zh_title": "《雷曼：传奇》重制版将为未来雷曼项目打下新基础",
+  "zh_oneliner": "育碧表示这部重制版不只是怀旧，而是要为雷曼系列后续作品搭建新的技术与设计基础。",
+  "en_title": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\"",
+  "en_oneliner": "Ubisoft says the remake is more than nostalgia — it is meant to lay new technical and design foundations for future Rayman projects."
+ },
+ "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3": {
+  "zh_title": "CD Projekt Red 巫师 IP 第三季度收入增长 44%",
+  "zh_oneliner": "尽管整体营收与净利润下滑，巫师 IP 的游戏收入在《巫师 3》重制版发售与第三个资料片公布前逆势大涨 44%。",
+  "en_title": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3",
+  "en_oneliner": "Despite drops in overall sales revenue and net profit, The Witcher IP's game revenue rose 44% ahead of The Witcher 3 remaster launch and the announcement of its third expansion."
+ },
+ "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul": {
+  "zh_title": "Bethesda 高管称“没人强迫任何人做不想做的事”，试图淡化 Xbox 大裁员风波",
+  "zh_oneliner": "在 Xbox 大规模裁员、多个工作室被精简的背景下，Bethesda 总裁的表态被指与现实脱节，折射出大厂收缩期开发者的处境。",
+  "en_title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
+  "en_oneliner": "Amid mass layoffs across Xbox and shrinking studios, the Bethesda president's reassurance rings hollow — a snapshot of what developers face as big publishers tighten up."
+ },
+ "https://80.lv/articles/until-dawn-developer-is-making-an-unannounced-psychological-horror-game": {
+  "zh_title": "《直到黎明》开发商正在制作一款未公布的心理恐怖游戏",
+  "zh_oneliner": "Supermassive Games 正在为一款强调持续紧张与不安氛围的新作招募设计总监，心理恐怖仍是这家工作室的主攻方向。",
+  "en_title": "Until Dawn Developer Is Making an Unannounced Psychological Horror Game",
+  "en_oneliner": "Supermassive Games is hiring a Design Director for a new title built around sustained tension and unease, keeping psychological horror at the core of the studio's work."
+ },
+ "https://80.lv/articles/sunrise-on-the-reaping-rules-thanksgiving-box-office-leaving-disney-s-hexed-behind": {
+  "zh_title": "《饥饿游戏：日出之时》统治感恩节票房，甩开迪士尼《Hexed》",
+  "zh_oneliner": "这部前传在感恩节档期票房领跑，表现超过迪士尼同期新片，也跑赢了 2023 年的系列前作。",
+  "en_title": "Sunrise On The Reaping Rules Thanksgiving Box Office, Leaving Disney's Hexed Behind",
+  "en_oneliner": "The Hunger Games prequel led the Thanksgiving box office, outperforming Disney's new release and beating the 2023 series entry's pace."
+ },
+ "https://dev.to/ninachan_nel/muse-spaces-creating-a-cozy-miniature-world-for-corin-zenless-zone-zero-4fe2": {
+  "zh_title": "用 Muse Spaces 为珂琳打造一个温馨的微缩世界（绝区零）",
+  "zh_oneliner": "作者用 Muse Spaces 为《绝区零》的珂琳搭建了一间娃娃屋式的小房间，复古木家具、壁炉与绿窗帘齐备，还按她的日常安排了不同场景。",
+  "en_title": "Muse Spaces: Creating a Cozy Miniature World for Corin (Zenless Zone Zero)",
+  "en_oneliner": "The author built a dollhouse-style miniature room for Corin Wickes from Zenless Zone Zero using Muse Spaces, complete with vintage wooden furniture, a fireplace, green curtains, and scenes arranged around her daily routine."
+ },
+ "https://dev.to/mrgrey_e591c5384dd3475f34/gacha-nebula-customization-how-to-design-an-oc-use-studio-mode-and-save-your-character-pii": {
+  "zh_title": "Gacha Nebula 自定义指南：设计原创角色、用 Studio Mode 摆造型并保存",
+  "zh_oneliner": "这篇指南从先定角色人设讲起，手把手带你走完 Gacha Nebula 的捏人、Studio Mode 布景与存档全流程，适合想认真玩原创角色的玩家。",
+  "en_title": "Gacha Nebula Customization: How to Design an OC, Use Studio Mode, and Save Your Character",
+  "en_oneliner": "Starting from the character concept first, this guide walks through Gacha Nebula's full workflow — building an original character piece by piece, posing them in Studio Mode, and saving the result."
+ },
+ "https://dev.to/ane_chris_b2b126a1982f6b6/i-stopped-simulating-gacha-pulls-and-computed-the-exact-probabilities-instead-5adf": {
+  "zh_title": "我不再模拟抽卡，改用精确计算抽卡概率",
+  "zh_oneliner": "作者发现百万次蒙特卡洛模拟会在保底尾部失真，于是改用精确计算来算抽卡概率，顺带点出了大多数抽卡计算器的通病。",
+  "en_title": "I stopped simulating gacha pulls and computed the exact probabilities instead",
+  "en_oneliner": "After finding that a million Monte Carlo samples distort the hard-pity tail, the author switched to exact probability computation — and explains why most gacha calculators share the same flaw."
+ },
+ "https://dev.to/jaehyun_cho_0dff271e0d2e5/i-make-games-with-ai-and-no-coding-background-heres-the-starter-kit-i-wish-i-had-on-day-one-16gd": {
+  "zh_title": "零代码背景用 AI 做游戏：这是我希望第一天就有的入门套件",
+  "zh_oneliner": "作者从零开始用 AI 写游戏代码，踩过“一个巨型脚本改一处坏一处”的坑后，做了两款免费浏览器工具，帮新手从第一分钟就给项目立好结构。",
+  "en_title": "I make games with AI and no coding background. Here's the starter kit I wish I had on day one",
+  "en_oneliner": "After learning game-making from zero with AI coding tools — and hitting the wall of one giant script where every fix broke something else — the author built two free browser tools to give beginners proper project structure from minute one."
+ },
+ "https://dev.to/joelson91/developing-retro-games-with-python-and-pyxel-part-5-final-project-67f": {
+  "zh_title": "用 Python 与 Pyxel 开发复古游戏（五）：最终项目",
+  "zh_oneliner": "系列收官篇把前面学到的游戏循环、精灵、音效全部拼起来，从零做一款完整的街机游戏《Meteor Shower》，开飞船躲陨石、速度越来越快。",
+  "en_title": "Developing Retro Games with Python and Pyxel - Part 5: Final Project",
+  "en_oneliner": "The series finale combines everything so far — the game loop, sprites, and audio — into a complete arcade game, Meteor Shower, where you pilot a ship dodging falling meteors as the speed ramps up."
+ },
+ "https://dev.to/joelson91/developing-retro-games-with-python-and-pyxel-part-4-sprites-maps-and-audio-with-the-native-54h1": {
+  "zh_title": "用 Python 与 Pyxel 开发复古游戏（四）：精灵、地图与音频",
+  "zh_oneliner": "本篇介绍 Pyxel 内置的可视化编辑器，教你画像素精灵、用瓦片地图搭关卡、作复古音效，再把这些资源加载进 Python 游戏。",
+  "en_title": "Developing Retro Games with Python and Pyxel - Part 4: Sprites, Maps, and Audio with the Native Editor",
+  "en_oneliner": "This part introduces Pyxel's built-in visual editor, showing how to draw pixel sprites, build levels with tilemaps, compose retro sound effects, and load it all into a Python game."
+ },
+ "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times": {
+  "zh_title": "《战锤 40K：战争黎明 4》各地区发售时间一览",
+  "zh_oneliner": "时隔 20 年重返 Kronos，《战争黎明 4》的各地区解锁时间已经公布，系列老玩家可以对表等开服了。",
+  "en_title": "Here's the Dawn of War 4 release time for your region",
+  "en_oneliner": "Twenty years later the series returns to Kronos, and the regional launch times for Dawn of War 4 are now out for players counting down to release."
+ },
+ "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures": {
+  "zh_title": "Supercell CEO Ilkka Paananen 谈 AI、爆款方法论、社区反弹与失败观",
+  "zh_oneliner": "Paananen 认为世界不需要两百万款新游戏，只需要 10 款真正出色的游戏，并聊了 AI 时代 Supercell 如何看待爆款、社区声音与失败。",
+  "en_title": "Supercell boss Ilkka Paananen on AI, hitmaking, community backlash and thinking differently about failures",
+  "en_oneliner": "Paananen argues the world does not need two million new games — it needs 10 fantastic ones — and discusses AI, hitmaking, community backlash, and learning from failure at Supercell."
+ },
+ "https://dev.to/ane_chris_b2b126a1982f6b6/a-1-drop-rate-does-not-mean-what-you-think-it-means-5bh1": {
+  "zh_title": "1% 掉率不是你想的那个意思",
+  "zh_oneliner": "刷了 100 只怪还没掉 1% 稀有？不是游戏出 bug，而是你的直觉在跟二项分布较劲——100 次里至少掉一次的概率其实只有 63.4%。",
+  "en_title": "A 1% drop rate does not mean what you think it means",
+  "en_oneliner": "Farmed 100 enemies with no 1% rare drop? The game is not bugged — your intuition is fighting a binomial distribution, and the chance of at least one drop in 100 kills is only 63.4%."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait": {
+  "zh_title": "GTA 6 里该给 Valentina 打电话还是再等等？",
+  "zh_oneliner": "这篇攻略拆解了 GTA 6 里 Valentina 这通电话的时机选择，帮你判断现在打过去和再等等各有什么利弊。",
+  "en_title": "Should you call Valentina or wait in GTA 6?",
+  "en_oneliner": "This guide breaks down the timing of the Valentina call in GTA 6, weighing the pros and cons of calling now versus waiting."
  }
 }
