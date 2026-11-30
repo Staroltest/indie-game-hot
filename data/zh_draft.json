@@ -31624,5 +31624,23 @@
   "zh_oneliner": "本期电台聊聊十月番里脱颖而出的恐怖题材新作，以及它每周带来的惊悚看点。",
   "en_title": "Vol. 272: The Best Horror Anime of the Season — October's Standout New Series",
   "en_oneliner": "This radio episode talks about the horror anime that stood out among October's new series and the chills it delivers every week."
+ },
+ "https://indienova.com/indie-game-development/being-a-unicorn-multiclassing-in-an-industry-that-wants-specialization-part-02": {
+  "zh_title": "如何在游戏行业成为多学科人才（下）",
+  "zh_oneliner": "这篇 GDC 演讲译文的下篇，谈开发者如何在行业偏爱专精的环境里练就跨界本领。",
+  "en_title": "How to Become a Multidisciplinary Talent in the Games Industry (Part 2)",
+  "en_oneliner": "The second part of this translated GDC talk looks at how developers can build cross-disciplinary skills in an industry that prizes specialization."
+ },
+ "https://www.indiedb.com/games/control-point/news/what-is-happening-behind-the-scenes": {
+  "zh_title": "《Control Point》幕后近况：一个月没更新开发日志的原因",
+  "zh_oneliner": "《Control Point》团队在这篇特别开发日志里解释近一个月没有更新的原因，并分享幕后的进展。",
+  "en_title": "What is Happening Behind the Scenes",
+  "en_oneliner": "The Control Point team explains in this special devlog why there has been no update for almost a month, and shares what has been going on behind the scenes."
+ },
+ "https://dev.to/lucemia/i-let-ai-agents-add-100-game-features-to-games-theyd-never-seen-a-lot-of-the-bugs-were-mine-f0b": {
+  "zh_title": "让 AI 智能体给从没见过的游戏加 100 多个功能，结果很多 bug 都是我自己的锅",
+  "zh_oneliner": "作者让 AI 智能体给陌生的游戏加了一百多个功能，复盘发现不少 bug 其实源于自己给的指令。",
+  "en_title": "I let AI agents add 100+ game features to games they'd never seen. A lot of the bugs were mine.",
+  "en_oneliner": "The author had AI agents add over a hundred features to games they had never seen, and on review found that many of the bugs came from their own instructions."
  }
 }
