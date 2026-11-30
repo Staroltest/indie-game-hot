@@ -5,8 +5,8 @@
  "date": "2026年11月30日",
  "date_iso": "2026-11-30",
  "issue": 1,
- "generated_at": "2026-11-29T22:04:17.421987+00:00",
- "summary": "过去 30 天共收录 4900 条动态，精选 10 条（引擎与工具 7 条、评测与复盘 2 条、开发日志 1 条）。头条：itch 一周游戏汇：11月16日-11月22日（下）。",
+ "generated_at": "2026-11-30T00:00:27.834628+00:00",
+ "summary": "过去 30 天共收录 4926 条动态，精选 10 条（引擎与工具 6 条、开发日志 2 条、评测与复盘 1 条、行业与融资 1 条）。头条：itch 一周游戏汇：11月16日-11月22日（下）。",
  "items": [
   {
    "id": "7b2335c57c89aa8286966ed9885f76883dddccb1",
@@ -27,10 +27,10 @@
    "score": 80,
    "reason": "涉及工具与引擎 · 24 小时内发布",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 65.2,
-   "prev_rank": 12,
-   "prev_hot_score": 65.3
+   "trend": "down",
+   "hot_score": 64.1,
+   "prev_rank": 13,
+   "prev_hot_score": 64.3
   },
   {
    "id": "9f9125597a557a140fe544ebf4bb1030d4da6fd0",
@@ -52,7 +52,7 @@
    "reason": "涉及工具与工作流 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 66.9,
+   "hot_score": 65.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -75,56 +75,56 @@
    "score": 80,
    "reason": "涉及优化与性能 · 24 小时内发布",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 74.9,
+   "trend": "new",
+   "hot_score": 73.6,
    "prev_rank": null,
    "prev_hot_score": null
   },
   {
-   "id": "2496703dc3f96fdfc8949797f5ce7f3edf04f66b",
-   "title": "VR Arcades and Location-Based VR: A Developer Guide",
-   "link": "https://dev.to/aplusgamesstudio/vr-arcades-and-location-based-vr-a-developer-guide-3h8c",
+   "id": "e3ad295cf0ebe5245ea9a1f6422bc0131b152fee",
+   "title": "Build 60 FPS 2D Particle Explosions in 10 Lines of Vanilla JS With AI",
+   "link": "https://dev.to/goutam_lambu_0a07d682a4ee/build-60-fps-2d-particle-explosions-in-10-lines-of-vanilla-js-with-ai-194m",
    "source": "Dev.to 游戏开发",
    "source_id": "devto-gamedev",
-   "published": "2026-11-29T17:00:00+00:00",
-   "zh_title": "VR 街机与线下 VR：开发者指南",
-   "zh_oneliner": "线下 VR 靠的是家里头显给不了的东西——大空间、朋友同场、体感效果和零上手门槛，文章按成本和场馆形式拆解了这类内容该怎么做。",
-   "category": "reviews",
-   "category_label": "评测与复盘",
-   "tier": "T2",
-   "tags": [
-    "指南"
-   ],
-   "score": 80,
-   "reason": "涉及指南 · 6 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 76.3,
-   "prev_rank": 5,
-   "prev_hot_score": 76.4
-  },
-  {
-   "id": "f6bea9174093fbe21effa5146812652b776c91f1",
-   "title": "I Built a Tool That Converts Valorant Text Chat into Speech Using OCR and AI 🎮",
-   "link": "https://dev.to/valvoice/i-built-a-tool-that-converts-valorant-text-chat-into-speech-using-ocr-and-ai-3nf5",
-   "source": "Dev.to 游戏开发",
-   "source_id": "devto-gamedev",
-   "published": "2026-11-29T17:45:24+00:00",
-   "zh_title": "我用 OCR 与 AI 把 Valorant 文字聊天转成语音：ValVoice 开发手记",
-   "zh_oneliner": "开发者自述如何用 OCR 识别屏幕上的聊天内容、再经语音合成读出来，让不看聊天框的玩家也能不错过队友信息，且全程不碰游戏内存。",
+   "published": "2026-11-29T18:56:37+00:00",
+   "zh_title": "用 10 行原生 JS 和 AI 打造 60 FPS 的 2D 粒子爆炸效果",
+   "zh_oneliner": "不用重型物理引擎，十行原生 JavaScript 加一段精准的 AI 提示词，就能做出满帧的爆炸粒子效果。",
    "category": "engine",
    "category_label": "引擎与工具",
    "tier": "T2",
    "tags": [
-    "工具"
+    "引擎"
    ],
    "score": 80,
-   "reason": "涉及工具 · 6 小时内发布",
+   "reason": "涉及引擎 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 76.9,
-   "prev_rank": 4,
-   "prev_hot_score": 76.9
+   "hot_score": 76.3,
+   "prev_rank": 2,
+   "prev_hot_score": 76.6
+  },
+  {
+   "id": "bed3afa1e2eea27b6aadd3a8d959d6cf5c5fc2d5",
+   "title": "My ComfyUI Art Pipeline Has a Review Loop. Here Is What Actually Runs.",
+   "link": "https://dev.to/yousef_remli_127f1997b71b/my-comfyui-art-pipeline-has-a-review-loop-here-is-what-actually-runs-46dc",
+   "source": "Dev.to 游戏开发",
+   "source_id": "devto-gamedev",
+   "published": "2026-11-29T18:43:12+00:00",
+   "zh_title": "我的 ComfyUI 美术管线带审稿循环，实际跑起来是这样的",
+   "zh_oneliner": "本地 ComfyUI 工作流批量出图、自动做技术检查并拼成样张，再由人工审稿决定去留，作者分享了这套像素美术管线的真实运转方式。",
+   "category": "devlog",
+   "category_label": "开发日志",
+   "tier": "T2",
+   "tags": [
+    "工作流"
+   ],
+   "score": 80,
+   "reason": "涉及工作流 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 76.2,
+   "prev_rank": 3,
+   "prev_hot_score": 76.5
   },
   {
    "id": "0452a3c4894525c0e2e7408d7667c0d687570684",
@@ -152,29 +152,6 @@
    "prev_hot_score": null
   },
   {
-   "id": "2d1d0af77d9a604e1f008ed46a93b1a693b04dc3",
-   "title": "Drag[en]gine 1.35 Released",
-   "link": "https://gamedev.net/blogs/entry/2298759-dragengine-135-released",
-   "source": "GameDev.net",
-   "source_id": "gamedev-net",
-   "published": "2026-11-28T22:40:06+00:00",
-   "zh_title": "Drag[en]gine 1.35 发布",
-   "zh_oneliner": "Drag[en]gine 1.35 改进了文本渲染、游戏开发工具与本地多人支持，适合关注开源引擎的开发者试用。",
-   "category": "engine",
-   "category_label": "引擎与工具",
-   "tier": "T2",
-   "tags": [
-    "工具"
-   ],
-   "score": 75,
-   "reason": "涉及工具 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 60.3,
-   "prev_rank": 17,
-   "prev_hot_score": 60.4
-  },
-  {
    "id": "110951f400d9e153784ec2444eede9775c3cc97b",
    "title": "Sculpting a Girl Marble Bust Statue in Blender",
    "link": "https://www.blendernation.com/2026/11/29/sculpting-a-girl-marble-bust-statue-in-blender",
@@ -192,10 +169,10 @@
    "score": 75,
    "reason": "涉及教程 · 24 小时内发布",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 65.8,
+   "trend": "down",
+   "hot_score": 64.6,
    "prev_rank": 10,
-   "prev_hot_score": 65.8
+   "prev_hot_score": 64.9
   },
   {
    "id": "ae05a61902d6e7b64e569f2301e949a3b4f61ec0",
@@ -216,9 +193,9 @@
    "reason": "涉及工具 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.6,
-   "prev_rank": 9,
-   "prev_hot_score": 69.6
+   "hot_score": 68.3,
+   "prev_rank": 8,
+   "prev_hot_score": 68.6
   },
   {
    "id": "2064c9ac29b1b538a84012b54304030a32af1875",
@@ -239,9 +216,32 @@
    "reason": "涉及性能 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 70.3,
-   "prev_rank": 8,
-   "prev_hot_score": 70.3
+   "hot_score": 69.1,
+   "prev_rank": 7,
+   "prev_hot_score": 69.3
+  },
+  {
+   "id": "a0c5b3d535cf4623d082d7ea04dde0a0c1834401",
+   "title": "Browser game saves: make progress survive the next visit",
+   "link": "https://gamedevjs.com/tutorials/browser-game-saves-persistence-recovery",
+   "source": "Gamedev.js Weekly",
+   "source_id": "gamedevjs-weekly",
+   "published": "2026-11-29T15:39:00+00:00",
+   "zh_title": "浏览器游戏存档：让进度在下次访问时还在",
+   "zh_oneliner": "一篇教程讲如何用 localStorage 或 IndexedDB 给网页游戏做可靠存档，包括版本管理、失败处理和数据恢复。",
+   "category": "industry",
+   "category_label": "行业与融资",
+   "tier": "T2",
+   "tags": [
+    "数据"
+   ],
+   "score": 75,
+   "reason": "涉及数据 · 24 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 69.4,
+   "prev_rank": 6,
+   "prev_hot_score": 69.7
   }
  ]
 }

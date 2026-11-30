@@ -216,7 +216,7 @@
   "hot_per_source_max": 5,
   "hot_top": 20,
   "noise_keyword_floor": -25,
-  "noise_keyword_penalty": -5,
+  "noise_keyword_penalty": -10,
   "noise_keywords": [
    "免费领取",
    "free",
@@ -259,7 +259,15 @@
    "special offer",
    "speical offer",
    "cyber sale",
-   "% off"
+   "% off",
+   "casino",
+   "gambling",
+   "lottery",
+   "black friday",
+   "cyber monday",
+   "黑五",
+   "促销",
+   "特卖"
   ],
   "recency": [
    {
