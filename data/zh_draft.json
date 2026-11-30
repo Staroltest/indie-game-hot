@@ -32584,5 +32584,17 @@
   "zh_oneliner": "相机死死锁住玩家坐标会让 2D 浏览器游戏显得生硬卡顿，往相机循环里加四行线性插值代码，就能得到电影般顺滑的跟随效果。",
   "en_title": "The 4-Line Camera Lerp Formula Every HTML5 & AI Game Developer Needs",
   "en_oneliner": "Locking the camera rigidly to the player's position makes 2D browser games feel robotic — four lines of linear interpolation in the camera loop deliver cinematic, smooth follow instead."
+ },
+ "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century": {
+  "zh_title": "腾讯控股的 Yager 申请破产，二十余年动荡项目史落幕",
+  "zh_oneliner": "尽管仍在开发新作且由腾讯控股，这家德国老牌工作室还是向德国当局申请了破产保护，二十多年起伏就此收尾。",
+  "en_title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
+  "en_oneliner": "Despite still working on new projects under Tencent's majority ownership, the veteran German studio has filed for insolvency, closing a turbulent run of more than two decades."
+ },
+ "https://dev.to/karthickgunasekaran/building-a-reusable-interaction-framework-in-unity-gp01-v1-release-1cdj": {
+  "zh_title": "在 Unity 里打造可复用的交互框架——GP01 V1 发布",
+  "zh_oneliner": "作者把自己打磨过的 Unity 交互系统整理成开源框架 GP01 首版发布，拿来就能给游戏里的各类交互逻辑复用。",
+  "en_title": "Building a Reusable Interaction Framework in Unity — GP01 V1 Release",
+  "en_oneliner": "The author has packaged the Unity interaction system he refined through testing into GP01, a reusable open framework now out in its first public release."
  }
 }
