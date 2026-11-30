@@ -32218,5 +32218,35 @@
   "zh_oneliner": "一款为单指实时战斗设计的移动端黑暗奇幻 RPG，现已可在浏览器里直接试玩第一章。",
   "en_title": "Last Torch: a one-finger dark fantasy RPG for mobile, now playable in your browser",
   "en_oneliner": "A first-person dark fantasy RPG built for one-finger real-time combat on mobile — playable in the browser right now."
+ },
+ "https://dev.to/yirenlabs/unity-atlas-cant-fit-sprite-3840x1080-into-2048-and-the-packing-disabled-trap-24e7": {
+  "zh_title": "Unity 图集装不下超大精灵（3840×1080 塞进 2048）与打包禁用陷阱",
+  "zh_oneliner": "从报错里的两个数字出发，讲清 Unity 图集打包器为什么装不下超大精灵，以及打包被禁用时该如何排查。",
+  "en_title": "Unity: \"Atlas can't fit sprite\" (3840x1080 into 2048) and the packing-disabled trap",
+  "en_oneliner": "Starting from the two numbers in the error message, it explains why Unity's atlas packer cannot fit an oversized sprite and how to check whether packing got disabled."
+ },
+ "https://dev.to/yirenlabs/godot-index-pframe-d-is-out-of-bounds-hframes-x-vframes-checked-in-30-seconds-8m1": {
+  "zh_title": "Godot：「Index p_frame = %d is out of bounds」——30 秒核对 hframes 与 vframes",
+  "zh_oneliner": "用报错里的两个数字快速定位问题：Godot 会告诉你请求的帧号和帧格总数，30 秒就能核对 hframes 与 vframes 是否配错。",
+  "en_title": "Godot: \"Index p_frame = %d is out of bounds\" - hframes x vframes, checked in 30 seconds",
+  "en_oneliner": "The two numbers in the error message pinpoint the problem: Godot tells you the requested frame index and the total frame count, so you can verify hframes and vframes in 30 seconds."
+ },
+ "https://dev.to/yirenlabs/why-phaser-says-invalid-texture-atlas-json-hash-given-missing-frames-object-14kb": {
+  "zh_title": "Phaser 报错「Invalid Texture Atlas JSON Hash」：缺失 frames 对象的排查",
+  "zh_oneliner": "Phaser 的报错其实很直白：JSON Hash 解析器先找 frames 对象，缺了它就直接罢工，文章讲清如何对照格式自查。",
+  "en_title": "Why Phaser says \"Invalid Texture Atlas JSON Hash given, missing 'frames' Object\"",
+  "en_oneliner": "Phaser's error is unusually literal: its JSON Hash parser looks for a frames object first and stops without one, and the article shows how to check your format against it."
+ },
+ "https://dev.to/foundrybell/peko-kippu-bows-at-every-stop-4cga": {
+  "zh_title": "PEKO KIPPU：每站都鞠躬的兔子列车长",
+  "zh_oneliner": "一只兔子列车员、一辆晚点的火车，这款免费小游戏在 itch.io 上就能玩。",
+  "en_title": "PEKO KIPPU bows at every stop",
+  "en_oneliner": "A rabbit conductor and a late train — a free little game you can play on itch.io."
+ },
+ "https://www.nintendolife.com/news/2026/11/pokemons-mysterious-social-media-countdown-wraps-up-with-a-very-sweet-music-video": {
+  "zh_title": "宝可梦神秘倒计时落幕，献上一支甜蜜音乐视频",
+  "zh_oneliner": "宝可梦官方的神秘倒计时以一支名为《Evergreen》的音乐视频收尾，粉丝期待的大消息并未出现。",
+  "en_title": "Pokémon's Mysterious Social Media Countdown Wraps Up With A Very Sweet Music Video",
+  "en_oneliner": "The Pokémon Company's mysterious social media countdown ends with a sweet music video called \"Evergreen\" — and no big announcement."
  }
 }
