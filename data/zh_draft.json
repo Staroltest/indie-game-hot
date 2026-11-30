@@ -32248,5 +32248,65 @@
   "zh_oneliner": "宝可梦官方的神秘倒计时以一支名为《Evergreen》的音乐视频收尾，粉丝期待的大消息并未出现。",
   "en_title": "Pokémon's Mysterious Social Media Countdown Wraps Up With A Very Sweet Music Video",
   "en_oneliner": "The Pokémon Company's mysterious social media countdown ends with a sweet music video called \"Evergreen\" — and no big announcement."
+ },
+ "https://80.lv/articles/gta-6-developers-made-3-versions-of-all-item-interactions-for-jason-lucia": {
+  "zh_title": "《GTA 6》为杰森和露西娅的每种物品互动都做了 3 个版本",
+  "zh_oneliner": "两位主角的互动动画各要单独做三遍，这也是角色动画耗时如此之久的原因之一。",
+  "en_title": "GTA 6 Developers Made 3 Versions of All Item Interactions for Jason & Lucia",
+  "en_oneliner": "Each item interaction had to be animated three times over, once per protagonist, which is one reason the character animation took so long."
+ },
+ "https://unity.com/blog/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads": {
+  "zh_title": "从首个投放到 ROAS：Unity Ads 用户获取分步指南",
+  "zh_oneliner": "Unity 官方的免费视频系列加电子书，手把手讲如何搭建投放活动、制作可玩广告并分析广告回报。",
+  "en_title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
+  "en_oneliner": "Unity's free video series and ebook walk through setting up a campaign, building playable ads, and measuring return on ad spend."
+ },
+ "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years": {
+  "zh_title": "Metro 游戏栏目 GameCentral 运营 23 年后停刊",
+  "zh_oneliner": "英国老牌游戏媒体栏目画上句号，23 年的游戏报道就此落幕。",
+  "en_title": "Metro's GameCentral shuts down after 23 years",
+  "en_oneliner": "The long-running UK games section closes after 23 years of coverage."
+ },
+ "https://80.lv/articles/creating-snow-deformation-system-for-large-terrains-in-godot": {
+  "zh_title": "在 Godot 里为大型地形做雪地形变系统",
+  "zh_oneliner": "剧情向生存游戏《Frost Kin》的开发者分享了他在 Godot 中实现大面积雪地踩踏形变的做法。",
+  "en_title": "Creating Snow Deformation System For Large Terrains In Godot",
+  "en_oneliner": "The developer of story-driven survival game Frost Kin explains how he built snow deformation for large terrains in Godot."
+ },
+ "https://dev.to/aplusgamesstudio/procedural-generation-in-games-methods-and-limits-599f": {
+  "zh_title": "游戏中的程序化生成：方法与边界",
+  "zh_oneliner": "从规则加随机种子出发，讲清程序化生成在重玩性、大世界和战利品多样性上的长处与局限。",
+  "en_title": "Procedural Generation in Games: Methods and Limits",
+  "en_oneliner": "A clear rundown of how rule-plus-seed generation powers replayability, large worlds and loot variety, and where it falls short."
+ },
+ "https://dev.to/foundrybell/bell-migaki-polishes-toward-dawn-2gjf": {
+  "zh_title": "《Bell-Migaki》：擦亮铜钟，静候黎明",
+  "zh_oneliner": "一只兔子、一口大钟与耐心：一款免费小游戏已上 itch.io。",
+  "en_title": "Bell-Migaki polishes toward dawn",
+  "en_oneliner": "A rabbit, a great bell and patience: a free little game now on itch.io."
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch-2/dragon-quest-monsters-the-withered-world": {
+  "zh_title": "评测：《勇者斗恶龙 怪物仙境：枯萎的世界》（Switch 2）——可爱治愈的收集之旅，内容稍显单薄",
+  "zh_oneliner": "怪物收集玩法轻松治愈，但整体内容略显单薄，适合喜欢慢慢抓怪的玩家。",
+  "en_title": "Review: Dragon Quest Monsters: The Withered World (Switch 2) - A Cute, Cosy Catch-'Em-All, But A Little Bare",
+  "en_oneliner": "A cute, cosy monster-catching outing that charms but feels a little bare on content."
+ },
+ "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion": {
+  "zh_title": "《Stranger Than Heaven》制作人：争议战斗操作其实是“常识”",
+  "zh_oneliner": "RGG Studio 新作把四肢分别映射到手柄按键，制作人称这套不寻常的格斗操作设计合乎直觉。",
+  "en_title": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
+  "en_oneliner": "RGG Studio's next game maps each limb to a controller button, and its director insists the unusual brawling setup is common sense."
+ },
+ "https://aftermath.site/derelikt-impressions-review": {
+  "zh_title": "本周想玩点低保真恐怖游戏？《Derelikt》值得一试",
+  "zh_oneliner": "一款很有 90 年代味道的低保真恐怖小品，适合本周想换换口味的玩家。",
+  "en_title": "If You Need Something A Little More Lo-Fi To Play This Week, Derelikt Is Pretty Good",
+  "en_oneliner": "A very 90s-flavoured lo-fi horror game worth a look this week."
+ },
+ "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25": {
+  "zh_title": "《燕云十六声》江南扩展 12 月 25 日上线",
+  "zh_oneliner": "武侠开放世界《燕云十六声》的新扩展定档圣诞节，江南篇章即将开启。",
+  "en_title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
+  "en_oneliner": "The wuxia open-world game's Jiangnan expansion arrives on Christmas Day."
  }
 }
