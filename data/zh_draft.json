@@ -31984,5 +31984,77 @@
   "zh_oneliner": "育碧借《黑旗》重制版上线之机办起现实寻宝活动，总奖金高达 50 万美元。",
   "en_title": "Ubisoft Launched a Real-Life Assassin's Creed Black Flag Resynced Hunt with a $500,000 Prize",
   "en_oneliner": "Ubisoft is running a real-life treasure hunt tied to the Assassin's Creed Black Flag remake, with a $500,000 prize pool."
+ },
+ "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party": {
+  "zh_title": "本周 PC 游戏：战锤40K：战争黎明4、Nightdive 重制神偷、雷曼传奇复刻版与一场可能致命的生日派对",
+  "zh_oneliner": "本周值得关注的 PC 新游与重制动态一次看完，从战锤新作到经典潜行游戏的重制都有涉及。",
+  "en_title": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party",
+  "en_oneliner": "A roundup of this week's notable PC releases and remasters, from the new Dawn of War to classic stealth revivals."
+ },
+ "https://indiegamesplus.com/vales-echo-preview": {
+  "zh_title": "《Vale's Echo》：一款讲述死亡之后故事的叙事解谜游戏",
+  "zh_oneliner": "主角死后登上一列开往来世的火车，在解谜与奇异生灵之间展开一段关于死亡的叙事。",
+  "en_title": "‘Vale’s Echo’ is a game about what happens after death",
+  "en_oneliner": "A narrative-driven puzzle game about the afterlife, following Vale onto a train bound beyond death among strange creatures."
+ },
+ "https://www.gcores.com/radios/221870": {
+  "zh_title": "《永生》·上篇：永恒之城的瓦砾中，无穷的迷宫嵌着无穷的迷宫 | 博尔赫斯 迷宫与顿悟 Vol.2",
+  "zh_oneliner": "这期节目沿着博尔赫斯的《永生》走进迷宫与永恒的命题，聊聊有限的生命如何想象无限。",
+  "en_title": "The Immortal, Part 1: In the Ruins of the Eternal City, Endless Mazes Nest Within Endless Mazes | Borges: Mazes and Epiphanies Vol. 2",
+  "en_oneliner": "This episode follows Borges's \"The Immortal\" into the maze and eternity, exploring how finite lives imagine the infinite."
+ },
+ "https://dev.to/joelson91/developing-retro-games-with-python-and-pyxel-part-2-basic-graphics-coordinates-and-colors-f9g": {
+  "zh_title": "用 Python 与 Pyxel 开发复古游戏（下）：基础图形、坐标与颜色",
+  "zh_oneliner": "教程第二篇讲 Pyxel 里画图形的基础：坐标系、调色板与颜色用法，适合刚入门的复古游戏新手。",
+  "en_title": "Developing Retro Games with Python and Pyxel - Part 2: Basic Graphics, Coordinates, and Colors",
+  "en_oneliner": "The second part of this tutorial covers drawing basics in Pyxel: coordinates, palettes, and how colors work."
+ },
+ "https://dev.to/sebastian_sobociski_ff07/i-built-a-geoguessr-style-multiplayer-game-for-a-gta-6-map-on-one-durable-object-31be": {
+  "zh_title": "我用一个 Durable Object 做了 GTA 6 地图版多人猜地点游戏",
+  "zh_oneliner": "作者在一张粉丝自制的 GTA 6 地图上做了多人猜地点小游戏，分享了单 Durable Object 承载整局的架构思路。",
+  "en_title": "I built a GeoGuessr-style multiplayer game for a GTA 6 map on one Durable Object",
+  "en_oneliner": "The author built a multiplayer GeoGuessr-style game on a fan-made GTA 6 map and shares how a single Durable Object hosts the whole session."
+ },
+ "https://dev.to/joelson91/developing-retro-games-with-python-and-pyxel-part-1-getting-started-and-the-game-lifecycle-1fgk": {
+  "zh_title": "用 Python 与 Pyxel 开发复古游戏（上）：上手与游戏生命周期",
+  "zh_oneliner": "面向零基础的入门教程，从搭建第一个 Pyxel 窗口讲起，介绍游戏循环与生命周期的基本概念。",
+  "en_title": "Developing Retro Games with Python and Pyxel - Part 1: Getting Started and the Game Lifecycle",
+  "en_oneliner": "A beginner-friendly introduction to Pyxel that starts with your first window and explains the game loop and lifecycle."
+ },
+ "https://dev.to/codderboxman/-engineering-sub-16ms-browser-games-rendering-pipelines-deterministic-state-and-zero-jank-input-o9b": {
+  "zh_title": "打造 16 毫秒以下的浏览器游戏：渲染管线、确定性状态与零卡顿输入",
+  "zh_oneliner": "文章拆解浏览器游戏要做到 16 毫秒内一帧的关键：渲染管线、确定性状态管理与低延迟输入处理。",
+  "en_title": "Engineering Sub-16ms Browser Games: Rendering Pipelines, Deterministic State, and Zero-Jank Input",
+  "en_oneliner": "This article breaks down what it takes to hit sub-16ms frames in browser games: rendering pipelines, deterministic state, and low-latency input."
+ },
+ "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch": {
+  "zh_title": "攻略：The Game Awards 2026 时间、日期与观看方式",
+  "zh_oneliner": "一年一度的游戏大奖又来了，这篇指南汇总了举办时间与各平台观看渠道。",
+  "en_title": "Guide: The Game Awards 2026: Time, Date & How To Watch",
+  "en_oneliner": "A guide to this year's Game Awards with the date, time, and where to watch it."
+ },
+ "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map": {
+  "zh_title": "Todd Howard 确认《上古卷轴6：Sentinel》故事发生在落锤省，称开发进度“符合预期”",
+  "zh_oneliner": "Todd Howard 首次明确《上古卷轴6》副标题 Sentinel 的舞台是落锤省，并回应了外界对开发进度的疑问。",
+  "en_title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
+  "en_oneliner": "Todd Howard confirms The Elder Scrolls 6: Sentinel is set in Hammerfell and says development is where Bethesda planned it to be."
+ },
+ "https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games": {
+  "zh_title": "“我们要继续做自己文化的作者”：Geogrify 的 Kate Edwards 谈 AI 与游戏未来",
+  "zh_oneliner": "从业三十年的本地化与文化顾问 Kate Edwards 谈 AI 时代里，开发者如何守住游戏的文化表达主动权。",
+  "en_title": "\"We need to remain the authors of our culture\": Geogrify's Kate Edwards on AI and the future of games",
+  "en_oneliner": "Veteran culturalization consultant Kate Edwards talks about how developers can keep authorship of their games' culture in the age of AI."
+ },
+ "https://www.pocketgamer.biz/hot-five-monopoly-go-surpasses-8bn-tencents-earnings-fall-11-and-how-gta-6-is-impacting-mobile": {
+  "zh_title": "本周移动游戏五件事：Monopoly Go 破 80 亿美元、腾讯收入下滑 11%、GTA 6 如何影响手游",
+  "zh_oneliner": "一周移动游戏要闻速览：头部产品的收入里程碑、腾讯财报变化，以及 GTA 6 临近对手游市场的连带影响。",
+  "en_title": "Hot Five: Monopoly Go surpasses $8bn, Tencent’s earnings fall 11%, and how GTA 6 is impacting mobile",
+  "en_oneliner": "A weekly mobile-gaming roundup covering Monopoly Go's $8bn milestone, Tencent's earnings dip, and GTA 6's ripple effects on mobile."
+ },
+ "https://www.blendernation.com/2026/11/30/ancient-egypt-decal-pack-50-relief-designs-for-blender": {
+  "zh_title": "古埃及贴花包：50 款浮雕设计，适用于 Blender",
+  "zh_oneliner": "一套包含 50 款古埃及风格浮雕贴花的 Blender 资源，附带方尖碑、石碑与神庙大门的示例场景。",
+  "en_title": "Ancient Egypt Decal Pack: 50 Relief Designs for Blender",
+  "en_oneliner": "A pack of 50 Egyptian-inspired relief decals for Blender, with PNG maps and example scenes for an obelisk, a tablet, and a temple gateway."
  }
 }
