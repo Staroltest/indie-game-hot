@@ -32554,5 +32554,35 @@
   "zh_oneliner": "Build A Rocket Boy 称有人蓄意破坏《MindsEye》，正通过诉讼追偿，这场风波给独立开发者提了个醒：上线前后的舆论与法律风险同样需要预案。",
   "en_title": "MindsEye Developer Taking The Game's Supposed Saboteurs To Court",
   "en_oneliner": "Build A Rocket Boy claims people sabotaged MindsEye and is suing to recoup debts — a reminder for indie developers that launch-window reputation and legal risks deserve a plan too."
+ },
+ "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week": {
+  "zh_title": "GTA 6 首周占美国 PS5 与全球 Xbox Series 总游玩时长四成以上",
+  "zh_oneliner": "发售首周，GTA 6 拿下美国 PS5 与全球 Xbox Series 超四成的总游玩时长，头部大作对玩家注意力的虹吸效应可见一斑。",
+  "en_title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+  "en_oneliner": "In its launch week, GTA 6 took over 40% of total playtime on PS5 in the US and Xbox Series worldwide — a stark reminder of how a blockbuster can absorb players' attention."
+ },
+ "https://gamedev.net/blogs/entry/2298769-building-dunkball-with-a-small-team-of-ai-agents-android-testers-wanted": {
+  "zh_title": "用一支小型 AI 智能体团队开发 DunkBall：招募安卓测试员",
+  "zh_oneliner": "一位开发者用小型 AI 智能体团队分工写代码、做测试和建网站，开发安卓篮球小游戏 DunkBall，现正招募 12 名测试员参与封闭测试。",
+  "en_title": "Building DunkBall with a small team of AI agents: Android testers wanted",
+  "en_oneliner": "A solo developer is building DunkBall, an Android basketball game, with a small team of AI agents handling code, testing and the website, and is now recruiting 12 testers for its closed test."
+ },
+ "https://www.nintendolife.com/guides/here-are-the-best-24-games-to-check-out-in-nintendos-cyber-deals-eshop-sale-europe": {
+  "zh_title": "指南：任天堂欧洲 eShop“Cyber Deals”特卖值得入手的 24 款游戏",
+  "zh_oneliner": "黑五刚过，任天堂欧洲 eShop 又开“Cyber Deals”特卖，本文挑出其中值得入手的 24 款游戏供参考。",
+  "en_title": "Guide: Here Are The Best 24 Games To Check Out In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+  "en_oneliner": "Right after Black Friday, Nintendo's European eShop has launched its 'Cyber Deals' sale — here are the 24 games from it worth checking out."
+ },
+ "https://80.lv/articles/new-shrek-5-teaser-reveals-character-redesign-for-dragon-gingy-other-creatures": {
+  "zh_title": "新《怪物史莱克 5》预告曝光龙、姜饼人等角色新造型",
+  "zh_oneliner": "《怪物史莱克 5》新预告放出，龙、姜饼人等一众角色以重新设计的造型亮相。",
+  "en_title": "New Shrek 5 Teaser Reveals Character Redesign for Dragon, Gingy & Other Creatures",
+  "en_oneliner": "A new Shrek 5 teaser reveals redesigned looks for Dragon, Gingy and other creatures."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/the-4-line-camera-lerp-formula-every-html5-ai-game-developer-needs-1chk": {
+  "zh_title": "四行相机平滑插值公式，每个 HTML5 与 AI 游戏开发者都用得上",
+  "zh_oneliner": "相机死死锁住玩家坐标会让 2D 浏览器游戏显得生硬卡顿，往相机循环里加四行线性插值代码，就能得到电影般顺滑的跟随效果。",
+  "en_title": "The 4-Line Camera Lerp Formula Every HTML5 & AI Game Developer Needs",
+  "en_oneliner": "Locking the camera rigidly to the player's position makes 2D browser games feel robotic — four lines of linear interpolation in the camera loop deliver cinematic, smooth follow instead."
  }
 }
