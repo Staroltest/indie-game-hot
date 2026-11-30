@@ -31594,5 +31594,11 @@
   "zh_oneliner": "Kiroween 2026 黑客松参赛作品复盘：如何用 Kiro 做一款单人社交推理游戏，除你之外的每个座位都是 AI。",
   "en_title": "Hollow Lantern: building an AI werewolf game where only you remember, with Kiro",
   "en_oneliner": "A Kiroween 2026 hackathon write-up on building a single-player social-deduction game where every other seat is an AI, and how Kiro turned the idea into a playable game."
+ },
+ "https://gamedev.net/blogs/entry/2298765-new-court-coming-amber-pier-android-testers-wanted-to-help-get-it-ready": {
+  "zh_title": "新球场即将上线：Amber Pier——招募 Android 测试玩家协助打磨",
+  "zh_oneliner": "《DunkBall》团队正在为免费 3v3 街机篮球游戏打造海滨球场 Amber Pier，现招募 12 名 Android 测试者参与上线前的打磨。",
+  "en_title": "New court coming: Amber Pier — Android testers wanted to help get it ready",
+  "en_oneliner": "The DunkBall team is building Amber Pier, a beachfront street court for their free 3-on-3 arcade basketball game, and is recruiting 12 Android testers to help polish it before launch."
  }
 }
