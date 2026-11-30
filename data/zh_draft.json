@@ -31492,5 +31492,35 @@
   "zh_oneliner": "深圳游戏产业协会与深圳职业技术大学合办的游戏设计工坊首期交流会举行，校企双方共话游戏创意从立项到研发落地的全流程与长青 IP 打造。",
   "en_title": "Industry and Academia in Dialogue: Exchange on the Full Journey from Game Concept to Launch and Evergreen IP Held Successfully",
   "en_oneliner": "The first session of a game design workshop co-hosted by the Shenzhen Game Industry Association and Shenzhen Polytechnic University brought industry mentors and faculty together to discuss taking a game from concept to launch and building evergreen IP."
+ },
+ "http://www.gamelook.com.cn/2026/11/607476": {
+  "zh_title": "Minimax旗下AI语聊产品“Talkie”因成人内容问题遭苹果全球下架",
+  "zh_oneliner": "Minimax 的 AI 角色语聊产品 Talkie 因成人内容问题被苹果全球下架，给做 AI 陪伴类产品的开发者敲响了内容合规的警钟。",
+  "en_title": "Minimax AI Chat App \"Talkie\" Pulled Globally by Apple Over Adult Content Issues",
+  "en_oneliner": "Minimax AI role-play chat app Talkie was removed from the App Store worldwide over adult-content concerns — a compliance warning for developers building AI companion products."
+ },
+ "http://www.gamelook.com.cn/2026/11/607487": {
+  "zh_title": "育碧要求新立项游戏用AI、不用AI必须给解释！引发员工吐槽",
+  "zh_oneliner": "育碧要求新立项游戏必须用 AI，不用还得书面解释，员工对此颇有怨言，折射出大厂把生成式 AI 变成硬性流程的趋势。",
+  "en_title": "Ubisoft Requires New Game Projects to Use AI — Teams Must Justify Opting Out, Sparking Employee Complaints",
+  "en_oneliner": "Ubisoft now requires new projects to use AI, with teams needing a written explanation to opt out — a sign of generative AI becoming a mandatory pipeline at big studios, and staff are not happy about it."
+ },
+ "https://dev.to/sugukavi/how-to-use-hydrilla-in-blender-bridge-agent-and-mcp-generation-inside-your-scene-31c9": {
+  "zh_title": "如何在 Blender 中使用 Hydrilla：Bridge、Agent 与 MCP，在场景内直接生成内容",
+  "zh_oneliner": "一篇独立教程，讲怎么用 Hydrilla 的 Bridge、Agent 和 MCP 在 Blender 场景里直接做 AI 生成，并附免费速查表与 starter pack。",
+  "en_title": "How to use Hydrilla in Blender: Bridge, Agent, and MCP — generation inside your scene",
+  "en_oneliner": "An independent guide to using Hydrilla Bridge, Agent, and MCP to generate content directly inside your Blender scene, with a free cheat sheet and starter pack included."
+ },
+ "https://dev.to/fiveshieldco/what-90-days-of-ddos-attack-records-on-fivem-game-servers-look-like-nl3": {
+  "zh_title": "FiveM 游戏服务器 90 天 DDoS 攻击记录长什么样",
+  "zh_oneliner": "一家 DDoS 防护服务商公开自家一个季度的 FiveM 服务器攻击记录，呈现真实攻击的规模与模式，供做多人服务器的开发者参考。",
+  "en_title": "What 90 days of DDoS attack records on FiveM game servers look like",
+  "en_oneliner": "A DDoS protection provider shares its own quarterly attack records from FiveM game servers, showing the real scale and patterns of attacks — useful reference for anyone running multiplayer servers."
+ },
+ "https://dev.to/juegostudiosofficial/testing-mobile-multiplayer-on-indian-networks-an-eight-point-qa-checklist-2cic": {
+  "zh_title": "在印度网络上测试移动多人游戏：一份八点 QA 清单",
+  "zh_oneliner": "针对印度拥挤 4G 与弱网环境的移动多人游戏测试清单，帮开发者把办公室 Wi-Fi 上没问题、到真实网络就崩的坑提前排掉。",
+  "en_title": "Testing Mobile Multiplayer on Indian Networks: An Eight-Point QA Checklist",
+  "en_oneliner": "An eight-point QA checklist for testing mobile multiplayer on India's crowded 4G and patchy networks, catching the failures that never show up on office Wi-Fi."
  }
 }
