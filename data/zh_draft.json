@@ -31606,5 +31606,23 @@
   "zh_oneliner": "不重绘、不重编码，直接改写 JFIF APP0 与 PNG pHYs 元数据，在浏览器里给图片无损标上 300 DPI，适合要出打印稿的独立开发者。",
   "en_title": "How to Inject 300 DPI Losslessly Into JPEG & PNG Files in the Browser (JFIF APP0 & PNG pHYs)",
   "en_oneliner": "Instead of redrawing and re-encoding, edit the JFIF APP0 and PNG pHYs metadata directly to tag images at 300 DPI losslessly in the browser — handy for indie devs preparing print-ready art."
+ },
+ "https://gamedev.net/blogs/entry/2298766-making-melee-combat-feel-right-in-a-small-team-action-game-eight-checks-before-you-build-more-enemies": {
+  "zh_title": "小团队动作游戏如何把近战手感做对：扩充敌人前的八项检查",
+  "zh_oneliner": "已有可玩战斗循环的小团队先别急着加敌人，用这份清单先把玩家与敌人的核心交锋手感打磨到位。",
+  "en_title": "Making Melee Combat Feel Right in a Small-Team Action Game: Eight Checks Before You Build More Enemies",
+  "en_oneliner": "A checklist for small teams with a playable combat loop: tune the core player-enemy exchange before producing more enemies, or every new one inherits the same problems."
+ },
+ "https://www.gcores.com/articles/222908": {
+  "zh_title": "《一起搬家吧！Carry On Together》现已上线 Steam，最多四人合伙接单",
+  "zh_oneliner": "物理模拟合作搬家游戏已登陆 Steam，支持单人或最多四人联机接单，和朋友一起经营一家小型搬家公司。",
+  "en_title": "Carry On Together Launches on Steam: Team Up with Up to Four Players to Take Moving Jobs",
+  "en_oneliner": "A physics-based co-op moving game now on Steam, playable solo or with up to four players online as you run a small delivery company together."
+ },
+ "https://www.gcores.com/radios/222905": {
+  "zh_title": "Vol.272.今年最好恐怖新番霸权的10月番",
+  "zh_oneliner": "本期电台聊聊十月番里脱颖而出的恐怖题材新作，以及它每周带来的惊悚看点。",
+  "en_title": "Vol. 272: The Best Horror Anime of the Season — October's Standout New Series",
+  "en_oneliner": "This radio episode talks about the horror anime that stood out among October's new series and the chills it delivers every week."
  }
 }
