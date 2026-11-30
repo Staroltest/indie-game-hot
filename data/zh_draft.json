@@ -31522,5 +31522,35 @@
   "zh_oneliner": "针对印度拥挤 4G 与弱网环境的移动多人游戏测试清单，帮开发者把办公室 Wi-Fi 上没问题、到真实网络就崩的坑提前排掉。",
   "en_title": "Testing Mobile Multiplayer on Indian Networks: An Eight-Point QA Checklist",
   "en_oneliner": "An eight-point QA checklist for testing mobile multiplayer on India's crowded 4G and patchy networks, catching the failures that never show up on office Wi-Fi."
+ },
+ "https://dev.to/onebuttonjohn/i-put-the-rule-in-writing-the-player-never-read-it-5gfh": {
+  "zh_title": "规则写出来了，玩家却从不看",
+  "zh_oneliner": "作者用五天做了同一款单键游戏的六个版本，靠同一位玩家的实测数据复盘：写进游戏里的规则没人读，真正教会玩家的是关卡设计本身。",
+  "en_title": "I Put the Rule in Writing. The Player Never Read It.",
+  "en_oneliner": "In five days the author built six versions of the same one-button game and tested them with one player, showing that written rules go unread — level design, not text, is what actually teaches the player."
+ },
+ "https://www.gcores.com/articles/222903": {
+  "zh_title": "《想要成为影之实力者！Phantom Echoes》简体中文版决定于2027年5月14日发售",
+  "zh_oneliner": "云豹娱乐宣布《影之实力者！Phantom Echoes》中简版与日版同步于 2027 年 5 月 14 日发售，即日起开启预购，典藏版与最新 PV 同步公开。",
+  "en_title": "The Eminence in Shadow: Phantom Echoes Simplified Chinese Edition Launches May 14, 2027",
+  "en_oneliner": "Clouded Leopard Entertainment announced the Simplified Chinese edition of The Eminence in Shadow: Phantom Echoes will launch alongside the Japanese version on May 14, 2027, with pre-orders now open and a collector’s edition revealed."
+ },
+ "https://dev.to/fiveshieldco/hardening-a-redm-server-against-ddos-what-fxserver-gives-you-for-free-and-where-it-stops-137f": {
+  "zh_title": "给 RedM 服务器加固防 DDoS：FXServer 自带了什么，又在哪里力有不逮",
+  "zh_oneliner": "同一套 FXServer 跑 FiveM 与 RedM，作者梳理了哪些防护不用花钱就能做、哪些必须靠外部服务，并坦言自己就是做这行生意的。",
+  "en_title": "Hardening a RedM server against DDoS: what FXServer gives you for free, and where it stops",
+  "en_oneliner": "FiveM and RedM share the same FXServer software, so the author maps out which DDoS protections are free and built in, where they stop, and what needs an outside service — with a disclosure that he sells one."
+ },
+ "https://dev.to/loach2009/pc-engine-cd-bios-devlog-passive-reference-firmware-traces-run-button-hypothesis-and-leaner-ci-388l": {
+  "zh_title": "PC Engine CD BIOS 开发日志：被动追踪参考固件、RUN 键假说与更精简的 CI",
+  "zh_oneliner": "开源 PC Engine CD BIOS 替代项目本周没有新突破，进展在被动观测参考固件、更严格的证据记录和更高效的 CI 上，仍未跑出商业游戏标题画面。",
+  "en_title": "PC Engine CD BIOS Devlog: Passive Reference-Firmware Traces, RUN-Button Hypothesis, and Leaner CI",
+  "en_oneliner": "The open-source PC Engine CD BIOS replacement made no new breakthrough this week; progress went into passive reference-firmware observation, stricter evidence accounting, and a leaner CI pipeline, with no commercial title screen yet."
+ },
+ "http://www.gamelook.com.cn/2026/11/607497": {
+  "zh_title": "游戏大厂猛攻AI，PUBG开发商首曝开源AI大语言模型“Raon-1 Mini”",
+  "zh_oneliner": "PUBG 开发商 Krafton 首次公开自家开源大语言模型 Raon-1 Mini，文章把它放在中美 AI 竞赛、韩国奋力追赶的背景下解读。",
+  "en_title": "Big Game Studios Rush Into AI as PUBG Maker Krafton Unveils Open-Source LLM 'Raon-1 Mini'",
+  "en_oneliner": "PUBG maker Krafton has unveiled its first open-source large language model, Raon-1 Mini, framed against the US-China AI race and South Korea’s push to catch up."
  }
 }
