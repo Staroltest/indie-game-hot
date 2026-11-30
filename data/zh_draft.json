@@ -31660,5 +31660,29 @@
   "zh_oneliner": "本周产业要点：《蓝色星原》首日流水破亿、《异人之下》定档 12 月、魔方新作《狩》首曝，并聊了聊独立游戏如何先活下去。",
   "en_title": "Blue Protocol: Star Resonance Passes 100 Million Yuan on Day One, Under One Person Dated for December, MoreFun's New Title Shou Revealed — Weekly Industry Roundup",
   "en_oneliner": "This week's industry roundup: Blue Protocol: Star Resonance passed 100 million yuan on day one, Under One Person is dated for December, MoreFun revealed its new title Shou — plus notes on how indie developers survive."
+ },
+ "https://dev.to/tobagin/building-openpak-01-why-i-started-building-openpak-4lo7": {
+  "zh_title": "打造 OpenPak（01）：我为什么开始做 OpenPak",
+  "zh_oneliner": "官方联网服务一旦停服，老主机和游戏就会失去联机功能，作者想在不改固件的前提下自建替代网络服务，让不同主机共用一套身份体系。",
+  "en_title": "Building OpenPak 01: Why I started building OpenPak",
+  "en_oneliner": "When official online services shut down, working consoles lose multiplayer and matchmaking, so the author is building a replacement network layer that keeps the original firmware and games while giving different console families a shared identity."
+ },
+ "https://dev.to/muxin4/zero-backend-game-companion-architecture-100-vehicle-db-34x-canvas-car-quiz-6-language-static-5g57": {
+  "zh_title": "零后端游戏伴侣应用架构：100 辆车数据库、3.4 倍速 Canvas 汽车问答与 6 语言静态 SEO",
+  "zh_oneliner": "为 GTA 6 做伴侣网站时作者坚持纯静态、零后端路线，进度存在本地、手机秒开，并总结了客户端多条件筛选数据库等三条实战经验。",
+  "en_title": "Zero-Backend Game Companion Architecture: 100-Vehicle DB, 3.4x Canvas Car Quiz & 6-Language Static SEO",
+  "en_oneliner": "Building a companion site for GTA 6, the author went strictly static-first with zero backend: progress lives locally across four save profiles, everything loads in milliseconds on mobile, and three production-tested patterns are broken down."
+ },
+ "https://dev.to/tapgamehub/building-a-204-game-instant-html5-browser-portal-zero-install-canvas-web-audio-37p8": {
+  "zh_title": "打造 204 款游戏的即点即玩 HTML5 浏览器门户（零安装、Canvas 与 Web Audio）",
+  "zh_oneliner": "204 款 HTML5 游戏全部一秒内加载、无需下载账号，靠 Astro 静态外壳加轻量 Canvas 引擎与程序化 Web Audio 合成实现。",
+  "en_title": "Building a 204-Game Instant HTML5 Browser Portal (Zero Install, Canvas & Web Audio)",
+  "en_oneliner": "A portal of 204 HTML5 games that all load in under a second with zero downloads or accounts, built on a static Astro shell with lightweight Canvas engines and procedural Web Audio synthesis."
+ },
+ "https://dev.to/juegostudiosofficial/building-accessibility-settings-into-your-game-early-an-eight-point-checklist-for-small-uk-teams-40ga": {
+  "zh_title": "尽早把无障碍设置做到游戏里：给英国小型团队的八点清单",
+  "zh_oneliner": "无障碍选项在开发初期规划进 UI 与输入系统远比上线前一个月硬塞便宜，作者给出从按键重映射到菜单定稿前应确认的八项清单。",
+  "en_title": "Building Accessibility Settings Into Your Game Early: An Eight-Point Checklist for Small UK Teams",
+  "en_oneliner": "Accessibility options are far cheaper when planned into the UI and input systems from the start than when bolted on in the final month, and this eight-point checklist covers what small teams should agree before the menus are finalised."
  }
 }
