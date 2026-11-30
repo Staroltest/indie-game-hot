@@ -31822,5 +31822,53 @@
   "zh_oneliner": "汇总近期手游行业的人事变动与晋升消息，涵盖 Outfit7、Unity、Voodoo、Scopely 等多家公司。",
   "en_title": "Jobs digest: moves and promotions at Outfit7, Original, Unity, Azur, Dream, Bit Odd and more",
   "en_oneliner": "A roundup of recent hires, moves and promotions across mobile games, covering Outfit7, Unity, Voodoo, Scopely and more."
+ },
+ "https://dev.to/aiskillsteam/i-built-a-multiplayer-browser-game-with-claude-code-for-31-4jb4": {
+  "zh_title": "用 Claude Code 花 31 美元做了一款多人浏览器游戏",
+  "zh_oneliner": "一位开发者一晚上没手写一行代码，全靠口述加 Claude Code 做出 3D 多人浏览器游戏，Token 总花费 31.44 美元，还附上可复用的提示词流程。",
+  "en_title": "I built a multiplayer browser game with Claude Code for $31",
+  "en_oneliner": "One developer built a 3D multiplayer browser game in a single evening without writing any code by hand, dictating to Claude Code instead, for $31.44 in tokens — and shares the prompts so you can repeat the process."
+ },
+ "https://gamedev.net/blogs/entry/2298767-building-a-replay-system-for-a-racing-game-six-data-decisions-before-you-record-a-lap": {
+  "zh_title": "给赛车游戏做回放系统：录制第一圈之前要先定好的六个数据决策",
+  "zh_oneliner": "回放看似是收尾阶段才加的功能，实则牵动物理、联网、存档、界面与反作弊，提前定好数据格式能省下一个月的返工。",
+  "en_title": "Building a Replay System for a Racing Game: Six Data Decisions Before You Record a Lap",
+  "en_oneliner": "Replays look like a feature you can bolt on near the end, but they touch physics, networking, save data, UI and anti-cheat — settling the data format early can save a month of rework."
+ },
+ "https://dev.to/venkatofficial/why-is-unreal-engine-the-future-of-game-development-2ja": {
+  "zh_title": "为什么说 Unreal Engine 是游戏开发的未来",
+  "zh_oneliner": "文章盘点 Unreal Engine 在画面、实时渲染与开发工具上的优势，认为它是面向下一代游戏体验最具前瞻性的引擎选择。",
+  "en_title": "Why is Unreal Engine the Future of Game Development?",
+  "en_oneliner": "The article surveys Unreal Engine's strengths in graphics, real-time rendering and tooling, arguing it is the most future-ready choice for next-generation games."
+ },
+ "https://dev.to/venkatofficial/how-to-choose-the-right-poker-game-development-company-54fb": {
+  "zh_title": "如何挑选合适的扑克游戏开发公司",
+  "zh_oneliner": "一篇面向外包采购方的选型指南，讲挑选扑克游戏开发商时要看技术、玩法设计与多人架构等能力。",
+  "en_title": "How to Choose the Right Poker Game Development Company",
+  "en_oneliner": "A buyer’s guide to picking a poker game development vendor, covering the technology, game design and multiplayer architecture capabilities to look for."
+ },
+ "https://dev.to/jack_song_638b02c614b3d97/zero-llm-game-ai-building-5-human-like-multiplayer-trivia-bots-in-vanilla-js-plus-fixing-real-3963": {
+  "zh_title": "不用大模型做游戏 AI：用原生 JS 写 5 个拟人化多人答题机器人，顺带修真实的移动端 Safari 崩溃",
+  "zh_oneliner": "作者用零登录的浏览器答题游戏实测发现：玩家半夜也想要多人派对感，而真实移动端用户会立刻暴露桌面端测不出的兼容性 bug。",
+  "en_title": "Zero-LLM Game AI: Building 5 Human-Like Multiplayer Trivia Bots in Vanilla JS (Plus Fixing Real Mobile Safari Crashes)",
+  "en_oneliner": "Lessons from a zero-login browser trivia game: players want a multiplayer party feel even when solo at 1 AM, and real mobile visitors instantly expose compatibility bugs desktop Chrome never shows."
+ },
+ "http://www.chuapp.com/article/291800.html": {
+  "zh_title": "《坦克世界》国际冠军赛的中国选手们：热爱代代相传",
+  "zh_oneliner": "讲中国《坦克世界》选手与老玩家赴重庆看国际冠军赛的故事，记录一代代玩家的热爱如何传承。",
+  "en_title": "Chinese Players at the World of Tanks International Championship: A Love Passed Down Through Generations",
+  "en_oneliner": "The story of Chinese World of Tanks players and veteran fans traveling to Chongqing for the international championship, and how their love for the game passes from one generation to the next."
+ },
+ "http://www.chuapp.com/article/291799.html": {
+  "zh_title": "触乐夜话：写在前往重庆的列车上",
+  "zh_oneliner": "触乐编辑在去重庆看《坦克世界》国际冠军赛的高铁上写下的夜话，聊一路的见闻与期待。",
+  "en_title": "ChuApp Night Talk: Written on the Train to Chongqing",
+  "en_oneliner": "A ChuApp editor's night-talk column written on the high-speed train to Chongqing, on the way to watch the World of Tanks International Championship."
+ },
+ "http://www.gamelook.com.cn/2026/11/607522": {
+  "zh_title": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束",
+  "zh_oneliner": "主打微缩世界与轻社交探索的二游《开放空间》宣布停运，制作人在直播中落泪告别，玩家集体送别。",
+  "en_title": "Producer Weeps on Livestream as Players Say a Collective Goodbye: Open-World Game Shuts Down — Journey’s End",
+  "en_oneliner": "The micro-world, light-social exploration game Open Space announced its shutdown, with the producer in tears on livestream as players said goodbye together."
  }
 }
