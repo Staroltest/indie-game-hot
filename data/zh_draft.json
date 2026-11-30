@@ -31642,5 +31642,23 @@
   "zh_oneliner": "作者让 AI 智能体给陌生的游戏加了一百多个功能，复盘发现不少 bug 其实源于自己给的指令。",
   "en_title": "I let AI agents add 100+ game features to games they'd never seen. A lot of the bugs were mine.",
   "en_oneliner": "The author had AI agents add over a hundred features to games they had never seen, and on review found that many of the bugs came from their own instructions."
+ },
+ "http://www.chuapp.com/article/291795.html": {
+  "zh_title": "在《GTA 6》里，你甚至可以观鸟",
+  "zh_oneliner": "《GTA 6》发售首日收入超 18 亿美元，连观鸟这样的闲暇玩法都被做进了开放世界，值得拆解它如何用细节密度撑起沉浸感。",
+  "en_title": "In GTA 6, You Can Even Go Birdwatching",
+  "en_oneliner": "GTA 6 earned over $1.8 billion on launch day, and even a leisure activity like birdwatching made it into its open world — a case study in how detail density builds immersion."
+ },
+ "https://80.lv/articles/id-software-co-founder-john-romero-says-quake-needs-more-attention": {
+  "zh_title": "id Software 联合创始人 John Romero：Quake 值得更多关注",
+  "zh_oneliner": "id Software 联合创始人 John Romero 呼吁给 Quake 系列更多关注，并肯定了工作室的现状与 Hugo Martin 在《Doom》上的工作，对老 IP 如何焕新有参考价值。",
+  "en_title": "id Software Co-Founder John Romero Says Quake Needs More Attention",
+  "en_oneliner": "id Software co-founder John Romero says the Quake series deserves more attention, while praising the studio's current direction and Hugo Martin's work on Doom — a useful reference for reviving a legacy IP."
+ },
+ "https://www.youxituoluo.com/535103.html": {
+  "zh_title": "《蓝色星原》首日流水破亿，《异人之下》定档12月，魔方新作《狩》首曝｜陀螺周报",
+  "zh_oneliner": "本周产业要点：《蓝色星原》首日流水破亿、《异人之下》定档 12 月、魔方新作《狩》首曝，并聊了聊独立游戏如何先活下去。",
+  "en_title": "Blue Protocol: Star Resonance Passes 100 Million Yuan on Day One, Under One Person Dated for December, MoreFun's New Title Shou Revealed — Weekly Industry Roundup",
+  "en_oneliner": "This week's industry roundup: Blue Protocol: Star Resonance passed 100 million yuan on day one, Under One Person is dated for December, MoreFun revealed its new title Shou — plus notes on how indie developers survive."
  }
 }
