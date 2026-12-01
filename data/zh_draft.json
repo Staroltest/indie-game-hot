@@ -33982,5 +33982,71 @@
   "zh_oneliner": "任天堂公布 Switch 2 星之卡比主题 Joy-Con，配色鲜艳，卡比粉丝可以留意。",
   "en_title": "Nintendo Reveals New Kirby-Themed Joy-Con Controllers For Switch 2",
   "en_oneliner": "Nintendo has revealed a colourful Kirby-themed set of Joy-Con controllers for the Switch 2."
+ },
+ "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock": {
+  "zh_title": "回顾 DromEd 与 ShockEd：打造《Thief》与《System Shock》的工具",
+  "zh_oneliner": "设计师 Marc LeBlanc 回顾 Looking Glass Studios 两款自研编辑器的诞生历程，聊聊当年的工具思路如何塑造了这两款经典游戏。",
+  "en_title": "Behind DromEd and ShockEd: The tools that made Thief and System Shock",
+  "en_oneliner": "Designer Marc LeBlanc looks back at how Looking Glass Studios built its two in-house editors, and how their tooling shaped both classics."
+ },
+ "https://80.lv/articles/animation-supervisor-on-disney-s-hexed-shared-a-fun-live-action-reference-for-the-characters": {
+  "zh_title": "迪士尼《Hexed》动画总监分享趣味真人参考，揭秘角色动作来源",
+  "zh_oneliner": "动画总监 David Stodolny 亲自出镜示范，用自己拍的真人参考讲解片中生物的动作设计。",
+  "en_title": "Animation Supervisor on Disney's Hexed Shared a Fun Live-Action Reference for the Characters",
+  "en_oneliner": "Animation supervisor David Stodolny filmed himself acting out the creatures' movements to show how the live-action reference shaped the film's animation."
+ },
+ "https://www.gcores.com/radios/222858": {
+  "zh_title": "GTA6：与黑客同行 | 玩家说法 S2 Vol.0",
+  "zh_oneliner": "新一季开篇聊 GTA6 发售前后 Rockstar 与黑客 Cyberleek 的攻防拉锯，回顾这场从官宣前就开始的漫长较量。",
+  "en_title": "GTA 6: Walking with Hackers | Players' Talk S2 Vol.0",
+  "en_oneliner": "The new season opens with the back-and-forth between Rockstar and hacker Cyberleek around GTA 6's launch, retracing a long-running battle that began before the game was even announced."
+ },
+ "https://dev.to/aplusgamesstudio/push-notifications-for-mobile-games-what-works-1b8h": {
+  "zh_title": "手游推送通知怎么做才有效",
+  "zh_oneliner": "等玩家真正玩进去再请求推送权限，讲清能得到什么，之后只发少量、贴合玩家进度的消息，效果才最好。",
+  "en_title": "Push Notifications for Mobile Games: What Works",
+  "en_oneliner": "Ask for notification permission only after players are hooked, explain what they'll get, and then send few messages tied to their own progress."
+ },
+ "https://dev.to/jack_song_638b02c614b3d97/how-we-dropped-real-user-mobile-cls-from-0326-to-0058-and-fixed-an-async-start-button-race-46n5": {
+  "zh_title": "零框架浏览器游戏实战：把真实用户移动端 CLS 从 0.326 降到 0.058，并修掉开始按钮的异步竞态",
+  "zh_oneliner": "一篇无框架浏览器游戏的性能手记，讲移动端弱网下首屏与开始按钮的卡顿从何而来，以及怎样一步步把 CLS 压下来并修掉竞态问题。",
+  "en_title": "How We Dropped Real-User Mobile CLS from 0.326 to 0.058 and Fixed an Async Start-Button Race Condition in Zero-Framework Browser Games",
+  "en_oneliner": "A hands-on performance diary for zero-framework browser games, tracing mobile first-paint jank and a start-button race under flaky connections, and how the CLS was brought down step by step."
+ },
+ "https://dev.to/andystanly/write-your-own-keybind-table-instead-of-borrowing-one-from-another-game-1hao": {
+  "zh_title": "别照搬别人的键位表，自己写一份才靠谱",
+  "zh_oneliner": "网上流传的键位表看着权威，照着用却可能在关键时刻按出无效键，作者建议按自己游戏的实际操作重新整理一份。",
+  "en_title": "Write Your Own Keybind Table Instead of Borrowing One From Another Game",
+  "en_oneliner": "Keybind tables floating around online look authoritative but can leave you pressing dead keys mid-fight, so the author argues for building one from your own game's actual controls."
+ },
+ "https://dev.to/edwardlorian/30-free-zero-blur-2d-boss-fight-pixel-fx-sprite-sheets-godot-4-unity-scripts-0-cc0-1opf": {
+  "zh_title": "30 套免费无模糊 2D Boss 战像素特效精灵表，附 Godot 4 与 Unity 脚本（CC0）",
+  "zh_oneliner": "一套免费的 Boss 战像素特效素材包，含等离子炮、旋转镰刀斩击等 30 组效果，附 Godot 4 和 Unity 脚本，开源协议可自由使用。",
+  "en_title": "30 Free Zero-Blur 2D Boss Fight Pixel FX Sprite Sheets + Godot 4 & Unity Scripts ($0+ CC0)",
+  "en_oneliner": "A free pack of 30 boss-fight pixel effects, from plasma railguns to spinning scythe slashes, bundled with Godot 4 and Unity scripts under a CC0 license."
+ },
+ "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2": {
+  "zh_title": "《Kirby and the World Beyond》Switch 2 版将采用游戏钥匙卡形式发售",
+  "zh_oneliner": "新作确认 2027 年 3 月 4 日发售，实体版将以游戏钥匙卡形式推出，售价仍高于数字版。",
+  "en_title": "Kirby And The World Beyond Will Be A Game-Key Card On Switch 2",
+  "en_oneliner": "The new Kirby title launches on 4 March 2027, with its physical edition shipping as a game-key card that still costs more than the digital version."
+ },
+ "https://www.pcgamer.com/games/call-of-duty/the-making-of-infinite-warfare-call-of-dutys-most-daring-and-downvoted-campaign-i-think-that-the-folks-at-infinity-ward-probably-thought-i-was-a-little-crazy-when-i-came-in": {
+  "zh_title": "《使命召唤：无限战争》幕后：系列最大胆、也被踩得最狠的战役是怎样做出来的",
+  "zh_oneliner": "回顾当年这部叫好不叫座的《使命召唤》战役，聊聊它为何生不逢时，以及制作团队当时的取舍。",
+  "en_title": "The making of Infinite Warfare, Call of Duty's most daring and downvoted campaign: 'I think that the folks at Infinity Ward probably thought I was a little crazy when I came in'",
+  "en_oneliner": "A behind-the-scenes look at the underappreciated Call of Duty campaign, why it landed flat on arrival, and the calls its team made along the way."
+ },
+ "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform": {
+  "zh_title": "The Sandbox Studio 上线：AI 原生多人游戏创作平台",
+  "zh_oneliner": "Animoca Brands 推出 AI 原生多人游戏创作平台，帮创作者把原型快速做成可发布的游戏。",
+  "en_title": "The Sandbox Studio launches as AI-native multiplayer game creation platform",
+  "en_oneliner": "Animoca Brands has launched an AI-native multiplayer game creation platform to help creators turn prototypes into published games."
+ },
+ "https://gamedevjs.com/articles/ai-browser-game-development-useful-help": {
+  "zh_title": "做浏览器游戏时，怎样才能从 AI 那里得到真正有用的帮助",
+  "zh_oneliner": "用 AI 做浏览器游戏的实用方法：把任务拆小、每步做出可玩的检查点，做完代码评审和有效测试再继续加功能。",
+  "en_title": "How to get useful help from AI when building browser games",
+  "en_oneliner": "A practical way to build browser games with AI: break work into small tasks, reach a playable checkpoint at each step, and review code and test meaningfully before adding more."
  }
 }
