@@ -33034,5 +33034,17 @@
   "zh_oneliner": "为庆祝成立 40 周年，Bethesda 启用了致敬早期作品开机画面的复古风 Logo，并确认它将沿用到今后所有游戏发行中。",
   "en_title": "Bethesda's New Retro-Style Logo Will Appear In Its Future Game Releases",
   "en_oneliner": "Marking its 40th anniversary, Bethesda has adopted a retro logo inspired by its early startup screens and confirmed it will appear in all future game releases."
+ },
+ "https://dev.to/motionclerk/your-presence-is-requested-bring-a-3d-character-take-it-home-moving-4435": {
+  "en_title": "Your presence is requested. Bring a 3D character. Take it home moving.",
+  "zh_oneliner": "不用装软件，在浏览器里就能给 3D 角色绑骨骼、做动画：上传模型、加好动作，导出后直接放进自己的游戏项目。",
+  "zh_title": "Motion Clerk：浏览器里给 3D 角色绑骨骼、做动画，导出就能用进自己的项目",
+  "en_oneliner": "No install needed: rig and animate a 3D character right in the browser — upload a model, add motion, and export it ready to drop into your own project."
+ },
+ "https://dev.to/yirenlabs/invalid-texture-atlas-json-hash-in-godot-4-what-the-numbers-actually-mean-2m5": {
+  "en_title": "Invalid Texture Atlas JSON Hash in Godot 4 — what the numbers actually mean",
+  "zh_oneliner": "Godot 4 里精灵表动画罢工，常和图集哈希校验有关；这篇文章把报错里的数字逐个拆开，解释它们各自代表什么，帮你定位问题出在图集还是帧数据。",
+  "zh_title": "Godot 4 纹理图集 JSON 哈希无效：报错里的数字到底是什么意思",
+  "en_oneliner": "When a sprite sheet stops animating in Godot 4, the atlas hash check is often the culprit; this post breaks down each number in the error message to help you tell whether the atlas or the frame data is at fault."
  }
 }
