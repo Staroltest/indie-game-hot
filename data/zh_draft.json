@@ -34252,5 +34252,29 @@
   "zh_oneliner": "Aftermath 的评论文章认为，《GTA VI》里的 Port Gellhorn 是美国被辜负的小镇的缩影，也是佛罗里达诸多已消失真实地点的时光胶囊。",
   "en_title": "GTA VI's Port Gellhorn Is America",
   "en_oneliner": "An Aftermath essay argues that GTA VI's Port Gellhorn stands in for every town America has failed and serves as a time capsule of real Florida locations that no longer exist."
+ },
+ "https://dev.to/antgamesai/space-survivor-roguelite-browser-game-when-your-weapons-are-worlds-in-orbit-around-you-2iia": {
+  "zh_title": "太空幸存者 Roguelite 网页游戏：当你的武器是环绕你的星球",
+  "zh_oneliner": "免费浏览器幸存者类游戏《STAR AGAINST THE DARK》里你扮演一颗新生恒星，点燃的行星化作环绕轨道的武器，文章拆解了这种“轨道武器”设计如何改变幸存者类玩法的节奏与构筑选择。",
+  "en_title": "Space survivor roguelite browser game: when your weapons are worlds in orbit around you",
+  "en_oneliner": "In the free browser survivor-like STAR AGAINST THE DARK you play a newborn star whose kindled worlds orbit you as weapons, and the post breaks down how that orbital-weapon design changes the pacing and build choices of the genre."
+ },
+ "https://dev.to/arhan_khan/build-a-connect-four-game-with-javascript-3177": {
+  "zh_title": "用 JavaScript 做一个四子棋游戏",
+  "zh_oneliner": "从 7×6 棋盘的数组表示到四方向胜负判定，这篇新手向教程手把手带你用 JavaScript 实现四子棋，顺带讲透网格扫描这个游戏编程里最常用的模式。",
+  "en_title": "Build a Connect Four Game with JavaScript",
+  "en_oneliner": "A beginner-friendly tutorial that builds Connect Four in JavaScript from a 7x6 array board to four-direction win detection, teaching the grid-scanning pattern that underpins much of game programming."
+ },
+ "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1": {
+  "zh_title": "Xbox Game Pass 2026 年 12 月第一波新增游戏：《There Are No Ghosts at the Grand》《Schedule I》等",
+  "zh_oneliner": "Xbox 公布 2026 年最后一批 Game Pass 新增阵容，包括《There Are No Ghosts at the Grand》《Schedule I》和《Doki Doki Literature Club Plus!》等，独立游戏仍是这波名单里的亮点。",
+  "en_title": "Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More",
+  "en_oneliner": "Xbox announced its final Game Pass additions of 2026, including There Are No Ghosts at the Grand, Schedule I and Doki Doki Literature Club Plus!, with indies still prominent in the lineup."
+ },
+ "https://www.blendernation.com/2026/12/01/the-tzusoo-way-blender-org-user-story-on-creatures-that-become-living-sculptures": {
+  "zh_title": "TZUSOO 之道：Blender 官方用户故事——让生物成为活的雕塑",
+  "zh_oneliner": "Blender 官方用户故事专访艺术家 TZUSOO，聊她如何用 Blender 做出《Agarmon Encyclopedia》里长满青苔的生物雕塑，再把它们带回 Blender 继续生长。",
+  "en_title": "The TZUSOO Way: Blender.org User Story on creatures that become living sculptures",
+  "en_oneliner": "Blender's official User Story interviews artist TZUSOO on Agarmon Encyclopedia, a project where creatures born in Blender become living moss sculptures and then return to Blender again."
  }
 }
