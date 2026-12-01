@@ -33802,5 +33802,53 @@
   "zh_oneliner": "一款免费 Blender 插件把 NVIDIA 的 DLSS 5 神经渲染实时带进视口和最终渲染，做游戏美术预览时能提前看到接近实机的光影质感。",
   "en_title": "Free DLSS 5 Linker in Blender Viewport",
   "en_oneliner": "A free Blender add-on brings NVIDIA's DLSS 5 neural rendering into the viewport and final renders live, so game artists can preview near-in-game lighting while they work."
+ },
+ "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5": {
+  "zh_title": "在 Unreal Engine 5 中打造一棵神秘蘑菇树",
+  "zh_oneliner": "作者拆解了如何用大小对比与有机纹理，在 UE5 里做出一棵形态独特的魔法蘑菇树。",
+  "en_title": "Creating a Mystical Mushroom Tree in Unreal Engine 5",
+  "en_oneliner": "The author breaks down how big-medium-small contrast and organic textures bring a magical mushroom tree to life in UE5."
+ },
+ "https://80.lv/articles/the-savemasseffect-initiative-helped-preserve-bioware-s-archives-despite-ea-erasing-them-forever": {
+  "zh_title": "#SaveMassEffect 行动抢救了 BioWare 档案，尽管 EA 已将其永久删除",
+  "zh_oneliner": "EA 抹去了 BioWare 自 2008 年起的博客历史，玩家自发行动赶在删除前把这些资料保存了下来。",
+  "en_title": "The #SaveMassEffect Initiative Helped Preserve BioWare's Archives Despite EA Erasing Them Forever",
+  "en_oneliner": "As EA wiped BioWare's blog history dating back to 2008, fans of the #SaveMassEffect initiative preserved the posts before they vanished."
+ },
+ "https://www.gcores.com/articles/222965": {
+  "zh_title": "不止于流量曝光：国产游戏出海，如何在海外直播间被看懂？",
+  "zh_oneliner": "出海买量越来越难，文章结合上半年出海收入数据，聊国产游戏怎样在海外直播间真正讲明白自己。",
+  "en_title": "Beyond Traffic: How Can Chinese Games Make Themselves Understood in Overseas Livestreams?",
+  "en_oneliner": "With user acquisition getting harder despite strong overseas revenue, the piece looks at how Chinese games can present themselves clearly in foreign livestreams."
+ },
+ "https://dev.to/mohamedgado/a-silkroad-bot-built-into-the-game-client-karvas-macro-vs-phbot-1b2": {
+  "zh_title": "把 Silkroad 外挂做进游戏客户端：Karva 的 Macro+ 对比 phBot",
+  "zh_oneliner": "作者对比了自己为私服内置的宏工具与老牌 phBot，聊把自动化直接做进客户端的做法。",
+  "en_title": "A Silkroad bot built into the game client: Karva's Macro+ vs phBot",
+  "en_oneliner": "The author compares Macro+, the automation tool built into his own private-server client, with the long-running phBot."
+ },
+ "https://dev.to/eon8games/i-shipped-my-solo-mobile-games-in-30-languages-and-app-store-review-caught-the-mojibake-i-missed-1dmh": {
+  "zh_title": "我把独立手游发到了 30 种语言，App Store 审核帮我抓住了漏掉的乱码",
+  "zh_oneliner": "一位韩国独立开发者分享了把三款手游做到 30 种语言的实战经验，以及审核环节如何帮他发现乱码问题。",
+  "en_title": "I shipped my solo mobile games in 30 languages, and App Store review caught the mojibake I missed",
+  "en_oneliner": "A solo developer from Korea shares how he shipped three mobile games in 30 languages, and how App Store review caught the garbled text he had missed."
+ },
+ "https://dev.to/atelier10e/how-to-make-a-godot-4-spriteframes-tres-from-a-sprite-sheet-aa8": {
+  "zh_title": "如何用精灵表在 Godot 4 里制作 SpriteFrames（.tres）",
+  "zh_oneliner": "一篇简短教程：给 AnimatedSprite2D 新建 SpriteFrames，用“从精灵表添加帧”按行列切出动画帧。",
+  "en_title": "How to make a Godot 4 SpriteFrames (.tres) from a sprite sheet",
+  "en_oneliner": "A short tutorial on creating SpriteFrames from a sprite sheet in Godot 4 using AnimatedSprite2D's frame import."
+ },
+ "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-launch-trailer-drops": {
+  "zh_title": "《雷顿教授与蒸汽新世界》发售预告片放出",
+  "zh_oneliner": "Level-5 放出了《雷顿教授与蒸汽新世界》的发售预告，游戏将于 12 月 10 日发售。",
+  "en_title": "Professor Layton And The New World Of Steam Launch Trailer Drops",
+  "en_oneliner": "Level-5 has released a launch trailer for Professor Layton and The New World of Steam, ahead of its December 10 launch."
+ },
+ "https://www.pocketgamer.biz/fenris-creations-cuts-reykjavk-team-and-proposes-london-layoffs": {
+  "zh_title": "Fenris Creations 裁撤雷克雅未克团队，并提议伦敦裁员",
+  "zh_oneliner": "《EVE Online》开发商 Fenris Creations 正在缩减雷克雅未克团队，并提议裁撤伦敦工作室的部分岗位。",
+  "en_title": "Fenris Creations cuts Reykjavík team and proposes London layoffs",
+  "en_oneliner": "The Eve Online developer is downsizing its Reykjavík team and proposing job cuts at its London studio."
  }
 }
