@@ -33478,5 +33478,83 @@
   "zh_oneliner": "宝可梦 30 周年联名不停，手机壳品牌 Casetify 加入合作，推出宝可梦主题手机壳与配件，IP 联名周边又添一例。",
   "en_title": "Pokémon Teams Up With Casetify On A New Line Of Phone Cases And Accessories",
   "en_oneliner": "The Pokémon 30th anniversary collaborations continue, with phone case brand Casetify launching a Pokémon-themed line of cases and accessories."
+ },
+ "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio": {
+  "zh_title": "Fenris Creations 裁减雷克雅未克团队，伦敦工作室也拟跟进",
+  "zh_oneliner": "《EVE Online》开发商 Fenris Creations 宣布裁员以求在行业持续动荡中站稳脚跟，伦敦工作室也在拟议裁员之列。",
+  "en_title": "Fenris Creations reduces headcount in Reykjavik, similar plans proposed for London studio",
+  "en_oneliner": "EVE Online developer Fenris Creations is cutting staff to stay on a sustainable footing amid continued industry uncertainty, with its London studio also facing proposed reductions."
+ },
+ "https://www.rockpapershotgun.com/star-wars-eclipse-team-hit-by-quantic-dreams-ongoing-layoffs-following-the-closure-of-spellcasters-chronicles": {
+  "zh_title": "Quantic Dream 持续裁员波及《星球大战：Eclipse》团队，此前《Spellcasters Chronicles》已停运",
+  "zh_oneliner": "Quantic Dream 在关闭免费 MOBA《Spellcasters Chronicles》后继续裁员，尽管此前承诺不受影响，《星球大战：Eclipse》团队如今也被波及。",
+  "en_title": "Star Wars Eclipse team hit by Quantic Dream's ongoing layoffs, following the closure of Spellcasters Chronicles",
+  "en_oneliner": "Quantic Dream's ongoing layoffs have now reached the Star Wars Eclipse team, despite earlier assurances it would be unaffected, following the shutdown of its free-to-play MOBA Spellcasters Chronicles."
+ },
+ "https://80.lv/articles/you-ll-want-to-live-inside-this-peaceful-blender-animation": {
+  "zh_title": "这段治愈的 Blender 动画让人想住进去",
+  "zh_oneliner": "Daniel Abrams 带来又一部氛围感拉满的 Blender 动画作品，并拆解了自己的制作思路。",
+  "en_title": "You'll Want to Live Inside This Peaceful Blender Animation",
+  "en_oneliner": "Daniel Abrams returns with another atmospheric Blender animation and breaks down how he made it."
+ },
+ "https://dev.to/teki_solves_fb72717580279/phaser-4-throw-a-grenade-that-lands-exactly-on-the-cursor-4p7k": {
+  "zh_title": "Phaser 4：让手雷精准落在鼠标指向的位置",
+  "zh_oneliner": "一篇实战教程拆解了两种让抛物线手雷每次都准确命中点击位置的做法，并附可直接上手的在线演示。",
+  "en_title": "Phaser 4: Throw a Grenade That Lands Exactly on the Cursor",
+  "en_oneliner": "A hands-on tutorial breaks down two clean ways to make an arcing grenade land exactly where the player clicks, with a live demo to try."
+ },
+ "https://www.nintendolife.com/news/2026/12/attack-on-titan-3-demo-is-now-available-complete-with-free-in-game-item": {
+  "zh_title": "《进击的巨人 3》试玩版已上线，附赠免费游戏内道具",
+  "zh_oneliner": "距 Switch 2 版《进击的巨人 3》发售还有十天，免费试玩版已上架 eShop，可提前体验与兽之巨人的对决。",
+  "en_title": "Attack On Titan 3 Demo Is Now Available, Complete With Free In-Game Item",
+  "en_oneliner": "With ten days to go before Attack on Titan 3 launches on Switch 2, a free demo is now on the eShop, offering a first taste of the Titan battles including a fight against the Beast Titan."
+ },
+ "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products": {
+  "zh_title": "Voodoo 与 Hungry Studio 纷纷推出自家广告产品",
+  "zh_oneliner": "继 Miniclip 之后，又有两家头部手游发行商把自家广告技术开放给外部业务，手游广告赛道竞争加剧。",
+  "en_title": "Voodoo and Hungry Studio have launched their own ad products",
+  "en_oneliner": "Two more major mobile publishers are opening up their ad technology to outside businesses, following Miniclip into the adtech arena."
+ },
+ "https://mcvuk.com/business-news/guest-post-how-creator-andrea-kxttydrea-is-taking-a-background-in-roblox-development-into-cross-platform-multiplayer-with-cloudkraft": {
+  "zh_title": "【客座文章】创作者 Andrea（kxttydrea）如何把 Roblox 开发经验带进跨平台多人游戏 Cloudkraft",
+  "zh_oneliner": "一位从 Roblox 起步的创作者分享了自己转向跨平台多人游戏 Cloudkraft 的经历，对想跨平台发展的独立开发者有参考价值。",
+  "en_title": "[Guest post] How creator Andrea (kxttydrea) is taking a background in Roblox development into cross-platform multiplayer with Cloudkraft",
+  "en_oneliner": "A creator who started in Roblox development shares how she is moving into cross-platform multiplayer with Cloudkraft, offering a useful reference for indies thinking about going cross-platform."
+ },
+ "https://mcvuk.com/business-news/guest-post-could-a-unique-combination-of-high-performance-games-engineering-and-defence-expertise-help-solve-some-of-the-uks-toughest-defence-challenges": {
+  "zh_title": "【客座文章】游戏高性能工程与国防专长结合，能否破解英国最棘手的国防难题？",
+  "zh_oneliner": "一篇客座文章探讨游戏行业的高性能工程经验如何与国防技术结合，为独立开发者展示了游戏技术跨界应用的另一种可能。",
+  "en_title": "Could a unique combination of high-performance games engineering and defence expertise help solve some of the UK’s toughest defence challenges?",
+  "en_oneliner": "A guest post explores how high-performance games engineering could combine with defence expertise to tackle some of the UK's toughest defence challenges, showing another way game technology can cross over into other industries."
+ },
+ "http://www.chuapp.com/article/291803.html": {
+  "zh_title": "《星球大战：银河赛车手》：“火爆狂飙”与“极品飞车”的老将归来",
+  "zh_oneliner": "星战赛车游戏空白 24 年后，Fuse 工作室带来《星球大战：银河赛车手》，主创源自 Criterion 的 Burnout 与极品飞车班底，街机竞速的老味道又回来了。",
+  "en_title": "Star Wars: Galactic Racer: The Burnout and Need for Speed Veterans Return",
+  "en_oneliner": "After a 24-year gap in Star Wars racing games, Fuse Games' Star Wars: Galactic Racer brings back arcade speed, led by veterans of Burnout and Need for Speed from Criterion."
+ },
+ "http://www.chuapp.com/article/291802.html": {
+  "zh_title": "触乐夜话：怎么都不舒服",
+  "zh_oneliner": "一篇生活随笔，作者搬家后被过猛的暖气和干燥折腾得浑身不自在，像《饥荒》里的小人一样不停换装备御寒。",
+  "en_title": "ChuApp Night Talk: Nothing Feels Right",
+  "en_oneliner": "A lifestyle essay about moving house and being tormented by overzealous heating and dry air, feeling like the hapless survivor in Don't Starve, constantly swapping gear to stay warm."
+ },
+ "https://dev.to/zumixvideo/planning-your-first-in-game-week-in-witchbrook-without-wasting-it-2128": {
+  "zh_title": "《Witchbrook》开局第一周怎么规划才不浪费时间",
+  "zh_oneliner": "一篇实用的开局攻略，按官方已确认的信息排好《Witchbrook》第一周的优先级：先认路再开系统，少走弯路。",
+  "en_title": "Planning your first in-game week in Witchbrook without wasting it",
+  "en_oneliner": "A practical opening-week guide for Witchbrook, ordered by what the studio has actually confirmed: learn the town first, then the systems, and waste no time."
+ },
+ "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo": {
+  "zh_title": "Helix 广告网络向全体手游发行商开放，结束三年 Voodoo 内部运营",
+  "zh_oneliner": "Voodoo 旗下的游戏广告网络 Helix 在内部运营三年后正式独立对外开放，所有发行商同规则竞争，合作数据与 Voodoo 工作室隔离存放。",
+  "en_title": "Helix opens ad network to mobile game publishers after three years at Voodoo",
+  "en_oneliner": "Voodoo-owned gaming ad network Helix has opened its services to all mobile game publishers after three years operating inside its parent company, now running as a separate entity with all publishers competing under the same rules."
+ },
+ "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin": {
+  "zh_title": "下一代 GeForce 显卡初露端倪，爆料称 RTX Rubin 已在筹备中",
+  "zh_oneliner": "爆料显示英伟达下一代 GeForce 显卡 RTX Rubin 已有动向，虽然目前透露的信息还很少。",
+  "en_title": "Next-gen GeForce cards flicker into view – leaker suggests plans are afoot for RTX Rubin",
+  "en_oneliner": "A leak suggests plans are afoot for Nvidia's next-gen GeForce cards, the RTX Rubin series, though details remain scarce for now."
  }
 }
