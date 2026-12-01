@@ -34510,5 +34510,29 @@
   "zh_oneliner": "Caves of Qud 的两位联合创作者聊起新 DLC：持枪的狗、无手纹身与一棵犯罪之树的悲剧，怪诞程度再上一个台阶。",
   "en_title": "'We are getting more deranged': Caves of Qud's upcoming DLC is letting its devs get even weirder",
   "en_oneliner": "Caves of Qud's co-creators talk about the upcoming DLC's dogs with guns, handless tattooing, and the tragedy of a sinning tree, letting the devs get even weirder."
+ },
+ "https://godotengine.org/article/godot-apple-vision-pro": {
+  "zh_title": "Godot 支持 Apple Vision Pro",
+  "zh_oneliner": "Godot 4.8 起，XR 项目可原生运行在 Apple Vision Pro（M2 与 M5）上，无论移植旧项目还是从零开始都能直接上手。",
+  "en_title": "Godot for Apple Vision Pro",
+  "en_oneliner": "Starting with Godot 4.8, XR projects run natively on Apple Vision Pro (M2 and M5), whether you're porting an existing project or starting from scratch."
+ },
+ "https://dev.to/yirenlabs/invalid-texture-atlas-json-hash-given-missing-frames-object-20ej": {
+  "zh_title": "纹理图集 JSON 哈希报错“缺少 frames 对象”解析",
+  "zh_oneliner": "拆解 PixiJS 纹理图集 JSON 哈希解析器在缺少 frames 对象时报错的来龙去脉，帮你快速定位图集格式哪里出了问题。",
+  "en_title": "Invalid Texture Atlas JSON Hash given, missing 'frames' Object",
+  "en_oneliner": "A walkthrough of why PixiJS's JSON hash parser throws the missing-'frames' error, and how to track down the malformed atlas."
+ },
+ "https://godotengine.org/article/rendering-cpu-optimizations": {
+  "zh_title": "优化渲染器的 CPU 端代码",
+  "zh_oneliner": "Godot 团队用两个实战案例讲清渲染器 CPU 优化的完整流程，从定位瓶颈到复测验证，动画 Polygon2D 一例就把帧率从 28 帧提到了 83 帧。",
+  "en_title": "Optimizing CPU-side Rendering Code",
+  "en_oneliner": "The Godot team walks through the full CPU optimization workflow for the renderer with two real cases — one animated Polygon2D fix alone lifted the frame rate from 28 to 83 FPS."
+ },
+ "https://newsletter.gamediscover.co/p/how-horses-of-hoofprint-bay-rode": {
+  "zh_title": "《Hoofprint Bay 的马匹》如何靠小众题材卖出 5 万份",
+  "zh_oneliner": "一款小众马场经营游戏如何靠精准定位卖出 5 万份，顺带聊聊“不存在单一主流文化”这回事。",
+  "en_title": "How Horses Of Hoofprint Bay rode a niche to 50k sales",
+  "en_oneliner": "How a niche horse-stable management game rode precise positioning to 50,000 sales — plus a reminder that there is no monoculture."
  }
 }
