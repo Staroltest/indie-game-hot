@@ -33124,5 +33124,17 @@
   "zh_oneliner": "Square Enix 为庆祝《歧路旅人》系列 8 周年，给《歧路旅人 0》带来免费更新：新居民入住，还有一位隐藏 Boss 等你挑战。",
   "en_title": "Octopath Traveler 0 Free Update Launches This Week, Adds New Residents And Secret Boss",
   "en_oneliner": "To mark the Octopath Traveler series' 8th anniversary, Square Enix is rolling out a free update for Octopath Traveler 0, adding new residents and a secret boss to take on."
+ },
+ "https://indienova.com/indie-game-news/nova-post-2026-48": {
+  "zh_title": "诺娃独立游戏通讯 2026-#48",
+  "zh_oneliner": "本期通讯精选了 indienova 站内近期新增的会员游戏与开发日志，帮开发者快速扫一遍国内独立游戏圈的新动向。",
+  "en_title": "Nova Indie Game Newsletter 2026-#48",
+  "en_oneliner": "This issue rounds up recently added member games and devlogs from indienova, a quick scan of what's new in China's indie scene."
+ },
+ "https://dev.to/hibiki_designd_56247e3c4/your-licence-notice-is-probably-inside-the-file-not-next-to-it-3jen": {
+  "zh_title": "许可证声明很可能藏在文件里面，而不是放在文件旁边",
+  "zh_oneliner": "作者上午提了个关于 Godot 插件许可证的 bug，十分钟后就撤回了——多数许可证审计都栽在同一个地方，这篇讲的是怎么避免踩这个坑。",
+  "en_title": "Your licence notice is probably inside the file, not next to it",
+  "en_oneliner": "The author filed a bug report about a Godot plugin's licence, then retracted it ten minutes later — most licence audits fail the same way, and this piece explains how to avoid that trap."
  }
 }
