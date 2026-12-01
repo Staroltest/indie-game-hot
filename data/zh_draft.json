@@ -34600,5 +34600,35 @@
   "zh_oneliner": "一位数据分析师用 Take-Two 的财报与统计数据拆解 GTA VI 发售后的商业表现，从财务与娱乐经济角度复盘这款十年一遇的现象级作品的生意经。",
   "en_title": "GTA VI: THE DATA BEHIND THE HYPE",
   "en_oneliner": "A data analyst breaks down GTA VI's commercial performance using Take-Two's financial filings and statistics, examining the business behind the decade's biggest launch from a financial and entertainment-economics angle."
+ },
+ "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox": {
+  "zh_title": "报道：Xbox 即将完成出售 Arkane Lyon",
+  "zh_oneliner": "据报道这笔交易将让 Arkane 得以完成《漫威刀锋战士》，该作发售首日即登陆 Xbox Game Pass。",
+  "en_title": "Report: Xbox is close to finalizing a sale of Arkane Lyon",
+  "en_oneliner": "The reported deal would let Arkane finish Marvel's Blade, which will launch day one on Xbox Game Pass."
+ },
+ "https://www.rockpapershotgun.com/arrowhead-are-trying-out-a-new-type-of-essential-warbond-in-helldivers-2-that-isnt-as-essential-as-its-name-suggests-but-it-is-cheaper-than-normal-at-least": {
+  "zh_title": "Arrowhead 在《绝地潜兵 2》中试水新型“Essential”战争债券，名不副实但更便宜",
+  "zh_oneliner": "新战争债券并非不可或缺，但价格比常规款更低，Arrowhead 正在试探玩家对这种分层通行证的接受度。",
+  "en_title": "Arrowhead are trying out a new type of \"Essential\" Warbond in Helldivers 2 that isn't as essential as its name suggests, but it is cheaper than normal at least",
+  "en_oneliner": "Arrowhead is testing a cheaper \"Essential\" Warbond in Helldivers 2 that is less essential than its name suggests."
+ },
+ "https://dev.to/jonie_rangel_051969a0f3fe/building-a-custom-html5-canvas-engine-for-a-sci-fi-tactical-rpg-indiedb-indie-of-the-year-2026-5ako": {
+  "zh_title": "为科幻战术 RPG 自研 HTML5 Canvas 引擎，并角逐 IndieDB 2026 年度独立游戏",
+  "zh_oneliner": "团队为自研科幻动作 RPG 打造了自定义 HTML5 Canvas 引擎，并分享了实现思路与最新预告。",
+  "en_title": "Building a Custom HTML5 Canvas Engine for a Sci-Fi Tactical RPG + IndieDB Indie of the Year 2026 Voting",
+  "en_oneliner": "The team built a custom HTML5 Canvas engine for its upcoming sci-fi action RPG and shares how it works alongside a new trailer."
+ },
+ "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations": {
+  "zh_title": "报道：《心之眼》工作室就破坏指控起诉 YouTuber，索赔近 2 亿美元",
+  "zh_oneliner": "被诉 YouTuber 称无论官司结果如何，辩护费用都可能高达数十万英镑。",
+  "en_title": "MindsEye studio reportedly sues YouTuber for nearly $200 million over sabotage allegations",
+  "en_oneliner": "The YouTuber says defending himself could cost hundreds of thousands of pounds regardless of the outcome."
+ },
+ "https://aftermath.site/grand-theft-auto-vi-gta-6-lucia-jason-photo-studio-camera-mode": {
+  "zh_title": "《GTA VI》的拍照工作室把拍照本身变成了玩法",
+  "zh_oneliner": "拍照模式从未像《GTA VI》里这样既让人分心又提升体验，值得开发者留意其设计思路。",
+  "en_title": "GTA VI's Photo Studio Is 'Nahhh Wait You Look Tuff, I'm Taking a Photo' As Gameplay",
+  "en_oneliner": "GTA VI's photo studio turns taking pictures into gameplay in its own right, with a photo mode more robust than ever."
  }
 }
