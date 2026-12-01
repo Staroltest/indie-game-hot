@@ -33418,5 +33418,65 @@
   "zh_oneliner": "本教程演示如何用几何节点制作色彩丰富、层次分明的 3D 文字，把透明度与纵深结合成醒目的程序化动态图形。",
   "en_title": "Create Colorful 3D Text with Geometry Nodes in Blender | Procedural Motion Graphics",
   "en_oneliner": "This tutorial shows how to build vibrant, layered 3D text in Blender with Geometry Nodes, combining color, transparency and depth into eye-catching procedural motion graphics."
+ },
+ "https://www.rockpapershotgun.com/skyblivion-finally-gets-a-new-release-window-with-the-massive-oblivion-remake-mod-set-to-arrive-early-next-year": {
+  "zh_title": "《Skyblivion》终于定下新的发售窗口，这款大型《上古卷轴 4》重制 Mod 将于明年初推出",
+  "zh_oneliner": "打磨多年的《上古卷轴 4》大型重制 Mod 终于有了明确的发售窗口期，明年初就能玩到，Mod 团队的长期坚持值得独立开发者关注。",
+  "en_title": "Skyblivion finally gets a new release window, with the massive Oblivion remake mod set to arrive early next year",
+  "en_oneliner": "The long-in-development Oblivion remake mod finally has a firm release window early next year, a case study in persistence for indie developers."
+ },
+ "https://80.lv/articles/check-out-grappling-hook-traversal-in-this-anime-inspired-creature-collector": {
+  "zh_title": "看看这款动漫风精灵收集游戏里的抓钩移动玩法",
+  "zh_oneliner": "Roguelite 精灵收集游戏《Wilderings: The Lost Spring》用抓钩移动让探索更爽快，Steam 上已有试玩版可以体验。",
+  "en_title": "Check Out Grappling Hook Traversal in This Anime-Inspired Creature Collector",
+  "en_oneliner": "Roguelite creature collector Wilderings: The Lost Spring makes exploration snappier with grappling-hook traversal, and a demo is live on Steam."
+ },
+ "https://www.indiedb.com/groups/2026-indie-of-the-year-awards/news/indie-of-the-year-2026-kickoff": {
+  "zh_title": "2026 年度独立游戏评选启动！",
+  "zh_oneliner": "IndieDB 的 2026 年度独立游戏投票正式开启，各独立游戏主页已开放提名通道，玩家可以开始为心仪作品投票了。",
+  "en_title": "Indie of the Year 2026 Kickoff!",
+  "en_oneliner": "Voting for IndieDB’s Indie of the Year 2026 is now open, with nomination booths live on every indie game profile."
+ },
+ "https://www.indiedb.com/games/last-light/news/hunting-update-part-1": {
+  "zh_title": "《Last Light》狩猎更新第一部分",
+  "zh_oneliner": "《Last Light》迎来狩猎技能更新的第一部分，南边的 Whisperwood 区域重做，还新增了一个任务。",
+  "en_title": "Hunting Update Part 1",
+  "en_oneliner": "Last Light gets part one of its hunting skill update, with South of Whisperwood reworked and a new quest added."
+ },
+ "https://www.indiedb.com/games/mrda/news/mrda-teaser-and-alpha-release": {
+  "zh_title": "《M.R.D.A.》预告片与 Alpha 版发布",
+  "zh_oneliner": "复古风 FPS《M.R.D.A.》进入 Alpha 阶段，基于自研引擎打造，预告片已放出。",
+  "en_title": "M.R.D.A. Teaser and alpha release",
+  "en_oneliner": "Retro-style FPS M.R.D.A. enters alpha, built on a custom game engine, with a teaser out now."
+ },
+ "https://dev.to/playbulletnomad/bullet-nomad-a-free-pixel-roguelike-looter-shooter-for-ios-and-android-55ff": {
+  "zh_title": "《Bullet Nomad》：iOS 与安卓上的免费像素 Roguelike 刷宝射击游戏",
+  "zh_oneliner": "离线可玩的像素风刷宝射击游戏，180 多件装备可刷、无尽波次越打越强，开发团队亲自介绍了这款免费手游。",
+  "en_title": "Bullet Nomad: A Free Pixel Roguelike Looter Shooter for iOS and Android",
+  "en_oneliner": "An offline pixel looter shooter with 180+ pieces of gear to collect and endless waves to survive, introduced first-hand by the studio behind it."
+ },
+ "https://dev.to/loach2009/pc-engine-cd-bios-devlog-15-merged-test-prs-and-an-81-slot-safety-net-ohm": {
+  "zh_title": "PC Engine CD BIOS 开发日志：合并 15 个测试 PR 与 81 槽安全网",
+  "zh_oneliner": "开源项目 oss-pce-cd-bios 正在打造 PC Engine CD 系统卡的替代固件，11 月 30 日的进展涵盖了 15 个测试 PR 与一套安全校验机制，复古硬件开发值得一看。",
+  "en_title": "PC Engine CD BIOS Devlog: 15 Merged Test PRs and an 81-Slot Safety Net",
+  "en_oneliner": "The open-source oss-pce-cd-bios project is building a replacement System Card firmware for PC Engine CD, with 15 test PRs merged and a safety net in place."
+ },
+ "https://dev.to/techwithsam/-ki8": {
+  "zh_title": "[转发] 11 月：FlutterBytes，用 Flutter 做的 3D 游戏与 Flutter 3.50",
+  "zh_oneliner": "一篇关于用 Flutter 开发 3D 游戏《FlutterBytes》的月度总结，顺带聊了 Flutter 3.50 的新变化。",
+  "en_title": "[Boost]",
+  "en_oneliner": "A monthly roundup on building the 3D game FlutterBytes with Flutter, plus what is new in Flutter 3.50."
+ },
+ "https://dev.to/techwithsam/november-flutterbytes-a-3d-game-in-flutter-and-flutter-350-3iak": {
+  "zh_title": "11 月：FlutterBytes，用 Flutter 做的 3D 游戏与 Flutter 3.50",
+  "zh_oneliner": "开发者分享了用 Flutter 打造 3D 游戏《FlutterBytes》的近况，以及 Flutter 3.50 带来的新可能，跨界引擎实践值得参考。",
+  "en_title": "November: FlutterBytes, a 3D game in Flutter, and Flutter 3.50",
+  "en_oneliner": "A developer shares progress on building the 3D game FlutterBytes with Flutter, and what Flutter 3.50 makes possible — a cross-discipline engine experiment worth a look."
+ },
+ "https://www.nintendolife.com/news/2026/12/pokemon-teams-up-with-casetify-on-a-new-line-of-phone-cases-and-accessories": {
+  "zh_title": "宝可梦联手 Casetify 推出全新手机壳与配件系列",
+  "zh_oneliner": "宝可梦 30 周年联名不停，手机壳品牌 Casetify 加入合作，推出宝可梦主题手机壳与配件，IP 联名周边又添一例。",
+  "en_title": "Pokémon Teams Up With Casetify On A New Line Of Phone Cases And Accessories",
+  "en_oneliner": "The Pokémon 30th anniversary collaborations continue, with phone case brand Casetify launching a Pokémon-themed line of cases and accessories."
  }
 }
