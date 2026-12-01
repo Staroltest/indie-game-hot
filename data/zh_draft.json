@@ -34588,5 +34588,17 @@
   "zh_oneliner": "三天 188 次提交挤在一个长周末里，作者坦言这段时间线是一团乱麻，并如实记录了分支中途分叉又合回来的开发过程。",
   "en_title": "Idle game updates from one crowded long weekend",
   "en_oneliner": "188 commits packed into one long weekend, with the author honestly recording how a side branch sprouted mid-stream and merged back in."
+ },
+ "https://dev.to/echo3d/scaling-real-time-enterprise-3d-workflows-with-epic-games-and-echo3d-mbi": {
+  "zh_title": "用 Epic Games 生态 + echo3D 搭建企业级实时 3D 工作流",
+  "zh_oneliner": "影视、建筑、汽车等行业正把 Unreal 引擎等 Epic 工具链作为实时 3D 的标准，而 echo3D 的资产管理与压缩管线解决了海量高精度模型在多端分发时的存储与带宽瓶颈。",
+  "en_title": "Scaling Real-Time Enterprise 3D Workflows with Epic Games and echo3D",
+  "en_oneliner": "Film, architecture, automotive and other industries are standardizing on Epic's real-time 3D toolchain, while echo3D's asset-management and compression pipeline tackles the storage and bandwidth bottlenecks of distributing massive high-poly models across platforms."
+ },
+ "https://dev.to/george_medina_03/gta-vi-the-data-behind-the-hype-40j6": {
+  "zh_title": "GTA VI：热潮背后的数据",
+  "zh_oneliner": "一位数据分析师用 Take-Two 的财报与统计数据拆解 GTA VI 发售后的商业表现，从财务与娱乐经济角度复盘这款十年一遇的现象级作品的生意经。",
+  "en_title": "GTA VI: THE DATA BEHIND THE HYPE",
+  "en_oneliner": "A data analyst breaks down GTA VI's commercial performance using Take-Two's financial filings and statistics, examining the business behind the decade's biggest launch from a financial and entertainment-economics angle."
  }
 }
