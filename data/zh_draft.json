@@ -33136,5 +33136,11 @@
   "zh_oneliner": "作者上午提了个关于 Godot 插件许可证的 bug，十分钟后就撤回了——多数许可证审计都栽在同一个地方，这篇讲的是怎么避免踩这个坑。",
   "en_title": "Your licence notice is probably inside the file, not next to it",
   "en_oneliner": "The author filed a bug report about a Godot plugin's licence, then retracted it ten minutes later — most licence audits fail the same way, and this piece explains how to avoid that trap."
+ },
+ "https://www.indiedb.com/games/goblin-crew/news/goblin-crew-is-out-now-for-windows-799": {
+  "zh_title": "《Goblin Crew》已登陆 Windows，售价 7.99 美元",
+  "zh_oneliner": "1-4 人同屏合作的快节奏搞笑劫案游戏：偷队友钱包、躲城堡守卫，关键时刻吃下魔法豆变身巨人脱身。",
+  "en_title": "Goblin Crew is out now for Windows — $7.99",
+  "en_oneliner": "A fast, funny shared-screen heist for 1–4 players: pickpocket your friends, dodge the castle guards, and eat the magic bean to go giant when trouble hits."
  }
 }
