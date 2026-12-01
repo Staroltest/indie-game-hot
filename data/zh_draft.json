@@ -34732,5 +34732,23 @@
   "zh_oneliner": "同一脚步声反复播放会显得机械，作者介绍 Godot 4 内置的 AudioStreamRandomizer，从 Inspector 配置到脚本批量建库两种做法。",
   "en_title": "Play random sound variations in Godot 4",
   "en_oneliner": "The same footstep sound on repeat sounds mechanical; the author walks through Godot 4's built-in AudioStreamRandomizer, from Inspector setup to scripted sound banks."
+ },
+ "https://80.lv/articles/dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world-for-dark-arisen": {
+  "zh_title": "《龙之信条2》开发者谈 Switch 2 优化与《黑暗觉者》的世界扩展",
+  "zh_oneliner": "Capcom 分享 RE Engine 如何支撑《龙之信条2：黑暗觉者》的动态积雪、更聪明的追随者、生物管线与系统化遭遇战，以及 Switch 2 版的优化思路。",
+  "en_title": "Dragon’s Dogma 2 Devs on Switch 2 Optimization and Expanding the World for Dark Arisen",
+  "en_oneliner": "Capcom explains how RE Engine powers dynamic snow, smarter Pawns, the creature pipeline, and systemic encounters in Dragon’s Dogma 2: Dark Arisen, plus the Switch 2 optimization work behind it."
+ },
+ "https://dev.to/sherlock_chu_10a348ccc569/i-made-4-games-with-claude-and-a-handful-of-prompts-here-are-the-prompts-hac": {
+  "zh_title": "我用 Claude 和几句提示词做了 4 款游戏，提示词全在这里",
+  "zh_oneliner": "作者只用几句提示词就让 Claude 生成了 4 款能在手机上直接玩的完整游戏，并公开了全部提示词，适合想快速验证玩法原型的开发者参考。",
+  "en_title": "I made 4 games with Claude and a handful of prompts. Here are the prompts.",
+  "en_oneliner": "The author built four complete games playable on a phone with Claude using just a handful of prompts, and shares every prompt — a handy reference for developers who want to prototype gameplay ideas fast."
+ },
+ "https://dev.to/kraiwen23/a-daily-word-game-as-a-telegram-mini-app-on-cloudflares-free-tier-4-parts-that-took-the-longest-427h": {
+  "zh_title": "在 Cloudflare 免费套餐上做每日猜词游戏 Telegram 小程序：最耗时的 4 个部分",
+  "zh_oneliner": "作者用零成本的 Cloudflare Pages 加 Workers 做了一款每日猜 5 字母单词的游戏，还能以 Telegram 小程序运行，并复盘了开发中最花时间的四个环节。",
+  "en_title": "A daily word game as a Telegram Mini App on Cloudflare's free tier: 4 parts that took the longest",
+  "en_oneliner": "The author built a daily five-letter word-guessing game as a Telegram Mini App hosted entirely on Cloudflare’s free tier, and breaks down the four parts of the build that took the longest."
  }
 }
