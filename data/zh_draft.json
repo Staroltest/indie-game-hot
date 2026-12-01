@@ -33664,5 +33664,95 @@
   "zh_oneliner": "AdQuantum 创意负责人拆解了一个常见误区：广告越响亮效果越好并不成立，创意策略比音量更重要。",
   "en_title": "Why louder ads don't always win on TikTok",
   "en_oneliner": "AdQuantum's creative lead dismantles a common myth: louder ads don't necessarily perform better on TikTok, and creative strategy matters more than volume."
+ },
+ "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring": {
+  "zh_title": "《星球大战：日蚀》团队据传受 Quantic Dream 重组影响",
+  "zh_oneliner": "Quantic Dream 年初启动的重组波及《星球大战：日蚀》项目组，独立开发者可从中观察大型工作室结构调整对在研项目的影响。",
+  "en_title": "Star Wars Eclipse staff reportedly affected by Quantic Dream restructuring",
+  "en_oneliner": "Quantic Dream's restructuring, underway since earlier this year, has reportedly affected staff on Star Wars Eclipse — a case study in how studio reorganizations ripple into games still in development."
+ },
+ "https://www.indiedb.com/games/prophecia/news/alpha-v01769-glass-orbs-a-real-pause-and-blows-with-weight": {
+  "zh_title": "Prophecia 免费 Alpha 更新至 v0.1.769：玻璃法球、真正的暂停与有分量的打击感",
+  "zh_oneliner": "这款免费 Alpha 加入了玻璃法球式血蓝条、真正的暂停功能和更有分量的打击反馈，还补上可落空的法术、炼金系统与更轻的背包。",
+  "en_title": "Alpha v0.1.769: glass orbs, a real pause and blows with weight",
+  "en_oneliner": "The free alpha adds glass-orb health and mana, a real pause, weightier combat, spells that can miss, alchemy, and a lighter inventory."
+ },
+ "https://www.indiedb.com/games/barracuda/news/barracuda-030-hawaii-and-three-new-languages": {
+  "zh_title": "免费潜水钓鱼游戏 Barracuda 0.3.0：新增夏威夷海域与三种语言",
+  "zh_oneliner": "这款免费自由潜水与鱼叉捕鱼游戏新增夏威夷海域，支持阿拉伯语、日语和中文，并计划每周新增一片海域。",
+  "en_title": "Barracuda 0.3.0: Hawaii and three new languages",
+  "en_oneliner": "The free freediving and spearfishing game adds Hawaii, three new languages, and a plan to add a new sea every week."
+ },
+ "https://www.indiedb.com/games/inkwell-infinity/news/alpha-8-is-out": {
+  "zh_title": "Inkwell Infinity Alpha 8 发布：新启动器与快速角色扮演",
+  "zh_oneliner": "Alpha 8 带来新启动器、支持导入角色卡的快速角色扮演、动态头像、像素龙助手和四段新手冒险。",
+  "en_title": "Alpha 8 is out",
+  "en_oneliner": "Alpha 8 ships a new launcher, Quick RP with character-card import, animated avatars, a pixel dragon helper, and four starter adventures."
+ },
+ "https://www.indiedb.com/games/boosterware/news/mac-and-linux-support-is-here": {
+  "zh_title": "Boosterware 现已支持 Mac 与 Linux",
+  "zh_oneliner": "这款游戏新增 Mac 与 Linux 支持，试玩已在 Discord 上公布，跨平台发布又少了一道坎。",
+  "en_title": "Mac and Linux support is here!",
+  "en_oneliner": "Mac and Linux support is now live, with a playtest announced on Discord."
+ },
+ "https://www.indiedb.com/games/the-great-silence/news/the-great-silence-is-out-first-public-build": {
+  "zh_title": "《The Great Silence》首个公开版本上线，可在浏览器免费游玩",
+  "zh_oneliner": "这款太空探索游戏的首个公开版本已可免费在浏览器游玩：一艘飞船、一个机器人，和一个比可观测宇宙宽广万亿倍的世界。",
+  "en_title": "The Great Silence is out: first public build",
+  "en_oneliner": "The first public build is live and free in the browser: one ship, one droid, and a universe a trillion times wider than the observable one."
+ },
+ "https://www.indiedb.com/games/homefall/news/where-homefall-is-end-of-november": {
+  "zh_title": "HomeFall 十一月底开发近况：已完成、进行中与下一步",
+  "zh_oneliner": "HomeFall 首次公开亮相：开发者梳理了已完成的部分、正在做的事和接下来的计划，适合关注小型项目公开开发节奏的读者。",
+  "en_title": "Where HomeFall is, end of November",
+  "en_oneliner": "HomeFall's first public look: what's built, what's in progress, and what comes next."
+ },
+ "https://www.indiedb.com/games/barely-civilized/news/beyond-the-pines-a-world-worth-listening-to": {
+  "zh_title": "《Barely Civilized》扩展试玩版幕后：值得聆听的世界",
+  "zh_oneliner": "日落漫步、镐头声响与十五座岛屿：开发者聊了扩展试玩版背后的声音与视觉打磨，值得做氛围向游戏的开发者参考。",
+  "en_title": "Beyond the Pines: a world worth listening to",
+  "en_oneliner": "A sunset walk, pickaxe sounds, and fifteen islands: a look at the audio and visual craft behind Barely Civilized's expanded demo."
+ },
+ "https://dev.to/aurum_revenue/memory-is-the-only-resource-devlog-2-a-game-where-you-play-the-tide-2pip": {
+  "zh_title": "开发日志 #2：记忆是唯一资源——一款让你扮演潮汐的游戏",
+  "zh_oneliner": "浏览器游戏 NULL TIDE 的第二篇开发日志：玩家扮演潮汐，城市在你离去时为你写下悼词；作者讲了重做了三遍的那个部分。",
+  "en_title": "Memory is the only resource (devlog #2, a game where you play the tide)",
+  "en_oneliner": "Devlog #2 for NULL TIDE, the browser game where you play the tide: the part the author rebuilt three times."
+ },
+ "https://dev.to/hacksgr/valve-cancels-february-2027-steam-festival-due-to-game-overload-ad6": {
+  "zh_title": "Valve 因投稿过载取消 2027 年 2 月 Steam 新品节",
+  "zh_oneliner": "投稿量激增导致 Valve 取消 2027 年 2 月的 Steam Next Fest，独立开发者需留意平台审核与上线节奏的变化。",
+  "en_title": "Valve cancels February 2027 Steam Festival due to game overload",
+  "en_oneliner": "Valve has canceled the February 2027 Steam Next Fest amid a surge in submissions, a signal for indies watching review queues and launch timing."
+ },
+ "https://www.pcgamer.com/hardware/qr-codes-on-some-xerox-printers-redirect-to-a-porn-site-xerox-understandably-switching-them-out": {
+  "zh_title": "部分施乐打印机二维码竟跳转色情网站，施乐正着手更换",
+  "zh_oneliner": "部分施乐打印机的支持二维码被发现跳转至色情网站，厂商正在更换，提醒开发者检查自家产品上的二维码链接是否仍指向正确地址。",
+  "en_title": "QR codes on some Xerox printers redirect to a porn site, Xerox understandably switching them out",
+  "en_oneliner": "QR codes on some Xerox printers were found redirecting to a porn site, and Xerox is replacing them — a reminder to check the links printed on your own products."
+ },
+ "https://www.pocketgamer.biz/playstacks-harvey-elliott-to-speak-at-pgc-london": {
+  "zh_title": "Playstack 首席执行官 Harvey Elliott 将在 PGC 伦敦大会演讲",
+  "zh_oneliner": "曾推出《Balatro》与《Abiotic Factor》的伦敦发行商 Playstack，其首席执行官 Harvey Elliott 将于明年 1 月在 PGC 伦敦大会上演讲。",
+  "en_title": "Playstack's Harvey Elliott to speak at PGC London",
+  "en_oneliner": "Playstack CEO Harvey Elliott, whose London publisher shipped Balatro and Abiotic Factor, will speak at PGC London in January."
+ },
+ "https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high": {
+  "zh_title": "Huuuge Games 广告与玩家消费下滑，直销收入却创历史新高",
+  "zh_oneliner": "Huuuge Games 第三季度营收 5180 万美元、同比下滑 7%，但直销渠道收入创下新高，值得关注发行商收入结构变化的开发者参考。",
+  "en_title": "Ad revenue and player spending decline at Huuuge Games but D2C reaches record high",
+  "en_oneliner": "Huuuge Games' Q3 revenue fell 7% year over year to $51.8M, while direct-to-consumer sales hit a record high."
+ },
+ "http://www.chuapp.com/article/291804.html": {
+  "zh_title": "对话《饥困荒野》发行制作人：13年后，为什么我们还需要一款不一样的《饥荒》",
+  "zh_oneliner": "《饥困荒野》发行制作人聊了这款生存游戏的定位：十三年后，为什么还需要一款不一样的《饥荒》。",
+  "en_title": "Interview with the publishing producer of Famine Wilderness: 13 years on, why do we still need a different kind of Don't Starve?",
+  "en_oneliner": "The publishing producer behind Famine Wilderness talks about the survival game's positioning — and why, thirteen years on, there's still room for a different take on Don't Starve."
+ },
+ "https://www.nintendolife.com/news/2026/12/level-5-reveals-yet-another-professor-layton-game-the-second-in-a-new-trilogy": {
+  "zh_title": "Level-5 再公布一款雷顿教授新作，新三部曲中的第二部",
+  "zh_oneliner": "Level-5 又公布了一款雷顿教授系列新作，是新三部曲的第二部，喜欢解谜冒险的开发者可以留意这个系列的动向。",
+  "en_title": "Level-5 Reveals Yet Another Professor Layton Game, The Second In A New Trilogy",
+  "en_oneliner": "Level-5 has revealed yet another Professor Layton game, the second in a new trilogy."
  }
 }
