@@ -5,55 +5,9 @@
  "date": "2026年12月01日",
  "date_iso": "2026-12-01",
  "issue": 23,
- "generated_at": "2026-11-30T22:01:08.531619+00:00",
- "summary": "过去 24 小时共收录 239 条动态，精选 10 条（引擎与工具 7 条、行业与融资 2 条、评测与复盘 1 条）。头条：11 月 Epic 免费学习内容：AI 工作流、风格化 MetaHuman 与 Mover。",
+ "generated_at": "2026-12-01T00:17:53.865959+00:00",
+ "summary": "过去 24 小时共收录 239 条动态，精选 10 条（行业与融资 2 条、引擎与工具 7 条、开发日志 1 条）。头条：CD Projekt Red 巫师 IP 第三季度收入增长 44%。",
  "items": [
-  {
-   "id": "a0b18a409368db9921aaffa813fc8a20126493c3",
-   "title": "November Epic learning content: AI workflows, stylized MetaHumans, Mover, and more",
-   "link": "https://www.unrealengine.com/learning/november-epic-learning-content-ai-workflows-stylized-metahumans-mover-and-more",
-   "source": "Unreal Engine 博客",
-   "source_id": "unreal-blog",
-   "published": "2026-11-30T00:00:00+00:00",
-   "zh_title": "11 月 Epic 免费学习内容：AI 工作流、风格化 MetaHuman 与 Mover",
-   "zh_oneliner": "本月新一批免费 Unreal Engine 学习内容上线，涵盖 AI 工作流、风格化 MetaHuman、跑酷玩法与 MegaLights 等教程。",
-   "category": "engine",
-   "category_label": "引擎与工具",
-   "tier": "T1",
-   "tags": [
-    "教程",
-    "引擎",
-    "工作流"
-   ],
-   "score": 85,
-   "reason": "官方来源 · 涉及教程与引擎 · 24 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 69.3,
-   "prev_rank": 18,
-   "prev_hot_score": 69.6
-  },
-  {
-   "id": "6bbcda111c4a54faba21ca9eedeb93ea83affbd8",
-   "title": "Simulating the invisible: How Outsight uses Unity to prove LiDAR sensor placement before installation",
-   "link": "https://unity.com/blog/outsight-unity-lidar-simulation",
-   "source": "Unity 博客",
-   "source_id": "unity-blog",
-   "published": "2026-11-30T00:00:00+00:00",
-   "zh_title": "模拟看不见的东西：Outsight 如何用 Unity 在安装前验证激光雷达传感器的布局",
-   "zh_oneliner": "Outsight 用 Unity 在虚拟机场里预先测试激光雷达的安装位置，省去实地试错，顺带介绍了 SHIFT Simulator 的做法。",
-   "category": "engine",
-   "category_label": "引擎与工具",
-   "tier": "T1",
-   "tags": [],
-   "score": 80,
-   "reason": "官方来源 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 65.2,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
   {
    "id": "ce05cb1b502b883b01b0e40f80e4b0caea3b55f8",
    "title": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3",
@@ -74,9 +28,9 @@
    "reason": "涉及营收与销量 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 73.7,
-   "prev_rank": 7,
-   "prev_hot_score": 74.0
+   "hot_score": 72.1,
+   "prev_rank": 12,
+   "prev_hot_score": 72.2
   },
   {
    "id": "2e28d6535c41e8274d5112f4b33db6c269181501",
@@ -98,9 +52,9 @@
    "reason": "涉及工具与引擎 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 73.7,
-   "prev_rank": 8,
-   "prev_hot_score": 74.0
+   "hot_score": 72.2,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "9225cb4674091bb37f9c63a5708af08d0e668a46",
@@ -121,9 +75,32 @@
    "reason": "涉及工具 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 78.2,
+   "hot_score": 76.5,
+   "prev_rank": 2,
+   "prev_hot_score": 76.6
+  },
+  {
+   "id": "c38eef79695bffdc6b11b76261a6a281f45b4bbd",
+   "title": "I shipped a 3D game without writing any of the code. Here's what the engineering looked like.",
+   "link": "https://dev.to/gaza1994/i-shipped-a-3d-game-without-writing-any-of-the-code-heres-what-the-engineering-looked-like-46ca",
+   "source": "Dev.to 游戏开发",
+   "source_id": "devto-gamedev",
+   "published": "2026-11-30T22:20:39+00:00",
+   "zh_title": "我一行代码没写就发布了一款 3D 游戏：背后的工程长这样",
+   "zh_oneliner": "一位做 AI Agent 的 Web 开发者用 Claude Code 写全部 GDScript、Grok 写 Blender 脚本建模，12 天在 Godot 4 里做出一款夜间公交车站清洁模拟游戏，并复盘了这套 Agent 分工背后的工程组织方式。",
+   "category": "engine",
+   "category_label": "引擎与工具",
+   "tier": "T2",
+   "tags": [
+    "工具"
+   ],
+   "score": 80,
+   "reason": "涉及工具 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 78.6,
    "prev_rank": 1,
-   "prev_hot_score": 78.5
+   "prev_hot_score": 78.6
   },
   {
    "id": "35989adcf547a67fb542aeb20c0048ea4d0648a5",
@@ -144,30 +121,7 @@
    "reason": "涉及引擎 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.4,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "aafacfa87c2feb9c44015a27a96eb45cccf12490",
-   "title": "PC Engine CD BIOS Devlog: Passive Reference-Firmware Traces, RUN-Button Hypothesis, and Leaner CI",
-   "link": "https://dev.to/loach2009/pc-engine-cd-bios-devlog-passive-reference-firmware-traces-run-button-hypothesis-and-leaner-ci-388l",
-   "source": "Dev.to 游戏开发",
-   "source_id": "devto-gamedev",
-   "published": "2026-11-30T03:09:47+00:00",
-   "zh_title": "PC Engine CD BIOS 开发日志：被动追踪参考固件、RUN 键假说与更精简的 CI",
-   "zh_oneliner": "开源 PC Engine CD BIOS 替代项目本周没有新突破，进展在被动观测参考固件、更严格的证据记录和更高效的 CI 上，仍未跑出商业游戏标题画面。",
-   "category": "engine",
-   "category_label": "引擎与工具",
-   "tier": "T2",
-   "tags": [
-    "引擎"
-   ],
-   "score": 75,
-   "reason": "涉及引擎 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 62.9,
+   "hot_score": 61.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -190,30 +144,7 @@
    "reason": "涉及开源 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 63.0,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "b06aee3fb084dd42afb82f7fd9284e3d0849fbee",
-   "title": "Become an Assassin for Lenny Kravitz in HITMAN World of Assassination's Latest Elusive Target",
-   "link": "https://80.lv/articles/become-an-assassin-for-lenny-kravitz-in-hitman-world-of-assassination-s-latest-elusive-target",
-   "source": "80 Level",
-   "source_id": "80level",
-   "published": "2026-11-30T09:04:00+00:00",
-   "zh_title": "在《杀手：暗杀世界》最新限时目标中为 Lenny Kravitz 当刺客",
-   "zh_oneliner": "格莱美得主 Lenny Kravitz 将以《007 First Light》中海盗王 Bawma 的身份为你指引任务。",
-   "category": "reviews",
-   "category_label": "评测与复盘",
-   "tier": "T2",
-   "tags": [
-    "指南"
-   ],
-   "score": 75,
-   "reason": "涉及指南 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 66.5,
+   "hot_score": 61.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -236,9 +167,78 @@
    "reason": "涉及数据 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 67.5,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "hot_score": 66.1,
+   "prev_rank": 19,
+   "prev_hot_score": 66.1
+  },
+  {
+   "id": "253915f44378f2280758c86904fb8ed38a0afc7a",
+   "title": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束",
+   "link": "http://www.gamelook.com.cn/2026/11/607522",
+   "source": "GameLook",
+   "source_id": "gamelook",
+   "published": "2026-11-30T11:00:05+00:00",
+   "zh_title": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束",
+   "zh_oneliner": "主打微缩世界与轻社交探索的二游《开放空间》宣布停运，制作人在直播中落泪告别，玩家集体送别。",
+   "category": "devlog",
+   "category_label": "开发日志",
+   "tier": "T2",
+   "tags": [
+    "营收"
+   ],
+   "score": 75,
+   "reason": "涉及营收 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 66.3,
+   "prev_rank": 16,
+   "prev_hot_score": 66.3
+  },
+  {
+   "id": "64dc9b450e080d6e965ae74d1768bcadbfec8d1e",
+   "title": "The world's Top Game Makers revealed in our Top 50 Global and Top 30 Regional guides",
+   "link": "https://www.pocketgamer.biz/the-worlds-top-game-makers-revealed-in-our-top-50-global-and-top-30-regional-guides",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer-biz",
+   "published": "2026-11-30T11:00:00+00:00",
+   "zh_title": "全球 Top 50 与地区 Top 30 游戏厂商榜单出炉",
+   "zh_oneliner": "PocketGamer.biz 联合 Xsolla 发布全球及各地区头部游戏厂商指南，梳理了当下最活跃的游戏产业中心与关键玩家。",
+   "category": "engine",
+   "category_label": "引擎与工具",
+   "tier": "T2",
+   "tags": [
+    "指南"
+   ],
+   "score": 75,
+   "reason": "涉及指南 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 66.3,
+   "prev_rank": 17,
+   "prev_hot_score": 66.3
+  },
+  {
+   "id": "09b1b27a314f4219ba6d6f10d4514731020ef1e2",
+   "title": "Making an Animated Mosaic Mural Using Substance 3D & Unreal Engine",
+   "link": "https://80.lv/articles/making-an-animated-mosaic-mural-using-substance-3d-unreal-engine",
+   "source": "80 Level",
+   "source_id": "80level",
+   "published": "2026-11-30T11:57:00+00:00",
+   "zh_title": "用 Substance 3D 与 Unreal Engine 制作动态马赛克壁画",
+   "zh_oneliner": "作者拆解了自己的互动马赛克壁画项目：着色器灯光、会动的狐狸与随玩家反应的花朵，让一面平面马赛克活了起来。",
+   "category": "engine",
+   "category_label": "引擎与工具",
+   "tier": "T2",
+   "tags": [
+    "引擎"
+   ],
+   "score": 75,
+   "reason": "涉及引擎 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 66.9,
+   "prev_rank": 15,
+   "prev_hot_score": 66.9
   }
  ]
 }
