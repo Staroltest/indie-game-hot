@@ -33850,5 +33850,125 @@
   "zh_oneliner": "《EVE Online》开发商 Fenris Creations 正在缩减雷克雅未克团队，并提议裁撤伦敦工作室的部分岗位。",
   "en_title": "Fenris Creations cuts Reykjavík team and proposes London layoffs",
   "en_oneliner": "The Eve Online developer is downsizing its Reykjavík team and proposing job cuts at its London studio."
+ },
+ "https://gamemaker.io/blog/gamemaker-ai-contributions": {
+  "zh_title": "GameMaker 发布 AI 辅助编程投稿政策与规范",
+  "zh_oneliner": "GameMaker 明确了 AI 辅助编程投稿的政策与规范，开发者提交代码时可以据此判断哪些 AI 生成内容合规。",
+  "en_title": "AI-Assisted Contributions in GameMaker",
+  "en_oneliner": "GameMaker has set out its policy and guidelines for AI-assisted programming contributions, so developers can tell which AI-generated code is acceptable to submit."
+ },
+ "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once": {
+  "zh_title": "独立开发者震惊：Valve 以审核积压为由取消二月 Steam 新品节，全文未提 AI",
+  "zh_oneliner": "Valve 在仅提前两个月的情况下取消二月 Steam 新品节，称游戏与演示数量激增导致审核严重积压，独立开发者对此反应强烈。",
+  "en_title": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once",
+  "en_oneliner": "Valve has cancelled February's Steam Next Fest with just two months' notice, blaming review backlogs caused by a surge in games and demos, leaving indie developers reeling."
+ },
+ "https://80.lv/articles/blender-gets-new-node-based-multiphysics-simulation-framework": {
+  "zh_title": "Blender 迎来节点式多物理场模拟框架 Flo-Dynamics",
+  "zh_oneliner": "新框架 Flo-Dynamics 用节点搭建 GPU 加速模拟，从火焰、水体、烟雾到布料与刚体都能处理，给 Blender 用户多了一套统一的特效工具。",
+  "en_title": "Blender Gets New Node-Based Multiphysics Simulation Framework",
+  "en_oneliner": "Flo-Dynamics is a new node-based multiphysics framework for Blender that handles GPU-powered simulations from fire, water and smoke to cloth and rigid bodies."
+ },
+ "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph": {
+  "zh_title": "Unity URP Shader Graph 全息特效制作教程",
+  "zh_oneliner": "作者分享了用 Shader Graph 在 Unity URP 里制作两种全息效果的工作流，展示了程序化做法与可实时定制的视觉效果。",
+  "en_title": "How to Create Hologram Effects in Unity URP with Shader Graph",
+  "en_oneliner": "This tutorial walks through building two hologram effects in Unity URP with Shader Graph, using procedural techniques for customizable real-time visuals."
+ },
+ "https://dev.to/fancy39_9841cbc02f99f729c/a-stick-rests-at-0-a-trigger-rests-at-1-sorting-gamepad-axes-without-a-database-2kbc": {
+  "zh_title": "浏览器不识别手柄时，如何不用数据库给摇杆轴排序",
+  "zh_oneliner": "浏览器遇到未知手柄时只会按设备上报顺序给出六个无标签轴值，文章讲了如何靠摇杆静止在 0、扳机静止在 -1 这一规律区分它们。",
+  "en_title": "A stick rests at 0, a trigger rests at -1: sorting gamepad axes without a database",
+  "en_oneliner": "When a browser meets an unrecognized controller, the Gamepad API returns six unlabeled axis values in device order; this post shows how to sort them using the fact that sticks rest at 0 and triggers at -1."
+ },
+ "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-december-and-january-2027": {
+  "zh_title": "Switch 2 十二月与一月新游及配件发售指南",
+  "zh_oneliner": "盘点了 12 月与明年 1 月登陆 Switch 2 的游戏与配件，包括 Rayman 回归、DQ Monsters 新作与 Capcom 的压轴大作。",
+  "en_title": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For December & January 2027",
+  "en_oneliner": "A roundup of the Switch 2 games and accessories arriving in December and January 2027, from Rayman's return to a new Dragon Quest Monsters and Capcom's year-ending release."
+ },
+ "https://www.nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition": {
+  "zh_title": "《Demon Turf》将登陆 Switch 2，12 月 22 日发售",
+  "zh_oneliner": "在续作《Demon Tides》发售前，原作《Demon Turf》将推出 Switch 2 版，提供性能与画质两种模式，但没有免费升级。",
+  "en_title": "Ahead Of Demon Tides, The Original Demon Turf Is Getting A Switch 2 Edition",
+  "en_oneliner": "Ahead of Demon Tides, the original Demon Turf is coming to Switch 2 on 22 December 2026 with performance and quality modes, though without a free upgrade."
+ },
+ "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer": {
+  "zh_title": "《星之卡比与超越世界》发售日公布：2027 年 3 月 4 日登陆 Switch 2",
+  "zh_oneliner": "任天堂放出《星之卡比与超越世界》新预告并确认 2027 年 3 月 4 日登陆 Switch 2，这是卡比系列首款开放世界作品。",
+  "en_title": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
+  "en_oneliner": "Nintendo has revealed a new trailer for Kirby and the World Beyond and confirmed it launches on Switch 2 on 4 March 2027."
+ },
+ "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8": {
+  "zh_title": "《绝地潜兵 2》新战争债券“地狱车手”12 月 8 日上线",
+  "zh_oneliner": "新战争债券主打更精简的两页解锁内容，武器、防具与道具同样火力十足，12 月 8 日推出。",
+  "en_title": "Helldivers 2 announces new Essential Warbond, Helldrivers, out Dec 8",
+  "en_oneliner": "Helldivers 2's new Essential Warbond, Helldrivers, arrives on 8 December with a more compact two-page unlock of weapons, armor and items."
+ },
+ "https://www.pcgamer.com/gaming-industry/events-conferences/how-to-watch-the-pc-gaming-show-most-wanted-2026": {
+  "zh_title": "PC Gaming Show：最受期待游戏 2026 观看指南",
+  "zh_oneliner": "介绍了 PC Gaming Show 最受期待游戏 2026 的观看方式，帮你不错过这场年度期待榜单揭晓。",
+  "en_title": "How to watch the PC Gaming Show: Most Wanted 2026",
+  "en_oneliner": "Here's how to watch the PC Gaming Show: Most Wanted 2026 and catch the reveal of the year's most anticipated games."
+ },
+ "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well": {
+  "zh_title": "《庄园领主》开发者：不用 AI 配音，因为有更好的办法",
+  "zh_oneliner": "《庄园领主》开发者分享了自己不用 AI 配音的原因与替代做法，只靠一台录音手机就做出了满意的效果。",
+  "en_title": "Manor Lords developer reveals that he doesn't use AI voice actors because there's a better option, and 'it turned out really well'",
+  "en_oneliner": "The Manor Lords developer explains why he skipped AI voice actors in favor of a better option — and why recording with a phone app turned out really well."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s": {
+  "zh_title": "报道：GTA 6 发售周占据 PS5 与 Xbox Series X/S 全部游玩时间的 40%",
+  "zh_oneliner": "发售周 GTA 6 不仅卖出 3250 万份，还拿下了 PS5 与 Xbox Series X/S 平台四成的总游玩时长，创下新的纪录。",
+  "en_title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+  "en_oneliner": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week, on top of selling over 32.5 million copies."
+ },
+ "https://www.pocketgamer.biz/when-fast-conversions-give-ad-algorithms-the-wrong-signals": {
+  "zh_title": "快速转化如何给广告算法发出错误信号",
+  "zh_oneliner": "同样是看广告下载游戏，一小时内小额付费的玩家与玩一周后大额付费的玩家，在算法眼里价值完全不同，文章拆解了这种误判对买量的影响。",
+  "en_title": "When fast conversions give ad algorithms the wrong signals",
+  "en_oneliner": "Two players install the same game from an ad, but the one who spends a little within an hour looks better to the algorithm than the one who spends much more after a week — this piece unpacks how that misleads user acquisition."
+ },
+ "https://gameworldobserver.com/2026/12/01/valve-has-canceled-the-february-steam-next-fest": {
+  "zh_title": "Valve 取消二月 Steam 新品节：游戏数量激增致审核积压",
+  "zh_oneliner": "因 Steam 上架游戏激增导致审核严重积压，Valve 决定取消原定 2027 年 2 月 22 日至 3 月 1 日的 Steam 新品节。",
+  "en_title": "Valve has canceled the February “Steam Next Fest”",
+  "en_oneliner": "Valve has cancelled the February Steam Next Fest, scheduled for 22 February to 1 March 2027, as a flood of new games has overwhelmed Steam's review pipeline."
+ },
+ "https://www.thegamebusiness.com/p/john-romero-were-not-going-back-to": {
+  "zh_title": "John Romero：我们不会再回到 110 人的规模",
+  "zh_oneliner": "失去微软资助后 Romero Games 正在重建，但这位传奇创始人明确表示不想再把团队做大。",
+  "en_title": "John Romero: We’re not going back to 110 staff",
+  "en_oneliner": "After losing Microsoft funding for its AAA shooter, Romero Games is rebuilding — but John Romero has no desire to grow the team back to 110 people."
+ },
+ "https://dev.to/aikahub/how-hyperscales-was-built-part-4-shift-20-the-heart-of-the-game-gets-a-pulse-819": {
+  "zh_title": "《Hyperscales》开发手记（四）：Shift 2.0——游戏之心得到了脉搏",
+  "zh_oneliner": "开发日志第四篇讲 Shift 2.0 如何让游戏核心机制活起来，AI 顾客还会用匈牙利语入戏作答，让人真有在和活人对话的感觉。",
+  "en_title": "How Hyperscales was built, part 4: Shift 2.0 - the heart of the game gets a pulse",
+  "en_oneliner": "Part four of the Hyperscales devlog shows how Shift 2.0 gives the game's core mechanic a pulse, with AI customers answering in Hungarian and in character."
+ },
+ "https://dev.to/whitesmith95/set-intersection-logic-for-a-spoiler-free-nyt-connections-helper-and-one-away-checker-d94": {
+  "zh_title": "用集合交集逻辑做一个不剧透的 NYT Connections 助手",
+  "zh_oneliner": "针对每日 16 词分组谜题，作者用集合交集逻辑做了一个既不直接给答案、又能提示“差一个就对”的辅助工具。",
+  "en_title": "Set-Intersection Logic for a Spoiler-Free NYT Connections Helper and One Away Checker",
+  "en_oneliner": "A spoiler-free helper for daily 16-word grouping puzzles like NYT Connections, using set-intersection logic to check answers without revealing them — including a 'one away' hint."
+ },
+ "https://www.indiedb.com/games/where-giants-fall/news/the-free-where-giants-fall-demo-is-out-now-on-steam": {
+  "zh_title": "《Where Giants Fall》免费试玩版已登陆 Steam",
+  "zh_oneliner": "免费试玩版已上架 Steam，支持 PC 与 Steam Deck，包含五关流程，可打造武器库并挑战 Morvessa 与 Thordir。",
+  "en_title": "The free Where Giants Fall demo is out now on Steam",
+  "en_oneliner": "The free Where Giants Fall demo is out now on Steam for PC and Steam Deck, with a five-stage run, an arsenal to build and bosses Morvessa and Thordir to face."
+ },
+ "https://www.indiedb.com/games/dead-copies/news/dead-copies-announcement-trailer-same-work-new-you": {
+  "zh_title": "《DEAD COPIES》公布预告：同样的工作，全新的你",
+  "zh_oneliner": "在这座设施里，每名员工都是一次性消耗品，而每次死亡都会留下有用的东西；免费试玩版定于 12 月 17 日推出。",
+  "en_title": "DEAD COPIES announcement trailer: same work, new you",
+  "en_oneliner": "The DEAD COPIES announcement trailer introduces the disposable employees of a facility where every death leaves something useful behind; a free demo arrives 17 December."
+ },
+ "https://www.indiedb.com/games/project-zero-g/news/zero-g-search-planets-with-the-mapper-mine-from-your-base-fly-on-your-phone-and-a-first-look-at": {
+  "zh_title": "《Zero-G》更新：行星搜索器、基地自动采矿与手机端 3D 飞行",
+  "zh_oneliner": "自 Terra Firma 以来的三次更新：Mapper 可按地形与资源搜索行星，基地能自行采矿，火星开放领地认领，还能在手机上 3D 飞行与着陆。",
+  "en_title": "Zero-G: search planets with the Mapper, mine from your base, fly on your phone, and a first look at",
+  "en_oneliner": "Three updates since Terra Firma: the Mapper searches planets by terrain and resources, bases can now mine on their own, Mars is open for land claims, and you can fly and land in 3D on a phone."
  }
 }
