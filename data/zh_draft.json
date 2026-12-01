@@ -33556,5 +33556,35 @@
   "zh_oneliner": "爆料显示英伟达下一代 GeForce 显卡 RTX Rubin 已有动向，虽然目前透露的信息还很少。",
   "en_title": "Next-gen GeForce cards flicker into view – leaker suggests plans are afoot for RTX Rubin",
   "en_oneliner": "A leak suggests plans are afoot for Nvidia's next-gen GeForce cards, the RTX Rubin series, though details remain scarce for now."
+ },
+ "https://www.rockpapershotgun.com/eve-online-developers-fenris-creations-to-lay-off-staff-at-reykjavik-studio-with-proposed-reductions-at-london-branch-subject-to-consultation": {
+  "zh_title": "EVE Online 开发商 Fenris Creations 裁员，雷克雅未克工作室受影响，伦敦分部拟裁员尚待协商",
+  "zh_oneliner": "运营 EVE Online 23 年的 Fenris Creations（原 CCP Games）宣布多国工作室裁员，老牌 MMO 厂商在成本压力下的组织调整值得独立团队留意。",
+  "en_title": "EVE Online developers Fenris Creations to lay off staff at Reykjavik studio, with \"proposed\" reductions at London branch \"subject to consultation\"",
+  "en_oneliner": "Fenris Creations (formerly CCP Games), custodian of EVE Online for 23 years, is cutting staff across its studios — a look at how even a long-running live-service team adjusts under cost pressure."
+ },
+ "https://dev.to/masamori/writing-wgsl-shaders-for-forest-ground-and-lake-water-in-bevy-254p": {
+  "zh_title": "尝试手写 WGSL 着色器",
+  "zh_oneliner": "作者在 Bevy 里调标准材质总达不到想要的效果，于是动手写 WGSL 着色器做森林地面与湖水，分享了从调参到自定义渲染的摸索过程。",
+  "en_title": "Trying My Hand at Writing WGSL Shaders",
+  "en_oneliner": "When Bevy's standard materials couldn't deliver the look he wanted, the author turned to hand-written WGSL shaders for forest ground and lake water, walking through the trial and error of custom rendering."
+ },
+ "https://dev.to/audio_books_8a66cb9f64f0d/a-test-that-read-my-legends-building-a-halloween-game-in-kiro-651": {
+  "zh_title": "一次读懂我传说的测试：用 Kiro 做万圣节游戏",
+  "zh_oneliner": "作者为 Kiroween 2026 黑客松做了一款万圣节游戏，把童年看过的民间传说电影与书籍变成可玩的测试，记录了用 AI 编程工具 Kiro 从创意到落地的过程。",
+  "en_title": "A test that read my legends: building a Halloween game in Kiro",
+  "en_oneliner": "For the Kiroween 2026 hackathon, the author turned childhood Halloween folklore into a playable game built with the AI coding tool Kiro, documenting the path from idea to finished build."
+ },
+ "https://dev.to/samellis/how-to-plan-a-fun-scavenger-hunt-in-your-area-without-booking-anything-4h37": {
+  "zh_title": "如何在你所在的区域策划一场有趣的寻宝活动（无需预订任何场地）",
+  "zh_oneliner": "一篇面向线下寻宝活动组织者的实操指南，讲不用预订场地也能把拍照寻宝玩起来，对想做线下活动或实景玩法的开发者有参考价值。",
+  "en_title": "How to plan a fun scavenger hunt in your area (without booking anything)",
+  "en_oneliner": "A practical guide to running a photo scavenger hunt in your own area without booking anything — useful reference for developers thinking about offline or location-based play."
+ },
+ "https://mcvuk.com/business-news/industry-news-69-of-steam-users-dont-buy-games-on-steam": {
+  "zh_title": "【行业新闻】69% 的 Steam 用户不在 Steam 上买游戏",
+  "zh_oneliner": "七成以上 Steam 用户对平台评价积极，却有近七成选择在站外购买 Steam 激活码，独立开发者做定价与渠道策略时值得留意这一分流现实。",
+  "en_title": "[Industry news] 69% OF STEAM USERS DON'T BUY GAMES ON STEAM",
+  "en_oneliner": "Most Steam users love the platform, yet nearly seven in ten buy their Steam keys elsewhere — a distribution reality indie developers should keep in mind when pricing and choosing sales channels."
  }
 }
