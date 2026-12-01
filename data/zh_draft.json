@@ -32872,5 +32872,17 @@
   "zh_oneliner": "《MWL Clash》为加入“活卡片入场”等新功能把发售推迟一周，开发者致歉之余承诺放出视频预览展示最终设计。",
   "en_title": "Minor Delay but NEW FEATURES!!!",
   "en_oneliner": "MWL Clash pushes its release back a week to add new features including Living Card Entrances, with an apology to supporters and a video preview of the final design to come."
+ },
+ "https://dev.to/hibiki_designd_56247e3c4/your-godot-game-is-probably-shipping-someone-elses-font-without-a-licence-4be3": {
+  "zh_title": "你的 Godot 游戏可能在未经许可的情况下使用了别人的字体",
+  "zh_oneliner": "Godot 贡献者直言，绝大多数 Godot 游戏都因字体授权问题不合规——不是故意侵权，而是素材库的机制使然，开发者需要自查项目里字体的授权。",
+  "en_title": "Your Godot game is probably shipping someone else's font without a licence",
+  "en_oneliner": "Godot contributors say it plainly: almost all Godot games ship third-party fonts without proper licensing — not out of malice, but because of how the asset library works, so developers should audit the fonts in their projects."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find": {
+  "zh_title": "《GTA 6》海狸鼠：去哪猎捕巨型河鼠",
+  "zh_oneliner": "教你如何在《GTA 6》里追踪并猎捕巨型河鼠海狸鼠，完成 Bret 的目标牌组第三关。",
+  "en_title": "GTA 6 Nutria: Where to hunt the giant river rats",
+  "en_oneliner": "A guide to tracking down the giant river rats in GTA 6 to complete Bret's Target Deck #3."
  }
 }
