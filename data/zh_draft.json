@@ -34552,5 +34552,41 @@
   "zh_oneliner": "GAS 口碑两极：跑起来很强，搭起来很痛——小团队真正该问的不是它好不好，而是值不值得上。",
   "en_title": "Using Unreal's Gameplay Ability System on a Small Team: When It Pays Off and When It Doesn't",
   "en_oneliner": "Unreal's Gameplay Ability System is brilliant once it runs and painful to set up — for a small team, the real question is when it pays off and when it doesn't."
+ },
+ "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles": {
+  "zh_title": "暴雪成立专门团队，负责打理老游戏",
+  "zh_oneliner": "暴雪在向前推进的同时也回望过去，组建了一个专门团队来维护旗下老游戏，对想让旧作长寿的独立开发者有借鉴意义。",
+  "en_title": "Blizzard establishes a team dedicated to managing older titles",
+  "en_oneliner": "As Blizzard looks ahead, it is also looking back, setting up a dedicated team to maintain its older titles — a useful reference for indie developers who want their own games to last."
+ },
+ "https://www.indiedb.com/games/casa-dolce-casa/news/update-072-prestige-an-alarm-clock-and-a-whole-town-on-foot": {
+  "zh_title": "0.72 更新：声望系统、闹钟，以及可以步行探索的整座小镇",
+  "zh_oneliner": "一次更新包含两份内容：走出庭院进入全新市中心、赚取声望、在街区间竞速，还能给角色定个闹钟。",
+  "en_title": "Update 0.72: Prestige, an alarm clock and a whole town on foot",
+  "en_oneliner": "Two updates in one: walk out of the courtyard into the new Town Centre, earn Prestige, race between blocks, and set an alarm clock for your character."
+ },
+ "https://dev.to/yirenlabs/argumentexception-atlas-foo-2048x2048-cant-fit-sprite-texture2-3840x1080-264o": {
+  "zh_title": "ArgumentException：图集“foo”（2048x2048）装不下精灵“texture2”（3840x1080）",
+  "zh_oneliner": "报错信息里其实已经给出了定位问题所需的两个数字，作者拆解了多数人都会忽略的图集尺寸超限排查思路。",
+  "en_title": "ArgumentException: Atlas \"foo\" (2048x2048) can't fit sprite \"texture2\" (3840x1080)",
+  "en_oneliner": "The exception message already carries both numbers needed to diagnose the problem, and the author walks through the atlas-size debugging approach most people overlook."
+ },
+ "https://dev.to/dowon_yoon_b3927931bc9d38/why-an-initial-load-playwright-test-stays-green-while-restart-leaks-duplicate-keyboard-listeners-ne6": {
+  "zh_title": "为什么首次加载的 Playwright 测试能通过，重启后却会泄漏重复的键盘监听器",
+  "zh_oneliner": "首次加载测试一片绿，重启后却悄悄多出重复键盘监听器，作者用本地实验复现并定位了这处容易被忽视的泄漏。",
+  "en_title": "Why an initial-load Playwright test stays green while Restart leaks duplicate keyboard listeners",
+  "en_oneliner": "The initial-load test stays green, yet restarting quietly leaks duplicate keyboard listeners — the author reproduces and pinpoints the leak with local experiments."
+ },
+ "https://dev.to/edwardlorian/3-in-1-indie-2d-studio-suite-v22-cross-studio-sprite-bridge-pure-js-16-bit-wav-sfx-batch-14hd": {
+  "zh_title": "三合一独立 2D 工作室套件 v2.2：跨工作室精灵桥接、纯 JS 16 位 .WAV 音效与批量着色器烘焙（189 KB 离线 HTML5）",
+  "zh_oneliner": "独自做 2D 动作 RPG 或 Roguelite 时最耗时的不是写战斗逻辑，而是在五种工具间来回切换，作者把精灵着色、打击特效与音效打包进一个 189 KB 的离线单文件工具。",
+  "en_title": "3-in-1 Indie 2D Studio Suite v2.2 — Cross-Studio Sprite Bridge, Pure-JS 16-Bit .WAV SFX & Batch Shader Baker (189 KB Offline HTML5)",
+  "en_oneliner": "When building a 2D action RPG or roguelite solo, the slowest part isn't combat logic but bouncing between five tools — the author packs sprite shading, impact VFX and sound effects into one 189 KB offline file."
+ },
+ "https://dev.to/idlecultivation/idle-game-updates-from-one-crowded-long-weekend-2ph5": {
+  "zh_title": "一个拥挤长周末里的放置游戏更新",
+  "zh_oneliner": "三天 188 次提交挤在一个长周末里，作者坦言这段时间线是一团乱麻，并如实记录了分支中途分叉又合回来的开发过程。",
+  "en_title": "Idle game updates from one crowded long weekend",
+  "en_oneliner": "188 commits packed into one long weekend, with the author honestly recording how a side branch sprouted mid-stream and merged back in."
  }
 }
