@@ -192,7 +192,12 @@ def parse_feed(body, source):
                     end = max(end, i + len(close))
             if end <= 0:
                 return []
-            root = ET.fromstring(text[:end])
+            # 有些源（如 Squarespace 的 Deconstructor of Fun）在标题里写 HTML 实体
+            # （&nbsp; 等），XML 严格解析报 undefined entity：把未定义的命名实体
+            # 换成空格再试（只影响本来就解析失败的源；CDATA 里的同类实体变空格，
+            # 语义基本不变，远好于整源 0 条）。
+            text = re.sub(r"&(?!(?:amp|lt|gt|quot|apos);|#\d+;|#x[0-9a-fA-F]+;)[A-Za-z][\w.-]*;", " ", text[:end])
+            root = ET.fromstring(text)
         except ET.ParseError:
             # 有些源用了未声明的命名空间前缀（如 HackerNoon 的 media:），
             # 严格解析报 unbound prefix：把未声明前缀的标签改名再试。
