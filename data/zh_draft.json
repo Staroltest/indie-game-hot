@@ -33046,5 +33046,47 @@
   "zh_oneliner": "Godot 4 里精灵表动画罢工，常和图集哈希校验有关；这篇文章把报错里的数字逐个拆开，解释它们各自代表什么，帮你定位问题出在图集还是帧数据。",
   "zh_title": "Godot 4 纹理图集 JSON 哈希无效：报错里的数字到底是什么意思",
   "en_oneliner": "When a sprite sheet stops animating in Godot 4, the atlas hash check is often the culprit; this post breaks down each number in the error message to help you tell whether the atlas or the frame data is at fault."
+ },
+ "https://www.indiedb.com/games/interdax/news/solving-one-of-the-hardest-problems-in-rts-games-interdax-devlog-3": {
+  "zh_title": "解决 RTS 游戏中最难的问题之一 | InterDAX 开发日志 3",
+  "zh_oneliner": "开发者分享坦克单位的移动难题：既不想让坦克互相穿模，又不想让它们绕来绕去拖慢节奏，试了几十种方案后的取舍。",
+  "en_title": "Solving One of the Hardest Problems in RTS Games | InterDAX Devlog 3",
+  "en_oneliner": "The devlog shares the tank-movement dilemma: keeping units from clipping into each other without slowing maneuvers to a crawl, after trying dozens of approaches."
+ },
+ "https://www.indiedb.com/games/stariumxcv/news/chronicle-report-november-2026": {
+  "zh_title": "编年史报告：2026 年 11 月",
+  "zh_oneliner": "团队收尾核心玩法里程碑，补完最后一批大功能并修了一堆 Bug，月报里逐项交代进展。",
+  "en_title": "Chronicle Report: November 2026",
+  "en_oneliner": "The team wraps up its core-gameplay milestone, finishing the last big features and fixing a pile of bugs, with the full rundown in the report."
+ },
+ "https://www.indiedb.com/games/caminho-da-promessa/news/atualizao-075": {
+  "zh_title": "Caminho da Promessa 0.7.5 更新",
+  "zh_oneliner": "Caminho da Promessa 迎来 0.7.5 版，行走跑动更自然、节奏更快，还加了浮动触屏摇杆，0.7.1 的存档可以继续用。",
+  "en_title": "Caminho da Promessa Update 0.7.5",
+  "en_oneliner": "Caminho da Promessa ships v0.7.5 with more natural walking and running, a faster pace and a floating touch stick, while saves from v0.7.1 keep working."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/the-crowds-answer-costs-a-pearl-but-the-cheapest-score-on-the-board-is-still-59-522h": {
+  "zh_title": "众人答案要花一颗珍珠，但榜上最便宜的分数仍是 59",
+  "zh_oneliner": "作者介绍自己做的非官方冷门答案竞猜小游戏，聊聊计分规则与珍珠花费背后的设计。",
+  "en_title": "The Crowd's Answer Costs a Pearl, but the Cheapest Score on the Board Is Still 59",
+  "en_oneliner": "The author introduces an unofficial fan-made rare-answer trivia game and talks through its scoring rules and the pearl-cost design behind them."
+ },
+ "https://dev.to/vishal_vigilante/selling-a-missed-day-without-selling-a-fake-one-1o7n": {
+  "zh_title": "卖掉错过的一天，但不卖虚假的一天",
+  "zh_oneliner": "作者在做免费浏览器打卡游戏 Vigilante 时的取舍：让玩家花钱补上错过的一天很容易，但一旦连续打卡能用钱买，它就失去了意义。",
+  "en_title": "Selling a missed day without selling a fake one",
+  "en_oneliner": "The author explains a design call in Vigilante, his free browser streak game: selling a missed day is easy money, but the moment a streak can be bought, it means nothing."
+ },
+ "https://dev.to/uchitchakma/engineering-60fps-16-ball-billiards-physics-cushion-restitution-1v1-sync-in-html5-canvas-8-ball-3pf6": {
+  "zh_title": "在 HTML5 Canvas 里实现 60FPS 的 16 球台球物理：库边回弹与 1v1 同步",
+  "zh_oneliner": "作者拆解浏览器台球游戏的物理实现：60 帧下高速母球撞击球堆时，如何保持稳定与 1v1 同步。",
+  "en_title": "Engineering 60FPS 16-Ball Billiards Physics, Cushion Restitution & 1v1 Sync in HTML5 Canvas (8 Ball Pool Online)",
+  "en_oneliner": "The author breaks down the physics behind a browser billiards game: keeping a full-power break stable and in sync at 60 FPS."
+ },
+ "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite": {
+  "zh_title": "“大事将至”：Epic 预热《堡垒之夜：无限》",
+  "zh_oneliner": "Epic 放出《堡垒之夜》下一轮大更新的预告，名为 Fortnite Infinite，具体内容尚未揭晓。",
+  "en_title": "\"Something Big Is On The Horizon\" - Epic Teases Fortnite Infinite",
+  "en_oneliner": "Epic teases Fortnite's next major update, Fortnite Infinite, as \"the beginning of something new,\" with details still under wraps."
  }
 }
