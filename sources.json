@@ -148,7 +148,7 @@
    "category_hint": "engine",
    "id": "devto-gamedev",
    "name": "Dev.to 游戏开发",
-   "tier": "T2",
+   "tier": "T3",
    "url": "https://dev.to/feed/tag/gamedev"
   },
   {
@@ -368,6 +368,20 @@
    "name": "GDC 新闻与洞察",
    "tier": "T3",
    "url": "https://gdconf.com/news-insights/feed/"
+  },
+  {
+   "category_hint": "publishing",
+   "id": "indie-game-business",
+   "name": "Indie Game Business",
+   "tier": "T2",
+   "url": "https://indiegamebusiness.com/feed/"
+  },
+  {
+   "category_hint": "industry",
+   "id": "gameres",
+   "name": "GameRes 游资网",
+   "tier": "T3",
+   "url": "https://www.gameres.com/rss.xml"
   }
  ]
 }
