@@ -32998,5 +32998,17 @@
   "zh_oneliner": "12 月至少有 35 款新游上线、18 款进入测试，腾讯、米哈游等头部厂商集中发力，年末档期成为检验产品竞争力的最后一战。",
   "en_title": "December Sees 35 New Games Battle for Attention, Led by Under One Person and Starry Valley",
   "en_oneliner": "At least 35 new games launch in December with 18 more in testing, as Tencent, HoYoverse and other majors pile into the year-end window — the final competitive stretch of 2026."
+ },
+ "https://www.gcores.com/articles/222942": {
+  "zh_title": "《原神》《影之刃零》《鸣潮》入围，TGA游戏大奖2026「玩家之声」提名名单现已公布",
+  "zh_oneliner": "TGA 2026「玩家之声」提名名单公布，三款国产游戏入围，投票 12 月 2 日上午 10 点截止，获胜者将由全球玩家票选产生。",
+  "en_title": "Genshin Impact, Phantom Blade Zero and Wuthering Waves Nominated for Players' Voice at The Game Awards 2026",
+  "en_oneliner": "The Game Awards 2026 has revealed its Players' Voice nominees, including three Chinese games, with fan voting open until December 2."
+ },
+ "https://dev.to/juegostudiosofficial/using-firebase-remote-config-as-feature-flags-in-a-unity-mobile-game-a-setup-checklist-for-teams-45gn": {
+  "zh_title": "在 Unity 手游中用 Firebase Remote Config 做功能开关：面向印度团队的配置清单",
+  "zh_oneliner": "这篇实操清单讲了如何用 Firebase Remote Config 在 Unity 手游里做功能开关，不用重新发包就能调难度曲线或下线有问题的活动。",
+  "en_title": "Using Firebase Remote Config as Feature Flags in a Unity Mobile Game: A Setup Checklist for Teams in India",
+  "en_oneliner": "This hands-on checklist shows how to use Firebase Remote Config as feature flags in a Unity mobile game, so teams can tune difficulty or switch off broken events without shipping a new build."
  }
 }
