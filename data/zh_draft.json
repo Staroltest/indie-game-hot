@@ -33244,5 +33244,71 @@
   "zh_oneliner": "《战争机器：E-Day》的 Horde Siege 模式学了撤离玩法的形，却没学到沙盒的魂，追赶《绝地潜兵 2》却始终追不上。",
   "en_title": "Gears of War Was Supposed to Be Microsoft's Helldivers",
   "en_oneliner": "Gears of War: E-Day's Horde Siege borrows the shape of an extraction adventure but not the sandbox soul, and it still is not catching Helldivers 2."
+ },
+ "https://80.lv/articles/bethesda-president-said-nobody-forced-obsidian-developers-into-building-fallout": {
+  "zh_title": "B 社总裁称没人“逼”黑曜石做《辐射》新作",
+  "zh_oneliner": "贝塞斯达总裁回应黑曜石转做新《辐射》的传闻，称这是出于品质与稳定节奏的考量，而非外界施压。",
+  "en_title": "Bethesda President Said Nobody \"Forced\" Obsidian Developers into Building Fallout",
+  "en_oneliner": "Bethesda's president says Obsidian's move to another Fallout game was about quality and a steady pace, not outside pressure."
+ },
+ "https://www.yystv.cn/p/14692": {
+  "zh_title": "米哈游为什么要做一款治愈的“慢生活”游戏？对话《星布谷地》团队",
+  "zh_oneliner": "米哈游《星布谷地》团队聊为何转向“慢生活”模拟赛道，以及小星球上的轻社交与连接感设计。",
+  "en_title": "Why Is HoYoverse Making a Cozy \"Slow Life\" Game? A Conversation with the Starry Valley Team",
+  "en_oneliner": "The Starry Valley team explains HoYoverse's turn toward a cozy slow-life sim and how its small-planet social design works."
+ },
+ "https://www.yystv.cn/p/14691": {
+  "zh_title": "你买的游戏“慈善包”，正成为失业开发者们的救命稻草",
+  "zh_oneliner": "游戏慈善包正成为失业开发者的实际收入来源，本文聊聊这种模式如何帮开发者渡过难关。",
+  "en_title": "The Charity Bundles You Buy Are Becoming a Lifeline for Laid-Off Developers",
+  "en_oneliner": "Charity game bundles are turning into real income for out-of-work developers, and this piece looks at how the model helps them stay afloat."
+ },
+ "https://www.yystv.cn/p/14690": {
+  "zh_title": "当千年古城扬州，变身为游戏痛城“广陵”",
+  "zh_oneliner": "《如鸢》与扬州非遗珍宝馆的线下联动，让这座千年古城成了玩家口中的游戏“痛城”广陵。",
+  "en_title": "When the Ancient City of Yangzhou Became the Game Pilgrimage Site \"Guangling\"",
+  "en_oneliner": "An offline crossover event for the game Ru Yuan turned the ancient city of Yangzhou into a pilgrimage destination for its players."
+ },
+ "https://www.yystv.cn/p/14689": {
+  "zh_title": "游戏策划亲自下场“包教包会”，只为让硬核战术射击走向更多人",
+  "zh_oneliner": "一款硬核战术射击的策划亲自下场带新手，用手把手教学降低门槛，让更多人玩得进去。",
+  "en_title": "A Game Designer Is Personally Teaching New Players So Hardcore Tactical Shooters Can Reach More People",
+  "en_oneliner": "A tactical shooter's designer is personally coaching new players, using hands-on teaching to lower the genre's barrier to entry."
+ },
+ "https://www.yystv.cn/p/14688": {
+  "zh_title": "R星解释：为什么GTA6男主杰森这么沉默寡言",
+  "zh_oneliner": "GTA 6 发售后男主杰森的沉默引发讨论，Rockstar 叙事团队正面回应了这一角色设计。",
+  "en_title": "Rockstar Explains Why GTA 6 Protagonist Jason Is So Quiet",
+  "en_oneliner": "After GTA 6's record launch, Rockstar's narrative team addressed why protagonist Jason barely speaks."
+ },
+ "https://www.indiedb.com/games/rally-the-parties/news/rally-the-parties-leaves-early-access-on-january-21-2027": {
+  "zh_title": "《Rally the Parties》将于 2027 年 1 月 21 日结束抢先体验",
+  "zh_oneliner": "派对制 Roguelike 地牢 RPG《Rally the Parties》定于 2027 年 1 月 21 日正式发售，完整版将加入 Steam 成就与免费试玩。",
+  "en_title": "Rally the Parties leaves Early Access on January 21, 2027",
+  "en_oneliner": "Rally the Parties, a party-based roguelike dungeon RPG, leaves Early Access on January 21, 2027, with Steam Achievements and a free demo on the way."
+ },
+ "https://dev.to/mooradxo/first-13-hours-live-1m-requests-280k-shots-a-multi-tab-bot-farm-shipping-dark-mode-1b48": {
+  "zh_title": "上线头 13 小时：100 万请求、28 万次射击、一个多标签页机器人农场与零停机深色模式",
+  "zh_oneliner": "一位开发者复盘自己的浏览器技巧街机游戏上线首日：百万级请求、机器人刷奖与零停机上线的实战经验。",
+  "en_title": "First 13 Hours Live: 1M Requests, 280k Shots, a Multi-Tab Bot Farm & Shipping Dark Mode Zero-Downtime",
+  "en_oneliner": "A developer's postmortem of the first 13 hours of a free browser skill arcade: a million requests, a bot farm, and a zero-downtime dark mode launch."
+ },
+ "https://dev.to/mhomsi/how-a-browser-god-game-simulates-45-eras-of-language-and-religion-with-no-server-and-no-llm-41ah": {
+  "zh_title": "一款浏览器上帝模拟游戏如何零服务器、零 LLM 模拟 45 个时代的语言与宗教",
+  "zh_oneliner": "作者分享自己写的浏览器版文明模拟游戏：不用服务器也不用大模型，世界里的语言与宗教会自行演变 45 个时代。",
+  "en_title": "How a browser god game simulates 45 eras of language and religion with no server and no LLM",
+  "en_oneliner": "The author explains how his browser civilization sim evolves language and religion across 45 eras with no server and no LLM."
+ },
+ "https://dev.to/mympgames/snookers-referee-lives-in-one-variable-building-the-rules-engine-for-a-browser-snooker-game-20m8": {
+  "zh_title": "斯诺克裁判就住在一个变量里：为浏览器斯诺克游戏搭建规则引擎",
+  "zh_oneliner": "作者拆解自己为浏览器斯诺克游戏写的规则引擎：一个变量如何当裁判，以及为简化规则做的取舍。",
+  "en_title": "Snooker's referee lives in one variable: building the rules engine for a browser snooker game",
+  "en_oneliner": "The author breaks down the rules engine behind a browser snooker game, including the single variable that acts as referee and the deliberate rule simplifications."
+ },
+ "https://dev.to/clovercase_dev/how-i-built-a-cozy-kanoodle-style-puzzle-game-solo-with-ai-tools-seeds-a-serverless-daily-puzzle-860": {
+  "zh_title": "我如何独自用 AI 工具做了一款治愈系 Kanoodle 风格益智游戏：种子、Serverless 每日谜题与帧率检查",
+  "zh_oneliner": "一位独立开发者分享如何靠 AI 编程助手独自做出 iPhone 益智游戏 Noodle Pop：种子生成、Serverless 每日谜题与帧率检查的实战做法。",
+  "en_title": "How I built a cozy Kanoodle-style puzzle game solo with AI tools: seeds, a serverless daily puzzle and frame checks",
+  "en_oneliner": "One solo developer explains how AI coding tools helped ship Noodle Pop, a cozy Kanoodle-style iPhone puzzle, with seeded levels, a serverless daily puzzle, and frame checks."
  }
 }
