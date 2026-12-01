@@ -34648,5 +34648,17 @@
   "zh_oneliner": "Unreal 插件加载报错时，插件名、模块名与文件夹名三者必须一致，作者逐一排查了到底是哪个名字出了问题。",
   "en_title": "Plugin failed to load because module could not be found: which of the three names is wrong",
   "en_oneliner": "When an Unreal plugin fails to load, the plugin name, module name and folder name must all match — the author walks through figuring out which one was wrong."
+ },
+ "https://dev.to/alok_krishali/unity-memory-leak-how-to-find-and-fix-memory-leaks-in-unity-games-4fa6": {
+  "zh_title": "Unity 内存泄漏：如何发现并修复 Unity 游戏中的内存泄漏",
+  "zh_oneliner": "从内存泄漏的成因讲起，结合 Unity Memory Profiler 与 C# 实例，教你定位并修复越玩越卡、甚至闪退的内存问题。",
+  "en_title": "Unity Memory Leak: How to Find and Fix Memory Leaks in Unity Games",
+  "en_oneliner": "Starting from what causes memory leaks, this guide pairs the Unity Memory Profiler with practical C# examples to help you find and fix memory problems that make your game stutter or crash the longer it runs."
+ },
+ "https://news.xbox.com/en-us/2026/12/01/inside-the-eternal-castles-strange-and-surreal-post-ai-world": {
+  "zh_title": "走进《The Eternal Castle》光怪陆离的后 AI 世界",
+  "zh_oneliner": "超现实冒险《The Eternal Castle》今日登陆 Xbox，创意总监 Leonard Menchiari 聊了聊这场 AI 灾变之后、只留残迹供玩家拼凑的世界。",
+  "en_title": "Inside The Eternal Castle's Strange and Surreal Post-AI World",
+  "en_oneliner": "The surreal adventure The Eternal Castle arrives on Xbox today, and creative director Leonard Menchiari talks about a world shaped by an AI catastrophe that players piece together from what it left behind."
  }
 }
