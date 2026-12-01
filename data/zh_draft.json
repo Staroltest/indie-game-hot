@@ -33088,5 +33088,35 @@
   "zh_oneliner": "Epic 放出《堡垒之夜》下一轮大更新的预告，名为 Fortnite Infinite，具体内容尚未揭晓。",
   "en_title": "\"Something Big Is On The Horizon\" - Epic Teases Fortnite Infinite",
   "en_oneliner": "Epic teases Fortnite's next major update, Fortnite Infinite, as \"the beginning of something new,\" with details still under wraps."
+ },
+ "https://dev.to/twowang59/i-played-dashillion-the-daily-puzzle-about-finding-the-least-obvious-geometry-dash-level-215c": {
+  "zh_title": "我玩了 Dashillion：每天猜最冷门的 Geometry Dash 关卡",
+  "zh_oneliner": "一款每日解谜小游戏，让你在四个路标中挑出最冷门的 Geometry Dash 关卡，顺带科普关卡冷知识，两分钟就能玩一局。",
+  "en_title": "I Played Dashillion, the Daily Puzzle About Finding the Least Obvious Geometry Dash Level",
+  "en_oneliner": "A daily browser puzzle that asks you to pick the least obvious Geometry Dash level from four signposts, teaching a level fact with every reveal, in about two minutes a run."
+ },
+ "https://gamedev.net/blogs/entry/2298773-budgeting-enemy-ai-in-a-third-person-action-game-six-decisions-before-combat-scales-up": {
+  "zh_title": "第三人称动作游戏的敌人 AI 预算：战斗规模扩大前的六个决策",
+  "zh_oneliner": "给小型团队的规划建议：在原型里只有一个敌人能跑通、即将扩展到十种之前，先定好六个关于 AI 成本与结构的决策。",
+  "en_title": "Budgeting Enemy AI in a Third-Person Action Game: Six Decisions Before Combat Scales Up",
+  "en_oneliner": "A planning guide for small teams about to grow from one working enemy type to ten, laying out six decisions on AI cost and structure to make before combat scales up."
+ },
+ "https://dev.to/yirenlabs/index-pframe-3-is-out-of-bounds-vframes-hframes-3-3b91": {
+  "zh_title": "Godot 报错“Index p_frame = 3 is out of bounds”是什么意思",
+  "zh_oneliner": "逐字拆解 Godot Sprite2D 的帧越界报错：请求的帧号与精灵表实际帧数的关系，以及 hframes、vframes 该怎么理解。",
+  "en_title": "Index p_frame = 3 is out of bounds (vframes * hframes = 3).",
+  "en_oneliner": "A line-by-line reading of Godot’s Sprite2D frame-out-of-bounds error, explaining what the requested frame number and the sheet’s frame count mean and how hframes and vframes work."
+ },
+ "https://dev.to/miao_wang_7e31edc1240a088/designing-a-fail-closed-152-tile-american-mahjong-rule-engine-in-vanilla-js-zero-backend-42p1": {
+  "zh_title": "用纯前端 JS 写一个 152 张美式麻将规则引擎：失败即关闭的设计",
+  "zh_oneliner": "分享一个零后端的浏览器麻将练习引擎如何用四条核心不变量守住 152 张牌的规则，包括大小王兑换与 14 张牌守恒等边界情况。",
+  "en_title": "Designing a Fail-Closed 152-Tile American Mahjong Rule Engine in Vanilla JS (Zero Backend)",
+  "en_oneliner": "How a zero-backend, browser-based American Mahjong practice engine enforces the official 152-tile rules with four core invariants, covering Joker redemptions, 14-tile conservation, and other edge cases."
+ },
+ "https://gamedev.net/blogs/entry/2298772-tokkitrons-new-logo": {
+  "zh_title": "Tokkitron 换了新 Logo",
+  "zh_oneliner": "独立开发者在公布新游戏前给工作室换了 Logo 字体，保留原有图形，只为去掉过去那种过于俏皮的感觉。",
+  "en_title": "Tokkitron’s new logo",
+  "en_oneliner": "An indie developer reworks their studio logo’s font ahead of announcing a new game, keeping the original image while dropping the overly whimsical look."
  }
 }
