@@ -33970,5 +33970,17 @@
   "zh_oneliner": "自 Terra Firma 以来的三次更新：Mapper 可按地形与资源搜索行星，基地能自行采矿，火星开放领地认领，还能在手机上 3D 飞行与着陆。",
   "en_title": "Zero-G: search planets with the Mapper, mine from your base, fly on your phone, and a first look at",
   "en_oneliner": "Three updates since Terra Firma: the Mapper searches planets by terrain and resources, bases can now mine on their own, Mars is open for land claims, and you can fly and land in 3D on a phone."
+ },
+ "https://unity.com/blog/eddie-and-i-unity-vr-storytelling": {
+  "zh_title": "在《Eddie and I》中打造响应式 VR 叙事",
+  "zh_oneliner": "《Eddie and I》团队分享如何用 Unity 的全身化身与手势识别讲 VR 故事，同时不限制玩家自由。",
+  "en_title": "Building responsive VR storytelling in Eddie and I",
+  "en_oneliner": "The Eddie and I team shares how Unity’s full-body embodiment and gesture recognition let them tell a VR story without limiting player freedom."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-reveals-new-kirby-themed-joy-con-controllers-for-switch-2": {
+  "zh_title": "任天堂为 Switch 2 推出星之卡比主题 Joy-Con 手柄",
+  "zh_oneliner": "任天堂公布 Switch 2 星之卡比主题 Joy-Con，配色鲜艳，卡比粉丝可以留意。",
+  "en_title": "Nintendo Reveals New Kirby-Themed Joy-Con Controllers For Switch 2",
+  "en_oneliner": "Nintendo has revealed a colourful Kirby-themed set of Joy-Con controllers for the Switch 2."
  }
 }
