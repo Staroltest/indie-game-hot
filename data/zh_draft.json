@@ -34186,5 +34186,71 @@
   "zh_oneliner": "类型片工作室 FORGE FILMS COMPANY 正式进军游戏，首批作品是基于其原创 IP《Lost in Hel》的角色扮演游戏与沉浸式 VR 体验。",
   "en_title": "[Industry news] FORGE FILMS COMPANY launches gaming division with first role-playing game and VR experience from Lost in Hel universe",
   "en_oneliner": "Genre studio FORGE FILMS COMPANY is launching a gaming division with a role-playing game and a VR experience built on its original IP Lost in Hel."
+ },
+ "https://www.indiedb.com/games/depths-of-endor-dungeon-rpg/news/depths-of-endor-v6100-a-major-update-to-crafting-buffs-and-raids": {
+  "zh_title": "《Depths of Endor》v6.10.0 大更新：重做制作、增益与突袭玩法",
+  "zh_oneliner": "地牢 RPG《Depths of Endor》迎来 v6.10.0 大更新，围绕角色成长、战斗机制与地牢探索做了系统性改动，重点是制作、增益和突袭内容。",
+  "en_title": "Depths of Endor v6.10.0 – A Major Update to Crafting, Buffs and Raids",
+  "en_oneliner": "The dungeon RPG Depths of Endor gets a major v6.10.0 update reworking character progression, combat and dungeon exploration, with crafting, buffs and raids at its core."
+ },
+ "https://www.indiedb.com/games/the-harbinger-of-the-deep/news/v035-updated-demo-release-more-lore-and-more": {
+  "zh_title": "《The Harbinger of the Deep》v0.3.5：更新试玩版，新增剧情与打磨",
+  "zh_oneliner": "《The Harbinger of the Deep》发布 v0.3.5 新试玩版，补了更多世界观剧情，并做了打磨与性能优化。",
+  "en_title": "v0.3.5 - Updated Demo Release, More Lore, and More!",
+  "en_oneliner": "The Harbinger of the Deep ships an updated v0.3.5 demo with more lore plus polish and performance optimizations."
+ },
+ "https://dev.to/wizcodes/progress-tracking-for-educational-games-ff7": {
+  "zh_title": "教育游戏的进度追踪：别只记通关，要记玩家真正学会了什么",
+  "zh_oneliner": "这篇开发笔记聊教育游戏如何设计进度追踪：衡量的应是玩家真正掌握的技能，而非通关数或游玩时长，数据结构的选择直接决定游戏奖励的是真掌握还是刷关。",
+  "en_title": "Progress Tracking for Educational Games",
+  "en_oneliner": "This dev note looks at progress tracking in educational games: measure the skills players actually learn, not levels cleared or hours played, because the data structure you choose decides whether the game rewards real mastery or just button-mashing."
+ },
+ "https://dev.to/michaelinzo/how-kiro-helped-me-build-a-lovecraftian-village-from-a-pile-of-digital-corpses-2eh2": {
+  "zh_title": "我如何用 Kiro 从一堆“数字尸体”里搭出一个洛夫克拉夫特式村庄",
+  "zh_oneliner": "作者复盘用 AI 编程助手 Kiro 搭建《Commit to the Darkness: Frankenstein's Lovecraftian Village》的过程，聊 AI 辅助开发与程序化生成如何服务于宇宙恐怖氛围。",
+  "en_title": "How Kiro Helped Me Build a Lovecraftian Village From a Pile of Digital Corpses",
+  "en_oneliner": "The author walks through building \"Commit to the Darkness: Frankenstein's Lovecraftian Village\" with the AI coding assistant Kiro, showing how AI-assisted development and procedural generation serve a cosmic-horror mood."
+ },
+ "https://dev.to/antgamesai/arena-brawler-browser-game-how-an-auto-swinging-iron-ball-changes-the-survivor-style-fight-4bh0": {
+  "zh_title": "浏览器竞技场乱斗：一个自动挥舞的铁球如何改变类幸存者战斗",
+  "zh_oneliner": "浏览器小游戏《SCARECROW SMASHER》只用移动操作，链锤铁球自动挥舞砸稻草人，作者拆解这一设计如何改变类幸存者乱斗的波次阅读与成长选择。",
+  "en_title": "Arena brawler browser game: how an auto-swinging iron ball changes the survivor-style fight",
+  "en_oneliner": "In the browser game SCARECROW SMASHER you only move while a chained iron ball swings on its own to smash scarecrows, and the author breaks down how that single choice reshapes wave reading and build decisions in a survivor-style brawler."
+ },
+ "https://dev.to/antgamesai/a-train-bridge-physics-game-that-teaches-why-trusses-work-read-the-stress-colours-462h": {
+  "zh_title": "火车桥物理小游戏：看懂应力颜色，就明白桁架为什么管用",
+  "zh_oneliner": "浏览器游戏《BRIDGE STRESS TEST》让玩家画桥、开火车过桥，杆件随受力变色，作者借此讲清桥体受力原理与读色排错的方法。",
+  "en_title": "A train bridge physics game that teaches why trusses work: read the stress colours",
+  "en_oneliner": "In the browser game BRIDGE STRESS TEST you draw a bridge, run a train over it, and the bars change colour with the load they carry, and the author uses it to explain the physics behind trusses and how to read the colours to fix a failing bridge."
+ },
+ "https://dev.to/andystanly/1234-is-not-a-guess-when-the-clue-shows-you-the-pattern-367m": {
+  "zh_title": "“1234”不是瞎猜：当线索本身就是规律",
+  "zh_oneliner": "一篇关于解谜设计的短文：四位数密码锁惩罚死记硬背，真正有趣的是藏在路边告示里的规律，线索即谜题本身。",
+  "en_title": "1234 Is Not a Guess When the Clue Shows You the Pattern",
+  "en_oneliner": "A short piece on puzzle design: a four-digit keypad punishes memorisation, and the interesting part is the pattern hidden in the roadside sign, where the clue itself is the puzzle."
+ },
+ "https://www.nintendolife.com/news/2026/12/no-gravity-games-switchmas-giveaway-returns-this-month-with-11-free-switch-games-north-america": {
+  "zh_title": "No Gravity Games“Switchmas”送游戏活动回归：11 款 Switch 游戏免费领（北美）",
+  "zh_oneliner": "发行商 No Gravity Games 的年度免费送游戏活动 12 月 7 日至 17 日回归，每天一款自家游戏免费领，最后一天还有两款，仅限北美。",
+  "en_title": "No Gravity Games 'Switchmas Giveaway' Returns This Month With 11 Free Switch Games (North America)",
+  "en_oneliner": "Publisher No Gravity Games brings back its yearly free-game giveaway from 7 to 17 December, with one back-catalogue game free each day and two on the final day, for North America."
+ },
+ "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes": {
+  "zh_title": "《怪物猎人：荒野》资料片 Ascendance 不只是加内容，还在回应本体最受诟病的问题",
+  "zh_oneliner": "Capcom 介绍了《怪物猎人：荒野》资料片 Ascendance 如何采纳玩家反馈改进本体，针对发售初期争议较多的难度与性能等问题做出回应。",
+  "en_title": "Monster Hunter Wilds' expansion, Ascendance, isn't just adding new stuff: it's also addressing one of my main complaints about the base game",
+  "en_oneliner": "Capcom explains how the Monster Hunter Wilds expansion Ascendance takes community feedback on board to address the base game's most-criticised issues, including its difficulty and performance problems."
+ },
+ "https://www.eurogamer.net/steam-monopoly-player-survey-platform-features": {
+  "zh_title": "调查：61% 的 Steam 用户认为 Valve 是“垄断”，但大多不在乎，因为体验太好",
+  "zh_oneliner": "一项新调查显示，多数玩家也认同 Steam 在 PC 平台上近乎垄断，但因为使用体验足够好，他们并不会因此换平台买游戏。",
+  "en_title": "61% of Steam users reckon Valve has a \"monopoly\", but most don't really care because the user experience is so good",
+  "en_oneliner": "A new survey finds most players agree Steam holds a functional monopoly on PC, yet they will not switch stores because the user experience is too good."
+ },
+ "https://aftermath.site/gta-vi-port-gellhorn-is-america": {
+  "zh_title": "《GTA VI》的 Port Gellhorn 就是美国本身",
+  "zh_oneliner": "Aftermath 的评论文章认为，《GTA VI》里的 Port Gellhorn 是美国被辜负的小镇的缩影，也是佛罗里达诸多已消失真实地点的时光胶囊。",
+  "en_title": "GTA VI's Port Gellhorn Is America",
+  "en_oneliner": "An Aftermath essay argues that GTA VI's Port Gellhorn stands in for every town America has failed and serves as a time capsule of real Florida locations that no longer exist."
  }
 }
