@@ -33214,5 +33214,35 @@
   "zh_oneliner": "米哈游生活模拟新作《星布谷地》核心主创首次对外长谈：制作人 CiCi、策划 Murphy 与美术大黄聊了三个多小时，回应了为何要做一个不拼数值、不强迫社交的温柔小世界，以及“种星球”背后的归属感设计。",
   "en_title": "A Three-Hour Conversation: miHoYo Employee No. 001 Speaks, and Starry Valley Gets Its First Deep Dive",
   "en_oneliner": "The core team behind miHoYo's life-sim Starry Valley speaks publicly for the first time: producer CiCi, design lead Murphy, and art lead Da Huang spent three hours explaining why they chose a gentle world without stat grinds or forced social play, and what \"growing a planet\" means for belonging."
+ },
+ "https://www.gcores.com/articles/222955": {
+  "zh_title": "【会员抽奖】受麻将启发的卡牌肉鸽游戏《鸟雀斗》将于12月1日发售",
+  "zh_oneliner": "丹麦团队 NEON AURELIUS 的麻将风卡牌肉鸽《鸟雀斗》今日登陆 Steam，靠层层叠加的连击协同把牌组推向失控，试玩版已获 100% 好评。",
+  "en_title": "[Member Giveaway] Mahjong-Inspired Card Roguelike \"Sparrow Warfare\" Launches December 1",
+  "en_oneliner": "NEON AURELIUS's mahjong-inspired card roguelike Sparrow Warfare launches on Steam today, stacking combo synergies until a deck spirals out of control, with its demo already at 100% positive reviews."
+ },
+ "https://dev.to/mmpreecha_saejuang_461ef7/ashenfall-passive-tree-and-skill-runes-explained-a-free-browser-arpg-guide-27l": {
+  "zh_title": "Ashenfall 被动天赋树与技能符文详解：免费浏览器 ARPG 指南",
+  "zh_oneliner": "一篇免费浏览器 ARPG《Ashenfall》的上手指南，讲清被动天赋树与技能符文的搭配思路，8 职业、7 章剧情，支持四人组队。",
+  "en_title": "Ashenfall Passive Tree and Skill Runes Explained: A Free Browser ARPG Guide",
+  "en_oneliner": "A hands-on guide to free browser ARPG Ashenfall, explaining how its passive tree and skill runes fit together across 8 classes, 7 story zones, and parties of up to four."
+ },
+ "https://dev.to/jack2mm/zero-subscription-local-first-tools-debt-snowball-planner-ats-resume-scanner-html5-game-source-7m2": {
+  "zh_title": "零订阅本地优先工具：债务雪球规划器、ATS 简历扫描器与 HTML5 游戏源码",
+  "zh_oneliner": "作者放出三款免订阅、可离线的单文件本地工具，含债务规划器与简历扫描器，并附上一份 HTML5 游戏源码，数据只留在本地。",
+  "en_title": "Zero-Subscription Local-First Tools: Debt Snowball Planner, ATS Resume Scanner & HTML5 Game Source",
+  "en_oneliner": "Three new subscription-free, offline-ready single-file tools — a debt snowball planner, an ATS resume scanner, and an HTML5 game source — that keep all data local."
+ },
+ "https://dev.to/reodesuxz/join-my-first-game-jam-make-a-game-in-10-days-with-free-assets-dec-12-21-5342": {
+  "zh_title": "参加我的首届 Game Jam：用免费素材在 10 天内做一款游戏（12 月 12–21 日）",
+  "zh_oneliner": "作者用自己在 itch.io 发布的免费 3D 与像素素材包办起首届 Game Jam，12 月 12 日至 21 日，10 天做一款游戏。",
+  "en_title": "Join My First Game Jam: Make a Game in 10 Days with Free Assets (Dec 12–21)",
+  "en_oneliner": "A first-time game jam built around the host's free 3D and pixel-art asset packs on itch.io: make a game in 10 days, from December 12 to 21."
+ },
+ "https://www.deconstructoroffun.com/blog/gears-of-war-microsofts-helldivers": {
+  "zh_title": "《战争机器》本应成为微软的《绝地潜兵 2》",
+  "zh_oneliner": "《战争机器：E-Day》的 Horde Siege 模式学了撤离玩法的形，却没学到沙盒的魂，追赶《绝地潜兵 2》却始终追不上。",
+  "en_title": "Gears of War Was Supposed to Be Microsoft's Helldivers",
+  "en_oneliner": "Gears of War: E-Day's Horde Siege borrows the shape of an extraction adventure but not the sandbox soul, and it still is not catching Helldivers 2."
  }
 }
