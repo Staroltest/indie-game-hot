@@ -34348,5 +34348,59 @@
   "zh_oneliner": "发行商 No Gravity Games 的年度送游戏活动 12 月回归，12 月 7 日至 17 日每天免费送一款自家游戏，仅限北美。",
   "en_title": "No Gravity Games Is Giving Away 11 Free Switch Games This Month (North America)",
   "en_oneliner": "Publisher No Gravity Games is running its yearly giveaway again this December, with one back-catalogue game free each day from 7 to 17 December, for North America only."
+ },
+ "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest": {
+  "zh_title": "“他们砍掉了所有人的腿，却不去解决真正的问题”——业界回应 Valve 取消 Steam 新品节",
+  "zh_oneliner": "Valve 宣布取消原定二月举办的 Steam 新品节，业内开发者纷纷发声，认为这一决定误伤了依赖展会曝光的独立游戏。",
+  "en_title": "They cut off everyone else's legs instead of dealing with the actual problem – The industry reacts to Valve cancelling Steam Next Fest",
+  "en_oneliner": "Valve has cancelled the Steam Next Fest showcase planned for February, and developers are speaking out about a decision they say hurts indies that rely on the event for visibility."
+ },
+ "https://www.rockpapershotgun.com/arkane-arent-out-of-the-woods-yet-and-ubisoft-seemingly-wont-be-the-buyer-but-a-report-suggests-xbox-are-closing-in-on-a-new-deal-for-the-dishonred-studio": {
+  "zh_title": "Arkane 尚未脱离困境：育碧似乎不会接手，但有报道称 Xbox 正接近达成收购这家《耻辱》工作室的新协议",
+  "zh_oneliner": "有报道称 Xbox 正接近收购 Arkane 剩余业务，而育碧已基本退出谈判，这家《耻辱》工作室的去向仍悬而未决。",
+  "en_title": "Arkane aren't out of the woods yet, and Ubisoft seemingly won't be the buyer, but a report suggests Xbox are closing in on a new deal for the Dishonred studio",
+  "en_oneliner": "A new report suggests Xbox is closing in on a deal for what remains of Arkane, with Ubisoft seemingly out of the running, leaving the Dishonored studio's future still uncertain."
+ },
+ "https://80.lv/articles/10-best-friendslop-games-to-play-with-friends-in-2026": {
+  "zh_title": "2026 年和朋友一起玩的 10 款最佳“友情烂梗”游戏",
+  "zh_oneliner": "盘点十款适合三五好友轻松开黑的派对向游戏，不用投入太多精力也能玩得开心。",
+  "en_title": "10 Best \"Friendslop\" Games To Play With Friends In 2026",
+  "en_oneliner": "A roundup of ten light party games to play with friends, built for easy drop-in fun without demanding serious commitment."
+ },
+ "https://gamedev.net/blogs/entry/2298777-democap-111-release": {
+  "zh_title": "DEMoCap 1.11 发布",
+  "zh_oneliner": "这款动捕工具的新版本加入了动作迁移的可调偏移量，可微调头部旋转与脊柱弯曲。",
+  "en_title": "DEMoCap 1.11 Release",
+  "en_oneliner": "Version 1.11 of this motion-capture tool adds tweakable offsets for motion transfer, letting developers fine-tune head rotation and spine bend."
+ },
+ "https://dev.to/zoomygames/29-kids-typing-at-8-wpm-showed-us-what-our-typing-games-got-wrong-2pmb": {
+  "zh_title": "29 个孩子每分钟只打 8 个词，让我们看清了打字游戏的问题所在",
+  "zh_oneliner": "作者用一群小学生的实测数据复盘自家打字游戏的设计失误，分享面向低龄玩家的调校经验。",
+  "en_title": "29 kids typing at 8 WPM showed us what our typing games got wrong",
+  "en_oneliner": "Testing typing games with 29 kids exposed design flaws the author hadn't seen, offering practical lessons for tuning games for young players."
+ },
+ "https://dev.to/nunc/why-two-characters-on-a-bench-missed-a-conversation-in-my-game-10d4": {
+  "zh_title": "长椅上的两个角色为何错过了一场对话",
+  "zh_oneliner": "一位点击式冒险游戏开发者从两帧“倾听”动画出发，聊角色演出细节如何影响叙事节奏。",
+  "en_title": "Why Two Characters on a Bench Missed a Conversation in My Game",
+  "en_oneliner": "A point-and-click adventure developer traces how two new \"listening\" frames changed the feel of a quiet bench scene — and what that says about performance detail."
+ },
+ "https://dev.to/danieljsaldana/token-club-hablar-con-quien-tienes-cerca-en-sala-teide-1iek": {
+  "zh_title": "Token Club：在 Teide 大厅与身边的人交谈",
+  "zh_oneliner": "作者为自己的社交空间加入了邻近语音聊天，让身处同一屋顶的玩家能自然地聊起来。",
+  "en_title": "Token Club: Talk to Whoever Is Nearby in Sala Teide",
+  "en_oneliner": "The author adds proximity voice chat to a social space so players sharing the same rooftop can strike up a conversation naturally."
+ },
+ "https://dev.to/next_level_2d61d34f235eaa/pk-megawin-game-an-honest-review-and-guide-for-android-users-in-pakistan-4c8n": {
+  "zh_title": "Pk Megawin Game：面向巴基斯坦安卓用户的评测与指南",
+  "zh_oneliner": "一篇介绍巴基斯坦安卓平台上这款游戏应用的评测指南，帮读者核对它实际提供的内容。",
+  "en_title": "Pk Megawin Game: An Honest Review and Guide for Android Users in Pakistan",
+  "en_oneliner": "A review and guide to a gaming app for Android users in Pakistan, checking what its listing actually offers."
+ },
+ "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis": {
+  "zh_title": "《马拉松》：共生的艺术",
+  "zh_oneliner": "Xbox 官方专栏介绍《马拉松》新地图 Symbiosis 的美术设计，从菌群景观聊到视线与掩体的布局思路。",
+  "en_title": "Marathon: The Art of Symbiosis",
+  "en_oneliner": "Xbox's official column looks at the art direction of Marathon's new Symbiosis map, from its fungal landscape to sightlines and cover layout."
  }
 }
