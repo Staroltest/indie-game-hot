@@ -34630,5 +34630,23 @@
   "zh_oneliner": "拍照模式从未像《GTA VI》里这样既让人分心又提升体验，值得开发者留意其设计思路。",
   "en_title": "GTA VI's Photo Studio Is 'Nahhh Wait You Look Tuff, I'm Taking a Photo' As Gameplay",
   "en_oneliner": "GTA VI's photo studio turns taking pictures into gameplay in its own right, with a photo mode more robust than ever."
+ },
+ "https://dev.to/haracks/my-body-is-the-controller-i-built-a-webcam-workout-for-gta-6s-gym-4lm9": {
+  "zh_title": "我的身体就是手柄：我给 GTA 6 的健身房做了一个摄像头体感健身系统",
+  "zh_oneliner": "作者用摄像头把自己的身体变成手柄，游戏角色去健身房时他也跟着做引体向上和深蹲，体感互动的脑洞实现值得一看。",
+  "en_title": "My body is the controller: I built a webcam workout for GTA 6's gym",
+  "en_oneliner": "The author turned his own body into the controller with a webcam — whenever the character hits the gym, he does pull-ups and squats too; a playful take on motion-controlled play."
+ },
+ "https://dev.to/cx858888prog/unbeatable-on-3x3-just-tough-on-5x5-how-the-twig-tac-toe-frog-picks-its-moves-3o0p": {
+  "zh_title": "3x3 无敌、5x5 棘手：Twig Tac Toe 里的青蛙是怎么选棋的",
+  "zh_oneliner": "作者为浏览器小游戏加入 5x5 棋盘，拆解青蛙 AI 在不同棋盘尺寸下如何挑选落子，井字棋 AI 的难度调校思路很实用。",
+  "en_title": "Unbeatable on 3x3, just tough on 5x5: how the Twig Tac Toe frog picks its moves",
+  "en_oneliner": "The author added a 5×5 board to a browser tic-tac-toe game and breaks down how the frog AI picks its moves at different board sizes — a handy look at tuning AI difficulty."
+ },
+ "https://dev.to/yirenlabs/plugin-failed-to-load-because-module-could-not-be-found-which-of-the-three-names-is-wrong-1l9l": {
+  "zh_title": "插件加载失败：模块找不到，三个名字里到底哪个写错了",
+  "zh_oneliner": "Unreal 插件加载报错时，插件名、模块名与文件夹名三者必须一致，作者逐一排查了到底是哪个名字出了问题。",
+  "en_title": "Plugin failed to load because module could not be found: which of the three names is wrong",
+  "en_oneliner": "When an Unreal plugin fails to load, the plugin name, module name and folder name must all match — the author walks through figuring out which one was wrong."
  }
 }
