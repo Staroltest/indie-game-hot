@@ -33346,5 +33346,23 @@
   "zh_oneliner": "Valve 宣布取消 2027 年 2 月的 Steam 新品节，原因是游戏与试玩 Demo 的提交量超出处理能力，不过公告里没提 AI 生成内容的问题。",
   "en_title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
   "en_oneliner": "Valve has cancelled the February 2027 Steam Next Fest, saying it cannot handle the volume of game and demo submissions — while stopping short of mentioning AI-generated content."
+ },
+ "https://www.pocketgamer.biz/apps-business-summit-joins-pg-connects-london": {
+  "zh_title": "应用商业峰会加入 PG Connects 伦敦站",
+  "zh_oneliner": "PG Connects 伦敦站将于 2027 年 1 月 18–19 日回归，新增应用商业峰会专场，290 位行业嘉宾、约 3000 名参会者，是独立开发者找发行、谈合作的线下机会。",
+  "en_title": "Apps Business Summit joins PG Connects London",
+  "en_oneliner": "PG Connects London returns on January 18–19, 2027 with a new Apps Business Summit track, 290 speakers and around 3,000 attendees — a solid in-person chance for indie developers to meet publishers and partners."
+ },
+ "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes": {
+  "zh_title": "Valve 取消 2027 年 2 月 Steam 新品节，着手解决审核与上线流程积压",
+  "zh_oneliner": "参展游戏数量大增导致提交与审核流程积压，Valve 决定取消 2027 年 2 月那届 Steam 新品节，先把审核与上线流程理顺，计划参展的独立开发者要留意排期变化。",
+  "en_title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
+  "en_oneliner": "A surge in submissions has clogged Steam's review and onboarding pipeline, so Valve has cancelled the February 2027 Steam Next Fest to clear the backlog — indies planning to exhibit should watch for the revised schedule."
+ },
+ "https://dev.to/mubinkim/the-part-of-a-background-music-pack-that-actually-breaks-loops-loudness-and-one-line-licensing-347n": {
+  "zh_title": "背景音乐包真正会翻车的地方：循环、响度与一行授权条款",
+  "zh_oneliner": "作者复盘自制韩式史诗风音乐包的经验，指出循环接缝、响度与授权条款才是决定一首曲子能否直接进项目的关键，买包或做包的开发者都值得一看。",
+  "en_title": "The part of a background music pack that actually breaks: loops, loudness, and one-line licensing",
+  "en_oneliner": "Drawing on lessons from building a Korean epic-style music pack, the author explains why loop seams, loudness and licensing terms decide whether a track is actually usable in a project — worth reading whether you buy packs or make them."
  }
 }
