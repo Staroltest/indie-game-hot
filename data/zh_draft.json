@@ -33364,5 +33364,59 @@
   "zh_oneliner": "作者复盘自制韩式史诗风音乐包的经验，指出循环接缝、响度与授权条款才是决定一首曲子能否直接进项目的关键，买包或做包的开发者都值得一看。",
   "en_title": "The part of a background music pack that actually breaks: loops, loudness, and one-line licensing",
   "en_oneliner": "Drawing on lessons from building a Korean epic-style music pack, the author explains why loop seams, loudness and licensing terms decide whether a track is actually usable in a project — worth reading whether you buy packs or make them."
+ },
+ "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success": {
+  "zh_title": "法国独立工作室 Runes Studio 获 200 万欧元融资，将参投游戏并分享收益",
+  "zh_oneliner": "法国独立工作室 Runes Studio 完成 200 万欧元融资，计划以参投方式参与旗下项目，目标到 2031 年每年推出一款游戏。",
+  "en_title": "French indie Runes Studio announces €2m funding round to co-invest in games and \"benefit from their success\"",
+  "en_oneliner": "French indie studio Runes Studio has raised €2m to take ownership stakes in its upcoming projects, aiming to ship one game per year through 2031."
+ },
+ "https://80.lv/articles/nvidia-reportedly-considers-board-changes-after-leadership-shake-up": {
+  "zh_title": "传英伟达高层变动后考虑调整董事会构成",
+  "zh_oneliner": "报道称英伟达在高层人事变动后考虑调整董事会，以回应外界对其监督力度不足的质疑，但尚未启动正式程序。",
+  "en_title": "NVIDIA Reportedly Considers Board Changes After Leadership Shake-Up",
+  "en_oneliner": "NVIDIA is reportedly weighing board changes after a leadership shake-up, in response to criticism over oversight of the company and its CEO, though no formal process has begun."
+ },
+ "https://www.gcores.com/articles/222950": {
+  "zh_title": "《Hela：鼠鼠奇旅》现已正式发售",
+  "zh_oneliner": "治愈系冒险游戏《Hela：鼠鼠奇旅》今日在 Steam 与 Epic Games Store 发售，玩家将化身小鼠，陪伴女巫守护她世代照料的土地。",
+  "en_title": "Hela, the cozy mouse adventure, is out now",
+  "en_oneliner": "The cozy adventure Hela launches today on Steam and the Epic Games Store, casting players as a tiny mouse helping a kind witch look after the land she has tended for generations."
+ },
+ "https://dev.to/kanta13jp1/undo-a-tabletop-games-discard-by-saving-its-position-40f9": {
+  "zh_title": "桌游弃牌这样撤销：把牌的位置存下来",
+  "zh_oneliner": "作者用一个三张牌的小例子说明，撤销弃牌时不能只把牌追加回手牌，保存每张牌原来的位置才能还原出牌顺序。",
+  "en_title": "Undo a tabletop game's discard by saving its position",
+  "en_oneliner": "A short card-game example shows why undoing a discard means restoring each card to its original position, not just appending it back to the hand."
+ },
+ "https://dev.to/permitcore/selling-an-android-app-outside-google-play-in-2027-verification-license-keys-and-offline-checks-4n0e": {
+  "zh_title": "2027 年在 Google Play 之外卖安卓应用：开发者验证、授权密钥与离线校验",
+  "zh_oneliner": "谷歌宣布安卓开发者验证将于 2027 年 1 月全球推行，本文梳理了在 Play 之外分发应用时要做的验证、授权密钥与离线校验。",
+  "en_title": "Selling an Android App Outside Google Play in 2027: Verification, License Keys and Offline Checks",
+  "en_oneliner": "With Google's Android developer verification going global in January 2027, this piece walks through the verification, license keys and offline checks needed to sell an app outside Google Play."
+ },
+ "https://dev.to/zumixvideo/running-a-niche-game-wiki-with-one-rule-if-it-is-not-confirmed-say-so-5fad": {
+  "zh_title": "运营小众游戏维基的一条铁律：没确认就明说",
+  "zh_oneliner": "以《Witchbrook》为例，作者分享运营小众游戏维基的经验：官方信息稀少时，与其让猜测填满搜索结果，不如把“未确认”写清楚。",
+  "en_title": "Running a niche game wiki with one rule: if it is not confirmed, say so",
+  "en_oneliner": "Using Witchbrook as an example, the author shares how to run a niche game wiki: when official details are scarce, mark unconfirmed information clearly instead of letting guesses fill the gaps."
+ },
+ "https://dev.to/hesaistoryteam/character-cards-should-emerge-from-the-story-not-a-dropdown-4oo9": {
+  "zh_title": "角色卡应从故事里长出来，而不是从下拉框里选",
+  "zh_oneliner": "作者认为多数 AI 角色扮演工具把角色卡做成了填表，而角色设定更应该从故事本身中自然生长出来。",
+  "en_title": "Character Cards Should Emerge From the Story, Not a Dropdown",
+  "en_oneliner": "The author argues that most AI roleplay tools reduce character cards to a form to fill in, when a character should instead grow naturally out of the story."
+ },
+ "https://www.nintendolife.com/news/2026/12/icymi-sonic-racing-crossworlds-switch-2-upgrade-pack-is-now-dirt-cheap": {
+  "zh_title": "索尼克赛车 CrossWorlds 的 Switch 2 升级包如今几乎白送",
+  "zh_oneliner": "《索尼克赛车 CrossWorlds》的 Switch 2 升级包价格已降到几乎可以忽略，错过的不妨顺手补一张。",
+  "en_title": "ICYMI: Sonic Racing: CrossWorlds Switch 2 Upgrade Pack Is Now Dirt Cheap",
+  "en_oneliner": "The Switch 2 upgrade pack for Sonic Racing: CrossWorlds has dropped to nearly nothing, making it an easy pickup for anyone who missed it."
+ },
+ "https://www.blendernation.com/2026/12/01/create-colorful-3d-text-with-geometry-nodes-in-blender-procedural-motion-graphics": {
+  "zh_title": "用几何节点在 Blender 里做彩色 3D 文字：程序化动态图形",
+  "zh_oneliner": "本教程演示如何用几何节点制作色彩丰富、层次分明的 3D 文字，把透明度与纵深结合成醒目的程序化动态图形。",
+  "en_title": "Create Colorful 3D Text with Geometry Nodes in Blender | Procedural Motion Graphics",
+  "en_oneliner": "This tutorial shows how to build vibrant, layered 3D text in Blender with Geometry Nodes, combining color, transparency and depth into eye-catching procedural motion graphics."
  }
 }
