@@ -32938,5 +32938,23 @@
   "zh_oneliner": "运营十八年的 DNF 在成都办起年度嘉年华，老牌 IP 靠持续的内容更新与线下活动维持玩家热情。",
   "en_title": "At Eighteen, Is DNF at Its Most Imaginative?",
   "en_oneliner": "The eighteen-year-old Dungeon & Fighter celebrated its annual carnival in Chengdu, showing how a veteran IP keeps players engaged with steady updates and offline events."
+ },
+ "http://www.gamelook.com.cn/2026/12/607574": {
+  "zh_title": "三消大佬怎么打，《Royal Match》夺冠后如何改变《糖果传奇》？",
+  "zh_oneliner": "《Royal Match》登顶后三消赛道格局生变，文章拆解这款后来者如何改写老牌《糖果传奇》的打法。",
+  "en_title": "How the Match-3 Leaders Play: How Royal Match Changed Candy Crush Saga After Taking the Crown",
+  "en_oneliner": "After Royal Match took the match-3 crown, this piece breaks down how the challenger rewrote the playbook for longtime leader Candy Crush Saga."
+ },
+ "https://dev.to/rfoel/a-neural-network-that-learned-truco-from-scratch-in-36-minutes-2j88": {
+  "zh_title": "36 分钟从零学会巴西纸牌游戏 Truco 的神经网络",
+  "zh_oneliner": "开发者让一个神经网络只靠自我对弈学会巴西纸牌游戏 Truco，36 分钟后在普通 Mac CPU 上十局赢了六局手写规则的困难机器人。",
+  "en_title": "A neural network that learned truco from scratch in 36 minutes",
+  "en_oneliner": "A neural network learned the Brazilian card game Truco purely by playing against itself, beating the hand-coded hard robot 6 times in 10 after just 36 minutes on a Mac CPU."
+ },
+ "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-choice": {
+  "zh_title": "《时之笛》《Pokopia》与《火焰纹章》获提名角逐 The Game Awards 玩家之选",
+  "zh_oneliner": "The Game Awards 玩家之选奖分三轮投票，粉丝有三次机会为心仪作品投票，下周颁奖揭晓。",
+  "en_title": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Choice",
+  "en_oneliner": "The Game Awards' Players' Choice award runs across three voting rounds, giving fans three chances to back their favorite before next week's show."
  }
 }
