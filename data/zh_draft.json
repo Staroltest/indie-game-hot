@@ -34402,5 +34402,71 @@
   "zh_oneliner": "Xbox 官方专栏介绍《马拉松》新地图 Symbiosis 的美术设计，从菌群景观聊到视线与掩体的布局思路。",
   "en_title": "Marathon: The Art of Symbiosis",
   "en_oneliner": "Xbox's official column looks at the art direction of Marathon's new Symbiosis map, from its fungal landscape to sightlines and cover layout."
+ },
+ "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so": {
+  "zh_title": "《GTA VI》原声带登顶 Billboard 200，游戏音乐史上首次",
+  "zh_oneliner": "收录多位热门艺人新歌的《GTA VI》原声带成为首张登顶 Billboard 200 的游戏原声专辑，游戏音乐的商业破圈值得独立开发者关注。",
+  "en_title": "Grand Theft Auto VI soundtrack hits number one on the Billboard top 100, a game industry first",
+  "en_oneliner": "The GTA VI soundtrack, packed with new songs from popular artists, is the first video game album ever to top the Billboard 200, a milestone worth noting for indie devs watching game music break into the mainstream."
+ },
+ "https://www.rockpapershotgun.com/solve-murderous-crimes-from-one-perspective-and-plot-them-in-another-in-killuminate-an-ominous-looking-visual-novel-from-the-devs-behind-fata-morgana": {
+  "zh_title": "《Fata Morgana》团队新作视觉小说《KILLUMINATE》：一面破案、一面布局谋杀",
+  "zh_oneliner": "《The House in Fata Morgana》开发商 NOVECT 公布新作《KILLUMINATE》，玩家将在破案者与谋划者两个视角之间切换，演绎一场双线谋杀故事。",
+  "en_title": "Solve murderous crimes from one perspective and plot them in another in KILLUMINATE, an ominous-looking visual novel from the devs behind Fata Morgana",
+  "en_oneliner": "NOVECT, the studio behind The House in Fata Morgana, revealed KILLUMINATE, a visual novel that tells a murder story from two sides: solving the crime in one perspective and plotting it in the other."
+ },
+ "https://www.indiedb.com/games/despair-crossroads/news/despair-crossroads-playable-demo-v112-60s-day-prep-7-slot-build-bar-voxel-collapse": {
+  "zh_title": "《Despair Crossroads》试玩版 v1.1.2：60 秒备战、7 格建造栏与体素坍塌",
+  "zh_oneliner": "体素塔防《Despair Crossroads》试玩版更新至 v1.1.2，加入统一 60 秒备战阶段、7 格建造快捷栏与自动炮塔升级，三平台均可下载。",
+  "en_title": "Despair Crossroads Playable Demo v1.1.2: 60s Day Prep, 7-Slot Build Bar & Voxel Collapse",
+  "en_oneliner": "The playable demo for voxel tower defense Despair Crossroads hits v1.1.2 with a unified 60-second day prep, a 7-slot build hotbar and an upgraded auto-turret, available on Windows, macOS and Linux."
+ },
+ "https://www.indiedb.com/engines/dragengine/news/democap-111-release": {
+  "zh_title": "DEMoCap 1.11 发布：新增状态机支持与棘龙示例角色",
+  "zh_oneliner": "开源引擎 DragEngine 的动捕工具 DEMoCap 发布 1.11 版，新增状态机支持、棘龙示例角色及多项修复。",
+  "en_title": "DEMoCap 1.11 Release",
+  "en_oneliner": "DEMoCap 1.11, the motion-capture tool for the open-source DragEngine, adds state machine support, a spinosaurus example character and various fixes."
+ },
+ "https://www.indiedb.com/games/log-away/news/furnish-to-your-hearts-content-a-fourth-look-at-log-aways-december-update": {
+  "zh_title": "《Log Away》十二月更新再预览：183 件新家具与巴洛克卧室",
+  "zh_oneliner": "休闲建造游戏《Log Away》十二月更新带来 183 件新物品、巴洛克风格卧室、玻璃与铁丝置物架等内容，12 月 4 日上线。",
+  "en_title": "Furnish to your heart's content: a fourth look at Log Away's December update",
+  "en_oneliner": "The December update for cozy building game Log Away adds 183 new items, a baroque bedroom, glass and wire shelves, kilim rugs and season badges, arriving December 4."
+ },
+ "https://www.indiedb.com/games/zero-to-empire/news/zero-to-empire-v110-adds-english-support-and-a-redesigned-store-dashboard": {
+  "zh_title": "《ZERO TO EMPIRE》v1.1.0：新增英文支持与重新设计的商店面板",
+  "zh_oneliner": "商业模拟游戏《ZERO TO EMPIRE》v1.1.0 免费更新，新增英文与希腊语选项、重新设计的实时商店面板、自定义公司标志等内容。",
+  "en_title": "ZERO TO EMPIRE v1.1.0 adds English support and a redesigned store dashboard",
+  "en_oneliner": "Business sim ZERO TO EMPIRE v1.1.0 adds English and Greek language options, a redesigned live store dashboard, custom company logos and more emblems in a free update."
+ },
+ "https://www.indiedb.com/games/beyond-the-walls-of-valdoria/news/demo-v020-update-native-linux-support-crafting-combat-refinements": {
+  "zh_title": "《Beyond the Walls of Valdoria》试玩版 v0.2.0：原生 Linux 支持与制作战斗打磨",
+  "zh_oneliner": "《Beyond the Walls of Valdoria》试玩版 v0.2.0 上线，历经 150 多小时打磨，新增原生 Linux 支持、制作系统与战斗优化。",
+  "en_title": "Demo v0.2.0 Update — Native Linux Support, Crafting & Combat Refinements",
+  "en_oneliner": "The v0.2.0 demo of Beyond the Walls of Valdoria adds native Linux support plus crafting and combat refinements after more than 150 hours of additional development."
+ },
+ "https://gamefromscratch.com/steam-next-fest-cancelled": {
+  "zh_title": "Steam Next Fest 取消举办：投稿量翻倍后的平台调整",
+  "zh_oneliner": "长期为独立开发者提供曝光舞台的 Steam Next Fest 宣布取消，背景是最近一届投稿量翻倍，Steam 刚在 11 月初公布应对投稿洪流的调整方案。",
+  "en_title": "Steam Next Fest Cancelled",
+  "en_oneliner": "Steam Next Fest, long a critical showcase for indie developers, has been cancelled after submissions doubled at the most recent event, following Steam's November update on handling the flood of entries."
+ },
+ "https://news.xbox.com/en-us/2026/12/01/call-of-duty-modern-warfare-4-and-call-of-duty-warzone-season-1-reloaded": {
+  "zh_title": "《使命召唤：现代战争 4》与《战区》第一赛季 Reloaded 上线",
+  "zh_oneliner": "Xbox Wire 汇总了《使命召唤：现代战争 4》与《战区》第一赛季 Reloaded 的更新要点，关注赛季中期运营节奏的开发者可以一看。",
+  "en_title": "Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded",
+  "en_oneliner": "Xbox Wire rounds up the Season 1 Reloaded update for Call of Duty: Modern Warfare 4 and Warzone, a useful look at mid-season live-ops pacing for developers."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tar-graphene-location": {
+  "zh_title": "《Subnautica 2》焦油石墨烯获取指南",
+  "zh_oneliner": "想解锁新蝌蚪模块就得先拿到焦油石墨烯，这篇指南标明了它在《Subnautica 2》中的位置。",
+  "en_title": "How to get the Tar Graphene in Subnautica 2",
+  "en_oneliner": "This guide shows where to find Tar Graphene in Subnautica 2, the material you need for the new Tadpole module."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tadpole-depth-module-mk-2-location": {
+  "zh_title": "《Subnautica 2》蝌蚪深度模块 MK.2 获取指南",
+  "zh_oneliner": "蝌蚪深度模块 MK.2 能提升潜水深度上限，帮你探索新区域 Tar Delta，这篇指南说明了它的获取方法。",
+  "en_title": "How to get the Tadpole Depth Module MK.2 in Subnautica 2",
+  "en_oneliner": "The Tadpole Depth Module MK.2 raises your depth rating so you can explore the new Tar Delta area, and this guide explains how to get it."
  }
 }
