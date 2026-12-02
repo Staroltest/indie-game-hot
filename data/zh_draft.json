@@ -35038,5 +35038,23 @@
   "zh_oneliner": "手游随时会被来电、低电量提醒或切换应用打断，这篇文章讲了如何在这些时刻稳妥保存玩家状态，避免进度丢失。",
   "en_title": "Handling Interrupted Sessions on Android: Saving State When Calls, Low Battery and App Switching Hit Your Players",
   "en_oneliner": "Mobile games get interrupted constantly by calls, low-battery warnings and app switches, and this piece walks through saving player state reliably so no progress is lost."
+ },
+ "https://www.gcores.com/articles/222976": {
+  "zh_title": "《星之卡比：跃然世界》将于27年3月4日发售",
+  "zh_oneliner": "任天堂公布卡比新作将于 2027 年 3 月 4 日发售，同日推出限定版 Joy-Con 2，故事围绕被巨墙包围的波普之星展开。",
+  "en_title": "Kirby: Leap into the World Launches March 4, 2027",
+  "en_oneliner": "Nintendo announced the new Kirby game launches March 4, 2027, alongside a limited-edition Joy-Con 2, with a story set in a Popstar walled off from a ruined world beyond."
+ },
+ "http://www.gamelook.com.cn/2026/12/607627": {
+  "zh_title": "11月微信小游戏畅销榜Top100：《我叫MT》、三七《我在古代有座城》跻身TOP10",
+  "zh_oneliner": "11 月微信小游戏畅销榜出炉，《我叫 MT：崛起》与《我在古代有座城》月末上线即冲进前十，可作小游戏赛道风向参考。",
+  "en_title": "November WeChat Mini-Game Grossing Top 100: I Am MT and I Have a City in Ancient Times Break Into the Top 10",
+  "en_oneliner": "November's WeChat mini-game grossing chart is out, with two late-month launches — I Am MT: Rise and I Have a City in Ancient Times — jumping straight into the top 10, a useful read on the mini-game market."
+ },
+ "https://dev.to/samyuktha_jadagi/building-a-classic-snake-game-with-javascript-introducing-cyber-snake-1hck": {
+  "zh_title": "用 JavaScript 打造经典贪吃蛇游戏：Cyber Snake 上线",
+  "zh_oneliner": "作者用 JavaScript 复刻经典贪吃蛇，并上线包含五款免费浏览器小游戏的合集，适合想入门网页小游戏开发的读者参考。",
+  "en_title": "Building a Classic Snake Game With JavaScript: Introducing Cyber Snake 🐍",
+  "en_oneliner": "The author rebuilds the classic Snake game in JavaScript and launches a five-game free browser arcade — a practical starting point for web mini-game development."
  }
 }
