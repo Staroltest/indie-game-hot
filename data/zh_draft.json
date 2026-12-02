@@ -36622,5 +36622,11 @@
   "zh_oneliner": "《GTA 6》虽无实体光盘，仍创下美国年度最畅销实体游戏首发纪录。",
   "en_title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
   "en_oneliner": "Despite shipping without a disc, GTA 6 has become the best-selling physical game launch in the US since The Legend of Zelda: Tears of the Kingdom."
+ },
+ "https://dev.to/hasanabbassorathiya/my-store-listing-said-10-my-game-ships-12-so-i-wrote-a-check-4mm5": {
+  "zh_title": "商店页写着 10 种生意，游戏实际有 12 种，于是我写了个校验脚本",
+  "zh_oneliner": "开发者发现自家商店页把生意数量写少了，于是写了个脚本拿商店文案跟游戏实际数据逐项核对，把上线前的文案检查变成可自动跑的校验。",
+  "en_title": "My store listing said 10. My game ships 12. So I wrote a check.",
+  "en_oneliner": "The developer caught his own store page understating how many businesses his game ships, so he wrote a script that checks the listing copy against the game’s real data, turning pre-launch copy review into an automated check."
  }
 }
