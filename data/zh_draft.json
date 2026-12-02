@@ -35638,5 +35638,77 @@
   "zh_oneliner": "Roblox 让玩家无需下载客户端即可在 Chrome 浏览器里直接玩游戏，桌面与安卓均已开放公测，是平台降低获客门槛的新尝试。",
   "en_title": "Roblox begins public beta for browser-based game access on Chrome",
   "en_oneliner": "Roblox now lets players jump into games directly in Chrome without downloading the app, with a public beta live on desktop and Android — a new attempt to lower the barrier to entry."
+ },
+ "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade": {
+  "en_title": "Xbox reportedly decides on buyer for Dishonored studio Arkane, and Marvel's Blade game will go ahead",
+  "zh_title": "据传 Xbox 已为《Dishonored》工作室 Arkane 找到买家，漫威《Blade》游戏将继续开发",
+  "zh_oneliner": "Xbox 重组五个月后，Arkane Lyon 的出售交易据传接近敲定，而漫威《Blade》项目仍会继续推进，独立开发者可从中一窥大厂工作室的生存现状。",
+  "en_oneliner": "Five months into Xbox's restructuring, Arkane Lyon's sale is reportedly close to being finalised while Marvel's Blade stays in development — a telling snapshot of how big-studio survival plays out."
+ },
+ "https://www.rockpapershotgun.com/screamer-2026-is-an-unlikely-revamp-and-an-unexpectedly-captivating-arcade-racer": {
+  "en_title": "Screamer 2026 is an unlikely revamp, and an unexpectedly captivating arcade racer",
+  "zh_title": "《Screamer 2026》：一次出人意料的复活，竟是款迷人的街机竞速游戏",
+  "zh_oneliner": "经典街机竞速系列以意想不到的方式回归，这篇评测聊了它为何出乎意料地好玩。",
+  "en_oneliner": "A classic arcade racing series returns in an unlikely form, and this review explains why it turns out surprisingly captivating."
+ },
+ "https://gamedev.net/blogs/entry/2298786-building-a-tambola-housie-game-for-indian-family-groups-six-social-features-to-prototype": {
+  "en_title": "Building a Tambola (Housie) Game for Indian Family Groups: Six Social Features to Prototype",
+  "zh_title": "为印度家庭群做一款 Tambola（Housie）游戏：六个值得先做原型的社交功能",
+  "zh_oneliner": "规则从来不是难点，真正决定家庭群里这款数字宾果游戏能否留住人的，是围绕节日与周日夜晚的社交层设计。",
+  "en_oneliner": "The rules are the easy part — for a digital Tambola game in family WhatsApp groups, the social layer around festivals and Sunday evenings is what keeps people coming back."
+ },
+ "https://gamedev.net/blogs/entry/2298785-devlog-building-3dgs-environment-previews-with-separate-scene-assets": {
+  "en_title": "Devlog: Building 3DGS Environment Previews with Separate Scene Assets",
+  "zh_title": "开发日志：用分离式场景资产搭建 3DGS 环境预览",
+  "zh_oneliner": "Mugen3D 分享了他们的场景制作流程：先用一张环境图定下布局与氛围，再生成 3DGS 预览并从多角度检查空间一致性，最后用 Forma 生成独立资产。",
+  "en_oneliner": "Mugen3D walks through its scene-production workflow: lock layout and mood from one reference image, generate a 3DGS preview, check it from multiple angles, then build standalone assets with Forma."
+ },
+ "https://dev.to/techsfc/playtest-a-phaser-regression-with-the-same-inputs-on-two-builds-3i6m": {
+  "en_title": "Playtest a Phaser regression with the same inputs on two builds",
+  "zh_title": "用同一组输入在两个版本上测试 Phaser 回归问题",
+  "zh_oneliner": "同一个跳跃输入在有缺陷的版本里被接受了两次、修复后只接受一次，这篇演示展示了如何用可复现的输入对比来定位平台跳跃的回归问题。",
+  "en_oneliner": "The same jump input was accepted twice in the buggy build and once after the fix — this demo shows how reproducible inputs can pin down a platformer regression."
+ },
+ "https://dev.to/sazerfenor/fallen-lineage-codes-why-the-lists-disagree-and-how-i-sorted-them-351i": {
+  "en_title": "Fallen Lineage codes: why the lists disagree and how I sorted them",
+  "zh_title": "《Fallen Lineage》兑换码：为什么各家清单互相矛盾，我又是如何整理的",
+  "zh_oneliner": "各家 Roblox 兑换码清单互相打架还留着过期码，作者在做这款同人指南时，摸索出了一套如实呈现分歧而不是掩盖分歧的做法。",
+  "en_oneliner": "Roblox code lists contradict each other and keep expired codes for weeks; while building a fan guide, the author worked out how to present that disagreement honestly instead of hiding it."
+ },
+ "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2": {
+  "en_title": "Panzer Dragoon Zwei: Remake Finally Gets A Release Date, Moves To Switch 2",
+  "zh_title": "《Panzer Dragoon Zwei：Remake》终于定档，改登 Switch 2",
+  "zh_oneliner": "等了多年之后，这款重制版终于定于 2027 年 1 月 21 日发售，并放弃初代 Switch eShop、改投性能更强的 Switch 2，预告片还展示了 60fps 的实机画面。",
+  "en_oneliner": "After years of waiting, the remake is dated for 21 January 2027 and moves from the original Switch eShop to the more capable Switch 2, with the trailer showing 60fps gameplay."
+ },
+ "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game": {
+  "en_title": "Dressmaker is getting a huge update this week—it's so good that it makes me want to finish the game",
+  "zh_title": "《Dressmaker》本周迎来大型更新，好到让人想把游戏通关",
+  "zh_oneliner": "这款服装制作模拟游戏本周的大更新内容丰富到让作者想重新拾起它并一路玩通关。",
+  "en_oneliner": "This week's big update for the dressmaking sim is rich enough to make the author want to pick the game back up and play it through."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content": {
+  "en_title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
+  "zh_title": "GTA 6 疑似暗示假日主题内容，玩家发现感恩节主题电台广告",
+  "zh_oneliner": "玩家在游戏里发现了感恩节主题的电台广告，可能是 Rockstar 悄悄加入的新内容，也可能是早已埋好的定时事件终于开始解锁。",
+  "en_oneliner": "Players spotted a Thanksgiving-themed radio ad in the game — either Rockstar quietly added new content or a long-buried timed event is finally unlocking."
+ },
+ "https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027": {
+  "en_title": "Street Fighter: Duel to end service in March 2027",
+  "zh_title": "《Street Fighter: Duel》将于 2027 年 3 月停服",
+  "zh_oneliner": "Crunchyroll Games 宣布这款手游将于 2027 年 3 月 1 日结束运营，停服潮之下，手游的生命周期管理值得独立开发者留意。",
+  "en_oneliner": "Crunchyroll Games announced the mobile game will end service on 1 March 2027 — another reminder for indie developers that a live game's lifecycle needs planning."
+ },
+ "https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile": {
+  "en_title": "The indie games quietly making millions on mobile",
+  "zh_title": "那些在移动端悄悄赚了几百万的独立游戏",
+  "zh_oneliner": "据 AppMagic 数据，《Among Us》《Terraria》《星露谷物语》《Balatro》《纪念碑谷》等独立游戏在移动端都赚到了数百万美元，文章拆解了它们闷声发财的共性。",
+  "en_oneliner": "AppMagic data shows Among Us, Terraria, Stardew Valley, Balatro and Monument Valley have all earned millions on mobile — this piece breaks down what they have in common."
+ },
+ "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo": {
+  "en_title": "SciPlay names Matt Labbat CEO and executive vice president",
+  "zh_title": "SciPlay 任命 Matt Labbat 为首席执行官兼执行副总裁",
+  "zh_oneliner": "SciPlay 任命 11 月初加入公司的 Matt Labbat 出任首席执行官兼执行副总裁，负责公司运营与持续增长，关注游戏公司高管变动的开发者可以留意这一动向。",
+  "en_oneliner": "SciPlay has named Matt Labbat, who joined in early November, as chief executive officer and executive vice president to lead its operations and continued growth."
  }
 }
