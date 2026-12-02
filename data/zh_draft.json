@@ -35194,5 +35194,29 @@
   "zh_oneliner": "一篇节日 UX 拆解，分析“装饰我的虚拟圣诞树”类小应用如何把友情问答做成带排名的社交玩法。",
   "en_title": "Turning a Friendship Quiz Into a Ranked Christmas Tree (Fun Seasonal UX Teardown)",
   "en_oneliner": "A seasonal UX teardown of how \"decorate my virtual Christmas tree\" apps turn a friendship quiz into a ranked social game."
+ },
+ "https://www.indiedb.com/games/ustiny/news/introducing-ustiny-a-historical-rpg-set-in-roman-gaul-9-ad": {
+  "zh_title": "介绍 USTINY：一款设定在公元 9 年罗马高卢的历史 RPG",
+  "zh_oneliner": "独立团队打造的历史动作 RPG，把玩家带进公元 9 年的罗马高卢，在罗马统治与高卢传统之间做选择、走分支对话、打实时战斗。",
+  "en_title": "Introducing USTINY – A Historical RPG Set in Roman Gaul, 9 AD",
+  "en_oneliner": "An independently developed historical action RPG set in Roman Gaul in 9 AD, where meaningful choices, branching dialogues and real-time combat play out between Roman authority and Gallic tradition."
+ },
+ "https://dev.to/colkistudio/i-built-an-idle-game-in-unity-where-numbers-go-to-zz-and-i-need-12-android-testers-5con": {
+  "zh_title": "我用 Unity 做了一款数字能涨到“zz”的放置游戏，现招 12 名安卓测试员",
+  "zh_oneliner": "作者刚把放置小游戏 Overclock: Robot Elevator 送上 Google Play 封闭测试，核心是每秒产出能量核心、逐层叠加加法、乘法与乘方模块的循环，现招 12 名安卓玩家帮忙试玩。",
+  "en_title": "I built an idle game in Unity where numbers go to 'zz' - and I need 12 Android testers",
+  "en_oneliner": "The author just shipped the idle game Overclock: Robot Elevator to closed testing on Google Play — energy cores rise from a reactor every second as you stack add, multiply and power modules floor by floor — and is looking for 12 Android testers."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/sahara-gets-35-chad-gets-12-which-geography-prompts-have-a-crowd-consensus-in-a-fan-made-3m61": {
+  "zh_title": "撒哈拉得票 35%、乍得 12%：玩家自制 Krillion 问答里哪些地理题最有共识",
+  "zh_oneliner": "作者统计了自家山寨版 Krillion 冷门答案问答里的地理题数据，发现不同题目的玩家共识度差别很大，并聊了这种玩法背后的设计思路。",
+  "en_title": "Sahara Gets 35%, Chad Gets 12%: Which Geography Prompts Have a Crowd Consensus in a Fan-Made Krillion Game",
+  "en_oneliner": "The author crunches data from a fan-made Krillion rare-answer trivia game and finds that crowd consensus varies wildly across geography prompts, with notes on what that means for the format’s design."
+ },
+ "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-debut": {
+  "zh_title": "哇哦！《马里奥银河》电影上线首日登顶 Netflix 美国电影榜",
+  "zh_oneliner": "《超级马里奥银河》电影登陆 Netflix 美国区仅一天就冲上电影榜首，给同 IP 改编作品的流媒体表现又添了一个参考样本。",
+  "en_title": "Wahoo! The Mario Galaxy Movie Tops Netflix's US Movie Charts On Debut",
+  "en_oneliner": "The Super Mario Galaxy Movie hit Netflix in the US and topped its movie chart within a day of release, another data point for how game IP performs on streaming."
  }
 }
