@@ -35944,5 +35944,119 @@
   "zh_oneliner": "开发者手记：用 P2P QUIC 从零搭建低延迟远程串流方案，对标 Parsec 与 Moonlight。",
   "en_title": "Telecons devlog: building a Parsec/Moonlight alternative over P2P QUIC",
   "en_oneliner": "A devlog on building a low-latency remote streaming alternative to Parsec and Moonlight over P2P QUIC."
+ },
+ "https://www.pcgamer.com/hardware/gaming-monitors/upcoming-oled-gaming-monitors-look-to-be-cheaper-brighter-and-just-generally-more-awesome-so-roll-on-2027": {
+  "zh_title": "新一代 OLED 游戏显示器将更便宜、更亮、全面更强，2027 年值得期待",
+  "zh_oneliner": "新一代 OLED 电竞面板在价格、亮度和整体体验上都有明显进步，对关注显示硬件的开发者来说是个值得留意的风向。",
+  "en_title": "Upcoming OLED gaming monitors look to be cheaper, brighter, and just generally more awesome, so roll on 2027",
+  "en_oneliner": "The next generation of OLED esports panels looks cheaper, brighter, and better across the board — a hardware trend worth watching for developers who care about displays."
+ },
+ "https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned": {
+  "zh_title": "“业内人才远比 CEO 更宝贵”——前 id Software 员工谈新工作室 Hidden Horses 为何坚持员工持股",
+  "zh_oneliner": "约 20 名被裁的 id Software 开发者组建了员工持股的新工作室 Hidden Horses，并计划用众筹做第一款游戏，这对思考工作室组织形式的开发者很有参考价值。",
+  "en_title": "“The people that work in the industry are far more valuable than a CEO” – Former Id Software staff explain why their new studio Hidden Horses is employee-owned",
+  "en_oneliner": "Around 20 laid-off id Software developers formed Hidden Horses, an employee-owned studio turning to crowdfunding for its first game — a useful reference for developers thinking about how a studio should be organized."
+ },
+ "https://80.lv/articles/xbox-reportedly-finds-buyer-for-dishonored-developer-arkane": {
+  "zh_title": "传 Xbox 已为《耻辱》开发商 Arkane 找到买家",
+  "zh_oneliner": "据报道 Xbox 已为 Arkane 找到买家，这让《漫威刀锋战士》的命运出现转机，也牵动着外界对这家工作室去向的关注。",
+  "en_title": "Xbox Reportedly Finds Buyer For Dishonored Developer Arkane",
+  "en_oneliner": "Xbox has reportedly found a buyer for Arkane, giving Marvel's Blade a glimmer of hope and leaving the studio's future in the spotlight."
+ },
+ "https://80.lv/articles/inside-mava-games-16-000-game-browser-portal": {
+  "zh_title": "走进 Mava Games 的 16000 款游戏浏览器门户",
+  "zh_oneliner": "西班牙工作室 Mava Games 除了在各大平台发行浏览器游戏，还自营着收录 16000 多款免费游戏的五语门户，文章拆解了它如何搭建和维持这样一个庞大目录。",
+  "en_title": "Inside Mava Games' 16,000-Game Browser Portal",
+  "en_oneliner": "Spain-based Mava Games runs its own portal with over 16,000 free browser games in five languages, and this piece breaks down how the studio built it and keeps such a huge catalog running."
+ },
+ "https://dev.to/aplusgamesstudio/racing-game-development-cost-mobile-pc-and-multiplayer-2h7": {
+  "zh_title": "赛车游戏开发成本：手游、PC 与多人模式各要多少钱",
+  "zh_oneliner": "从一万美元的休闲竞速到五十万美元以上的拟真网游，文章按规模档位拆解了赛车游戏的成本构成，给做竞速品类的开发者一份实用的预算参照。",
+  "en_title": "Racing Game Development Cost: Mobile, PC and Multiplayer",
+  "en_oneliner": "From a $10,000 casual racer to a $500,000-plus simulation online game, this piece breaks down racing game budgets by scope — a practical cost reference for developers in the genre."
+ },
+ "https://dev.to/atulkumar5772/how-i-built-launched-a-1500-level-android-puzzle-game-in-105-mb-kotlin-jetpack-compose-4ajm": {
+  "zh_title": "我如何用 Kotlin + Jetpack Compose 做出 1500 关、仅 10.5 MB 的安卓解谜游戏并上线",
+  "zh_oneliner": "作者分享了把 1500 关解谜游戏压缩到 10.5 MB 并熬过 Google Play 两周封闭测试的上线经历，对做轻量手游的独立开发者很有借鉴意义。",
+  "en_title": "How I Built & Launched a 1,500-Level Android Puzzle Game in 10.5 MB (Kotlin + Jetpack Compose)",
+  "en_oneliner": "The author shares how they squeezed a 1,500-level puzzle game into 10.5 MB and survived Google Play's two-week closed testing — a useful launch story for indie devs building lightweight mobile games."
+ },
+ "https://dev.to/pooplegame/i-made-a-free-daily-word-ladder-game-poople-game-4g56": {
+  "zh_title": "我做了一款免费每日单词阶梯游戏：Poople Game",
+  "zh_oneliner": "一款无需注册的浏览器每日单词阶梯小游戏，每天换一个字母把一个词变成另一个词，适合想参考每日玩法设计的开发者看看。",
+  "en_title": "I made a free daily word-ladder game: Poople Game",
+  "en_oneliner": "A free daily word-ladder game in the browser with no sign-up — change one letter at a time to turn one word into another — worth a look for developers interested in daily-play design."
+ },
+ "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-embraces-the-festive-season-in-next-limited-time-event": {
+  "zh_title": "《宝可梦 Pokopia》节日限定活动将至：呆呆兽的礼物交换",
+  "zh_oneliner": "《宝可梦 Pokopia》的下一场限定活动将于 12 月 11 日开启，持续到明年 1 月 10 日，节日主题的限时玩法安排值得关注同类运营节奏的开发者留意。",
+  "en_title": "Pokémon Pokopia Embraces The Festive Season In Next Limited-Time Event",
+  "en_oneliner": "Pokémon Pokopia's next limited-time event kicks off on December 11 and runs until January 10, a seasonal live-ops beat worth noting for developers tracking similar event rhythms."
+ },
+ "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-introduces-galcremie": {
+  "zh_title": "《宝可梦 Pokopia》“璀璨装饰”DLC 迎来霜奶仙“Galcremie”",
+  "zh_oneliner": "《宝可梦 Pokopia》装饰主题扩展将于 12 月 9 日上线，人气宝可梦霜奶仙以 Galcremie 的新形态加入，给关注 DLC 内容规划的开发者一个参考。",
+  "en_title": "Pokémon Pokopia 'Dazzling Decoration' DLC Introduces 'Galcremie'",
+  "en_oneliner": "The accessory-focused Pokopia DLC launches on December 9, bringing fan-favorite Alcremie in a new Galcremie form — a reference point for developers planning DLC content."
+ },
+ "https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-has-brought-americans-and-europeans-together-and-its-off-to-a-surprisingly-great-start": {
+  "zh_title": "《最终幻想 14》把美欧玩家聚到一起，开局出人意料地顺利",
+  "zh_oneliner": "《最终幻想 14》的跨区交流项目让美欧玩家同服游玩，开局反响不错，对研究跨区社区运营的开发者有启发。",
+  "en_title": "Final Fantasy 14 has brought Americans and Europeans together, and it's off to a surprisingly great start",
+  "en_oneliner": "Final Fantasy 14's cross-region exchange program brings American and European players together, and it's off to a surprisingly strong start — an interesting case for developers studying cross-region community play."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction": {
+  "zh_title": "堵住《GTA 6》的路会怎样？有人决定亲自试试",
+  "zh_oneliner": "玩家用堵路实验测试《GTA 6》里 NPC 司机的反应，展现了 Rockstar 开放世界多系统叠加后的细节密度，对做系统化世界模拟的开发者值得一看。",
+  "en_title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+  "en_oneliner": "A player blocked the roads to see how GTA 6's NPC drivers react, showing off the density of Rockstar's overlapping open-world systems — worth a look for developers building systemic worlds."
+ },
+ "https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days": {
+  "zh_title": "Meta 把应用内购买价值优化窗口延长至 28 天",
+  "zh_oneliner": "Meta 把广告的应用内购买价值优化周期从 7 天延长到 28 天，让投放能覆盖更长的付费转化窗口，做手游买量的开发者需要留意这个变化。",
+  "en_title": "Meta extends in-app purchase value optimisation window to 28 days",
+  "en_oneliner": "Meta extended its in-app purchase value optimization window from 7 to 28 days, giving ad campaigns a longer view of purchase behavior — a change mobile developers running user acquisition should note."
+ },
+ "https://gameworldobserver.com/2026/12/02/report-a-buyer-has-been-found-for-arkane-lyon-and-its-not-ubisoft": {
+  "zh_title": "报道：Arkane Lyon 已找到买家，而且不是育碧",
+  "zh_oneliner": "据 The Verge 援引消息人士称，微软接近敲定出售 Arkane Lyon 的交易，工作室有望免于关闭，独立开发者也能从中看到大厂工作室动荡的另一面。",
+  "en_title": "Report: A buyer has been found for Arkane Lyon, and it’s not Ubisoft",
+  "en_oneliner": "Microsoft is reportedly close to finalizing a deal to sell Arkane Lyon, so the studio may avoid closure — another glimpse of big-studio turbulence for indie developers watching from the sidelines."
+ },
+ "https://unity.com/blog/how-to-use-unity-spark": {
+  "zh_title": "如何使用 Unity Spark：新手指南",
+  "zh_oneliner": "Unity 官方新手指南带你认识 Spark 界面的主要部分，从空白场景起步做到第一款可试玩的游戏，适合想试试 AI 做游戏的开发者入门。",
+  "en_title": "How to use Unity Spark: A beginner’s guide",
+  "en_oneliner": "Unity's official beginner guide walks you through Spark's interface, from an empty starter scene to your first playtested game — a good entry point for developers curious about AI-assisted game making."
+ },
+ "https://unity.com/blog/how-a-web-manager-built-a-video-game-with-unity-spark": {
+  "zh_title": "一位网站经理（和他的柯基）如何用 Unity Spark 做出一款游戏",
+  "zh_oneliner": "毫无编程背景的网站经理用 Unity Spark 两天做出了《Corgi Caretaker》，文章记录了从机制到试玩的完整过程，给非程序背景的开发者一个真实参考。",
+  "en_title": "How a web manager (and his corgi) built a game with Unity Spark",
+  "en_oneliner": "A web manager with no coding background built Corgi Caretaker with Unity Spark in two days, and this piece traces the whole build from mechanics to playtests — a real-world reference for non-programmer developers."
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch-2/monster-hunter-wilds": {
+  "zh_title": "评测：《怪物猎人：荒野》（Switch 2）——充满 Capcom 独门秘方的狂野移植",
+  "zh_oneliner": "《怪物猎人：荒野》登上 Switch 2 掌机后别有一番风味，评测聊了这款移植版的表现与取舍，对关注掌机移植的开发者有参考意义。",
+  "en_title": "Review: Monster Hunter Wilds (Switch 2) - A Wild Port Filled With Capcom's Seikret Sauce",
+  "en_oneliner": "Monster Hunter Wilds feels right at home on a handheld, and this review looks at how the Switch 2 port holds up — useful reading for developers eyeing handheld ports."
+ },
+ "https://www.eurogamer.net/monster-hunter-wilds-switch-2-impressions": {
+  "zh_title": "玩了 30 小时，我认为 Switch 2 玩家玩到了最好的《怪物猎人：荒野》",
+  "zh_oneliner": "作者在 Switch 2 上玩了 30 小时《怪物猎人：荒野》，认为掌机版体验出人意料地好，文章从实际游玩出发聊了这款移植版的得失。",
+  "en_title": "30 hours in, I think Switch 2 players are getting the best version of Monster Hunter Wilds",
+  "en_oneliner": "After 30 hours on Switch 2, the author argues handheld players are getting the best version of Monster Hunter Wilds — a hands-on look at what the port gets right and where it compromises."
+ },
+ "https://mobilegamer.biz/unity-spark-the-firms-ai-game-making-tool-is-now-in-closed-beta": {
+  "zh_title": "Unity Spark——Unity 的 AI 游戏制作工具，现已开启封闭测试",
+  "zh_oneliner": "Unity 的 AI 游戏制作工具 Spark 进入封闭测试，用户申请通过后即可在浏览器里用提示词做游戏，关注 AI 辅助开发的开发者可以去申请体验。",
+  "en_title": "Unity Spark, the firm’s AI game-making tool, is now in closed beta",
+  "en_oneliner": "Unity's AI game-making tool Spark is now in closed beta — approved users can start making games in a browser window with a prompt, so developers tracking AI-assisted development can request access."
+ },
+ "https://dev.to/andystanly/choosing-a-first-server-is-mostly-choosing-a-kind-of-evening-4n4k": {
+  "zh_title": "选第一个服务器，其实是在选一种夜晚的过法",
+  "zh_oneliner": "在生存游戏里第一个加入的服务器往往定下整个体验的基调，文章提醒新手在加入前先比较服务器规则与社区氛围，而不是跟着链接稀里糊涂进服。",
+  "en_title": "Choosing a First Server Is Mostly Choosing a Kind of Evening",
+  "en_oneliner": "The first server you join in a survival game tends to set the tone for the whole experience, so this piece advises newcomers to compare server rules and community tone before joining instead of following a link blindly."
  }
 }
