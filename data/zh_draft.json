@@ -36550,5 +36550,23 @@
   "zh_oneliner": "Undead Labs 与《星球大战：银河竞速》的发行商 Secret Mode 合作发行《State of Decay 3》，系列换发行商后再进一步。",
   "en_title": "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
   "en_oneliner": "Undead Labs has teamed up with Secret Mode, publisher of Star Wars: Galactic Racer, to release State of Decay 3."
+ },
+ "https://dev.to/yirenlabs/two-sprite-atlas-layouts-a-checker-can-pass-by-mistake-58la": {
+  "zh_title": "两种会被检测器误判通过的精灵图集布局",
+  "zh_oneliner": "一个对好图集和坏图集给出相同结论的检测器只是摆设，作者用 Atlas Inspector 跑了四张图集，拆解两种能蒙混过关的布局陷阱。",
+  "en_title": "Two sprite atlas layouts a checker can pass by mistake",
+  "en_oneliner": "A checker that gives the same verdict for a good sheet and a broken one is just decoration — the author ran four atlases through Atlas Inspector to unpack two layout traps that slip past it."
+ },
+ "https://dev.to/a_hiro_ed5ee189d81839067f/i-built-draw-a-fish-a-free-shared-aquarium-where-your-doodles-swim-e19": {
+  "zh_title": "我做了 Draw a Fish——一个免费共享水族馆，你画的涂鸦会在里面游动",
+  "zh_oneliner": "作者做了一个免费浏览器小玩具：画一条鱼放进共享水族箱，它就能和其他玩家的涂鸦一起游来游去，离开页面后依然鲜活。",
+  "en_title": "I built Draw a Fish — a free shared aquarium where your doodles swim",
+  "en_oneliner": "The author built a free browser toy where you sketch a fish, release it into a shared aquarium, and watch it swim alongside other players' doodles long after you leave the page."
+ },
+ "https://dev.to/juegostudiosofficial/adding-gamepad-support-to-an-html5-game-with-the-gamepad-api-a-practical-checklist-34b4": {
+  "zh_title": "给 HTML5 游戏加手柄支持：Gamepad API 实用清单",
+  "zh_oneliner": "如今不少玩家在笔记本、电视浏览器或掌机上打开网页游戏时手柄早已配对好，作者整理了一份用 Gamepad API 落地手柄支持的实操清单。",
+  "en_title": "Adding Gamepad Support to an HTML5 Game With the Gamepad API: A Practical Checklist",
+  "en_oneliner": "Controller support used to be a nice-to-have for browser games — now many players open a web game with a pad already paired, so the author put together a practical checklist for adding it with the Gamepad API."
  }
 }
