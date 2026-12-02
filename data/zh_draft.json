@@ -35386,5 +35386,23 @@
   "zh_oneliner": "宝可梦公司正在 YouTube 与 Twitch 直播《Pokopia》，预告一位不停跳舞的“神秘宝可梦”，直播结尾将放出扩展票第二弹“璀璨装饰”的特别影片。",
   "en_title": "Pokémon Pokopia Teases \"Mysterious Pokémon\" In Surprise Livestream",
   "en_oneliner": "The Pokémon Company is livestreaming Pokémon Pokopia on YouTube and Twitch, teasing a non-stop dancing \"mysterious Pokémon\", with a special video for Expansion Pass Part 2: Dazzling Decorations to close the stream."
+ },
+ "https://dev.to/seed_map_0edb4c28effd76e5/predicting-minecraft-slime-chunks-from-a-seed-in-python-1nap": {
+  "zh_title": "用 Python 从种子预测 Minecraft 史莱姆区块",
+  "zh_oneliner": "史莱姆区块只由世界种子和区块坐标决定，作者手把手复现 Java 的随机数生成器，用 Python 算出哪些区块会刷史莱姆。",
+  "en_title": "Predicting Minecraft Slime Chunks from a Seed in Python",
+  "en_oneliner": "Slime chunks depend only on the world seed and chunk coordinates, so the author reimplements Java’s random number generator in Python to predict exactly which chunks spawn slimes."
+ },
+ "https://dev.to/juegostudiosofficial/setting-up-perforce-streams-for-a-small-unreal-team-a-day-one-configuration-checklist-g43": {
+  "zh_title": "给小型 Unreal 团队配置 Perforce Streams：首日检查清单",
+  "zh_oneliner": "小团队从 Git 转 Perforce 时最容易栽在第一天的配置上，这份清单从流布局、类型映射到权限一步步讲清，帮你在第一次提交前把坑排掉。",
+  "en_title": "Setting Up Perforce Streams for a Small Unreal Team: A Day-One Configuration Checklist",
+  "en_oneliner": "Small teams moving from Git to Perforce usually trip over day-one configuration, so this checklist walks through stream layout, typemaps and permissions to get it right before the first submit."
+ },
+ "https://dev.to/mulseom/i-solo-built-a-tiny-3d-cozy-ocean-in-the-browser-that-opens-in-3-seconds-threejs-f8i": {
+  "zh_title": "我一个人用 Three.js 做了个 3 秒打开的浏览器治愈小海洋",
+  "zh_oneliner": "一个人做的浏览器 3D 治愈小岛，3 秒打开就能散步、潜水、养小鱼，还能给朋友留贝壳信，独立开发者可以借鉴它的轻量做法。",
+  "en_title": "I solo-built a tiny 3D cozy ocean in the browser that opens in 3 seconds (Three.js)",
+  "en_oneliner": "A solo-built 3D cozy ocean that opens in a browser tab in three seconds, where you can stroll the shore, dive the reefs, raise a pet fish and leave shell letters for friends."
  }
 }
