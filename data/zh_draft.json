@@ -36340,5 +36340,71 @@
   "zh_oneliner": "《使命召唤：现代战争 4》为 DMZ 模式新增 PvE 选项，不过奖励会比 PvP 玩法少一截。",
   "en_title": "Call of Duty: Modern Warfare 4 has added a PvE option to DMZ, but it'll have fewer incentives than its PvP counterpart",
   "en_oneliner": "Call of Duty: Modern Warfare 4 adds a PvE option to DMZ, though its rewards will be thinner than the PvP counterpart's."
+ },
+ "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage": {
+  "zh_title": "MindsEye 开发商 Build a Rocket Boy 据称起诉 YouTuber，指其泄露机密并蓄意破坏",
+  "zh_oneliner": "口碑翻车的 MindsEye 背后工作室以泄露机密为由起诉一名 YouTuber，给独立开发者提了个醒：发售前的保密协议与信息管控值得认真对待。",
+  "en_title": "MindsEye developer Build a Rocket Boy reportedly suing YouTuber for alleged sabotage",
+  "en_oneliner": "The studio behind the poorly received MindsEye is suing a YouTuber over alleged leaks of confidential information — a reminder for indie developers to take pre-launch NDAs and information control seriously."
+ },
+ "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign": {
+  "zh_title": "《神偷：黑暗计划》重制版是一次精致的潜行复兴，而全新 Tarnished Mirror 战役才是它的精髓",
+  "zh_oneliner": "重制版保留了原作的潜行精髓并加入全新战役，其拼贴式的大空间关卡设计值得做沉浸式模拟的开发者借鉴。",
+  "en_title": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign",
+  "en_oneliner": "The remaster keeps the original's stealth core while adding a new campaign, and its collage-like grand spaces offer lessons for developers of immersive sims."
+ },
+ "https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-taken-off-the-streets-after-take-two-launch-copyright-raid-on-github-citing-fears-about-leaked-console-binaries": {
+  "zh_title": "Take-Two 发起版权行动，11 个非官方 GTA 6 PC 移植项目被 GitHub 下架",
+  "zh_oneliner": "Take-Two 以 DMCA 下架了 11 个试图把 GTA 6 移植到 PC 的 GitHub 项目，理由是担心泄露的主机二进制文件被反编译，独立开发者做同人移植时要留意这条红线。",
+  "en_title": "11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about \"leaked console binaries\"",
+  "en_oneliner": "Take-Two took down 11 unofficial GTA 6 PC port projects on GitHub via DMCA claims, citing fears that leaked console binaries would be decompiled — a red line worth noting for developers working on fan ports."
+ },
+ "https://80.lv/articles/breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders": {
+  "zh_title": "拆解：用 YMA Painterly 着色器打造风格化高速汽车追逐",
+  "zh_oneliner": "作者分享了如何用手绘风格渲染与自研“拖影”动态模糊系统，做出向《警网铁金刚》致敬的电影感追逐镜头。",
+  "en_title": "Breakdown: Stylized High-Speed Car Chase with YMA Painterly Shaders",
+  "en_oneliner": "The author breaks down a Bullitt-inspired cinematic car chase rendered in a painterly style, including a custom \"smear and streak\" motion blur system."
+ },
+ "https://80.lv/articles/an-artist-s-dream-come-true-a-game-where-you-practice-drawing-human-figures": {
+  "zh_title": "画家的梦想成真：一款让你练习画人体的游戏",
+  "zh_oneliner": "以 3D 扫描的古典与文艺复兴雕塑为临摹对象，边练人体素描边装点自己的虚拟花园，是小体量创意玩法的一个参考样本。",
+  "en_title": "An Artist's Dream Come True – A Game Where You Practice Drawing Human Figures",
+  "en_oneliner": "A game that turns figure-drawing practice into play: sketch from 3D-scanned classical and Renaissance sculptures and fill a virtual garden with statues — a neat reference for small-scale creative game ideas."
+ },
+ "https://gamefromscratch.com/steams-ai-policy-makes-no-sense": {
+  "zh_title": "Steam 的 AI 政策毫无道理",
+  "zh_oneliner": "文章梳理了 Valve 在 AI 内容审核上的自相矛盾之处，并联系到下一届 Next Fest 的取消，正在用 AI 辅助开发的团队值得一看。",
+  "en_title": "Steam’s AI Policy Makes No Sense",
+  "en_oneliner": "The piece walks through the contradictions in Valve's AI content policy, tied to the cancellation of the next Next Fest — worth a read for teams using AI in development."
+ },
+ "https://www.pcgamer.com/hardware/if-you-can-read-this-text-you-arent-an-ai": {
+  "zh_title": "如果你能读懂这段文字，你就不是 AI",
+  "zh_oneliner": "一个团队开发了一种能干扰 AI 抓取文字的字体，给担心作品被爬取训练的开发者提供了一个另类的防护思路。",
+  "en_title": "If you can read this text, you aren’t an AI",
+  "en_oneliner": "A team has built a font that makes text harder for AI scrapers to read, offering developers an unusual way to protect their work from being harvested for training."
+ },
+ "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade": {
+  "zh_title": "据称 Xbox 已为 Arkane 找到买家，得以继续完成《刀锋战士》",
+  "zh_oneliner": "传闻 Xbox 正在出售 Arkane 工作室，新买家接手后《刀锋战士》项目有望继续推进，关注工作室并购动态的开发者可以留意后续。",
+  "en_title": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
+  "en_oneliner": "Xbox has reportedly found a buyer for Arkane, which would let the studio finish Blade — a story worth following for developers tracking studio acquisitions."
+ },
+ "https://www.blendernation.com/2026/12/02/uniedge-remesher-geometry-node": {
+  "zh_title": "UniEdge Remesher（几何节点）",
+  "zh_oneliner": "一个 Blender 几何节点方案，能生成均匀顶点密度的网格，适合作为进一步加工与程序化流程的基础。",
+  "en_title": "UniEdge Remesher (Geometry Node)",
+  "en_oneliner": "A Blender Geometry Nodes setup that generates uniform vertex density across a mesh, serving as a base for further manipulation and procedural workflows."
+ },
+ "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse": {
+  "zh_title": "Rockstar 联合创始人、前 GTA 主笔 Dan Houser 又公布一款 3A 开放世界新作，而他的第一款还没发售",
+  "zh_oneliner": "Dan Houser 创立的 Absurd Ventures 在首款作品尚未发售的情况下又公布了第二个 3A 项目，题材与 GTA 相似，独立开发者可以关注这家新工作室的立项与宣发节奏。",
+  "en_title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
+  "en_oneliner": "Dan Houser's Absurd Ventures has announced a second triple-A project while its first game is still unreleased — indie developers may want to watch how this new studio paces its projects and announcements."
+ },
+ "https://dev.to/yirenlabs/three-broken-atlases-three-one-line-verdicts-reading-the-free-inspector-output-1p74": {
+  "zh_title": "三个坏掉的图集，三句一行 verdict：读懂免费检查器的输出",
+  "zh_oneliner": "作者分享了用浏览器端免费检查器快速定位图集问题的方法：不用上传任何文件，读 JSON 就能一行指出是布局、帧、矩形还是图片本身出了错。",
+  "en_title": "Three broken atlases, three one-line verdicts: reading the free inspector output",
+  "en_oneliner": "The author shares a free in-browser inspector that pinpoints atlas bugs from the JSON alone — no uploads needed — with a one-line verdict on whether the layout, frames, rects, or image is at fault."
  }
 }
