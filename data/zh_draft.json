@@ -36430,5 +36430,65 @@
   "zh_oneliner": "并购交易量从 2024、2025 年的低谷回暖，买家与卖家的心态几乎重置，交易一线人士拆解今年游戏投资的冷热分布。",
   "en_title": "Who is buying and investing (and who isn't) in games in 2026",
   "en_oneliner": "M&A volumes have recovered from 2024 and 2025 in what one dealmaker calls 'almost a reset' — a frontline breakdown of who's buying, investing, and sitting out games in 2026."
+ },
+ "https://www.indiedb.com/games/beyond-realm/news/the-town-gets-a-review-one-meaning-per-building-next-demo-build-in-testing": {
+  "zh_title": "小镇重做：每栋建筑各司其职（下个试玩版测试中）",
+  "zh_oneliner": "下个 Beyond Realm 试玩版重做了局间重建的小镇，每栋建筑只承担一种功能，商人处还会新增一张史诗卡。",
+  "en_title": "The town gets a review, one meaning per building (next demo build, in testing)",
+  "en_oneliner": "The next Beyond Realm demo build reworks the town you rebuild between runs, giving every building a single purpose and adding a new Epic card from the Merchant."
+ },
+ "https://www.indiedb.com/games/reflect89/news/reflect89-an-arcade-roguelite-born-from-childrens-drawings": {
+  "zh_title": "REFLECT89：一款源自孩子涂鸦的街机 Roguelite",
+  "zh_oneliner": "从孩子的涂鸦出发，这款快节奏街机 Roguelite 把敌人的子弹变成你的武器，免费试玩已上 Steam，完整版定于 2027 年 7 月 15 日发售。",
+  "en_title": "REFLECT89: An Arcade Roguelite Born from Children's Drawings",
+  "en_oneliner": "Born from the developer's children's drawings, this fast-paced arcade roguelite turns enemy bullets into your weapons; the free demo is on Steam ahead of a full release on July 15, 2027."
+ },
+ "https://www.indiedb.com/games/switchroom/news/switchroom-is-out-now": {
+  "zh_title": "Switchroom 现已发售",
+  "zh_oneliner": "在圣诞老人的仓库里扳动开关、按订单配齐玩具并赶在寄居蟹捣乱前发货，还能和朋友在线合作过关。",
+  "en_title": "Switchroom Is Out Now",
+  "en_oneliner": "Pull switches in Santa's warehouse, match toys to the order board, and ship them before a hermit crab drags them away — solo or in online co-op."
+ },
+ "https://www.indiedb.com/games/inzoi/news/inzoi-spotlight-dlc-now-available": {
+  "zh_title": "《inZOI：Spotlight》DLC 现已上线",
+  "zh_oneliner": "想当明星就从这里起步，inZOI 的 Spotlight DLC 已正式推出。",
+  "en_title": "\"inZOI: Spotlight\" DLC Now Available!",
+  "en_oneliner": "Take your first steps toward stardom — the inZOI: Spotlight DLC is now available."
+ },
+ "https://www.indiedb.com/engines/sector-studio/news/editor-ux-overhaul-weaponstudio-hudstudio-support": {
+  "zh_title": "编辑器体验大改，新增 WeaponStudio 与 HUDStudio",
+  "zh_oneliner": "SectorStudio 迎来滚轮缩放、右键对象菜单与 640x400 3D 模式等易用性升级，武器与 HUD 两款可视化编辑器也同步加入生态。",
+  "en_title": "Editor UX Overhaul, WeaponStudio & HUDStudio Support",
+  "en_oneliner": "SectorStudio gains mouse-wheel zoom, right-click object menus, and a 640x400 3D mode, while two new visual editors — WeaponStudio and HUDStudio — join the ecosystem."
+ },
+ "https://www.indiedb.com/games/black-dash/news/is-it-circle-in-dark-dash": {
+  "zh_title": "Dark Dash 里的是圆吗？",
+  "zh_oneliner": "沉寂 12 天后 v087 回归：图标全改成了圆形，浏览量也快破一万了。",
+  "en_title": "Is it circle in Dark Dash?",
+  "en_oneliner": "After 12 days of silence, v087 is back: the icons are now circles, and the devlog is closing in on 10,000 views."
+ },
+ "https://dev.to/yirenlabs/godot-cannot-resize-in-compressed-image-formats-the-three-imageresize-failures-and-which-one-you-3l9k": {
+  "zh_title": "Godot 无法在压缩图像格式下调整尺寸：三种 Image.resize 报错及你遇到的是哪一种",
+  "zh_oneliner": "这句报错不是图集文件的问题，而是 Image::resize 开头的一行守卫逻辑，文章用五秒帮你分清三条长得很像的报错各指什么。",
+  "en_title": "Godot Cannot resize in compressed image formats: the three Image.resize failures and which one you hit",
+  "en_oneliner": "The error isn't about your sprite atlas — it's a one-line guard at the top of Image::resize, and this piece shows how to tell its three lookalike messages apart in about five seconds."
+ },
+ "https://dev.to/bulldo_gs/which-answer-lands-behind-the-first-card-in-your-playtest-deck-34gl": {
+  "zh_title": "试玩卡组的第一张牌背后藏着哪个答案？",
+  "zh_oneliner": "印试玩卡之前先翻第一张牌：正反面错位会让答案贴到错误的卡上，文章用五张示例卡讲清这个容易踩的坑。",
+  "en_title": "Which answer lands behind the first card in your playtest deck?",
+  "en_oneliner": "Before cutting a playtest deck, flip the first card — a printing flip can attach the answer key to the wrong card, and this piece walks through the trap with a five-card sample."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card": {
+  "zh_title": "任天堂解释为何《星之卡比与彼方世界》采用 Game-Key 卡带",
+  "zh_oneliner": "任天堂确认 Switch 2 版《星之卡比》新作将以 Game-Key 卡带发售，卡带本身几乎不含游戏数据，需从 eShop 下载约 10GB 才能游玩。",
+  "en_title": "Nintendo Provides Statement On Why Kirby And The World Beyond Is A Game-Key Card",
+  "en_oneliner": "Nintendo confirms the next mainline Kirby title ships as a Game-Key Card on Switch 2, with almost no data on the cartridge and roughly 10GB to download from the eShop."
+ },
+ "https://aftermath.site/twitch-ceo-dan-clancy-resigns": {
+  "zh_title": "Twitch CEO Dan Clancy 辞职",
+  "zh_oneliner": "Dan Clancy 在任职七年后辞去 Twitch 首席执行官一职。",
+  "en_title": "Twitch CEO Dan Clancy Resigns",
+  "en_oneliner": "Dan Clancy steps down as Twitch CEO after seven years at the company."
  }
 }
