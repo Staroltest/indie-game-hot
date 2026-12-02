@@ -35266,5 +35266,29 @@
   "zh_oneliner": "《超级马里奥银河电影》登陆 Netflix 后登顶美国电影榜，游戏 IP 改编电影的长尾表现值得关注。",
   "en_title": "Wahoo! The Mario Galaxy Movie Tops Netflix's US Movie Charts On Arrival",
   "en_oneliner": "The Super Mario Galaxy Movie topped Netflix's US movie chart on arrival — a data point on the long tail of game-IP film adaptations."
+ },
+ "https://dev.to/myninegames/i-built-a-free-3x3-nine-games-grid-maker-so-game-topsters-stop-being-screenshots-1fhc": {
+  "zh_title": "我做了个免费的 3×3「九宫格游戏」生成器，让游戏 Topster 不再只是截图",
+  "zh_oneliner": "音乐圈早有专辑九宫格生成工具，作者给游戏玩家也做了一个免费版：把九款游戏封面排成 3×3，导出就能当个人主页横幅。",
+  "en_title": "I built a free 3×3 \"nine games\" grid maker so game Topsters stop being screenshots",
+  "en_oneliner": "Music fans have had album-collage tools for years; this free maker does the same for games — arrange nine covers in a 3×3 grid and export it as a profile banner."
+ },
+ "https://www.gameres.com/901203768.html": {
+  "zh_title": "《Little Cheese Works》2027 年发售：出声就会吵醒猫的合作潜行",
+  "zh_oneliner": "2–4 人合作潜行动作游戏，玩家扮演老鼠员工合力搬运奶酪，发出声响就会惊醒猫，支持在线与本地联机，2027 年登陆 Steam 并支持简体中文。",
+  "en_title": "\"Little Cheese Works\" Launches in 2027: A Co-op Stealth Game Where Making Noise Wakes the Cat",
+  "en_oneliner": "A 2–4 player co-op stealth action game where you play mouse employees hauling cheese together — make a sound and you'll wake the cat. Online and local co-op, coming to Steam in 2027 with Simplified Chinese support."
+ },
+ "https://www.gameres.com/901203767.html": {
+  "zh_title": "《Titanium Court》获 INDIE Live Expo 大奖，6 款新作全球首曝",
+  "zh_oneliner": "第 15 届 INDIE Live Expo 于 12 月 1 日播出，《Titanium Court》摘得年度大奖，6 款新作全球首曝并同步开启 Steam 特卖，下一届定于 2027 年春季。",
+  "en_title": "\"Titanium Court\" Wins Top Prize at INDIE Live Expo, With 6 New Games Revealed Worldwide",
+  "en_oneliner": "The 15th INDIE Live Expo aired on December 1, with \"Titanium Court\" taking the grand prize, six new games revealed worldwide and a Steam sale running alongside it; the next edition is set for spring 2027."
+ },
+ "https://dev.to/kushkrg/how-to-move-a-character-in-godot-4-with-gdscript-36o2": {
+  "zh_title": "用 GDScript 在 Godot 4 中移动角色",
+  "zh_oneliner": "一篇面向新手的 Godot 4 入门教程：给角色挂上 CharacterBody2D 节点，用一段简短的 GDScript 在每帧物理更新里读取按键并调用 move_and_slide() 实现移动。",
+  "en_title": "How to Move a Character in Godot 4 with GDScript",
+  "en_oneliner": "A beginner-friendly Godot 4 tutorial: attach a CharacterBody2D node to your character and use a short GDScript that reads input every physics frame and calls move_and_slide() to move it."
  }
 }
