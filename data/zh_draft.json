@@ -35842,5 +35842,47 @@
   "zh_oneliner": "《雷曼：传奇重制版》明天发售，各家评测已陆续出炉，本文汇总了媒体对这款重制版的整体评价。",
   "en_title": "Round Up: The Reviews Are In For Rayman Legends Retold",
   "en_oneliner": "Rayman Legends Retold launches tomorrow, and the reviews are in — this roundup collects what critics think of the remake."
+ },
+ "https://dev.to/astroarcade/what-broke-determinism-in-our-lockstep-party-game-and-how-we-catch-it-now-2fd0": {
+  "zh_title": "是什么破坏了我们锁步派对游戏的确定性（以及我们现在如何发现它）",
+  "zh_oneliner": "两位独立开发者复盘自研 C++17 引擎锁步联机里确定性失效的根源，并分享他们如今排查同步偏差的做法。",
+  "en_title": "What broke determinism in our lockstep party game (and how we catch it now)",
+  "en_oneliner": "Two indie developers trace what broke determinism in their lockstep multiplayer party game built on a custom C++17 engine, and share how they catch desyncs now."
+ },
+ "https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to-raise-money-for-laid-off-game-developers-opinion": {
+  "zh_title": "发行商应推出慈善捆绑包，为被裁游戏开发者筹款 | 观点",
+  "zh_oneliner": "一位从业二十余年的老兵呼吁发行商用慈善捆绑包为被裁开发者筹款，把行业互助变成切实的行动。",
+  "en_title": "Publishers should create charity bundles to raise money for laid-off game developers | Opinion",
+  "en_oneliner": "A veteran developer argues publishers should sell charity bundles to raise money for laid-off game developers, turning industry solidarity into concrete help."
+ },
+ "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate": {
+  "zh_title": "Dan Houser 的 Absurd Ventures 将与韩国开发商 Smilegate 再合作一款 3A 游戏",
+  "zh_oneliner": "Dan Houser 的新工作室 Absurd Ventures 将联手韩国 Smilegate，基于 Absurdaverse 喜剧 IP 再做一款开放世界 3A 游戏。",
+  "en_title": "Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate",
+  "en_oneliner": "Dan Houser's Absurd Ventures is teaming up with South Korean developer Smilegate on another open-world AAA game based on its Absurdaverse comedy IP."
+ },
+ "https://www.eurogamer.net/thief-the-dark-project-remastered-review": {
+  "zh_title": "《Thief: The Dark Project》重制版评测",
+  "zh_oneliner": "经典潜行游戏《Thief》重制后画面大幅提升，评测认为其氛围与音效设计至今仍少有对手。",
+  "en_title": "Thief: The Dark Project Remastered review",
+  "en_oneliner": "The remaster of the stealth classic Thief: The Dark Project looks far better than the original, and the review finds its atmosphere and sound design still hard to beat."
+ },
+ "https://80.lv/articles/rumor-halo-studios-to-shut-down-following-halo-fest": {
+  "zh_title": "传闻：Halo Studios 将在 Halo Fest 后关闭",
+  "zh_oneliner": "传闻称 Halo Studios 或在 Halo Fest 后关闭，动视将组建专属团队接手新一部 Halo 作品。",
+  "en_title": "Rumor: Halo Studios To Shut Down Following Halo Fest",
+  "en_oneliner": "A rumor claims Halo Studios may shut down after Halo Fest, with Activision assembling a purpose-built team for a new Halo title."
+ },
+ "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase": {
+  "zh_title": "Steam 上标注生成式 AI 的游戏越来越多，正让本就艰难的曝光问题雪上加霜",
+  "zh_oneliner": "11 月 Steam 新发 11127 款游戏中有 230 款标注了生成式 AI 使用，分析认为这正加剧平台本已严峻的曝光难题。",
+  "en_title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+  "en_oneliner": "Of the 11,127 games released on Steam in November, 230 disclosed generative-AI use, and the analysis argues this is worsening the platform's already tough discoverability problem."
+ },
+ "https://80.lv/articles/recreating-edward-scissorhands-as-a-game-ready-3d-character": {
+  "zh_title": "把《剪刀手爱德华》做成游戏级 3D 角色",
+  "zh_oneliner": "3D 艺术家拆解如何把剪刀手爱德华做成游戏级写实角色，从剪刀刀片雕刻到皮革材质逐一讲清做法。",
+  "en_title": "Recreating Edward Scissorhands as a Game-Ready 3D Character",
+  "en_oneliner": "A 3D artist breaks down turning Edward Scissorhands into a game-ready realistic character, from sculpting the scissor blades to crafting the leather materials."
  }
 }
