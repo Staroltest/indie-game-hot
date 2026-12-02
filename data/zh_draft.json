@@ -35314,5 +35314,47 @@
   "zh_oneliner": "史蒂夫·布西密出任《坦克世界》今年假日行动大使，化身新角色“老冷”，延续该活动每年请一位演艺明星助阵的传统。",
   "en_title": "Steve Buscemi Joins World of Tanks' Holiday Ops, Bringing a Retro Noir Feel to the Season",
   "en_oneliner": "Steve Buscemi headlines this year's World of Tanks Holiday Ops as the new character Coldstone, continuing the event's tradition of inviting a film star as its ambassador."
+ },
+ "https://www.gcores.com/articles/223000": {
+  "zh_title": "《毒液突击队》全新免费的“灾变更新”现已推出",
+  "zh_oneliner": "《约翰·卡朋特的毒液突击队》迎来第三次免费内容更新，大幅扩充取回模式并加入全新遗物收集玩法。",
+  "en_title": "Toxic Commando's New Free 'Cataclysm Update' Now Available",
+  "en_oneliner": "John Carpenter's Toxic Commando gets its third free content update, greatly expanding the extraction mode with a new relic-collection mechanic."
+ },
+ "https://www.gcores.com/articles/222999": {
+  "zh_title": "CRPG新作《索拉斯塔2》官宣将于明年2月迎来大型内容更新",
+  "zh_oneliner": "抢先体验中的 CRPG《索拉斯塔2》将于 2027 年 2 月推出大型更新，开放战役第二章以及新的开放世界区域和角色构筑内容。",
+  "en_title": "CRPG Solasta II Announces Major Content Update Coming Next February",
+  "en_oneliner": "The early-access CRPG Solasta II will receive a major update in February 2027, opening the campaign's second chapter alongside new open-world areas and character-build options."
+ },
+ "http://www.gamelook.com.cn/2026/12/607773": {
+  "zh_title": "205款国产7款进口游戏获版号：网易《雾海之下》、B站《三国火凤燎原》过审，三七、朝夕光年在列",
+  "zh_oneliner": "11 月国产版号共 205 款、进口 7 款获批，网易、哔哩哔哩等大厂多款新作在列，独立开发者可据此观察国内发行窗口。",
+  "en_title": "205 Domestic and 7 Imported Games Approved: NetEase's Under the Mist and Bilibili's The Ravages of Time Pass Review",
+  "en_oneliner": "China approved 205 domestic and 7 imported game licenses in November, including new titles from NetEase and Bilibili — a useful signal for indies watching the domestic publishing window."
+ },
+ "https://dev.to/xiaorong_yin_96f36dbd6d21/the-2026-office-break-tier-list-10-browser-games-without-a-download-41aa": {
+  "zh_title": "2026 办公室摸鱼分级榜：10 款无需下载的浏览器游戏",
+  "zh_oneliner": "作者按 90 秒、5 分钟和午休三种碎片时长，把 10 款免下载浏览器游戏排了个分级榜，短时游玩的选品思路也可参考。",
+  "en_title": "The 2026 Office Break Tier List: 10 Browser Games Without a Download",
+  "en_oneliner": "The author ranks 10 no-download browser games into a tier list matched to 90-second, five-minute, and lunch-break gaps — a handy reference for fitting play into short breaks."
+ },
+ "https://dev.to/ishfaq_hussain_727361f8bc/designing-high-contrast-mobile-game-3395": {
+  "zh_title": "高对比度手游设计指南",
+  "zh_oneliner": "从视觉层级、可读标签到简洁界面，讲高对比度设计如何让手游信息一目了然。",
+  "en_title": "Designing High-Contrast Mobile Game",
+  "en_oneliner": "From visual hierarchy and readable labels to uncluttered interfaces, this piece explains how high-contrast design makes mobile games instantly legible."
+ },
+ "https://dev.to/tool_buddy_io/packing-sprite-atlases-for-unity-godot-phaser-and-cocos-without-a-desktop-tool-2mei": {
+  "zh_title": "无需桌面工具，为 Unity、Godot、Phaser 与 Cocos 打包精灵图集",
+  "zh_oneliner": "手头只有一堆精灵图和截止日期时，图集的图片部分不难，难的是导入后出 bug 的数据格式、最大尺寸等设置细节。",
+  "en_title": "Packing sprite atlases for Unity, Godot, Phaser and Cocos without a desktop tool",
+  "en_oneliner": "When all you have is a folder of sprites and a deadline, the image part of a texture atlas is easy — the data format, max sheet size, and settings around it are what come back as bugs after import."
+ },
+ "https://dev.to/aldyferdiansyah3lang/how-we-killed-a-fake-crowd-and-what-the-prior-math-cost-us-2e80": {
+  "zh_title": "我们如何干掉一个“假人群”（以及先验数学让我们付出的代价）",
+  "zh_oneliner": "《Haunted Verdict》开发复盘：团队两次把“假人群”当成真人群，讲两次审计如何揪出问题。",
+  "en_title": "How We Killed a Fake Crowd (and What the Prior Math Cost Us)",
+  "en_oneliner": "A post-mortem from building Haunted Verdict for Kiroween 2026: the team's 'crowd' turned out to be fake twice, and the audits that caught both times."
  }
 }
