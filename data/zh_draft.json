@@ -35290,5 +35290,29 @@
   "zh_oneliner": "一篇面向新手的 Godot 4 入门教程：给角色挂上 CharacterBody2D 节点，用一段简短的 GDScript 在每帧物理更新里读取按键并调用 move_and_slide() 实现移动。",
   "en_title": "How to Move a Character in Godot 4 with GDScript",
   "en_oneliner": "A beginner-friendly Godot 4 tutorial: attach a CharacterBody2D node to your character and use a short GDScript that reads input every physics frame and calls move_and_slide() to move it."
+ },
+ "https://gamedev.net/blogs/entry/2298783-writing-branching-dialogue-for-a-narrative-adventure-seven-tooling-decisions-for-small-uk-teams": {
+  "zh_title": "为叙事冒险游戏写分支对话：英国小型团队的七个工具选型决策",
+  "zh_oneliner": "分支对话在原型阶段看着简单，到垂直切片就缠成一团，作者给小型叙事团队列了七个该在剧本膨胀前定下来的工具选型决策。",
+  "en_title": "Writing Branching Dialogue for a Narrative Adventure: Seven Tooling Decisions for Small UK Teams",
+  "en_oneliner": "Branching dialogue looks simple in a prototype and turns into a tangle by the vertical slice; the author lists seven tooling decisions small narrative teams should settle before the script grows."
+ },
+ "http://www.gamelook.com.cn/2026/12/607724": {
+  "zh_title": "12月预计27款新游上线：米哈游《星布谷地》乐元素《白银之城》腾讯《异人之下》登场",
+  "zh_oneliner": "12月预计有27款新游上线，米哈游、乐元素、腾讯等大厂新品集中登场，年末档期迎来一波放量。",
+  "en_title": "27 New Games Expected in December: miHoYo's Xingbu Gudi, Happy Elements' Silver City, and Tencent's Under One Person Make Their Debut",
+  "en_oneliner": "December is set to see 27 new game launches, with major releases from miHoYo, Happy Elements, and Tencent crowding the year-end window."
+ },
+ "https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-163": {
+  "zh_title": "NOVA海外独立游戏见闻 Vol.163",
+  "zh_oneliner": "本期海外见闻覆盖 11 月 23 日至 29 日，汇总 Steam 大奖提名开启、2027 年科隆展开幕夜新场馆等一周行业动态。",
+  "en_title": "NOVA Overseas Indie Game News Vol.163",
+  "en_oneliner": "This week's overseas roundup covers November 23 to 29, including the Steam Awards nominations opening and the new venue for gamescom 2027's Opening Night Live."
+ },
+ "http://www.chuapp.com/article/291798.html": {
+  "zh_title": "史蒂夫·布西密加盟《坦克世界》假日行动，为节日带来复古悬疑感",
+  "zh_oneliner": "史蒂夫·布西密出任《坦克世界》今年假日行动大使，化身新角色“老冷”，延续该活动每年请一位演艺明星助阵的传统。",
+  "en_title": "Steve Buscemi Joins World of Tanks' Holiday Ops, Bringing a Retro Noir Feel to the Season",
+  "en_oneliner": "Steve Buscemi headlines this year's World of Tanks Holiday Ops as the new character Coldstone, continuing the event's tradition of inviting a film star as its ambassador."
  }
 }
