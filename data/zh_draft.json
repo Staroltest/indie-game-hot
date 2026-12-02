@@ -36628,5 +36628,17 @@
   "zh_oneliner": "开发者发现自家商店页把生意数量写少了，于是写了个脚本拿商店文案跟游戏实际数据逐项核对，把上线前的文案检查变成可自动跑的校验。",
   "en_title": "My store listing said 10. My game ships 12. So I wrote a check.",
   "en_oneliner": "The developer caught his own store page understating how many businesses his game ships, so he wrote a script that checks the listing copy against the game’s real data, turning pre-launch copy review into an automated check."
+ },
+ "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development": {
+  "zh_title": "Rockstar 联合创始人 Dan Houser 的新作 GTA 风格游戏已进入“全面开发”阶段",
+  "zh_oneliner": "前 Rockstar 首席编剧 Dan Houser 正在开发一款属于自己的讽刺题材开放世界冒险游戏，现已进入全面开发阶段。",
+  "en_title": "Rockstar co-founder Dan Houser's new GTA-like game is 'in full-scale development'",
+  "en_oneliner": "Former Rockstar head writer Dan Houser is developing his own satirical open-world adventure, now in full-scale development."
+ },
+ "https://aftermath.site/aftermath-paywall-subscription": {
+  "zh_title": "关于付费墙，以及 Aftermath 的未来",
+  "zh_oneliner": "Aftermath 宣布调整付费墙机制，让读者能更灵活地阅读报道，也让网站更贴合自身定位。",
+  "en_title": "A Note On Paywalls, And The Future Of Aftermath",
+  "en_oneliner": "Aftermath is reshaping its paywall so readers can access stories more flexibly and the site better reflects what it is."
  }
 }
