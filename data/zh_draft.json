@@ -35134,5 +35134,23 @@
   "zh_oneliner": "《坦克世界》国际冠军赛走到第四年，靠战术交流、文化共融与生态共创搭建全球硬核军武竞技舞台。",
   "en_title": "Into Its Fourth Year, How Does World of Tanks Answer the Global Hardcore Competitive Exam",
   "en_oneliner": "The World of Tanks International Championship enters its fourth year, building a global hardcore military-competition stage through tactical exchange, cultural exchange and ecosystem building."
+ },
+ "https://www.gcores.com/articles/222987": {
+  "zh_title": "开放世界生存游戏《沙丘：觉醒》免费资料片「血与冰」现已上线",
+  "zh_oneliner": "Funcom 为《沙丘：觉醒》推出免费资料片「血与冰」，开放极地冰盖地图与新的生存玩法，值得关注开放世界生存游戏的资料片内容设计。",
+  "en_title": "Free Dune: Awakening DLC 'Blood and Ice' Now Live with a Polar Ice Cap Map",
+  "en_oneliner": "Funcom's free 'Blood and Ice' expansion for Dune: Awakening opens a polar ice-cap map with new survival gameplay — a useful look at how a live open-world survival game grows its content."
+ },
+ "https://www.gcores.com/articles/222983": {
+  "zh_title": "Steam周销量排行榜：《赛博朋克2077》登顶 | 2026年11月第4周",
+  "zh_oneliner": "Steam 公布 11 月第 4 周全球销量榜，《赛博朋克 2077》登顶，可作观察畅销作品与市场热度的参考。",
+  "en_title": "Steam Weekly Sales Chart: Cyberpunk 2077 Tops the List | Week 4 of November 2026",
+  "en_oneliner": "Steam's global top-sellers chart for the fourth week of November has Cyberpunk 2077 at No. 1 — a quick read on what's selling and what's trending on the store."
+ },
+ "https://dev.to/xspring1982/a-repeatable-workflow-for-building-real-places-in-minecraft-22dg": {
+  "zh_title": "在 Minecraft 里复刻真实地点的可复用工作流",
+  "zh_oneliner": "作者分享用 OpenStreetMap 数据加 MapMC 与 Arnis 把真实区域转成 Minecraft 世界的完整流程，适合想做地理复刻或教育类地图的开发者参考。",
+  "en_title": "A repeatable workflow for building real places in Minecraft",
+  "en_oneliner": "A repeatable workflow for turning real-world OpenStreetMap data into a Minecraft world with MapMC and Arnis — handy for developers building geographic recreations or educational maps."
  }
 }
