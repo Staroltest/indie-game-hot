@@ -36058,5 +36058,47 @@
   "zh_oneliner": "在生存游戏里第一个加入的服务器往往定下整个体验的基调，文章提醒新手在加入前先比较服务器规则与社区氛围，而不是跟着链接稀里糊涂进服。",
   "en_title": "Choosing a First Server Is Mostly Choosing a Kind of Evening",
   "en_oneliner": "The first server you join in a survival game tends to set the tone for the whole experience, so this piece advises newcomers to compare server rules and community tone before joining instead of following a link blindly."
+ },
+ "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles": {
+  "zh_title": "69% 的 Steam 用户会在站外买游戏，近半数人比去年更少买全价游戏",
+  "zh_oneliner": "调查显示超三分之二 Steam 用户为省钱转向站外渠道购游戏，近半数玩家今年购买全价游戏的意愿下降，独立开发者定价与促销策略值得重新审视。",
+  "en_title": "69% of Steam users purchase games off-platform; nearly half are buying fewer full-price titles",
+  "en_oneliner": "A survey finds over two-thirds of Steam users buy games off-platform to save money and nearly half are buying fewer full-price titles than last year, a signal indie developers should weigh when pricing and planning sales."
+ },
+ "https://dev.to/delight_uche_4114bc460600/why-structure-of-arrays-soa-beats-array-of-structs-aos-for-high-frequency-c-loops-2o7g": {
+  "zh_title": "为什么高频 C++ 循环里结构体数组（SoA）胜过数组结构体（AoS）",
+  "zh_oneliner": "文章结合实时模拟与物理引擎场景，讲清数据布局如何拖慢高频循环，并给出把实体数据改成 SoA 排布的实操思路。",
+  "en_title": "Why Structure-of-Arrays (SoA) Beats Array-of-Structs (AoS) for High-Frequency C++ Loops",
+  "en_oneliner": "The article explains how data layout slows down high-frequency C++ loops in real-time simulations and physics engines, and walks through rearranging entity data into a Structure-of-Arrays layout."
+ },
+ "https://dev.to/mramzanofficial/i-built-a-browser-game-about-brushing-a-cat-heres-the-state-machine-behind-it-57b7": {
+  "zh_title": "我做了一款给猫梳毛的浏览器游戏：背后的状态机是这样搭的",
+  "zh_oneliner": "作者用五状态机、指针事件与音频解锁做了一款免费浏览器小游戏，并分享了可直接参考的简化代码实现。",
+  "en_title": "I Built a Browser Game About Brushing a Cat: Here's the State Machine Behind It",
+  "en_oneliner": "The author built a free browser game with a five-state machine, Pointer Events and an audio-unlock step, and shares simplified code developers can adapt."
+ },
+ "https://www.pcgamer.com/hardware/gaming-keyboards/razer-huntsman-v3-he-magnetic-8-khz-tenkeyless-review": {
+  "zh_title": "雷蛇猎魂光蛛 V3 HE 磁轴 8KHz TKL 键盘评测",
+  "zh_oneliner": "这款键盘速度拉满，但敲击音略显空洞，评测帮你在为开发与游戏选外设时权衡手感与性能。",
+  "en_title": "Razer Huntsman V3 HE Magnetic 8KHz TKL gaming keyboard review",
+  "en_oneliner": "The keyboard is as fast as it gets but sounds a touch hollow, a useful trade-off to weigh when picking peripherals for development and play."
+ },
+ "https://www.pocketgamer.biz/imagine-island-launches-first-ip-crossover-with-angry-birds": {
+  "zh_title": "《Imagine Island》联动《愤怒的小鸟》，迎来首个 IP 跨界合作",
+  "zh_oneliner": "魔法药水工作室借圣诞活动把愤怒的小鸟带进《Imagine Island》，展示了小团队如何用 IP 联动给在线游戏造势。",
+  "en_title": "Imagine Island launches first IP crossover with Angry Birds",
+  "en_oneliner": "Magic Potion Games brings Angry Birds into Imagine Island through a holiday event, showing how a small team can use an IP crossover to boost an online game."
+ },
+ "https://www.pocketgamer.biz/how-io-interactive-built-007-first-light-across-five-studios-with-no-hq": {
+  "zh_title": "IO Interactive 谈《007 First Light》：五地协作，不靠总部也能做出来",
+  "zh_oneliner": "负责人复盘五家工作室如何协同打造 13 年来首款大型邦德游戏，给分布式团队的协作与管理提供了可借鉴的经验。",
+  "en_title": "IO Interactive’s Sandra Mondahl: 007 First Light proved leaders don’t need to sit at HQ",
+  "en_oneliner": "The studio's lead looks back at how five studios collaborated on the first major Bond game in 13 years, offering lessons in distributed teamwork and leadership."
+ },
+ "https://www.nintendolife.com/news/2026/12/pokemon-pokopias-next-free-update-will-finally-fix-one-of-its-most-annoying-issues": {
+  "zh_title": "《宝可梦 Pokopia》下次免费更新将修复最恼人的遗失物问题",
+  "zh_oneliner": "宝可梦公司在新 DLC 预告里顺带宣布了同日上线的免费更新，终于着手解决玩家抱怨已久的遗失物问题。",
+  "en_title": "Pokémon Pokopia's Next Free Update Will Finally Fix One Of Its Most Annoying Issues",
+  "en_oneliner": "The Pokémon Company slipped news of a free update into its new DLC trailer, finally addressing the lost-property issue players have complained about."
  }
 }
