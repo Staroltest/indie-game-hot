@@ -35356,5 +35356,29 @@
   "zh_oneliner": "《Haunted Verdict》开发复盘：团队两次把“假人群”当成真人群，讲两次审计如何揪出问题。",
   "en_title": "How We Killed a Fake Crowd (and What the Prior Math Cost Us)",
   "en_oneliner": "A post-mortem from building Haunted Verdict for Kiroween 2026: the team's 'crowd' turned out to be fake twice, and the audits that caught both times."
+ },
+ "https://indiegamereviewer.com/queens-domain-review-take-the-field": {
+  "zh_title": "《Queen’s Domain》评测：重返战场",
+  "zh_oneliner": "借鉴《King’s Field》的设计并加以打磨，这款冒险游戏把经典玩法做出了现代感，值得做类型致敬的开发者留意。",
+  "en_title": "Queen’s Domain Review – Take the Field",
+  "en_oneliner": "Refining the King’s Field formula into a distinctive adventure, Queen’s Domain shows how a classic design can feel fresh — worth a look for devs studying genre homage."
+ },
+ "https://dev.to/toanlb_dev/diagnosing-gpu-bottlenecks-on-mobile-in-unity-the-right-order-for-profiler-and-frame-debugger-42ln": {
+  "zh_title": "移动端 Unity GPU 瓶颈诊断：Profiler 与 Frame Debugger 的正确使用顺序",
+  "zh_oneliner": "针对移动端 3D 项目在编辑器里流畅、上真机却掉帧的常见落差，讲清先用 Profiler 再用 Frame Debugger 定位 GPU 瓶颈的排查顺序，避免一上来就逐条翻 draw call 白忙一场。",
+  "en_title": "Diagnosing GPU Bottlenecks on Mobile in Unity: The Right Order for Profiler and Frame Debugger",
+  "en_oneliner": "For mobile 3D projects that run smoothly in the Editor but stutter on device, this lays out the right diagnostic order — Profiler first, then Frame Debugger — to pin down GPU bottlenecks instead of stepping through draw calls one by one."
+ },
+ "https://www.gameres.com/901203770.html": {
+  "zh_title": "《无光绝境》今日开启抢先体验，支持最多四人合作探索火星地底",
+  "zh_oneliner": "开放世界生存冒险《无光绝境》登陆 Steam 抢先体验，单人或四人合作探索火星地底，带简体中文、国区首发九折，开发团队承诺持续更新内容。",
+  "en_title": "Lightless Expanse Launches in Early Access Today, with Up to Four-Player Co-op Exploration Beneath the Martian Surface",
+  "en_oneliner": "Open-world survival adventure Lightless Expanse enters Steam Early Access, offering solo or up-to-four-player co-op exploration beneath the Martian surface, with Simplified Chinese and a 10% launch discount."
+ },
+ "https://www.gameres.com/901203769.html": {
+  "zh_title": "2027亚太文娱AI火花大会将于上海举办",
+  "zh_oneliner": "2027 年 1 月 7–8 日亚太文娱 AI 火花大会在上海举办，设多主题议程与火花实验室实操环节并开放参会合作渠道，关注 AI 落地文娱的开发者可以留意。",
+  "en_title": "2027 Asia-Pacific Entertainment AI Spark Conference to Be Held in Shanghai",
+  "en_oneliner": "The 2027 Asia-Pacific Entertainment AI Spark Conference takes place in Shanghai on January 7–8, with multi-track sessions, hands-on Spark Lab workshops, and open registration — one to watch for devs tracking AI in entertainment."
  }
 }
