@@ -5,8 +5,8 @@
  "date": "December 3, 2026",
  "date_iso": "2026-12-03",
  "issue": 4,
- "generated_at": "2026-12-02T22:05:51.965885+00:00",
- "summary": "1657 items collected in the past 7 days, 10 picks (Engine & Tools 5, Industry & Funding 3, Devlog 1, Reviews & Postmortems 1). Headline: How to use Unity Spark: A beginner’s guide.",
+ "generated_at": "2026-12-02T23:51:44.452139+00:00",
+ "summary": "1659 items collected in the past 7 days, 10 picks (Engine & Tools 5, Industry & Funding 3, Devlog 1, Reviews & Postmortems 1). Headline: How to use Unity Spark: A beginner’s guide.",
  "items": [
   {
    "id": "41cf011c03deaf6337aea8c9d70aa9dfd1eacf85",
@@ -26,58 +26,10 @@
    "score": 85,
    "reason": "Official source · Covers Guide · Published within 24 hours",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 69.2,
-   "prev_rank": 15,
-   "prev_hot_score": 69.3
-  },
-  {
-   "id": "02a967f44c8e3e20d5768e5268fa3f78f02942e3",
-   "title": "Candy Crush Saga has passed $15bn in lifetime IAP revenue, says Sensor Tower",
-   "link": "https://mobilegamer.biz/candy-crush-saga-has-passed-15bn-in-lifetime-iap-revenue-says-sensor-tower",
-   "source": "MobileGamer.biz",
-   "source_id": "mobilegamer-biz",
-   "published": "2026-12-02T16:32:03+00:00",
-   "en_title": "Candy Crush Saga has passed $15bn in lifetime IAP revenue, says Sensor Tower",
-   "en_oneliner": "Sensor Tower estimates the match-three puzzler has hit 1.94 billion lifetime downloads and is on track for 2 billion by July 2027, a useful long-tail monetization reference for casual game makers.",
-   "category": "industry",
-   "category_label": "Industry & Funding",
-   "tier": "T2",
-   "tags": [
-    "Data",
-    "Revenue"
-   ],
-   "score": 85,
-   "reason": "Covers Data and Revenue · Published within 6 hours",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 80.7,
-   "prev_rank": 1,
-   "prev_hot_score": 80.8
-  },
-  {
-   "id": "789c9e628168659c9226ed22277c9ced346ae147",
-   "title": "Dragon’s Dogma 2 Devs on Switch 2 Optimization and Expanding the World for Dark Arisen",
-   "link": "https://80.lv/articles/dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world-for-dark-arisen",
-   "source": "80 Level",
-   "source_id": "80level",
-   "published": "2026-12-01T23:30:00+00:00",
-   "en_title": "Dragon’s Dogma 2 Devs on Switch 2 Optimization and Expanding the World for Dark Arisen",
-   "en_oneliner": "Capcom explains how RE Engine powers dynamic snow, smarter Pawns, the creature pipeline, and systemic encounters in Dragon’s Dogma 2: Dark Arisen, plus the Switch 2 optimization work behind it.",
-   "category": "engine",
-   "category_label": "Engine & Tools",
-   "tier": "T2",
-   "tags": [
-    "Engine",
-    "Optimization"
-   ],
-   "score": 80,
-   "reason": "Covers Engine and Optimization · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 64.8,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "trend": "down",
+   "hot_score": 68.1,
+   "prev_rank": 9,
+   "prev_hot_score": 68.3
   },
   {
    "id": "af64d10b77a91f5e3542fa75c447aa408f6d1d18",
@@ -96,9 +48,33 @@
    "reason": "Official source · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.1,
+   "hot_score": 64.1,
    "prev_rank": null,
    "prev_hot_score": null
+  },
+  {
+   "id": "02a967f44c8e3e20d5768e5268fa3f78f02942e3",
+   "title": "Candy Crush Saga has passed $15bn in lifetime IAP revenue, says Sensor Tower",
+   "link": "https://mobilegamer.biz/candy-crush-saga-has-passed-15bn-in-lifetime-iap-revenue-says-sensor-tower",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer-biz",
+   "published": "2026-12-02T16:32:03+00:00",
+   "en_title": "Candy Crush Saga has passed $15bn in lifetime IAP revenue, says Sensor Tower",
+   "en_oneliner": "Sensor Tower estimates the match-three puzzler has hit 1.94 billion lifetime downloads and is on track for 2 billion by July 2027, a useful long-tail monetization reference for casual game makers.",
+   "category": "industry",
+   "category_label": "Industry & Funding",
+   "tier": "T2",
+   "tags": [
+    "Data",
+    "Revenue"
+   ],
+   "score": 80,
+   "reason": "Covers Data and Revenue · Published within 24 hours",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 74.7,
+   "prev_rank": 2,
+   "prev_hot_score": 75.0
   },
   {
    "id": "84de069a9dcff68eec261803e05c8e28a2709b6d",
@@ -119,9 +95,9 @@
    "reason": "Covers Workflow · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 77.7,
-   "prev_rank": 2,
-   "prev_hot_score": 77.8
+   "hot_score": 76.5,
+   "prev_rank": 1,
+   "prev_hot_score": 76.7
   },
   {
    "id": "a0b18a409368db9921aaffa813fc8a20126493c3",
@@ -144,7 +120,7 @@
    "reason": "Official source · Covers Tutorial and Engine",
    "is_new": false,
    "trend": "same",
-   "hot_score": 39.1,
+   "hot_score": 38.4,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -167,7 +143,7 @@
    "reason": "Covers Postmortem · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.2,
+   "hot_score": 61.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -190,7 +166,7 @@
    "reason": "Covers Sales · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.1,
+   "hot_score": 61.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -213,7 +189,7 @@
    "reason": "Covers Engine · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 66.3,
+   "hot_score": 65.2,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -236,7 +212,30 @@
    "reason": "Covers Tutorial · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.8,
+   "hot_score": 64.7,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "9d6431872d5259ba45893c97b03775f4253548de",
+   "title": "Former Crytek audio director launches Khaos, giving game composers AI models they own",
+   "link": "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own",
+   "source": "MCV/Develop",
+   "source_id": "mcv-develop",
+   "published": "2026-12-02T08:48:09+00:00",
+   "en_title": "Former Crytek audio director launches Khaos, giving game composers AI models they own",
+   "en_oneliner": "Former Crytek audio director Chris Green opens Khaos to around 200 early-access composers, offering artist-owned AI models that generate music in real time inside games.",
+   "category": "engine",
+   "category_label": "Engine & Tools",
+   "tier": "T2",
+   "tags": [
+    "Tools"
+   ],
+   "score": 75,
+   "reason": "Covers Tools · Published within 24 hours",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 65.2,
    "prev_rank": null,
    "prev_hot_score": null
   }
