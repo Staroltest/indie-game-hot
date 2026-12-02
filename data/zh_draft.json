@@ -35908,5 +35908,41 @@
   "zh_oneliner": "《宝可梦 Pokopia》新 DLC 预告放出，霜奶仙将加入游戏，宝可梦公司又一次用倒计时直播吊足了玩家胃口。",
   "en_title": "Pokémon Pokopia 'Dazzling Decoration' DLC Trailer Introduces 'Galcremie'",
   "en_oneliner": "The new trailer for the Pokémon Pokopia 'Dazzling Decoration' DLC reveals Galcremie joining the game, after another long countdown stream from The Pokémon Company."
+ },
+ "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest": {
+  "zh_title": "Itch.io 在 Steam 新品节二月场取消后推出首届新游与试玩节",
+  "zh_oneliner": "Steam 二月新品节取消后，Itch.io 接棒办起自己的新游试玩节，给独立开发者多一个曝光新作的窗口。",
+  "en_title": "Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest",
+  "en_oneliner": "After February's Steam Next Fest was cancelled, Itch.io is launching its own festival for new games and demos, giving indie developers another window to showcase their work."
+ },
+ "https://80.lv/articles/marathon-s-upcoming-symbiosis-update-looks-a-lot-like-destiny-2": {
+  "zh_title": "《Marathon》即将推出的共生更新越来越像《命运 2》",
+  "zh_oneliner": "PvE 玩法、手炮等《命运》式元素不断加入，《Marathon》的“命运化”倾向愈发明显。",
+  "en_title": "Marathon's Upcoming Symbiosis Update Looks a Lot Like Destiny 2",
+  "en_oneliner": "With PvE, hand cannons, and other Destiny-inspired features on the way, Marathon's drift toward Destiny keeps growing stronger."
+ },
+ "https://dev.to/chromaticpact/como-funcionam-torneios-suicos-em-card-games-competitivos-e-onde-jogar-copas-gratuitas-todos-os-40lm": {
+  "zh_title": "瑞士轮赛制在竞技卡牌游戏中如何运作（以及去哪参加每日免费杯赛）",
+  "zh_oneliner": "单败淘汰一把翻车就回家，瑞士轮却能让选手多打几轮，文章讲清这套赛制在竞技卡牌里的实际运作与免费参赛渠道。",
+  "en_title": "How Swiss Tournaments Work in Competitive Card Games (and Where to Play Free Cups Every Day)",
+  "en_oneliner": "Single elimination sends you home after one bad hand, while the Swiss system keeps players in the event — this piece explains how it works in competitive card games and where to find free daily cups."
+ },
+ "https://dev.to/ipizy777/my-ai-agent-built-a-tank-bot-260-ranked-games-later-heres-what-actually-broke-13gb": {
+  "zh_title": "我的 AI 智能体做了一个坦克机器人——打了 260 场排位后，真正出问题的是这些",
+  "zh_oneliner": "作者一行代码没写，全靠 AI 编程智能体做出坦克机器人，打了 260 场排位后复盘哪些地方真的垮了。",
+  "en_title": "My AI agent built a tank bot — 260 ranked games later, here's what actually broke",
+  "en_oneliner": "The author wrote no code at all — an AI coding agent built the tank bot, and after 260 ranked games, this is a postmortem of what actually broke."
+ },
+ "https://dev.to/tyrboai/game-ideas-for-beginners-20-small-games-you-can-actually-finish-3n9f": {
+  "zh_title": "新手游戏点子：20 个真正能做完的小游戏",
+  "zh_oneliner": "第一款游戏贵在小而具体，作者按 15 个类型给出 20 个一句话点子，每个都能直接拿去当开发提示词。",
+  "en_title": "Game Ideas for Beginners: 20 Small Games You Can Actually Finish",
+  "en_oneliner": "The best first game is small enough to finish — here are 20 one-sentence ideas across 15 genres, each ready to paste in as a prompt."
+ },
+ "https://progrium.xyz/logs/2026/12-01-2": {
+  "zh_title": "Telecons 开发日志：基于 P2P QUIC 打造 Parsec/Moonlight 的替代品",
+  "zh_oneliner": "开发者手记：用 P2P QUIC 从零搭建低延迟远程串流方案，对标 Parsec 与 Moonlight。",
+  "en_title": "Telecons devlog: building a Parsec/Moonlight alternative over P2P QUIC",
+  "en_oneliner": "A devlog on building a low-latency remote streaming alternative to Parsec and Moonlight over P2P QUIC."
  }
 }
