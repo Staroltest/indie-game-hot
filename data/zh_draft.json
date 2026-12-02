@@ -35020,5 +35020,23 @@
   "zh_oneliner": "攻略指引：为 Bret Vogel 的狩猎任务找到第二只可拍照的传奇动物。",
   "en_title": "GTA 6 Legendary Animals: How to find the unique black bear",
   "en_oneliner": "A guide to finding the second Snapmatic animal for Bret Vogel's hunting missions."
+ },
+ "https://www.gcores.com/articles/222971": {
+  "zh_title": "悬疑冒险游戏《流光罪影：KILLUMINATE》确定于2027年秋季发售",
+  "zh_oneliner": "NOVECT 的悬疑冒险新作在 INDIE Live Expo 上定档 2027 年秋季，将登陆 PS5、Switch 2、Switch 与 Steam，官网与序章预告同步公开。",
+  "en_title": "Mystery Adventure Game KILLUMINATE Set for Fall 2027 Release",
+  "en_oneliner": "NOVECT's mystery adventure was dated for fall 2027 at INDIE Live Expo, coming to PS5, Switch 2, Switch and Steam, with its official site and prologue trailer now live."
+ },
+ "https://www.gcores.com/articles/222974": {
+  "zh_title": "类魂动作游戏《牵念星芒》正式公布",
+  "zh_oneliner": "FURYU 在 INDIE Live Expo 上公布类魂动作新作《牵念星芒 ASTERCORD》，玩家扮演战败阵营的善后处理者，在崩坏的未来世界中切换枪击与近战作战。",
+  "en_title": "Soulslike Action Game ASTERCORD Officially Announced",
+  "en_oneliner": "FURYU unveiled soulslike action game ASTERCORD at INDIE Live Expo, casting players as post-war cleanup operatives fighting across a war-ravaged future world with guns and melee combat."
+ },
+ "https://dev.to/juegostudiosofficial/handling-interrupted-sessions-on-android-saving-state-when-calls-low-battery-and-app-switching-35i6": {
+  "zh_title": "安卓游戏如何处理中断会话：来电、低电量与切换应用时保存玩家进度",
+  "zh_oneliner": "手游随时会被来电、低电量提醒或切换应用打断，这篇文章讲了如何在这些时刻稳妥保存玩家状态，避免进度丢失。",
+  "en_title": "Handling Interrupted Sessions on Android: Saving State When Calls, Low Battery and App Switching Hit Your Players",
+  "en_oneliner": "Mobile games get interrupted constantly by calls, low-battery warnings and app switches, and this piece walks through saving player state reliably so no progress is lost."
  }
 }
