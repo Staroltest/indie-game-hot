@@ -35404,5 +35404,23 @@
   "zh_oneliner": "一个人做的浏览器 3D 治愈小岛，3 秒打开就能散步、潜水、养小鱼，还能给朋友留贝壳信，独立开发者可以借鉴它的轻量做法。",
   "en_title": "I solo-built a tiny 3D cozy ocean in the browser that opens in 3 seconds (Three.js)",
   "en_oneliner": "A solo-built 3D cozy ocean that opens in a browser tab in three seconds, where you can stroll the shore, dive the reefs, raise a pet fish and leave shell letters for friends."
+ },
+ "https://80.lv/articles/virginia-man-carjacked-a-lyft-driver-broke-into-2-homes-then-said-he-was-jason-duval": {
+  "zh_title": "弗吉尼亚男子劫持 Lyft 司机、闯入两户民宅，随后自称是 GTA 6 主角 Jason Duval",
+  "zh_oneliner": "一名男子劫车闯宅后自称是 GTA 6 主角 Jason Duval，这则荒诞新闻说明 GTA 6 的文化影响力早已溢出游戏圈。",
+  "en_title": "Virginia Man Carjacked a Lyft Driver & Broke Into 2 Homes, Then Said He Was Jason Duval",
+  "en_oneliner": "A man who carjacked a driver and broke into two homes claimed to be GTA 6's Jason Duval — a bizarre story showing the game's cultural reach now extends far beyond gaming."
+ },
+ "https://dev.to/mympgames/garbage-rows-and-a-shared-7-bag-how-i-built-block-drop-duel-a-two-player-falling-blocks-game-52f4": {
+  "zh_title": "垃圾行与共享 7-bag：我是如何做双人下落方块游戏 Block Drop Duel 的",
+  "zh_oneliner": "一篇双人下落方块游戏的开发日志，讲清了垃圾行攻击和共享 7-bag 随机袋机制是怎么实现的。",
+  "en_title": "Garbage rows and a shared 7-bag: how I built Block Drop Duel, a two-player falling-blocks game",
+  "en_oneliner": "A devlog on building a two-player falling-blocks game, explaining how garbage-row attacks and the shared 7-bag randomizer work."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/twenty-five-seconds-is-not-much-planning-a-rare-answer-against-the-clock-in-a-fan-made-krillion-4533": {
+  "zh_title": "25 秒并不多：为粉丝自制的 Krillion Roblox 热身赛设计一道限时稀有答案题",
+  "zh_oneliner": "作者复盘了给粉丝版 Krillion Roblox 热身赛设计限时答题的思路：25 秒内想出一道稀有答案，难的是时钟而不是题目本身。",
+  "en_title": "Twenty-Five Seconds Is Not Much: Planning a Rare Answer Against the Clock in a Fan-Made Krillion Roblox Warm-Up",
+  "en_oneliner": "Design notes on planning a rare-answer question for a fan-made Krillion Roblox warm-up, where the real challenge is the 25-second clock, not the question itself."
  }
 }
