@@ -36406,5 +36406,29 @@
   "zh_oneliner": "作者分享了用浏览器端免费检查器快速定位图集问题的方法：不用上传任何文件，读 JSON 就能一行指出是布局、帧、矩形还是图片本身出了错。",
   "en_title": "Three broken atlases, three one-line verdicts: reading the free inspector output",
   "en_oneliner": "The author shares a free in-browser inspector that pinpoints atlas bugs from the JSON alone — no uploads needed — with a one-line verdict on whether the layout, frames, rects, or image is at fault."
+ },
+ "https://news.xbox.com/en-us/2026/12/02/indie-selects-december": {
+  "zh_title": "2026 年 12 月 Indie Selects：拆开六款新鲜冒险（及更多）",
+  "zh_oneliner": "Xbox 每周更新的独立游戏精选合集迎来 12 月新阵容，六款新作加四个轮换主题 spotlight，值得独立开发者看看平台方怎么挑游戏。",
+  "en_title": "Indie Selects for December 2026: Unwrap Six Fresh Adventures (and More!)",
+  "en_oneliner": "Xbox's weekly indie showcase refreshes for December with six new adventures and four rotating themed spotlights — a useful look at how a platform curates indies."
+ },
+ "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3": {
+  "zh_title": "一张幽灵草图如何变成《Waltz and Jam》，12 月 3 日登陆 PS5",
+  "zh_oneliner": "首尔工作室 Flyway Games 的美术总监讲述一张幽灵草图如何长成完整游戏，给独立团队做美术风格探索提供参考。",
+  "en_title": "How one ghost sketch became Waltz and Jam, coming to PS5 on December 3",
+  "en_oneliner": "Flyway Games' art director in Seoul traces how a single ghost sketch grew into a full game — a handy reference for indie teams exploring an art style."
+ },
+ "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access": {
+  "zh_title": "《State of Decay 3》与 Xbox 分手后找到新发行商，明年 3 月登陆 PC 抢先体验",
+  "zh_oneliner": "Undead Labs 在与 Xbox 分道扬镳后为《State of Decay 3》找到新发行商，并宣布明年 3 月开启 PC 抢先体验，大型系列换发行商的罕见案例。",
+  "en_title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
+  "en_oneliner": "After splitting from Xbox, Undead Labs has found a new publisher for State of Decay 3 and will enter PC early access next March — a rare case of a big series switching publishers."
+ },
+ "https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026": {
+  "zh_title": "2026 年游戏行业谁在买买买、谁在投资，谁又按兵不动",
+  "zh_oneliner": "并购交易量从 2024、2025 年的低谷回暖，买家与卖家的心态几乎重置，交易一线人士拆解今年游戏投资的冷热分布。",
+  "en_title": "Who is buying and investing (and who isn't) in games in 2026",
+  "en_oneliner": "M&A volumes have recovered from 2024 and 2025 in what one dealmaker calls 'almost a reset' — a frontline breakdown of who's buying, investing, and sitting out games in 2026."
  }
 }
