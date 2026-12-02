@@ -35470,5 +35470,35 @@
   "zh_oneliner": "作者把个人网站做成一款 3 分钟能通关的游戏式作品集，用 7 个关卡代替传统简历，独立开发者做个人展示时可以借鉴这个思路。",
   "en_title": "I Turned My Personal Website Into a Game. Nobody Reads a CV Anymore",
   "en_oneliner": "The author turned their personal website into a 3-minute playable game with 7 levels instead of a CV — a fresh idea for indie developers presenting their own work."
+ },
+ "https://dev.to/coolmonkeystudios/gear-that-wears-out-adding-durability-to-a-browser-rpg-without-punishing-players-c2k": {
+  "zh_title": "装备会磨损：给浏览器 RPG 加耐久度，又不惩罚玩家",
+  "zh_oneliner": "浏览器犯罪 RPG《Underground Evolution》的开发者分享如何给装备加耐久系统：让金钱在后期仍有意义，同时不让玩家觉得被惩罚。",
+  "en_title": "Gear that wears out: adding durability to a browser RPG without punishing players",
+  "en_oneliner": "The developers of browser crime RPG Underground Evolution share how they added a gear durability system that keeps money meaningful late in the game without making players feel punished."
+ },
+ "https://www.pocketgamer.biz/jagexrobloxsquare-enixstarbreezeunity-and-more-to-speak-at-pgc-london-2027": {
+  "zh_title": "Jagex、Roblox、Square Enix、Starbreeze、Unity 等将亮相 2027 伦敦 Pocket Gamer Connects",
+  "zh_oneliner": "2027 年 1 月 18 至 19 日的伦敦 Pocket Gamer Connects 公布演讲阵容，Jagex、Roblox、Square Enix、Starbreeze 与 Unity 等公司将登台分享。",
+  "en_title": "Jagex, Roblox, Square Enix, Starbreeze, Unity and more to speak at PGC London 2027",
+  "en_oneliner": "Pocket Gamer Connects London 2027, taking place January 18–19, has announced its speaker lineup, with Jagex, Roblox, Square Enix, Starbreeze, Unity and more taking the stage."
+ },
+ "https://www.aiandgames.com/p/steam-cancels-next-fest-and-ubisofts": {
+  "zh_title": "Steam 取消新品节与并不存在的育碧生成式 AI 强制令 | 2026/12/02",
+  "zh_oneliner": "本期通讯梳理 Steam 取消新品节的消息与所谓育碧生成式 AI 强制令的真相，另谈 AI 版《GTA VI》克隆与约翰·莫特森“复活”事件。",
+  "en_title": "Steam Cancels Next Fest and Ubisoft’s GenAI Mandate That Doesn’t Exist | 02/12/26",
+  "en_oneliner": "This newsletter unpacks Steam cancelling Next Fest and the truth behind the supposed Ubisoft generative-AI mandate, plus AI-powered GTA VI clones and the John Motson resurrection story."
+ },
+ "http://www.chuapp.com/article/291806.html": {
+  "zh_title": "CFM十一周年：“新生”不只是口号",
+  "zh_oneliner": "CFM 十一周年庆与 CFML S20 秋季总决赛在杭州落幕，线下快闪打卡与总决赛现场吸引大批玩家，展现了一款长寿手游的周年运营打法。",
+  "en_title": "CFM's 11th Anniversary: “New Beginnings” Is More Than a Slogan",
+  "en_oneliner": "CFM's 11th anniversary celebration and the CFML S20 autumn finals wrapped up in Hangzhou, where offline pop-up check-ins and a packed finals venue showed how a long-running mobile shooter stages its anniversary operations."
+ },
+ "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded": {
+  "zh_title": "《使命召唤：现代战争 4》终于迎来纯 PvE 的 DMZ 撤离模式，再也不用担心被其他玩家偷袭",
+  "zh_oneliner": "玩家从公布起就想要纯 PvE 的 DMZ 撤离模式，Infinity Ward 拒绝了数月，如今终于在第一赛季 Reloaded 中把它交了出来。",
+  "en_title": "A PvE DMZ playlist finally arrives in Call of Duty: Modern Warfare 4, meaning you probably won't have to worry about other players",
+  "en_oneliner": "Players have wanted a PvE version of the DMZ extraction mode since it was unveiled, and after months of refusal, Infinity Ward is finally delivering it in Season 1 Reloaded."
  }
 }
