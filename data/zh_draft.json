@@ -36640,5 +36640,29 @@
   "zh_oneliner": "Aftermath 宣布调整付费墙机制，让读者能更灵活地阅读报道，也让网站更贴合自身定位。",
   "en_title": "A Note On Paywalls, And The Future Of Aftermath",
   "en_oneliner": "Aftermath is reshaping its paywall so readers can access stories more flexibly and the site better reflects what it is."
+ },
+ "https://dev.to/dante_becker_4f38ac4bef68/building-a-zero-login-reverse-trivia-game-in-the-browser-architecture-scoring-design-behind-3mf2": {
+  "zh_title": "零登录反向问答小游戏：Chuggy.org 的架构与计分设计",
+  "zh_oneliner": "先给答案、让玩家反推最冷门真问题，作者拆解了这款零登录浏览器问答游戏的架构与计分思路。",
+  "en_title": "Building a Zero-Login Reverse Trivia Game in the Browser: Architecture & Scoring Design behind Chuggy.org",
+  "en_oneliner": "The answer comes first and players invent the rarest true question leading to it; the author breaks down the architecture and scoring behind this zero-login browser trivia game."
+ },
+ "https://dev.to/sumit0rn/ai-is-about-to-max-out-the-fun-in-gaming-104l": {
+  "zh_title": "AI 正要把游戏的乐趣拉满",
+  "zh_oneliner": "从无限金币的修改版 APK 谈起，作者聊了 AI 辅助开发如何让玩家几分钟内改写整个游戏。",
+  "en_title": "AI Is About to Max Out the Fun in Gaming",
+  "en_oneliner": "Starting from modded APKs with unlimited coins, the author looks at how AI-assisted development could let players reshape a whole game within minutes."
+ },
+ "https://dev.to/cx858888prog/build-it-backwards-how-arrow-untangle-makes-every-board-solvable-with-no-solver-1gn4": {
+  "zh_title": "倒着生成：Arrow Untangle 如何不用求解器就保证每局可解",
+  "zh_oneliner": "每天一块 8×8 新棋盘、人人相同且必定可解，作者讲了这款浏览器解谜小游戏倒着生成棋盘的窍门。",
+  "en_title": "Build it backwards: how Arrow Untangle makes every board solvable with no solver",
+  "en_oneliner": "A fresh 8×8 board every day, the same for everyone and always solvable; the author explains how this browser puzzle generates its boards backwards."
+ },
+ "https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season": {
+  "zh_title": "PC Gamer 假期送礼指南：帮你在这个假期赢得好感",
+  "zh_oneliner": "一份面向玩家的假期礼物清单，挑的都是编辑们觉得送出去不会踩雷的东西。",
+  "en_title": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
+  "en_oneliner": "A holiday gift list for gamers, picking out presents the editors think will actually land well."
  }
 }
