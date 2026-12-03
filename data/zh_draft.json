@@ -37786,5 +37786,29 @@
   "zh_oneliner": "黑曜石新作《天外世界 2》的扩展包 Side Effects Guaranteed 今日发售。",
   "en_title": "The Outer Worlds 2 Side Effects Guaranteed Expansion is Available Today",
   "en_oneliner": "Obsidian's The Outer Worlds 2 receives its Side Effects Guaranteed expansion today."
+ },
+ "https://gamedev.net/blogs/entry/2298790-we-open-sourced-keyframeit-studio-what-would-you-test-in-your-game-pipeline": {
+  "zh_title": "我们开源了 Keyframe.it Studio：你的游戏管线里会拿它测什么？",
+  "zh_oneliner": "团队开源浏览器端 2D 骨骼动画、精灵绑定与像素画工具套件，MIT 协议，并向开发者征集管线测试反馈。",
+  "en_title": "We open-sourced Keyframe.it Studio. What would you test in your game pipeline?",
+  "en_oneliner": "The team open-sources its browser-based toolkit for 2D skeletal animation, sprite rigging, play-testing and pixel art under MIT, and asks developers what they'd test in their pipelines."
+ },
+ "https://dev.to/mizuboffigames/i-built-polyverse-io-v31-a-free-3d-browser-mega-hub-with-a-threejs-plaza-three-game-modes-and-394n": {
+  "zh_title": "我做了 POLYVERSE.IO v3.1：免费 3D 浏览器游戏中心，Three.js 广场、三种模式、离线机器人兜底",
+  "zh_oneliner": "开发者分享自研免费 3D 浏览器游戏中心，基于 Three.js 的社交广场内置三种玩法，人不满时可随时切离线机器人开局。",
+  "en_title": "I built POLYVERSE .IO v3.1: a free 3D browser mega-hub with a Three.js plaza, three game modes, and instant offline-bot fallback",
+  "en_oneliner": "A developer shares a free 3D browser game hub built on Three.js, with a social plaza, three game modes, and offline bots that fill in when no live players are around."
+ },
+ "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced": {
+  "zh_title": "PlayStation Partner Awards 2026 日本亚洲获奖名单公布",
+  "zh_oneliner": "索尼公布 2026 年日本亚洲 PlayStation 合作伙伴奖获奖名单，盘点本年度在 PlayStation 平台表现突出的日亚区作品。",
+  "en_title": "PlayStation Partner Awards 2026 Japan Asia winners announced",
+  "en_oneliner": "Sony announces the winners of the PlayStation Partner Awards 2026 Japan Asia, spotlighting the standout PlayStation titles from creators across Japan and Asia this year."
+ },
+ "https://www.pocketgamer.biz/november-2026-mobile-game-charts": {
+  "zh_title": "2026 年 11 月手游榜单：王者荣耀跌落榜首，PUBG Mobile 闪电版异军突起，手游迎来七年来最差月份",
+  "zh_oneliner": "AppMagic 数据盘点 11 月手游下载与收入榜，王者荣耀让出榜首，PUBG Mobile 新版本强势冲榜，整体市场创下七年来最差月份。",
+  "en_title": "November 2026 mobile game charts: Honor of Kings dethroned, PUBG Mobile Flash flies high, and mobile’s 'worst' month in seven years",
+  "en_oneliner": "AppMagic data breaks down November's mobile download and revenue charts, with Honor of Kings dethroned, PUBG Mobile Flash surging, and the market posting its weakest month in seven years."
  }
 }
