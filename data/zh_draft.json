@@ -37702,5 +37702,89 @@
   "zh_oneliner": "Twitch CEO Dan Clancy 宣布离任，在任近四年、入职七年，将留任至继任者到岗并协助过渡。",
   "zh_title": "Twitch CEO Dan Clancy 将卸任，执掌近四年",
   "en_oneliner": "Twitch CEO Dan Clancy is stepping down after nearly four years in charge and seven at the company, staying on until his successor arrives to help with the transition."
+ },
+ "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date": {
+  "zh_title": "逃离 Xbox 风波后，《State of Decay 3》终获新发行商，定于明年 3 月开启抢先体验",
+  "zh_oneliner": "经历与微软分手与裁员动荡的 Undead Labs 找到新东家 Secret Mode，开放世界丧尸生存续作将于 2027 年 3 月 2 日登陆 Steam 抢先体验。",
+  "en_title": "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date",
+  "en_oneliner": "After parting ways with Microsoft and Xbox, Undead Labs has signed with Secret Mode, and the open-world zombie survival sequel will enter Steam Early Access on 2 March 2027."
+ },
+ "https://dev.to/eugenio_savini_f2c23f93c1/how-i-built-a-1000-level-match-3-game-as-a-solo-dev-html5-android-webview-1c2p": {
+  "zh_title": "独立开发者手记：用 HTML5 + Android WebView 做一款 1000 关的三消游戏",
+  "zh_oneliner": "一位独立开发者分享了休闲三消游戏《Bubbly Bay》的开发过程，HTML5 构建套进 Android WebView，数据驱动关卡、每百关一个 Boss、支持 12 种语言。",
+  "en_title": "How I built a 1000-level match-3 game as a solo dev (HTML5 + Android WebView)",
+  "en_oneliner": "A solo developer walks through building Bubbly Bay, a relaxing ocean match-3 with 1,000 data-driven levels, a boss every 100 levels, and 12 languages, as an HTML5 build wrapped in an Android WebView."
+ },
+ "https://dev.to/mizuboffigames/i-built-typing-arena-a-free-browser-game-mixing-typing-speed-tests-with-mobalol-reflex-drills-8-1mj7": {
+  "zh_title": "我做了个免费浏览器游戏：把打字测速和 MOBA 反应训练揉在一起，共 8 种模式",
+  "zh_oneliner": "开发者把打字速度测试与《英雄联盟》式的肌肉记忆反应训练结合，做成免安装的浏览器游戏 Typing Arena，内置 8 种免费模式，从竞速打字到技能走位闪避。",
+  "en_title": "I built Typing Arena: a free browser game mixing typing speed tests with MOBA/LoL reflex drills (8 modes)",
+  "en_oneliner": "A developer fused typing speed tests with MOBA-style reflex drills into Typing Arena, a free browser game with eight modes ranging from WPM sprints to skillshot-dodging reaction training."
+ },
+ "https://dev.to/littlemiracles/how-kiro-turned-my-recipe-idea-into-a-halloween-game-39np": {
+  "zh_title": "我用 Kiro 把一则食谱创意变成了万圣节游戏",
+  "zh_oneliner": "作者参加 Kiroween 2026 黑客松，把收集食谱的爱好做成游戏《Hex & Herb》，玩家在魔法世界里采草药、试错学做真实饮品，边玩边学会配方。",
+  "en_title": "How Kiro turned my recipe idea into a Halloween game",
+  "en_oneliner": "For the Kiroween 2026 hackathon, the author turned a love of collecting recipes into Hex & Herb, a game where players gather herbs and learn to brew a real drink while playing."
+ },
+ "https://www.pocketgamer.biz/the-mobile-mavens-games-of-the-year-2026": {
+  "zh_title": "2026 年度手游盘点：Mobile Mavens 评出的年度游戏",
+  "zh_oneliner": "PocketGamer.biz 年末系列开篇，邀请多位行业专家聊聊今年最喜欢的手游，从新作到常玩的老牌热门，折射出 2026 年移动市场的风向。",
+  "en_title": "The Mobile Mavens' games of the year 2026",
+  "en_oneliner": "PocketGamer.biz kicks off its end-of-year Mobile Mavens series, asking industry experts which mobile games they enjoyed most in 2026, from new releases to long-running favourites."
+ },
+ "https://dev.to/nothink_5df5c6106cd93acbd/a-live-wallpaper-that-draws-0-frames-when-nothing-moves-building-one-in-rust-and-wgpu-1ca9": {
+  "zh_title": "零帧动态壁纸：用 Rust 与 wgpu 打造“不动就不画”的桌面壁纸",
+  "zh_oneliner": "作者为 macOS 与 Windows 写了实时渲染壁纸 ChillDesk，画面静止时一帧也不画以省电省 GPU，并分享了绕过系统限制、把窗口藏到桌面图标后的实现细节。",
+  "en_title": "A live wallpaper that draws 0 frames when nothing moves: building one in Rust and wgpu",
+  "en_oneliner": "The author built ChillDesk, a real-time rendered live wallpaper in Rust and wgpu that draws nothing when nothing moves, and explains how to tuck the window behind desktop icons on macOS and Windows."
+ },
+ "https://80.lv/articles/it-will-be-easier-for-developers-to-build-with-xbox-ceo-asha-sharma-says": {
+  "zh_title": "Xbox 首席执行官 Asha Sharma：要让开发者更容易在 Xbox 上做游戏",
+  "zh_oneliner": "Xbox 首席执行官 Asha Sharma 表示，无论规模大小的开发者都应能用上 Xbox 的开发工具，平台将降低开发门槛。",
+  "en_title": "It Will Be Easier for Developers to Build with Xbox, CEO Asha Sharma Says",
+  "en_oneliner": "Xbox CEO Asha Sharma says the platform wants developers of every size to have access to its tools, making it easier to build games for Xbox."
+ },
+ "https://dev.to/asfmcompile/scripting-source-filmmaker-with-python-what-a-developer-needs-to-know-first-4m46": {
+  "zh_title": "用 Python 给 Source Filmmaker 写脚本：开发者入坑前须知",
+  "zh_oneliner": "这篇指南提醒想给 Source Filmmaker 写脚本的开发者，它内置的是 Python 2.7 解释器，不支持 f 字符串、也不能常规 pip 安装，并列出新手最容易踩的坑。",
+  "en_title": "Scripting Source Filmmaker with Python: What a Developer Needs to Know First",
+  "en_oneliner": "A practical guide for developers scripting Source Filmmaker with Python, starting with the gotcha that SFM ships its own Python 2.7 interpreter with no f-strings and no normal pip installs."
+ },
+ "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue": {
+  "zh_title": "《Candy Crush Saga》内购总收入突破 150 亿美元",
+  "zh_oneliner": "据 Sensor Tower 估算，《Candy Crush Saga》在 App Store 与 Google Play 的内购总收入已达 150 亿美元，2026 年 11 月 23 日跨过这一里程碑。",
+  "en_title": "Candy Crush Saga crosses $15bn in lifetime in-app revenue",
+  "en_oneliner": "Sensor Tower estimates put Candy Crush Saga past $15 billion in lifetime in-app purchase revenue across the App Store and Google Play, crossing the mark on 23 November 2026."
+ },
+ "https://www.indiedb.com/games/vanish-falls/news/time-is-a-flat-circle-in-vanish-falls-inside-the-mechanics-of-our-psychological-survival-horror": {
+  "zh_title": "时间是个闭环：《Vanish Falls》心理生存恐怖玩法揭秘",
+  "zh_oneliner": "独立恐怖游戏《Vanish Falls》公布新玩法展示，围绕压抑氛围、叙事解谜与稀缺资源生存展开，并呼吁玩家在 IOTY 2026 投票最后 8 天支持它。",
+  "en_title": "Time Is a Flat Circle in Vanish Falls: Inside the Mechanics of Our Psychological Survival Horror",
+  "en_oneliner": "Indie horror game Vanish Falls shows off its psychological survival mechanics, built on suffocating atmosphere, narrative puzzles, and scarce resources, while rallying votes in the final days of IOTY 2026."
+ },
+ "https://www.indiedb.com/games/cydi-can-you-draw-it/news/how-far-can-you-go-classic-run-arrives-in-cydi": {
+  "zh_title": "能走多远？《CYDI》上线“经典跑酷”无尽记忆绘图模式",
+  "zh_oneliner": "画图记忆游戏《CYDI》新增 Classic Run 无尽模式，图形随连击变难，失误扣一颗心，五连击回血，金旗奖励金币，浏览器与安卓均可免费游玩。",
+  "en_title": "How far can you go? Classic Run arrives in CYDI",
+  "en_oneliner": "Drawing-memory game CYDI adds Classic Run, an endless mode where shapes get harder as your streak grows, a miss costs a heart, five hits in a row win one back, and gold flags pay coins."
+ },
+ "https://www.indiedb.com/games/timerbattle/news/timerbattle-20-a-new-look-and-more-ways-to-play": {
+  "zh_title": "《TimerBattle 2.0》上线：新面貌与更多玩法",
+  "zh_oneliner": "计时挑战游戏 TimerBattle 迎来 2.0 版，换上新界面并加入每日单人模式、生存模式、每周锦标赛、本地赛事与挑战链接，玩法仍是掐准毫秒停表。",
+  "en_title": "TimerBattle 2.0: a new look and more ways to play",
+  "en_oneliner": "TimerBattle 2.0 arrives with a fresh look plus daily solo modes, Survival, a weekly Championship, local tournaments, and challenge links, all built on stopping the timer on the exact millisecond."
+ },
+ "https://www.indiedb.com/games/unwell/news/inside-the-mind-of-gabriel-first-look-at-unwells-surreal-world-survival-mechanics": {
+  "zh_title": "走进 Gabriel 的内心：《UNWELL》超现实世界与生存机制首曝",
+  "zh_oneliner": "受《Darkwood》与《寂静岭》启发的生存恐怖游戏《UNWELL》首次展示其超现实世界，从霓虹街道到有机噩梦，玩法涵盖资源制作与理智管理。",
+  "en_title": "Inside the Mind of Gabriel: First Look at UNWELL’s Surreal World & Survival Mechanics",
+  "en_oneliner": "Survival horror game UNWELL, inspired by Darkwood and Silent Hill, offers a first look at its surreal world inside Gabriel's fractured psyche, from neon streets to organic nightmares, with resource crafting and sanity management."
+ },
+ "https://outerworlds2.obsidian.net/news/the-outer-worlds-2-side-effects-guaranteed-available-today": {
+  "zh_title": "《天外世界 2》扩展包“Side Effects Guaranteed”今日上线",
+  "zh_oneliner": "黑曜石新作《天外世界 2》的扩展包 Side Effects Guaranteed 今日发售。",
+  "en_title": "The Outer Worlds 2 Side Effects Guaranteed Expansion is Available Today",
+  "en_oneliner": "Obsidian's The Outer Worlds 2 receives its Side Effects Guaranteed expansion today."
  }
 }
