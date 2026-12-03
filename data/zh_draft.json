@@ -38158,5 +38158,35 @@
   "zh_oneliner": "一款免费浏览器街机小游戏，用 Canvas 2D 打造：把一只带轮子的圆猫咪弹上冰道，目标是尽可能贴近圆心，玩法是冰壶的趣味变体。",
   "en_title": "RINK LOAF: Free ARCADE Browser Game Built with Canvas 2D & Ice slide",
   "en_oneliner": "A free browser arcade game built with Canvas 2D that puts a twist on curling: launch a round cat on wheels up the ice toward the house, aiming to land as close to the center as possible."
+ },
+ "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process": {
+  "zh_title": "Xbox 公布面向开发者的新举措，包括全面改革的审核流程",
+  "zh_oneliner": "Xbox 正在调整开发者管线，承诺带来技术与流程上的大幅改进，审核流程的改革尤其值得留意上架节奏会如何变化。",
+  "en_title": "Xbox outlines new developer initiatives, including an overhauled review process",
+  "en_oneliner": "Xbox is reworking its developer pipeline with major technical and logistical improvements, including an overhauled review process — worth watching for how it changes submission turnaround."
+ },
+ "https://80.lv/articles/this-gpu-powered-water-solver-comes-to-houdini": {
+  "zh_title": "GPU 驱动的水体求解器登陆 Houdini",
+  "zh_oneliner": "HydroFX 2.0 已发布，把 GPU 加速的水体模拟带进 Houdini，适合需要影视级水面效果的开发者关注。",
+  "en_title": "This GPU-Powered Water Solver Comes To Houdini",
+  "en_oneliner": "HydroFX 2.0 is out now, bringing GPU-accelerated water simulation to Houdini — worth a look if you need film-quality water in your pipeline."
+ },
+ "https://dev.to/asimrind/calculadora-de-crianza-de-palworld-consigue-el-pal-que-quieres-sin-adivinar-ji6": {
+  "zh_title": "Palworld 繁殖计算器：不用猜，直接配出想要的帕鲁",
+  "zh_oneliner": "一个汇总 299 只帕鲁与 163 种特殊组合的繁殖计算器，能算出最短繁殖链，属于玩家向工具分享。",
+  "en_title": "Palworld Breeding Calculator: Get the Pal You Want Without Guessing",
+  "en_oneliner": "A breeding calculator covering 299 Pals and 163 special combinations that finds the shortest breeding chain — a player-facing tool share."
+ },
+ "https://dev.to/spalrow_germain_f3f03a153/show-dev-i-built-a-zero-signup-blind-box-24-slot-gift-shelf-4-ux-math-bugs-i-fixed-along-the-46ah": {
+  "zh_title": "Show DEV：我做了个免注册盲盒与 24 格礼物架，顺手修了 4 个 UX 与数学 Bug",
+  "zh_oneliner": "一位开发者分享免注册盲盒礼物架的开发过程，重点讲沿途修掉的 4 个 UX 与数学 Bug，适合做小工具类产品的独立开发者参考。",
+  "en_title": "Show DEV: I Built a Zero-Signup Blind Box & 24-Slot Gift Shelf — 4 UX & Math Bugs I Fixed Along the Way",
+  "en_oneliner": "A developer shares building a zero-signup blind box and 24-slot gift shelf, walking through four UX and math bugs fixed along the way — useful reading for indie devs shipping small utility products."
+ },
+ "https://www.nintendolife.com/news/2026/12/nearly-50-games-are-coming-to-switch-eshop-this-week-north-america": {
+  "zh_title": "本周近 50 款游戏登陆 Switch eShop（北美）",
+  "zh_oneliner": "本周北美 eShop 上新近 50 款，含《异度神剑 3》Switch 2 版，玩家向发售清单，顺带可观察同期竞品的上架节奏。",
+  "en_title": "Nearly 50 Games Are Coming To Switch eShop This Week (North America)",
+  "en_oneliner": "Nearly 50 games hit the North American Switch eShop this week, including the Xenoblade Chronicles 3 Switch 2 Edition — a player-facing release list, handy for watching what else ships alongside your game."
  }
 }
