@@ -37978,5 +37978,77 @@
   "zh_oneliner": "索尼把 PlayStation Link 无线技术推广到更多游戏配件上，延续 2023 年随 Portal 与 Pulse 系列耳机一同推出的低延迟无线方案。",
   "en_title": "PlayStation Link wireless technology expands to more gaming accessories",
   "en_oneliner": "Sony is bringing its PlayStation Link wireless technology to more gaming accessories, extending the low-latency wireless approach it introduced in 2023 alongside the Portal and Pulse headset lineup."
+ },
+ "https://unity.com/blog/greak-2-unity-solo-local-online-co-op": {
+  "zh_title": "设计《Greak 2：风暴联盟》的单人、本地与在线合作模式",
+  "zh_oneliner": "Navegante 分享如何用 Unity 与 Photon Fusion 以同一套系统支撑三种合作玩法，并兼顾性能。",
+  "en_title": "Designing Greak 2: Alliance of the Storms for solo, local, and online co-op",
+  "en_oneliner": "Navegante explains how Unity and Photon Fusion power solo, local, and online co-op through shared systems tuned for performance."
+ },
+ "https://80.lv/articles/80-level-contest-win-steam-keys-for-cinderia-fast-paced-magical-roguelite": {
+  "zh_title": "80 Level 抽奖：赢取快节奏魔法 Roguelite《Cinderia》的 Steam 激活码",
+  "zh_oneliner": "喜欢《咩咩启示录》那种快节奏魔法战斗的玩家可以参与抽奖，赢取这款 Roguelite 的 Steam 激活码。",
+  "en_title": "80 Level Contest: Win Steam Keys for Cinderia, Fast-Paced Magical Roguelite",
+  "en_oneliner": "A giveaway for Steam keys to Cinderia, a fast-paced magical roguelite pitched at fans of Cult of the Lamb."
+ },
+ "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby": {
+  "zh_title": "任天堂为何力推数字版游戏？据称实体版利润“低得多”",
+  "zh_oneliner": "任天堂确认 2027 年首款 Switch 2 独占《星之卡比与超越世界》只发售 Game-Key 卡，实体与数字之间的拉锯仍在继续。",
+  "en_title": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently",
+  "en_oneliner": "Nintendo has confirmed its first 2027 Switch 2 exclusive ships only on a Game-Key Card, as the company keeps weighing physical against digital distribution."
+ },
+ "https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge": {
+  "zh_title": "Dino Patti：Playdead 的律师是“无情的斗牛犬”，我有一整本谎言记录",
+  "zh_oneliner": "Playdead 联合创始人 Dino Patti 在庭审三天后讲述了他与另一位创始人 Arnt Jensen 的 IP 纠纷经过。",
+  "en_title": "Dino Patti: \"Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge\"",
+  "en_oneliner": "Playdead co-founder Dino Patti recounts three days in court in the IP dispute with fellow co-founder Arnt Jensen."
+ },
+ "https://80.lv/articles/six-years-later-state-of-decay-3-receives-early-access-release-date": {
+  "zh_title": "六年之后，《State of Decay 3》公布抢先体验发售日",
+  "zh_oneliner": "经历六年等待，这款末世生存续作终于确定抢先体验档期，期间将按社区反馈持续推出大幅更新。",
+  "en_title": "Six Years Later, State Of Decay 3 Receives Early Access Release Date",
+  "en_oneliner": "After six years, the zombie survival sequel has an Early Access date, with regular major updates planned throughout the period guided by community feedback."
+ },
+ "https://www.gcores.com/radios/222859": {
+  "zh_title": "40 小时、110 小时和二周目：我们玩的是同一个《GTA 6》吗？（无剧透）",
+  "zh_oneliner": "三位主播分别以 40 小时、110 小时和二周目的视角聊《GTA 6》的角色、恋爱与心流体验，同一款游戏玩出了不同的感受。",
+  "en_title": "40 Hours, 110 Hours, and a Second Playthrough: Are We Playing the Same GTA 6? (No Spoilers)",
+  "en_oneliner": "Three hosts compare their GTA 6 experiences at 40 hours, 110 hours, and a second playthrough, showing how differently the same game can feel."
+ },
+ "https://dev.to/aplusgamesstudio/rewarded-ads-design-placements-players-choose-2okj": {
+  "zh_title": "激励广告设计：把广告放在玩家本来就想要东西的位置",
+  "zh_oneliner": "激励广告要放在玩家已有需求的节点上：失败后重来、奖励翻倍、跳过等待，并先讲清回报、控制频次，绝不把正常进度锁在广告后面。",
+  "en_title": "Rewarded Ads Design: Placements Players Choose",
+  "en_oneliner": "Place rewarded ads where players already want something — a second chance, a doubled reward, a skipped wait — and state the reward upfront without ever locking normal progress behind a view."
+ },
+ "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot": {
+  "zh_title": "日本销量榜：Switch 2 强势回归，但《塞尔达》仍未能重夺榜首",
+  "zh_oneliner": "Famitsu 最新一周日本销量出炉，《GTA 6》继续领跑软件榜，Switch 2 硬件销量回升，而《塞尔达传说：时之笛》仍居第二。",
+  "en_title": "Japanese Charts: Switch 2 Makes A Comeback, But Zelda Can't Reclaim The Top Spot",
+  "en_oneliner": "Famitsu's latest Japanese charts show GTA 6 still topping software sales while Switch 2 hardware bounces back and Zelda: Ocarina of Time holds second place."
+ },
+ "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass": {
+  "zh_title": "《ARC Raiders》今日登陆 Xbox Game Pass",
+  "zh_oneliner": "Embark 的第三人称撤离冒险游戏即日起加入 Xbox Game Pass，Xbox Series X|S 与 PC 玩家均可游玩。",
+  "en_title": "ARC Raiders Drops Into XBOX Game Pass on December 3",
+  "en_oneliner": "Embark's third-person extraction adventure is available on Xbox Game Pass starting today for Xbox Series X|S and PC."
+ },
+ "https://www.pcgamer.com/software/platforms/gog-wants-photos-of-your-big-box-pc-games": {
+  "zh_title": "GOG 想收集你那些大盒装 PC 游戏的照片",
+  "zh_oneliner": "GOG 正在征集玩家收藏的大盒装 PC 游戏照片，具体用途尚未明说，怀旧收藏家可以翻翻自己的书架了。",
+  "en_title": "GOG wants photos of your big box PC games",
+  "en_oneliner": "GOG is asking players to share photos of their big-box PC game collections, with the reason for the request left unsaid for now."
+ },
+ "https://gamedevjs.com/tutorials/build-browser-game-ai-part-1-plan-movement": {
+  "zh_title": "用 AI 做浏览器游戏（上）：先定计划，再做移动",
+  "zh_oneliner": "这篇教程演示如何带着明确的需求文档，用 AI 编程助手从零搭建一款小型 Canvas 浏览器游戏，先实现移动、固定帧率与可玩的检查点。",
+  "en_title": "Build a browser game with AI, part 1: plan and move",
+  "en_oneliner": "This tutorial shows how to build a small JavaScript browser game with an AI coding assistant, starting from a clear brief through Canvas movement, fixed timing, and a playable checkpoint."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate": {
+  "zh_title": "《GTA 6》最精彩的任务之一有两个截然不同的结局，没人知道是什么触发的",
+  "zh_oneliner": "第三章末尾的首场大型劫案有个细节让玩家摸不着头脑：同一任务会出现两种差别很大的结果，触发条件至今无人说清。",
+  "en_title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+  "en_oneliner": "The first major heist at the end of Chapter 3 can play out in two dramatically different ways, and players still cannot figure out what decides which one happens."
  }
 }
