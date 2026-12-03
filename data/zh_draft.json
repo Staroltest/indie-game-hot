@@ -38062,5 +38062,101 @@
   "zh_oneliner": "这篇教程用开源库 Atyha 的公共信令服务，让两名玩家凭房间码直接连线同屏游戏，不用自己搭服务器、不用付服务器钱，适合想给网页小游戏快速加联机功能的独立开发者。",
   "en_title": "Add Peer-to-Peer Multiplayer to Your PixiJS Game (No Server Required)",
   "en_oneliner": "This tutorial uses the open-source library Atyha's public signaling service so two players can join the same game with a room code, no server of your own to deploy or pay for — a quick way for indie developers to add multiplayer to a web game."
+ },
+ "https://www.unrealengine.com/news/uefn-for-unreal-engine-developers-your-ue-skills-a-whole-new-audience": {
+  "zh_title": "UEFN 面向 Unreal Engine 开发者：你已有的 UE 技能，全新的庞大受众",
+  "zh_oneliner": "小团队正用熟悉的工具触达 Fortnite 数百万玩家，文章梳理 UEFN 的最新变化，以及它如何为 Unreal Engine 6 铺路。",
+  "en_title": "UEFN for Unreal Engine developers: your UE skills, a whole new audience",
+  "en_oneliner": "Small teams are reaching Fortnite's millions of players with tools they already know; the piece breaks down what's new in UEFN and how it sets you up for Unreal Engine 6."
+ },
+ "https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward": {
+  "zh_title": "游戏行业的老办法正在消亡，工作室联合体提供了另一条出路",
+  "zh_oneliner": "单打独斗的独立工作室命系下一款游戏的成败，文章探讨抱团取暖的联合体模式如何成为更稳妥的生存路径。",
+  "en_title": "The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward",
+  "en_oneliner": "Going it alone leaves an indie studio's survival riding on its next game, so the piece looks at how studio collectives offer a steadier way forward."
+ },
+ "https://www.rockpapershotgun.com/santa-ragiones-horses-gets-a-special-anniversary-edition-about-a-year-after-being-barred-from-steam-and-the-epic-store": {
+  "zh_title": "Santa Ragione 的《Horses》推出特别周年版，距被 Steam 与 Epic 下架约一年",
+  "zh_oneliner": "这款恐怖游戏去年因成人内容规定被 Steam 与 Epic 拒绝上架，如今通过 GOG 推出周年版，新增 macOS 原生版本与玩法改进。",
+  "en_title": "Santa Ragione's Horses gets a special anniversary edition about a year after being barred from Steam and the Epic store",
+  "en_oneliner": "The horror game was refused by Steam and the Epic Games Store last year over adult-content rules; its anniversary edition now arrives via GOG with a native macOS build and gameplay improvements."
+ },
+ "https://dev.to/kennyrei/building-a-duel-system-the-engineering-challenges-of-real-time-pvp-in-crypto-gaming-4497": {
+  "zh_title": "搭建对决系统：加密游戏实时 PvP 背后的工程挑战",
+  "zh_oneliner": "作者拆解在加密游戏平台上实现实时玩家对战需要解决的工程问题，从基础设施到对局同步，讲的是“怎么做出来”而非赔率数学。",
+  "en_title": "Building a Duel System: The Engineering Challenges of Real-Time PvP in Crypto Gaming",
+  "en_oneliner": "The author unpacks the engineering behind real-time player-versus-player duels on a crypto gaming platform, from infrastructure to match sync — the \"how it actually works,\" not the house edge."
+ },
+ "https://dev.to/pierreclementc/how-i-built-a-community-driven-video-game-ranking-system-using-elo-ratings-2f3j": {
+  "zh_title": "我如何用 Elo 评分搭建社区驱动的游戏排名系统",
+  "zh_oneliner": "作者借鉴国际象棋的 Elo 评分机制，为独立游戏网站做了一套社区排名系统，试图摆脱十分制评分无法呈现游戏全貌的局限。",
+  "en_title": "How I built a community-driven video game ranking system using Elo ratings",
+  "en_oneliner": "Borrowing chess's Elo rating system, the author built a community-driven ranking for an indie games site to move past the limits of ten-point scores."
+ },
+ "https://www.nintendolife.com/news/2026/12/video-monster-hunter-wilds-side-by-side-graphics-comparison-switch-2-and-ps5": {
+  "zh_title": "视频：《怪物猎人：荒野》Switch 2 与 PS5 画面并排对比",
+  "zh_oneliner": "《怪物猎人：荒野》即将登陆 Switch 2，对比视频逐项拆解两个版本在分辨率与性能上的差异。",
+  "en_title": "Video: Monster Hunter Wilds Side-By-Side Graphics Comparison (Switch 2 & PS5)",
+  "en_oneliner": "With Monster Hunter Wilds about to land on Switch 2, a comparison video breaks down how the two versions differ in resolution and performance."
+ },
+ "https://news.xbox.com/en-us/2026/12/03/free-play-days-12-03-2026": {
+  "zh_title": "免费游玩日：《暗黑破坏神 IV》《辐射 76》等多款游戏本周末免费玩",
+  "zh_oneliner": "本周末 Game Pass 各档会员可免费体验《House Flipper 2》《Descenders Next》等作品，《暗黑破坏神 IV》第 16 赛季则面向所有玩家开放。",
+  "en_title": "Free Play Days – Diablo IV, Fallout 76, House Flipper 2, Descenders Next, Rubber Bandits and More",
+  "en_oneliner": "Game Pass members can try House Flipper 2, Descenders Next and more free this weekend, while Diablo IV Season 16 opens to everyone."
+ },
+ "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal": {
+  "zh_title": "“飞行、战斗、锻造”：EA Motive 全力打造“终极钢铁侠体验”",
+  "zh_oneliner": "时隔四年，EA 首次放出漫威《钢铁侠》的实机画面，Motive 以三分钟视频展示托尼·斯塔克的飞行与战斗玩法。",
+  "en_title": "\"Flight, fight, forge\" EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\"",
+  "en_oneliner": "Four years after its reveal, EA has shown the first proper look at Marvel's Iron Man, with Motive's three-minute video putting Tony Stark's flight and combat on display."
+ },
+ "https://www.pocketgamer.biz/its-much-better-to-find-out-before-development-starts-how-lego-digital-plays-vera-zaitceva-ships-big-features-with-a-small-team": {
+  "zh_title": "“开发前搞清楚总比做完再砍好”：乐高数字游戏负责人谈小团队如何交付大功能",
+  "zh_oneliner": "乐高数字游戏负责人分享小团队在 live 手游中交付大功能的经验：一个被回滚的功能可能吃掉小团队半年的路线图，前期验证尤为关键。",
+  "en_title": "\"It's much better to find out before development starts\": How LEGO Digital Play's Vera Zaitceva ships big features with a small team",
+  "en_oneliner": "LEGO Digital Play's game lead shares how a small team ships big features in a live mobile game — where one rolled-back feature can eat half a year's roadmap, so validating before building matters most."
+ },
+ "https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees": {
+  "zh_title": "Playtika 将裁员 15%，约 400 名员工受影响",
+  "zh_oneliner": "这家以色列手游公司宣布今年第二轮大规模裁员，约 400 名员工受影响，凸显手游大厂持续收缩的态势。",
+  "en_title": "Playtika to lay off 15% of employees",
+  "en_oneliner": "The Israeli mobile games company announced its second major round of job cuts in 2026, affecting around 400 employees."
+ },
+ "https://mobilegamer.biz/chris-evans-and-scarlett-johansson-star-in-scopelys-latest-big-money-monopoly-go-campaign": {
+  "zh_title": "Chris Evans 与 Scarlett Johansson 出演 Scopely《Monopoly Go》重金营销活动",
+  "zh_oneliner": "Scopely 为《Monopoly Go》推出新一轮明星营销，Chris Evans 与 Scarlett Johansson 联袂出演，Will Ferrell 继续扮演大富翁先生。",
+  "en_title": "Chris Evans and Scarlett Johansson star in Scopely’s latest big-money Monopoly Go campaign",
+  "en_oneliner": "Scopely's latest big-money Monopoly Go campaign stars Chris Evans and Scarlett Johansson, with Will Ferrell returning as Mr. Monopoly."
+ },
+ "https://www.gcores.com/articles/223104": {
+  "zh_title": "EA公布《漫威钢铁侠》首个正式预告，将于2027年发售",
+  "zh_oneliner": "EA 公布漫威《钢铁侠》首支正式预告，游戏定于 2027 年推出，玩家将扮演托尼·斯塔克，体验原创剧情与高空战斗玩法。",
+  "en_title": "EA reveals first official trailer for Marvel's Iron Man, launching in 2027",
+  "en_oneliner": "EA has unveiled the first official trailer for Marvel's Iron Man, due in 2027, casting players as Tony Stark in an original story built around aerial combat."
+ },
+ "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign": {
+  "zh_title": "Chris Evans 与 Scarlett Johansson 再聚首，出演《Monopoly Go!》新一轮营销活动",
+  "zh_oneliner": "Scopely 让老友 Chris Evans 与 Scarlett Johansson 再度同框，为《Monopoly Go!》全球“友谊有回报”营销活动的新篇章站台，主打手游的社交属性。",
+  "en_title": "Chris Evans and Scarlett Johansson reunite for new Monopoly Go! campaign",
+  "en_oneliner": "Scopely has reunited longtime friends Chris Evans and Scarlett Johansson for the latest chapter of Monopoly Go!'s global \"Friendship Pays\" campaign, celebrating the social side of the mobile game."
+ },
+ "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss": {
+  "zh_title": "传媒出版商 Future 称旗下游戏品牌“正在转型”，全年亏损 2.02 亿英镑",
+  "zh_oneliner": "拥有 PC Gamer、GamesRadar+ 等品牌的 Future 公布全年亏损 2.02 亿英镑，并剥离 B2B 业务，旗下游戏品牌被定性为“正在转型”。",
+  "en_title": "Media publisher Future says its gaming brands are \"in transition\" as it posts £202m loss",
+  "en_oneliner": "Future, publisher of PC Gamer and GamesRadar+, reported a £202m full-year loss and divested its B2B business, classifying its gaming brands as \"in transition.\""
+ },
+ "https://dev.to/wang1559458306/unitys-cdn-redirects-mainland-china-ips-to-an-empty-bucket-i-measured-it-and-built-a-downloader-46dl": {
+  "zh_title": "Unity 的 CDN 把中国大陆 IP 重定向到空桶里：我实测了它，还写了个下载器",
+  "zh_oneliner": "作者发现 Unity Hub 在国内下载屡屡校验失败，实测定位到 CDN 把大陆 IP 导向空桶的问题，并自己动手写了个下载器绕过去。",
+  "en_title": "Unity's CDN redirects mainland China IPs to an empty bucket — I measured it and built a downloader",
+  "en_oneliner": "Unity Hub downloads kept failing verification for the author, who measured the problem down to Unity's CDN sending mainland China IPs to an empty bucket — then built a downloader to work around it."
+ },
+ "https://dev.to/synthplaygames/rink-loaf-free-arcade-browser-game-built-with-canvas-2d-ice-slide-44k4": {
+  "zh_title": "RINK LOAF：用 Canvas 2D 做的免费街机浏览器小游戏，冰面滑行版冰壶",
+  "zh_oneliner": "一款免费浏览器街机小游戏，用 Canvas 2D 打造：把一只带轮子的圆猫咪弹上冰道，目标是尽可能贴近圆心，玩法是冰壶的趣味变体。",
+  "en_title": "RINK LOAF: Free ARCADE Browser Game Built with Canvas 2D & Ice slide",
+  "en_oneliner": "A free browser arcade game built with Canvas 2D that puts a twist on curling: launch a round cat on wheels up the ice toward the house, aiming to land as close to the center as possible."
  }
 }
