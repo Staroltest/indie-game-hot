@@ -5,8 +5,8 @@
  "date": "2026年12月04日",
  "date_iso": "2026-12-04",
  "issue": 4,
- "generated_at": "2026-12-03T22:10:15.447344+00:00",
- "summary": "过去 7 天共收录 1765 条动态，精选 10 条（引擎与工具 5 条、行业与融资 4 条、开发日志 1 条）。头条：UEFN 面向 Unreal Engine 开发者：你已有的 UE 技能，全新的庞大受众。",
+ "generated_at": "2026-12-03T23:49:20.943683+00:00",
+ "summary": "过去 7 天共收录 1777 条动态，精选 10 条（引擎与工具 5 条、行业与融资 4 条、开发日志 1 条）。头条：UEFN 面向 Unreal Engine 开发者：你已有的 UE 技能，全新的庞大受众。",
  "items": [
   {
    "id": "fd4bf59553c3dc89365476f51964297f76df0736",
@@ -28,9 +28,9 @@
    "reason": "官方来源 · 涉及工具与引擎 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 73.2,
-   "prev_rank": 4,
-   "prev_hot_score": 73.3
+   "hot_score": 72.1,
+   "prev_rank": 7,
+   "prev_hot_score": 72.3
   },
   {
    "id": "0f8a692ac7a60e48a15282821c5e356a001515a8",
@@ -51,9 +51,9 @@
    "reason": "官方来源 · 涉及性能 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.2,
-   "prev_rank": 14,
-   "prev_hot_score": 69.2
+   "hot_score": 68.1,
+   "prev_rank": 12,
+   "prev_hot_score": 68.3
   },
   {
    "id": "98b88abc846bd48ccb799f2a1faf82a90841c338",
@@ -72,7 +72,7 @@
    "reason": "官方来源 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.1,
+   "hot_score": 64.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -96,9 +96,9 @@
    "reason": "涉及工具与工作流 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 72.9,
-   "prev_rank": 7,
-   "prev_hot_score": 72.9
+   "hot_score": 71.8,
+   "prev_rank": 10,
+   "prev_hot_score": 71.9
   },
   {
    "id": "9408e5e6b920ee744aa6e4df0fb45c8c5d28db57",
@@ -120,9 +120,9 @@
    "reason": "涉及数据与营收 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 73.5,
-   "prev_rank": 3,
-   "prev_hot_score": 73.5
+   "hot_score": 72.3,
+   "prev_rank": 6,
+   "prev_hot_score": 72.5
   },
   {
    "id": "c45cba7143ef2ad96e6a0372df3f361206327354",
@@ -144,9 +144,9 @@
    "reason": "涉及数据与销量 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 74.5,
-   "prev_rank": 1,
-   "prev_hot_score": 74.5
+   "hot_score": 73.3,
+   "prev_rank": 3,
+   "prev_hot_score": 73.5
   },
   {
    "id": "41cf011c03deaf6337aea8c9d70aa9dfd1eacf85",
@@ -167,7 +167,7 @@
    "reason": "官方来源 · 涉及指南",
    "is_new": false,
    "trend": "same",
-   "hot_score": 48.8,
+   "hot_score": 48.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -190,7 +190,7 @@
    "reason": "涉及营收 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.2,
+   "hot_score": 61.2,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -213,7 +213,7 @@
    "reason": "涉及数据 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.0,
+   "hot_score": 61.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -236,7 +236,7 @@
    "reason": "涉及性能 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.0,
+   "hot_score": 64.0,
    "prev_rank": null,
    "prev_hot_score": null
   }
