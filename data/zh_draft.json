@@ -37354,5 +37354,47 @@
   "zh_oneliner": "日本工作室 C#4R4CT3R 在 INDIE Live Expo 2026.12.1 上公开的放置新作，玩家布置诡异小屋陪伴咒物宝宝，2027 年登陆 Steam，现可加愿望单。",
   "en_title": "Cursed-chan: Desktop Cursed Baby Announced for Steam in 2027",
   "en_oneliner": "Japanese studio C#4R4CT3R revealed this idle game at INDIE Live Expo 2026.12.1, where players decorate a creepy little house and keep a cursed baby companion; it arrives on Steam in 2027 and is available to wishlist now."
+ },
+ "https://www.indiedb.com/games/buckvale/news/buckvale-26-blooms-and-remedies": {
+  "zh_title": "Buckvale 2.6：花开与疗愈",
+  "zh_oneliner": "农场生活模拟游戏 Buckvale 迎来 2.6 更新，新增可以种花插花的花店与调配草药茶的药剂铺两个新场所。",
+  "en_title": "Buckvale 2.6: Blooms and Remedies",
+  "en_oneliner": "Farming life sim Buckvale gets its 2.6 update, adding a flower shop for growing and arranging blooms and an apothecary for brewing gentle teas and remedies."
+ },
+ "https://www.indiedb.com/games/three-suns/news/three-suns-demo-now-on-itchio-korean-three-kingdoms-rts": {
+  "zh_title": "以韩国三国时代为背景的独立 RTS《Three Suns》试玩版已上架 itch.io",
+  "zh_oneliner": "一人开发的即时战略游戏 Three Suns 以韩国三国时期为背景，试玩版现已在 itch.io 开放下载。",
+  "en_title": "Three Suns demo now on itch.io (Korean Three Kingdoms RTS)",
+  "en_oneliner": "Three Suns, a solo-developed RTS set in Korea's Three Kingdoms period, now has a playable demo on itch.io."
+ },
+ "https://dev.to/kli_games/musikli-a-relaxing-piano-puzzle-for-android-built-mostly-with-ai-help-4pmj": {
+  "zh_title": "Musikli：一款主要借助 AI 开发的 Android 休闲钢琴解谜游戏",
+  "zh_oneliner": "免费 Android 解谜游戏 Musikli 每解开一盘棋局就会用钢琴奏出一段名曲，作者坦言应用的大部分代码由 AI 工具完成。",
+  "en_title": "Musikli: a relaxing piano puzzle for Android, built mostly with AI help",
+  "en_oneliner": "Free Android puzzle game Musikli plays a famous melody on piano with every solved board, and its creator says most of the app, including the code, was built with AI tools."
+ },
+ "https://dev.to/slicemaster1/i-made-a-free-browser-action-game-slice-master-1pff": {
+  "zh_title": "我做了款免费浏览器动作游戏：Slice Master",
+  "zh_oneliner": "免费浏览器动作游戏 Slice Master 让玩家操控一把飞刀翻越障碍、切开沿途物品得分，无需注册即可游玩。",
+  "en_title": "I made a free browser action game: Slice Master",
+  "en_oneliner": "Slice Master is a free browser action game where you flip a knife through obstacles, slicing objects to score, with no sign-up required."
+ },
+ "https://dev.to/xxzhou/building-a-nodejs-roblox-thumbnail-viewer-and-measuring-553-live-explore-chart-games-54oa": {
+  "zh_title": "用 Node.js 做 Roblox 缩略图查看器，实测 553 款热门游戏的封面数据",
+  "zh_oneliner": "作者开源了一套 Node.js 工具，抓取 Roblox 探索榜 553 款在榜游戏的缩略图做实测，用数据验证创作者圈里流传的封面经验法则。",
+  "en_title": "Building a Node.js Roblox Thumbnail Viewer and Measuring 553 Live Explore Chart Games",
+  "en_oneliner": "The author open-sourced a Node.js toolset that measured the thumbnails of 553 live games across Roblox Explore charts, testing the cover-art rules of thumb passed around in creator communities against real data."
+ },
+ "https://www.youxituoluo.com/535113.html": {
+  "zh_title": "库洛憋大招！首款多人动作共斗新游《不完全燃烧》首曝",
+  "zh_oneliner": "库洛游戏公开旗下第三款自研作品《不完全燃烧》，这是其首款多人动作共斗游戏，首曝 PV 展示了实机战斗与世界观。",
+  "en_title": "Kuro Games unveils Burn Nor Blaze, its first multiplayer action co-op title",
+  "en_oneliner": "Kuro Games has revealed Burn Nor Blaze, its third self-developed title and its first multiplayer action co-op game, with a debut trailer showing real gameplay and the game's world."
+ },
+ "https://www.blendernation.com/2026/12/03/verge3d-now-supports-gaussian-splatting": {
+  "zh_title": "Verge3D 现已支持高斯泼溅（Gaussian Splatting）",
+  "zh_oneliner": "面向 Blender 的交互式 3D 网页应用工具 Verge3D 发布 4.14 版，新增 3D 高斯泼溅渲染、Shopify 集成与新版 Switch 节点支持。",
+  "en_title": "Verge3D Now Supports Gaussian Splatting",
+  "en_oneliner": "Verge3D 4.14 for Blender, the tool for building interactive 3D web applications, adds 3D Gaussian splatting, Shopify integration, and support for the new Switch nodes."
  }
 }
