@@ -37528,5 +37528,65 @@
   "zh_oneliner": "Cygames 为《碧蓝幻想：Relink》Switch 2 版推出新更新，新增付费角色服装，详情已公布。",
   "en_title": "Granblue Fantasy: Relink Switch 2 Update & New Outfits Now Available, Here Are All The Details",
   "en_oneliner": "Cygames has released a new update for Granblue Fantasy: Relink on Switch 2, adding paid character outfits alongside other details."
+ },
+ "https://mobilegamer.biz/playtika-to-cut-another-400-jobs-says-report": {
+  "zh_title": "据报道，Playtika 将再裁员 400 人",
+  "zh_oneliner": "以色列媒体称，Playtika 受 AI 冲击与产品表现疲软影响，将开启新一轮裁员，独立团队可从中看到大厂收缩期的用人与成本信号。",
+  "en_title": "Playtika to cut another 400 jobs, says report",
+  "en_oneliner": "Israeli media report Playtika is planning another round of layoffs amid AI disruption and weak catalogue performance — a signal for indies watching how big studios trim costs."
+ },
+ "https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion": {
+  "zh_title": "AI 克隆会终结简单游戏吗？| 观点",
+  "zh_oneliner": "AI 克隆正在改变小游戏的营销与上线方式，这篇观点文章讨论了独立开发者该如何应对同类玩法的快速复制。",
+  "en_title": "Does AI cloning mean the end of simple games? | Opinion",
+  "en_oneliner": "AI cloning is reshaping how small games are marketed and launched; this opinion piece looks at how indie developers can respond when similar gameplay gets copied fast."
+ },
+ "https://gamedev.net/blogs/entry/2298795-designing-offline-first-gameplay-for-players-on-patchy-mobile-signal-sync-and-conflict-rules-for-uk-mobile-teams": {
+  "zh_title": "为信号不稳定的玩家设计离线优先玩法：英国手游团队的同步与冲突规则",
+  "zh_oneliner": "针对通勤途中信号时断时续的场景，这篇文章讲了离线优先的手游该如何设计同步与冲突处理，对做移动端联网玩法的团队有直接参考价值。",
+  "en_title": "Designing Offline-First Gameplay for Players on Patchy Mobile Signal: Sync and Conflict Rules for UK Mobile Teams",
+  "en_oneliner": "For mobile games played on patchy commuter-train signal, this piece explains how to design offline-first sync and conflict rules — directly useful for teams building connected mobile play."
+ },
+ "https://gamedev.net/blogs/entry/2298794-web-desktop-balls-get-your-balls-ready-for-action-8v8-tactical-zombie-survival": {
+  "zh_title": "[网页/桌面] BALLS!——8v8 战术与僵尸生存街机小游戏上线求反馈",
+  "zh_oneliner": "一位开发者发布了轻量 HTML5 街机合集 BALLS!，包含 8v8 战术对战与僵尸生存玩法，正在征集同行反馈后再扩大规模。",
+  "en_title": "[Web / Desktop] BALLS! — Get your balls ready for action (8v8 Tactical & Zombie Survival)",
+  "en_oneliner": "A developer has launched BALLS!, a lightweight HTML5 arcade portal with 8v8 tactical matches and zombie survival, and is gathering peer feedback before scaling it up."
+ },
+ "https://www.gcores.com/articles/223094": {
+  "zh_title": "库洛新作《不完全燃烧》正式公布",
+  "zh_oneliner": "库洛自研的首款多人动作游戏正式公布，玩家可在机械与魔法交织的幻想世界中化身不同燃烧者，体验立体机动与自由探索。",
+  "en_title": "Kuro's New Title \"Incomplete Combustion\" Officially Announced",
+  "en_oneliner": "Kuro Games has unveiled its first self-developed multiplayer action game, where players become different Burners in a fantasy world blending machinery and magic, with aerial combat and free exploration."
+ },
+ "https://dev.to/studioashbell/the-readability-problem-i-keep-hitting-while-building-a-dice-roguelike-alone-25jo": {
+  "zh_title": "独自做骰子 Roguelike 时反复遇到的可读性难题",
+  "zh_oneliner": "独立开发者 Studio Ashbell 分享了在开发黑暗奇幻骰子 Roguelike《Ashbell: The Endless Roll》时，如何让三十层高塔里的战斗信息一目了然。",
+  "en_title": "The readability problem I keep hitting while building a dice roguelike alone",
+  "en_oneliner": "Solo developer Studio Ashbell shares how to keep combat readable while building Ashbell: The Endless Roll, a dark-fantasy dice roguelike set in a thirty-floor tower where time has stopped."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location": {
+  "zh_title": "《GTA 6》中如何偷到 Piccia Furia",
+  "zh_oneliner": "这篇指南介绍了在《GTA 6》里为 Randy 的清单收集豪车 Piccia Furia 的位置与方法。",
+  "en_title": "How to steal the Piccia Furia in GTA 6",
+  "en_oneliner": "A guide to finding and collecting the Piccia Furia sports car in GTA 6 for Randy's list."
+ },
+ "https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort": {
+  "zh_title": "Exel by Merak 开启第四期游戏加速器招募",
+  "zh_oneliner": "沙特游戏加速器 Exel by Merak 开放第四期申请，上一期 21 家初创刚毕业，报名截止 12 月 31 日，值得有出海计划的团队留意。",
+  "en_title": "Exel by Merak opens applications for fourth gaming accelerator cohort",
+  "en_oneliner": "Saudi gaming accelerator Exel by Merak has opened applications for its fourth cohort, with applications closing December 31st — worth a look for teams eyeing the region."
+ },
+ "https://www.gameres.com/901203782.html": {
+  "zh_title": "资本赋能科创游戏，发掘产业新生力量，2026白马湖游戏科创大会投融资洽谈会顺利举办",
+  "zh_oneliner": "2026 白马湖游戏科创大会的投融资洽谈会在杭州举行，48 个游戏科创项目参与路演并对接资本，正在找融资的独立团队可以关注这类对接渠道。",
+  "en_title": "Capital Backs Sci-Tech Games: 2026 White Horse Lake Game Innovation Conference Investment Matchmaking Held",
+  "en_oneliner": "The 2026 White Horse Lake Game Innovation Conference held an investment matchmaking session in Hangzhou, where 48 sci-tech game projects pitched to investors — a useful channel for indie teams seeking funding."
+ },
+ "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse": {
+  "zh_title": "环形世界殖民建造游戏《Arc of Icarus》：在微小绿洲中孕育文明，逃离冰封末世",
+  "zh_oneliner": "环形世界殖民建造新作《Arc of Icarus》让玩家一边迁徙一边经营聚落，在冰封末世逼近时守护一片小小绿洲、培育自己的文化。",
+  "en_title": "Ringworld colony builder Arc of Icarus challenges you to raise a culture inside a tiny green oasis while tramping away from an icy apocalypse",
+  "en_oneliner": "Arc of Icarus is a ringworld colony builder about raising a culture inside a tiny green oasis while fleeing an icy apocalypse — a migration-centred take on the Civ-like formula."
  }
 }
