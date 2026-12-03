@@ -38188,5 +38188,47 @@
   "zh_oneliner": "本周北美 eShop 上新近 50 款，含《异度神剑 3》Switch 2 版，玩家向发售清单，顺带可观察同期竞品的上架节奏。",
   "en_title": "Nearly 50 Games Are Coming To Switch eShop This Week (North America)",
   "en_oneliner": "Nearly 50 games hit the North American Switch eShop this week, including the Xenoblade Chronicles 3 Switch 2 Edition — a player-facing release list, handy for watching what else ships alongside your game."
+ },
+ "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract": {
+  "zh_title": "动视 QA 工会首份合同通过：保证加薪、限制强制加班，并为单方面推行 AI 设限",
+  "zh_oneliner": "动视 260 多名 QA 测试员投票通过首份集体谈判合同，锁定保证加薪与强制加班上限，还给公司单方面部署 AI 的做法划了红线。",
+  "en_title": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract",
+  "en_oneliner": "Activision's 260-plus QA testers ratified their first collective bargaining agreement, locking in guaranteed pay rises, limits on mandatory overtime, and guardrails on unilateral AI rollouts."
+ },
+ "https://gamefromscratch.com/xbox-convert-any-xbox-to-devkit": {
+  "zh_title": "Xbox：任何一台零售版 Xbox 都能变成开发机",
+  "zh_oneliner": "Xbox 新任 CEO 宣布，任何零售版 Xbox 都可以转为开发机，对独立开发者来说是近期最大的一则利好。",
+  "en_title": "XBOX – Convert Any XBOX to DevKit",
+  "en_oneliner": "Xbox's new CEO announced that any retail Xbox can now be turned into a devkit, one of the biggest recent changes for indie developers."
+ },
+ "https://dev.to/andystanly/five-kinds-of-server-and-what-each-one-costs-you-bn2": {
+  "zh_title": "五种服务器类型，以及每种要你付出什么代价",
+  "zh_oneliner": "作者把游戏服务器归纳为持续进度、竞技、社区、建造和快节奏五大家族，并拆解了加入每一种要付出的隐性成本。",
+  "en_title": "Five Kinds of Server and What Each One Costs You",
+  "en_oneliner": "The author sorts game servers into five families — persistent progression, competitive, community, builder-focused, and fast-session — and breaks down the hidden cost of joining each one."
+ },
+ "https://dev.to/nothink_5df5c6106cd93acbd/reading-the-macbook-accelerometer-from-rust-without-root-or-a-permission-prompt-cce": {
+  "zh_title": "用 Rust 读取 MacBook 加速度计，无需 root、无需权限弹窗",
+  "zh_oneliner": "Apple Silicon 笔记本内置加速度计与陀螺仪，作者演示了如何用普通用户进程唤醒传感器并以 50Hz 读取数据，全程不用 root 和隐私授权。",
+  "en_title": "Reading the MacBook accelerometer from Rust, without root or a permission prompt",
+  "en_oneliner": "Apple Silicon MacBooks hide an accelerometer and gyroscope in the base; the author shows how to wake them from an ordinary user process and read them at 50 Hz, with no root and no privacy prompt."
+ },
+ "https://www.nintendolife.com/news/2026/12/video-digital-foundry-delivers-its-tech-review-for-rayman-legends-retold": {
+  "zh_title": "视频：Digital Foundry 带来《雷曼：传奇重制版》技术评测",
+  "zh_oneliner": "Digital Foundry 对比了《雷曼：传奇重制版》在各平台的表现，Switch 2 版基本稳定 60 帧，只在新增的 3D 飞龙关卡偶有掉帧。",
+  "en_title": "Video: Digital Foundry Delivers Its Tech Review For Rayman Legends Retold",
+  "en_oneliner": "Digital Foundry compares Rayman Legends Retold across platforms: the Switch 2 version holds a mostly steady 60fps, with only occasional dips in the new 3D dragon levels."
+ },
+ "https://news.xbox.com/en-us/2026/12/03/rayman-legends-retold-art-direction": {
+  "zh_title": "《雷曼：传奇重制版》现已发售：延续艺术风格的遗产",
+  "zh_oneliner": "《雷曼：传奇重制版》已登陆 Xbox Series X|S，在原作基础上扩展冒险内容，支持单人或最多四人本地合作。",
+  "en_title": "Rayman Legends Retold Out Now: Building on Artistic Legacy",
+  "en_oneliner": "Rayman Legends Retold is out now on Xbox Series X|S, expanding the original adventure with solo play or couch co-op for up to four players."
+ },
+ "https://www.pcgamer.com/software/platforms/itch-io-steps-up-after-steam-steps-back-announces-a-games-festival-of-its-own-coming-in-february": {
+  "zh_title": "Steam 退场后 itch.io 接棒，明年二月办自己的游戏节",
+  "zh_oneliner": "Valve 取消二月的 Steam 新品节后仅数日，itch.io 宣布将于明年二月举办自己的游戏节，名字尚未公布。",
+  "en_title": "Itch.io steps up after Steam steps back, announces a games festival of its own coming in February",
+  "en_oneliner": "Just days after Valve cancelled the February Steam Next Fest, itch.io announced its own games festival coming in February, name still unrevealed."
  }
 }
