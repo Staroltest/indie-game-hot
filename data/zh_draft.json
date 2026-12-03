@@ -39034,5 +39034,23 @@
   "zh_oneliner": "西班牙两人工作室 Katarsi Games 的首款大作，300 多张卡牌化作武器与生物，可在 VR 或混合现实中用手柄或空手游玩。",
   "en_title": "RogueGods is out now on Meta Quest 3/3S",
   "en_oneliner": "A Greek-mythology roguelike deckbuilder from two-person Spanish studio Katarsi Games, with 300+ cards that become weapons and creatures in VR or mixed reality on Meta Quest 3 and 3S."
+ },
+ "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players": {
+  "zh_title": "Steam 曝光危机：超八成新作同时在线玩家从未超过 10 人",
+  "zh_oneliner": "新研究显示，超八成 Steam 新作同时在线峰值不足 10 人，生成式 AI、市场饱和与审核积压正在加剧独立游戏的曝光难题。",
+  "en_title": "Steam's Discoverability Crisis: Over 80% of New Releases Never Pass 10 Concurrent Players",
+  "en_oneliner": "New research shows over 80% of new Steam releases never peaked above 10 concurrent players, as generative AI, market saturation, and review backlogs deepen discoverability challenges for indie games."
+ },
+ "https://dev.to/_9848c5582063b42abecb7/ftl-makes-the-reactor-a-decision-not-a-stat-f38": {
+  "zh_title": "《FTL》把反应堆做成抉择，而非数值",
+  "zh_oneliner": "这篇设计拆解以《FTL》的反应堆为例，讲护盾失效时船长该如何取舍，把资源管理从数值堆叠变成有意义的决策。",
+  "en_title": "FTL Makes the Reactor a Decision, Not a Stat",
+  "en_oneliner": "This design breakdown uses FTL's reactor to show how resource management becomes a meaningful choice — what a captain sacrifices when the shields fail — rather than a numbers game."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc": {
+  "zh_title": "Take-Two 一边下架数千个非官方 GTA 6 移植项目，一边顺带确认了 GTA 6 的 PC 商业版",
+  "zh_oneliner": "Take-Two 在清理非官方 GTA 6 移植项目的同时，顺带确认了 GTA 6 将推出 PC 商业版。",
+  "en_title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+  "en_oneliner": "While taking down thousands of unofficial GTA 6 port projects, Take-Two casually confirmed GTA 6 will get its own commercial PC release."
  }
 }
