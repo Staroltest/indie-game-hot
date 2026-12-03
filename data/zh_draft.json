@@ -37192,5 +37192,41 @@
   "zh_oneliner": "Godot 4 的首次安卓导出看似简单，但多人多设备导出后，签名密钥混乱、安装失败等问题多半源于随手长大的导出预设：这篇讲如何在第一个测试包之前就把预设事先有意识地配好。",
   "en_title": "Configuring Godot 4 Android Export Presets: Signing, ABI Splits and Permissions for Teams in India",
   "en_oneliner": "Godot 4 makes a first Android export look easy, but once several people export from several laptops, lost keystores and failed installs usually trace back to export presets that grew by accident: this guide shows how to set them up deliberately before the first test build."
+ },
+ "http://www.chuapp.com/article/291809.html": {
+  "zh_title": "一个人不够“烧”，那就四个人一起！库洛新作《不完全燃烧》正式公布",
+  "zh_oneliner": "库洛公布多人动作新作《不完全燃烧》，首曝 PV 兼顾 CG 与实机画面，官网同步开启技术测试招募。",
+  "en_title": "Kuro Officially Reveals Burn Nor Blaze, Its New Four-Player Action Game",
+  "en_oneliner": "Kuro has revealed Burn Nor Blaze, a multiplayer action game, with a debut trailer mixing CG and gameplay footage, and opened sign-ups for a technical test on its official site."
+ },
+ "https://indienova.com/indie-game-news/sunset-sway-bruno-latour-visualisation-and-cognition-drawing-things-together": {
+  "zh_title": "Bruno Latour 视觉化与认知：把事物画在一起",
+  "zh_oneliner": "译介拉图尔论视觉化与认知的经典文章，谈图表与铭文如何把分散的事物聚拢成可思考、可争论的科学对象，对游戏研究与设计方法也有启发。",
+  "en_title": "Bruno Latour on Visualisation and Cognition: Drawing Things Together",
+  "en_oneliner": "A translated essay on Latour's classic argument that charts and inscriptions gather scattered things into thinkable scientific objects, with useful ideas for game research and design methods."
+ },
+ "https://dev.to/instant_games/building-single-file-html5-games-structure-that-scales-from-1-game-to-9-23na": {
+  "zh_title": "单文件 HTML5 游戏开发：从 1 个游戏扩展到 9 个的结构设计",
+  "zh_oneliner": "作者分享把每款游戏做成单个 HTML 文件的实践：样式、结构与脚本合一、无需构建步骤，并总结了从一款扩展到九款时依然好维护的结构。",
+  "en_title": "Building Single-File HTML5 Games: Structure That Scales From 1 Game to 9",
+  "en_oneliner": "The author shares how shipping each game as a single HTML file, with styles, markup, and script together and no build step, stays maintainable as the collection grows from one game to nine."
+ },
+ "https://dev.to/alicia_lu/what-webgpu-lod-changed-in-one-256-tree-oak-stand-1fb3": {
+  "zh_title": "WebGPU LOD 在 256 棵橡树林里带来了什么变化",
+  "zh_oneliner": "作者用同一机位与 256 棵低多边形橡树实测森林 LOD，在 RTX 5070 Ti 上把 WebGPU 中位渲染时间从 0.399 毫秒大幅压低，直观展示了细节层次的省力效果。",
+  "en_title": "What WebGPU LOD changed in one 256-tree oak stand",
+  "en_oneliner": "Using the same camera and 256 low-poly oak trees, the author measures how much work forest LOD actually saves, cutting median WebGPU render time from 0.399 ms on an RTX 5070 Ti."
+ },
+ "https://dev.to/loach2009/pc-engine-cd-bios-devlog-multibank-infrastructure-and-an-81-api-black-box-test-foundation-2c5b": {
+  "zh_title": "PC Engine CD BIOS 开发日志：多 Bank 基础设施与 81 个 API 的黑盒测试基础",
+  "zh_oneliner": "开源项目 oss-pce-cd-bios 的开发日志，记录了为 PC Engine CD 替换系统卡搭建多 Bank 基础设施、并以 81 个 API 的黑盒测试打底的进展。",
+  "en_title": "PC Engine CD BIOS Devlog: Multibank Infrastructure and an 81-API Black-Box Test Foundation",
+  "en_oneliner": "A devlog for oss-pce-cd-bios, an open-source effort to build a PC Engine CD System Card replacement, covering multibank infrastructure and a black-box test foundation spanning 81 APIs."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location": {
+  "zh_title": "GTA 6 里如何获得 Benefactor Dubsta",
+  "zh_oneliner": "一份 GTA 6 载具指南，告诉玩家在哪里能找到 Benefactor Dubsta 这辆车。",
+  "en_title": "How to get the Benefactor Dubsta in GTA 6",
+  "en_oneliner": "A GTA 6 vehicle guide showing players where to find the Benefactor Dubsta."
  }
 }
