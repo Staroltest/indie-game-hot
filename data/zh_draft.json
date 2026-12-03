@@ -38956,5 +38956,65 @@
   "zh_oneliner": "本届 PC Gaming Show 最期待游戏发布会公布的全部内容汇总，值得开发者逐条翻看。",
   "en_title": "Everything announced at the PC Gaming Show: Most Wanted 2026",
   "en_oneliner": "Everything announced at the PC Gaming Show: Most Wanted 2026, in one roundup."
+ },
+ "https://www.indiedb.com/games/duelstorm-fleet-tactics/news/duelstorm-01511-the-fleet-builder-rebuilt": {
+  "zh_title": "DuelStorm 0.15.11：舰队编辑器重做",
+  "zh_oneliner": "舰队编辑器迎来全面重做：火炮按家族与口径分级摆放，等级直接标在格子上，所有舰船数值集中展示，改装效果先预览再确认。",
+  "en_title": "DuelStorm 0.15.11: the fleet builder, rebuilt",
+  "en_oneliner": "The fleet-building screen gets a full overhaul: weapons sorted by family and calibre, ship stats all visible at a glance, and a preview of every change before you commit to it."
+ },
+ "https://www.indiedb.com/games/ustiny/news/the-first-gameplay-footage-of-ustiny": {
+  "zh_title": "USTINY 首段实机画面公开",
+  "zh_oneliner": "来自当前 Unreal Engine 5 开发版本的首段实机画面。",
+  "en_title": "The first gameplay footage of USTINY",
+  "en_oneliner": "A first look at real gameplay captured from the current Unreal Engine 5 development build."
+ },
+ "https://www.indiedb.com/games/legend-of-gods/news/legend-of-gods-whats-changed-since-the-2012-version": {
+  "zh_title": "Legend of Gods：与 2012 年版相比改了什么",
+  "zh_oneliner": "开发者逐条梳理了相对 2012 年 Flash 原版的改动：单位美术全部翻新、新增引导教程、支持六种语言、加入医务室、单位可升级、NPC 有了剧情任务，另有一处平衡调整。",
+  "en_title": "Legend of Gods: what's changed since the 2012 version",
+  "en_oneliner": "The devs walk through everything that changed since the 2012 Flash original — fresh unit art, a guided tutorial, six languages, a new Infirmary building, unit upgrades, NPC story quests, and one balance fix."
+ },
+ "https://www.indiedb.com/games/the-hollowing1/news/the-hollowing-steam-demo-is-out": {
+  "zh_title": "The Hollowing Steam 试玩版已上线",
+  "zh_oneliner": "The Hollowing 的 Steam 试玩版终于上线，记得加入愿望单。",
+  "en_title": "The Hollowing Steam Demo Is Out!",
+  "en_oneliner": "The Steam demo for The Hollowing is live at last — wishlist it if you like what you see."
+ },
+ "https://www.indiedb.com/games/pactsworn/news/official-pactsworn-launch-into-bullet-heaven-fest-40": {
+  "zh_title": "PactSworn 正式发售，登陆 Bullet Heaven Fest 4.0",
+  "zh_oneliner": "PactSworn 已在 Steam 正式发售，首发优惠七五折，同步亮相 Bullet Heaven Fest 4.0。",
+  "en_title": "Official PactSworn launch into Bullet Heaven Fest 4.0!!",
+  "en_oneliner": "PactSworn launches on Steam at 25% off, arriving as part of Bullet Heaven Fest 4.0."
+ },
+ "https://www.indiedb.com/games/dhitd-down-here-in-the-dark/news/youre-in-a-fight-in-seconds-and-the-callers-remember-you": {
+  "zh_title": "开局几秒就开打，来电者还记得你做过什么",
+  "zh_oneliner": "免费 18+ 恐怖门铃游戏 DHITD：开局几秒即开打，电话那头的来电者会记住你的每个选择，浏览器或 telnet 打开就能玩，不用注册。",
+  "en_title": "You're in a fight in seconds, and the callers remember you",
+  "en_oneliner": "A free 18+ horror door game that throws you into combat almost immediately, where the callers keep track of your choices — playable in a browser or over telnet with no account needed."
+ },
+ "https://www.indiedb.com/games/repair-guru/news/repair-guru-is-out-on-steam-a-1970s-repair-shop-where-every-fault-is-real": {
+  "zh_title": "Repair Guru 登陆 Steam：1970 年代修理铺，每个故障都是真的",
+  "zh_oneliner": "cozy 像素风修理铺模拟游戏 Repair Guru 已登陆 Steam，支持 Windows 与 Linux：30 台机器、591 种模拟故障、六种语言，逐一排查、亲手修好。",
+  "en_title": "Repair Guru is out on Steam: a 1970s repair shop where every fault is real",
+  "en_oneliner": "A cozy pixel-art repair-shop sim set in the 1970s, now out on Steam for Windows and Linux: thirty machines, 591 simulated faults, and six languages — every broken gadget gets a real diagnosis."
+ },
+ "https://dev.to/viperpitfun/what-changes-when-every-snake-in-a-slither-clone-is-worth-real-money-1dm3": {
+  "zh_title": "当 Slither 克隆里的每条蛇都值真钱，会发生什么",
+  "zh_oneliner": "作者玩了大量 slither.io 后做了 viperpit.fun：Solana 上的 Slither 式竞技场，每条蛇都对应真钱，聊聊这种设计改变了什么。",
+  "en_title": "What changes when every snake in a Slither clone is worth real money",
+  "en_oneliner": "After countless rounds of slither.io, the author built viperpit.fun — a Slither-style arena on Solana where every snake is worth real money — and explores what that changes."
+ },
+ "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive": {
+  "zh_title": "Twitch 新任 CEO：Discord 董事会主席、前谷歌高管",
+  "zh_oneliner": "Stephen Gillett 将于明年 1 月接任 Twitch CEO，同时辞去 Discord 与 Verily Health 的职务。",
+  "en_title": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
+  "en_oneliner": "Stephen Gillett will take over as Twitch CEO in January, stepping down from his roles at Discord and Verily Health."
+ },
+ "https://aftermath.site/blade-runner-2099-jackets-stone-island-techwear": {
+  "zh_title": "《银翼杀手 2099》是一部关于酷夹克的电视剧",
+  "zh_oneliner": "从 Stone Island 到 Moebius，聊聊这部剧里的酷夹克美学。",
+  "en_title": "Blade Runner 2099 Is A TV Show About Cool Jackets",
+  "en_oneliner": "From Stone Island to Moebius — a look at the cool-jacket aesthetic of the show."
  }
 }
