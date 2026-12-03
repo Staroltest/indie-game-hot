@@ -37120,5 +37120,17 @@
   "zh_oneliner": "《怪物猎人：荒野》登陆 Switch 2，媒体普遍认为这台混合主机是体验这款新作的不错方式。",
   "en_title": "Round Up: The Reviews Are In For Monster Hunter Wilds' Switch 2 Port",
   "en_oneliner": "Monster Hunter Wilds arrives on Switch 2 this week, and critics broadly agree Nintendo's hybrid console is a great way to experience the new entry."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/one-more-player-moves-the-score-how-volatile-crowd-scoring-is-at-20-answers-per-prompt-4do6": {
+  "zh_title": "多一名玩家，分数就变了：每题 20 个答案下群体评分有多不稳定",
+  "zh_oneliner": "作者以一款冷门答案问答游戏的真实数据为例，分析群体评分在每题收集 20 个答案时为何如此不稳定。",
+  "en_title": "One More Player Moves the Score: How Volatile Crowd Scoring Is at 20 Answers per Prompt",
+  "en_oneliner": "Using real data from a rare-answer trivia game, the author breaks down why crowd scoring swings so wildly when each prompt collects 20 answers."
+ },
+ "https://dev.to/duanrh_dev/building-fast-zero-framework-roblox-game-calculators-and-fixing-3300-query-param-crawl-traps-4lok": {
+  "zh_title": "打造快速零框架的 Roblox 游戏计算器（并修复 3300 多个查询参数爬取陷阱）",
+  "zh_oneliner": "作者分享为 Roblox 游戏做浏览器计算器的实战经验：零后端、零登录、零框架实现手机端秒算，并顺手堵上了 3300 多个查询参数造成的爬虫陷阱。",
+  "en_title": "Building Fast, Zero-Framework Roblox Game Calculators (and Fixing 3,300+ Query-Param Crawl Traps)",
+  "en_oneliner": "The author shares hands-on lessons from building browser calculators for Roblox games — instant math on mobile with no backend, no login and no framework — plus how they closed 3,300+ query-param crawl traps."
  }
 }
