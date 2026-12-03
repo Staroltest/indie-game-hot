@@ -37846,5 +37846,125 @@
   "zh_oneliner": "Blender 5.0 移除了内置的 Collada（.dae）导入导出功能，这个免费扩展把它带了回来，并附带 BeamNG.drive 载具支持。",
   "en_title": "Collada (.dae) import and export for Blender 5, with BeamNG.drive vehicle support",
   "en_oneliner": "Blender 5.0 removed the built-in Collada (.dae) importer and exporter; this free extension brings them back, with BeamNG.drive vehicle support."
+ },
+ "https://80.lv/articles/early-animation-rigging-test-for-stitch-in-disney-s-lilo-scratch": {
+  "en_title": "Early Animation & Rigging Test For Stitch In Disney's Lilo & Scratch",
+  "zh_title": "迪士尼《星际宝贝》史迪奇早期动画与绑定测试",
+  "zh_oneliner": "团队把史迪奇原本的 2D 造型转成 3D 模型，分享了早期动画与绑定的测试过程。",
+  "en_oneliner": "The team adapted Stitch's original 2D design into a 3D model, sharing how the early animation and rigging tests came together."
+ },
+ "https://dev.to/fancy39_9841cbc02f99f729c/your-gif-has-a-rhythm-your-game-engine-has-a-metronome-1nli": {
+  "en_title": "Your GIF Has a Rhythm. Your Game Engine Has a Metronome.",
+  "zh_title": "你的 GIF 有节奏，你的游戏引擎也有节拍器",
+  "zh_oneliner": "把 GIF 直接转成精灵表会丢掉原有的停顿节奏，文章用三组对照演示了如何让引擎动画跟上 GIF 原本的节拍。",
+  "en_oneliner": "Converting a GIF straight into a sprite sheet drops its original pauses, and the article shows side by side how to keep the engine animation on the GIF's own beat."
+ },
+ "https://dev.to/james_dosan_7c1efb8da0a3a/i-built-a-courtroom-roleplay-game-on-roblox-final-verdict-37ci": {
+  "en_title": "I Built a Courtroom Roleplay Game on Roblox — Final Verdict",
+  "zh_title": "我在 Roblox 上做了一款法庭角色扮演游戏《Final Verdict》",
+  "zh_oneliner": "作者在 Roblox 上做了一款法庭角色扮演游戏，玩家可以在证词中找破绽、提异议或坐上法官席，包含四类法庭与 20 个分级案件。",
+  "en_oneliner": "The author built a courtroom roleplay game on Roblox where players catch lies in testimony, raise objections or take the judge's seat, with four court types and 20 leveled cases."
+ },
+ "https://dev.to/felix-helleckes/my-room-generator-passed-every-test-and-still-locked-players-in-5hho": {
+  "en_title": "My room generator passed every test and still locked players in",
+  "zh_title": "我的房间生成器通过了所有测试，却还是把玩家锁在了房间里",
+  "zh_oneliner": "一款单手 Roguelite 的生成房间在上线后出现门打不开、玩家到不了门口的死局，作者复盘了为什么现有测试永远抓不到这类问题。",
+  "en_oneliner": "A generated room in a one-handed roguelite shipped with a door the player could never reach, and the author traces why the existing tests could never have caught it."
+ },
+ "https://dev.to/frantisek_gejdos_052e39f7/click-anywhere-to-throw-a-snowball-at-the-website-without-breaking-any-links-283j": {
+  "en_title": "Click anywhere to throw a snowball at the website (without breaking any links)",
+  "zh_title": "点击任意处向网站扔雪球（还不破坏任何链接）",
+  "zh_oneliner": "一个约 19KB 的开源小玩具让访客点击任意处就能扔雪球，雪球会溅开、滑落融化，还能顺带触发页面元素的晃动效果。",
+  "en_oneliner": "A roughly 19 KB open-source toy lets visitors throw a snowball anywhere on a site, with splats, melting and wobbling page elements, all without breaking links."
+ },
+ "https://dev.to/microsas_55de751895463b86/minesweeper-without-the-5050-generating-boards-a-logic-solver-can-finish-if6": {
+  "en_title": "Minesweeper without the 50/50: generating boards a logic solver can finish",
+  "zh_title": "没有 50/50 猜测的扫雷：生成逻辑可解的棋盘",
+  "zh_oneliner": "作者用随机生成棋盘再跑求解器验证的办法做了一款扫雷，保证从第一步到最后一步都能纯靠逻辑通关，再也不用靠猜。",
+  "en_oneliner": "The author built a Minesweeper that generates a random board, checks it with a solver and discards it if it gets stuck, so every board is solvable by pure logic from the first click."
+ },
+ "https://www.nintendolife.com/news/2026/12/broken-sword-reforged-sequel-will-miss-its-2026-release-window-but-not-by-much": {
+  "en_title": "Broken Sword 'Reforged' Sequel Will Miss Its 2026 Release Window, But Not By Much",
+  "zh_title": "《断剑 Reforged》续作将错过 2026 年发售窗口，但不会晚太久",
+  "zh_oneliner": "Revolution Software 确认《The Smoking Mirror: Reforged》将于 2027 年 1 月 21 日登陆 Switch 1 与 Switch 2，比原定的 2026 年初晚了不到一年。",
+  "en_oneliner": "Revolution Software confirmed The Smoking Mirror: Reforged will launch on Switch 1 and 2 on 21 January 2027, less than a year past its original early-2026 window."
+ },
+ "https://www.nintendolife.com/previews/impressions-xenoblade-chronicles-3-gets-a-stellar-upgrade-on-switch-2-but-heroes-vault-lets-it-down": {
+  "en_title": "Impressions: Xenoblade Chronicles 3 Gets A Stellar Upgrade On Switch 2, But Heroes' Vault Lets It Down",
+  "zh_title": "试玩：《异度神剑 3》在 Switch 2 上迎来出色升级，但 Heroes' Vault 拖了后腿",
+  "zh_oneliner": "《异度神剑 3》Switch 2 版凭借更高分辨率与 60 帧表现亮眼，但新增的 Heroes' Vault 内容让整体体验打了折扣。",
+  "en_oneliner": "The Switch 2 edition of Xenoblade Chronicles 3 shines with higher resolution and 60fps, but the new Heroes' Vault content holds the overall package back."
+ },
+ "https://gameworldobserver.com/2026/12/03/the-fear-of-losing-bonuses-and-distrust-of-activists-schreier-found-out-why-rockstar-games-voted-against-forming-a-union": {
+  "en_title": "The fear of losing bonuses and distrust of activists — Schreier found out why Rockstar Games voted against forming a union",
+  "zh_title": "怕丢奖金、不信任活动人士——Schreier 探寻 Rockstar 员工为何投票反对组建工会",
+  "zh_oneliner": "仅 24.7% 的英国 Rockstar 员工支持承认工会，彭博记者 Jason Schreier 探访了开发者们投反对票背后的顾虑。",
+  "en_oneliner": "Only 24.7% of Rockstar's UK staff backed recognising the union, and Bloomberg's Jason Schreier looked into the concerns that drove developers to vote against it."
+ },
+ "https://aftermath.site/activision-qa-workers-ratify-contract": {
+  "en_title": "Activision QA Workers On Call of Duty Finalize Union Contract",
+  "zh_title": "动视《使命召唤》QA 员工敲定工会合同",
+  "zh_oneliner": "经过两年多的谈判，动视《使命召唤》的 QA 员工终于敲定了工会合同。",
+  "en_oneliner": "After more than two years of bargaining, Activision's Call of Duty QA workers have finalised their union contract."
+ },
+ "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today": {
+  "en_title": "Live: Jensen Huang's public committee hearing is today",
+  "zh_title": "直播：黄仁勋今日出席国会公开听证会",
+  "zh_oneliner": "PC Gamer 直播追踪黄仁勋今日在美国国会的公开听证会，关注他就相关质询作出的回应。",
+  "en_oneliner": "PC Gamer is live-blogging Jensen Huang's public committee hearing in Congress today, tracking his responses to the questioning."
+ },
+ "https://www.gameres.com/901203785.html": {
+  "en_title": "Path of Exile 2 Launches With DLSS and Reflex Support as New Game Ready Driver Arrives",
+  "zh_title": "《流放之路 2》(Path of Exile 2) 正式上线，支持 DLSS 和 Reflex，全新 Game Ready 驱动发布",
+  "zh_oneliner": "NVIDIA 发布 621.47 WHQL 版 Game Ready 驱动，《流放之路 2》将于 12 月 12 日正式上线并支持 DLSS 与 Reflex，另有多款近期游戏适配 RTX 相关技术。",
+  "en_oneliner": "NVIDIA released the 621.47 WHQL Game Ready driver as Path of Exile 2 launches on December 12 with DLSS and Reflex support, alongside RTX support for several other recent games."
+ },
+ "https://www.gameres.com/901203784.html": {
+  "en_title": "TiMi Studio Group Marks 18th Anniversary, Announces Over 750 Million Peak Daily Logins Across Its Games",
+  "zh_title": "天美工作室群成立18周年，官宣TiMi游戏全球单日登录峰值超7.5亿次",
+  "zh_oneliner": "天美工作室群迎来 18 周年庆，官宣 TiMi 游戏全球单日登录峰值超 7.5 亿次，并回顾了多品类产品矩阵与技术研发的成果。",
+  "en_oneliner": "TiMi Studio Group celebrated its 18th anniversary, announcing over 750 million peak daily logins across its games worldwide and reviewing its multi-genre portfolio and technology work."
+ },
+ "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit": {
+  "en_title": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
+  "zh_title": "官司缠身之际，Build a Rocket Boy 悄悄从《MindsEye》中移除了争议性的“猎杀网红”任务",
+  "zh_oneliner": "《MindsEye》中那个让玩家猎杀网红的争议任务 Blacklisted 已被悄悄移除，正值 Build a Rocket Boy 深陷法律纠纷之际。",
+  "en_oneliner": "The controversial Blacklisted mission, which tasked players with hunting down influencers, has quietly been removed from MindsEye while Build a Rocket Boy faces ongoing legal troubles."
+ },
+ "https://80.lv/articles/octoputs-modular-movement-drag-and-drop-toolkit-for-unity": {
+  "en_title": "Octoputs: Modular Movement & Drag-and-Drop Toolkit for Unity",
+  "zh_title": "Octoputs：面向 Unity 的模块化移动与拖拽工具包",
+  "zh_oneliner": "开发者 William Besnard 分享了 Octoputs 的开发过程，这套模块化 Unity 工具包把拖拽交互变成一套可调的移动系统，内置 40 多种可调参数。",
+  "en_oneliner": "Developer William Besnard discusses Octoputs, a modular Unity toolkit that turns drag-and-drop interaction into a versatile movement system with over 40 adjustable modifiers."
+ },
+ "http://www.chuapp.com/article/291808.html": {
+  "en_title": "ChuApp Night Talk: From the Invincible to Fire Rescue",
+  "zh_title": "触乐夜话：从无敌号到火场大救援",
+  "zh_oneliner": "本期触乐夜话从《Into the Fire》聊起，这款单人撤离生存游戏让玩家深入火山灾变区搜寻物资、营救幸存者与动物，撤离失败便会失去辛苦搜集的一切。",
+  "en_oneliner": "This edition of ChuApp Night Talk starts with Into the Fire, a solo extraction survival game where players venture into a volcanic disaster zone to gather supplies and rescue survivors and animals, losing everything they collected if they fail to extract."
+ },
+ "https://www.indiedb.com/games/livora/news/livora-80-brings-turning-points-and-everyday-trade-offs-to-life": {
+  "en_title": "LIVORA 8.0 brings turning points and everyday trade-offs to life",
+  "zh_title": "LIVORA 8.0：让人生转折点与日常取舍活起来",
+  "zh_oneliner": "“Life in Focus”更新加入 18 个可玩的关键人生节点，围绕弹性工作、家庭照料、无障碍与海外生活拓展了游戏中的抉择。",
+  "en_oneliner": "The Life in Focus update adds 18 playable defining days, expanding the decisions around flexible work, family care, accessibility and life abroad."
+ },
+ "https://www.indiedb.com/games/apex-drift-zero/news/dev-story-building-a-320-kmh-browser-racer-without-unity-solo-ai": {
+  "en_title": "Dev Story: Building a 320 km/h Browser Racer Without Unity (Solo + AI)",
+  "zh_title": "开发故事：不用 Unity，一个人借助 AI 做一款时速 320 公里的浏览器赛车游戏",
+  "zh_oneliner": "一段 2 分钟的开发故事，讲作者如何单人借助 AI 用 Three.js 做一款 60 帧的浏览器赛车游戏，追求头文字 D、跑跑卡丁车与 F1 般的手感。",
+  "en_oneliner": "A two-minute dev story on building a 60fps Three.js browser racing game solo with AI, chasing the feel of Initial D, KartRider and F1."
+ },
+ "https://www.indiedb.com/games/cursed-arsenal/news/dev-log-vibration-fixes-and-a-calmer-first-few-minutes": {
+  "en_title": "Dev log: vibration fixes and a calmer first few minutes",
+  "zh_title": "开发日志：修复震动问题，让开局最初几分钟更平缓",
+  "zh_oneliner": "作者花了最近一段时间修那些只有真机游玩时才会冒出来的小问题，并让游戏开局的前几分钟节奏更舒缓。",
+  "en_oneliner": "The author spent the last stretch fixing small issues that only show up when someone actually plays on a phone, and made the opening minutes calmer."
+ },
+ "https://www.thegamebusiness.com/p/the-video-game-industry-doesnt-have": {
+  "en_title": "The video game industry “doesn’t have many friends” in its battle with the EU",
+  "zh_title": "游戏行业在与欧盟的较量中“没什么朋友”",
+  "zh_oneliner": "游戏行业正面临强有力的立法约束却几乎无力回击，本期还附带主机销量数据与 Dotemu 的访谈。",
+  "en_oneliner": "The industry faces strong legislation with little it can do about it, plus console sales data and an interview with Dotemu."
  }
 }
