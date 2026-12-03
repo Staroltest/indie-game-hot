@@ -37180,5 +37180,17 @@
   "zh_oneliner": "浏览器免费幸存者风游戏《STAR AGAINST THE DARK》中玩家化身新生恒星，以点燃的行星为武器，文章讲如何跨五个时代规划构筑与升级选择。",
   "en_title": "Free survivor-like game in your browser: how to plan your build and upgrade picks across five epochs",
   "en_oneliner": "In free browser survivor-like STAR AGAINST THE DARK you play a newborn star wielding the worlds you kindle as weapons, and this piece explains how to plan builds and upgrade picks across five epochs."
+ },
+ "https://dev.to/meshyai/from-ai-generated-mesh-to-godot-scene-budget-import-collision-and-a-pbr-check-485h": {
+  "zh_title": "从 AI 生成网格到 Godot 场景：预算、导入、碰撞与 PBR 检查",
+  "zh_oneliner": "AI 生成的道具放进 Godot 后穿模或全白，问题往往不在生成器，而在中间的导入流程：这篇按五步管线讲清导入、碰撞与材质检查，帮你把 AI 网格真正用进可玩场景。",
+  "en_title": "From AI-Generated Mesh to Godot Scene: Budget, Import, Collision, and a PBR Check",
+  "en_oneliner": "When an AI-generated prop lets players walk through it or arrives plain white in Godot, the fault is usually in the import pipeline, not the generator: this guide walks a five-stage checklist covering import, collision, and the material check."
+ },
+ "https://dev.to/juegostudiosofficial/configuring-godot-4-android-export-presets-signing-abi-splits-and-permissions-for-teams-in-india-217n": {
+  "zh_title": "配置 Godot 4 安卓导出预设：签名、ABI 分包与权限（面向印度团队）",
+  "zh_oneliner": "Godot 4 的首次安卓导出看似简单，但多人多设备导出后，签名密钥混乱、安装失败等问题多半源于随手长大的导出预设：这篇讲如何在第一个测试包之前就把预设事先有意识地配好。",
+  "en_title": "Configuring Godot 4 Android Export Presets: Signing, ABI Splits and Permissions for Teams in India",
+  "en_oneliner": "Godot 4 makes a first Android export look easy, but once several people export from several laptops, lost keystores and failed installs usually trace back to export presets that grew by accident: this guide shows how to set them up deliberately before the first test build."
  }
 }
