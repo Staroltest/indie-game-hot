@@ -36970,5 +36970,47 @@
   "zh_oneliner": "买量支出已达 250 亿美元且素材内卷加剧之际，这篇文章以 GTA 6 发售首日 Twitch 331 万人同时观看为例，讲直播正在成为新游出海的下一个发现渠道。",
   "en_title": "Beyond the $25 Billion User-Acquisition War: The Next Discovery Channel for Games Going Global, Inside 8.6 Billion Hours of Livestreams",
   "en_oneliner": "With global user-acquisition spend at $25 billion and ad creatives churning faster than ever, this piece uses GTA 6's 3.31 million concurrent Twitch viewers on launch day to argue livestreaming is becoming the next discovery channel for games going global."
+ },
+ "https://gamedev.net/blogs/entry/2298792-designing-a-ranked-ladder-for-a-thin-player-base-matchmaking-rules-for-a-small-us-competitive-game": {
+  "en_title": "Designing a Ranked Ladder for a Thin Player Base: Matchmaking Rules for a Small US Competitive Game",
+  "zh_title": "为小众玩家群体设计排位天梯：小型美国竞技游戏的匹配规则",
+  "zh_oneliner": "大厂那套排位规则照搬到玩家稀少的小型竞技游戏只会换来漫长排队和失衡对局，作者给出了一套专为人数稀疏、水平参差的玩家池设计的匹配与段位规则。",
+  "en_oneliner": "Copying a big game’s ranked rules into a small competitive game means twenty-minute queues and lopsided matches, so the author lays out matchmaking and ladder rules built for a thin, uneven player pool."
+ },
+ "https://www.gcores.com/articles/223014": {
+  "en_title": "Super Meat Boy 3D Hits a New All-Time Low at 44% Off in the Pre-Christmas Sale",
+  "zh_title": "【抽奖】《超级肉肉男孩 3D》超级特卖，新史低44% OFF！",
+  "zh_oneliner": "《超级肉肉男孩 3D》开启圣诞前促销，12月3日至16日直降44%创发售后新低，折后仅需49.28元。",
+  "en_oneliner": "Super Meat Boy 3D is 44% off from December 3 to 16 in a pre-Christmas sale, its lowest price since launch at 49.28 yuan."
+ },
+ "http://www.gamelook.com.cn/2026/12/607814": {
+  "en_title": "Blue Star: Travel Ballad Grosses Over 100 Million at Launch, PC Share Tops 65% as Anime Games Enter a PC-Led Era",
+  "zh_title": "蛮啾《蓝色星原》开服破亿！PC收入占比超65%！二游进入PC主导周期",
+  "zh_oneliner": "蛮啾新作《蓝色星原：旅谣》开服即破亿，PC端收入占比超过65%，二次元游戏正在进入以PC为主导的周期。",
+  "en_oneliner": "Manjuu’s Blue Star: Travel Ballad grossed over 100 million yuan at launch, with PC accounting for more than 65% of revenue, a sign that anime-style games are entering a PC-led cycle."
+ },
+ "http://www.gamelook.com.cn/2026/12/607819": {
+  "en_title": "Are Short Dramas Eating Into Games? Tencent and NetEase Go All In as WeChat Short Drama MAU Hits 160 Million",
+  "zh_title": "短剧冲击游戏？腾讯网易疯狂干短剧：绿泡泡MAU高达1.6亿",
+  "zh_oneliner": "短剧爆发式增长正在分流游戏玩家的注意力与时间，腾讯、网易纷纷加码，微信短剧月活已达1.6亿。",
+  "en_oneliner": "Short dramas are booming and pulling attention away from games, with Tencent and NetEase piling in and WeChat short dramas reaching 160 million monthly active users."
+ },
+ "http://www.gamelook.com.cn/2026/12/607777": {
+  "en_title": "Can AI-Generated Monsters Become Game Bosses Yet?",
+  "zh_title": "AI捏出来的怪兽，能进游戏当BOSS了吗？",
+  "zh_oneliner": "AI生成的3D模型越来越精细，但要真正放进游戏里当BOSS，还得过精度、风格统一与可控性这几关。",
+  "en_oneliner": "AI-generated 3D models are getting impressively detailed, but turning them into real in-game bosses still hinges on precision, style consistency, and controllability."
+ },
+ "https://dev.to/mia_b266f3da8278efe1d1cb1/one-keyboard-two-cameras-building-a-split-screen-ski-race-in-threejs-3m65": {
+  "en_title": "One keyboard, two cameras. Building a split-screen ski race in Three.js",
+  "zh_title": "一台键盘、两个镜头：用Three.js做双人分屏滑雪竞速",
+  "zh_oneliner": "作者用Three.js做了一款圣诞主题的本地双人滑雪小游戏，同一画布里两个镜头各跟一名选手，用setViewport与setScissor实现分屏渲染，顺手还解决了两人同时抢到礼物的判定问题。",
+  "en_oneliner": "The author built a Christmas-themed local two-player ski race in Three.js, rendering two follow cameras into one canvas with setViewport and setScissor, and worked out what happens when both skiers reach the same gift."
+ },
+ "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in": {
+  "en_title": "The First Review For Professor Layton And The New World Of Steam Is In",
+  "zh_title": "《雷顿教授与蒸汽的新世界》首评出炉",
+  "zh_oneliner": "等待多时后《雷顿教授与蒸汽的新世界》终于发售，Famitsu的首篇评测已经出炉，给出了四位评测者满分10分制的总分。",
+  "en_oneliner": "After a long wait, Professor Layton and The New World of Steam is finally out, and Famitsu’s first review is in, with four critics scoring it out of ten each."
  }
 }
