@@ -36670,5 +36670,155 @@
   "zh_oneliner": "位于法国普罗旺斯的独立工作室 Flexarion 正在开发叙事科幻游戏《Deviation》，玩家的选择将影响反乌托邦复古未来世界的故事走向，计划登陆 PC 与主机。",
   "en_title": "Flexarion",
   "en_oneliner": "French indie studio Flexarion, based in Aix-en-Provence, is developing Deviation, a narrative sci-fi game where player choices shape the story of a dystopian retro-futuristic world, planned for PC and consoles."
+ },
+ "https://dev.to/juegostudiosofficial/writing-a-platform-abstraction-layer-before-a-console-port-saves-achievements-and-input-in-one-152e": {
+  "en_title": "Writing a Platform Abstraction Layer Before a Console Port: Saves, Achievements and Input in One Interface",
+  "zh_oneliner": "把存档、成就和手柄输入从玩法代码里抽出来做成统一接口，移植主机时就不用满代码库追着改调用，文中有具体做法。",
+  "zh_title": "主机移植前先写平台抽象层：存档、成就与输入收进同一接口",
+  "en_oneliner": "Pull saves, achievements and controller input out of gameplay code into one interface, so a console port stops being a hunt through dozens of call sites — with concrete steps inside."
+ },
+ "https://dev.to/_9848c5582063b42abecb7/how-ravenholm-gives-the-gravity-gun-its-first-real-job-5clk": {
+  "en_title": "How Ravenholm Gives the Gravity Gun Its First Real Job",
+  "zh_oneliner": "以《半衰期 2》的 Ravenholm 章节为例，拆解怎样给玩家一个非用某个工具不可的理由，而不是只在教程里教一遍。",
+  "zh_title": "《Ravenholm》如何让重力枪第一次真正派上用场",
+  "en_oneliner": "Using Half-Life 2's Ravenholm chapter to show how to give players a real reason to reach for a tool, instead of just teaching it once in a tutorial."
+ },
+ "https://aftermath.site/game-informer-vault-auction": {
+  "en_title": "GameStop, Not Content With Previous Ghoulishness, Is Auctioning Off Game Informer's Vault",
+  "zh_oneliner": "2024 年被 GameStop 关停的《Game Informer》留下的游戏史藏品将被拍卖，对独立开发者来说也是一段行业记忆的去向。",
+  "zh_title": "GameStop 要拍卖《Game Informer》杂志的藏品库了",
+  "en_oneliner": "The game-history collection left behind by Game Informer, shut down by GameStop in 2024, is heading to auction — a piece of industry memory changing hands."
+ },
+ "https://flaxengine.com/blog/flax-facts-39": {
+  "en_title": "Flax Facts #39 – November 2026",
+  "zh_oneliner": "Flax 11 月月报：1.13.1 与 1.13.2 两个热修复版本已发，汇总本月引擎进展。",
+  "zh_title": "Flax 动态 #39：2026 年 11 月回顾",
+  "en_oneliner": "Flax's November roundup: hotfix releases 1.13.1 and 1.13.2 are out, with a summary of the month's engine progress."
+ },
+ "https://flaxengine.com/blog/flax-1-13-2-released": {
+  "en_title": "Flax 1.13.2 released",
+  "zh_oneliner": "继 1.13.1 之后的小热修复，只含 11 处 bug 修复，遇到问题的用户可以直接升级。",
+  "zh_title": "Flax 1.13.2 发布",
+  "en_oneliner": "A small hotfix after 1.13.1 with 11 bug fixes only — upgrade if you have hit any of them."
+ },
+ "https://flaxengine.com/blog/flax-1-13-1-released": {
+  "en_title": "Flax 1.13.1 released",
+  "zh_oneliner": "1.13 发布后两周内的热修复，修了 30 个 bug、合并了 22 个社区 PR。",
+  "zh_title": "Flax 1.13.1 发布",
+  "en_oneliner": "A hotfix in the two weeks after 1.13, fixing 30 bugs and merging 22 community pull requests."
+ },
+ "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026": {
+  "en_title": "Shader Model 6.10 is now in retail: AMD support for Agility SDK 1.621 and DirectStorage 1.4",
+  "zh_oneliner": "DirectX 12 Agility SDK 1.621 把 Shader Model 6.10（含线性代数）带进正式版，DirectStorage 1.4 新增 Zstd 压缩，文中列了各功能支持的 AMD 显卡与驱动版本。",
+  "zh_title": "Shader Model 6.10 正式落地：AMD 对 Agility SDK 1.621 与 DirectStorage 1.4 的支持",
+  "en_oneliner": "DirectX 12 Agility SDK 1.621 brings Shader Model 6.10, including Linear Algebra, to retail, and DirectStorage 1.4 adds Zstd compression — with the AMD GPUs and driver versions each feature needs."
+ },
+ "https://gpuopen.com/learn/amd-rt-mlas-vulkan": {
+  "en_title": "Ray tracing large, dynamic worlds with RT-MLAS",
+  "zh_oneliner": "AMD 新的 Vulkan 扩展 RT-MLAS 让加速结构可以复用，大幅削减大型动态光追场景的内存占用与重建时间，附示例程序可上手试。",
+  "zh_title": "用 RT-MLAS 给大型动态世界做光线追踪",
+  "en_oneliner": "AMD's new Vulkan extension RT-MLAS lets acceleration structures be reused, cutting memory use and rebuild time in large dynamic ray-traced scenes — with a sample app to try."
+ },
+ "https://gpuopen.com/learn/amd-fsr-ue-plugin-412": {
+  "en_title": "AMD FSR UE plugin updated with FSR Upscaling 4.1.2",
+  "zh_oneliner": "Unreal 插件更新带来 FSR Upscaling 4.1.2，覆盖 RX 6000 系列显卡与部分 Ryzen 处理器，帧生成更平滑，Anti-Lag 2 也有改进。",
+  "zh_title": "AMD FSR 的 Unreal 插件更新，加入超分 4.1.2",
+  "en_oneliner": "The Unreal Engine plugin update brings FSR Upscaling 4.1.2 to RX 6000 Series GPUs and select Ryzen processors, with smoother frame generation and Anti-Lag 2 improvements."
+ },
+ "https://gpuopen.com/learn/amd-fsr-upscaling-412-xbox": {
+  "en_title": "AMD FSR Upscaling 4.1.2 Comes to XBOX",
+  "zh_oneliner": "FSR Upscaling 4.1.2 随 2026 年 10 月 GDK 上线 Xbox Series X|S，与 PC 用同一套 FSR SDK API，文中讲了示例与移植到 ROG Xbox Ally 掌机的方法。",
+  "zh_title": "AMD FSR 超分 4.1.2 登陆 Xbox",
+  "en_oneliner": "FSR Upscaling 4.1.2 arrives on Xbox Series X|S with the October 2026 GDK, using the same FSR SDK API as on PC — including how to bring it to ROG Xbox Ally handhelds."
+ },
+ "https://gpuopen.com/learn/amd-directx12-agility-sdk-october-2026": {
+  "en_title": "AMD supports the latest DirectX 12 Agility SDKs, including new DXR features",
+  "zh_oneliner": "Agility SDK 1.620 正式版带来 DirectX 转储文件与扩展 PIX 标记等功能，1.722 预览版加入新 DXR 特性，文中列了各功能对应的 AMD 显卡与驱动。",
+  "zh_title": "AMD 支持最新 DirectX 12 Agility SDK，含新 DXR 功能",
+  "en_oneliner": "Agility SDK 1.620 brings DirectX Dump Files and Extended PIX Markers to retail, while the 1.722 preview adds new DXR features — with the AMD GPUs and drivers each one needs."
+ },
+ "https://devblogs.microsoft.com/directx/agility-sdk-1-621-retail-and-shader-model-6-10": {
+  "en_title": "LinAlg Matrix and Shader Model 6.10 are now generally available with Agility SDK 1.621",
+  "zh_oneliner": "Agility SDK 1.621 与 DXC 1.10.2611 把 Shader Model 6.10 带进正式版，LinAlg Matrix 给各家 GPU 提供统一的 HLSL 矩阵运算接口，用于神经渲染、机器学习与图像处理。",
+  "zh_title": "LinAlg Matrix 与 Shader Model 6.10 随 Agility SDK 1.621 正式发布",
+  "en_oneliner": "Agility SDK 1.621 with DXC 1.10.2611 brings Shader Model 6.10 to retail; LinAlg Matrix gives developers a common HLSL API across GPU vendors for hardware-accelerated matrix work in neural rendering, machine learning and image processing."
+ },
+ "https://devblogs.microsoft.com/directx/warp-is-now-redistributable-with-your-windows-applications": {
+  "en_title": "WARP is now redistributable with your Windows applications",
+  "zh_oneliner": "WARP 1.0.23 是首个允许随终端用户 Windows 应用再分发的版本，通过 Microsoft.Direct3D.WARP NuGet 包获取，不再只能依赖系统自带版本。",
+  "zh_title": "WARP 现在可以随你的 Windows 应用一起分发了",
+  "en_oneliner": "WARP 1.0.23 is the first release licensed for redistribution with end-user Windows apps, available through the Microsoft.Direct3D.WARP NuGet package instead of relying on the system copy."
+ },
+ "https://devblogs.microsoft.com/directx/directstorage-1-4-and-the-game-asset-conditioning-library-1-2-are-now-available": {
+  "en_title": "DirectStorage 1.4 and the Game Asset Conditioning Library 1.2 are now available",
+  "zh_oneliner": "DirectStorage 1.4 与 GACL 1.2 结束预览正式发布，游戏资产新增 Zstd 压缩选项，加载管线可按需取用。",
+  "zh_title": "DirectStorage 1.4 与游戏资产调理库 1.2 正式发布",
+  "en_oneliner": "DirectStorage 1.4 and the Game Asset Conditioning Library 1.2 leave preview, adding Zstd as a compression option for game assets on Windows."
+ },
+ "https://devblogs.microsoft.com/directx/machine-learning-compilers-challenges-hardware": {
+  "en_title": "Challenges of building machine learning compilers across varying hardware architecture",
+  "zh_oneliner": "梳理为手机、PC 与服务器等不同硬件做机器学习编译器时的取舍：专用编译器性能好但难扩展，通用路线又难兼顾，值得做 AI 功能的团队参考。",
+  "zh_title": "在不同硬件架构上构建机器学习编译器的挑战",
+  "en_oneliner": "A look at the trade-offs in building machine-learning compilers across mobile, client and server hardware: specialized compilers perform well but scale poorly, and the general route struggles to keep up — useful reading for teams adding AI features."
+ },
+ "https://devblogs.microsoft.com/directx/autosr-performance-mode": {
+  "en_title": "Auto SR Officially Launches on ROG XBOX Ally X and X20, Expands to Copilot+ PCs powered by AMD Ryzen",
+  "zh_oneliner": "自动超分辨率 Auto SR 结束预览，正式登陆 ROG Xbox Ally X 与 X20 掌机，同时扩展到搭载 AMD Ryzen 的 Copilot+ PC，带来掌机游玩的新性能模式。",
+  "zh_title": "Auto SR 正式登陆 ROG Xbox Ally X / X20，并扩展到 AMD Ryzen Copilot+ PC",
+  "en_oneliner": "Automatic Super Resolution leaves preview on the ROG Xbox Ally X and X20 handhelds and expands to AMD Ryzen-powered Copilot+ PCs, with new performance modes for handheld play."
+ },
+ "https://developers.meta.com/vr/blog/instrumenting-in-app-purchases-iap-measure-your-funnel": {
+  "en_title": "Instrumenting In-App Purchases: Measure Your Funnel, From Offer to Delivery",
+  "zh_oneliner": "只看内购收入不知道玩家为什么没买单，文章讲了怎样埋点追踪从商品展示到交付的每一步，找出流失发生的环节。",
+  "zh_title": "给内购做埋点：从展示到交付，全程衡量你的转化漏斗",
+  "en_oneliner": "Revenue alone won't tell you why players don't buy — this piece shows how to instrument every step from offer to delivery and find where the funnel leaks."
+ },
+ "https://developers.meta.com/vr/blog/designing-hand-interactions-for-mixed-reality-games": {
+  "en_title": "Room to Play: Design for Hands in Mixed Reality",
+  "zh_oneliner": "混合现实中玩家的真实环境就是游戏空间的一部分，文章讲了怎样围绕手部交互设计关卡，让一张桌子也能变成微型战场。",
+  "zh_title": "混合现实里的手部设计：给双手留出游玩空间",
+  "en_oneliner": "In mixed reality the player's real surroundings become part of the game space — how to design around hand interaction so a physical table can host a miniature battlefield."
+ },
+ "https://developers.meta.com/vr/blog/start-building-for-meta-vr-glasses-with-dilmer-valecillos": {
+  "en_title": "Start Building for Meta VR Glasses with Dilmer Valecillos",
+  "zh_oneliner": "Meta 开发者布道师 Dilmer Valecillos 带路，讲开发者现在可以怎样着手为 Meta VR 眼镜做准备。",
+  "zh_title": "跟 Dilmer Valecillos 一起开始为 Meta VR 眼镜开发",
+  "en_oneliner": "Meta Developer Advocate Dilmer Valecillos walks through how developers can start preparing for Meta VR Glasses today."
+ },
+ "https://developers.meta.com/vr/blog/unite-tokyo-2026-highlights-building-for-meta-vr-glasses": {
+  "en_title": "Unite Tokyo 2026 Highlights: Building for Meta VR Glasses",
+  "zh_oneliner": "11 月 17 日 Unite Tokyo 大会回顾，聚焦 Unity 与实时 3D 生态的新进展，以及为 Meta VR 眼镜开发的内容。",
+  "zh_title": "Unite Tokyo 2026 精华：为 Meta VR 眼镜开发",
+  "en_oneliner": "A recap of the November 17 Unite Tokyo event, focused on Unity and real-time 3D advances and on building for Meta VR Glasses."
+ },
+ "https://developers.meta.com/vr/blog/hands-onboarding-101-how-to-teach-hand-interations": {
+  "en_title": "Hands Onboarding 101: How to Teach Your Game's Hand Interactions",
+  "zh_oneliner": "玩家第一次成功抓起拼图碎片，往往就是对手部交互的第一印象，文章讲了怎样设计引导，让手势操作一学就会。",
+  "zh_title": "手部交互新手引导 101：教会玩家用手玩游戏",
+  "en_oneliner": "A player's first successful grab — say, picking up a puzzle piece — is their first taste of hand interaction; how to onboard gestures so they click immediately."
+ },
+ "https://developers.meta.com/vr/blog/adapt-your-controller-first-title-for-meta-vr-glasses": {
+  "en_title": "Adapt your controller-first title for Meta VR Glasses",
+  "zh_oneliner": "Meta VR 眼镜 2027 年春季发售，默认以眼睛与双手为输入，文章讲了手柄优先的老游戏该怎样着手适配。",
+  "zh_title": "把手柄优先的游戏改造成适配 Meta VR 眼镜",
+  "en_oneliner": "Meta VR Glasses arrive in spring 2027 with eyes and hands as the default input — how to start adapting an existing controller-first title."
+ },
+ "https://developers.meta.com/vr/blog/what-to-expect-meta-vr-ecosystem-holiday-season-2027": {
+  "en_title": "What to Expect from the Meta VR Ecosystem this Holiday Season and Beyond",
+  "zh_oneliner": "Meta 游戏总监 Chris Pruett 展望 Meta VR 生态在假期季及之后的动向，做 VR 的团队可以对照自己的发行节奏看看。",
+  "zh_title": "Meta VR 生态这个假期及之后值得期待什么",
+  "en_oneliner": "Meta's Director of Games Chris Pruett looks at what's ahead for the Meta VR ecosystem this holiday season and beyond — worth checking against your own release plans."
+ },
+ "https://developers.meta.com/vr/blog/bring-your-android-app-to-meta-vr-glasses": {
+  "en_title": "Bring Your Android App to Meta VR Glasses",
+  "zh_oneliner": "Meta VR 眼镜 2027 年春季发售，系统基于 Android，开发者现在就可以开始为应用做适配准备。",
+  "zh_title": "把你的 Android 应用带到 Meta VR 眼镜上",
+  "en_oneliner": "Meta VR Glasses arrive in spring 2027 with an Android-based OS, and Android developers can start preparing their apps today."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1130-1206-part-4": {
+  "en_title": "Steam Games to Watch This Week: Nov 30 – Dec 6 (Part 4)",
+  "zh_oneliner": "本周 Steam 值得关注的独立游戏第四期，汇总 11 月 30 日至 12 月 6 日发售的新作，包括《定海》《暴富弹球》等支持中文的作品。",
+  "zh_title": "本周 Steam 值得关注的游戏 11.30 - 12.06（四）",
+  "en_oneliner": "The fourth installment of this week's Steam indie watchlist, covering new releases from November 30 to December 6, including Chinese-supported titles like Dinghai: The Ocean Pillar and Plink Lab."
  }
 }
