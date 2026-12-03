@@ -36838,5 +36838,47 @@
   "zh_oneliner": "Ace Interceptor 1.2.2 版优化了浏览器与 Xbox Edge 上的 60 帧 1080p 表现，新增 3 到 4 人多人模式与更多武器升级层级，并移除了动态天气。",
   "zh_title": "Ace Interceptor 1.2.2",
   "en_oneliner": "Ace Interceptor 1.2.2 optimizes 60 FPS at 1080p on browsers and Xbox Edge, adds 3-4 player multiplayer and extra weapon upgrade levels, and removes dynamic weather."
+ },
+ "https://80.lv/articles/steam-s-new-best-selling-game-is-a-classic-style-warhammer-rts": {
+  "zh_title": "Steam 新晋畅销游戏是一款经典风格的战锤 RTS",
+  "zh_oneliner": "这款战锤系列新作尚未正式发售就已打破系列 Steam 玩家纪录，经典 RTS 玩法依然有号召力。",
+  "en_title": "Steam's New Best-Selling Game Is a Classic-Style Warhammer RTS",
+  "en_oneliner": "The new Warhammer entry broke the franchise's Steam player record before its official launch, showing classic RTS gameplay still draws a crowd."
+ },
+ "https://gamedev.net/blogs/entry/2298791-creating-the-first-map": {
+  "zh_title": "制作第一张地图",
+  "zh_oneliner": "开发者分享首张地图的设计过程，如何在固定模式中加入变化，让地图既动态又不无聊。",
+  "en_title": "Creating the first map",
+  "en_oneliner": "A developer shares how the first map was designed, mixing set patterns with variation so it stays dynamic without getting boring."
+ },
+ "https://www.gcores.com/articles/222924": {
+  "zh_title": "节奏弹幕RPG《比特狂想》将于12月3日首次开放试玩",
+  "zh_oneliner": "节奏与弹幕结合的 RPG《比特狂想》12 月 3 日在 Steam 开启首次试玩，冒险舞台是一台被遗弃的旧电脑。",
+  "en_title": "Rhythm Bullet-Hell RPG \"Bit Rhapsody\" Opens Its First Playtest on December 3",
+  "en_oneliner": "Rhythm bullet-hell RPG Bit Rhapsody opens its first Steam playtest on December 3, staging its adventure inside an abandoned old computer."
+ },
+ "https://www.gcores.com/articles/223019": {
+  "zh_title": "任天堂确认《星之卡比：跃然世界》采用钥匙卡，今后或成为第一方惯例",
+  "zh_oneliner": "任天堂确认新作实体版采用不含游戏数据的钥匙卡，今后第一方游戏是否沿用将视具体情况而定。",
+  "en_title": "Nintendo Confirms Kirby Air Riders Uses a Game-Key Card, Possibly a First-Party Standard Going Forward",
+  "en_oneliner": "Nintendo confirms the new game's physical edition ships as a game-key card with no game data on it, and first-party titles may follow suit case by case."
+ },
+ "https://dev.to/joshua_isla_560439b549285/boss-fight-monolith-sentinel-elite-fo0": {
+  "zh_title": "Boss 战：巨石哨兵（精英）",
+  "zh_oneliner": "浏览器 3D MMORPG《MagicDream》的新 Boss 战演示，巨石哨兵弱水与冰，战斗时需要及时走出红色范围圈。",
+  "en_title": "Boss Fight: Monolith Sentinel (Elite)",
+  "en_oneliner": "A new boss fight demo from browser 3D MMORPG MagicDream, where the Monolith Sentinel is weak to Water and Frost and players must step out of the red circle."
+ },
+ "https://dev.to/joshua_isla_560439b549285/magicdream-unwritten-new-update-live-3bhn": {
+  "zh_title": "《MagicDream: Unwritten》新版本上线",
+  "zh_oneliner": "浏览器免费 3D MMORPG《MagicDream: Unwritten》发布新更新，无需下载即可直接在网页游玩。",
+  "en_title": "MagicDream: Unwritten — New Update Live!",
+  "en_oneliner": "Browser-based free 3D MMORPG MagicDream: Unwritten ships a new update, playable in the browser with no download."
+ },
+ "https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can": {
+  "zh_title": "GameStop 拍卖《Game Informer》藏品库，收录 14889 件游戏纪念品，前员工呼吁捐赠归还",
+  "zh_oneliner": "GameStop 将拍卖《Game Informer》多年积累的近 1.5 万件藏品与硬件，前员工希望这些资料能回到杂志人手中。",
+  "en_title": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'",
+  "en_oneliner": "GameStop is auctioning the Game Informer Vault, nearly 15,000 pieces of memorabilia and hardware collected over the magazine's run, while former staff ask for the collection to be donated or returned."
  }
 }
