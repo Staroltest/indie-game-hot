@@ -37048,5 +37048,23 @@
   "zh_oneliner": "Neon Giant 与 Dreamloop 合作把《The Ascent：终极版》带上 Switch 2，团队聊了移植工作的意义，以及对未来作品的影响。",
   "en_title": "Feature: DOOM, Gears, Wolfenstein Vets Behind 'No Law' On Porting Cyberpunk Action RPG 'The Ascent' To Switch 2",
   "en_oneliner": "Neon Giant and Dreamloop bring The Ascent: Ultimate Edition to Switch 2, and the veteran team talks about what the port means for their future titles."
+ },
+ "https://dev.to/uzairxdev/build-a-bubble-shooter-game-in-flutter-me0": {
+  "zh_title": "用 Flutter 做一款泡泡射击游戏",
+  "zh_oneliner": "从六边形错列网格、墙面反弹到连锁消除与悬空掉落，手把手拆解泡泡射击背后的核心机制，附带完整 100 关示例。",
+  "en_title": "Build a Bubble Shooter Game in Flutter",
+  "en_oneliner": "A step-by-step breakdown of the mechanics behind a bubble shooter — staggered hex grids, wall bounces, match flooding, and falling leftovers — built in Flutter with a complete 100-level example."
+ },
+ "https://dev.to/lion_zhanl_74eb3870e22a92/why-15-seconds-changes-everything-designing-a-daily-trivia-habit-3com": {
+  "zh_title": "为什么 15 秒能改变一切：设计每日问答习惯",
+  "zh_oneliner": "从游戏设计角度看每日习惯产品：把“每天五分钟”压缩到 15 秒，用最小时间单位消解“我没时间”的摩擦。",
+  "en_title": "Why 15 Seconds Changes Everything: Designing a Daily Trivia Habit",
+  "en_oneliner": "A game-design take on daily habit products: shrinking \"five minutes a day\" down to 15 seconds so the smallest possible time unit removes the \"I don't have time\" friction."
+ },
+ "https://dev.to/moojungmakes/im-a-teacher-not-a-developer-i-built-a-free-speed-reading-rpg-with-an-ai-coding-assistant-2dbc": {
+  "zh_title": "我是老师不是开发者，我用 AI 编程助手做了一款免费速读 RPG",
+  "zh_oneliner": "一位韩国课后班老师非科班出身，借助 Claude Code 在几周内做出一款免费浏览器速读 RPG，让练速度的同时不丢理解。",
+  "en_title": "I'm a teacher, not a developer. I built a free speed reading RPG with an AI coding assistant",
+  "en_oneliner": "A Korean after-school teacher with no professional coding background built a free browser RPG that trains reading speed without losing comprehension, with Claude Code as pair programmer."
  }
 }
