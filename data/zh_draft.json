@@ -38656,5 +38656,119 @@
   "zh_oneliner": "2010 年的 JRPG《Fate/Extra》终于摆脱 PSP 登陆 PC，战斗系统换成了卡牌构筑玩法，12 月 18 日可试玩 Demo。",
   "en_title": "Once imprisoned on the PSP, 2010 JRPG Fate/Extra is now escaping to PC with a cool new deckbuilder combat system",
   "en_oneliner": "Once imprisoned on the PSP, 2010 JRPG Fate/Extra is now escaping to PC with a cool new deckbuilder combat system — with a demo to try on December 18."
+ },
+ "https://www.rockpapershotgun.com/thief-has-escaped-the-boring-first-person-stealth-genre-and-finally-achieved-its-glorious-true-form-as-a-deckbuilder-created-by-former-looking-glass-devs": {
+  "zh_title": "《Thief》跳出沉闷的第一人称潜行窠臼，化身卡牌构筑游戏，前 Looking Glass 开发者操刀",
+  "zh_oneliner": "经典潜行系列《Thief》以俯视回合制卡牌潜行玩法回归，由前 Looking Glass 开发者联手 Eidos Montréal 打造，老 IP 换赛道的做法值得独立开发者借鉴。",
+  "en_title": "Thief has escaped the boring first-person stealth genre and finally achieved its glorious true form as a deckbuilder, created by former Looking Glass devs",
+  "en_oneliner": "The classic stealth series Thief returns as a top-down turn-based card battler from former Looking Glass developers with Eidos Montréal, a useful case study in giving an old IP a new genre."
+ },
+ "https://dev.to/yassine_bounaijat_9399f90/why-a-browser-can-show-stick-drift-but-not-your-controllers-real-polling-rate-52fk": {
+  "zh_title": "浏览器能测出手柄摇杆漂移，却测不出真实轮询率，原因何在",
+  "zh_oneliner": "这篇技术解析讲清了 Gamepad API 只能提供快照而非事件流的边界，并给出一段可实测漂移的短脚本，对做网页手柄支持的开发者很有参考价值。",
+  "en_title": "Why a browser can show stick drift but not your controller's real polling rate",
+  "en_oneliner": "This technical breakdown explains why the Gamepad API exposes snapshots rather than an event stream, with a short script for measuring drift — a handy reference for anyone adding gamepad support to the web."
+ },
+ "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy": {
+  "zh_title": "Nightdive 下一款重制是经典异形 FPS《Alien Trilogy》",
+  "zh_oneliner": "重制专家 Nightdive Studios 宣布将 90 年代经典异形 FPS《Alien Trilogy》以 Definitive Edition 之名带回，老游戏重制又添一个标杆案例。",
+  "en_title": "Nightdive's Next Remaster Is The Iconic Xenomorph FPS 'Alien Trilogy'",
+  "en_oneliner": "Remaster specialists Nightdive Studios will bring back the beloved '90s Alien FPS as Alien Trilogy: Definitive Edition, another benchmark case for reviving classic games."
+ },
+ "https://www.pcgamer.com/games/fps/street-witch-is-a-pill-popping-spell-slinging-door-kicking-boomer-shooter-where-you-hunt-down-the-goblins-that-kidnapped-your-cat-and-it-is-literally-90s-to-its-bones": {
+  "zh_title": "《Street Witch》：嗑药、施法、踹门的复古射击，追捕绑走你家猫的地精",
+  "zh_oneliner": "这款 90 年代风味拉满的 boomer shooter 让玩家扮演女巫追捕绑猫地精，夸张人设与复古枪感的结合很适合想做风格化射击的独立团队参考。",
+  "en_title": "Street Witch is a pill-popping, spell-slinging, door-kicking boomer shooter where you hunt down the goblins that kidnapped your cat, and it is literally '90s to its bones",
+  "en_oneliner": "This proudly '90s boomer shooter casts players as a spell-slinging witch hunting the goblins who kidnapped her cat — a fun reference for indie teams chasing stylized retro gunplay."
+ },
+ "https://www.pcgamer.com/games/roguelike/tuck-into-the-delicious-new-trailer-for-arcane-eats-a-roguelike-deckbuilder-with-a-culinary-twist": {
+  "zh_title": "美食主题 Roguelike 卡牌构筑游戏《Arcane Eats》放出新预告",
+  "zh_oneliner": "《Arcane Eats》把卡牌构筑 Roguelike 与烹饪主题结合，新预告展示了它的料理玩法，题材混搭的思路对独立开发者颇有启发。",
+  "en_title": "Tuck into the delicious new trailer for Arcane Eats, a roguelike deckbuilder with a culinary twist",
+  "en_oneliner": "Arcane Eats mixes roguelike deckbuilding with a culinary twist, and its new trailer shows off the cooking-driven gameplay — a neat example of genre-mashing for indie developers."
+ },
+ "https://www.pcgamer.com/games/strategy/upcoming-rts-sword-and-banner-tickles-all-the-mount-and-blade-loving-parts-of-my-brain-and-you-can-try-the-demo-right-now": {
+  "zh_title": "新 RTS《Sword & Banner》致敬《骑马与砍杀》，试玩版现已上线",
+  "zh_oneliner": "这款主打千人同屏混战的新 RTS 明显瞄准《骑马与砍杀》玩家，试玩版已经可以下载体验，大规模战斗的演出方式值得一看。",
+  "en_title": "Upcoming RTS Sword & Banner tickles all the Mount & Blade-loving parts of my brain, and you can try the demo right now",
+  "en_oneliner": "This new RTS aims squarely at Mount & Blade fans with thousand-strong battles, and its demo is out now — worth a look at how it stages large-scale combat."
+ },
+ "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it": {
+  "zh_title": "《MindsEye》悄悄删掉了承诺“揭露针对它的破坏”的任务",
+  "zh_oneliner": "《MindsEye》移除了影射网红争议的 Blacklisted 任务，这场风波的收尾方式给独立开发者提了个醒：游戏内回应现实争议很容易反噬自身。",
+  "en_title": "MindsEye quietly removes the mission that promised 'evidence of the sabotage' against it",
+  "en_oneliner": "MindsEye quietly removed the Blacklisted mission widely read as a jab at a YouTuber, a reminder to indie developers that answering real-world controversy inside a game can easily backfire."
+ },
+ "https://www.pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons": {
+  "zh_title": "在《Acornia: Mirror Worlds》里化身喷羊角面包的松鼠，烘焙模拟遇上地牢探索",
+  "zh_oneliner": "《Tinykin》团队的新作把店铺经营与甜点武器结合，玩家扮演松鼠在镜像世界里用糕点作战，玩法混搭的脑洞值得独立开发者留意。",
+  "en_title": "Become a croissant-spitting squirrel in Acornia: Mirror Worlds, a baking sim dungeon crawler where pastries are your weapons",
+  "en_oneliner": "From the makers of Tinykin, this new game blends shop management with pastry-powered dungeon crawling as a croissant-spitting squirrel — a playful genre mashup worth noting."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/escape-the-nonsense-and-enjoy-the-most-relaxing-wilderness-survival-ive-ever-seen-in-wild-n-chill": {
+  "zh_title": "《Wild n Chill》：最放松的荒野生存，没有无意义的折腾",
+  "zh_oneliner": "这款荒野生存游戏刻意去掉生存类常见的繁琐惩罚，主打悠闲节奏，对想做“反内卷”生存玩法的独立开发者是个有意思的参照。",
+  "en_title": "‘Escape the nonsense’ and enjoy the most relaxing wilderness survival I’ve ever seen in Wild n Chill",
+  "en_oneliner": "This wilderness survival game deliberately drops the genre's usual punishing chores in favor of a relaxed pace — an interesting reference for indies exploring low-stress survival."
+ },
+ "https://www.pcgamer.com/games/action/thief-the-dark-project-remastered-sneaks-onto-steam-with-a-brand-new-campaign-featuring-garretts-original-voice-actor": {
+  "zh_title": "《Thief: The Dark Project》重制版登陆 Steam，新增战役并请回 Garrett 原配音",
+  "zh_oneliner": "Nightdive 的重制版为初代《Thief》加入四个新任务、画面升级和原配音 Garrett 的全新战役，老 IP 重制的诚意配置值得参考。",
+  "en_title": "Thief: The Dark Project Remastered sneaks onto Steam with a brand new campaign featuring Garrett's original voice actor",
+  "en_oneliner": "Nightdive's remaster adds four new missions, a visual refresh, and a brand-new campaign featuring Garrett's original voice actor — a generous template for reviving a classic."
+ },
+ "https://www.pcgamer.com/games/fps/left-4-dead-meets-repo-in-hazard-suits-a-chaotic-co-op-fps-where-you-blast-hordes-of-robot-zombies-across-procedurally-generated-maps": {
+  "zh_title": "《Hazard Suits》：Left 4 Dead 遇上 REPO 的混乱合作射击",
+  "zh_oneliner": "这款合作 FPS 让玩家在程序生成地图上迎战成群的机器人僵尸，2026 年 4 月进 Steam 抢先体验，合作射击的随机地图设计值得关注。",
+  "en_title": "Left 4 Dead meets REPO in Hazard Suits, a chaotic co-op FPS where you blast hordes of robot zombies across procedurally generated maps",
+  "en_oneliner": "This chaotic co-op FPS pits players against robot zombie hordes across procedurally generated maps, hitting Steam Early Access in April — one to watch for co-op level design."
+ },
+ "https://www.pcgamer.com/games/horror/try-powerful-new-gadgets-and-take-on-the-deadliest-monster-yet-in-the-new-lazarus-dlc-for-cronos-the-new-dawn": {
+  "zh_title": "《Cronos: The New Dawn》推出 Lazarus DLC，新增强力道具与最致命怪物",
+  "zh_oneliner": "这款恐怖游戏的新 DLC 带来强力新装备和迄今最凶险的怪物，现已上线，DLC 内容量的取舍对独立团队做后续更新有参考意义。",
+  "en_title": "Try powerful new gadgets and take on the deadliest monster yet in the new Lazarus DLC for Cronos: The New Dawn",
+  "en_oneliner": "The horror game's new Lazarus DLC adds powerful gadgets and its deadliest monster yet, available now — a useful gauge of DLC scope for indie teams planning post-launch content."
+ },
+ "https://www.pcgamer.com/games/roguelike/every-death-costs-you-a-decade-in-this-brilliantly-unique-time-travel-roguelike": {
+  "zh_title": "每次死亡都要付出十年光阴，这款时间旅行 Roguelike 独树一帜",
+  "zh_oneliner": "《Erosion》用“死亡即十年”的设定让世界随复仇之旅不断变迁，把时间成本做成核心机制的做法很有新意。",
+  "en_title": "Every death costs you a decade in this brilliantly unique time-travel roguelike",
+  "en_oneliner": "In Erosion, every death costs a decade as the world changes around your quest for revenge — a fresh way to turn time itself into the core mechanic."
+ },
+ "https://www.pcgamer.com/games/mmo/the-original-guild-wars-is-getting-its-first-expansion-in-nearly-20-years-including-a-new-story-a-new-region-and-a-roguelike-inspired-game-mode": {
+  "zh_title": "初代《Guild Wars》近 20 年来首个资料片：新剧情、新区域与 Roguelike 玩法",
+  "zh_oneliner": "运营近 20 年的初代《Guild Wars》迎来首个资料片，包含新剧情、区域和 Roguelike 模式，长线运营的老游戏如何焕新是个值得研究的案例。",
+  "en_title": "The original Guild Wars is getting its first expansion in nearly 20 years, including a new story, a new region, and a roguelike-inspired game mode",
+  "en_oneliner": "The original Guild Wars gets its first expansion in nearly 20 years, with a new story, region, and roguelike mode — a case study in refreshing a long-running live game."
+ },
+ "https://www.pcgamer.com/games/roguelike/tactical-roguelite-shadowstone-is-more-like-chess-rather-than-a-card-game": {
+  "zh_title": "战术 Roguelite《Shadowstone》：更像象棋，而非卡牌游戏",
+  "zh_oneliner": "《Shadowstone》把战术 Roguelite 做成“可以点燃整盘棋的象棋”，棋盘式策略与 Roguelite 随机性的结合值得做策略玩法的开发者看看。",
+  "en_title": "Tactical roguelite Shadowstone is 'more like chess rather than a card game'",
+  "en_oneliner": "Shadowstone frames its tactical roguelite as chess where you can set the whole board on fire — a blend of board-game strategy and roguelite randomness worth a look."
+ },
+ "https://www.pcgamer.com/games/puzzle/the-talos-principle-3-will-release-next-march-bringing-croteams-sublime-puzzling-series-to-an-ambitious-physics-defying-close": {
+  "zh_title": "《The Talos Principle 3》明年三月发售，为 Croteam 的解谜系列画上句号",
+  "zh_oneliner": "《The Talos Principle》系列终章定于明年三月推出，承诺更烧脑的谜题与存在主义追问，系列收尾的野心值得期待。",
+  "en_title": "The Talos Principle 3 will release next March, bringing Croteam's sublime puzzling series to an ambitious, physics-defying close",
+  "en_oneliner": "The final chapter of Croteam's puzzle series arrives next March, promising more brain-wringing puzzles and existential questions — an ambitious send-off worth watching."
+ },
+ "https://www.pcgamer.com/games/roguelike/with-slick-kinetic-combat-and-dead-cells-dna-tenjutsu-looks-like-one-of-the-coolest-games-of-2027-in-this-new-trailer": {
+  "zh_title": "《Tenjutsu》新预告：流畅动感战斗与 Dead Cells 血统，有望成 2027 年最酷游戏之一",
+  "zh_oneliner": "这款动作 Roguelike 凭借干脆利落的战斗和 Dead Cells 的血统在新预告里相当抢眼，2027 年发售前值得持续关注。",
+  "en_title": "With slick, kinetic combat and Dead Cells DNA, Tenjutsu looks like one of the coolest games of 2027 in this new trailer",
+  "en_oneliner": "This action roguelike shows off slick, kinetic combat with Dead Cells DNA in its new trailer — a strong 2027 prospect to keep an eye on."
+ },
+ "https://www.pcgamer.com/games/robobash-is-bringing-back-fun-with-its-physics-based-robot-minigames": {
+  "zh_title": "《RoboBash》用物理驱动的机器人小游戏找回纯粹的乐趣",
+  "zh_oneliner": "《RoboBash》以物理驱动的机器人迷你游戏支持最多八人同乐，派对游戏的物理喜剧效果做得很到位。",
+  "en_title": "RoboBash is bringing back fun with its physics-based robot minigames",
+  "en_oneliner": "RoboBash brings back party-game fun with physics-based robot minigames for up to eight players, leaning hard into physical comedy."
+ },
+ "https://www.pcgamer.com/games/action/prevent-the-murder-of-romes-most-famous-ruler-as-a-mystical-shadow-assassin-in-darkshaper-caesar": {
+  "zh_title": "在《DarkShaper: Caesar》中化身神秘影子刺客，阻止罗马最著名统治者遇刺",
+  "zh_oneliner": "这款动作游戏让玩家扮演影子刺客改写凯撒遇刺的历史，2027 年第四季度进 Steam 抢先体验，历史改写题材的切入点颇有新意。",
+  "en_title": "Prevent the murder of Rome’s most famous ruler as a mystical shadow assassin in DarkShaper: Caesar",
+  "en_oneliner": "This action game casts players as a mystical shadow assassin rewriting Caesar's assassination, coming to Steam Early Access in Q4 2027 — a fresh angle on alternate-history storytelling."
  }
 }
