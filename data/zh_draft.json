@@ -37144,5 +37144,41 @@
   "zh_oneliner": "韩国独立团队 CherryPicker 的赛博朋克维修解谜冒险《D1AL+ogue : Hardwire》定档 2027 年登陆 Steam，首支 PV 与商店页已公开，可参考其维修题材与氛围营造的打法。",
   "en_title": "Cyberpunk Repair Adventure 'D1AL+ogue : Hardwire' Set for 2027, Steam Page and First Trailer Now Live",
   "en_oneliner": "D1AL+ogue : Hardwire, a cyberpunk repair puzzle adventure from Korean indie team CherryPicker, is set for Steam in 2027, with its first trailer and store page now live — a look at how a repair-themed game builds its mood."
+ },
+ "https://www.yystv.cn/p/14699": {
+  "zh_title": "高校作品亮相2026星图游戏嘉年华，这届学生脑洞太大了",
+  "zh_oneliner": "2026星图游戏嘉年华12月18日至20日在上海西岸举办，除《黑神话：悟空》等热门游戏外，高校学生作品与开拓芯支持的15款新锐作品同台亮相，值得留意学生团队的创意走向。",
+  "en_title": "Student Games Take the Spotlight at the 2026 Star Map Game Carnival — This Year's Student Ideas Are Wild",
+  "en_oneliner": "The 2026 Star Map Game Carnival runs December 18–20 in Shanghai, where student games and 15 investment-backed titles from Kaituo Core share the stage alongside hits like Black Myth: Wukong — a good place to spot where student creativity is heading."
+ },
+ "https://www.gameres.com/901203778.html": {
+  "zh_title": "《海钓物语：猫小暖旅记》已正式登陆Steam，开启治愈海钓之旅！",
+  "zh_oneliner": "治愈系休闲游戏《海钓物语：猫小暖旅记》登陆Steam，海钓、放置、收集与家园装饰玩法结合，主打轻松的桌面陪伴体验，可作休闲品类参考。",
+  "en_title": "Cozy Fishing Game Sea Fishing Tales: Mao Xiaonuan's Journey Launches on Steam",
+  "en_oneliner": "Cozy casual game Sea Fishing Tales: Mao Xiaonuan's Journey is now on Steam, blending sea fishing, idle play, collecting, and home decoration into a relaxing desktop-companion experience — a handy reference for casual-genre design."
+ },
+ "https://dev.to/jack_song_638b02c614b3d97/keeping-an-829-entity-minecraft-trivia-game-under-a-100kb-edge-budget-collision-safe-matching-12b5": {
+  "zh_title": "把 829 个实体的 Minecraft 问答游戏压进 100KB 边缘预算：防碰撞匹配、内容审核与虚拟机冒烟测试",
+  "zh_oneliner": "一款免费免登录的浏览器版 Minecraft 问答游戏，分享如何把 829 个实体压进 100KB 边缘预算，并处理防碰撞匹配、内容审核与虚拟机冒烟测试等上线后才暴露的边界问题。",
+  "en_title": "Keeping an 829-Entity Minecraft Trivia Game Under a 100KB Edge Budget (Collision-Safe Matching, Moderation & VM Smoke Tests)",
+  "en_oneliner": "A free, zero-login browser Minecraft trivia game shares how it squeezes 829 entities into a 100KB edge budget, covering collision-safe matching, moderation, and VM smoke tests — the edge cases that only surface once real players arrive."
+ },
+ "https://dev.to/kushkrg/godot-4-signals-explained-how-nodes-talk-to-each-other-5044": {
+  "zh_title": "Godot 4 信号详解：节点之间如何互相通信",
+  "zh_oneliner": "用按钮与金币等直观例子讲清 Godot 4 信号的收发机制，适合刚接触节点通信的新手入门。",
+  "en_title": "Godot 4 Signals Explained: How Nodes Talk to Each Other",
+  "en_oneliner": "A beginner-friendly walkthrough of Godot 4 signals, using buttons and coins to show how nodes send and receive messages when things happen."
+ },
+ "https://dev.to/antgamesai/free-survivor-style-brawler-in-your-browser-reach-momentum-and-card-picks-in-a-melee-run-14dg": {
+  "zh_title": "浏览器免费幸存者风近战乱斗：距离、动量与卡牌构筑的打法解析",
+  "zh_oneliner": "一款浏览器免费幸存者风近战游戏，解析攻击距离、移动动量与卡牌构筑如何决定一场近战流程的打法，可作小团队动作游戏手感设计的参考。",
+  "en_title": "Free survivor-style brawler in your browser: reach, momentum and card picks in a melee run",
+  "en_oneliner": "A free browser survivor-style melee brawler breaks down how reach, momentum, and card picks shape a run — a useful look at combat feel for small-team action games."
+ },
+ "https://dev.to/antgamesai/free-survivor-like-game-in-your-browser-how-to-plan-your-build-and-upgrade-picks-across-five-epochs-4p3o": {
+  "zh_title": "浏览器免费幸存者风游戏：跨越五个时代的构筑与升级规划",
+  "zh_oneliner": "浏览器免费幸存者风游戏《STAR AGAINST THE DARK》中玩家化身新生恒星，以点燃的行星为武器，文章讲如何跨五个时代规划构筑与升级选择。",
+  "en_title": "Free survivor-like game in your browser: how to plan your build and upgrade picks across five epochs",
+  "en_oneliner": "In free browser survivor-like STAR AGAINST THE DARK you play a newborn star wielding the worlds you kindle as weapons, and this piece explains how to plan builds and upgrade picks across five epochs."
  }
 }
