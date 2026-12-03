@@ -37012,5 +37012,41 @@
   "zh_title": "《雷顿教授与蒸汽的新世界》首评出炉",
   "zh_oneliner": "等待多时后《雷顿教授与蒸汽的新世界》终于发售，Famitsu的首篇评测已经出炉，给出了四位评测者满分10分制的总分。",
   "en_oneliner": "After a long wait, Professor Layton and The New World of Steam is finally out, and Famitsu’s first review is in, with four critics scoring it out of ten each."
+ },
+ "https://www.indiedb.com/games/project-sirius/news/next-up-for-project-sirius-pre-demo-hotfix-and-a-first-look-at-our-4-5-system-demo": {
+  "zh_title": "Project Sirius 下一步：Pre-Demo 热修复与 4-5 系统演示初探",
+  "zh_oneliner": "UE 5.9 Pre-Demo 获媒体报道后，团队先推一轮玩家反馈驱动的热修复，再放出 4-5 系统演示的新截图与动态经济、NPC 和任务规划。",
+  "en_title": "Next Up for Project Sirius: Pre-Demo Hotfix and a First Look at Our 4-5 System Demo",
+  "en_oneliner": "After press coverage of its UE 5.9 Pre-Demo brought a wave of players, the team ships a quick hotfix for reported bugs, then previews the 4-5 system demo with fresh screenshots and plans for a living economy, NPCs, and missions."
+ },
+ "https://www.indiedb.com/games/that-damn-fox/news/tdf-update-progress-duake-hlyotd-and-ioty": {
+  "zh_title": "TDF 进度更新：Duake、HLYOTD 与 IOTY",
+  "zh_oneliner": "作者首篇开发日志，同步主项目 TDF 与另外两个项目 Duake、Half-Life: Year of the Dragon 的进展，还提到了 IOTY。",
+  "en_title": "TDF Update - Progress, Duake, HLYOTD, and IOTY",
+  "en_oneliner": "The author's first dev log covers progress on TDF alongside two other projects, Duake and Half-Life: Year of the Dragon, plus a mention of IOTY."
+ },
+ "https://www.indiedb.com/games/grunt1991/news/grunt1991-is-heading-into-steam-early-access": {
+  "zh_title": "Grunt1991 将登陆 Steam 抢先体验！",
+  "zh_oneliner": "经过长期打磨与玩家反馈，Grunt1991 正式公布抢先体验计划，目标 2027 年年中上线，具体日期待打磨到位后再定。",
+  "en_title": "Grunt1991 is Heading into Steam Early Access!",
+  "en_oneliner": "After extensive testing and player feedback, Grunt1991 announces its Steam Early Access plan, targeting a mid-2027 launch window with the exact date still to be locked in."
+ },
+ "https://dev.to/domtechgaming/magickness-demo-dev-log-05-christmas-lobby-dynamic-leaderboard-titles-credits-3mn1": {
+  "zh_title": "MAGICKNESS 试玩版开发日志 #05：圣诞大厅、动态排行榜称号与致谢名单",
+  "zh_oneliner": "这款 UE 5 无职业奇幻 MMORPG 的新一轮更新带来圣诞主题 2D 世界大厅、与排行榜挂钩的玩法奖励，以及主菜单致谢名单的改进。",
+  "en_title": "MAGICKNESS Demo Dev Log #05 — Christmas Lobby, Dynamic Leaderboard Titles & Credits",
+  "en_oneliner": "The latest update to this classless fantasy MMORPG built in Unreal Engine 5 adds a Christmas-themed 2D World Lobby, leaderboard-linked gameplay rewards, and improved Main Menu Credits."
+ },
+ "https://dev.to/sparkllm/which-sound-opened-the-stall-a-radio-puzzle-with-spark-and-astron-agent-3k8n": {
+  "zh_title": "哪一声打开了摊位？用 Spark 与 Astron Agent 做的收音机解谜",
+  "zh_oneliner": "一篇用 AI 智能体辅助设计声音解谜的实验记录：给模型定下两条时序约束，让它只透露一条线索关系，再由作者剪进游戏里。",
+  "en_title": "Which sound opened the stall? A radio puzzle with Spark and Astron Agent",
+  "en_oneliner": "An experiment in designing a sound puzzle with AI agents: two timing constraints shape the model's clues, which the author then edits into the game."
+ },
+ "https://www.nintendolife.com/features/doom-gears-wolfenstein-vets-behind-no-law-on-porting-cyberpunk-action-rpg-the-ascent-to-switch-2": {
+  "zh_title": "专访：DOOM、Gears、Wolfenstein 老兵团队 No Law 谈把赛博朋克动作 RPG《The Ascent》搬上 Switch 2",
+  "zh_oneliner": "Neon Giant 与 Dreamloop 合作把《The Ascent：终极版》带上 Switch 2，团队聊了移植工作的意义，以及对未来作品的影响。",
+  "en_title": "Feature: DOOM, Gears, Wolfenstein Vets Behind 'No Law' On Porting Cyberpunk Action RPG 'The Ascent' To Switch 2",
+  "en_oneliner": "Neon Giant and Dreamloop bring The Ascent: Ultimate Edition to Switch 2, and the veteran team talks about what the port means for their future titles."
  }
 }
