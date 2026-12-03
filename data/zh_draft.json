@@ -36820,5 +36820,23 @@
   "zh_oneliner": "本周 Steam 值得关注的独立游戏第四期，汇总 11 月 30 日至 12 月 6 日发售的新作，包括《定海》《暴富弹球》等支持中文的作品。",
   "zh_title": "本周 Steam 值得关注的游戏 11.30 - 12.06（四）",
   "en_oneliner": "The fourth installment of this week's Steam indie watchlist, covering new releases from November 30 to December 6, including Chinese-supported titles like Dinghai: The Ocean Pillar and Plink Lab."
+ },
+ "https://www.indiedb.com/games/paramelancholia/news/the-last-normal-year": {
+  "en_title": "The Last Normal Year",
+  "zh_oneliner": "Paramelancholia 团队回顾过去这一年，谈谈它对后续项目意味着什么。",
+  "zh_title": "最后的平常之年",
+  "en_oneliner": "The Paramelancholia team looks back on the past year and what it means for their future projects."
+ },
+ "https://www.indiedb.com/games/survivesmith/news/wind-howls-in-the-sandy-plains": {
+  "en_title": "Wind howls in the Sandy Plains...",
+  "zh_oneliner": "SurviveSmith 的沙原区域迎来荒漠泰坦，新增生物群系、生物、资源与采集方式，以及一套主武器零件系统。",
+  "zh_title": "风啸沙原",
+  "en_oneliner": "SurviveSmith's Sandy Plains region gains a desert titan, along with a new biome, creatures, resources and harvesting methods, plus a primary weapon parts system."
+ },
+ "https://www.indiedb.com/games/ace-interceptor/news/ace-interceptor-122": {
+  "en_title": "Ace Interceptor 1.2.2",
+  "zh_oneliner": "Ace Interceptor 1.2.2 版优化了浏览器与 Xbox Edge 上的 60 帧 1080p 表现，新增 3 到 4 人多人模式与更多武器升级层级，并移除了动态天气。",
+  "zh_title": "Ace Interceptor 1.2.2",
+  "en_oneliner": "Ace Interceptor 1.2.2 optimizes 60 FPS at 1080p on browsers and Xbox Edge, adds 3-4 player multiplayer and extra weapon upgrade levels, and removes dynamic weather."
  }
 }
