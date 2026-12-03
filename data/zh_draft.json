@@ -38344,5 +38344,35 @@
   "zh_title": "折腾一番之后，微软还是买了一家工作室",
   "zh_oneliner": "位于罗利的 Methodical Games 将负责开发下一代 Halo，微软这笔收购发生在 Xbox 大规模裁撤与业务重置之后。",
   "en_oneliner": "Raleigh-based Methodical Games will develop the next Halo, an acquisition that lands after Xbox's sweeping layoffs and business reset."
+ },
+ "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort": {
+  "zh_title": "Ustwo Games 率先用谷歌新 AI 游戏开发工具 Pillowfort 做游戏",
+  "zh_oneliner": "谷歌推出实验性 AI 游戏创作工具 Pillowfort，号称几分钟内就能捏出可玩的 2D 或 3D 游戏，Ustwo Games 已成为首批试用的工作室之一。",
+  "en_title": "Ustwo Games among first studios to make games with Google's new AI game dev tool",
+  "en_oneliner": "Google's experimental AI game creation tool Pillowfort promises a playable 2D or 3D game shaped within minutes, and Ustwo Games is among the first studios trying it out."
+ },
+ "https://dev.to/evonx/build-a-playable-game-from-claude-chatgpt-or-cursor-with-an-mcp-server-4iig": {
+  "zh_title": "用 Claude、ChatGPT 或 Cursor 加一个 MCP 服务器，做出能玩的游戏",
+  "zh_oneliner": "开源项目 EvonX 把游戏生成接进 MCP 协议，向 Claude、ChatGPT 或 Cursor 描述玩法就能拿到可玩链接，文章详解各客户端的接入方式与九个工具的用法。",
+  "en_title": "Build a playable game from Claude, ChatGPT or Cursor with an MCP server",
+  "en_oneliner": "Open-source project EvonX connects game generation to the MCP protocol, so describing a game to Claude, ChatGPT or Cursor returns a playable link, and the post walks through setup for each client and its nine tools."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/the-4-line-camera-lerp-formula-every-html5-ai-game-developer-needs-5il": {
+  "zh_title": "四行代码的相机插值公式，HTML5 与 AI 游戏开发者必备",
+  "zh_oneliner": "相机死跟玩家坐标会让 2D 网页游戏显得生硬抖动，文章给出四行 JavaScript 线性插值代码，让相机平滑跟随，做出接近 3A 的运镜质感。",
+  "en_title": "The 4-Line Camera Lerp Formula Every HTML5 & AI Game Developer Needs",
+  "en_oneliner": "Locking the camera to the player's coordinates makes 2D browser games feel robotic and jittery, and the post shares a four-line JavaScript lerp snippet for smooth, cinematic camera follow."
+ },
+ "https://dev.to/legenyxaiv1/testing-a-60-second-browser-game-before-publishing-2dli": {
+  "zh_title": "发布前如何测试一款 60 秒浏览器小游戏",
+  "zh_oneliner": "作者以自家 60 秒街机小游戏为例，分享一套发布前自查清单：在正式链接上完整打通一局，验证开始、得分、重开与结算在玩家实际拿到的版本上都能正常工作。",
+  "en_title": "Testing a 60-second browser game before publishing",
+  "en_oneliner": "Using their own 60-second arcade game as an example, the author shares a pre-release checklist: play the live URL end to end to verify starting, scoring, restarting and finishing all work in the version players actually get."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city": {
+  "zh_title": "我在 GTA 6 里找到最喜欢的车：一辆致敬罪恶都市的古巴 Hermes",
+  "zh_oneliner": "GTA 6 里出现了一辆致敬《罪恶都市》的古巴 Hermes 老爷车，造型直接回溯到系列经典，喜欢复古车设计的开发者可以留意它的还原细节。",
+  "en_title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
+  "en_oneliner": "GTA 6 features a Cuban Hermes classic car that throws back to Vice City, a nostalgic design detail worth a look for developers interested in retro vehicle styling."
  }
 }
