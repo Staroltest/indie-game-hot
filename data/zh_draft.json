@@ -37258,5 +37258,95 @@
   "zh_oneliner": "昼夜循环和天气能让小开放世界立刻生动，也最容易悄悄吃掉帧时间，作者给出六个兼顾氛围与性能的做法。",
   "en_title": "Weather and Time-of-Day in a Small Open-World Game: Six Performance Decisions for US Indie Teams",
   "en_oneliner": "Day-night cycles and weather make a small open world feel alive — and can quietly eat frame time — so the author offers six ways to keep the atmosphere without losing performance."
+ },
+ "https://www.gcores.com/articles/223082": {
+  "zh_title": "《无光绝境》今日开启抢先体验，支持最多四人合作探索火星地底",
+  "zh_oneliner": "开放世界生存冒险《无光绝境》开启抢先体验，最多四人合作深入火星地底搜集资源、制作工具，寻找失踪探险队的线索。",
+  "en_title": "Blind Descent Enters Early Access Today, Up to Four-Player Co-op Exploring Beneath Mars",
+  "en_oneliner": "The open-world survival adventure Blind Descent enters Early Access, letting up to four players co-op deep beneath Mars to gather resources, craft tools, and trace a missing expedition."
+ },
+ "https://www.gcores.com/articles/223080": {
+  "zh_title": "《天外世界2》首个剧情拓展 DLC“确保副作用”现已发售",
+  "zh_oneliner": "黑曜石推出《天外世界2》首个剧情拓展，玩家循求救信号登上废弃飞船，在船员休眠、船长遇害的乱局中展开调查。",
+  "en_title": "The Outer Worlds 2's First Story Expansion 'Side Effects Guaranteed' Is Out Now",
+  "en_oneliner": "Obsidian's first story expansion for The Outer Worlds 2 sends players aboard a derelict ship following a distress signal, investigating a dormant crew and a liquefied captain."
+ },
+ "https://www.gcores.com/articles/223079": {
+  "zh_title": "主机平台“SEGA十二月精选促销”火热进行中",
+  "zh_oneliner": "世嘉在 PlayStation Store 与 Nintendo eShop 开启十二月精选促销，部分作品限时特惠，12 月 20 日至 21 日截止。",
+  "en_title": "SEGA December Sale Now Live on Consoles",
+  "en_oneliner": "SEGA's December sale is running on the PlayStation Store and Nintendo eShop, with selected titles discounted until December 20-21."
+ },
+ "https://www.gcores.com/articles/223078": {
+  "zh_title": "【会员抽奖】特别好评深海恐惧多人合作游戏《潜渊症》现已推出“港以为家”扩展包",
+  "zh_oneliner": "《潜渊症》推出“港以为家”扩展包，新增“遗族”派系及其背景与美术设定，第三期开发者日志同步上线。",
+  "en_title": "Barotrauma's 'Harbour for a Home' Expansion Is Out Now",
+  "en_oneliner": "Barotrauma's new expansion adds the 'Remnants' faction with its own backstory, art style, and technology, alongside a third developer diary video."
+ },
+ "https://www.gcores.com/radios/223030": {
+  "zh_title": "EP36 AI 在用：艺术家，将拿捏人性的技术用于回归人心 · Case",
+  "zh_oneliner": "本期播客对话多媒体艺术家胡介鸣，聊他如何用生成式模型创作影像作品《此在》，把拿捏人性的技术用回人心。",
+  "en_title": "EP36: AI in Use - Artist Hu Jieming on Using Human-Nature Tech to Return to the Human Heart",
+  "en_oneliner": "This podcast episode talks with multimedia artist Hu Jieming about his generative-model video work This Presence and using technology that reads human nature to return to the human heart."
+ },
+ "https://www.gcores.com/radios/223029": {
+  "zh_title": "135.做梦!人类大脑下班后的即兴创作",
+  "zh_oneliner": "本期播客聊梦境记录与创作：大脑下班后为何反而更有创造力，听友们分享各自珍藏的梦境故事。",
+  "en_title": "135. Dreaming! The Human Brain's After-Hours Improv",
+  "en_oneliner": "This podcast episode explores dream journaling and creativity - why the brain gets more inventive after hours - with listeners sharing their treasured dreams."
+ },
+ "https://www.gcores.com/radios/223028": {
+  "zh_title": "Vol.276 《无敌少侠》S4动画劫后余生后篇",
+  "zh_oneliner": "播客聊《无敌少侠》第四季后半段 5-8 集，整个 IP 主线故事的最高潮。",
+  "en_title": "Vol. 276: Invincible S4 - The Post-Catastrophe Second Half",
+  "en_oneliner": "The podcast discusses Invincible season 4 episodes 5-8, the climax of the series' main storyline."
+ },
+ "https://dev.to/hex_builder/roblox-icon-not-showing-or-stuck-pending-2026-fix-checklist-512x512-circular-safe-zone-guide-3d67": {
+  "zh_title": "Roblox 图标不显示或一直待审核？2026 修复清单与 512x512 圆形安全区指南",
+  "zh_oneliner": "新传的 Roblox 游戏图标在页面上空白、变灰或裁切难看时，按这份清单逐项排查上传与 512x512 圆形安全区设置。",
+  "en_title": "Roblox Icon Not Showing or Stuck Pending? 2026 Fix Checklist + 512x512 Circular Safe-Zone Guide",
+  "en_oneliner": "If a freshly uploaded Roblox game icon shows up blank, grey, or awkwardly cropped, this checklist walks through the upload and 512x512 circular safe-zone fixes."
+ },
+ "https://dev.to/mburu_warutumo_545d9c8a50/i-resurrected-zork-and-made-the-narrator-a-liar-built-with-kiro-3b2g": {
+  "zh_title": "我复活了 Zork，还让旁白变成骗子（用 Kiro 做的）",
+  "zh_oneliner": "作者用 Kiro 复活了经典文字冒险 Zork，并加了个 twist：旁白会说谎，玩家的恐惧值随每一步上升。",
+  "en_title": "I resurrected Zork and made the narrator a liar (built with Kiro)",
+  "en_oneliner": "The author brought back classic text adventure Zork with a twist - the narrator lies - building a haunted-house game in Kiro where fear rises with every move."
+ },
+ "https://dev.to/krilliondive/i-built-topic-packs-for-a-rare-answer-trivia-game-4ef5": {
+  "zh_title": "我给冷门答案问答游戏做了主题包",
+  "zh_oneliner": "免费浏览器问答游戏 KrillionDive 按冷门但有效的答案计分，作者把混在一起的题库拆成主题包，方便按主题出题。",
+  "en_title": "I built topic packs for a rare-answer trivia game",
+  "en_oneliner": "KrillionDive is a free browser trivia game that scores uncommon-but-valid answers, and the author split its mixed prompt pool into topic packs."
+ },
+ "https://www.gcores.com/articles/223083": {
+  "zh_title": "《都市：天际线 2》全新扩展包“公园探险”今日发售",
+  "zh_oneliner": "《都市：天际线 2》休闲主题扩展包“公园探险”今日在 PC 发售，带来模块化公园、动物园、自然保护区与游乐园，以及新地图、新生物群系和 100 余种新资产。",
+  "en_title": "Cities: Skylines 2's New 'Park Adventures' Expansion Is Out Today",
+  "en_oneliner": "The Cities: Skylines 2 leisure-themed expansion Park Adventures launches today on PC, adding modular parks, zoos, nature reserves, and amusement parks, plus new maps, biomes, and over 100 new assets."
+ },
+ "https://www.gameres.com/901203779.html": {
+  "zh_title": "Adjust发布《2026年中国应用出海报告》：中国应用占全球安装量17%，四大赛道释放增长潜力",
+  "zh_oneliner": "Adjust 联合 Sensor Tower 发布《2026 年中国应用出海报告》，中国应用占全球安装量 17%，游戏、短剧、AI、金融四大赛道释放增长潜力。",
+  "en_title": "Adjust Releases 2026 China Apps Going Global Report: Chinese Apps Take 17% of Global Installs, Four Tracks Show Growth Potential",
+  "en_oneliner": "Adjust and Sensor Tower's 2026 China Apps Going Global report shows Chinese apps accounting for 17% of global installs, with games, short dramas, AI, and finance as four growth tracks."
+ },
+ "https://80.lv/articles/telegram-ceo-announces-non-addictive-news-feed-for-premium-users": {
+  "zh_title": "Telegram 首席执行官宣布为高级用户推出无成瘾性新闻流",
+  "zh_oneliner": "Telegram 首席执行官杜罗夫宣布为高级用户推出无成瘾性的新闻流，称 Telegram 不在硅谷、也不是 Facebook，要用不同的方式做产品。",
+  "en_title": "Telegram CEO Announces Non-Addictive News Feed for Premium Users",
+  "en_oneliner": "Telegram CEO Pavel Durov announced a non-addictive news feed for Premium users, saying Telegram is not in Silicon Valley and not Facebook, so it does things differently."
+ },
+ "https://dev.to/thegwiser/i-resurrected-zork-and-made-the-narrator-a-liar-built-with-kiro-3b2g": {
+  "zh_title": "我复活了 Zork，还让旁白变成骗子（用 Kiro 做的）",
+  "zh_oneliner": "作者用 Kiro 复活了经典文字冒险 Zork，并加了个 twist：旁白会说谎，玩家的恐惧值随每一步上升。",
+  "en_title": "I resurrected Zork and made the narrator a liar (built with Kiro)",
+  "en_oneliner": "The author brought back classic text adventure Zork with a twist - the narrator lies - building a haunted-house game in Kiro where fear rises with every move."
+ },
+ "https://www.gcores.com/articles/223085": {
+  "zh_title": "《Rain98》开发工作室公开第二款游戏 “咒物酱：桌面诅咒宝宝”",
+  "zh_oneliner": "《Rain98》开发工作室 C#4R4CT3R 在 INDIE Live Expo 上公开第二款游戏《咒物酱：桌面诅咒宝宝》，一款桌面放置游戏，Steam 页面已开放可加愿望单。",
+  "en_title": "Rain98 Studio Reveals Second Game 'Jubutsu-chan: Desktop Cursed Baby'",
+  "en_oneliner": "Rain98 developer C#4R4CT3R revealed its second game, Jubutsu-chan: Desktop Cursed Baby, at INDIE Live Expo - a desktop idle game whose Steam page is now live for wishlisting."
  }
 }
