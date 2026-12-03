@@ -38050,5 +38050,17 @@
   "zh_oneliner": "第三章末尾的首场大型劫案有个细节让玩家摸不着头脑：同一任务会出现两种差别很大的结果，触发条件至今无人说清。",
   "en_title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
   "en_oneliner": "The first major heist at the end of Chapter 3 can play out in two dramatically different ways, and players still cannot figure out what decides which one happens."
+ },
+ "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims": {
+  "zh_title": "MindsEye 涉所谓“破坏者”任务悄然下架，Build a Rocket Boy 与 YouTuber 就破坏指控打起法律战",
+  "zh_oneliner": "Build a Rocket Boy 悄悄撤下了据称藏有“破坏证据”的 MindsEye 任务，而工作室与指控其遭人蓄意破坏的 YouTuber 之间的法律纠纷仍在继续，提醒独立开发者：公开指控之前先备好证据。",
+  "en_title": "MindsEye mission about the game's alleged saboteurs quietly disappears, as legal battle rages between Build a Rocket Boy and YouTuber over those sabotage claims",
+  "en_oneliner": "Build a Rocket Boy has quietly pulled the MindsEye mission said to contain \"evidence of sabotage,\" while its legal battle with the YouTuber behind the sabotage claims drags on — a reminder for indie developers to have evidence ready before making public accusations."
+ },
+ "https://dev.to/itxtoledo/add-peer-to-peer-multiplayer-to-your-pixijs-game-no-server-required-308a": {
+  "zh_title": "给你的 PixiJS 游戏加上点对点多人联机，无需服务器",
+  "zh_oneliner": "这篇教程用开源库 Atyha 的公共信令服务，让两名玩家凭房间码直接连线同屏游戏，不用自己搭服务器、不用付服务器钱，适合想给网页小游戏快速加联机功能的独立开发者。",
+  "en_title": "Add Peer-to-Peer Multiplayer to Your PixiJS Game (No Server Required)",
+  "en_oneliner": "This tutorial uses the open-source library Atyha's public signaling service so two players can join the same game with a room code, no server of your own to deploy or pay for — a quick way for indie developers to add multiplayer to a web game."
  }
 }
