@@ -37090,5 +37090,35 @@
   "zh_oneliner": "作者分享了如何用 Astro 与 Cloudflare D1 搭建一款复古像素风海洋猜词游戏生成器，让玩家可以为群聊或课堂自制每日猜词关卡。",
   "en_title": "Building CustomKrillion: A Retro Pixel Ocean Word-Association Game Maker on Astro + Cloudflare D1",
   "en_oneliner": "The author shares how they built a retro pixel ocean word-association game maker with Astro and Cloudflare D1, so anyone can craft custom daily puzzle rounds for a group chat or classroom."
+ },
+ "https://www.gcores.com/articles/223027": {
+  "zh_title": "《碧蓝幻想Relink 无尽黄昏》ver.2.1.1 版本更新发布",
+  "zh_oneliner": "Cygames 为《碧蓝幻想Relink 无尽黄昏》推出 2.1.1 版本更新，新增娜露梅与希耶提的专属角色皮肤，数字版首次优惠同步开启。",
+  "en_title": "Granblue Fantasy: Relink — Endless Twilight ver.2.1.1 Update Released",
+  "en_oneliner": "Cygames ships the ver.2.1.1 update for Granblue Fantasy: Relink — Endless Twilight, adding exclusive skins for Narmaya and Seofon alongside the game's first digital discount."
+ },
+ "https://dev.to/faraz_farhan_83ed23a154a2/my-website-is-a-racing-game-now-finish-7-levels-win-42-prompts-and-my-whatsapp-number-38hf": {
+  "zh_title": "把个人网站做成竞速游戏：通关 7 关，赢取 42 条提示词和我的 WhatsApp 号码",
+  "zh_oneliner": "作者把简历网站改造成一款竞速游戏，让访客边玩边了解自己，用玩法代替传统的自我介绍。",
+  "en_title": "My Website Is a Racing Game Now. Finish 7 Levels, Win 42 Prompts and My WhatsApp Number",
+  "en_oneliner": "The author turns a résumé site into a racing game, letting visitors play through seven levels to get to know him instead of reading a CV."
+ },
+ "https://dev.to/fjordlabs/read-what-players-complain-about-steam-negative-reviews-in-python-4eaj": {
+  "zh_title": "读玩家在抱怨什么：用 Python 抓取 Steam 差评",
+  "zh_oneliner": "用 Python 拉取 Steam 近期差评并按游玩时长分组，把玩家抱怨变成最便宜的 Bug 报告。",
+  "en_title": "Read what players complain about: Steam negative reviews in Python",
+  "en_oneliner": "Pull recent negative Steam reviews with Python and group them by playtime to turn player complaints into the cheapest bug report you'll get."
+ },
+ "https://dev.to/kaiyilu/solving-multi-color-nonograms-in-olxk-forward-backward-dp-zero-gap-color-rules-1-ply-53e5": {
+  "zh_title": "用 TypeScript 求解多色数织图：O(LK) 前后向动态规划、零间隙颜色规则与一步前瞻",
+  "zh_oneliner": "针对多色数织谜题给出 O(LK) 的前后向动态规划解法，配合零间隙颜色规则与一步前瞻，高效求解 20×20 彩色棋盘。",
+  "en_title": "Solving Multi-Color Nonograms in O(L K): Forward-Backward DP, Zero-Gap Color Rules & 1-Ply Lookahead in TypeScript",
+  "en_oneliner": "An O(L K) forward-backward dynamic programming solver for multi-color Nonograms in TypeScript, combining zero-gap color rules with 1-ply lookahead to crack 20×20 color grids efficiently."
+ },
+ "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port": {
+  "zh_title": "媒体评分汇总：《怪物猎人：荒野》Switch 2 移植版口碑出炉",
+  "zh_oneliner": "《怪物猎人：荒野》登陆 Switch 2，媒体普遍认为这台混合主机是体验这款新作的不错方式。",
+  "en_title": "Round Up: The Reviews Are In For Monster Hunter Wilds' Switch 2 Port",
+  "en_oneliner": "Monster Hunter Wilds arrives on Switch 2 this week, and critics broadly agree Nintendo's hybrid console is a great way to experience the new entry."
  }
 }
