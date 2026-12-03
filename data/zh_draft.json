@@ -37396,5 +37396,47 @@
   "zh_oneliner": "面向 Blender 的交互式 3D 网页应用工具 Verge3D 发布 4.14 版，新增 3D 高斯泼溅渲染、Shopify 集成与新版 Switch 节点支持。",
   "en_title": "Verge3D Now Supports Gaussian Splatting",
   "en_oneliner": "Verge3D 4.14 for Blender, the tool for building interactive 3D web applications, adds 3D Gaussian splatting, Shopify integration, and support for the new Switch nodes."
+ },
+ "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures": {
+  "zh_title": "Twitch CEO Dan Clancy 卸任，称想“花时间探索”其他方向",
+  "zh_oneliner": "接任 Twitch CEO 三年后，Dan Clancy 宣布卸任，聊聊这次高层变动对直播平台与游戏创作者意味着什么。",
+  "en_title": "Twitch CEO Dan Clancy steps down, wants \"time to explore\" other ventures",
+  "en_oneliner": "Three years after taking over from co-founder Emmett Shear, Dan Clancy is stepping down as Twitch CEO — a look at what the leadership change means for the platform and its creators."
+ },
+ "https://80.lv/articles/18-minutes-of-exclusive-metro-2039-gameplay-revealed": {
+  "zh_title": "《地铁 2039》18 分钟独家实机演示公开",
+  "zh_oneliner": "Deep Silver 称这是“迄今最令人震撼的地铁冒险”，先看 18 分钟实机演示里的新玩法与氛围。",
+  "en_title": "18 Minutes of Exclusive Metro 2039 Gameplay Revealed",
+  "en_oneliner": "Deep Silver calls it the \"most shocking Metro adventure yet\" — watch 18 minutes of gameplay to see what's new in atmosphere and mechanics."
+ },
+ "https://www.gcores.com/radios/223084": {
+  "zh_title": "聊聊玩游戏开修改器这件事，录音笔VOL.839",
+  "zh_oneliner": "机核办公室闲聊：玩游戏开修改器到底算不算“作弊”，一期十几分钟的轻松对谈。",
+  "en_title": "Talking About Using Game Trainers and Mods — Recording Pen Vol. 839",
+  "en_oneliner": "A short, casual chat from the GCORES office on whether using trainers and mods in games counts as cheating."
+ },
+ "https://dev.to/jasonguo/building-lightweight-html5-canvas-stealth-word-mini-games-without-a-heavy-bundle-1gme": {
+  "zh_title": "不用重型打包，用轻量 HTML5 Canvas 做潜行与文字小游戏",
+  "zh_oneliner": "浏览器小游戏前三秒定生死：作者分享如何用零依赖的轻量 Canvas 实现潜行与文字玩法，省掉几 MB 的 WebGL 包袱。",
+  "en_title": "Building Lightweight HTML5 Canvas Stealth & Word Mini-Games Without a Heavy Bundle",
+  "en_oneliner": "Browser mini-games live or die in the first three seconds — here's how to build stealth and word games on a lightweight HTML5 Canvas without a multi-megabyte WebGL bundle."
+ },
+ "https://dev.to/suwanliu/building-two-gothic-simulation-games-on-one-zero-dependency-skeleton-with-kiro-kiroween-2026-2alb": {
+  "zh_title": "用 Kiro 在一套零依赖骨架上做出两款哥特模拟游戏（Kiroween 2026）",
+  "zh_oneliner": "Kiroween 2026 黑客松作品：同一套零依赖代码骨架长出两款哥特风模拟游戏，源码已开源。",
+  "en_title": "Building Two Gothic Simulation Games on One Zero-Dependency Skeleton with Kiro (Kiroween 2026)",
+  "en_oneliner": "A Kiroween 2026 hackathon entry: two gothic simulation games grown from a single zero-dependency skeleton, with the source code open on GitHub."
+ },
+ "https://www.pocketgamer.biz/7697497": {
+  "zh_title": "“开发开始前发现问题要好得多”：乐高数字游戏负责人谈小团队如何交付大功能",
+  "zh_oneliner": "乐高数字游戏负责人 Vera Zaitceva 分享小团队经验：花六个月做的功能上线几周就被砍的教训，以及如何在开工前验证方向。",
+  "en_title": "\"It's much better to find out before development starts\": How LEGO Digital Play's Vera Zaitceva ships big features with a small team",
+  "en_oneliner": "LEGO Digital Play lead Vera Zaitceva on shipping big features with a small team — and why finding problems before development starts beats months of wasted work."
+ },
+ "https://mcvuk.com/business-news/guest-post-ai-wont-save-your-studio-ignoring-it-wont-either": {
+  "zh_title": "[客座文章] AI 救不了你的工作室，无视它也不行",
+  "zh_oneliner": "给工作室负责人的提醒：AI 既不是万能解药，也不是可以装作不存在的东西，关键在于如何在炒作与恐惧之间找到务实用法。",
+  "en_title": "[Guest post] AI Won’t Save Your Studio. Ignoring It Won’t Either.",
+  "en_oneliner": "A guest post for studio leaders: AI won't save your studio, but ignoring it won't work either — how to find a practical path between the hype and the fear."
  }
 }
