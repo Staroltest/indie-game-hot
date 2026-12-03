@@ -37588,5 +37588,71 @@
   "zh_oneliner": "环形世界殖民建造新作《Arc of Icarus》让玩家一边迁徙一边经营聚落，在冰封末世逼近时守护一片小小绿洲、培育自己的文化。",
   "en_title": "Ringworld colony builder Arc of Icarus challenges you to raise a culture inside a tiny green oasis while tramping away from an icy apocalypse",
   "en_oneliner": "Arc of Icarus is a ringworld colony builder about raising a culture inside a tiny green oasis while fleeing an icy apocalypse — a migration-centred take on the Civ-like formula."
+ },
+ "http://www.chuapp.com/article/291811.html": {
+  "zh_title": "在《王者荣耀世界》S2 里，“事业粉”看到了什么？",
+  "zh_oneliner": "《王者荣耀世界》S2 赛季上线，新剧情与新英雄获得玩家好评，文章借“事业粉”群体的催更与玩梗，聊了这款游戏与核心玩家之间少见的共建关系。",
+  "en_title": "What did the \"career fans\" see in Honor of Kings: World Season 2?",
+  "en_oneliner": "Honor of Kings: World launched its Season 2 with new story content and heroes that players received well, and the piece looks at the unusually close co-building relationship between the game and its most invested fans."
+ },
+ "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time": {
+  "zh_title": "RTX 5070 这次真的成了最受欢迎的显卡",
+  "zh_oneliner": "Steam 硬件调查显示 RTX 5070 第二次登上最受欢迎显卡榜首，这次数据站得住脚，主流玩家硬件配置的变化值得开发者留意。",
+  "en_title": "The RTX 5070 is the most popular graphics card right now, for really reals this time",
+  "en_oneliner": "The Steam hardware survey shows the RTX 5070 topping the most popular graphics card chart for a second time, and this time the numbers hold up, a shift in mainstream player hardware worth noting."
+ },
+ "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging": {
+  "zh_title": "曝 Rockstar 员工投票反对工会承认，GTA 6 奖金担忧是因素之一",
+  "zh_oneliner": "彭博的报道披露，Rockstar 英国员工以 1163 票反对工会承认，GTA 6 奖金前景与对工会能力的疑虑都影响了投票结果。",
+  "en_title": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging",
+  "en_oneliner": "A Bloomberg report sheds light on Rockstar UK staff voting against union recognition by 1,163 votes, with GTA 6 bonus prospects and doubts about the union's capabilities both shaping the outcome."
+ },
+ "https://dev.to/aydn_meydaniolu_915dea6/what-broke-when-i-packaged-20-ai-made-html5-games-for-itchio-4ppl": {
+  "zh_title": "把 20 款 AI 生成的 HTML5 游戏打包上架 itch.io 时踩了哪些坑",
+  "zh_oneliner": "作者复盘用 AI 游戏生成器批量做小游戏再打包上传 itch.io 的全过程，看似十分钟的活，实际处处是坑。",
+  "en_title": "What broke when I packaged 20 AI-made HTML5 games for itch.io",
+  "en_oneliner": "The author walks through packaging 20 AI-generated HTML5 games for itch.io, a job that sounded like ten minutes of zipping and uploading but broke in unexpected places throughout."
+ },
+ "https://dev.to/aydn_meydaniolu_915dea6/text-to-game-in-three-http-requests-a-tower-defense-game-from-curl-3d33": {
+  "zh_title": "三行 HTTP 请求：用 curl 把一句话变成塔防游戏",
+  "zh_oneliner": "不用聊天界面也能生成游戏，只要会发 POST 请求，就能从一句话得到可玩的 HTML5 游戏，还能接进 Discord 机器人按消息出游戏。",
+  "en_title": "Text to game in three HTTP requests: a tower defense game from curl",
+  "en_oneliner": "You do not need a chat UI to generate a game: if you can send a POST request, you can turn a sentence into a playable HTML5 game, and even wire it into a Discord bot that makes a game per message."
+ },
+ "https://dev.to/aydn_meydaniolu_915dea6/make-a-playable-browser-game-from-claude-cursor-or-vs-code-with-one-mcp-server-2k4h": {
+  "zh_title": "一个 MCP 服务器，让 Claude、Cursor 或 VS Code 直接产出可玩的浏览器游戏",
+  "zh_oneliner": "作者用一个 MCP 服务器把 AI 编程助手变成游戏生产线，不用等代码导出再手动部署，边写代码边拿到能在手机上打开的游戏链接。",
+  "en_title": "Make a playable browser game from Claude, Cursor or VS Code with one MCP server",
+  "en_oneliner": "With one MCP server, an AI coding assistant becomes a game production line: instead of waiting for a code dump to wire up and host, you get a link you can open on your phone while you keep coding."
+ },
+ "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00": {
+  "zh_title": "PS5 又推系统更新，索尼继续封堵越狱",
+  "zh_oneliner": "索尼再次推送 PS5 系统软件更新，距上一次仅数周，仍以安全与稳定性为主，继续与越狱手段较劲。",
+  "en_title": "Another PlayStation 5 system update has just gone live as Sony continues its fight against jailbreaks",
+  "en_oneliner": "Sony has rolled out yet another PS5 system software update just weeks after the last one, again focused on security and stability as it keeps pushing back against jailbreaks."
+ },
+ "https://nordicgame.com/nordic-game-trailer-park-5-small-teams-and-solo-devs-worth-watching": {
+  "zh_title": "Nordic Game Trailer Park 第五期：值得关注的小团队与独立开发者",
+  "zh_oneliner": "北欧游戏大会的推介栏目第五期上线，集中展示来自北欧国家的新作，聚光灯落在五支值得留意的小团队与独立开发者身上。",
+  "en_title": "Nordic Game Trailer Park 5 – Small Teams and Solo Devs Worth Watching",
+  "en_oneliner": "The fifth edition of Nordic Game's showcase series highlights new and upcoming games from the Nordic countries, putting the spotlight on small teams and solo developers worth watching."
+ },
+ "https://dev.to/samellis/the-eight-questions-to-answer-before-you-plan-a-photo-scavenger-hunt-41g3": {
+  "zh_title": "策划照片寻宝活动前要先回答的八个问题",
+  "zh_oneliner": "作者列出策划照片寻宝活动前必须想清楚的八个问题，从参与方式到评分规则，帮组织者把活动流程一次理顺。",
+  "en_title": "The eight questions to answer before you plan a photo scavenger hunt",
+  "en_oneliner": "The author lists eight questions to settle before planning a photo scavenger hunt, from how people take part to how entries are scored, so organizers can get the whole flow straight in one pass."
+ },
+ "https://80.lv/articles/rockstar-co-founder-is-developing-new-satirical-open-world-game": {
+  "zh_title": "Rockstar 联合创始人正在开发一款新的讽刺开放世界游戏",
+  "zh_oneliner": "Rockstar 联合创始人 Dan Houser 的新工作室正在打造一款讽刺题材开放世界游戏，业界对这位 GTA 叙事主笔的下一部作品颇为期待。",
+  "en_title": "Rockstar Co-Founder Is Developing New \"Satirical\" Open-World Game",
+  "en_oneliner": "Rockstar co-founder Dan Houser's new studio is working on a satirical open-world game, and the industry is watching closely to see what the GTA narrative lead does next."
+ },
+ "https://www.gameres.com/901203783.html": {
+  "zh_title": "库洛多人共斗新游全球首曝，《不完全燃烧》有多“库”",
+  "zh_oneliner": "库洛全球首曝多人共斗新游《不完全燃烧》，文章从玩法与美术风格出发，拆解这款新作身上浓浓的库洛烙印。",
+  "en_title": "Kuro's new multiplayer co-op game revealed worldwide: how \"Kuro\" is Incomplete Combustion?",
+  "en_oneliner": "Kuro Games has revealed its new multiplayer co-op title Incomplete Combustion worldwide, and the piece breaks down how its gameplay and art style carry the studio's unmistakable signature."
  }
 }
