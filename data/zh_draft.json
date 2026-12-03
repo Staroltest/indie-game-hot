@@ -37228,5 +37228,35 @@
   "zh_oneliner": "一份 GTA 6 载具指南，告诉玩家在哪里能找到 Benefactor Dubsta 这辆车。",
   "en_title": "How to get the Benefactor Dubsta in GTA 6",
   "en_oneliner": "A GTA 6 vehicle guide showing players where to find the Benefactor Dubsta."
+ },
+ "https://dev.to/selestinskiy/how-i-fixed-z-fighting-across-45-procedural-3d-toys-in-threejs-tinker-shelf-v101-382p": {
+  "zh_title": "我如何修复 45 个程序化 3D 玩具的 Z-Fighting 问题（Tinker Shelf v1.0.1）",
+  "zh_oneliner": "作者分享用 Three.js 打造 45 个程序化 3D 玩具解谜游戏时，解决深度冲突闪烁的实战经验。",
+  "en_title": "How I Fixed Z-Fighting Across 45 Procedural 3D Toys in Three.js (Tinker Shelf v1.0.1)",
+  "en_oneliner": "The author shares hands-on lessons from fixing depth-fighting flicker while building a puzzle game with 45 procedural 3D toys in Three.js."
+ },
+ "https://dev.to/alviny/what-the-nikke-launcher-incident-reveals-about-cdn-and-game-delivery-security-41l0": {
+  "zh_title": "NIKKE 启动器事件揭示了 CDN 与游戏分发安全问题",
+  "zh_oneliner": "从 NIKKE PC 启动器事件出发，剖析官方渠道下载的签名启动器如何在运行时被污染，提醒开发者审视分发链路的安全。",
+  "en_title": "What the NIKKE Launcher Incident Reveals About CDN and Game Delivery Security",
+  "en_oneliner": "Starting from the NIKKE PC launcher incident, the piece examines how a signed launcher from an official source can still pull in compromised code at runtime, and urges developers to audit their delivery chain."
+ },
+ "https://www.nintendolife.com/news/2026/12/yo-kai-watch-4-localisation-was-serious-ex-level-5-employee-explains-why-the-fourth-entry-got-cancelled-in-the-west": {
+  "zh_title": "《妖怪手表 4》本地化曾“认真推进”——前 Level-5 员工解释第四作缘何取消西方发行",
+  "zh_oneliner": "前 Level-5 员工回顾《妖怪手表 4》西方本地化一度认真推进的内情，以及最终取消背后的具体原因。",
+  "en_title": "Yo-kai Watch 4 Localisation Was \"Serious\" - Ex Level-5 Employee Explains Why The Fourth Entry Got Cancelled In The West",
+  "en_oneliner": "A former Level-5 employee looks back at how seriously Yo-kai Watch 4's Western localisation was once pursued — and the specific reason it was ultimately cancelled."
+ },
+ "https://dev.to/weirdcodesofficial/devlog-set-english-as-the-default-language-29e4": {
+  "zh_title": "开发日志：把英语设为默认语言",
+  "zh_oneliner": "开发者记录为游戏 MOKSHA 把默认语言改成英语的过程，以及语言切换行为随之做的调整。",
+  "en_title": "Devlog: Set English as the Default Language",
+  "en_oneliner": "A developer logs switching their game MOKSHA to English by default and the toggle-behaviour tweaks that came with it."
+ },
+ "https://gamedev.net/blogs/entry/2298793-weather-and-time-of-day-in-a-small-open-world-game-six-performance-decisions-for-us-indie-teams": {
+  "zh_title": "小型开放世界游戏的天气与昼夜系统：六个性能决策",
+  "zh_oneliner": "昼夜循环和天气能让小开放世界立刻生动，也最容易悄悄吃掉帧时间，作者给出六个兼顾氛围与性能的做法。",
+  "en_title": "Weather and Time-of-Day in a Small Open-World Game: Six Performance Decisions for US Indie Teams",
+  "en_oneliner": "Day-night cycles and weather make a small open world feel alive — and can quietly eat frame time — so the author offers six ways to keep the atmosphere without losing performance."
  }
 }
