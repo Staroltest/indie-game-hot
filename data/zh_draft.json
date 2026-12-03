@@ -36880,5 +36880,95 @@
   "zh_oneliner": "GameStop 将拍卖《Game Informer》多年积累的近 1.5 万件藏品与硬件，前员工希望这些资料能回到杂志人手中。",
   "en_title": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'",
   "en_oneliner": "GameStop is auctioning the Game Informer Vault, nearly 15,000 pieces of memorabilia and hardware collected over the magazine's run, while former staff ask for the collection to be donated or returned."
+ },
+ "https://www.gcores.com/articles/223023": {
+  "zh_title": "EA《漫威钢铁侠》12月4日发布首支正式预告片",
+  "zh_oneliner": "Motive 工作室打造的第三人称动作冒险游戏《漫威钢铁侠》将于 12 月 4 日放出首支正式预告片，确认登陆 PS5、Xbox Series 与 PC，发售时间待定。",
+  "en_title": "EA's Marvel's Iron Man to Reveal First Official Trailer on December 4",
+  "en_oneliner": "Motive's third-person action-adventure Marvel's Iron Man gets its first official trailer on December 4, confirmed for PS5, Xbox Series and PC with no release date yet."
+ },
+ "https://www.gcores.com/articles/222979": {
+  "zh_title": "均分 84：《战锤40K：战争黎明4》媒体评分汇总",
+  "zh_oneliner": "回归即时战略根源的《战锤40K：战争黎明4》今日发售，Metacritic 均分 84 分，四个阵营各有完整战役，PC Gamer 给出 93 分的高评价。",
+  "en_title": "Average 84: Warhammer 40,000: Dawn of War IV Review Roundup",
+  "en_oneliner": "Dawn of War IV returns to the series' real-time strategy roots at launch with an 84 average on Metacritic, four factions each with a full campaign, and a 93 from PC Gamer."
+ },
+ "https://www.gcores.com/articles/223022": {
+  "zh_title": "《腐烂国度3》将于 2027 年 3 月 2 日开启抢先体验",
+  "zh_oneliner": "与微软分道扬镳后，Undead Labs 的开放世界丧尸生存游戏《腐烂国度3》改由 Secret Mode 发行，将于 2027 年 3 月 2 日开启抢先体验，未来仍会加入 Xbox Game Pass。",
+  "en_title": "State of Decay 3 Enters Early Access on March 2, 2027",
+  "en_oneliner": "After parting ways with Microsoft, Undead Labs' open-world zombie survival game State of Decay 3 will enter early access on March 2, 2027 under publisher Secret Mode, and is still set to join Xbox Game Pass later."
+ },
+ "http://www.gamelook.com.cn/2026/12/607782": {
+  "zh_title": "买量不如卖量？腾讯海外休闲工作室 Miniclip 推出广告平台，多家休闲大佬跟进",
+  "zh_oneliner": "买量成本持续走高之际，腾讯海外休闲工作室 Miniclip 推出自有广告平台转做卖量，多家休闲厂商也在跟进，休闲游戏的变现模式正在转向。",
+  "en_title": "Buying Users vs. Selling Ads? Tencent's Overseas Casual Studio Miniclip Launches an Ad Platform, and Rivals Follow",
+  "en_oneliner": "As user-acquisition costs keep climbing, Tencent's overseas casual studio Miniclip has launched its own ad platform to sell inventory instead, with several casual-game rivals following suit as monetization shifts."
+ },
+ "https://dev.to/harshstudios/designing-a-logic-puzzle-with-hints-that-teach-instead-of-spoil-29a7": {
+  "zh_title": "设计逻辑解谜游戏的提示：教会玩家，而不是剧透答案",
+  "zh_oneliner": "以离线解谜应用 Crownfall 为例，讲如何设计“教人推理而不是直接给答案”的提示系统，让玩家卡关后真正学会解法。",
+  "en_title": "Designing a Logic Puzzle With Hints That Teach Instead of Spoil",
+  "en_oneliner": "Using the offline puzzle app Crownfall as an example, it shows how to design hints that teach players to reason instead of handing them the answer, so getting unstuck actually builds skill."
+ },
+ "https://dev.to/cutpathcad/free-browser-cad-generator-for-laser-cnc-board-game-inserts-sleeved-card-trays-42deg-dice-towers-1d2c": {
+  "zh_title": "免费浏览器 CAD 生成器：激光切割与 CNC 桌游收纳、卡套托盘与 42° 骰塔（DXF 导出）",
+  "zh_oneliner": "免费的浏览器端参数化 CAD 工具 CutPath CAD 可一键生成桌游收纳盒、卡套托盘与 42° 骰塔等激光切割与 CNC 图纸，直接导出 DXF，不用再手工改矢量文件。",
+  "en_title": "Free Browser CAD Generator for Laser & CNC Board Game Inserts, Sleeved Card Trays & 42 Dice Towers (DXF)",
+  "en_oneliner": "CutPath CAD is a free browser-based parametric CAD tool that generates laser-cut and CNC-ready board game inserts, sleeved card trays and 42° dice towers, exporting DXF files without hand-editing vectors."
+ },
+ "https://www.nintendolife.com/news/2026/12/video-rayman-legends-retold-side-by-side-graphics-comparison-switch-2-ps5-xbox": {
+  "zh_title": "视频：《雷曼传奇：重制版》Switch 2、PS5、Xbox 画质横向对比",
+  "zh_oneliner": "《雷曼传奇：重制版》本周发售，ElAnalistDeBits 放出 Switch 2、PS5 与 Xbox Series X|S 三平台画质横向对比，Switch 2 版掌机与主机模式均能稳定 60 帧。",
+  "en_title": "Video: Rayman Legends: Retold Side-By-Side Graphics Comparison (Switch 2, PS5, Xbox)",
+  "en_oneliner": "Rayman Legends Retold launches this week, and ElAnalistDeBits compares Switch 2, PS5 and Xbox Series X|S side by side, with the Switch 2 version holding a solid 60fps docked and handheld."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging": {
+  "zh_title": "拒绝加入工会的 Rockstar 员工称对现状满意，对部分工会宣传感到失望",
+  "zh_oneliner": "Rockstar 工会投票未通过，投反对票的员工表示对工作条件满意，并对部分工会宣传感到失望，投票时机与对 GTA 6 奖金的担忧也是影响因素。",
+  "en_title": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
+  "en_oneliner": "After Rockstar's union vote failed, employees who voted against it say they are happy with working conditions and disappointed by some union messaging, with timing and concerns over GTA 6 bonuses also shaping the outcome."
+ },
+ "http://www.gamelook.com.cn/2026/12/607788": {
+  "zh_title": "Supercell CEO访谈：“AI时代不需要200万款新游戏，而是10款精品”",
+  "zh_oneliner": "在 Slush 大会上，Supercell CEO Ilkka Paananen 谈 AI 时代的游戏开发，认为行业需要的不是 200 万款新游戏，而是 10 款精品。",
+  "en_title": "Supercell CEO Interview: \"The AI Era Doesn't Need 2 Million New Games, It Needs 10 Great Ones\"",
+  "en_oneliner": "At Slush, Supercell CEO Ilkka Paananen shared his view on AI-era game development, arguing the industry needs 10 great games rather than 2 million new ones."
+ },
+ "https://www.gameres.com/901203774.html": {
+  "zh_title": "更专业更有趣｜八位堂杯·街霸同盟赛观赛渠道现已火热开启",
+  "zh_oneliner": "首届八位堂杯·街霸同盟赛 2026 年度总决赛将于 12 月 12 日在深圳举办，采用跨圈组队赛制，现场设多重互动环节，观赛渠道现已开启。",
+  "en_title": "8BitDo Cup Street Fighter Alliance Tournament Finals: More Pro, More Fun — Viewing Channels Now Open",
+  "en_oneliner": "The first 8BitDo Cup Street Fighter Alliance Tournament grand final takes place in Shenzhen on December 12, with cross-community team matches and interactive on-site events, and viewing channels are now open."
+ },
+ "https://www.gameres.com/901203773.html": {
+  "zh_title": "时之笛因何伟大？28年前它确立了3D游戏成熟的发展范本",
+  "zh_oneliner": "《塞尔达传说：时之笛》虽非多项 3D 机制的首创者，却把当时的 3D 技术成果整合成成熟的发展范本，厘清了 3D 游戏相对 2D 的核心优势，深刻影响了后世的游戏开发。",
+  "en_title": "Why Is Ocarina of Time Great? 28 Years Ago It Set the Mature Template for 3D Games",
+  "en_oneliner": "Though not the first to invent many 3D mechanics, The Legend of Zelda: Ocarina of Time fused the era's 3D techniques into a mature template, clarifying what 3D games could do beyond 2D and shaping game development ever since."
+ },
+ "https://www.gameres.com/901203772.html": {
+  "zh_title": "《ROB RUN》速评：以金钱驱动的快节奏劫掠沙盒",
+  "zh_oneliner": "《ROB RUN》是一款以金钱驱动的快节奏劫掠沙盒射击游戏，速评解析其玩法架构与核心设计，也指出单人体验差、外挂与后期内容不足等问题。",
+  "en_title": "ROB RUN Quick Review: A Fast-Paced Money-Driven Looting Sandbox",
+  "en_oneliner": "ROB RUN is a fast-paced looting sandbox shooter built around money-driven progression, and this quick review breaks down its design while flagging weak solo play, cheaters and thin late-game content."
+ },
+ "http://www.gamelook.com.cn/2026/12/607806": {
+  "zh_title": "TGA玩家之声首轮提名公布：《影之刃零》入围，《原神》《鸣潮》在列！",
+  "zh_oneliner": "2026 年 TGA 玩家之声首轮投票开启，主办方从全年作品中筛出 30 款候选交由全球玩家投票，《影之刃零》入围，《原神》《鸣潮》也在列。",
+  "en_title": "TGA Players' Voice First-Round Nominees Announced: Phantom Blade Zero In, Genshin Impact and Wuthering Waves Listed",
+  "en_oneliner": "Voting has opened for the 2026 TGA Players' Voice award, with 30 nominees chosen from the year's releases and decided entirely by global player votes, including Phantom Blade Zero, Genshin Impact and Wuthering Waves."
+ },
+ "http://www.gamelook.com.cn/2026/12/607785": {
+  "zh_title": "游戏太多，Steam取消2027年2月新品节，开发者怒斥：“砍了所有人的腿”",
+  "zh_oneliner": "Valve 取消了 2027 年 2 月的 Steam 新品节，原因是游戏数量太多，有开发者直言此举“砍了所有人的腿”，新品曝光机会再被压缩。",
+  "en_title": "Too Many Games: Steam Cancels February 2027 Next Fest, Developers Fume: \"It Cuts Everyone's Legs Off\"",
+  "en_oneliner": "Valve has cancelled the February 2027 Steam Next Fest, citing the sheer volume of games, and developers are furious, with one saying it cuts everyone's legs off as a key discovery window disappears."
+ },
+ "https://www.youxituoluo.com/535111.html": {
+  "zh_title": "250 亿美元买量大战之外：86 亿小时直播里，新游出海的下一个发现渠道",
+  "zh_oneliner": "买量支出已达 250 亿美元且素材内卷加剧之际，这篇文章以 GTA 6 发售首日 Twitch 331 万人同时观看为例，讲直播正在成为新游出海的下一个发现渠道。",
+  "en_title": "Beyond the $25 Billion User-Acquisition War: The Next Discovery Channel for Games Going Global, Inside 8.6 Billion Hours of Livestreams",
+  "en_oneliner": "With global user-acquisition spend at $25 billion and ad creatives churning faster than ever, this piece uses GTA 6's 3.31 million concurrent Twitch viewers on launch day to argue livestreaming is becoming the next discovery channel for games going global."
  }
 }
