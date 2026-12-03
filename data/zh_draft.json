@@ -38374,5 +38374,35 @@
   "zh_oneliner": "GTA 6 里出现了一辆致敬《罪恶都市》的古巴 Hermes 老爷车，造型直接回溯到系列经典，喜欢复古车设计的开发者可以留意它的还原细节。",
   "en_title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
   "en_oneliner": "GTA 6 features a Cuban Hermes classic car that throws back to Vice City, a nostalgic design detail worth a look for developers interested in retro vehicle styling."
+ },
+ "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract": {
+  "zh_title": "动视 QA 测试员赢得胜利：工会合同正式获批",
+  "zh_oneliner": "动视 QA 团队历经三年谈判拿下首份工会合同，薪资与工作条件双双改善，给同行工作室打了个样。",
+  "en_title": "Activision QA testers win a victory with a ratified union contract",
+  "en_oneliner": "After three years of organizing, Activision's QA testers ratified their first union contract, improving pay and working conditions — a signal to other studios."
+ },
+ "https://www.rockpapershotgun.com/german-ubisoft-employees-pen-scathing-open-letter-over-the-studios-rto-mandate-claiming-staff-were-discouraged-from-taking-legal-action-against-the-company": {
+  "zh_title": "德国育碧员工发表公开信，抗议强制返岗令并称公司阻挠员工维权",
+  "zh_oneliner": "育碧德国员工联名发声，指控公司以强制返岗施压、劝阻员工寻求法律途径，揭开大厂裁员潮下劳资关系的另一面。",
+  "en_title": "German Ubisoft employees pen scathing open letter over the studio's RTO mandate, claiming staff were \"discouraged from taking legal action against\" the company",
+  "en_oneliner": "Ubisoft's German staff published an open letter condemning the studio's return-to-office mandate and alleging workers were discouraged from seeking legal recourse."
+ },
+ "https://dev.to/shokkontent__df8fcbc5e/i-built-void-slash-a-90-second-sumi-e-ink-samurai-roguelite-running-directly-inside-a-telegram-8i": {
+  "zh_title": "我做了 VOID SLASH：一款 90 秒水墨武士 Roguelite，直接跑在 Telegram 小程序里",
+  "zh_oneliner": "作者把一款 90 秒水墨风武士 Roguelite 塞进 Telegram 小程序，分享了在聊天应用里做可玩游戏的实战经验。",
+  "en_title": "I built VOID SLASH — a 90-second Sumi-e ink samurai roguelite running directly inside a Telegram Mini App",
+  "en_oneliner": "The author built a 90-second Sumi-e ink samurai roguelite that runs entirely inside a Telegram Mini App, sharing lessons from shipping a playable game inside a chat app."
+ },
+ "https://dev.to/katarsigames/roguegods-is-out-our-vr-deckbuilder-where-every-card-becomes-real-in-your-hands-584j": {
+  "zh_title": "RogueGods 已发售：VR 卡牌构筑游戏，每张牌都能握在手里变成武器",
+  "zh_oneliner": "希腊神话 Roguelike 卡牌构筑游戏 RogueGods 登陆 Meta Quest，抽到的每张牌都能在手中化作真实武器，值得 VR 开发者参考。",
+  "en_title": "RogueGods is out: our VR deckbuilder where every card becomes real in your hands",
+  "en_oneliner": "The Greek-mythology roguelike deckbuilder RogueGods has launched on Meta Quest, where every drawn card becomes a weapon in your hands."
+ },
+ "https://80.lv/articles/this-awesome-3d-hollow-knight-fan-art-looks-like-a-2d-artwork": {
+  "zh_title": "这组 3D 空洞骑士同人美术，看起来像 2D 画作",
+  "zh_oneliner": "作者以《空洞骑士：丝之歌》资料片为灵感做了 3D 场景，却画出了 2D 手绘质感，适合想学风格化渲染的开发者参考。",
+  "en_title": "This Awesome 3D Hollow Knight Fan Art Looks Like a 2D Artwork",
+  "en_oneliner": "Inspired by the Sea of Sorrow expansion, this 3D Hollow Knight fan scene reads like a 2D painting — a useful reference for developers exploring stylized rendering."
  }
 }
