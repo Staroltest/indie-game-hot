@@ -37438,5 +37438,41 @@
   "zh_oneliner": "给工作室负责人的提醒：AI 既不是万能解药，也不是可以装作不存在的东西，关键在于如何在炒作与恐惧之间找到务实用法。",
   "en_title": "[Guest post] AI Won’t Save Your Studio. Ignoring It Won’t Either.",
   "en_oneliner": "A guest post for studio leaders: AI won't save your studio, but ignoring it won't work either — how to find a practical path between the hype and the fear."
+ },
+ "https://unity.com/blog/ai-plc-testing-unity-digital-twin": {
+  "zh_title": "当 AI 能测试你的机器软件时会发生什么？",
+  "zh_oneliner": "Unity 数字孪生结合 AI 调整 PLC 代码，在真实机器造出来之前先用仿真物理验证控制逻辑。",
+  "en_title": "What happens when AI can test your machine software?",
+  "en_oneliner": "A Unity-based digital twin lets AI tune PLC code and test it against modeled machine physics before the real machine exists."
+ },
+ "https://dev.to/oreldamari/shrinking-a-local-cs2-demo-analyzer-from-239-mb-electron-to-36-mb-with-rust-tauri-v2-and-40a1": {
+  "zh_title": "用 Rust、Tauri v2 与 demoparser2 把本地 CS2 Demo 分析器从 239 MB（Electron）瘦身到 36 MB",
+  "zh_oneliner": "作者把 Electron 版 CS2 录像分析工具用 Rust 与 Tauri v2 重写，体积从 239 MB 压到 36 MB，并分享了 demoparser2 的解析实践。",
+  "en_title": "Shrinking a Local CS2 Demo Analyzer from 239 MB (Electron) to 36 MB with Rust, Tauri v2, and demoparser2",
+  "en_oneliner": "The author rewrote a local CS2 demo analyzer from Electron to Rust and Tauri v2, shrinking it from 239 MB to 36 MB with demoparser2."
+ },
+ "https://dev.to/viyozc/an-unofficial-fan-guide-to-fortnite-infinite-season-1-not-affiliated-with-epic-games-3b1i": {
+  "zh_title": "《Fortnite Infinite》第一赛季非官方同人指南（与 Epic Games 无关）",
+  "zh_oneliner": "一份玩家自制的 Fortnite 同人赛季指南，与开发关系不大，仅供对同人项目感兴趣的读者参考。",
+  "en_title": "An Unofficial Fan Guide to Fortnite Infinite Season 1 (Not Affiliated With Epic Games)",
+  "en_oneliner": "An unofficial fan-made guide to Fortnite Infinite Season 1, unrelated to Epic Games and of limited interest to developers."
+ },
+ "https://dev.to/viyozc/turn-a-height-map-or-photo-into-opengl-and-directx-normal-maps-in-the-browser-1264": {
+  "zh_title": "在浏览器里把高度图或照片转成 OpenGL 与 DirectX 法线贴图",
+  "zh_oneliner": "一个浏览器小工具：上传高度图或照片即可生成 OpenGL 与 DirectX 两种格式的法线贴图，省去建模软件里的烘焙步骤。",
+  "en_title": "Turn a Height Map or Photo Into OpenGL and DirectX Normal Maps in the Browser",
+  "en_oneliner": "A browser tool that turns a height map or photo into normal maps for both OpenGL and DirectX, skipping the bake step in modeling software."
+ },
+ "https://dev.to/viyozc/seven-timed-engineering-prompts-a-7000-m-climb-and-no-account-required-1gck": {
+  "zh_title": "七道限时工程问答、一场 7000 米攀登，无需注册",
+  "zh_oneliner": "一组以攀登为主题的限时工程小测验，用稀有度而非对错来评分，适合想换换脑子的开发者随手一试。",
+  "en_title": "Seven Timed Engineering Prompts, a 7,000 m Climb, and No Account Required",
+  "en_oneliner": "A climbing-themed set of seven timed engineering prompts scored by rarity rather than right or wrong, a quick brain-teaser for developers."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists": {
+  "zh_title": "Rockstar 曾想让 GTA 6 像 GTA 5 一样有三位主角，直到灵光一现才改主意",
+  "zh_oneliner": "Rockstar 透露 GTA 6 最初也打算用三主角结构，直到确立 Jason 与 Lucia 的爱情故事这一核心才推翻重来。",
+  "en_title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
+  "en_oneliner": "Rockstar reveals GTA 6 was originally planned with three protagonists like GTA 5, until the love story between Jason and Lucia became its defining core."
  }
 }
