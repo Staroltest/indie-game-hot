@@ -37810,5 +37810,41 @@
   "zh_oneliner": "AppMagic 数据盘点 11 月手游下载与收入榜，王者荣耀让出榜首，PUBG Mobile 新版本强势冲榜，整体市场创下七年来最差月份。",
   "en_title": "November 2026 mobile game charts: Honor of Kings dethroned, PUBG Mobile Flash flies high, and mobile’s 'worst' month in seven years",
   "en_oneliner": "AppMagic data breaks down November's mobile download and revenue charts, with Honor of Kings dethroned, PUBG Mobile Flash surging, and the market posting its weakest month in seven years."
+ },
+ "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch": {
+  "zh_title": "Sensor Tower：GTA 6 发售 11 天后，PS 平台其他游戏玩家数跌 38%，Xbox 跌 25%",
+  "zh_oneliner": "Sensor Tower 估算 GTA 6 发售后其他游戏的玩家明显流失，PlayStation 跌 38%、Xbox 跌 25%，《使命召唤》的跌幅在两平台分别达到 56% 与 48%，独立开发者发新游要避开这类大作窗口。",
+  "en_title": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
+  "en_oneliner": "Sensor Tower estimates that player counts for other games fell sharply after GTA 6 launched — down 38% on PlayStation and 25% on Xbox, with Call of Duty down 56% and 48% respectively — a reminder for indie developers to avoid launching in a blockbuster window."
+ },
+ "https://www.pocketgamer.biz/miniclip-ceo-saad-choudri-confirmed-for-pgc-london": {
+  "zh_title": "Miniclip 首席执行官 Saad Choudri 确认出席伦敦 PGC 大会",
+  "zh_oneliner": "Miniclip 首席执行官 Saad Choudri 将在一月伦敦 Pocket Gamer Connects 大会上演讲，自 2021 年底上任以来他主导了这家休闲游戏公司的转型。",
+  "en_title": "Miniclip CEO Saad Choudri confirmed for PGC London",
+  "en_oneliner": "Miniclip CEO Saad Choudri will speak at Pocket Gamer Connects London in January, joining the speaker lineup after leading the casual games company since late 2021."
+ },
+ "https://80.lv/articles/dragon-age-the-veilguard-s-rook-was-supposed-to-lead-a-new-game-trilogy": {
+  "zh_title": "《龙腾世纪：影障守护者》主角 Rook 本是新三部曲的领衔者",
+  "zh_oneliner": "前 BioWare 执行制作人 Mark Darrah 透露，Rook 原本要领衔一个新三部曲，这也解释了为什么这个角色在《影障守护者》里显得天真又犹豫。",
+  "en_title": "Dragon Age: The Veilguard's Rook Was Supposed to Lead a New Game Trilogy",
+  "en_oneliner": "Former BioWare executive producer Mark Darrah revealed that Rook was meant to lead a new trilogy, which explains why the character feels so naive and unsure in The Veilguard."
+ },
+ "https://dev.to/alwaysaladdin/how-a-multilingual-game-guide-keeps-beta-observations-traceable-3db9": {
+  "zh_title": "多语言游戏指南如何让 Beta 测试观察结果可追溯",
+  "zh_oneliner": "一篇玩家指南即使内容正确，也可能因没标明信息来源而误导读者，作者以邻居目击与官方公告为例，讲如何区分不同可信度的说法。",
+  "en_title": "How a multilingual game guide keeps beta observations traceable",
+  "en_oneliner": "A player guide can be correct yet still mislead readers when it omits where each claim came from; the author uses a Neighbor sighting and an official announcement to show how to separate claims by credibility."
+ },
+ "https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie": {
+  "zh_title": "《愤怒的小鸟》进军《堡垒之夜》《Roblox》等平台，第三部电影在即",
+  "zh_oneliner": "Rovio 把《愤怒的小鸟》带进《堡垒之夜》《Roblox》等更多平台并筹备新体验，为系列第三部电影的上映预热。",
+  "en_title": "Angry Birds expands to Fortnite, Roblox and more ahead of third movie",
+  "en_oneliner": "Rovio is bringing Angry Birds to Fortnite, Roblox, Nex Playground and Imagine Island with new experiences planned, as the franchise prepares for its third movie."
+ },
+ "https://www.blendernation.com/2026/12/03/collada-dae-import-and-export-for-blender-5-with-beamng-drive-vehicle-support": {
+  "zh_title": "Blender 5 的 Collada（.dae）导入导出回来了，还支持 BeamNG.drive 载具",
+  "zh_oneliner": "Blender 5.0 移除了内置的 Collada（.dae）导入导出功能，这个免费扩展把它带了回来，并附带 BeamNG.drive 载具支持。",
+  "en_title": "Collada (.dae) import and export for Blender 5, with BeamNG.drive vehicle support",
+  "en_oneliner": "Blender 5.0 removed the built-in Collada (.dae) importer and exporter; this free extension brings them back, with BeamNG.drive vehicle support."
  }
 }
