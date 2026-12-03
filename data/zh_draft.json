@@ -38770,5 +38770,191 @@
   "zh_oneliner": "这款动作游戏让玩家扮演影子刺客改写凯撒遇刺的历史，2027 年第四季度进 Steam 抢先体验，历史改写题材的切入点颇有新意。",
   "en_title": "Prevent the murder of Rome’s most famous ruler as a mystical shadow assassin in DarkShaper: Caesar",
   "en_oneliner": "This action game casts players as a mystical shadow assassin rewriting Caesar's assassination, coming to Steam Early Access in Q4 2027 — a fresh angle on alternate-history storytelling."
+ },
+ "https://www.pcgamer.com/games/strategy/thief-reign-of-ash-is-a-tactical-deckbuilding-spin-on-the-classic-stealth-series-from-some-of-its-original-creators": {
+  "zh_title": "Thief: Reign of Ash 换上战术卡牌玩法：潜行经典原班人马的新作",
+  "zh_oneliner": "经典潜行系列的新作改走战术卡牌路线，由部分原班创作者操刀，值得留意它如何把潜行系统重做成卡牌玩法。",
+  "en_title": "Thief: Reign of Ash is a tactical, deckbuilding spin on the classic stealth series from some of its original creators",
+  "en_oneliner": "The classic stealth series returns as a tactical deckbuilder from some of its original creators — worth a look for how it reframes stealth systems as cards."
+ },
+ "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date": {
+  "zh_title": "《Cassette Beasts 2002》终于定档",
+  "zh_oneliner": "怪物收集 RPG《Cassette Beasts》的续作《2002》公布了发售日期，留给玩家几个月的期待时间。",
+  "en_title": "Cassette Beasts 2002 finally gets a launch date",
+  "en_oneliner": "The Cassette Beasts follow-up finally has a launch date, giving fans a few months to get ready."
+ },
+ "https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-principle-3-is-wrapping-up-its-grand-sci-fi-puzzley-narrative-with-a-march-2027-release-date": {
+  "zh_title": "《塔洛斯法则 3》定档 2027 年 3 月，为这部科幻解谜三部曲收尾",
+  "zh_oneliner": "Croteam 确认系列终章将于 2027 年 3 月发售，延续一贯的科幻风光与激光解谜，日期在最新一期 PC Gaming Show 上公布。",
+  "en_title": "\"What will come after us?\": The Talos Principle 3 is wrapping up its grand sci-fi puzzley narrative with a March 2027 release date",
+  "en_oneliner": "Croteam confirmed the puzzle series finale for March 2027, closing out its grand sci-fi narrative with more laser puzzles and sweeping vistas."
+ },
+ "https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-moral-anxiety-announces-roadless-a-new-party-based-fantasy-rpg-set-in-the-same-world": {
+  "zh_title": "《Roadwarden》开发者 Moral Anxiety 公布新作《Roadless》：同世界观三人小队奇幻 RPG",
+  "zh_oneliner": "《Roadwarden》团队带来精神续作《Roadless》，仍是文字驱动的奇幻 RPG，这次操控三人小队探索长满植被的像素世界。",
+  "en_title": "\"We carve, we crave\": Roadwarden developer Moral Anxiety announces Roadless, a new party-based fantasy RPG set in the same world",
+  "en_oneliner": "Roadwarden developer Moral Anxiety announced Roadless, a text-based spiritual successor set in the same world, with a party of three roaming an overgrown pixel-art landscape."
+ },
+ "https://dev.to/api_ton_5a09e89ff79d2435b/5-things-i-learned-making-a-worms-like-that-runs-in-a-browser-tab-3kll": {
+  "zh_title": "在浏览器标签页里做一款类《百战天虫》游戏，我学到的 5 件事",
+  "zh_oneliner": "作者用位掩码地形、可破坏地图和风向系统，在浏览器里复刻了回合制炮术玩法，分享了五个最关键的设计决策。",
+  "en_title": "5 things I learned making a Worms-like that runs in a browser tab",
+  "en_oneliner": "The developer of browser artillery game Bear Wars shares five lessons from building a Worms-like that runs in a tab, from bitmask terrain to wind-bent shots."
+ },
+ "https://dev.to/cx858888prog/falling-sand-on-a-60x80-byte-grid-the-two-functions-behind-sift-stack-559g": {
+  "zh_title": "60×80 字节网格上的落沙模拟：《Sift Stack》背后的两个函数",
+  "zh_oneliner": "一款小沙粒解谜游戏只用两个纯 JavaScript 函数和三个类型数组就跑完了全部模拟，文章拆解了实现思路与实测数据。",
+  "en_title": "Falling sand on a 60x80 byte grid: the two functions behind Sift Stack",
+  "en_oneliner": "A tiny sand puzzle runs its whole simulation on two plain JavaScript functions and three typed arrays — this post walks through both and the numbers behind them."
+ },
+ "https://dev.to/yassine_bounaijat_9399f90/radial-vs-axial-deadzones-in-javascript-a-small-tested-function-492h": {
+  "zh_title": "径向与轴向死区在 JavaScript 中的区别：一个经过测试的小函数",
+  "zh_oneliner": "手柄摇杆死区的两种算法看似相近，处理斜推时却大不相同，作者给出了同时实现两者的短函数与测试用例。",
+  "en_title": "Radial vs axial deadzones in JavaScript: a small tested function",
+  "en_oneliner": "Radial and axial deadzones look alike on paper but treat a sideways push very differently — here is one short tested function that does both."
+ },
+ "https://www.pcgamer.com/games/mmo/months-after-massive-xbox-layoffs-zenimax-online-studios-is-closing-the-official-elder-scrolls-online-forums": {
+  "zh_title": "Xbox 大裁员数月后，ZeniMax Online 宣布关闭《上古卷轴 Online》官方论坛",
+  "zh_oneliner": "官方论坛即将关闭，工作室称这是社区发展的自然演变，精力将转向玩家更集中的地方。",
+  "en_title": "Months after massive Xbox layoffs, ZeniMax Online Studios is closing the official Elder Scrolls Online forums",
+  "en_oneliner": "Months after the Xbox layoffs, ZeniMax Online is shutting the official Elder Scrolls Online forums, shifting focus to where most players already gather."
+ },
+ "https://www.pcgamer.com/games/horror/survive-a-sunken-wreck-full-of-surreal-visions-in-unique-new-horror-game-breathless": {
+  "zh_title": "在沉船残骸中求生：超现实恐怖新游《Breathless》",
+  "zh_oneliner": "一款风格独特的恐怖新游把玩家扔进满是超现实幻象的沉船残骸，连会说话的水母都可能出现。",
+  "en_title": "Survive a sunken wreck full of surreal visions in unique new horror game Breathless",
+  "en_oneliner": "A distinctive new horror game strands you in a sunken wreck full of surreal visions — including, apparently, a talking jellyfish."
+ },
+ "https://www.pcgamer.com/games/strategy/train-a-team-of-warriors-to-become-the-champions-of-ancient-rome-in-gladiatoria-a-blood-soaked-strategy-autobattler": {
+  "zh_title": "在血腥策略自走棋《Gladiatoria》中训练一支角斗士队伍，登顶古罗马",
+  "zh_oneliner": "玩家要训练一队战士，在古罗马的血腥竞技中一路打成冠军，自走棋玩法配上罪犯互殴的黑色幽默。",
+  "en_title": "Train a team of warriors to become the champions of ancient Rome in Gladiatoria, a blood-soaked strategy autobattler",
+  "en_oneliner": "Train a team of warriors to fight their way to champion of ancient Rome in a blood-soaked strategy autobattler."
+ },
+ "https://www.pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january": {
+  "zh_title": "Roguelike 弹幕射击《Maximum Thunderness》像一部能玩的周六早间卡通，明年 1 月发售",
+  "zh_oneliner": "三名英雄可选、对抗外星威胁的 Roguelike 弹幕射击，画风像周六早间卡通，定于明年 1 月推出。",
+  "en_title": "Roguelike shoot 'em up Maximum Thunderness looks like a playable Saturday morning cartoon, and it's out in January",
+  "en_oneliner": "A roguelike shoot 'em up that looks like a playable Saturday-morning cartoon, with three heroes against an alien menace, out in January."
+ },
+ "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless": {
+  "zh_title": "《Roadwarden》作者回归，带来开放世界文字 RPG《Roadless》",
+  "zh_oneliner": "《Roadwarden》的创作者公布了新作《Roadless》，一款开放世界文字 RPG，延续了前作的叙事质感。",
+  "en_title": "The creator of Roadwarden is back with an 'open world text RPG': Roadless",
+  "en_oneliner": "The creator of Roadwarden is back with Roadless, an open-world text RPG in the same narrative universe."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/this-new-pve-survival-game-is-basically-like-valheim-if-you-were-six-inches-tall-and-you-can-try-it-for-free-now": {
+  "zh_title": "这款新 PvE 生存游戏像是六英寸高的《Valheim》，现可免费试玩",
+  "zh_oneliner": "《Trollheim: Gnomes》把《Valheim》式生存玩法缩小到地精视角，12 月 7 日进抢先体验，现在就能免费试玩。",
+  "en_title": "This new PvE survival game is basically like Valheim if you were six inches tall, and you can try it for free now",
+  "en_oneliner": "A new PvE survival game that plays like Valheim at six inches tall — Trollheim: Gnomes hits early access on December 7 and has a free trial now."
+ },
+ "https://www.pcgamer.com/games/strategy/drill-for-resources-to-upgrade-your-armoured-train-and-fend-off-the-apocalypse-in-the-steam-guardian": {
+  "zh_title": "在《The Steam Guardian》中钻探资源、升级装甲列车，抵御末日",
+  "zh_oneliner": "《The Ember Guardian》团队的新作让你把机车改造成移动炮台，对抗无尽的蝙蝠怪群，钻探资源不断升级列车。",
+  "en_title": "Drill for resources to upgrade your armoured train and fend off the apocalypse in The Steam Guardian",
+  "en_oneliner": "Drill for resources, upgrade your armoured train into a mobile artillery platform, and hold off an endless swarm of bat monsters in Ratbit Games' apocalyptic follow-up."
+ },
+ "https://www.pcgamer.com/games/action/its-worms-versus-birds-in-pecking-order-an-asymmetric-multiplayer-game-that-puts-a-big-twist-in-the-food-chain": {
+  "zh_title": "虫子对鸟：《Pecking Order》是非对称多人游戏，给食物链加了个大转折",
+  "zh_oneliner": "被抓的虫子会变成鸟，Talent Digital 的这款混乱团队对战游戏把食物链玩成了机制，现在有免费试玩版。",
+  "en_title": "It's worms versus birds in Pecking Order, an asymmetric multiplayer game that puts a big twist in the food chain",
+  "en_oneliner": "Captured worms turn into birds in Talent Digital's chaotic asymmetric team game — and there's a free demo to try now."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/echoranch-dares-to-ask-the-question-what-if-arc-raiders-was-a-survival-game-that-let-you-grow-massive-pumpkins": {
+  "zh_title": "《Echoranch》问了个问题：如果《Arc Raiders》是款能种巨型南瓜的生存游戏呢",
+  "zh_oneliner": "在这款生存游戏里，玩家要从敌对机器人手中夺回地球表面，顺手种出巨型南瓜。",
+  "en_title": "Echoranch dares to ask the question: 'What if Arc Raiders was a survival game that let you grow massive pumpkins?'",
+  "en_oneliner": "What if Arc Raiders were a survival game where you grow massive pumpkins? Echoranch asks exactly that, tasking you with retaking Earth's surface from hostile robots."
+ },
+ "https://www.pcgamer.com/games/action/thanks-to-this-new-gameplay-trailer-we-now-know-that-upcoming-warhammer-skaven-stealth-game-deathmaster-is-basically-like-if-mark-of-the-ninja-let-you-control-ravenous-swarms-of-rats": {
+  "zh_title": "新预告确认：《战锤》鼠人潜行游戏《Deathmaster》像能操控鼠群的《忍者印记》",
+  "zh_oneliner": "新实机预告展示了《Deathmaster》的潜行玩法：像《忍者印记》，但你可以指挥成群结队的饥饿鼠群。",
+  "en_title": "Thanks to this new gameplay trailer we now know that upcoming Warhammer Skaven stealth game Deathmaster is basically like if Mark of the Ninja let you control ravenous swarms of rats",
+  "en_oneliner": "A new gameplay trailer shows Warhammer Skaven stealth game Deathmaster playing like Mark of the Ninja — except you command ravenous swarms of rats."
+ },
+ "https://www.pcgamer.com/games/rpg/classless-progression-lets-you-freely-mix-melee-and-magic-in-this-flashy-arthurian-action-rpg": {
+  "zh_title": "无职业成长让你在闪亮的亚瑟王动作 RPG 中自由混搭近战与魔法",
+  "zh_oneliner": "《Wardens of Avalon》采用无职业成长系统，近战与魔法可以自由组合，明年 2 月 9 日发售，还要重建一个王国。",
+  "en_title": "Classless progression lets you freely mix melee and magic in this flashy Arthurian action-RPG",
+  "en_oneliner": "Wardens of Avalon lets you freely mix melee and magic with classless progression, arriving February 9 with monsters to battle and a kingdom to rebuild."
+ },
+ "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access": {
+  "zh_title": "在拿破仑时代撤离 RPG《Hunger》中用火枪与军刀对抗恐怖亡灵，现已抢先体验",
+  "zh_oneliner": "像《Arc Raiders》但更重近战、配装与大傻帽子，拿破仑时代撤离 RPG《Hunger》现已开启抢先体验。",
+  "en_title": "Take on horrifying undead monsters with musket and saber in Napoleonic extraction RPG Hunger, out now in early access",
+  "en_oneliner": "Take on horrifying undead monsters with musket and saber in Napoleonic extraction RPG Hunger, out now in early access."
+ },
+ "https://www.pcgamer.com/games/action/elta-defy-all-gods-is-like-banjo-kazooie-with-uppercuts-and-you-can-try-the-demo-right-now": {
+  "zh_title": "《Elta: Defy all Gods》像会出拳的《班卓熊大冒险》，试玩版现已上线",
+  "zh_oneliner": "重拳出击、类银河战士探索加上一只可爱的龙伙伴，这款动作游戏的试玩版现在就能玩到。",
+  "en_title": "Elta: Defy all Gods is like Banjo-Kazooie with uppercuts, and you can try the demo right now",
+  "en_oneliner": "Elta: Defy all Gods plays like Banjo-Kazooie with uppercuts — big punches, Metroidvania exploration, a cute dragon companion, and a demo you can try right now."
+ },
+ "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg": {
+  "zh_title": "近年最美最深的复古 RPG 之一《Roadwarden》要有精神续作了",
+  "zh_oneliner": "《Roadwarden》的精神续作《Roadless》今日由开发者 Moral Anxiety 公布，仍是同一世界观下的奇幻 RPG。",
+  "en_title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
+  "en_oneliner": "Roadwarden, one of the prettiest and deepest retro RPGs in recent years, is getting a spiritual sequel called Roadless from developer Moral Anxiety."
+ },
+ "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke": {
+  "zh_title": "Larian 老板 Swen Vincke：Divinity 的选择分支让《博德之门 3》看起来像线性游戏",
+  "zh_oneliner": "Larian 负责人 Swen Vincke 表示，新作《Divinity》的选择与分支密度会让《博德之门 3》相形见绌，路线与分支将是核心卖点。",
+  "en_title": "Divinity's choices make 'BG3 look like it was a linear game', says Larian boss Swen Vincke",
+  "en_oneliner": "Larian boss Swen Vincke says Divinity's choices and branching will make Baldur's Gate 3 look linear by comparison."
+ },
+ "https://www.pcgamer.com/games/rpg/divinitys-story-touches-on-a-lot-of-dark-fantasy-and-will-take-big-influence-from-folk-horror-films-like-the-wicker-man-and-witchfinder-general": {
+  "zh_title": "《Divinity》剧情偏向黑暗奇幻，大量借鉴《异教徒》《猎巫将军》等民间恐怖片",
+  "zh_oneliner": "Larian 透露《Divinity》的故事会触及大量黑暗奇幻元素，并从《异教徒》《猎巫将军》等民间恐怖电影中汲取灵感。",
+  "en_title": "Divinity's story 'touches on a lot of dark fantasy' and will take 'big influence' from folk horror films like The Wicker Man and Witchfinder General",
+  "en_oneliner": "Larian says Divinity's story leans into dark fantasy and takes big influence from folk horror films like The Wicker Man and Witchfinder General."
+ },
+ "https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate": {
+  "zh_title": "Larian 大幅升级《Divinity》的动捕、光照与人群技术：与《博德之门 3》相比“天壤之别”",
+  "zh_oneliner": "Larian 正在为《Divinity》重做动捕、光照与人群技术，负责人称与《博德之门 3》时代相比已是天壤之别。",
+  "en_title": "Larian's making big improvements to Divinity's mocap, lighting and crowd tech: 'It's night and day from what we had on Baldur's Gate'",
+  "en_oneliner": "Larian is making big improvements to Divinity's motion capture, lighting and crowd tech — night and day from what the studio had on Baldur's Gate 3."
+ },
+ "https://www.pcgamer.com/games/rpg/larian-is-pulling-out-all-the-stops-to-finally-wrangle-divinitys-worldbuilding-because-lore-is-in-service-of-stories": {
+  "zh_title": "Larian 全力梳理《Divinity》的世界观：因为设定是为故事服务的",
+  "zh_oneliner": "Larian 正在全力收束《Divinity》一向庞杂的世界观设定，理由是设定应当为故事服务，而不是反过来。",
+  "en_title": "Larian is pulling out all the stops to finally wrangle Divinity's worldbuilding 'because lore is in service of stories'",
+  "en_oneliner": "Larian is pulling out all the stops to wrangle Divinity's worldbuilding, because lore should serve stories, not the other way around."
+ },
+ "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026": {
+  "zh_title": "《Divinity》对白量超《博德之门 3》，还能自定义蜥蜴人角色，登顶 PC Gaming Show 2026 最期待榜",
+  "zh_oneliner": "《Divinity》的对白行数超过《博德之门 3》，角色自定义甚至细到蜥蜴人的身体部位，顺理成章地登顶了 PC Gaming Show 2026 最期待榜单。",
+  "en_title": "Divinity has more lines of dialogue than Baldur's Gate 3 and will let you customise your lizard character's genitals, so it's no surprise it's topped the PC Gaming Show: Most Wanted list for 2026",
+  "en_oneliner": "Divinity has more lines of dialogue than Baldur's Gate 3, lets you customise your lizard character, and has topped the PC Gaming Show Most Wanted list for 2026."
+ },
+ "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them": {
+  "zh_title": "Larian 称《Divinity》会在“世界变化”上下重注：像看到解除诅咒后的暗影诅咒之地",
+  "zh_oneliner": "Larian 表示《Divinity》将大力呈现世界随玩家行动而变化，效果类似亲眼看到《博德之门 3》暗影诅咒之地被净化之后的样子。",
+  "en_title": "Larian says Divinity will go hard on 'world changes', and it sounds to me like: What if you could see BG3's Shadow-Cursed Lands after you uncurse them",
+  "en_oneliner": "Larian says Divinity will go hard on world changes — imagine seeing Baldur's Gate 3's Shadow-Cursed Lands after you uncurse them."
+ },
+ "https://www.blendernation.com/2026/12/03/tripod-invasion-3d-animated-short": {
+  "zh_title": "《Tripod Invasion》：SottoZen 全 Blender 制作的外星入侵动画短片新系列",
+  "zh_oneliner": "Blender 动画作者 SottoZen 回归，带来全 Blender 制作的外星入侵题材动画短片《Tripod Invasion》，这是系列的第一集。",
+  "en_title": "Tripod Invasion: a new animated series from SottoZen",
+  "en_oneliner": "Blender animator SottoZen is back with Tripod Invasion, the first episode of a new animated series about an alien invasion, made entirely in Blender."
+ },
+ "https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest": {
+  "zh_title": "《Divinity》角色创建承诺很诱人：“想自定义蜥蜴人身体部位？请便”",
+  "zh_oneliner": "Larian 承诺《Divinity》的角色创建会非常自由，连蜥蜴人角色的身体部位都能自定义，自由度令人期待。",
+  "en_title": "Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'",
+  "en_oneliner": "Larian's character creation promise for Divinity is intoxicating: if you want to customise your lizard's genitals, be its guest."
+ },
+ "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions": {
+  "zh_title": "Larian 设计负责人谈《Divinity》战斗：回归的“重头戏”是元素互动",
+  "zh_oneliner": "Larian 设计负责人透露，《Divinity》战斗中回归的核心是元素互动系统，老玩家熟悉的连锁反应又回来了。",
+  "en_title": "Larian design lead on Divinity combat: 'The big thing that is coming back is the elemental interactions'",
+  "en_oneliner": "Larian's design lead says the big thing coming back in Divinity combat is elemental interactions."
+ },
+ "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026": {
+  "zh_title": "PC Gaming Show：Most Wanted 2026 公布内容汇总",
+  "zh_oneliner": "本届 PC Gaming Show 最期待游戏发布会公布的全部内容汇总，值得开发者逐条翻看。",
+  "en_title": "Everything announced at the PC Gaming Show: Most Wanted 2026",
+  "en_oneliner": "Everything announced at the PC Gaming Show: Most Wanted 2026, in one roundup."
  }
 }
