@@ -38272,5 +38272,77 @@
   "zh_title": "EA 首次公开《钢铁侠》实机玩法，但这波超级英雄热潮没打动我",
   "zh_oneliner": "Motive 的《钢铁侠》定档 2027 年，首支实机预告展示了飞行与战斗玩法，不过 PC Gamer 认为亮点有限。",
   "en_oneliner": "Motive's Iron Man game launches in 2027, and its first gameplay reveal shows off flight and combat — though PC Gamer finds the showing underwhelming."
+ },
+ "https://www.indiedb.com/games/fox-arcana/news/fox-arcana-is-part-of-bullet-heaven-fest-40": {
+  "en_title": "Fox Arcana is part of Bullet Heaven Fest 4.0!",
+  "zh_title": "Fox Arcana 参展 Bullet Heaven Fest 4.0",
+  "zh_oneliner": "弹幕幸存者类游戏 Fox Arcana 亮相 Bullet Heaven Fest 4.0，活动期间可免费试玩 demo。",
+  "en_oneliner": "Bullet-heaven survivor Fox Arcana joins Bullet Heaven Fest 4.0, with its free demo playable during the event."
+ },
+ "https://www.indiedb.com/games/button-islands/news/devlog-how-coatings-work-in-button-islands": {
+  "en_title": "Devlog: how coatings work in Button Islands",
+  "zh_title": "开发日志：Button Islands 的涂层系统如何运作",
+  "zh_oneliner": "Button Islands 的开发日志拆解了 40 种涂层如何同时改变纽扣的收益与外观，给数值与美术联动的设计提供了一个小而具体的参考。",
+  "en_oneliner": "This Button Islands devlog breaks down how 40 coatings change both what a button pays and how it looks, a small concrete example of tying economy to visuals."
+ },
+ "https://www.indiedb.com/games/cycle-of-echoes/news/cycle-of-echoes-new-gameplay-trailer-with-all-five-classes": {
+  "en_title": "Cycle of Echoes: new gameplay trailer with all five classes",
+  "zh_title": "Cycle of Echoes 发布新实机预告，展示全部五个职业",
+  "zh_oneliner": "Cycle of Echoes 的新实机预告一次放出五个职业，展示了俯视角与第三人称视角的切换、Boss 战与新世界。",
+  "en_oneliner": "Cycle of Echoes' new gameplay trailer shows off all five classes, switching between top-down and third-person views, boss fights, and new worlds."
+ },
+ "https://www.indiedb.com/games/wreckrun-racing/news/wreckrun-racing-is-competing-for-the-indiedb-top-100": {
+  "en_title": "WRECKRUN RACING is competing for the IndieDB Top 100!",
+  "zh_title": "WRECKRUN RACING 角逐 IndieDB Top 100",
+  "zh_oneliner": "免费上架 Steam 与 Itch.io 后冲进 IndieDB 排名前 37 的 WRECKRUN RACING，正在角逐 2026 年度 IndieDB Top 100。",
+  "en_oneliner": "After launching free on Steam and Itch.io and climbing to rank #37 on IndieDB, WRECKRUN RACING is now competing for a spot in the 2026 Indie of the Year Top 100."
+ },
+ "https://dev.to/andystanly/fix-an-inspection-order-and-you-have-made-the-game-easier-gjj": {
+  "en_title": "Fix an Inspection Order and You Have Made the Game Easier",
+  "zh_title": "改一道检查顺序，游戏就变简单了",
+  "zh_oneliner": "这篇恐怖游戏设计笔记指出，冒充者混进队列的威胁不在于随机性，而在于玩家赶时间时的疏忽，检查顺序本身就是难度设计。",
+  "en_oneliner": "This horror design note argues the threat of a doppelganger slipping through the queue is not randomness but haste, and that inspection order itself is a difficulty lever."
+ },
+ "https://dev.to/hacksgr/google-introduces-pillowfort-a-tool-for-creating-games-with-artificial-intelligence-55nc": {
+  "en_title": "Google introduces Pillowfort, a tool for creating games with artificial intelligence",
+  "zh_title": "Google 推出 Pillowfort：用 AI 创作游戏的工具",
+  "zh_oneliner": "Google Labs 的实验性浏览器工具 Pillowfort 让开发者用人机协作方式创建与修改 2D、3D 游戏，背后由 Gemini 模型驱动。",
+  "en_oneliner": "Google Labs' experimental browser tool Pillowfort lets developers create and modify 2D and 3D games through human-AI collaboration, powered by the Gemini model family."
+ },
+ "https://dev.to/edwardlorian/before-vs-after-fixing-flat-2d-boss-fights-with-1-line-of-godot-4-code-free-cc0-pack-v23-462k": {
+  "en_title": "Before vs. After: Fixing Flat 2D Boss Fights with 1 Line of Godot 4 Code (+ Free CC0 Pack & v2.3 Mega Suite)",
+  "zh_title": "前后对比：一行 Godot 4 代码让扁平的 2D Boss 战立体起来（附免费 CC0 素材包）",
+  "zh_oneliner": "这篇 Godot 4 实战分享指出 2D Boss 战手感扁平往往不是美术问题，而在于打击缺少顿帧与像素描边等多感官反馈，并附上免费 CC0 素材包。",
+  "en_oneliner": "This hands-on Godot 4 piece argues flat 2D boss fights are usually a feedback problem, not an art problem, and shows how hit-stop and pixel outlines add weight, with a free CC0 pack included."
+ },
+ "https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch": {
+  "en_title": "Grave Seasons Physical Release Launches Alongside The Cutest, Roundest Merch",
+  "zh_title": "Grave Seasons 实体版发售，周边同步上架",
+  "zh_oneliner": "治愈系恐怖农场模拟游戏 Grave Seasons 在延期至 2027 年 3 月 9 日后，由 iam8bit 推出实体版与同系列周边。",
+  "en_oneliner": "Cosy horror farm sim Grave Seasons, delayed to 9 March 2027, gets a physical release from iam8bit alongside matching merch."
+ },
+ "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games": {
+  "en_title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+  "zh_title": "微软把 Halo 交给 Activision 后，又收购一支“业界老兵”团队开发下一代 Halo",
+  "zh_oneliner": "在 Xbox 业务“重置”中把 Halo 交给 Activision 之后，微软又收购了由业界老兵组成的 Methodical Games 来开发下一代 Halo，背后是 Halo Studios 近乎关闭的动荡。",
+  "en_oneliner": "After handing Halo to Activision amid Xbox's sweeping business \"reset\", Microsoft has acquired a team of \"industry veterans\" to develop the next Halo game."
+ },
+ "https://aftermath.site/after-all-that-microsoft-bought-a-studio": {
+  "en_title": "After All That, Microsoft Bought A Studio",
+  "zh_title": "折腾一番之后，微软还是买了一家工作室",
+  "zh_oneliner": "位于罗利的 Methodical Games 将负责开发下一代 Halo，微软这笔收购发生在 Xbox 大规模裁撤与业务重置之后。",
+  "en_oneliner": "Raleigh-based Methodical Games will develop the next Halo, an acquisition that lands after Xbox's sweeping layoffs and business reset."
+ },
+ "https://www.pcgamer.com/games/the-witcher/geoff-keighley-teases-a-witcher-appearance-at-the-game-awards": {
+  "en_title": "Geoff Keighley teases a Witcher appearance at The Game Awards",
+  "zh_title": "Geoff Keighley 预告《巫师》将亮相 The Game Awards",
+  "zh_oneliner": "Geoff Keighley 预告《巫师》系列将在 The Game Awards 上登场，具体是哪一款尚未揭晓。",
+  "en_oneliner": "Geoff Keighley has teased a Witcher appearance at The Game Awards, though which game it will be remains unrevealed."
+ },
+ "https://aftermath.site/microsoft-activision-methodical-halo": {
+  "en_title": "After All That, Microsoft Bought A Studio",
+  "zh_title": "折腾一番之后，微软还是买了一家工作室",
+  "zh_oneliner": "位于罗利的 Methodical Games 将负责开发下一代 Halo，微软这笔收购发生在 Xbox 大规模裁撤与业务重置之后。",
+  "en_oneliner": "Raleigh-based Methodical Games will develop the next Halo, an acquisition that lands after Xbox's sweeping layoffs and business reset."
  }
 }
