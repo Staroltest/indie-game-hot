@@ -39238,5 +39238,47 @@
   "zh_oneliner": "美国参议员肯尼迪在听证会上就一桩绯闻向英伟达 CEO 黄仁勋发难，质疑他是否明知自己处境危险。",
   "en_title": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'",
   "en_oneliner": "A US senator grilled NVIDIA CEO Jensen Huang over an affair during a hearing, questioning whether he knew he was in dangerous waters."
+ },
+ "https://www.gcores.com/articles/223021": {
+  "zh_title": "《神力有限公司》PrePlay试玩会｜北京线下招募开启",
+  "zh_oneliner": "机核孵化器再办 PrePlay 线下试玩会，肉鸽卡组构建游戏《神力有限公司》12 月 19–20 日在北京开放试玩，开发者可当面收集玩家反馈。",
+  "en_title": "PrayPal PrePlay Playtest — Beijing Offline Recruitment Now Open",
+  "en_oneliner": "GCORES' incubator hosts another PrePlay offline playtest: the roguelike deck-builder PrayPal opens for hands-on play in Beijing on December 19–20, giving developers a chance to gather player feedback face to face."
+ },
+ "https://www.gcores.com/articles/223113": {
+  "zh_title": "《三国群英传：武魂》Steam 第三次 DEMO 测试今日正式开启",
+  "zh_oneliner": "UE5 格斗游戏《三国群英传：武魂》开启第三次 Steam DEMO 免费试玩，持续至 12 月 10 日，并同步公布更名后的新标志与系统更新。",
+  "en_title": "Heroes of the Three Kingdoms: Wuhun Kicks Off Its Third Steam Demo Playtest",
+  "en_oneliner": "The Unreal Engine 5 fighting game Heroes of the Three Kingdoms: Wuhun opens its third free Steam demo through December 10, revealing its new logo and system updates after the rename."
+ },
+ "https://www.indiedb.com/games/hoop-dynasty-rise-of-a-legend/news/meet-elias-rowan-the-number-10-behind-still-elias": {
+  "zh_title": "认识《Still Elias》背后的 10 号球员 Elias Rowan",
+  "zh_oneliner": "数字图像小说《Still Elias》介绍主角 Elias Rowan，公开其中英双语主题曲，前传《Before the Blades》已上架 Steam 可加入愿望单。",
+  "en_title": "Meet Elias Rowan, the Number 10 Behind Still Elias",
+  "en_oneliner": "The digital graphic novel Still Elias introduces its number 10, Elias Rowan, shares his theme in English and Japanese, and its prequel Before the Blades is now on Steam to wishlist."
+ },
+ "https://dev.to/junwei_lai_71641e0a742b33/i-built-a-haunted-spreadsheet-game-with-kiro-here-is-what-i-learned-2ami": {
+  "zh_title": "我用 Kiro 做了一款闹鬼电子表格游戏，这是我的心得",
+  "zh_oneliner": "作者为 Kiroween 2026 用 Kiro 做了益智游戏《Cell 13》，每个酒店房间都是一个电子表格单元格，并分享了用 AI 助手做游戏的经验教训。",
+  "en_title": "I built a haunted spreadsheet game with Kiro. Here is what I learned.",
+  "en_oneliner": "For Kiroween 2026, the author built Cell 13, a puzzle game where every hotel room is a spreadsheet cell, and shares what they learned building a game with Kiro."
+ },
+ "https://www.gameres.com/901203790.html": {
+  "zh_title": "《京门之下》古风悬疑探案互动影游今日发售 - 你的选择，即故事走向！",
+  "zh_oneliner": "改编自橙光原作的古风悬疑探案互动影游《京门之下》今日登陆 Steam，定价 29.9 元，首发两周八折，玩家的选择决定剧情走向。",
+  "en_title": "Jingmen Zhi Xia — Ancient-Style Mystery Detective Interactive Drama Out Today, Your Choices Shape the Story",
+  "en_oneliner": "The ancient-style mystery detective interactive drama Jingmen Zhi Xia, adapted from a popular Orange Light original, launches on Steam today at 29.9 yuan with 20% off for the first two weeks, and the player's choices decide how the story unfolds."
+ },
+ "https://www.gameres.com/901203789.html": {
+  "zh_title": "《石器时代》12月4日14:00开启公测 八大版本优化同步上线",
+  "zh_oneliner": "网石正版授权的《石器时代》复刻新作今日 14:00 开启不删档付费公测，八大版本优化同步上线，并推出开服专属活动。",
+  "en_title": "Stone Age Launches Open Beta Today at 14:00 with Eight Version Optimizations",
+  "en_oneliner": "The officially licensed Stone Age remake opens its non-wipe paid open beta today at 14:00, launching eight version optimizations and exclusive launch events."
+ },
+ "https://www.gameres.com/901203788.html": {
+  "zh_title": "《石器时代》12月4日14:00开启公测 八大版本优化同步上线",
+  "zh_oneliner": "《石器时代》复刻新作今日 14:00 开启公测，八大版本优化同步上线。",
+  "en_title": "Stone Age Launches Open Beta Today at 14:00 with Eight Version Optimizations",
+  "en_oneliner": "The Stone Age remake opens its open beta today at 14:00, with eight version optimizations going live at the same time."
  }
 }
