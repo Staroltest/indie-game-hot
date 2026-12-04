@@ -39280,5 +39280,35 @@
   "zh_oneliner": "《石器时代》复刻新作今日 14:00 开启公测，八大版本优化同步上线。",
   "en_title": "Stone Age Launches Open Beta Today at 14:00 with Eight Version Optimizations",
   "en_oneliner": "The Stone Age remake opens its open beta today at 14:00, with eight version optimizations going live at the same time."
+ },
+ "https://dev.to/alis/alis-300-the-world-breathes-23ee": {
+  "zh_title": "ALIS 3.0.0：世界开始呼吸",
+  "zh_oneliner": "ALIS 3.0.0 重建了地形与昼夜循环，阳光阴影按真实地理位置与时间变化，并为世界搭建者带来一套世界级程序化管线，支持 JSON 驱动材质与运行时 GPU 生成贴图。",
+  "en_title": "ALIS 3.0.0 — The World Breathes",
+  "en_oneliner": "ALIS 3.0.0 rebuilds terrain and the day-night cycle, with sunlight and shadows following real geographic locations and local time, and gives world builders a world-scale procedural pipeline with JSON-driven materials and runtime GPU-generated textures."
+ },
+ "http://www.gamelook.com.cn/2026/12/607905": {
+  "zh_title": "押注四人共斗！库洛终于端出旗舰新游，《不完全燃烧》首曝",
+  "zh_oneliner": "库洛自研四人共斗新作《不完全燃烧》首次曝光，押注共斗玩法打造下一款旗舰产品。",
+  "en_title": "Betting on Four-Player Co-op: Kuro Finally Unveils Flagship New Game 'Burn Nor Blaze'",
+  "en_oneliner": "Kuro's self-developed four-player co-op game 'Burn Nor Blaze' is revealed for the first time, betting on co-op play to build its next flagship title."
+ },
+ "http://www.gamelook.com.cn/2026/12/607903": {
+  "zh_title": "天美全球单日登录破7.5亿：稀缺的不是爆款，而是扛住周期的厚土",
+  "zh_oneliner": "天美成立十八年、全球单日登录破 7.5 亿，文章探讨的不是爆款本身，而是工作室如何靠长期积累扛住行业周期。",
+  "en_title": "TiMi's Global Daily Logins Pass 750 Million: What's Scarce Isn't a Hit, but the Deep Soil That Outlasts Cycles",
+  "en_oneliner": "Eighteen years in, TiMi's global daily logins have passed 750 million, and the piece argues that what matters isn't a hit but the long-term accumulation that lets a studio outlast industry cycles."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-reward-north-america": {
+  "zh_title": "任天堂商店上架《塞尔达传说：时之笛》Switch 2 新奖励（北美）",
+  "zh_oneliner": "北美任天堂商店上架一款《时之笛》主题 Switch 2 奖励，正好赶上节日季的装饰需求。",
+  "en_title": "Nintendo Store Adds New Zelda: Ocarina Of Time Switch 2 Reward (North America)",
+  "en_oneliner": "The Nintendo Store in the US and Canada is offering a new Ocarina of Time reward for Switch 2, just in time for holiday decorating."
+ },
+ "https://www.gameres.com/901203792.html": {
+  "zh_title": "今天，米哈游交出了一份生活模拟品类的答卷",
+  "zh_oneliner": "米哈游首款生活模拟游戏《星布谷地》开启全球公测，预约破千万，以星球经营、AI 友邻与星空街市主打治愈体验。",
+  "en_title": "Today, miHoYo Hands In Its Answer for the Life-Sim Genre",
+  "en_oneliner": "miHoYo's first life-sim game, 《星布谷地》, has entered global open beta with over ten million pre-registrations, built around planet management, AI neighbors, and a starlit street market for a cozy experience."
  }
 }
