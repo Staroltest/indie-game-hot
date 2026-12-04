@@ -40906,5 +40906,29 @@
   "zh_oneliner": "作者实录参加 Kiroween 黑客松时用 Kiro 规格驱动工作流几小时内做出一款创业题材游戏，展示了规格先行对快速成型的帮助。",
   "en_title": "How I Built “Startup Necromancer” in Hours Using Kiro’s Spec-Driven Workflow (#KiroweenHackathon26)",
   "en_oneliner": "A hands-on account of building a startup-themed game in hours with Kiro’s spec-driven workflow during the Kiroween hackathon — a look at how spec-first development speeds up rapid prototyping."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august": {
+  "zh_title": "PUBG 创作者的工作室已悄悄申请破产，今年 8 月停止运营",
+  "zh_oneliner": "政府备案文件显示，PlayerUnknown Productions 自 2025 年初起一直在寻找新的资金支持，但始终没有找到，工作室已于 8 月悄然停运。",
+  "en_title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+  "en_oneliner": "A government filing shows PlayerUnknown Productions had been seeking new financial backers since early 2025 without success, and the studio quietly ceased operations in August."
+ },
+ "https://www.indiedb.com/games/projet-19/news/the-closed-alpha-is-live-looking-for-testers": {
+  "zh_title": "封闭 Alpha 测试已开启：正在招募测试玩家",
+  "zh_oneliner": "单人用 Unreal Engine 5 打造的第一人称 found-footage 恐怖游戏 Projet 19 进入封闭 Alpha，本篇介绍了测试版本内容与参与方式。",
+  "en_title": "The closed alpha is live: looking for testers",
+  "en_oneliner": "Projet 19, a solo-made first-person found-footage horror game built in Unreal Engine 5, has entered closed alpha; this post covers what's in the build and how to join as a tester."
+ },
+ "https://www.indiedb.com/games/sea-of-tranquility/news/sea-of-tranquility-is-released": {
+  "zh_title": "《Sea of Tranquility》正式发售！",
+  "zh_oneliner": "月球科幻冒险游戏《Sea of Tranquility》已登陆 Steam，开放世界探索加多结局设定。",
+  "en_title": "Sea of Tranquility is released!",
+  "en_oneliner": "Sea of Tranquility, a sci-fi adventure on the Moon with open-world elements and multiple endings, is now out on Steam."
+ },
+ "https://www.indiedb.com/games/havencraft/news/devlog-24-hoverpack-blueprints-library": {
+  "zh_title": "开发日志 #24：悬浮背包、蓝图与图书馆",
+  "zh_oneliner": "抢先体验发售在即，团队公开了压轴玩法蓝图系统，以及方便高空建造的悬浮背包、完整手柄支持、新图书馆等内容。",
+  "en_title": "Devlog #24 - Hoverpack, Blueprints, Library",
+  "en_oneliner": "With Early Access just days away, the team reveals its crowning feature — Blueprints — plus a hoverpack for building tall, full controller support, a new Library, and more."
  }
 }
