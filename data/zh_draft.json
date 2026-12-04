@@ -40630,5 +40630,17 @@
   "zh_oneliner": "GPUOpen 介绍生成式超采样研究 GenSS，用生成模型提升实时路径追踪的画面质量；渲染管线的前沿方向，图形开发者可以关注。",
   "en_title": "GenSS: Generative supersampling for real-time path tracing",
   "en_oneliner": "GPUOpen presents GenSS, a generative supersampling research project aimed at improving real-time path tracing quality — a cutting-edge rendering direction for graphics developers to watch."
+ },
+ "https://80.lv/articles/netflix-s-animation-supervisor-shared-a-behind-the-scenes-look-at-steps": {
+  "zh_title": "Netflix 动画总监分享《Steps》幕后制作花絮",
+  "zh_oneliner": "Netflix 动画总监 Abby Boyce 亲自出镜表演，为年轻版 Priscilla 的动作提供参考，幕后花絮揭示了这段真人表演如何转化为动画。",
+  "en_title": "Netflix's Animation Supervisor Shared a Behind-the-Scenes Look at Steps",
+  "en_oneliner": "Netflix animation supervisor Abby Boyce filmed her own live-action performance as reference for young Priscilla, and this behind-the-scenes look shows how that performance became animation."
+ },
+ "https://dev.to/antgamesai/five-full-3d-browser-games-zero-installs-how-ant-games-packs-webgl2-threejs-into-single-page-3ao3": {
+  "zh_title": "五款完整 3D 网页游戏、零安装：Ant Games 如何用 WebGL2 与 Three.js 把游戏塞进单页",
+  "zh_oneliner": "Ant Games 的五款正式版游戏都是自包含的单页 WebGL2 作品，免安装、即点即玩，文章拆解了它们如何在浏览器里兼顾画面深度与玩法体量。",
+  "en_title": "Five Full 3D Browser Games, Zero Installs: How Ant Games Packs WebGL2 & Three.js Into Single-Page Releases",
+  "en_oneliner": "Ant Games ships five full 3D browser games as self-contained single-page WebGL2 builds — no installs, instant play — and this post breaks down how they pack visual depth and mechanical scope into a single page."
  }
 }
