@@ -39664,5 +39664,89 @@
   "zh_oneliner": "作者分享了自己在发布手机解谜游戏攻略前核验步骤与录像的方法，聊的是做一份可靠文字攻略的流程。",
   "en_title": "How I verify a mobile puzzle walkthrough before publishing it",
   "en_oneliner": "The author shares how they verify each step and recording before publishing a mobile puzzle walkthrough — a look at the process behind a reliable text guide."
+ },
+ "https://www.gcores.com/articles/223137": {
+  "zh_title": "《监狱建筑师2》定档2027年春季",
+  "zh_oneliner": "监狱管理模拟续作定档2027年春季，登陆PC、PS5与Xbox Series X|S，全3D建造玩法在PC Gaming Show发布会上随新预告公开。",
+  "en_title": "Prison Architect 2 Set for Spring 2027",
+  "en_oneliner": "The prison-management sequel arrives in spring 2027 on PC, PS5 and Xbox Series X|S, with full-3D building revealed in a new trailer at the PC Gaming Show: Most Wanted."
+ },
+ "https://80.lv/articles/activision-s-newest-studio-will-develop-the-next-halo-game": {
+  "zh_title": "动视新工作室将开发下一款《光环》游戏",
+  "zh_oneliner": "动视旗下新成立的工作室接手下一款《光环》，放话要做出系列史上最好的一作。",
+  "en_title": "Activision's Newest Studio Will Develop the Next Halo Game",
+  "en_oneliner": "Activision's newest studio will take on the next Halo game, aiming to create the best entry in the series' history."
+ },
+ "https://www.gcores.com/articles/223143": {
+  "zh_title": "《极地煎蛋》即将登陆PS5及NS",
+  "zh_oneliner": "超现实煎蛋模拟游戏12月10日登陆PS5与Switch，物理颠锅是核心玩法，此前已在Xbox与Steam收获压倒性好评。",
+  "en_title": "Arctic Eggs Coming to PS5 and Nintendo Switch",
+  "en_oneliner": "The surreal egg-frying simulator lands on PS5 and Nintendo Switch on December 10, built around physics-driven pan-flipping, after a highly praised launch on Xbox and Steam."
+ },
+ "https://www.gcores.com/articles/223142": {
+  "zh_title": "联机打铁模拟器《幻想铁匠铺模拟器》现已发售",
+  "zh_oneliner": "温馨奇幻打铁模拟游戏今日在Steam解锁，支持单人与双人联机合作，首发八五折。",
+  "en_title": "Fantasy Blacksmith Simulator Launches with Co-op Play",
+  "en_oneliner": "The cozy fantasy blacksmithing sim is out now on Steam, playable solo or in two-player co-op, with a 15% launch discount."
+ },
+ "https://www.gcores.com/articles/223141": {
+  "zh_title": "热血开球：温馨足球RPG《绿茵少年仲夏梦》即将发售",
+  "zh_oneliner": "像素风足球RPG兼生活模拟游戏12月5日在Steam解锁，讲述搬家少年在小镇组建街头球队、追逐足球传奇的故事。",
+  "en_title": "A Cozy Football RPG About a Boy's Midsummer Dream Launches December 5",
+  "en_oneliner": "The pixel-art football RPG and life sim unlocks on Steam on December 5, following a boy who moves to a new town and builds a street team to chase football glory."
+ },
+ "https://www.gcores.com/articles/223140": {
+  "zh_title": "探索奇幻死后世界！动作冒险游戏《磕磕绊绊圆舞曲》正式发售",
+  "zh_oneliner": "KRAFTON旗下工作室的动作冒险解谜游戏今日登陆Switch 2、PS5与Steam，失忆灵魂与幽灵小狗穿行七个以七宗罪为灵感的手绘世界，首发两周八五折。",
+  "en_title": "A Whimsical Action-Adventure Through the Afterlife Launches on Switch 2, PS5 and Steam",
+  "en_oneliner": "Flyway Games' action-adventure puzzler is out now on Nintendo Switch 2, PS5 and Steam, sending an amnesiac soul and a ghost puppy through seven hand-drawn worlds inspired by the seven deadly sins, with a 15% discount for its first two weeks."
+ },
+ "https://dev.to/arcadefightnotes/gritty-heavy-metal-vs-punchy-cartoon-mechs-real-steel-boxing-champions-and-mech-boxing-1ijj": {
+  "zh_title": "粗粝重金属风对撞卡通机甲风：《铁甲钢拳：冠军之战》与《机甲拳击》对比",
+  "zh_oneliner": "两款机甲拳击游戏的美术气质截然不同，文章对比了视觉风格如何塑造各自的游戏氛围。",
+  "en_title": "Gritty Heavy Metal vs Punchy Cartoon Mechs: Real Steel Boxing Champions and Mech Boxing",
+  "en_oneliner": "Two mech boxing games could hardly look more different, and this piece compares how each game's visual identity shapes its mood."
+ },
+ "https://dev.to/arcadefightnotes/ragdoll-hit-and-mech-boxing-produce-better-unscripted-highlights-than-most-aaa-brawlers-4d22": {
+  "zh_title": "布娃娃物理与机甲拳击造就的即兴名场面，胜过多数3A格斗游戏",
+  "zh_oneliner": "物理驱动的失控瞬间造就了难以复刻的名场面，作者认为这两款小游戏在这方面超过了多数3A格斗作。",
+  "en_title": "Ragdoll Hit and Mech Boxing Produce Better Unscripted Highlights Than Most AAA Brawlers",
+  "en_oneliner": "Physics-driven chaos creates unscripted highlights no scripted brawler can match, and the author argues these two small games outshine most AAA fighters at it."
+ },
+ "https://dev.to/atman_zhong_a282859869774/how-we-turned-physical-building-blocks-into-a-browser-puzzle-no-backend-no-downloads-55d3": {
+  "zh_title": "我们如何把实体积木变成一款无需后端、无需下载的浏览器解谜游戏",
+  "zh_oneliner": "团队把实体积木玩具做成浏览器解谜游戏，分享了无后端、免下载的实现思路。",
+  "en_title": "How We Turned Physical Building Blocks into a Browser Puzzle (No Backend, No Downloads)",
+  "en_oneliner": "The team turned a physical building-block set into a browser puzzle game, sharing how they built it with no backend and nothing to download."
+ },
+ "https://dev.to/no_momo/why-porting-a-modern-console-game-to-pc-is-more-complicated-than-it-sounds-542j": {
+  "zh_title": "为什么把现代主机游戏移植到PC远比想象中复杂",
+  "zh_oneliner": "移植不只是重新编译，文章拆解了适配不可预测的PC硬件环境时，性能架构需要做的种种调整。",
+  "en_title": "Why Porting a Modern Console Game to PC Is More Complicated Than It Sounds",
+  "en_oneliner": "Porting is far more than recompiling: the piece breaks down how the whole performance architecture must adapt to unpredictable PC hardware."
+ },
+ "https://dev.to/adriantiamson/i-built-a-horror-game-where-every-ghost-is-real-internet-data-with-kiro-46jp": {
+  "zh_title": "我用Kiro做了一款恐怖游戏：每个鬼魂都是真实的互联网数据",
+  "zh_oneliner": "作者用真实的网络路由劫持与断网事件驱动游戏里的鬼魂，把BGP故障做成了恐怖素材。",
+  "en_title": "I Built a Horror Game Where Every Ghost Is Real Internet Data (with Kiro)",
+  "en_oneliner": "The author built a horror game whose ghosts are driven by real internet events, turning BGP hijacks and outages into horror material."
+ },
+ "https://dev.to/dragoing_e430ccf13e41/how-papikost-simulator-recovers-a-broken-browser-save-4aad": {
+  "zh_title": "《PapiKost模拟器》如何修复损坏的浏览器存档",
+  "zh_oneliner": "作者分享了这款宿舍经营模拟游戏在浏览器存档损坏时，如何把房间、升级与现金数据恢复回来。",
+  "en_title": "How PapiKost Simulator recovers a broken browser save",
+  "en_oneliner": "The author shares how the boarding-house sim recovers a corrupted browser save, restoring rooms, upgrades and cash."
+ },
+ "https://dev.to/redapplelearningkolkata/which-3-professional-it-courses-are-the-best-for-getting-placement-in-2027-l3p": {
+  "zh_title": "2027年求职最值得报的3门IT职业课程是哪些？",
+  "zh_oneliner": "一篇面向IT求职新人的课程推荐，与游戏开发关系不大。",
+  "en_title": "Which 3 Professional IT Courses are the Best for Getting Placement in 2027?",
+  "en_oneliner": "A course roundup aimed at IT job seekers, with little relevance to game development."
+ },
+ "https://www.gameres.com/901203798.html": {
+  "zh_title": "帮战军演，天下争锋！龙武全新资料片“神机问鼎”今日正式开战！岁末新区携手重福利到账！",
+  "zh_oneliner": "《龙武》岁末资料片今日上线，万人争霸新服同步开启，推出神机军演等新玩法与多重福利。",
+  "en_title": "Longwu's Year-End Expansion 'Shenji Wending' Launches with a New Server",
+  "en_oneliner": "The MMO's year-end expansion goes live today alongside a new server, adding large-scale battle modes and a bundle of rewards."
  }
 }
