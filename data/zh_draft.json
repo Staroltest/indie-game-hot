@@ -40726,5 +40726,35 @@
   "zh_oneliner": "一周开发进展：枪械部件与枪身严丝合缝、新版枪匠台界面、全游戏新音效、两种新外星敌人与手柄游玩。",
   "en_title": "A Better Gun devlog: guns that fit, a new sound and controller play",
   "en_oneliner": "A week of builds: gun parts that fit their guns, a new Gun Bench view, a fresh sound for the whole game, two new aliens and controller play."
+ },
+ "https://godotengine.org/article/release-candidate-godot-4-8-rc-2": {
+  "zh_title": "Godot 4.8 发布候选版 RC 2",
+  "zh_oneliner": "Godot 4.8 的第二个候选版发布，修复了 RC 1 阶段发现的关键回归问题，正式版发布前最后一次征集严重缺陷反馈。",
+  "en_title": "Release candidate: Godot 4.8 RC 2",
+  "en_oneliner": "Godot 4.8's second release candidate is out, fixing the critical regressions found during RC 1 testing and inviting one last round of feedback before the stable release."
+ },
+ "https://dev.to/danieljsaldana/token-club-ver-la-tele-mientras-descansa-la-banda-2k1m": {
+  "zh_title": "Token Club：乐队休息时看看电视",
+  "zh_oneliner": "这篇开发日志给虚拟音乐厅 Token Club 加了一个新玩法：乐队中场休息时，玩家可以在厅内看直播电视频道。",
+  "en_title": "Token Club: Watching TV While the Band Takes a Break",
+  "en_oneliner": "This devlog adds a new activity to the virtual music venue Token Club: a live TV channel to watch inside the hall while the band is on break."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/add-instant-game-feel-with-this-6-line-js-screen-shake-hit-stop-trick-2ka7": {
+  "zh_title": "用 6 行 JS 屏幕震动加顿帧技巧，立刻提升游戏打击感",
+  "zh_oneliner": "不用物理引擎，只需在渲染循环里加 6 行画布平移代码，就能给 2D HTML5 游戏做出街机味十足的震动与顿帧效果。",
+  "en_title": "Add Instant 'Game Feel' With This 6-Line JS Screen Shake & Hit-Stop Trick",
+  "en_oneliner": "No physics engine needed — six lines of canvas translation inside the render loop give a 2D HTML5 game arcade-style screen shake and hit-stop."
+ },
+ "https://dev.to/sei_effc11d211f4593af7492/how-a-45-gb-ps2-game-runs-inside-a-browser-tab-without-cloud-gaming-4n25": {
+  "zh_title": "4.5GB 的 PS2 游戏如何在浏览器标签页里运行，无需云游戏",
+  "zh_oneliner": "仅 15MB 的模拟器就能在本地硬件上跑起 4.5GB 的《GTA：圣安地列斯》，文章拆解了浏览器模拟、WebAssembly 转译与联网对战背后的技术。",
+  "en_title": "How a 4.5 GB PS2 Game Runs Inside a Browser Tab Without Cloud Gaming",
+  "en_oneliner": "A roughly 15 MB emulator runs the 4.5 GB GTA: San Andreas on local hardware, and the article breaks down the browser emulation, WebAssembly translation, and online multiplayer behind it."
+ },
+ "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters": {
+  "zh_title": "《North Shore》：在 19 世纪加拿大冬夜的哥特恐怖中滑冰探索童年",
+  "zh_oneliner": "在 Devolver Direct 2026 上亮相的新作《North Shore》主打真实滑冰手感，把童年奇遇与 19 世纪加拿大冬天的哥特恐怖揉进一场滑冰探索之旅。",
+  "en_title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
+  "en_oneliner": "Revealed at Devolver Direct 2026, North Shore pairs authentic skating mechanics with a world blending childhood wonder and the gothic horror of 19th-century Canadian winters."
  }
 }
