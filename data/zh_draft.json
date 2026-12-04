@@ -39490,5 +39490,29 @@
   "zh_oneliner": "帮游戏里的 Randy 找到那辆名字有点尴尬的好车，附 GTA 6 中 Gallivanter Baller ST-D 的获取位置。",
   "en_title": "How to get the Gallivanter Baller ST-D in GTA 6",
   "en_oneliner": "Help in-game Randy track down a terrific car with an unfortunate name, with where to find the Gallivanter Baller ST-D in GTA 6."
+ },
+ "https://dev.to/almighty3d/connect-claude-code-cursor-and-windsurf-to-3d-game-asset-pipelines-via-mcp-3lb4": {
+  "zh_title": "用 MCP 把 Claude Code、Cursor 与 Windsurf 接入 3D 游戏资产管线",
+  "zh_oneliner": "一条命令即可把主流 AI 编程工具连上远程 MCP 服务器，直接调用 3D 资产生成管线。",
+  "en_title": "Connect Claude Code, Cursor, and Windsurf to 3D Game Asset Pipelines via MCP",
+  "en_oneliner": "A single command connects mainstream AI coding tools to a remote MCP server for direct access to a 3D asset generation pipeline."
+ },
+ "https://dev.to/kushkrg/how-to-animate-a-sprite-in-godot-4-with-animatedsprite2d-1237": {
+  "zh_title": "Godot 4 中用 AnimatedSprite2D 给精灵做动画",
+  "zh_oneliner": "从静帧到逐帧行走，手把手讲清 AnimatedSprite2D 的动画设置流程。",
+  "en_title": "How to Animate a Sprite in Godot 4 with AnimatedSprite2D",
+  "en_oneliner": "A hands-on walkthrough of setting up frame-by-frame sprite animation with AnimatedSprite2D, from still frames to a walking character."
+ },
+ "https://dev.to/studioashbell/forty-nine-combat-effects-and-every-hero-portrait-drawn-by-one-person-5g7c": {
+  "zh_title": "49 个战斗特效与全部英雄立绘，出自一人之手",
+  "zh_oneliner": "独立开发者分享单人绘制《Ashbell: The Endless Roll》全部战斗特效与角色立绘的开发日志。",
+  "en_title": "Forty-nine combat effects and every hero portrait, drawn by one person",
+  "en_oneliner": "A solo developer's devlog on hand-drawing all 49 combat effects and every hero portrait for Ashbell: The Endless Roll, a dark-fantasy dice roguelike."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1130-1206-part-5": {
+  "zh_title": "本周 Steam 值得关注的游戏 11.30 - 12.06（五）",
+  "zh_oneliner": "本周 Steam 新游速览第五期，汇总值得关注的独立游戏发售信息与中文支持情况。",
+  "en_title": "Steam Games Worth Watching This Week 11.30–12.06 (Part 5)",
+  "en_oneliner": "The fifth installment of this week's Steam roundup, covering notable indie releases and Chinese-language support."
  }
 }
