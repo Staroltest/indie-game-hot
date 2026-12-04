@@ -40318,5 +40318,47 @@
   "zh_oneliner": "苹果公布年度 App Store 大奖结果，表彰过去一年 App Store 上最出色的游戏与应用。",
   "en_title": "BALL x PIT, Big Walk, and others — Apple has announced the winners of the App Store Awards 2026",
   "en_oneliner": "Apple has announced its annual App Store Awards, honoring the most outstanding games and apps on the App Store over the past year."
+ },
+ "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title": {
+  "zh_title": "动视收购 Methodical Games，由其主导开发下一部《光环》",
+  "zh_oneliner": "动视收购了位于罗利的 Methodical Games，将由这家工作室牵头开发下一部《光环》，收购金额未公开。",
+  "en_title": "Activision acquires Methodical Games to lead development on next Halo title",
+  "en_oneliner": "Activision has acquired Raleigh-based Methodical Games to lead development on the next Halo title, for an undisclosed sum."
+ },
+ "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill": {
+  "zh_title": "一只“灵敏的耳朵”如何让《神偷：黑暗计划》重制版避开与《寂静岭》的版权纠纷",
+  "zh_oneliner": "重制版团队靠一处细心的听觉处理，化解了与《寂静岭》之间可能发生的版权冲突，这篇手记讲了其中的来龙去脉。",
+  "en_title": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
+  "en_oneliner": "The remaster team used a careful bit of sound work to steer clear of a potential copyright clash with Silent Hill — this piece tells how it happened."
+ },
+ "https://80.lv/articles/marvel-s-iron-man-gets-its-first-official-trailer": {
+  "zh_title": "漫威《钢铁侠》游戏发布首支官方预告片",
+  "zh_oneliner": "漫威《钢铁侠》游戏放出首支官方预告，玩家将穿上托尼·斯塔克的战甲，体验一段原创冒险。",
+  "en_title": "Marvel's Iron Man Gets Its First Official Trailer",
+  "en_oneliner": "Marvel's Iron Man has its first official trailer, letting players step into Tony Stark's suit for an entirely original adventure."
+ },
+ "https://www.gcores.com/articles/222767": {
+  "zh_title": "携手杨紫琼、再添新玩法，《燕云十六声》的第三年变得更好玩了",
+  "zh_oneliner": "《燕云十六声》二周年发布会公布了 12 月 25 日上线的新版本与明年更新计划，杨紫琼将与游戏展开合作。",
+  "en_title": "Teaming Up with Michelle Yeoh and Adding New Gameplay, Where Winds Meet's Third Year Gets Even Better",
+  "en_oneliner": "Where Winds Meet's second-anniversary showcase revealed a new version arriving December 25, next year's update plans, and a collaboration with Michelle Yeoh."
+ },
+ "https://www.indiedb.com/games/cloud-country/news/level-5-screenshots": {
+  "zh_title": "《Cloud Country》第五关截图公开",
+  "zh_oneliner": "独立游戏《Cloud Country》雪原主题的第五关已接近完成，开发组放出了一批季节氛围截图。",
+  "en_title": "Level 5 screenshots",
+  "en_oneliner": "Indie game Cloud Country's snowy Level 5 is nearly complete, and the developers shared a batch of seasonal screenshots."
+ },
+ "https://dev.to/_89f006d34edf73c0c3a441/building-a-zero-backend-pixel-art-personality-quiz-hub-with-60-original-16x16-sprites-38lj": {
+  "zh_title": "用 60 张原创 16×16 像素画打造零后端性格测试小站",
+  "zh_oneliner": "作者用 60 张原创 16×16 像素画做了一个完全客户端运行的性格测试站，不用后端、不用注册，讲了实现思路。",
+  "en_title": "Building a Zero-Backend Pixel-Art Personality Quiz Hub With 60 Original 16 16 Sprites",
+  "en_oneliner": "The author built a fully client-side personality quiz hub with 60 original 16x16 pixel-art sprites — no backend, no sign-ups — and walks through how it works."
+ },
+ "https://www.eurogamer.net/dressmaker-review": {
+  "zh_title": "《Dressmaker》评测",
+  "zh_oneliner": "Eurogamer 评测了缝纫题材游戏《Dressmaker》，聊了在月光下为裙摆缀上丝绸花的慢节奏体验。",
+  "en_title": "Dressmaker review",
+  "en_oneliner": "Eurogamer reviews Dressmaker, a sewing-themed game about trailing silk flowers down a dress in the moonlight."
  }
 }
