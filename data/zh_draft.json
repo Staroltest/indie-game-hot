@@ -40000,5 +40000,53 @@
   "zh_oneliner": "AdHoc Studio 宣布人气超级英雄职场剧《Dispatch》将推出第二季，叙事游戏的开发者可以关注它如何延续第一季的人气与口碑。",
   "en_title": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'",
   "en_oneliner": "AdHoc Studio has announced a Season 2 for the hit superhero workplace drama Dispatch — worth watching for narrative-game devs tracking how a breakout debut carries its momentum forward."
+ },
+ "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards": {
+  "zh_title": "苹果公布 2026 年度 App Store Awards 获奖名单",
+  "zh_oneliner": "苹果公布 2026 年度 App Store Awards 获奖名单，涵盖各平台的优秀应用与游戏，独立开发者可以看看今年获奖作品在创意、设计与体验上的共同点。",
+  "en_title": "Apple reveals winners of the 2026 App Store Awards",
+  "en_oneliner": "Apple has unveiled the winners of the 2026 App Store Awards, recognising standout apps and games across its platforms — indie devs can look at this year's winners for what Apple rewards in creativity, design and user experience."
+ },
+ "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation": {
+  "zh_title": "Godot 合作伙伴 W4 Games 向 Godot 基金会捐赠商用主机移植技术",
+  "zh_oneliner": "Godot 合作伙伴 W4 Games 把商用主机移植技术捐给 Godot 基金会，Godot 开发者未来上主机平台的门槛有望大幅降低。",
+  "en_title": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation",
+  "en_oneliner": "W4 Games, a Godot partner, has donated its commercial console porting technology to the Godot Foundation — a move that could substantially lower the barrier for Godot devs shipping on consoles."
+ },
+ "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion": {
+  "zh_title": "观点：Steam 的“AI 垃圾游戏”问题，靠算法解决不了",
+  "zh_oneliner": "一篇观点文章认为，Steam 上 AI 生成游戏泛滥的“垃圾倾泻”问题不是算法能修好的，平台与开发者都值得读一读这场关于商店治理的讨论。",
+  "en_title": "Steam's slop problem won't be solved by an algorithm | Opinion",
+  "en_oneliner": "An opinion piece argues that Steam's flood of AI-generated 'slop' games won't be fixed by an algorithm — a worthwhile read for devs and anyone thinking about storefront governance."
+ },
+ "http://www.chuapp.com/article/291813.html": {
+  "zh_title": "米哈游跳出二次元，百万玩家住进“杏鲍菇地”慢生活",
+  "zh_oneliner": "米哈游首款跳出二次元的生活模拟游戏《星布谷地》今日公测，触乐这篇手记写了它如何把“小王子的星球”做成慢生活玩法。",
+  "en_title": "HoYoverse steps beyond anime as millions of players settle into a slow life on a 'king oyster mushroom' planet",
+  "en_oneliner": "HoYoverse's first life-sim outside the anime genre, Petit Planet, launches today — this essay from ChuApp looks at how it turns the Little Prince's planet into a slow-life game."
+ },
+ "http://www.chuapp.com/article/291810.html": {
+  "zh_title": "触乐夜话：真正的复古游戏",
+  "zh_oneliner": "触乐夜话聊“复古游戏”到底指什么：电子游戏之外，还有许多更古老、一代代传下来的玩法，值得想做复古题材的开发者换个角度想想。",
+  "en_title": "ChuApp Night Talk: What Truly Counts as a Retro Game",
+  "en_oneliner": "ChuApp's night column asks what 'retro games' really means — beyond video games, far older games have been passed down for generations, a fresh angle for devs working on retro themes."
+ },
+ "https://dev.to/scarletthayes487/building-a-tiny-daily-estimation-game-on-an-open-facts-dataset-3amm": {
+  "zh_title": "用开放事实数据集做一款每日估算小游戏",
+  "zh_oneliner": "一位开发者分享如何用开放事实数据集做一款浏览器每日估算小游戏：每轮猜高矮长短，即时反馈加一条冷知识，适合想练手做每日小游戏的独立开发者。",
+  "en_title": "Building a tiny daily estimation game on an open facts dataset",
+  "en_oneliner": "A dev shares how to build a tiny daily estimation game on an open facts dataset — guess the height, length or weight, get instant feedback and a fact — a neat template for indie devs wanting to try a daily game."
+ },
+ "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc": {
+  "zh_title": "《生化危机：安魂曲》制作人确认神秘 DLC 开发顺利",
+  "zh_oneliner": "《生化危机：安魂曲》制作人确认未公布的神秘 DLC 开发进展顺利，对做大型系列后续内容的开发者来说是个值得留意的信号。",
+  "en_title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
+  "en_oneliner": "The Resident Evil Requiem producer confirms development is proceeding smoothly on its upcoming mystery DLC — a small but notable signal for devs watching how big series handle post-launch content."
+ },
+ "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide": {
+  "zh_title": "米哈游《星布谷地》全球上线",
+  "zh_oneliner": "米哈游首款休闲银河生活模拟游戏《星布谷地》今日全球上线 PC、iOS 与安卓，支持跨平台，休闲模拟赛道的开发者可以看看它的开局表现。",
+  "en_title": "HoYoverse launches Petit Planet worldwide",
+  "en_oneliner": "HoYoverse has launched its first cosy galactic life simulation game, Petit Planet, worldwide on PC, iOS and Android with cross-platform support — one to watch for devs in the cosy-sim space."
  }
 }
