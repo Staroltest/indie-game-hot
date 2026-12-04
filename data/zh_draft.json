@@ -39748,5 +39748,47 @@
   "zh_oneliner": "《龙武》岁末资料片今日上线，万人争霸新服同步开启，推出神机军演等新玩法与多重福利。",
   "en_title": "Longwu's Year-End Expansion 'Shenji Wending' Launches with a New Server",
   "en_oneliner": "The MMO's year-end expansion goes live today alongside a new server, adding large-scale battle modes and a bundle of rewards."
+ },
+ "https://www.gameres.com/901203799.html": {
+  "zh_title": "西南玩家集合！首届IF游戏展来了，12月4日早鸟票正式开售！",
+  "zh_oneliner": "首届 IF 游戏展将于 2027 年 1 月 2 日落地成都，约 2000 平方米试玩区、35 款游戏可试玩，早鸟票今日在哔哩哔哩会员购开售。",
+  "en_title": "Southwest Gamers, Assemble! The First IF Game Expo Opens Early-Bird Ticket Sales on December 4",
+  "en_oneliner": "The first IF Game Expo lands in Chengdu on January 2, 2027, with a roughly 2,000 m² play area and 35 playable games, and early-bird tickets go on sale today on Bilibili Membership."
+ },
+ "https://www.indiedb.com/games/irsen/news/devblog-42-storytelling-through-radio-transmissions": {
+  "zh_title": "开发日志 #42：用电台传输讲故事",
+  "zh_oneliner": "IRSEN 开发团队分享如何通过角色间的电台通话推进叙事，让世界观在对话中自然展开。",
+  "en_title": "Devblog #42. Storytelling Through Radio Transmissions",
+  "en_oneliner": "The IRSEN team shares how radio transmissions between characters carry the storytelling, letting the world unfold through dialogue."
+ },
+ "https://www.indiedb.com/games/turbo-hop/news/race-night-tonight-and-its-christmas-in-the-square": {
+  "zh_title": "今晚竞速之夜，广场已换上圣诞装扮",
+  "zh_oneliner": "Turbo Hop 今晚 19:00 至 21:00（UTC）举办竞速之夜，游戏内广场也同步换上了圣诞主题。",
+  "en_title": "Race Night tonight, and it's Christmas in the Square",
+  "en_oneliner": "Turbo Hop hosts Race Night tonight from 19:00 to 21:00 UTC, with the in-game square dressed up for Christmas."
+ },
+ "https://www.indiedb.com/games/jungle-of-titans/news/jungle-of-titans-is-out-now-on-the-epic-games-store": {
+  "zh_title": "《JUNGLE OF TITANS》已登陆 Epic 游戏商城",
+  "zh_oneliner": "一人用 Unreal Engine 5 打造的快节奏街机风 3D 清版动作游戏《JUNGLE OF TITANS》已上架 Epic 游戏商城，售价 4.49 欧元，Steam 版也已获批。",
+  "en_title": "JUNGLE OF TITANS is out now on the Epic Games Store",
+  "en_oneliner": "JUNGLE OF TITANS, a fast arcade 3D beat ’em up made solo in Unreal Engine 5, is out now on the Epic Games Store for €4.49, with the Steam build approved too."
+ },
+ "https://dev.to/clovercase_dev/a-daily-puzzle-with-no-server-seeded-rng-tiling-instead-of-solving-and-pointer-event-drag-37io": {
+  "zh_title": "无服务器的每日谜题：种子随机数、平铺替代求解与指针拖拽",
+  "zh_oneliner": "作者分享如何不用服务器、数据库和构建步骤，做一款让所有人每天玩到同一盘面的浏览器每日谜题，关键是种子随机数与指针事件拖拽。",
+  "en_title": "A daily puzzle with no server: seeded RNG, tiling instead of solving, and pointer-event drag",
+  "en_oneliner": "The author shows how to build a browser daily puzzle where everyone gets the same board each day—no server, database, or build step—using seeded RNG and pointer-event drag."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/when-the-box-shakes-how-accepted-answer-lists-decide-what-counts-in-a-fan-made-krillion-style-daily-109j": {
+  "zh_title": "盒子摇动时：同人版 Krillion 式每日谜题如何用采纳答案列表判定对错",
+  "zh_oneliner": "一篇同人每日谜题的技术剖析：采纳答案列表如何决定哪些答案算数，以及它对玩家体验的影响。",
+  "en_title": "When the Box Shakes: How Accepted-Answer Lists Decide What Counts in a Fan-Made Krillion-Style Daily",
+  "en_oneliner": "A technical look at a fan-made Krillion-style daily puzzle: how the accepted-answer list decides what counts as correct, and what that means for players."
+ },
+ "https://www.youxituoluo.com/535117.html": {
+  "zh_title": "《旅行青蛙》官宣不关服：距“停服”仅剩4天，三个月停运风波落幕",
+  "zh_oneliner": "《旅行青蛙·中国之旅》与版权方达成新合作方案，原定 12 月 8 日的停运取消，游戏将继续运营，三个月的停运风波就此落幕。",
+  "en_title": "Tabi Kaeru Announces It Will Not Shut Down: Four Days Before the Planned Closure, the Three-Month Saga Ends",
+  "en_oneliner": "Tabi Kaeru: Chinese Journey has reached a new agreement with the rights holder, cancelling the shutdown planned for December 8, so the game will keep running after a three-month saga."
  }
 }
