@@ -39430,5 +39430,17 @@
   "zh_oneliner": "生活模拟游戏《Petit Planet》发售当月的全部可用兑换码汇总，落地新星球后即可兑换领取奖励。",
   "en_title": "All active Petit Planet codes for December 2026 at launch",
   "en_oneliner": "Every working redeem code for life-sim Petit Planet at its December 2026 launch, ready to claim as soon as you land on your new planet."
+ },
+ "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games": {
+  "zh_title": "Godot 基金会获 W4 Games 捐赠主机移植技术",
+  "zh_oneliner": "W4 Games 把商用主机移植技术捐给 Godot 基金会，Godot 开发者今后有望更方便地把游戏带上主机平台。",
+  "en_title": "Godot Foundation Receives donation of console porting technology from W4 Games",
+  "en_oneliner": "W4 Games has donated its commercial console porting technology to the Godot Foundation, which should make it easier for Godot developers to bring their games to consoles."
+ },
+ "https://dev.to/sugukavi/how-to-test-your-yoroll-game-before-you-publish-the-first-playthrough-checklist-21bg": {
+  "zh_title": "发布前如何测试你的 Yoroll 游戏：首次通关检查清单",
+  "zh_oneliner": "一份面向首次通关测试的检查清单，帮你在发布前系统地过一遍 Yoroll 游戏的玩法与体验。",
+  "en_title": "How to test your Yoroll game before you publish: the first-playthrough checklist",
+  "en_oneliner": "A first-playthrough testing checklist to help you systematically review your Yoroll game before publishing."
  }
 }
