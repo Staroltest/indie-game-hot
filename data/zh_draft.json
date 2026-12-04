@@ -39442,5 +39442,53 @@
   "zh_oneliner": "一份面向首次通关测试的检查清单，帮你在发布前系统地过一遍 Yoroll 游戏的玩法与体验。",
   "en_title": "How to test your Yoroll game before you publish: the first-playthrough checklist",
   "en_oneliner": "A first-playthrough testing checklist to help you systematically review your Yoroll game before publishing."
+ },
+ "http://www.chuapp.com/article/291812.html": {
+  "zh_title": "触乐专访《崩落之国》制作人：当一家大厂决定把游戏做小",
+  "zh_oneliner": "Cygames 新品牌 CygamesEdge 首作《崩落之国》制作人谈大厂如何收起规模做小体量新作，聊世界树崩塌之上的生存题材与团队取舍。",
+  "en_title": "Touch Interviews the Producer of 'Falling Kingdom': When a Big Studio Decides to Make Games Small",
+  "en_oneliner": "The producer of CygamesEdge's debut title Falling Kingdom talks about how a big studio deliberately scales down, and the choices behind a survival story set on a collapsing world tree."
+ },
+ "https://dev.to/crowntv_us/a-daily-challenge-stacking-game-in-47-kb-of-vanilla-javascript-1h4f": {
+  "zh_title": "用 47 KB 原生 JavaScript 做的每日挑战堆叠游戏",
+  "zh_oneliner": "一家做实体视频墙的公司把本行搬进浏览器小游戏：47 KB 纯原生 JS 写成的堆叠游戏，附每日挑战玩法与四文件极简实现思路。",
+  "en_title": "A daily-challenge stacking game in 47 KB of vanilla JavaScript",
+  "en_oneliner": "A video-wall company turned its day job into a browser game: a 47 KB vanilla-JS stacking game with a daily challenge, built from just four small files."
+ },
+ "https://dev.to/adarshpuri20/how-we-built-a-haunted-maze-from-real-streets-spec-first-with-kiro-4m7b": {
+  "zh_title": "我们如何用 Kiro 按规格优先开发，把真实街道做成鬼屋迷宫",
+  "zh_oneliner": "用真实 OpenStreetMap 街道生成街机迷宫、四只 AI 智能体怪物追一只小狗，分享先写规格再让 AI 落地的开发流程。",
+  "en_title": "How we built a haunted maze from real streets, spec-first with Kiro",
+  "en_oneliner": "Real OpenStreetMap streets become an arcade maze where four AI-agent monsters hunt a puppy, with a spec-first workflow using Kiro."
+ },
+ "https://dev.to/antgamesai/building-a-space-survivor-roguelite-in-the-browser-with-custom-hdr-webgl2-and-orbiting-planets-4j11": {
+  "zh_title": "在浏览器里用自定义 HDR WebGL2 与环绕行星做太空幸存者 Roguelite",
+  "zh_oneliner": "不用重型引擎也能在浏览器里做出发光星空：自定义 HDR WebGL2 渲染、行星当武器，分享轻量 3D 幸存者类游戏的实现取舍。",
+  "en_title": "Building a space survivor roguelite in the browser with custom HDR WebGL2 and orbiting planets",
+  "en_oneliner": "No heavy engine needed for glowing space combat in the browser: custom HDR WebGL2 rendering with orbiting planets as weapons, and the trade-offs behind a lightweight 3D survivor-like."
+ },
+ "https://dev.to/antgamesai/designing-a-one-control-iron-ball-arena-brawler-in-threejs-sub-stepped-flail-physics-combos-and-38jh": {
+  "zh_title": "用 Three.js 设计单键铁球竞技场格斗：细分步进链枷物理、连招与构筑",
+  "zh_oneliner": "只用移动键、链枷自动挥舞也能让每次命中都有手感，讲细分步进物理、连招系统与构筑设计如何撑起一款单键近战游戏。",
+  "en_title": "Designing a one-control iron ball arena brawler in Three.js: sub-stepped flail physics, combos, and builds",
+  "en_oneliner": "One movement key and an auto-swinging flail can still make every hit feel earned, with sub-stepped physics, combos, and builds carrying a single-control melee brawler."
+ },
+ "https://dev.to/antgamesai/a-model-railway-bridge-building-game-in-your-browser-the-sandbox-the-daily-level-and-how-to-44ke": {
+  "zh_title": "浏览器里的模型铁路造桥游戏：沙盒、每日关卡与给朋友设计缺口",
+  "zh_oneliner": "60 关横跨五条铁路线，外加沙盒、每日关卡与自制关卡编辑器，分享造桥解谜游戏的关卡设计思路与好友分享玩法。",
+  "en_title": "A model railway bridge building game in your browser: the sandbox, the daily level and how to design a gap for a friend",
+  "en_oneliner": "Sixty levels across five railway lines, plus a sandbox, a daily level, and a level editor, with level-design notes for a bridge-building puzzle game made to share with friends."
+ },
+ "https://dev.to/antgamesai/a-starship-designer-online-customize-ship-parts-shape-the-hull-and-test-it-free-with-no-download-l41": {
+  "zh_title": "在线星舰设计器：自定义舰船部件、塑形船体并实战测试，免费免下载",
+  "zh_oneliner": "浏览器里的免费 3D 战舰编辑器：五种工具改部件、塑船体、打一仗，讲编辑器本身的设计与上手要点。",
+  "en_title": "A starship designer online: customize ship parts, shape the hull and test it, free with no download",
+  "en_oneliner": "A free 3D warship builder in the browser: five tools to swap parts, shape the hull, and take it into battle, with notes on the editor itself."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location": {
+  "zh_title": "如何在 GTA 6 里获得 Gallivanter Baller ST-D",
+  "zh_oneliner": "帮游戏里的 Randy 找到那辆名字有点尴尬的好车，附 GTA 6 中 Gallivanter Baller ST-D 的获取位置。",
+  "en_title": "How to get the Gallivanter Baller ST-D in GTA 6",
+  "en_oneliner": "Help in-game Randy track down a terrific car with an unfortunate name, with where to find the Gallivanter Baller ST-D in GTA 6."
  }
 }
