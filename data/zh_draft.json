@@ -40414,5 +40414,35 @@
   "zh_oneliner": "PlayStation 博客讲述演员 Rahul Kohli 与 Housemarque 如何共同塑造《Saros》主角 Arjun Devraj。",
   "en_title": "Saros: how Rahul Kohli and Housemarque brought Arjun Devraj to life",
   "en_oneliner": "PlayStation Blog on how actor Rahul Kohli and Housemarque brought Saros protagonist Arjun Devraj to life."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday": {
+  "en_title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
+  "zh_title": "《魔兽世界：永恒》血量数值大改，足以撼动整个游戏，却只塞进周二一次随机热修里",
+  "zh_oneliner": "一次看似随意的热修大幅调整了血量数值，作者认为这轮改动对游戏整体的影响远超表面，数值策划值得留意其中的设计取舍。",
+  "en_oneliner": "A seemingly routine hotfix sharply reworks health values, and the author argues the change shakes up the whole game far more than it looks — a design trade-off worth noting for anyone tuning numbers."
+ },
+ "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards": {
+  "en_title": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
+  "zh_title": "政府研究：45% 的英国儿童曾在开箱上花钱，四点计划要求加强保护措施",
+  "zh_oneliner": "英国政府研究发现现有开箱保护措施效果有限，已要求行业落实四点强化方案，面向未成年玩家的开发者应关注这一合规风向。",
+  "en_oneliner": "UK government research found existing loot-box safeguards have not been fully effective, and the industry is now asked to implement a four-point plan — a compliance signal developers reaching younger players should watch."
+ },
+ "https://80.lv/articles/godot-makes-console-porting-tools-free-for-developers": {
+  "en_title": "Godot Makes Console Porting Tools Free For Developers",
+  "zh_title": "Godot 主机移植工具即起对开发者免费",
+  "zh_oneliner": "W4 Games 已把主机移植中间件捐赠给 Godot 基金会，独立开发者上主机的门槛有望进一步降低。",
+  "en_oneliner": "W4 Games has donated its console porting middleware to the Godot Foundation, which could lower the barrier for indie developers shipping on consoles."
+ },
+ "https://dev.to/myninegames/i-stopped-screenshotting-my-topster-heres-what-a-nine-game-grid-actually-needs-3iff": {
+  "en_title": "I stopped screenshotting my Topster — here's what a nine-game grid actually needs",
+  "zh_title": "我不再截图做 Topster：九宫格真正需要的是什么",
+  "zh_oneliner": "作者做了一个免费的九宫格生成工具并总结了关键经验：先定好导出尺寸再设计网格，对分享型产品来说导出才是本体。",
+  "en_oneliner": "The author built a free nine-grid maker and shares the key lesson: decide export sizes before designing the grid — for shareable tools, the export is the product."
+ },
+ "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5": {
+  "en_title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+  "zh_title": "Level-5：严禁分享任何新《雷顿教授》谜题答案",
+  "zh_oneliner": "Level-5 明确表示不得公开新作谜题的解法，靠谜题驱动的游戏在防剧透与社区传播之间仍需拿捏分寸。",
+  "en_oneliner": "Level-5 says sharing solutions to the new Professor Layton puzzles is strictly prohibited — a reminder that puzzle-driven games still have to balance spoiler control against community sharing."
  }
 }
