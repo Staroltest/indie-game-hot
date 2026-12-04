@@ -39952,5 +39952,17 @@
   "zh_oneliner": "CFM 十一周年庆落地杭州，以性能优化、地图焕新与西湖联动快闪展示经典手游的长线运营打法。",
   "en_title": "How Does a Classic Mobile Shooter Break Through? CFM's Anniversary Holds the Answer",
   "en_oneliner": "CFM's 11th anniversary event in Hangzhou showcases performance upgrades, refreshed maps, and a West Lake crossover as a model for long-running mobile games."
+ },
+ "https://dev.to/unlimited_game_maker/i-built-an-interactive-4d-webgl-portal-in-7-languages-powered-by-fourworldjs-v400-18c0": {
+  "zh_title": "独立开发者用 Fourworld.js v4.0.0 打造支持 7 种语言的交互式 4D WebGL 门户",
+  "zh_oneliner": "一位独立开发者花一年打磨零依赖原生 WebGL 4D 引擎，四维多胞体实时变形加 W 轴声呐扫描，七种语言的交互门户直接在浏览器里跑。",
+  "en_title": "I Built an Interactive 4D WebGL Portal in 7 Languages (Powered by Fourworld.js v4.0.0)",
+  "en_oneliner": "A solo developer spent a year building a zero-dependency native WebGL 4D engine, then turned it into an interactive portal where 4D polytopes morph in real time with W-axis sonar scans, localized in seven languages and running straight in the browser."
+ },
+ "https://www.pocketgamer.biz/new-release-roundup-petit-planet-my-hero-ultra-rumble-tacet-and-more": {
+  "zh_title": "本周新游速览：Petit Planet、《我的英雄学院 Ultra Rumble》、Tacet 等",
+  "zh_oneliner": "本周值得关注的手游新作合集，逐一介绍背后的开发团队与发行方，以及它们入选的理由。",
+  "en_title": "New release roundup: Petit Planet, My Hero Ultra Rumble, Tacet, and more",
+  "en_oneliner": "A roundup of this week's most notable new mobile releases, with the developers and publishers behind each game and why they made the cut."
  }
 }
