@@ -39790,5 +39790,41 @@
   "zh_oneliner": "《旅行青蛙·中国之旅》与版权方达成新合作方案，原定 12 月 8 日的停运取消，游戏将继续运营，三个月的停运风波就此落幕。",
   "en_title": "Tabi Kaeru Announces It Will Not Shut Down: Four Days Before the Planned Closure, the Three-Month Saga Ends",
   "en_oneliner": "Tabi Kaeru: Chinese Journey has reached a new agreement with the rights holder, cancelling the shutdown planned for December 8, so the game will keep running after a three-month saga."
+ },
+ "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo": {
+  "zh_title": "招聘动态：2026 年 12 月 | Twin Harbour Interactive 任命 Philip Brook 为 CEO",
+  "zh_oneliner": "游戏行业人事变动月度汇总，Twin Harbour Interactive 任命 Philip Brook 出任 CEO，顺带盘点近期业内高管流动。",
+  "en_title": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
+  "en_oneliner": "A monthly roundup of games-industry job moves, led by Twin Harbour Interactive appointing Philip Brook as CEO."
+ },
+ "https://www.gcores.com/radios/223090": {
+  "zh_title": "你们是很危险的犯罪分子，录音笔 VOL.840",
+  "zh_oneliner": "机核办公室日常短记录节目，十来分钟的碎碎念与突然发疯的暴言合集。",
+  "en_title": "“You Are Very Dangerous Criminals” — Recorder Pen Vol. 840",
+  "en_oneliner": "Gcores' short-form office-life audio show: ten minutes of unscripted chatter and sudden rants from the studio floor."
+ },
+ "https://dev.to/aisoltricsinc/we-replaced-the-security-awareness-slide-deck-with-a-playable-game-429b": {
+  "zh_title": "我们把安全意识培训幻灯片换成了一款可玩游戏",
+  "zh_oneliner": "作者把年年走过场的安全培训做成可玩的小游戏，用玩法代替幻灯片和走形式的选择题。",
+  "en_title": "We replaced the security-awareness slide deck with a playable game",
+  "en_oneliner": "The author turned the yearly security-awareness slide deck into a playable game, replacing passive slides and obvious quizzes with actual play."
+ },
+ "https://dev.to/bangerzai/vibe-code-the-fun-part-spec-the-part-that-cant-drift-25cc": {
+  "zh_title": "氛围编程负责好玩的部分，规格负责不能跑偏的部分",
+  "zh_oneliner": "参赛作品 Playtest Poltergeist 的开发手记：关卡图上一目了然的东西，到了玩家屏幕上未必如此，关键部分得靠规格锁死。",
+  "en_title": "Vibe code the fun part, spec the part that can't drift",
+  "en_oneliner": "Notes from building Playtest Poltergeist for the Kiroween 2026 hackathon: what is obvious on a level map is not always visible on the player's screen, so the parts that cannot drift need a spec."
+ },
+ "https://dev.to/paullovelace/google-pillowfort-is-here-build-2d-and-3d-games-with-gemini-4-no-code-just-an-idea-or-a-sketch-3edo": {
+  "zh_title": "Google Pillowfort 来了：用 Gemini 4 做 2D 和 3D 游戏，不用写代码，有个想法或草图就行",
+  "zh_oneliner": "Google 新推出的 Labs 实验 Pillowfort，用 Gemini 4 把想法或草图直接变成可玩的 2D/3D 游戏，零代码门槛。",
+  "en_title": "Google Pillowfort Is Here: Build 2D and 3D Games with Gemini 4 — No Code, Just an Idea or a Sketch",
+  "en_oneliner": "Google's new Labs experiment Pillowfort turns an idea or a sketch into a playable 2D or 3D game with Gemini 4, no coding required."
+ },
+ "https://www.gameres.com/901203800.html": {
+  "zh_title": "中世纪奇幻生存游戏《神葬之岛》将于 2027 年 2 月 5 日发售 EA 版本，免费 Playtest 明日开启",
+  "zh_oneliner": "中世纪奇幻生存游戏《神葬之岛》定于 2027 年 2 月 5 日上 Steam EA，免费 Playtest 明天就开，支持 150 人以上同服，在神明遗骸化作的岛屿上求生。",
+  "en_title": "Medieval fantasy survival game Isle of the God-Burial launches in Early Access on February 5, 2027, with a free Playtest opening tomorrow",
+  "en_oneliner": "Medieval fantasy survival game Isle of the God-Burial hits Steam Early Access on February 5, 2027, with a free Playtest opening tomorrow and 150+ players per server, surviving on an island formed from the remains of gods."
  }
 }
