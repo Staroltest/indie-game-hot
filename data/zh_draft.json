@@ -40948,5 +40948,29 @@
   "zh_oneliner": "同一篇 Ant Games 汇总的法语版：5 款完整 3D 网页游戏免安装即玩，附法语攻略。",
   "en_title": "5 Free 3D Games on the Browser (Three.js & WebGL2) to Play Without Downloading — Ant Games",
   "en_oneliner": "The French edition of Ant Games' roundup: five full 3D browser games that run with no install, with guides in French."
+ },
+ "https://dev.to/shokkontent__df8fcbc5e/we-built-5-standalone-html5-retro-games-with-websocket-1v1-artillery-gravity-defied-style-moto-jp0": {
+  "en_title": "We built 5 standalone HTML5 retro games (with WebSocket 1v1 artillery & Gravity Defied-style moto physics) inside our Telegram Mini App",
+  "zh_title": "我们在 Telegram 小程序里做了 5 款独立 HTML5 复古游戏（带 WebSocket 1v1 炮战与 Gravity Defied 风格摩托物理）",
+  "zh_oneliner": "团队把 5 款 HTML5 复古小游戏打包进 Telegram 小程序并全面翻新了画面与音效，浏览器无需下载即可直接游玩，适合想做轻量网页游戏的开发者参考。",
+  "en_oneliner": "The team packed five HTML5 retro games into a Telegram Mini App with a full sprite, audio and music overhaul, playable in any browser with no download — a handy reference for developers building lightweight web games."
+ },
+ "https://dev.to/joshua_isla_560439b549285/magicdream-unwritten-free-browser-mmorpg-gameplay-2-2imn": {
+  "en_title": "MagicDream: Unwritten - Free Browser MMORPG Gameplay #2",
+  "zh_title": "《MagicDream: Unwritten》免费浏览器 MMORPG 实机演示 #2",
+  "zh_oneliner": "这款免下载浏览器 MMORPG 放出第二段实机演示，点符文施法、探索 21 个领域并挑战精英 Boss，展示了纯网页端多人玩法的落地形态。",
+  "en_oneliner": "The free browser MMORPG shows off its second gameplay video — tap runes to cast spells, explore 21 realms and fight elite bosses — a look at how a full multiplayer experience can run entirely in the browser."
+ },
+ "https://dev.to/gtaviki/who-should-rank-first-on-a-gta-6-mod-site-10000-downloads-or-600-22h8": {
+  "en_title": "Who Should Rank First on a GTA 6 Mod Site: 10,000 Downloads or 600?",
+  "zh_title": "GTA 6 模组站该把谁排第一：下载量 1 万还是 600？",
+  "zh_oneliner": "一位 GTA 6 模组站站长聊“热门”排序该怎么算：只看下载量会埋没新作，只看新近度又留不住好内容，值得做社区与内容排序的开发者一看。",
+  "en_oneliner": "A GTA 6 mod-site operator asks how a 'Trending' sort should really work — downloads alone bury new mods, recency alone loses good ones — worth reading for anyone building community or content ranking."
+ },
+ "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox": {
+  "en_title": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
+  "zh_title": "《Survival Machine》登陆 Xbox：我们如何造出一座轮子上的基地",
+  "zh_oneliner": "波兰独立团队分享《Survival Machine》的开发心得：可移动的巨型轮式基地如何支撑半程序化世界的探索、采集与合作生存玩法。",
+  "en_oneliner": "The Polish indie team behind Survival Machine shares how its giant wheeled mobile base supports exploration, gathering and co-op survival in a semi-procedural world."
  }
 }
