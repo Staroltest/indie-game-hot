@@ -39130,5 +39130,83 @@
   "zh_oneliner": "开发者分享的休闲小游戏《Connect Bell》，摇响铃铛唤醒一整片花田，免费可玩。",
   "en_title": "Connect Bell rings the flowers awake",
   "en_oneliner": "A small relaxing game from the developer of Connect Bell: ring the bell to wake a whole field of flowers, free to play."
+ },
+ "https://www.gcores.com/articles/223108": {
+  "zh_title": "动视宣布设立全新工作室，负责《光环》游戏开发",
+  "zh_oneliner": "动视新成立 Methodical Games 工作室，专职负责下一部《光环》，由一批资深开发者组成，兑现对这一标志性 IP 的长期承诺。",
+  "en_title": "Activision Announces New Studio to Develop Halo Games",
+  "en_oneliner": "Activision has set up Methodical Games, a dedicated studio for the next Halo, staffed with veteran developers to carry the iconic series forward."
+ },
+ "https://www.gcores.com/articles/223106": {
+  "zh_title": "索尼公布PlayStation Partner Awards获奖名单，《弧光猎人》《红色沙漠》《生化危机：安魂曲》荣获大奖",
+  "zh_oneliner": "2026 年 PlayStation 合作伙伴大奖揭晓，《弧光猎人》《红色沙漠》《生化危机：安魂曲》等日本及亚洲地区的热门作品获年度大奖。",
+  "en_title": "Sony Reveals PlayStation Partner Awards Winners, with Arc Raiders, Crimson Desert and Resident Evil Requiem Taking Top Honors",
+  "en_oneliner": "The 2026 PlayStation Partner Awards honor the year's best-selling PlayStation titles in Japan and Asia, with Arc Raiders, Crimson Desert and Resident Evil Requiem among the grand prize winners."
+ },
+ "https://dev.to/mirai_tools_notes/designing-trivia-around-rare-answers-a-look-at-deepcut-duel-3546": {
+  "zh_title": "围绕冷门答案设计问答游戏：以 Deepcut Duel 为例",
+  "zh_oneliner": "问答游戏不只考对错，冷门答案机制让玩家在已知正确答案中权衡哪个更少人想到，给熟悉的品类加了一层决策。",
+  "en_title": "Designing trivia around rare answers: a look at Deepcut Duel",
+  "en_oneliner": "Trivia games usually ask whether an answer is right; a rarity twist asks which correct answer is least obvious, adding a fresh layer of decision-making to a familiar genre."
+ },
+ "https://dev.to/api_ton_5a09e89ff79d2435b/how-the-bot-in-my-browser-worms-like-picks-a-shot-fork-the-match-score-repeat-42n3": {
+  "zh_title": "浏览器版百战天虫风游戏的 AI 如何选弹道：分叉对局、打分、重复",
+  "zh_oneliner": "作者拆解自研浏览器炮战游戏 Bear Wars 的 AI：通过分叉模拟对局、逐个打分来选出最优射击，思路可直接复用到回合制游戏。",
+  "en_title": "How the bot in my browser Worms-like picks a shot: fork the match, score, repeat",
+  "en_oneliner": "The author breaks down the AI behind Bear Wars, a browser Worms-like: it forks the match, scores each candidate shot, and picks the best — an approach reusable in other turn-based games."
+ },
+ "https://dev.to/api_ton_5a09e89ff79d2435b/netcode-for-a-browser-worms-like-seed-inputs-and-one-player-pacing-the-turn-2c0": {
+  "zh_title": "浏览器版百战天虫风游戏的联机方案：种子、输入与单人控节奏",
+  "zh_oneliner": "作者分享 Bear Wars 的浏览器联机做法：用确定性种子加输入同步，并让一名玩家主导回合节奏，适合轻量回合制联机参考。",
+  "en_title": "Netcode for a browser Worms-like: seed, inputs and one player pacing the turn",
+  "en_oneliner": "The author shares Bear Wars' browser netcode: deterministic seeds plus input sync, with one player pacing each turn — a handy reference for lightweight turn-based multiplayer."
+ },
+ "https://dev.to/niko_diyagames/modeling-unfolded-cube-nets-and-standard-die-adjacency-in-pure-javascript-17jg": {
+  "zh_title": "用纯 JavaScript 建模立方体展开图与标准骰子邻接关系",
+  "zh_oneliner": "用纯 JavaScript 验证六格多联骨牌能否折成立方体，并保证骰子对面点数之和为 7，适合 3D 骰子、解谜与程序化几何场景。",
+  "en_title": "Modeling Unfolded Cube Nets and Standard Die Adjacency in Pure JavaScript",
+  "en_oneliner": "A pure-JavaScript approach to checking whether a six-cell polyomino folds into a cube and that opposite die faces sum to seven — useful for 3D dice rollers, puzzle games and procedural geometry."
+ },
+ "https://dev.to/xiaogui917/how-i-built-a-tank-bot-for-battletraining-fixed-point-math-bfs-flow-fields-and-100-ranked-sets-279n": {
+  "zh_title": "我如何为 battle.training 打造坦克机器人：定点数、广度优先流场与 100 组排位对局",
+  "zh_oneliner": "作者复盘给 battle.training 做的坦克机器人：用定点数保证确定性、广度优先流场做寻路，再以 100 组排位对局验证强度。",
+  "en_title": "How I Built a Tank Bot for battle.training: Fixed-Point Math, BFS Flow Fields, and 100 Ranked Sets",
+  "en_oneliner": "The author walks through building a tank bot for battle.training with fixed-point math for determinism, BFS flow fields for navigation, and 100 ranked sets to validate its strength."
+ },
+ "https://www.nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online": {
+  "zh_title": "四本“受真人电影启发”的塞尔达图书已在网上现身",
+  "zh_oneliner": "塞尔达真人电影明年 4 月上映前，四本相关图书已在网上架，包括一本“小金书”，可看作 IP 衍生品提前预热的案例。",
+  "en_title": "Four Zelda Books \"Inspired By The Live-Action Film\" Have Surfaced Online",
+  "en_oneliner": "Ahead of the Zelda live-action film's April cinema debut, four tie-in books have surfaced online, including a Little Golden Book — an early look at how the franchise is warming up its merchandising."
+ },
+ "https://www.gameres.com/901203787.html": {
+  "zh_title": "一个棋手，该替玩家做多少抉择——浅谈《王者万象棋》的棋手设计哲学",
+  "zh_oneliner": "以《王者万象棋》为例，探讨棋手设计应在预设玩法与自由发挥间留出多少空间，核心是给玩家适配变数的解题工具而非限定路线。",
+  "en_title": "How Much Should a Chess Master Decide for the Player? On the Design Philosophy Behind Honor of Kings: Chess",
+  "en_oneliner": "Using Honor of Kings: Chess as a case study, the article explores how much room a chess-master system should leave between scripted play and free choice — offering tools for variable situations rather than fixed routes."
+ },
+ "https://www.gameres.com/901203786.html": {
+  "zh_title": "沈星回日卡3.0「不朽者的眠歌」上线，《恋与深空》再获iOS畅销榜佳绩",
+  "zh_oneliner": "《恋与深空》新五星日卡“不朽者的眠歌”上线即冲进iOS畅销榜前四，印证头部乙女游戏靠内容更新拉动收入的打法。",
+  "en_title": "New Sylus Solar Card 'Hymn of the Undying' Launches as Love and Deepspace Climbs Back onto the iOS Grossing Chart",
+  "en_oneliner": "Love and Deepspace's new five-star Sylus solar card 'Hymn of the Undying' pushed the game into the iOS top-grossing top four, a case study in content-driven revenue for top otome games."
+ },
+ "https://www.gcores.com/articles/223110": {
+  "zh_title": "《战锤40K：战争黎明4》现已正式发售",
+  "zh_oneliner": "传奇即时战略系列时隔近十年回归，KING Art Games 在经典基地建设与大规模军团作战的基础上，加入现代化操作与更深的自定义系统。",
+  "en_title": "Warhammer 40,000: Dawn of War IV Is Out Now",
+  "en_oneliner": "The legendary real-time strategy series returns after nearly a decade, with KING Art Games pairing classic base-building and large-scale legion battles with modern controls and deeper customization."
+ },
+ "http://www.gamelook.com.cn/2026/12/607875": {
+  "zh_title": "移动端成次要渠道？《异环》采访透露：PC+PS5 玩家占比高达 70%",
+  "zh_oneliner": "《异环》制作团队透露 PC 与 PS5 玩家合计占七成，移动端反而成了次要渠道，给多平台发行的重心分配提供了新参考。",
+  "en_title": "Mobile Now the Secondary Channel? An Ananta Interview Reveals PC and PS5 Players Make Up 70%",
+  "en_oneliner": "The Ananta team says PC and PS5 players together account for 70% of its audience, with mobile relegated to a secondary channel — a new data point for multi-platform launch priorities."
+ },
+ "http://www.gamelook.com.cn/2026/12/607876": {
+  "zh_title": "Steam取消新品节，itch.io揭竿而起“我来办”！玩家：不封AI垃圾有啥用？",
+  "zh_oneliner": "Valve 宣布取消 2027 年 2 月的 Steam 新品节以便改进，itch.io 随即表示愿替独立开发者办一场，玩家则追问平台何时清理 AI 生成的低质游戏。",
+  "en_title": "Steam Cancels Its Next Fest, and itch.io Steps In: 'I'll Run One!' Players Ask: What's the Point If AI Slop Isn't Banned?",
+  "en_oneliner": "Valve cancelled the February 2027 Steam Next Fest to make improvements, itch.io offered to host one for indie developers instead, and players are asking when the platform will crack down on AI-generated low-quality games."
  }
 }
