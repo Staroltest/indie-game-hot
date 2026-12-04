@@ -40048,5 +40048,35 @@
   "zh_oneliner": "米哈游首款休闲银河生活模拟游戏《星布谷地》今日全球上线 PC、iOS 与安卓，支持跨平台，休闲模拟赛道的开发者可以看看它的开局表现。",
   "en_title": "HoYoverse launches Petit Planet worldwide",
   "en_oneliner": "HoYoverse has launched its first cosy galactic life simulation game, Petit Planet, worldwide on PC, iOS and Android with cross-platform support — one to watch for devs in the cosy-sim space."
+ },
+ "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible": {
+  "zh_title": "谷歌、微软、Anthropic 与 OpenAI 联合 NSA，呼吁尽快推进更先进的加密技术",
+  "zh_oneliner": "几大 AI 公司与美国国家安全局罕见地站到同一阵线，共同推动更强加密标准的落地，理由是越快越好。",
+  "en_title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
+  "en_oneliner": "The big AI companies and the NSA are unusually aligned, jointly urging faster adoption of stronger encryption standards."
+ },
+ "https://dev.to/readygamecode/unity-6-mobile-performance-gpu-resident-drawer-clean-architecture-for-indie-devs-knb": {
+  "zh_title": "Unity 6 移动端性能：面向独立开发者的 GPU Resident Drawer 与整洁架构",
+  "zh_oneliner": "讲 Unity 6 移动端如何用 GPU Resident Drawer 提升渲染性能，并以整洁架构组织项目，附可直接用的开源模板。",
+  "en_title": "Unity 6 Mobile Performance: GPU Resident Drawer & Clean Architecture for Indie Devs",
+  "en_oneliner": "How to squeeze more rendering performance out of Unity 6 on mobile with GPU Resident Drawer and organize the project with clean architecture, with tested open-source templates included."
+ },
+ "https://dev.to/samellis/how-many-photos-a-photo-scavenger-hunt-actually-needs-and-why-fewer-is-better-1117": {
+  "zh_title": "一场照片寻宝游戏到底需要多少张照片（为什么越少越好）",
+  "zh_oneliner": "从实地组织的经验出发，论证照片寻宝活动的站点数宜控制在 8 到 12 个之间，数量应由步行时长决定而非景点多少。",
+  "en_title": "How many photos a photo scavenger hunt actually needs (and why fewer is better)",
+  "en_oneliner": "Lessons from running photo scavenger hunts in person: keep it to eight to twelve stops, set by walking time rather than how many places you can cram in."
+ },
+ "https://dev.to/antgamesai/3d-browser-physics-without-installs-sub-stepped-iron-flails-live-truss-stress-and-289-part-5egd": {
+  "zh_title": "免安装的 3D 浏览器物理玩法：Three.js 里的细分步进铁链球、桁架应力与 289 部件战舰",
+  "zh_oneliner": "三款直接在浏览器里玩的 Three.js 物理游戏实录，讲铁链球的重量感、木桥垮塌时的受力传递，以及战舰对决中质量与火力弧如何决定胜负。",
+  "en_title": "3D Browser Physics Without Installs: Sub-Stepped Iron Flails, Live Truss Stress, and 289-Part Warships in Three.js",
+  "en_oneliner": "A hands-on account of three browser-playable Three.js physics games: weighted iron flails, timber bridges collapsing under load, and warship duels decided by mass, thrust, and firing arcs."
+ },
+ "https://dev.to/antgamesai/shipping-a-raw-webgl2-space-roguelite-across-instant-browser-play-and-android-google-play-529a": {
+  "zh_title": "用原生 WebGL2 做太空 Roguelite：浏览器即点即玩与 Google Play 安卓版同步发行",
+  "zh_oneliner": "放弃通用场景图、从零手写 WebGL2 渲染器后，同一款太空 Roguelite 得以同时登陆浏览器即玩版与 Google Play 安卓版。",
+  "en_title": "Shipping a Raw WebGL2 Space Roguelite Across Instant Browser Play and Android Google Play",
+  "en_oneliner": "Dropping the general-purpose scene graph for a hand-written raw WebGL2 renderer let one space roguelite ship simultaneously as instant browser play and an Android release on Google Play."
  }
 }
