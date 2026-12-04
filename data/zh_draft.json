@@ -39088,5 +39088,17 @@
   "zh_oneliner": "本周 itch.io 上免费、可网页直接试玩的游戏汇编（上），人工整理，收录多款值得一试的小品，包括角色扮演《于此世间》等。",
   "en_title": "itch Weekly Games Roundup: Nov 23–29 (Part 1)",
   "en_oneliner": "This week's roundup of free, browser-playable games from itch.io (part 1), hand-curated, including the RPG Of The World and other small gems worth a try."
+ },
+ "https://80.lv/articles/how-ubisoft-rebuilt-rayman-legends-in-3d-with-over-7-000-handcrafted-animations": {
+  "zh_title": "育碧如何用 3D 重建《雷曼：传奇》：7000 多段手工动画",
+  "zh_oneliner": "育碧开发者讲述如何用 Snowdrop 引擎把 2D 平台跳跃游戏重建成 3D，在 Maya 里为造型奇特的角色绑骨骼，并手工制作了 7000 多段动画。",
+  "en_title": "How Ubisoft Rebuilt Rayman Legends in 3D With Over 7,000 Handcrafted Animations",
+  "en_oneliner": "Ubisoft's developers explain how they rebuilt the 2D platformer in 3D with Snowdrop, rigged its unusual cast in Maya, and handcrafted more than 7,000 animation clips."
+ },
+ "https://www.indiedb.com/games/damning-details/news/damning-details-v03-two-new-murders-revised-stories-and-visuals-and-an-improved-ui": {
+  "zh_title": "《Damning Details》0.3 版：新增两起谋杀案，剧情、画面与界面全面改进",
+  "zh_oneliner": "推理游戏《Damning Details》0.3 版新增两起谋杀案，分别发生在 1974 年的挪威与 1770 年的扬州，旧谜案的剧情与画面也做了修订，调查界面更直观，还放出了新预告片。",
+  "en_title": "Damning Details v0.3: two new murders, revised stories and visuals, and an improved UI",
+  "en_oneliner": "Damning Details 0.3 adds two new murders set in 1974 Norway and 1770 Yangzhou, revises the stories and visuals of the existing cases, improves the investigation interface, and ships a new trailer."
  }
 }
