@@ -40228,5 +40228,59 @@
   "zh_oneliner": "距首次亮相已近三年，Hello Games 负责人表示新作“一定会来”，只是短期内还不会公开新内容。",
   "en_title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
   "en_oneliner": "Nearly three years after its debut, Hello Games confirms the planet sim is still coming — just don't expect new footage any time soon."
+ },
+ "https://www.blendernation.com/2026/12/04/geometry-node-lasers": {
+  "zh_title": "用几何节点做程序化激光",
+  "zh_oneliner": "CBaileyFilm 演示如何用 Blender 几何节点搭建一套程序化激光系统，节点思路可直接复用到自己的特效制作里。",
+  "en_title": "Geometry Node Lasers",
+  "en_oneliner": "CBaileyFilm shows how to build a procedural laser system with Blender geometry nodes, a node setup you can reuse in your own effects work."
+ },
+ "https://dev.to/frantisek_gejdos_052e39f7/three-ways-to-destroy-a-web-page-and-put-it-back-exactly-2pj7": {
+  "zh_title": "三种方法“摧毁”网页再原样复原",
+  "zh_oneliner": "作者做了三个免费开源小工具，让访客在 404 页上用黑洞、飞船或快照把页面“炸掉”再一键完整复原，背后的无布局抖动实现思路值得做网页的开发者一看。",
+  "en_title": "Three ways to destroy a web page and put it back exactly",
+  "en_oneliner": "The author built three free, open-source toys that let visitors wreck a 404 page with a black hole, a spaceship, or a snap — then put it back exactly — and the layout-safe implementation behind the trick is worth a look for web developers."
+ },
+ "https://dev.to/fervogame/async-auto-battlers-you-can-buy-now-picks-from-steams-auto-battler-rpg-fest-2026-30p0": {
+  "zh_title": "可立即购买的异步自走棋：Steam 自走棋 RPG 节 2026 精选",
+  "zh_oneliner": "文章把 Steam 自走棋 RPG 节 2026 期间上线的异步自走棋整理成一份可购买清单，不用等排队、随时能开一局，适合想研究这类玩法节奏的开发者参考。",
+  "en_title": "Async auto-battlers you can buy now: picks from Steam's Auto Battler RPG Fest 2026",
+  "en_oneliner": "The post turns Steam's Auto Battler RPG Fest 2026 into a shopping list of async auto-battlers you can buy now — no waiting for a live lobby — a handy reference for developers studying the genre's pacing."
+ },
+ "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified": {
+  "zh_title": "《罪恶装备 Strive》借鉴《街霸 6》，推出自己的简化操作“Nexus Controls”",
+  "zh_oneliner": "Arc System Works 为《罪恶装备 Strive》推出了类似《街霸 6》现代操作模式的简化输入方案 Nexus Controls，与经典操作并存，降低新玩家上手门槛。",
+  "en_title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+  "en_oneliner": "Arc System Works has added Nexus Controls to Guilty Gear Strive, a simplified input scheme in the spirit of Street Fighter 6's Modern Controls that sits alongside the classic layout and lowers the barrier for new players."
+ },
+ "https://www.pocketgamer.biz/just-five-games-developers-and-publishers-responded-to-the-digital-fairness-act-consultation": {
+  "zh_title": "仅五家游戏开发商与发行商回应了《数字公平法案》咨询",
+  "zh_oneliner": "欧盟委员会就《数字公平法案》公开征求意见，去年整个游戏行业只有五家开发商与发行商作出了回应，折射出行业在政策发声上的冷淡。",
+  "en_title": "Just five games developers and publishers responded to the Digital Fairness Act consultation",
+  "en_oneliner": "Only five games developers and publishers responded to the European Commission's public consultation on the Digital Fairness Act last year, a sign of how quiet the industry has been in policy debates."
+ },
+ "https://unity.com/blog/unity-u-day-houston-energy-digital-twins-ai": {
+  "zh_title": "数据为王：能源与海上行业领袖谈 AI 驱动的实时 3D 仿真机遇",
+  "zh_oneliner": "Unity 整理了能源行业领袖的看法，讲头部能源企业如何用 Unity Industry 的工具做 AI 驱动的实时 3D 开发，把行业数据变成实际价值。",
+  "en_title": "Data is king: What energy & offshore leaders are saying about AI-driven opportunities in real-time 3D simulation",
+  "en_oneliner": "Unity rounds up what energy leaders are saying about using Unity Industry's tools for AI-led, real-time 3D development — and getting maximum value from industry data."
+ },
+ "https://80.lv/articles/how-to-create-an-iridescent-mosaic-tile-material-in-substance-3d-designer": {
+  "zh_title": "如何在 Substance 3D Designer 里做虹彩马赛克瓷砖材质",
+  "zh_oneliner": "MJ 分享了用 Substance 3D Designer 制作带金色点缀的虹彩马赛克瓷砖的完整流程，不规则碎片、多角度表面与细腻金线结合，做出闪亮的反射效果。",
+  "en_title": "How to Create an Iridescent Mosaic Tile Material in Substance 3D Designer",
+  "en_oneliner": "MJ walks through creating iridescent mosaic tiles with gold accents in Substance 3D Designer, combining irregular fragments, varied surface angles, and subtle gold detail for a shiny reflection."
+ },
+ "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe": {
+  "zh_title": "指南：任天堂欧洲 eShop“Cyber Deals”促销最后机会，24 款好游戏",
+  "zh_oneliner": "欧洲 eShop 的 Cyber Deals 促销本周日结束，文章盘点了值得入手的 24 款游戏，提醒玩家抓紧最后两天。",
+  "en_title": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+  "en_oneliner": "The European eShop's Cyber Deals sale ends this Sunday, and the guide rounds up 24 games worth grabbing before the discounts disappear."
+ },
+ "https://dev.to/microsas_55de751895463b86/a-multiplayer-drawing-game-on-shared-hosting-one-sqlite-file-per-room-on-a-network-disk-3i7g": {
+  "zh_title": "共享主机上的多人绘画游戏：每个房间一个 SQLite 文件，放在网络磁盘上",
+  "zh_oneliner": "作者想在普通共享主机上做一款类你画我猜的多人游戏，没有 WebSocket、没有常驻进程，最后靠每个房间一个 SQLite 文件加 PHP 轮询实现了，文中记录了实测后才发现的关键取舍。",
+  "en_title": "A multiplayer drawing game on shared hosting: one SQLite file per room, on a network disk",
+  "en_oneliner": "The author built a Pictionary-style multiplayer drawing game on plain shared hosting — no WebSockets, no long-running processes — with one SQLite file per room and PHP polling, and documents the trade-offs that only showed up after measuring the server."
  }
 }
