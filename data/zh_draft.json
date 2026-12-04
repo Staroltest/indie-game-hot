@@ -39514,5 +39514,47 @@
   "zh_oneliner": "本周 Steam 新游速览第五期，汇总值得关注的独立游戏发售信息与中文支持情况。",
   "en_title": "Steam Games Worth Watching This Week 11.30–12.06 (Part 5)",
   "en_oneliner": "The fifth installment of this week's Steam roundup, covering notable indie releases and Chinese-language support."
+ },
+ "https://www.gcores.com/articles/223123": {
+  "zh_title": "模拟经营游戏《地渊珠宝匠》12月10日正式发售",
+  "zh_oneliner": "克系氛围模拟经营《地渊珠宝匠》12月10日登陆 Steam，凿石、琢宝、售卖一条龙，首发两周八八折。",
+  "en_title": "Sim Game 'Abyss Jeweler' Launches on December 10",
+  "en_oneliner": "The Cthulhu-flavored shop sim Abyss Jeweler launches on Steam on December 10: cut rough stones, craft jewelry, and sell it, with 12% off for the first two weeks."
+ },
+ "https://www.gcores.com/radios/223118": {
+  "zh_title": "86年《泥面人》全史，一部被低估的DC肉体恐怖与反派进化论！",
+  "zh_oneliner": "梳理诞生 86 年的 DC 反派泥面人七代演变，串起他横跨恐怖电影、恐怖文学与科幻 B 级片的肉体恐怖脉络。",
+  "en_title": "The Complete History of Clayface: 86 Years of DC's Underrated Body Horror and Villain Evolution",
+  "en_oneliner": "A look back at 86 years and seven incarnations of DC villain Clayface, tracing his body-horror lineage across horror films, horror literature, and sci-fi B-movies."
+ },
+ "https://www.indiedb.com/games/grim-guild/news/grim-guild-v11013b-update-the-hall-goes-on-and-the-screens-agree": {
+  "zh_title": "《Grim Guild》v1.10.13b 更新：大厅继续营业，各屏信息保持一致",
+  "zh_oneliner": "《Grim Guild》发布 v1.10.13b 更新，继续打磨大厅经营体验与各界面信息同步。",
+  "en_title": "Grim Guild v1.10.13b update: the hall goes on, and the screens agree",
+  "en_oneliner": "Grim Guild ships the v1.10.13b update, continuing to polish the hall experience and keep information in sync across screens."
+ },
+ "https://www.indiedb.com/games/neolithicto-the-end/news/dd-307-cyberpunk-2026": {
+  "zh_title": "开发日志 #307：赛博朋克 2026",
+  "zh_oneliner": "第 307 期开发日志：GER 编辑器加入实时对话式搭建、存档提醒等新功能，继续推进赛博朋克 2026 的开发。",
+  "en_title": "DD# 307 Cyberpunk 2026",
+  "en_oneliner": "Dev diary #307: the GER Editor gains a real-time chat-based build box, save reminders, and more as work on the Cyberpunk 2026 setting continues."
+ },
+ "https://dev.to/spriteai/rpg-maker-mz-mv-sprite-sheet-formats-explained-3x4-walk-sheets-4x2-faces-and-9x6-sv-battlers-1d86": {
+  "zh_title": "RPG Maker MZ 与 MV 精灵图格式详解：3x4 行走图、4x2 脸图与 9x6 战斗图",
+  "zh_oneliner": "讲清 RPG Maker MZ/MV 精灵图的命名与尺寸规则，帮你避开自定义角色图被切碎错位的坑。",
+  "en_title": "RPG Maker MZ & MV Sprite Sheet Formats Explained: $ 3x4 Walk Sheets, 4x2 Faces, and 9x6 SV Battlers",
+  "en_oneliner": "A clear guide to RPG Maker MZ and MV sprite sheet naming and sizes, so custom character art stops slicing into misaligned fragments."
+ },
+ "https://dev.to/toanlb_dev/one-rendering-optimization-left-before-launch-why-prioritize-overdraw-and-pixel-bandwidth-pnc": {
+  "zh_title": "发售前最后一项渲染优化：为什么要优先处理过度绘制与像素带宽？",
+  "zh_oneliner": "移动端发售前夕的性能收尾指南，讲清为何应优先优化过度绘制与像素带宽。",
+  "en_title": "One Rendering Optimization Left Before Launch: Why Prioritize Overdraw and Pixel Bandwidth?",
+  "en_oneliner": "A pre-launch rendering guide on why overdraw and pixel bandwidth deserve priority when mobile performance headroom runs tight."
+ },
+ "https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out": {
+  "zh_title": "《银河战士 Ravenous》特别版在美补货上架即售罄",
+  "zh_oneliner": "Switch 2 版《银河战士 Ravenous》特别版在美国补货，当天即告售罄。",
+  "en_title": "Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out",
+  "en_oneliner": "The Metroid Ravenous Special Edition restocked in the US and sold out almost immediately."
  }
 }
