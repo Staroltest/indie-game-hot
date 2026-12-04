@@ -39592,5 +39592,77 @@
   "zh_oneliner": "作者做了个免费的每日调色小游戏，用红黄蓝等五支颜料管代替滑块，在轻量浏览器体验里练眼力、学配色。",
   "en_title": "Paint Swirl Game – A free daily color mixing game using 5 paint tubes in the browser",
   "en_oneliner": "The author built a free daily color-mixing game that swaps digital sliders for five paint tubes, offering a lightweight browser exercise for training your eye for color."
+ },
+ "https://dev.to/mingyang_chen_0896a931a2c/i-built-a-5kb-zero-dependency-html5-canvas-troll-platformer-where-everything-lies-to-you-play-in-382h": {
+  "zh_title": "我用 5KB 零依赖 HTML5 Canvas 做了一个处处骗你的整蛊平台跳跃游戏（浏览器可玩）",
+  "zh_oneliner": "一个只有 5KB、零依赖的 HTML5 Canvas 整蛊平台游戏，60 帧运行且处处是陷阱，作者分享了用 Canvas 与 Web Audio API 实现它的思路。",
+  "en_title": "I Built a 5KB Zero-Dependency HTML5 Canvas Troll Platformer Where Everything Lies to You (Play in Browser)",
+  "en_oneliner": "A tiny 5KB, zero-dependency HTML5 Canvas troll platformer that runs at 60fps and lies to the player at every turn — the author shares how it was built with Canvas and the Web Audio API."
+ },
+ "https://www.gcores.com/articles/223134": {
+  "zh_title": "《维多利亚 3》中国主题沉浸包“百年激荡”将于27年3月推出",
+  "zh_oneliner": "《维多利亚 3》的中国主题沉浸包“百年激荡”定于 2027 年 3 月推出，聚焦晚清改革与列强环伺下的帝国抉择。",
+  "en_title": "Victoria 3's China-Themed Immersion Pack \"A Century in Turmoil\" Launches in March 2027",
+  "en_oneliner": "Victoria 3's China-themed immersion pack \"A Century in Turmoil\" arrives in March 2027, centering on late-Qing reforms and an empire navigating foreign pressure."
+ },
+ "https://www.gcores.com/articles/223133": {
+  "zh_title": "《潜渊症》开发团队新作《雪原列车》将于2027年1月21日开启抢先体验",
+  "zh_oneliner": "《潜渊症》团队 FakeFish 的新作、第一人称合作生存游戏《雪原列车》将于 2027 年 1 月 21 日开启抢先体验，国区售价 70 元。",
+  "en_title": "Frostrail, the New Game from the Barotrauma Team, Enters Early Access on January 21, 2027",
+  "en_oneliner": "Frostrail, a first-person co-op survival game from FakeFish, the team behind Barotrauma, enters Early Access on January 21, 2027, priced at 70 yuan in China."
+ },
+ "https://www.gcores.com/articles/223132": {
+  "zh_title": "《红色沙漠：增强版》荣获“PlayStation 合作伙伴大奖 2026 日本亚洲”最高奖",
+  "zh_oneliner": "《红色沙漠：增强版》在 PlayStation 合作伙伴大奖 2026 日本亚洲区拿下包括最高奖在内的三项大奖。",
+  "en_title": "Crimson Desert Enhanced Edition Wins Top Honor at PlayStation Partner Awards 2026 Japan Asia",
+  "en_oneliner": "Crimson Desert Enhanced Edition took three awards, including the Grand Award, at the PlayStation Partner Awards 2026 Japan Asia."
+ },
+ "https://www.gcores.com/articles/223130": {
+  "zh_title": "【会员抽奖】《怪物猎人 荒野》现已在 NS2 平台发售",
+  "zh_oneliner": "《怪物猎人：荒野》已登陆 Nintendo Switch 2，支持邻近主机联机与跨平台游玩。",
+  "en_title": "Monster Hunter Wilds Is Now Available on Nintendo Switch 2",
+  "en_oneliner": "Monster Hunter Wilds has launched on Nintendo Switch 2, with local wireless co-op and cross-platform play."
+ },
+ "https://www.yystv.cn/p/14709": {
+  "zh_title": "《刺客信条》推出现实寻宝游戏，寻找埋在加勒比的50万美元",
+  "zh_oneliner": "育碧联手解谜公司推出《刺客信条》现实寻宝活动，解开 15 道谜题就能追踪埋在加勒比的 50 万美元宝藏。",
+  "en_title": "Assassin's Creed Launches a Real-World Treasure Hunt for $500,000 Buried in the Caribbean",
+  "en_oneliner": "Ubisoft teamed up with a puzzle company on a real-world Assassin's Creed treasure hunt, where solving 15 puzzles leads to $500,000 buried in the Caribbean."
+ },
+ "https://www.yystv.cn/p/14705": {
+  "zh_title": "这下制作人应该能放心《疯狂出租车》在国内的号召力了",
+  "zh_oneliner": "《疯狂出租车》系列在国内是不少 80 后、90 后的童年回忆，制作人曾担心的国内认知度问题或许并不存在。",
+  "en_title": "The Crazy Taxi Producer Can Stop Worrying About the Series' Appeal in China",
+  "en_oneliner": "Crazy Taxi was a childhood staple for many Chinese players born in the 80s and 90s, so the producer's worry about low recognition in China may be misplaced."
+ },
+ "https://www.yystv.cn/p/14708": {
+  "zh_title": "《怪物猎人：荒野》NS2版本体验：即便画面“缩水”，乐趣依旧",
+  "zh_oneliner": "《怪物猎人：荒野》NS2 版即便画面有所妥协，狩猎的乐趣依然完整，作者分享了实际体验感受。",
+  "en_title": "Monster Hunter Wilds on Switch 2: Even With Scaled-Back Visuals, the Fun Holds Up",
+  "en_oneliner": "Monster Hunter Wilds on Switch 2 trims the visuals but keeps the hunting fun intact, as this hands-on impressions piece finds."
+ },
+ "https://www.yystv.cn/p/14707": {
+  "zh_title": "2026年的RTS里，就该能当不动脑的兽人推平一切",
+  "zh_oneliner": "在《战争黎明 4》里扮演欧克蛮人一路平推，作者聊了聊这种不用动脑的爽快 RTS 体验。",
+  "en_title": "In a 2026 RTS, You Should Be Able to Steamroll Everything as a Brainless Ork",
+  "en_oneliner": "Playing as the Orks in Dawn of War 4 and steamrolling everything is exactly the kind of no-brainer RTS fun the author celebrates."
+ },
+ "https://www.yystv.cn/p/14706": {
+  "zh_title": "和去世小狗一同探索死后世界，我玩到了今年最“童话”的箱庭冒险游戏",
+  "zh_oneliner": "《磕磕绊绊圆舞曲》里主角牵着去世的小狗游历死后世界，是一场童话感十足的箱庭冒险。",
+  "en_title": "Exploring the Afterlife With My Late Dog: This Year's Most Fairytale-Like Diorama Adventure",
+  "en_oneliner": "In this diorama adventure, the protagonist explores the afterlife hand in paw with their late dog — a fairytale-like journey through the underworld."
+ },
+ "https://www.yystv.cn/p/14704": {
+  "zh_title": "正面硬刚GTA6的免费游戏，真拿到大结果了",
+  "zh_oneliner": "免费多人沙盒游戏《ROB RUN》选在 GTA 6 发售前两周上线，靠组队抢银行的搜打撤玩法拿到了超出预期的成绩。",
+  "en_title": "The Free Game That Took on GTA 6 Head-On Actually Pulled It Off",
+  "en_oneliner": "Free multiplayer sandbox ROB RUN launched two weeks before GTA 6 and found real success with its crew-based bank-heist gameplay."
+ },
+ "https://dev.to/colonyflownotes/how-i-verify-a-mobile-puzzle-walkthrough-before-publishing-it-44j1": {
+  "zh_title": "我在发布手机解谜游戏攻略前如何核验每一步",
+  "zh_oneliner": "作者分享了自己在发布手机解谜游戏攻略前核验步骤与录像的方法，聊的是做一份可靠文字攻略的流程。",
+  "en_title": "How I verify a mobile puzzle walkthrough before publishing it",
+  "en_oneliner": "The author shares how they verify each step and recording before publishing a mobile puzzle walkthrough — a look at the process behind a reliable text guide."
  }
 }
