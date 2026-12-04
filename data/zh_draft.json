@@ -40444,5 +40444,125 @@
   "zh_title": "Level-5：严禁分享任何新《雷顿教授》谜题答案",
   "zh_oneliner": "Level-5 明确表示不得公开新作谜题的解法，靠谜题驱动的游戏在防剧透与社区传播之间仍需拿捏分寸。",
   "en_oneliner": "Level-5 says sharing solutions to the new Professor Layton puzzles is strictly prohibited — a reminder that puzzle-driven games still have to balance spoiler control against community sharing."
+ },
+ "https://gamefromscratch.com/godot-gets-console-support": {
+  "zh_title": "Godot 终于有了主机支持",
+  "zh_oneliner": "Godot 缺失已久的主机支持有了新进展，文章梳理了独立开发者把游戏移植到主机的现实路径。",
+  "en_title": "Godot Gets Console Support",
+  "en_oneliner": "Godot's long-missing console support has a new development, and the article lays out the realistic paths for indie developers to bring their games to consoles."
+ },
+ "https://dev.to/darrellbest/godot-4-card-game-tutorial-fan-the-hand-drag-the-card-and-let-the-dragon-sulk-923": {
+  "zh_title": "Godot 4 卡牌游戏教程：扇形手牌、拖牌，失败了还会闹脾气",
+  "zh_oneliner": "一篇手把手的 Godot 4 教程，用五个小脚本实现扇形手牌、悬停抬起、带倾斜的拖拽和出牌区红绿反馈，零插件零美术资源就能照着做。",
+  "en_title": "Godot 4 card game tutorial: fan the hand, drag the card, and let the dragon sulk",
+  "en_oneliner": "A hands-on Godot 4 tutorial that builds a fanning hand, hover lift, tilted dragging, and red-green play-zone feedback in five small scripts, with no addons and no art assets."
+ },
+ "https://dev.to/samhaz/where-do-ephemeral-game-servers-keep-their-memories-90": {
+  "zh_title": "深夜一通电话，催生了一个游戏存档 API",
+  "zh_oneliner": "一位独立开发者接到朋友深夜来电，聊出了给临时游戏服务器做持久化存储的点子，文章记录了这个面向小团队的存储 API 是怎么从需求长出来的。",
+  "en_title": "How a midnight phone call turned into a game storage API",
+  "en_oneliner": "A late-night call from a friend sparked an idea for persistent storage for ephemeral game servers, and the article traces how that storage API grew out of a real need from a small team."
+ },
+ "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25": {
+  "zh_title": "《燕云十六声》最大扩展“江南”12 月 25 日上线",
+  "zh_oneliner": "《燕云十六声》全球免费更新的最大扩展“江南”将于 12 月 25 日上线，雾气缭绕的运河与灯桥之下是一片全新区域。",
+  "en_title": "Beneath the Misty Canals: Where Winds Meet's Biggest Expansion Jiangnan Arrives December 25",
+  "en_oneliner": "Where Winds Meet's biggest expansion, Jiangnan, arrives free worldwide on December 25, opening a new region beneath misty canals and lantern-lit bridges."
+ },
+ "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more": {
+  "zh_title": "《漫威金刚狼》十二月更新今日上线，新增永久死亡模式等",
+  "zh_oneliner": "《漫威金刚狼》今日推出十二月更新，带来新战衣、梦魇试炼、“金刚狼之死”模式、更丰富的战斗选项和永久死亡玩法。",
+  "en_title": "Marvel's Wolverine December update out today, brings expanded combat options, Permadeath mode, and more",
+  "en_oneliner": "Marvel's Wolverine gets a December update today with a new suit, Nightmare Trials, The Death of Wolverine mode, expanded combat options, and a permadeath mode."
+ },
+ "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy": {
+  "zh_title": "《绝地求生》创始人 Brendan Greene 的工作室申请破产",
+  "zh_oneliner": "《绝地求生》创始人 Brendan Greene 的 PlayerUnknown Productions 已申请破产，重做互联网的梦想就此落幕。",
+  "en_title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
+  "en_oneliner": "PlayerUnknown Productions, the studio of PUBG creator Brendan Greene, has filed for bankruptcy, bringing its ambition to remake the internet to an end."
+ },
+ "https://www.pocketgamer.biz/twitch-names-stephen-gillett-as-new-ceo": {
+  "zh_title": "Twitch 任命 Stephen Gillett 为新任 CEO",
+  "zh_oneliner": "Twitch 任命 Stephen Gillett 为新任首席执行官，他将于 2027 年 1 月接替任职近四年的 Dan Clancy。",
+  "en_title": "Twitch names Stephen Gillett as new CEO",
+  "en_oneliner": "Twitch has named Stephen Gillett as its new CEO, taking over in January 2027 from Dan Clancy, who is stepping down after nearly four years."
+ },
+ "https://www.aiandgames.com/p/11-spreading-the-knowledge-with-jam": {
+  "zh_title": "第 11 期：与 Jam & Tea Studios 聊聊 AI 原生游戏",
+  "zh_oneliner": "本期对谈请来 Jam & Tea Studios 的 Aaron Farr 和 AWS 的 Andrei Muratov，聊如何从零构建 AI 原生游戏。",
+  "en_title": "#11 - Spreading the Knowledge with Jam & Tea Studios",
+  "en_oneliner": "This episode chats with Aaron Farr from Jam & Tea Studios and Andrei Muratov from AWS about building AI-native games."
+ },
+ "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop": {
+  "zh_title": "图集：《大神》粉丝会为 Fangamer 这波新周边疯狂",
+  "zh_oneliner": "为庆祝《大神》20 周年，Fangamer 推出新一批周边，或许能稍解等待 Clover 工作室续作消息的焦急。",
+  "en_title": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop",
+  "en_oneliner": "Celebrating Okami's 20th anniversary, Fangamer has a new merch range that may tide fans over while they wait for news on Clovers' upcoming sequel."
+ },
+ "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love": {
+  "zh_title": "AMD 称神经渲染正在研发中，要追上英伟达；回溯移植 FSR 是“出于热爱”",
+  "zh_oneliner": "AMD 透露正在研发神经渲染以对标英伟达，并谈到把 FSR 回溯移植到旧显卡的初衷，称那是“出于热爱”。",
+  "en_title": "AMD says neural rendering is in the works to match Nvidia – and of backporting FSR, 'we did it for love'",
+  "en_oneliner": "AMD says neural rendering is in the works to match Nvidia, and explains that backporting FSR to older cards was done 'for love'."
+ },
+ "https://dev.to/oakwyrdtales/wyrd-hands-looking-for-a-few-testers-android-20mc": {
+  "zh_title": "《Wyrd Hands》招募少量测试者（安卓）",
+  "zh_oneliner": "一个小团队在做哥特风休闲方块解谜手游《Wyrd Hands》，现正招募少量安卓封闭测试玩家，免费参与。",
+  "en_title": "Wyrd Hands - looking for a few testers (android)",
+  "en_oneliner": "A small collective is making Wyrd Hands, a cozy gothic block puzzle for Android, and is looking for a few testers for a free closed test."
+ },
+ "https://dev.to/antgamesai/how-warship-workshop-runs-a-1000-place-online-ladder-from-one-browser-page-h1o": {
+  "zh_title": "《WARSHIP WORKSHOP》如何用一个浏览器页面跑起千人在线天梯",
+  "zh_oneliner": "免费的浏览器 3D 战舰建造游戏《WARSHIP WORKSHOP》让玩家拼战舰、按 FIGHT 自动开打，还撑起了一个千人共享天梯，文章讲了背后的做法。",
+  "en_title": "How WARSHIP WORKSHOP runs a 1000-place online ladder from one browser page",
+  "en_oneliner": "WARSHIP WORKSHOP is a free 3D warship builder in the browser where you design a warship, press FIGHT, and climb a shared 1000-place ladder, and the article explains how it works."
+ },
+ "https://dev.to/tool_buddy_io/catch-a-broken-spine-export-before-it-reaches-your-game-4m21": {
+  "zh_title": "在坏掉的 Spine 导出进游戏之前把它拦下来",
+  "zh_oneliner": "很多 Spine 问题不是动画问题，而是文件夹问题：图集指向的文件名对不上、骨骼版本太新，文章分享了在导出进游戏前发现这些坑的办法。",
+  "en_title": "Catch a broken Spine export before it reaches your game",
+  "en_oneliner": "Many Spine problems in game projects are not animation problems but folder problems, like an atlas pointing at the wrong file, and the article shows how to catch them before they reach your game."
+ },
+ "https://dev.to/antgamesai/apogee-keep-designing-a-3d-orbital-tower-defense-with-4-fold-symmetry-boss-staggers-213f": {
+  "zh_title": "《APOGEE KEEP》：设计一款四重对称的 3D 轨道塔防",
+  "zh_oneliner": "Ant Games 的第五款正式作品《APOGEE KEEP》是一款地球轨道上的 3D 塔防 Roguelite，玩家一环环搭建八边形轨道要塞，文章讲了四重对称设计与 Boss 硬直机制。",
+  "en_title": "APOGEE KEEP: Designing a 3D Orbital Tower Defense With 4-Fold Symmetry & Boss Staggers",
+  "en_oneliner": "APOGEE KEEP, the fifth production release from Ant Games, is a 3D orbital tower defense roguelite above Earth where you build an octagonal fortress ring by ring, and the article covers its four-fold symmetry design and boss stagger mechanics."
+ },
+ "https://80.lv/articles/free-fan-made-hatchling-character-rig-from-outer-wilds": {
+  "zh_title": "免费的《Outer Wilds》主角同人绑定模型",
+  "zh_oneliner": "一位粉丝制作了《Outer Wilds》主角 Hatchling 的免费角色绑定，带多套服装和可动喷气背包火焰，下载就能用。",
+  "en_title": "Free Fan-Made Hatchling Character Rig From Outer Wilds",
+  "en_oneliner": "A fan-made, free character rig of Outer Wilds' Hatchling comes with multiple outfits and animatable jetpack flames, ready to download."
+ },
+ "https://www.blendernation.com/2026/12/04/new-course-from-spencer-magnusson-on-maintaining-blender-add-ons": {
+  "zh_title": "Spencer Magnusson 新课程：如何维护 Blender 插件",
+  "zh_oneliner": "Spencer Magnusson 在 CG Cookie 与 Superhive 推出新课程 MAINTAIN，讲插件发布之后的事：长期维护该怎么做。",
+  "en_title": "New Course From Spencer Magnusson on Maintaining Blender Add-ons",
+  "en_oneliner": "Spencer Magnusson has released MAINTAIN, a new course on CG Cookie and Superhive about what happens after you ship a Blender add-on."
+ },
+ "https://80.lv/articles/mutate-build-custom-tools-fight-alien-creatures-in-this-open-world-survival-horror": {
+  "zh_title": "在这款开放世界生存恐怖游戏里变异、造工具、打外星生物",
+  "zh_oneliner": "Pokuch 的《Blind Descent》带玩家深入火星地底，在开放世界生存恐怖里变异、打造自定义工具、与外星生物战斗。",
+  "en_title": "Mutate, Build Custom Tools & Fight Alien Creatures in This Open-World Survival Horror",
+  "en_oneliner": "Blind Descent by Pokuch takes you down into the Martian depths, where you mutate, build custom tools, and fight alien creatures in an open-world survival horror."
+ },
+ "https://dev.to/aguro_key/5-roblox-datastore-mistakes-that-lose-player-data-3o5j": {
+  "zh_title": "5 个会丢玩家数据的 Roblox DataStore 错误",
+  "zh_oneliner": "丢掉玩家进度是最快赶走玩家的方式，文章列出最常见的五个 DataStore 错误，并给出每个的小修复办法。",
+  "en_title": "5 Roblox DataStore mistakes that lose player data",
+  "en_oneliner": "Losing a player's progress is the fastest way to lose a player, and the article lists the five most common DataStore mistakes with a small fix for each."
+ },
+ "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date": {
+  "zh_title": "《监狱建筑师 2》时隔两年再现身，定下发售窗口又换开发商",
+  "zh_oneliner": "Paradox 在宣布无限期延期两年后终于公布，《监狱建筑师 2》将于 2027 年春季发售，不过开发商又换了一家。",
+  "en_title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
+  "en_oneliner": "Two years after Paradox Interactive announced an indefinite delay, Prison Architect 2 finally has a spring 2027 release window, though with yet another developer at the helm."
+ },
+ "https://www.indiedb.com/games/no-king-in-hell/news/no-king-in-hells-official-trailer-follows-the-road-from-town-to-territory": {
+  "zh_title": "《NO KING IN HELL》官方预告：从小镇到领地的征程",
+  "zh_oneliner": "《NO KING IN HELL》放出 65 秒官方预告，从兄妹初遇怪物讲到小队作战与领地玩法，预告里能看出完整游戏的模样。",
+  "en_title": "NO KING IN HELL's Official Trailer Follows the Road from Town to Territory",
+  "en_oneliner": "The 65-second official trailer for NO KING IN HELL moves from the siblings' first encounters with monsters to squads and territorial play, showing the shape of the full game."
  }
 }
