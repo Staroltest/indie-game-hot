@@ -39040,5 +39040,53 @@
   "zh_oneliner": "Take-Two 在清理非官方 GTA 6 移植项目的同时，顺带确认了 GTA 6 将推出 PC 商业版。",
   "en_title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
   "en_oneliner": "While taking down thousands of unofficial GTA 6 port projects, Take-Two casually confirmed GTA 6 will get its own commercial PC release."
+ },
+ "https://dev.to/sbdmarketing/what-fast-travel-in-games-teaches-about-jump-links-on-law-firm-pages-gcf": {
+  "zh_title": "游戏里的快速旅行能教律所网站什么：跳转链接的启示",
+  "zh_oneliner": "借开放世界游戏的快速旅行机制，讲网站导航如何帮访客少走弯路——一篇把游戏设计类比到律所网页的营销向文章，开发者可借鉴其中的跳转链接思路。",
+  "en_title": "What Fast Travel in Games Teaches About Jump Links on Law Firm Pages",
+  "en_oneliner": "An SEO-flavored piece that borrows fast travel from open-world games to explain jump links on law-firm pages — worth a skim for the navigation analogy, not for game design."
+ },
+ "https://aws.amazon.com/blogs/gametech/agentic-arcade-2026": {
+  "zh_title": "Agentic Arcade：用智能体流水线在 AWS 上打造可玩 3D 游戏",
+  "zh_oneliner": "介绍 AWS 上一套智能体驱动的 3D 游戏生成流水线，如何在保留人类创意主导的前提下把 AI 接入游戏生产流程。",
+  "en_title": "Agentic Arcade: Building playable 3D games with an agentic pipeline on AWS",
+  "en_oneliner": "How an agentic pipeline on AWS builds playable 3D games while keeping human creativity at the center of game production."
+ },
+ "https://aws.amazon.com/blogs/gametech/cloud-and-ai-accelerate-game-development-innovation-at-aws-reinvent-2026": {
+  "zh_title": "云与 AI 在 AWS re:Invent 2026 上加速游戏开发创新",
+  "zh_oneliner": "盘点 re:Invent 2026 上云服务与 AI 如何为游戏开发提速，适合关注云端开发管线的开发者快速了解。",
+  "en_title": "Cloud and AI accelerate game development innovation at AWS re:Invent 2026",
+  "en_oneliner": "A rundown of how cloud and AI accelerate game development innovation at AWS re:Invent 2026."
+ },
+ "https://aws.amazon.com/blogs/gametech/troubleshoot-game-session-placement-with-amazon-gamelift-servers": {
+  "zh_title": "用 Amazon GameLift Servers 排查游戏会话分配问题",
+  "zh_oneliner": "讲解如何开启 GameLift 队列的会话分配洞察，并用一条 CloudWatch Logs Insights 查询定位联机对局分配失败的原因。",
+  "en_title": "Troubleshoot game session placement with Amazon GameLift Servers",
+  "en_oneliner": "How to enable GameLift Servers queue placement insights and diagnose session placement failures with a single CloudWatch Logs Insights query."
+ },
+ "https://aws.amazon.com/blogs/gametech/pearl-abyss-boosts-crimson-desert-game-discoverability-with-amazon-gamelift-streams-instant-play-demos": {
+  "zh_title": "Pearl Abyss 借助 GameLift Streams 即时试玩演示与 Twitch 提升《Crimson Desert》曝光",
+  "zh_oneliner": "讲 Pearl Abyss 如何用 GameLift Streams 的即点即玩演示结合 Twitch 直播，让玩家不用下载就能先上手《Crimson Desert》，提升新游被发现的几率。",
+  "en_title": "Pearl Abyss boosts Crimson Desert game discoverability with Amazon GameLift Streams Instant Play Demos with Twitch",
+  "en_oneliner": "How Pearl Abyss used GameLift Streams instant-play demos with Twitch to let players try Crimson Desert without downloading, boosting the game's discoverability."
+ },
+ "https://aws.amazon.com/blogs/gametech/trust-not-volume-the-real-ai-advantage-in-game-development": {
+  "zh_title": "信任而非数量：AI 在游戏开发中的真正优势",
+  "zh_oneliner": "引用 Perforce 2026 实时工作流报告的 608 名从业者数据，指出生成式 AI 普及之后，真正的优势在于信任与治理，而非产出量。",
+  "en_title": "Trust, not volume: The real AI advantage in game development",
+  "en_oneliner": "Drawing on Perforce's 2026 State of Real-Time Workflows Report from 608 practitioners, it argues the real AI advantage in game development is trust and governance, not output volume."
+ },
+ "https://www.gcores.com/articles/223091": {
+  "zh_title": "《烽火十四》全新实机演示公开，走进十四年抗战",
+  "zh_oneliner": "抗战题材第一人称射击游戏《烽火十四》放出新实机演示，多视角呈现 1931 至 1945 年间的战场体验，Steam 页面已上线。",
+  "en_title": "New Gameplay Demo for 'Beacon Fire: Fourteen Years' Brings Fourteen Years of the War of Resistance to Life",
+  "en_oneliner": "The Chinese WWII first-person shooter Beacon Fire: Fourteen Years shows new gameplay footage across multiple character perspectives from 1931 to 1945, with its Steam page now live."
+ },
+ "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1123-1129-part1": {
+  "zh_title": "itch 一周游戏汇：11月23日-11月29日（上）",
+  "zh_oneliner": "本周 itch.io 上免费、可网页直接试玩的游戏汇编（上），人工整理，收录多款值得一试的小品，包括角色扮演《于此世间》等。",
+  "en_title": "itch Weekly Games Roundup: Nov 23–29 (Part 1)",
+  "en_oneliner": "This week's roundup of free, browser-playable games from itch.io (part 1), hand-curated, including the RPG Of The World and other small gems worth a try."
  }
 }
