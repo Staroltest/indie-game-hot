@@ -39826,5 +39826,35 @@
   "zh_oneliner": "中世纪奇幻生存游戏《神葬之岛》定于 2027 年 2 月 5 日上 Steam EA，免费 Playtest 明天就开，支持 150 人以上同服，在神明遗骸化作的岛屿上求生。",
   "en_title": "Medieval fantasy survival game Isle of the God-Burial launches in Early Access on February 5, 2027, with a free Playtest opening tomorrow",
   "en_oneliner": "Medieval fantasy survival game Isle of the God-Burial hits Steam Early Access on February 5, 2027, with a free Playtest opening tomorrow and 150+ players per server, surviving on an island formed from the remains of gods."
+ },
+ "http://www.chuapp.com/article/291814.html": {
+  "zh_title": "聚产业之力，竞时代之彩——2026年度中国电竞产业年会圆满举办",
+  "zh_oneliner": "2026年度中国电竞产业年会在北京举办，行业协会与从业者共议电竞产业的发展方向。",
+  "en_title": "2026 China Esports Industry Annual Conference Successfully Held in Beijing",
+  "en_oneliner": "The 2026 China Esports Industry Annual Conference took place in Beijing, bringing industry associations and practitioners together to discuss the sector’s direction."
+ },
+ "https://dev.to/tyrboai/what-is-an-ai-game-engine-and-how-is-it-different-3mjf": {
+  "zh_title": "什么是 AI 游戏引擎，它和传统引擎有什么不同？",
+  "zh_oneliner": "从一段描述生成可玩游戏的 AI 引擎是怎么工作的，和传统引擎的区别在哪。",
+  "en_title": "What Is an AI Game Engine, and How Is It Different?",
+  "en_oneliner": "Explains how AI game engines build a playable game from a description and how they differ from traditional engines."
+ },
+ "https://www.blendernation.com/2026/12/04/2103-how-i-turn-mocap-into-production-ready-animation-in-blender": {
+  "zh_title": "我是如何在 Blender 里把动捕数据做成可直接上线的动画",
+  "zh_oneliner": "作者分享把原始动捕数据加工成生产级动画的 Blender 工作流。",
+  "en_title": "How I Turn Mocap Into Production-Ready Animation in Blender",
+  "en_oneliner": "The author shares a Blender workflow for turning raw motion-capture data into production-ready animation."
+ },
+ "https://dev.to/no_momo/from-console-shaders-to-pc-graphics-understanding-the-challenges-of-shader-recompilation-36ed": {
+  "zh_title": "从主机着色器到 PC 图形：理解着色器重编译的挑战",
+  "zh_oneliner": "讲清跨平台游戏开发中着色器翻译、GPU 编译与管线状态管理的难点。",
+  "en_title": "From Console Shaders to PC Graphics: Understanding the Challenges of Shader Recompilation",
+  "en_oneliner": "Explains why shader translation, GPU-specific compilation and pipeline state management are among the toughest problems in cross-platform game development."
+ },
+ "https://dev.to/slivenred/how-we-cut-initial-3d-load-by-34-and-killed-18ms-frame-spikes-in-a-534-model-threejs-game-2n54": {
+  "zh_title": "534 个模型的 Three.js 游戏如何把首屏 3D 加载砍掉 34%、干掉 18ms 帧卡顿",
+  "zh_oneliner": "一个浏览器 3D 游戏的实战优化记录，分享加载提速与帧率卡顿的排查思路。",
+  "en_title": "How We Cut Initial 3D Load by 34% and Killed 18ms Frame Spikes in a 534-Model Three.js Game",
+  "en_oneliner": "A hands-on optimization write-up from a browser 3D game, sharing how the team cut load times and tracked down frame spikes."
  }
 }
