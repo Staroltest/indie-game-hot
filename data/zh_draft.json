@@ -39964,5 +39964,41 @@
   "zh_oneliner": "本周值得关注的手游新作合集，逐一介绍背后的开发团队与发行方，以及它们入选的理由。",
   "en_title": "New release roundup: Petit Planet, My Hero Ultra Rumble, Tacet, and more",
   "en_oneliner": "A roundup of this week's most notable new mobile releases, with the developers and publishers behind each game and why they made the cut."
+ },
+ "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties": {
+  "zh_title": "《巫师 3》多人 Mod 新版上线：多名杰洛特可同场 PvP 竞技，还支持合作小队任务同步",
+  "zh_oneliner": "《巫师 3》多人 Mod 年底迎来大更新，新增 PvP 竞技场与合作任务同步，独立开发者可以看看社区 Mod 是如何把单机大作改造成联机玩法的。",
+  "en_title": "Gaggles of Geralts can grapple in a PvP arena thanks to The Witcher 3 multiplayer mod's latest update, which also syncs quests for co-op parties",
+  "en_oneliner": "The Witcher 3 multiplayer mod's latest update adds a PvP arena and quest sync for co-op parties — a good case study for indie devs on how community mods can turn a single-player hit into a multiplayer experience."
+ },
+ "https://dev.to/lehr/graveyard-shift-a-haunted-arcade-34c8": {
+  "zh_title": "《Graveyard Shift》：一座闹鬼的街机厅（Kiroween 2026 黑客松参赛作品）",
+  "zh_oneliner": "一位开发者为 Kiroween 2026 黑客松做的闹鬼街机厅小游戏，玩法与源码都已公开，适合想快速做个氛围小品的独立开发者参考。",
+  "en_title": "Graveyard Shift, A Haunted Arcade",
+  "en_oneliner": "A haunted-arcade game built for the Kiroween 2026 hackathon, with the playable build and source code public — a handy reference for indie devs who want to ship a small atmospheric game fast."
+ },
+ "https://dev.to/ahsanali_soomro/lessons-learned-publishing-my-first-puzzle-game-on-google-play-building-a-3d-fps-in-unity-6-urp-1lk": {
+  "zh_title": "首款解谜游戏上架 Google Play 的经验谈，以及用 Unity 6 URP 做 3D FPS 的心得",
+  "zh_oneliner": "一位独立开发者分享从零把解谜游戏做到上架 Google Play 的全过程，以及同期用 Unity 6 URP 搭建 3D FPS 的实战经验，对第一次发行的新人很有参考价值。",
+  "en_title": "Lessons Learned Publishing My First Puzzle Game on Google Play & Building a 3D FPS in Unity 6 URP",
+  "en_oneliner": "An indie dev shares what it took to ship a first puzzle game on Google Play, plus hands-on lessons from building a 3D FPS in Unity 6 URP — practical reading for anyone approaching their first launch."
+ },
+ "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter": {
+  "zh_title": "《Dispatch》第二季开发中，第一季的选择将影响后续剧情",
+  "zh_oneliner": "《Dispatch》确认开发第二季，上一季的抉择会被继承下来，叙事驱动游戏的开发者可以留意它如何处理跨季的分支延续。",
+  "en_title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
+  "en_oneliner": "Dispatch season 2 is in development, and choices from Season 1 will carry over — worth watching for narrative-game devs thinking about how to continue branching stories across seasons."
+ },
+ "https://mobilegamer.biz/new-turkish-puzzle-studio-machina-games-raises-5-25m": {
+  "zh_title": "土耳其新解谜工作室 Machina Games 获 525 万美元融资",
+  "zh_oneliner": "由前 AppLovin 与 Lion Studios 成员创立的土耳其解谜新工作室 Machina Games 拿到 525 万美元融资，休闲解谜赛道仍有资本愿意下注。",
+  "en_title": "New Turkish puzzle studio Machina Games raises $5.25m",
+  "en_oneliner": "New Turkish puzzle studio Machina Games has raised $5.25m from E2VC, Arcadia and Play Ventures — a sign that investors are still betting on the casual puzzle space."
+ },
+ "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2": {
+  "zh_title": "《Dispatch》将推出第二季，继续带来超级英雄职场 drama",
+  "zh_oneliner": "AdHoc Studio 宣布人气超级英雄职场剧《Dispatch》将推出第二季，叙事游戏的开发者可以关注它如何延续第一季的人气与口碑。",
+  "en_title": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'",
+  "en_oneliner": "AdHoc Studio has announced a Season 2 for the hit superhero workplace drama Dispatch — worth watching for narrative-game devs tracking how a breakout debut carries its momentum forward."
  }
 }
