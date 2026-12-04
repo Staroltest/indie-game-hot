@@ -39100,5 +39100,35 @@
   "zh_oneliner": "推理游戏《Damning Details》0.3 版新增两起谋杀案，分别发生在 1974 年的挪威与 1770 年的扬州，旧谜案的剧情与画面也做了修订，调查界面更直观，还放出了新预告片。",
   "en_title": "Damning Details v0.3: two new murders, revised stories and visuals, and an improved UI",
   "en_oneliner": "Damning Details 0.3 adds two new murders set in 1974 Norway and 1770 Yangzhou, revises the stories and visuals of the existing cases, improves the investigation interface, and ships a new trailer."
+ },
+ "https://gamedev.net/blogs/entry/2298797-two-ways-to-frame-a-hit-in-the-last-of-morvein": {
+  "zh_title": "《The Last of Morvein》：用两种镜头语言强化打击感",
+  "zh_oneliner": "开发者分享战斗镜头的两种处理：子弹射出时镜头随弹道穿越庭院、命中时切入 X 光视角，剑击则把双方留在同一画面里再放慢动作，值得做动作游戏时参考。",
+  "en_title": "Two ways to frame a hit in The Last of Morvein",
+  "en_oneliner": "The developer shares two ways to frame a combat hit: the camera travels with the bullet across the courtyard and cuts to an X-ray view on impact, while sword strikes keep both fighters in frame and slow the action down — a useful reference for action-game camera work."
+ },
+ "https://www.gcores.com/articles/223018": {
+  "zh_title": "《艾尔塔：逆神》亮相 PC 游戏展并公布全新实机预告片",
+  "zh_oneliner": "动作平台游戏《艾尔塔：逆神》在 PC 游戏展上放出新实机预告，重点展示主角与伙伴艾尔塔的协同作战玩法，类银河恶魔城结构。",
+  "en_title": "Aelta: Against the Gods Appears at the PC Gaming Show With a New Gameplay Trailer",
+  "en_oneliner": "Action platformer Aelta: Against the Gods shows a new gameplay trailer at the PC Gaming Show, highlighting co-op combat with companion Aelta in a Metroidvania structure."
+ },
+ "https://www.gcores.com/articles/223105": {
+  "zh_title": "Epic 喜加一：《Strange Antiquities》免费领",
+  "zh_oneliner": "Epic 商城本周免费送悬疑解谜游戏《Strange Antiquities》，玩家扮演神秘古物店守护者，鉴定古物、帮镇民解决怪事，领到 12 月 11 日。",
+  "en_title": "Epic Freebie: Strange Antiquities Free to Claim",
+  "en_oneliner": "This week's Epic freebie is the mystery puzzle game Strange Antiquities, where you run a shop of arcane curios, appraise artifacts, and help townsfolk with strange cases — free to claim until December 11."
+ },
+ "https://www.gcores.com/articles/223092": {
+  "zh_title": "杰仕登首款自研动作 RPG Roguelike《定海》12 月 3 日正式发售",
+  "zh_oneliner": "杰仕登首款自研动作 Roguelike《定海》以山海经与大禹治水为背景正式发售，双武器加关卡技能自由组建流派，首周在 Steam 限时特惠。",
+  "en_title": "Justdan's First In-House Action Roguelike Dinghai Launches on December 3",
+  "en_oneliner": "Justdan's first self-developed action roguelike Dinghai, set in the world of the Classic of Mountains and Seas and the legend of Yu the Great, launches with dual-weapon builds and stage skills, with a launch-week discount on Steam."
+ },
+ "https://dev.to/foundrybell/connect-bell-rings-the-flowers-awake-d8a": {
+  "zh_title": "《Connect Bell》：铃声唤醒花朵",
+  "zh_oneliner": "开发者分享的休闲小游戏《Connect Bell》，摇响铃铛唤醒一整片花田，免费可玩。",
+  "en_title": "Connect Bell rings the flowers awake",
+  "en_oneliner": "A small relaxing game from the developer of Connect Bell: ring the bell to wake a whole field of flowers, free to play."
  }
 }
