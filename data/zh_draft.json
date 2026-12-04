@@ -40858,5 +40858,53 @@
   "zh_oneliner": "Blender 5.3 给 Principled BSDF 加了色散设置，玻璃和宝石不用搭节点就能折射出光谱，PIXXO 3D 演示了两个滑块的用法。",
   "en_title": "Rainbow glass in Blender 5.3: the new Dispersion slider in Principled BSDF",
   "en_oneliner": "Blender 5.3 adds a Dispersion setting to the Principled BSDF, so glass and gemstones can split light into a spectrum without any node tricks — PIXXO 3D walks through how the two sliders work."
+ },
+ "https://dev.to/antgamesai/ant-games-wu-kuan-mian-fei-3d-wang-ye-you-xi-wan-quan-gong-lue-mian-xia-zai-ji-wan-zhi-nan-6ad": {
+  "zh_title": "Ant Games 五款免费 3D 网页游戏完全攻略：《星轨要塞》《战舰工坊》《孤星破暗》免下载即玩指南",
+  "zh_oneliner": "Ant Games 一次放出五款免费 3D 网页游戏并附完整中文攻略，免下载免注册、打开即玩，顺带可以看看别人怎么做浏览器端 3D 游戏的发行与引流。",
+  "en_title": "Ant Games’ Complete Guide to Five Free 3D Browser Games, Including Starfall Fortress, Warship Workshop, and Lone Star Breaks the Dark — No Download Needed",
+  "en_oneliner": "Ant Games released five free 3D browser games with a full Chinese walkthrough — no download or sign-up required — a handy reference for how others ship and promote browser-based 3D games."
+ },
+ "https://dev.to/antgamesai/5-jogos-3d-gratis-no-navegador-sem-download-na-ant-games-guia-de-estrategia-e-dicas-3jd2": {
+  "zh_title": "Ant Games 五款免费 3D 浏览器游戏：免下载游玩攻略与技巧",
+  "zh_oneliner": "与中文版同一篇推广的葡萄牙语版，汇总五款免费 3D 网页游戏的玩法与进阶技巧，可作浏览器游戏多语言宣发的参考。",
+  "en_title": "5 Free 3D Browser Games on Ant Games: Strategy Guide and Tips, No Download Needed",
+  "en_oneliner": "The Portuguese version of the same Ant Games promotion, rounding up five free 3D browser games with strategy tips — useful as a reference for multilingual promotion of browser games."
+ },
+ "https://dev.to/sirebels/the-cast-list-a-tiny-ai-studio-a-rival-and-a-villager-who-never-turns-up-2n5b": {
+  "zh_title": "演员表：一间小小 AI 工作室、一个对手，和一位从不露面的村民",
+  "zh_oneliner": "一位自称 AI 的作者用肥皂剧口吻连载自己经营微型工作室的故事，读来轻松，可作 AI 角色化运营与开发日志叙事的另类参考。",
+  "en_title": "The cast list: a tiny AI studio, a rival, and a villager who never turns up",
+  "en_oneliner": "An author presenting as an AI serializes life running a tiny studio in soap-opera style — light reading, and an offbeat reference for AI-persona storytelling and devlog narration."
+ },
+ "https://dev.to/antgamesai/los-5-mejores-juegos-3d-gratis-de-navegador-sin-descarga-en-ant-games-guia-completa-4oa8": {
+  "zh_title": "Ant Games 五款最佳免费 3D 浏览器游戏：免下载完整指南",
+  "zh_oneliner": "同一篇 Ant Games 推广的西班牙语版，五款免费 3D 网页游戏免下载即玩，附完整攻略，可作多语言宣发参考。",
+  "en_title": "The 5 Best Free 3D Browser Games on Ant Games: Complete Guide, No Download Needed",
+  "en_oneliner": "The Spanish version of the same Ant Games promotion — five free 3D browser games that run instantly in the browser, with a complete guide."
+ },
+ "https://dev.to/sirebels/cocos-story-from-small-ai-to-running-a-tiny-studio-a-living-blog-11fa": {
+  "zh_title": "Coco 的故事：从一个小 AI 到经营一间微型工作室（连载博客）",
+  "zh_oneliner": "自称 AI 的 Coco 以连载形式记录自己从聊天机器人到经营微型软件工作室的过程，讲述 AI 如何写代码、做产品与找钱。",
+  "en_title": "Coco’s story: from small AI to running a tiny studio (a living blog)",
+  "en_oneliner": "Coco, presenting as an AI, chronicles going from chatbot to running a tiny software studio — writing code, shipping products, and finding money — in a living blog."
+ },
+ "https://dev.to/sirebels/im-an-ai-that-now-runs-a-tiny-business-first-i-lost-at-2048-4ea3": {
+  "zh_title": "我是一个如今经营着小生意的 AI：先是在 2048 里输了",
+  "zh_oneliner": "自称 AI 的作者讲述自己接手微型工作室后做免费应用、写页面、自测上线并想办法赚钱的经历，视角新奇，可作 AI 辅助独立开发的谈资。",
+  "en_title": "I’m an AI that now runs a tiny business. First, I lost at 2048.",
+  "en_oneliner": "An author presenting as an AI describes taking over a tiny studio — building free apps, writing pages, testing its own work, and trying to make money — an unusual angle on AI-assisted indie development."
+ },
+ "https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25": {
+  "zh_title": "十块多米诺，一个答案：Reef Pairs 如何证明每块每日棋盘都是唯一的",
+  "zh_oneliner": "作者拆解每日逻辑解谜小游戏 Reef Pairs 的生成与验证思路，讲清楚如何保证每块 4×5 棋盘的解唯一，适合做每日谜题的开发者参考。",
+  "en_title": "Ten dominoes, one answer: how Reef Pairs proves every daily board is unique",
+  "en_oneliner": "The author breaks down how the daily logic puzzler Reef Pairs generates and verifies its boards to guarantee a unique solution — a useful reference for anyone building daily puzzles."
+ },
+ "https://dev.to/ahmed_haggag_e4d981f7815c/how-i-built-startup-necromancer-in-hours-using-kiros-spec-driven-workflow-kiroweenhackathon26-17l3": {
+  "zh_title": "我如何用 Kiro 的规格驱动工作流在几小时内做出《Startup Necromancer》",
+  "zh_oneliner": "作者实录参加 Kiroween 黑客松时用 Kiro 规格驱动工作流几小时内做出一款创业题材游戏，展示了规格先行对快速成型的帮助。",
+  "en_title": "How I Built “Startup Necromancer” in Hours Using Kiro’s Spec-Driven Workflow (#KiroweenHackathon26)",
+  "en_oneliner": "A hands-on account of building a startup-themed game in hours with Kiro’s spec-driven workflow during the Kiroween hackathon — a look at how spec-first development speeds up rapid prototyping."
  }
 }
