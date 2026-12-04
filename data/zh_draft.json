@@ -40078,5 +40078,65 @@
   "zh_oneliner": "放弃通用场景图、从零手写 WebGL2 渲染器后，同一款太空 Roguelite 得以同时登陆浏览器即玩版与 Google Play 安卓版。",
   "en_title": "Shipping a Raw WebGL2 Space Roguelite Across Instant Browser Play and Android Google Play",
   "en_oneliner": "Dropping the general-purpose scene graph for a hand-written raw WebGL2 renderer let one space roguelite ship simultaneously as instant browser play and an Android release on Google Play."
+ },
+ "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt": {
+  "zh_title": "《Deltarune》第五章：在终局之前来一场最后的搞笑冒险，值得一去",
+  "zh_oneliner": "第五章在终局前奉上一段轻松搞笑的冒险，评测认为这趟旅程物有所值。",
+  "en_title": "Deltarune: Chapter 5 delivers a final goofy misadventure before its endgame, and it's well worth the jaunt",
+  "en_oneliner": "Chapter 5 offers one last lighthearted adventure before the endgame, and the review finds the trip well worth taking."
+ },
+ "https://gamedev.net/blogs/entry/2298800-android-app-interface-flow-menu-navigation-notes": {
+  "zh_title": "安卓应用界面流程与菜单导航笔记",
+  "zh_oneliner": "从用户在安卓应用内的移动路径出发，拆解哪些布局让人觉得顺手、哪些会制造摩擦。",
+  "en_title": "Android App Interface Flow & Menu Navigation Notes",
+  "en_oneliner": "Looking at how people move through screens in an Android app, the piece breaks down which layouts feel intuitive and which create friction."
+ },
+ "https://gamedev.net/blogs/entry/2298799-peel-devlog-1-you-get-paid-by-the-strip": {
+  "zh_title": "《PEEL》开发日志 #1：按条计酬的撕墙纸活",
+  "zh_oneliner": "一款以撕墙纸为核心玩法的游戏开发日志：你是一名承包商，按撕下的墙纸条数拿钱，灯还得靠电池供电。",
+  "en_title": "PEEL devlog #1: You get paid by the strip",
+  "en_oneliner": "A devlog for a game built entirely around stripping wallpaper: you're a contractor paid by the strip, with the lights running off a battery."
+ },
+ "https://www.gcores.com/articles/223165": {
+  "zh_title": "老艺术家和新手菜鸟｜机事本11.28-12.4",
+  "zh_oneliner": "机核编辑们的每周随笔：老艺术家与新手菜鸟的相遇，以及与传奇开发者面对面的故事。",
+  "en_title": "Old Artists and Rookie Newcomers | GCORES Notebook 11.28-12.4",
+  "en_oneliner": "GCORES editors' weekly freeform column, featuring an encounter between a veteran artist and a rookie — and a face-to-face chat with a legendary developer."
+ },
+ "https://dev.to/aguro_key/a-roblox-project-folder-structure-that-stays-tidy-free-template-1ej2": {
+  "zh_title": "让 Roblox 项目文件夹结构保持整洁（免费模板）",
+  "zh_oneliner": "混乱的资源树是 Roblox 项目难改的头号原因，作者分享了自己中小型游戏的布局模板，两分钟就能搭好。",
+  "en_title": "A Roblox project folder structure that stays tidy (free template)",
+  "en_oneliner": "Messy Explorer trees are the top reason Roblox projects get hard to change — the author shares a tidy folder layout for small and medium games that takes two minutes to set up."
+ },
+ "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly": {
+  "zh_title": "《生化危机：安魂曲》DLC 扩展“进展顺利”",
+  "zh_oneliner": "卡普空透露《生化危机：安魂曲》的 DLC 扩展进展顺利，外界猜测它可能亮相 The Game Awards。",
+  "en_title": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\"",
+  "en_oneliner": "Capcom says the DLC expansion for Resident Evil Requiem is progressing smoothly, sparking speculation it could appear at The Game Awards."
+ },
+ "https://mobilegamer.biz/new-game-digest-petit-planet-misfitz-cut-the-rope-two-new-century-games-mo-co-more": {
+  "zh_title": "新游速递：Petit Planet、Misfitz、《割绳子》、两款 Century 新作、Mo.co 等",
+  "zh_oneliner": "本周手游新品盘点，涵盖 Petit Planet、Misfitz、《割绳子》等多款新作与行业动态。",
+  "en_title": "New game digest: Petit Planet, Misfitz, Cut The Rope, two new Century games, Mo.co, more",
+  "en_oneliner": "This week's round-up of new mobile games, covering Petit Planet, Misfitz, Cut The Rope and more alongside industry news."
+ },
+ "https://www.eurogamer.net/uk-government-loot-boxes-report": {
+  "zh_title": "英国政府：游戏业“必须加强对开箱的保护”，因为它一直没能保护儿童",
+  "zh_oneliner": "英国政府公布开箱机制独立研究结果，指出游戏行业必须加强保护措施，因为现有做法未能保护儿童。",
+  "en_title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+  "en_oneliner": "The UK government has published independent research into loot boxes, saying the games industry must strengthen protections because it has not been protecting children."
+ },
+ "https://www.pocketgamer.biz/machina-games-raises-525m-seed-round-to-develop-puzzle-games": {
+  "zh_title": "Machina Games 获 525 万美元种子轮融资，专注开发解谜手游",
+  "zh_oneliner": "这家位于伊斯坦布尔与伦敦的工作室获 E2VC、Arcadia 与 Play Ventures 领投的 525 万美元种子轮融资，用于开发和发行新的手机解谜游戏。",
+  "en_title": "Machina Games raises $5.25m seed round to develop puzzle games",
+  "en_oneliner": "The Istanbul and London-based studio raised a $5.25 million seed round from E2VC, Arcadia and Play Ventures to develop and launch new mobile puzzle games."
+ },
+ "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream": {
+  "zh_title": "《原神》7.3 版本前瞻直播兑换码汇总",
+  "zh_oneliner": "汇总《原神》7.3 版本前瞻直播放出的兑换码，抓紧领取原石。",
+  "en_title": "All Genshin Impact 7.3 livestream codes",
+  "en_oneliner": "A round-up of all the livestream codes from the Genshin Impact 7.3 special program — redeem them for Primogems while they last."
  }
 }
