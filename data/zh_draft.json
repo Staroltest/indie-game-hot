@@ -39556,5 +39556,41 @@
   "zh_oneliner": "Switch 2 版《银河战士 Ravenous》特别版在美国补货，当天即告售罄。",
   "en_title": "Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out",
   "en_oneliner": "The Metroid Ravenous Special Edition restocked in the US and sold out almost immediately."
+ },
+ "https://www.gcores.com/articles/223128": {
+  "zh_title": "《Holstin 统一计划》确认将于2027年夏季发售",
+  "zh_oneliner": "Team17 与 Sonka 确认心理生存恐怖游戏《Holstin 统一计划》将于 2027 年夏季发售，以波兰小镇为背景，用实时光照与 360 度镜头为像素美术注入别样恐怖氛围。",
+  "en_title": "Holstin: The Unified Plan Confirmed for Summer 2027 Release",
+  "en_oneliner": "Team17 and Sonka confirm the psychological survival horror game Holstin: The Unified Plan launches in summer 2027, setting pixel-art horror in a cursed Polish town with real-time lighting and a rotating 360-degree camera."
+ },
+ "https://www.gcores.com/articles/223126": {
+  "zh_title": "《建筑模拟器：进化》将于2027年1月19日开启抢先体验",
+  "zh_oneliner": "weltenbauer. 开发的《建筑模拟器：进化》将于 2027 年 1 月 19 日在 PC 开启抢先体验，官方同步公布了抢先体验期间的内容路线图。",
+  "en_title": "Construction Simulator: Evolution Enters Early Access on January 19, 2027",
+  "en_oneliner": "Construction Simulator: Evolution, developed by weltenbauer., enters Early Access on PC on January 19, 2027, with a roadmap outlining the content planned for the Early Access period."
+ },
+ "https://www.gcores.com/articles/223125": {
+  "zh_title": "《巴士模拟器27》全新 DLC “Karsan 巴士包” 现已推出",
+  "zh_oneliner": "《巴士模拟器27》新 DLC“Karsan 巴士包”现已上线，带来全新巴士制造商与四款电动巴士，登陆 PC 与 PlayStation 5、Xbox Series X|S。",
+  "en_title": "Bus Simulator 27's New \"Karsan Bus Pack\" DLC Is Out Now",
+  "en_oneliner": "The new \"Karsan Bus Pack\" DLC for Bus Simulator 27 adds a new bus manufacturer and four electric buses, now available on PC, PlayStation 5, and Xbox Series X|S."
+ },
+ "https://www.gcores.com/articles/223124": {
+  "zh_title": "《旅行青蛙·中国之旅》宣布将继续运营",
+  "zh_oneliner": "原定 12 月 8 日停运的《旅行青蛙·中国之旅》宣布继续运营，运营团队已与版权方达成新的合作方案，玩家们的留言让团队决定继续陪伴下去。",
+  "en_title": "Travel Frog: Chinese Journey Will Continue Operating",
+  "en_oneliner": "Travel Frog: Chinese Journey, previously set to shut down on December 8, will keep running after the team reached a new agreement with the copyright holder, moved by players' messages asking the little frog to stay."
+ },
+ "https://dev.to/banghua_yang_072225408f02/which-unit-attacks-first-building-a-polytopia-battle-planner-in-typescript-102p": {
+  "zh_title": "哪个单位先出手？用 TypeScript 做一个 Polytopia 战斗规划器",
+  "zh_oneliner": "作者用出兵顺序的小例子讲清伤害计算的门道，并分享了自己用 TypeScript 写的 Polytopia 战斗规划器，帮玩家在开打前算清最优出手顺序。",
+  "en_title": "Which Unit Attacks First? Building a Polytopia Battle Planner in TypeScript",
+  "en_oneliner": "Using a small example of attack order, the author explains how damage math works and shares a Polytopia battle planner built in TypeScript to work out the best attack sequence before a fight."
+ },
+ "https://dev.to/kiya_9f522edbda6056a89237/paint-swirl-game-a-free-daily-color-mixing-game-using-5-paint-tubes-in-the-browser-po5": {
+  "zh_title": "Paint Swirl Game：一款免费的每日调色小游戏，用 5 支颜料管在浏览器里调色",
+  "zh_oneliner": "作者做了个免费的每日调色小游戏，用红黄蓝等五支颜料管代替滑块，在轻量浏览器体验里练眼力、学配色。",
+  "en_title": "Paint Swirl Game – A free daily color mixing game using 5 paint tubes in the browser",
+  "en_oneliner": "The author built a free daily color-mixing game that swaps digital sliders for five paint tubes, offering a lightweight browser exercise for training your eye for color."
  }
 }
