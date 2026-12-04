@@ -40774,5 +40774,29 @@
   "zh_oneliner": "玩家翻墙进入 GTA 6 的僵尸小游戏区域，发现这张地图精细得过分，而且酷似自由城。",
   "en_title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
   "en_oneliner": "Players have broken out of bounds into GTA 6's zombie minigame map, finding an area so detailed that some fans think it resembles Liberty City."
+ },
+ "https://aftermath.site/they-made-the-whole-game-out-of-horse-balls": {
+  "zh_title": "他们把整个游戏都做成了马蛋蛋",
+  "zh_oneliner": "Aftermath 播客聊 GTA VI：R 星把当年花在《荒野大镖客 2》马蛋蛋细节上的较真劲，用在了游戏里每一处日常系统上，让洗澡、吃饭、逛街这些琐事都像《模拟人生》《矮人要塞》一样层层叠叠地活了起来。",
+  "en_title": "They Made The Whole Game Out Of Horse Balls",
+  "en_oneliner": "On the Aftermath Hours podcast, the hosts argue GTA VI applies the same obsessive detail Rockstar once spent on Red Dead 2's horse testicles to every everyday system, so showering, eating and shopping feel as layered and alive as in The Sims or Dwarf Fortress."
+ },
+ "https://dev.to/yucnee/from-am-signals-to-a-ghost-cat-building-retro-radio-lab-with-kiro-2ob4": {
+  "zh_title": "从 AM 信号到一只幽灵猫：用 Kiro 打造 Retro Radio Lab",
+  "zh_oneliner": "台湾一名大三通信专业学生为 Kiroween 2026 黑客松做的第一款游戏：从 Python 加 Streamlit 的简陋 AM 调幅仿真起步，做成修旧收音机、捕捉频率里幽灵的 Retro Radio Lab，记录了从零学做游戏的全过程。",
+  "en_title": "From AM Signals to a Ghost Cat: Building Retro Radio Lab with Kiro",
+  "en_oneliner": "A third-year electrical engineering student in Taiwan built their first game for the Kiroween 2026 hackathon, growing a bare-bones Python and Streamlit AM radio simulation into Retro Radio Lab, a game about repairing an old radio and catching ghosts in the frequency."
+ },
+ "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4": {
+  "zh_title": "用 Godot 的开发者现在无需经过 W4 Games 即可移植到主机",
+  "zh_oneliner": "W4 Games 把主机移植技术捐给了 Godot 基金会，基金会将免费提供主机移植工具，Godot 开发者以后不用再绕道 W4 就能把游戏带上主机平台。",
+  "en_title": "Developers using Godot Engine can now port to console without going through W4 Games",
+  "en_oneliner": "W4 Games has donated its console porting technology to the Godot Foundation, which will offer its console porting tools for free, so Godot developers no longer need to go through W4 to bring their games to consoles."
+ },
+ "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes": {
+  "zh_title": "《十字军之王 3》总监承认用 AI 写了部分新剧情，因其“未达到我们的质量标准”",
+  "zh_oneliner": "《十字军之王 3》的 Silk and Silver 更新里混入了 AI 写的事件，引发玩家不满，游戏总监承认确有其事，并表示这些内容未达到团队的质量标准。",
+  "en_title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+  "en_oneliner": "Crusader Kings 3's Silk and Silver update shipped with AI-written events that drew player backlash, and the game director has admitted they were used, saying the scenes did not meet the team's quality standards."
  }
 }
