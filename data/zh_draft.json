@@ -39309,7 +39309,7 @@
   "zh_title": "今天，米哈游交出了一份生活模拟品类的答卷",
   "zh_oneliner": "米哈游首款生活模拟游戏《星布谷地》开启全球公测，预约破千万，以星球经营、AI 友邻与星空街市主打治愈体验。",
   "en_title": "Today, miHoYo Hands In Its Answer for the Life-Sim Genre",
-  "en_oneliner": "miHoYo's first life-sim game, 《星布谷地》, has entered global open beta with over ten million pre-registrations, built around planet management, AI neighbors, and a starlit street market for a cozy experience."
+  "en_oneliner": "miHoYo's first life-sim game, Starry Valley, has entered global open beta with over ten million pre-registrations, built around planet management, AI neighbors, and a starlit street market for a cozy experience."
  },
  "https://www.gcores.com/articles/223100": {
   "zh_title": "西南玩家集合：首届IF游戏展将于12月4日早鸟票正式开售",
@@ -39358,5 +39358,77 @@
   "zh_oneliner": "作者分享一套 TypeScript CAD 引擎，针对真实板材尺寸自动修正街机柜、虚拟弹珠台与模拟赛车座舱的图纸，解决固定 PDF 图纸一上 CNC 就对不上的痛点。",
   "en_title": "Building a Dual-Process CNC Router & 11ga Steel Plasma Arcade Cabinet, 43\" VPin & Sim Racing Rig CAD Engine in TypeScript",
   "en_oneliner": "The author shares a TypeScript CAD engine that adapts arcade cabinet, virtual pinball, and sim racing rig plans to real stock dimensions, fixing the mismatch that breaks static PDF plans on a CNC router."
+ },
+ "https://www.youxituoluo.com/535115.html": {
+  "zh_title": "4个月后重新起步：这款腾讯大作，要当“成长型”选手",
+  "zh_oneliner": "《王者荣耀世界》S2 赛季上线，借李白与重构的战斗系统谈这款腾讯大作如何靠持续迭代做“成长型”产品。",
+  "en_title": "Restarting After Four Months: This Tencent Blockbuster Wants to Be a 'Growing' Game",
+  "en_oneliner": "Honor of Kings: World launches its Season 2, using Li Bai and a rebuilt combat system to show how a Tencent blockbuster plans to grow as a long-term live game."
+ },
+ "https://www.indiedb.com/games/alis/news/alis-300-the-world-breathes": {
+  "zh_title": "ALIS 3.0.0——世界开始呼吸",
+  "zh_oneliner": "ALIS 3.0.0 重做了地形与表面细节，加入按真实地理位置与时间变化的动态昼夜循环与环境音效。",
+  "en_title": "ALIS 3.0.0 — The World Breathes",
+  "en_oneliner": "ALIS 3.0.0 rebuilds its terrain and surfaces and adds a dynamic day-night cycle driven by real geographic location, date and local time, with shifting wind and bird sounds."
+ },
+ "https://dev.to/aguro_key/5-beginner-roblox-scripting-mistakes-and-the-simple-fix-for-each-2j3j": {
+  "zh_title": "Roblox 脚本新手常犯的 5 个错误及各自的简单修复方法",
+  "zh_oneliner": "针对 Roblox 小项目最常见的五个脚本坑逐一拆解，从服务端校验到数据保存，给出能直接照着改的修复办法。",
+  "en_title": "5 beginner Roblox scripting mistakes (and the simple fix for each)",
+  "en_oneliner": "Five scripting pitfalls that trip up small Roblox projects, each paired with a simple fix you can apply directly, from server-side validation to safe data saving."
+ },
+ "https://dev.to/slotvfx/retarget-spine-animation-between-rigs-without-re-keying-4iem": {
+  "zh_title": "不用逐帧重做：在不同骨架间重定向 Spine 动画",
+  "zh_oneliner": "讲解如何把已有角色的 Spine 动画通过骨骼配对迁移到新骨架上，省去逐键复制或从头重做的麻烦，并说明容易出错的地方。",
+  "en_title": "Retarget Spine Animation Between Rigs Without Re-keying",
+  "en_oneliner": "How to move a working Spine animation from one character rig to another by pairing bones, so you can skip copying keys or re-animating from scratch, plus where it breaks and how to clean it up."
+ },
+ "https://dev.to/francisling07/how-i-built-a-zero-dependency-pure-js-mahjong-ai-shanten-target-route-engine-with-416ms-lcp-4k1": {
+  "zh_title": "如何用零依赖纯 JS 做一个麻将 AI（向听数 + 目标牌路引擎），首屏 416ms",
+  "zh_oneliner": "作者用纯 HTML、CSS 与 ES6 JS 写了一个零依赖、免注册的浏览器麻将学习站，内置向听数与目标牌路 AI 引擎，首屏加载仅 416 毫秒。",
+  "en_title": "How I Built a Zero-Dependency Pure-JS Mahjong AI (Shanten + Target-Route Engine) with 416ms LCP",
+  "en_oneliner": "A zero-dependency, signup-free browser Mahjong studio built in vanilla HTML, CSS and ES6 JavaScript, with a shanten and target-route AI engine and a 416ms largest contentful paint."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/no-accounts-no-links-in-comments-how-a-fan-made-trivia-game-keeps-its-weekly-board-and-comments-1nkj": {
+  "zh_title": "无账号、无评论外链：同人问答游戏如何保持每周榜单与评论区小而有序",
+  "zh_oneliner": "这款同人问答游戏不用账号体系也能维持每周榜单与评论秩序，作者分享了这套轻量社交层的做法，供小型浏览器游戏参考。",
+  "en_title": "No Accounts, No Links in Comments: How a Fan-Made Trivia Game Keeps Its Weekly Board and Comments Small",
+  "en_oneliner": "A fan-made trivia game keeps its weekly leaderboard and comments tidy without any account system, and the author shares this lightweight social-layer pattern for small browser games to borrow."
+ },
+ "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-voice": {
+  "zh_title": "《时之笛》《Pokopia》与《火焰纹章》入围 The Game Awards 玩家之声奖",
+  "zh_oneliner": "The Game Awards 公布了完全由玩家投票的玩家之声奖 30 个提名，《时之笛》已晋级下一轮，粉丝可投票选出心中的前十。",
+  "en_title": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Voice",
+  "en_oneliner": "The Game Awards reveals the 30 nominees for its fully fan-voted Players' Voice award, with Ocarina of Time advancing to the next round and fans able to vote for their top 10."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location": {
+  "zh_title": "GTA 6 中如何获得 Ascot Paragon",
+  "zh_oneliner": "按 Randy 的委托前往 Chateau Cellerica，就能拿到 GTA 6 里的 Ascot Paragon 这辆车。",
+  "en_title": "How to get the Ascot Paragon in GTA 6",
+  "en_oneliner": "Follow Randy's request to the grounds of Chateau Cellerica to pick up the Ascot Paragon in GTA 6."
+ },
+ "https://www.gameres.com/901203794.html": {
+  "zh_title": "产研协同，出海拓新｜西安游戏产业出海交流会暨产业合作签约授牌仪式圆满落幕",
+  "zh_oneliner": "12 月 2 日西安游戏产业出海交流会举行，多方产业代表围绕游戏出海交流并完成签约授牌，为陕西游戏出海搭建合作桥梁。",
+  "en_title": "Industry-Academia Collaboration for Global Expansion: Xi'an Game Industry Overseas Exchange and Cooperation Signing Ceremony Concludes",
+  "en_oneliner": "The Xi'an game industry overseas exchange brought industry representatives together on December 2 to discuss going global, closing with cooperation agreements and a signing ceremony that builds a bridge for Shaanxi games abroad."
+ },
+ "https://www.gameres.com/901203793.html": {
+  "zh_title": "当记忆中的家开始变得异常 中式梦核恐怖解谜游戏《余影》现已正式发售",
+  "zh_oneliner": "中式梦核 2D 心理恐怖解谜游戏《余影》已在 Steam 正式发售，首发两周九折，玩家扮演小学生兰兰回到异化的千禧年南方小镇寻父解谜。",
+  "en_title": "When Home Turns Strange: Chinese Dreamcore Horror Puzzle Game Yu Ying Is Out Now",
+  "en_oneliner": "Chinese dreamcore 2D psychological horror puzzle game Yu Ying is out now on Steam with 10% off for the first two weeks, as players guide schoolgirl Lanlan through a distorted millennial southern town to find her father."
+ },
+ "http://www.gamelook.com.cn/2026/12/607955": {
+  "zh_title": "马斯克直播“用自家AI代练暗黑”：AI做游戏成灾后，AI开始玩游戏？",
+  "zh_oneliner": "马斯克直播用自家 AI 代练《暗黑破坏神》，文章借此讨论生成式 AI 把做游戏的门槛压到最低、冲击原创之后，又开始替人玩游戏的现象。",
+  "en_title": "Musk Livestreams His Own AI Grinding Diablo: After AI Flooded Game-Making, Is AI Now Playing Games?",
+  "en_oneliner": "Musk livestreamed his own AI grinding Diablo, prompting a look at what happens after generative AI drove the cost of copying games to rock bottom and started playing them too."
+ },
+ "https://www.pcgamer.com/games/life-sim/petit-planet-codes": {
+  "zh_title": "2026 年 12 月发售当月全部可用《Petit Planet》兑换码",
+  "zh_oneliner": "生活模拟游戏《Petit Planet》发售当月的全部可用兑换码汇总，落地新星球后即可兑换领取奖励。",
+  "en_title": "All active Petit Planet codes for December 2026 at launch",
+  "en_oneliner": "Every working redeem code for life-sim Petit Planet at its December 2026 launch, ready to claim as soon as you land on your new planet."
  }
 }
