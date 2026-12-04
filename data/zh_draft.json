@@ -40852,5 +40852,11 @@
   "zh_oneliner": "作者以加勒比飓风季的防灾拖延为灵感，用 Kiro 做了一款恐怖小游戏，把“下周再准备”的侥幸心理变成了游戏里的生存压力。",
   "en_title": "I built a hurricane-prep horror game with Kiro for the Kiroween 2026 hackathon",
   "en_oneliner": "Built for the Kiroween 2026 hackathon, this horror game turns Caribbean hurricane-season procrastination into survival pressure — people keep promising to prepare next week, then scramble for water the day before the storm."
+ },
+ "https://www.blendernation.com/2026/12/04/rainbow-glass-in-blender-5-3-the-new-dispersion-slider-in-principled-bsdf": {
+  "zh_title": "Blender 5.3 彩虹玻璃：Principled BSDF 新增 Dispersion 色散滑块",
+  "zh_oneliner": "Blender 5.3 给 Principled BSDF 加了色散设置，玻璃和宝石不用搭节点就能折射出光谱，PIXXO 3D 演示了两个滑块的用法。",
+  "en_title": "Rainbow glass in Blender 5.3: the new Dispersion slider in Principled BSDF",
+  "en_oneliner": "Blender 5.3 adds a Dispersion setting to the Principled BSDF, so glass and gemstones can split light into a spectrum without any node tricks — PIXXO 3D walks through how the two sliders work."
  }
 }
