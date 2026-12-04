@@ -39322,5 +39322,41 @@
   "zh_oneliner": "网易旗下《底特律：化身为人》开发商 Quantic Dream 被曝裁员 100 人，其星战 IP 新作的开发前景引发关注。",
   "en_title": "NetEase Subsidiary Quantic Dream, Developer of Detroit: Become Human, Lays Off 100 — Can Its Star Wars Game Land Safely?",
   "en_oneliner": "Quantic Dream, the NetEase-owned studio behind Detroit: Become Human, has reportedly laid off 100 staff, raising questions about its upcoming Star Wars game."
+ },
+ "https://gamedev.net/blogs/entry/2298798-alis-300-the-world-breathes": {
+  "zh_title": "ALIS 3.0.0：世界开始呼吸",
+  "zh_oneliner": "世界构建工具 ALIS 发布 3.0.0，重建地形与动态昼夜循环，并带来世界级程序化管线，支持 JSON 驱动材质与运行时 GPU 生成贴图。",
+  "en_title": "ALIS 3.0.0 — The World Breathes",
+  "en_oneliner": "World-building tool ALIS ships 3.0.0 with rebuilt terrain, a dynamic day-night cycle, and a world-scale procedural pipeline with JSON-driven materials and runtime GPU-generated textures."
+ },
+ "https://www.gcores.com/articles/223117": {
+  "zh_title": "亲手重燃人类火种，科幻农场经营建造游戏《回声谷》Steam 商店页现已公开",
+  "zh_oneliner": "末世科幻开放世界农场建造游戏《回声谷》在 PC Gaming Show 亮相并公开 Steam 商店页，玩家从地下避难所重返地表废土，种田建家、驯化异兽，重建人类文明。",
+  "en_title": "Echoranch, a sci-fi farm-building game about rekindling humanity, opens its Steam store page",
+  "en_oneliner": "Post-apocalyptic sci-fi open-world farm-builder Echoranch debuted at the PC Gaming Show with a Steam store page, tasking players with rebuilding civilization from an underground shelter."
+ },
+ "https://dev.to/shahidfoy/do-you-have-a-hit-game-most-indie-devs-cant-tell-so-i-built-a-place-to-find-out-53a1": {
+  "zh_title": "你的游戏算爆款吗？多数独立开发者根本不知道，于是我建了个地方来验证",
+  "zh_oneliner": "作者发现许多打磨精良的独立游戏连基础数据统计都没有，于是做了 Tamamo，一个聚合浏览器游戏与 Telegram 小游戏的展示平台，帮开发者看清自己的游戏表现。",
+  "en_title": "Do you have a hit game? Most indie devs can't tell, so I built a place to find out",
+  "en_oneliner": "The author found many polished indie games ship with no analytics at all, so he built Tamamo, a home for browser games and Telegram mini apps that helps developers see how their games are actually doing."
+ },
+ "https://dev.to/henrique_uriellagranhad/sou-iniciante-e-publiquei-meu-primeiro-jogo-e-meu-primeiro-app-em-javascript-puro-quero-criticas-a5l": {
+  "zh_title": "我是新手，用纯 JavaScript 发布了第一款游戏和第一个应用，求点评",
+  "zh_oneliner": "一位新手开发者用纯 HTML、CSS 与 JavaScript 写了款地牢生存小游戏和一个应用，免费托管在 Cloudflare Pages 上，发帖求真实反馈以继续打磨。",
+  "en_title": "I'm a beginner and published my first game and first app in pure JavaScript — looking for critique",
+  "en_oneliner": "A beginner developer built a dungeon survival game and an app with plain HTML, CSS, and JavaScript, hosted free on Cloudflare Pages, and asks for honest feedback to keep improving."
+ },
+ "https://dev.to/sidhantpande222/building-a-real-time-esports-platform-with-threejs-and-firebase-d7": {
+  "zh_title": "用 Three.js 与 Firebase 搭建实时电竞平台",
+  "zh_oneliner": "作者分享如何为 200 多名选手、48 支队伍的万圣节电竞赛事搭建实时对阵与 3D 互动平台，全程零宕机，详解 WebGL 与无服务器数据库的架构取舍。",
+  "en_title": "Building a Real-Time Esports Platform with Three.js and Firebase",
+  "en_oneliner": "The author walks through architecting a real-time tournament platform with live brackets and 3D interaction for 200+ players across 48 teams with zero downtime, using Three.js and Firebase."
+ },
+ "https://dev.to/cutpathcad/building-a-dual-process-cnc-router-11ga-steel-plasma-arcade-cabinet-43-vpin-sim-racing-rig-44ab": {
+  "zh_title": "用 TypeScript 打造 CNC 街机柜与模拟赛车座舱 CAD 引擎",
+  "zh_oneliner": "作者分享一套 TypeScript CAD 引擎，针对真实板材尺寸自动修正街机柜、虚拟弹珠台与模拟赛车座舱的图纸，解决固定 PDF 图纸一上 CNC 就对不上的痛点。",
+  "en_title": "Building a Dual-Process CNC Router & 11ga Steel Plasma Arcade Cabinet, 43\" VPin & Sim Racing Rig CAD Engine in TypeScript",
+  "en_oneliner": "The author shares a TypeScript CAD engine that adapts arcade cabinet, virtual pinball, and sim racing rig plans to real stock dimensions, fixing the mismatch that breaks static PDF plans on a CNC router."
  }
 }
