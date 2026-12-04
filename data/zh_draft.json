@@ -40282,5 +40282,41 @@
   "zh_oneliner": "作者想在普通共享主机上做一款类你画我猜的多人游戏，没有 WebSocket、没有常驻进程，最后靠每个房间一个 SQLite 文件加 PHP 轮询实现了，文中记录了实测后才发现的关键取舍。",
   "en_title": "A multiplayer drawing game on shared hosting: one SQLite file per room, on a network disk",
   "en_oneliner": "The author built a Pictionary-style multiplayer drawing game on plain shared hosting — no WebSockets, no long-running processes — with one SQLite file per room and PHP polling, and documents the trade-offs that only showed up after measuring the server."
+ },
+ "https://80.lv/articles/making-solidia-a-solid-modeling-blender-add-on-for-hard-surface-design": {
+  "zh_title": "制作 Solidia：一款面向硬表面设计的 Blender 实体建模插件",
+  "zh_oneliner": "开发者 Eduardo Bartali 分享如何把 Blender 变成完整的实体建模工作台，从第一张草图做到可用于生产的四边面网格。",
+  "en_title": "Making Solidia, a Solid-Modeling Blender Add-on for Hard-Surface Design",
+  "en_oneliner": "Developer Eduardo Bartali shares how to turn Blender into a complete solid-modeling workspace, from the first sketch to production-ready quad meshes."
+ },
+ "https://www.nintendolife.com/news/2026/12/community-its-time-to-rate-your-favourite-switch-1-and-2-games-this-year": {
+  "zh_title": "社区互动：来给今年你最喜欢的 Switch 1 与 Switch 2 游戏打分",
+  "zh_oneliner": "年末将至，Nintendo Life 邀请玩家回顾 2026 年的 Switch 游戏，为心中的年度最佳投票。",
+  "en_title": "Community: It's Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+  "en_oneliner": "With the year winding down, Nintendo Life invites players to look back at 2026's Switch releases and vote for their game of the year."
+ },
+ "https://news.xbox.com/en-us/2026/12/04/elta-defy-all-gods-brings-companion-action-to-metroidvania": {
+  "zh_title": "双人搭档：Elta: Defy All Gods 如何把同伴动作带入类银河战士恶魔城",
+  "zh_oneliner": "开发者拆解这款将于 2027 年 2 月 2 日发售的动作平台游戏，如何用流畅近战、精准跳跃与同伴配合撑起类银河战士恶魔城式的探索。",
+  "en_title": "Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania",
+  "en_oneliner": "The developers break down how this action-platformer, out February 2, 2027, blends flowing melee combat, tight platforming and companion play into Metroidvania-style exploration."
+ },
+ "https://www.pocketgamer.biz/pg-connects-london-1-ticket-2-days-6-events": {
+  "zh_title": "PG Connects 伦敦站：一张票、两天、六场活动",
+  "zh_oneliner": "伦敦手游行业大会回归，去年一届吸引了约 3000 名参会者，覆盖 60 个国家的 1600 家公司。",
+  "en_title": "PG Connects London: 1 ticket, 2 days, 6 events!",
+  "en_oneliner": "London's mobile games conference returns after drawing around 3,000 attendees from 1,600 companies across 60 countries last year."
+ },
+ "https://dev.to/fancy39_9841cbc02f99f729c/atk-by-level-across-7978-yu-gi-oh-monsters-the-curve-konami-actually-prints-46j5": {
+  "zh_title": "7978 张游戏王怪兽的攻击力随等级变化曲线：科乐美实际印出来的数值分布",
+  "zh_oneliner": "作者统计了全部怪兽卡的攻击力：4 星怪兽 1500 点是中位数、1800 点最常见，超过 2000 点的只有 41 张，揭示数值设计的真实规律。",
+  "en_title": "ATK by Level across 7,978 Yu-Gi-Oh! monsters: the curve Konami actually prints",
+  "en_oneliner": "The author counted the ATK of every monster card: for Level 4, 1500 is the median and 1800 the most common value, with only 41 cards above 2000 — revealing the real pattern behind the numbers."
+ },
+ "https://gameworldobserver.com/2026/12/04/ball-x-pit-big-walk-and-others-apple-has-announced-the-winners-of-the-app-store-awards-2026": {
+  "zh_title": "BALL x PIT、Big Walk 等作获奖：苹果公布 2026 年 App Store 大奖名单",
+  "zh_oneliner": "苹果公布年度 App Store 大奖结果，表彰过去一年 App Store 上最出色的游戏与应用。",
+  "en_title": "BALL x PIT, Big Walk, and others — Apple has announced the winners of the App Store Awards 2026",
+  "en_oneliner": "Apple has announced its annual App Store Awards, honoring the most outstanding games and apps on the App Store over the past year."
  }
 }
