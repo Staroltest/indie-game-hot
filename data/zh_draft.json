@@ -40642,5 +40642,41 @@
   "zh_oneliner": "Ant Games 的五款正式版游戏都是自包含的单页 WebGL2 作品，免安装、即点即玩，文章拆解了它们如何在浏览器里兼顾画面深度与玩法体量。",
   "en_title": "Five Full 3D Browser Games, Zero Installs: How Ant Games Packs WebGL2 & Three.js Into Single-Page Releases",
   "en_oneliner": "Ant Games ships five full 3D browser games as self-contained single-page WebGL2 builds — no installs, instant play — and this post breaks down how they pack visual depth and mechanical scope into a single page."
+ },
+ "https://blog.playstation.com/2026/12/04/official-playstation-podcast-episode-554-hard-mode": {
+  "zh_title": "PlayStation 官方播客第 554 期：Hard Mode",
+  "zh_oneliner": "本期官方播客聊聊假期游戏计划、今年错过的大作，以及难度在游戏里的多种形态。",
+  "en_title": "Official PlayStation Podcast Episode 554: Hard Mode",
+  "en_oneliner": "This week's official PlayStation podcast covers holiday gaming plans, the year's biggest games the hosts missed, and how difficulty comes in many forms."
+ },
+ "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster": {
+  "zh_title": "TriggerKey：让机械键盘更快的一种古怪却新颖的做法",
+  "zh_oneliner": "一款用可调触发键程让机械键盘响应更快的硬件方案，思路古怪但自成一路，做外设的开发者可以看看这种小众创新。",
+  "en_title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
+  "en_oneliner": "An adjustable-actuation idea for making a mechanical keyboard faster — an odd but original hardware take worth a look for peripheral-minded developers."
+ },
+ "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else": {
+  "zh_title": "这款在 Windows 98 里改造火星的游戏，让人欲罢不能",
+  "zh_oneliner": "一款复古 Windows 98 风格的火星改造模拟游戏，点一点就能开拓新家园，怀旧界面下的玩法意外上头。",
+  "en_title": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
+  "en_oneliner": "A retro Windows 98-style Mars terraforming sim where you click your way to a new home — the nostalgic interface hides a surprisingly addictive loop."
+ },
+ "https://aftermath.site/game-rant-ai-layoffs-valnet": {
+  "zh_title": "Game Rant 推出内部 AI 工具并裁减写手",
+  "zh_oneliner": "Game Rant 推出内部 AI 工具辅助选题与角度，同时设新发稿量要求、改薪酬结构并裁减写手，AI 进编辑部又添一例。",
+  "en_title": "Game Rant Introduces In-House AI Tool, Cuts Writers",
+  "en_oneliner": "Game Rant rolled out an in-house AI tool for story ideas and editorial angles while setting new article minimums, changing pay, and cutting writers — another case of AI entering the newsroom."
+ },
+ "https://dev.to/ghostcache/dont-let-the-agent-blink-building-a-fair-weeping-angel-horror-game-with-kiro-specs-steering-and-4hg6": {
+  "zh_title": "别让智能体眨眼：用 Kiro 规范、引导与钩子做一款公平的哭泣天使恐怖游戏",
+  "zh_oneliner": "浏览器第一人称恐怖游戏《Blinkless》里的石像天使只在你不看它们时移动，作者分享如何用 Kiro 的规范与钩子让 AI 智能体在开发中守住这条核心规则。",
+  "en_title": "Don't let the agent blink: building a fair Weeping Angel horror game with Kiro specs, steering, and hooks",
+  "en_oneliner": "In browser first-person horror game Blinkless, stone angels move only when you are not looking — the author shares how Kiro specs, steering, and hooks kept the AI agent honest to that core rule."
+ },
+ "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush": {
+  "zh_title": "《漫威金刚狼》更新扩展战斗、加入永久死亡与 Boss Rush 试炼",
+  "zh_oneliner": "尽管反响褒贬不一，Insomniac 仍为《漫威金刚狼》推出更新：战斗系统有调整，还加入永久死亡模式与内容扎实的 Boss Rush 试炼等新玩法。",
+  "en_title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+  "en_oneliner": "Despite a lukewarm and divisive reception, Insomniac has updated Marvel's Wolverine with combat tweaks, a permadeath mode, and a beefy boss rush trial among several fresh ways to play."
  }
 }
