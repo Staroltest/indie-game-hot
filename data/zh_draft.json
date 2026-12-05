@@ -41554,5 +41554,23 @@
   "zh_title": "放下二游，改「过日子」：米哈游这次换了种新活法",
   "zh_oneliner": "米哈游首款生活模拟游戏《星布谷地》开启全球公测，连续四天登顶 iOS 游戏下载榜：文章复盘了这家二游大厂走出舒适区、做社交种田新品类的首战表现。",
   "en_oneliner": "miHoYo's first life-sim game, 《星布谷地》, has launched globally and topped the iOS game download chart for four straight days; the piece looks at how the gacha giant's first step outside its comfort zone is holding up."
+ },
+ "https://www.indiedb.com/games/shining-block-21/news/shining-block-21-opens-its-christmas-night-steam-playtest": {
+  "zh_title": "《Shining: Block 21》圣诞夜 Steam 测试开启",
+  "zh_oneliner": "伦敦侦探悬疑作开启免费 Windows 测试，玩家在圣诞夜搜查公寓、用手表记录证据，再把线索带进审讯。",
+  "en_title": "Shining: Block 21 opens its Christmas-night Steam Playtest",
+  "en_oneliner": "A London detective thriller opens a free Windows Playtest: search a flat on Christmas night, log evidence on your watch, and carry what you find into the interview."
+ },
+ "https://www.indiedb.com/games/lite-engine/news/lite-engine": {
+  "zh_title": "Lite Engine：光线投射第一人称射击引擎",
+  "zh_oneliner": "一款用光线投射技术实现的第一人称射击游戏引擎，适合想从底层理解 FPS 渲染的开发者参考。",
+  "en_title": "Lite Engine",
+  "en_oneliner": "A first-person shooter game engine built on raycasting."
+ },
+ "https://dev.to/hasibulmawla/i-run-a-free-html5-games-site-here-is-what-i-learned-about-getting-game-pages-found-on-google-3480": {
+  "zh_title": "我运营一家免费 HTML5 游戏站：关于让游戏页面被谷歌收录的经验",
+  "zh_oneliner": "一位独立站长分享运营免费 HTML5 游戏站的心得，讲游戏页面怎么做才能在谷歌搜索里被找到。",
+  "en_title": "I Run a Free HTML5 Games Site — Here Is What I Learned About Getting Game Pages Found on Google",
+  "en_oneliner": "The operator of a free HTML5 games site shares what he learned about getting game pages discovered on Google."
  }
 }
