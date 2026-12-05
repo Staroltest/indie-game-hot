@@ -41224,5 +41224,17 @@
   "zh_oneliner": "一步步教你用 Godot 4 的 Control 节点搭建游戏主菜单，含按钮布局与场景切换，适合刚上手的新手。",
   "en_title": "How to Make a Main Menu in Godot 4",
   "en_oneliner": "A step-by-step guide to building a game main menu in Godot 4 with Control nodes, button layouts, and scene switching — friendly for beginners."
+ },
+ "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today": {
+  "zh_title": "提醒：《Power Rangers: Battle for the Grid》今日从 eShop 下架",
+  "zh_oneliner": "运营七年多的格斗游戏《Power Rangers: Battle for the Grid》今日起从 eShop 等各平台商店下架，在线服务也将于本月内关闭。",
+  "en_title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
+  "en_oneliner": "After more than seven years, the fighting game Power Rangers: Battle for the Grid is being delisted from the eShop and other storefronts today, with its online services shutting down later this month."
+ },
+ "https://dev.to/jsb-securedme/early-earth-was-the-ultimate-educational-sandbox-what-42b-year-old-chemistry-teaches-us-about-38do": {
+  "zh_title": "早期地球是最好的教育沙盒：42 亿年前的化学能教会游戏设计什么",
+  "zh_oneliner": "从 42 亿年前地球生命起源的化学过程出发，借“约束玩具箱而非玩家”的思路，谈教育游戏如何用涌现式关卡设计激发好奇心。",
+  "en_title": "Early Earth Was the Ultimate Educational Sandbox: What 4.2B-Year-Old Chemistry Teaches Us About Game Design",
+  "en_oneliner": "Drawing on the chemistry of life’s origins 4.2 billion years ago, this piece shows how educational games can spark curiosity through emergent level design that constrains the toybox, not the player."
  }
 }
