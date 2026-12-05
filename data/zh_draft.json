@@ -41200,5 +41200,11 @@
   "zh_oneliner": "作者以日本一所学校的全尺寸真实火灾实验数据为依据，探讨在 Unity 消防模拟游戏里如何把破碎窗户折算成通风口面积、喂给 CFAST 火灾模型。",
   "en_title": "When a Window Breaks in Unity, What Should the Fire Model See?",
   "en_oneliner": "Drawing on data from a full-scale fire experiment in a Japanese school, the author explores how to turn a broken window into a ventilation opening area for the CFAST fire model in a Unity firefighting sim."
+ },
+ "https://dev.to/aguro_key/roblox-datastore-tutorial-save-player-data-safely-retries-session-lock-updateasync-48j9": {
+  "zh_title": "Roblox DataStore 教程：安全保存玩家数据（重试、会话锁、UpdateAsync）",
+  "zh_oneliner": "手把手讲一套能扛住断线的 Roblox DataStore 存档方案，涵盖重试、会话锁与 UpdateAsync 的正确用法。",
+  "en_title": "Roblox DataStore tutorial: save player data safely (retries, session lock, UpdateAsync)",
+  "en_oneliner": "A hands-on walkthrough of a Roblox DataStore setup that survives outages, covering retries, session locking, and proper use of UpdateAsync."
  }
 }
