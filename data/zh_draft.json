@@ -40972,5 +40972,53 @@
   "zh_title": "《Survival Machine》登陆 Xbox：我们如何造出一座轮子上的基地",
   "zh_oneliner": "波兰独立团队分享《Survival Machine》的开发心得：可移动的巨型轮式基地如何支撑半程序化世界的探索、采集与合作生存玩法。",
   "en_oneliner": "The Polish indie team behind Survival Machine shares how its giant wheeled mobile base supports exploration, gathering and co-op survival in a semi-procedural world."
+ },
+ "https://dev.to/_9848c5582063b42abecb7/spacechem-give-a-working-machine-a-reason-to-run-again-7ei": {
+  "zh_title": "SpaceChem：给一台能跑的机器一个再跑一次的理由",
+  "zh_oneliner": "达标之后是走人还是回头优化？作者借 SpaceChem 的三项评分拆解“好解法”到底由什么决定。",
+  "en_title": "SpaceChem: Give a Working Machine a Reason to Run Again",
+  "en_oneliner": "Once the quota is met, do you move on or go back and optimize? The author uses SpaceChem's three score readouts to unpack what makes a solution \"better.\""
+ },
+ "https://gamedev.net/blogs/entry/2298802-two-saves-one-letter-and-a-door-that-has-to-remember-the-difference": {
+  "zh_title": "两个存档、一封信和一扇必须记住区别的门",
+  "zh_oneliner": "同一封信、同一张空桌子，两个存档里的红门却该做出相反的判断，作者用这对存档检验场景逻辑与编辑器设计。",
+  "en_title": "Two saves, one letter, and a door that has to remember the difference",
+  "en_oneliner": "The same letter, the same empty desk, yet the red door must react differently in two saves — the author uses that pair of saves to test scene logic and editor design."
+ },
+ "https://indienova.com/indie-game-review/monomoon-review": {
+  "zh_title": "《MONOMOON：幻月迷踪》：众星捧月",
+  "zh_oneliner": "以“知识锁”为核心的类银河城解谜作，评测拆解它如何让玩家在十几个小时里一次次恍然大悟。",
+  "en_title": "MONOMOON: A Metroidvania Built on Knowledge Locks",
+  "en_oneliner": "A Metroidvania built around \"knowledge locks,\" reviewed through how it keeps delivering moments of sudden realization across a dozen hours of play."
+ },
+ "https://dev.to/canad1an/why-my-games-ai-tribes-run-in-their-own-process-2d8p": {
+  "zh_title": "为什么我游戏里的 AI 部落跑在独立进程中",
+  "zh_oneliner": "浏览器策略游戏《Last Thaw》的 AI 部落是最吃资源的模块，作者把它抽成独立进程，让性能瓶颈落在自己想要的位置。",
+  "en_title": "Why my game's AI tribes run in their own process",
+  "en_oneliner": "In the browser strategy game Last Thaw, the AI tribes are the hungriest module on the server, so the author moved them into their own process to put the performance limit exactly where he wants it."
+ },
+ "https://dev.to/realdashiii/i-built-a-3d-sandbox-survival-game-that-runs-in-your-browser-realcraft-1al9": {
+  "zh_title": "我做了个能在浏览器里跑的 3D 沙盒生存游戏 RealCraft",
+  "zh_oneliner": "轻量方块生存沙盒，直接在浏览器里生成程序化地形、挖矿建造，作者分享了用现代 Web 技术快速做出可玩版本的思路。",
+  "en_title": "I Built a 3D Sandbox Survival Game That Runs in Your Browser (RealCraft)",
+  "en_oneliner": "A lightweight block-based survival sandbox that runs entirely in the browser, with procedural terrain, mining and crafting — the author shares how modern web tech got it playable fast."
+ },
+ "https://dev.to/studioashbell/six-zones-fourteen-bosses-how-a-30-floor-tower-is-built-4b94": {
+  "zh_title": "六个区域、十四位 Boss：一座 30 层高塔是怎么搭起来的",
+  "zh_oneliner": "单人开发的爬塔游戏先定骨架再填内容，作者拆解 30 层六区的结构如何撑起战斗系统与 Boss 设计。",
+  "en_title": "Six zones, fourteen bosses: how a 30-floor tower is built",
+  "en_oneliner": "For a solo-developed tower climber, the skeleton comes first: the author breaks down how thirty floors across six zones support the combat system and boss design."
+ },
+ "https://dev.to/jayce_chan_04ce13e4ccfda8/why-co-appearance-isnt-relationship-graph-modeling-and-ux-patterns-for-narrative-writing-tools-2h7g": {
+  "zh_title": "为什么“同框出现”不等于“有关系”：叙事写作工具的图建模与 UX 模式",
+  "zh_oneliner": "角色关系图谱不该从同场次数推断关系，作者主张把自动计算的同框层与作者声明的关系层分开，让戏剧意图说了算。",
+  "en_title": "Why Co-Appearance Isn't Relationship: Graph Modeling and UX Patterns for Narrative Writing Tools",
+  "en_oneliner": "A character relationship graph should never infer relationships from co-appearance counts — the author argues for splitting the auto-computed co-appearance layer from the author-declared relationship layer."
+ },
+ "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years": {
+  "zh_title": "Twitch 新任 CEO 过去四年向 MAGA 相关政客与政治行动委员会捐款逾 16 万美元",
+  "zh_oneliner": "Stephen Gillett 将于一月接任 Twitch 首席执行官，这笔捐款记录让部分用户对平台走向产生疑虑。",
+  "en_title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+  "en_oneliner": "Stephen Gillett takes over Twitch in January, and his donation record has some users wondering where the platform is headed."
  }
 }
