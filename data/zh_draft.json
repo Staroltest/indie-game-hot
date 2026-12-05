@@ -41800,5 +41800,35 @@
   "zh_oneliner": "RogueGods 已登陆 Meta Quest 3/3S，开发团队回顾了发售首周的表现与首批媒体评测，并介绍了后续更新方向与 Indie of the Year 的支持方式。",
   "en_title": "RogueGods launch week: thank you, first reviews and what's next",
   "en_oneliner": "RogueGods is out on Meta Quest 3/3S, and the team looks back at its launch week, shares the first reviews, and outlines what's next plus how to support it in IndieDB's Indie of the Year."
+ },
+ "https://dev.to/ppolydoras/a-whole-city-in-one-page-building-a-daily-flight-game-with-threejs-2144": {
+  "zh_title": "一页装下一座城：用 three.js 做每日飞行小游戏",
+  "zh_oneliner": "固定种子生成整座程序化城市，几千栋楼只用少量 InstancedMesh 绘制，窗户、玻璃反光、雾效全靠着色器实现，中端手机也能跑满 60 帧。",
+  "en_title": "A whole city in one page: building a daily flight game with three.js",
+  "en_oneliner": "A fixed seed generates the whole procedural city, thousands of towers drawn in a few InstancedMesh calls, with windows, glass reflections, fog and rain all done in shaders — smooth 60 fps on a mid-range phone."
+ },
+ "https://dev.to/debatora/i-built-a-game-where-you-win-arguments-and-the-judge-is-an-llm-1426": {
+  "zh_title": "我做了一款靠吵架赢的游戏，裁判是 LLM",
+  "zh_oneliner": "两名玩家就争议话题进行 10 分钟文字对决，LLM 按论证、证据和反驳打分，再用 Elo 排名结算，把线上吵架变成竞技游戏。",
+  "en_title": "I built a game where you win arguments — and the judge is an LLM",
+  "en_oneliner": "Two players duel over a divisive topic in a 10-minute text match, an LLM judge scores their reasoning, evidence and rebuttals, and Elo ratings settle the result — online arguing turned into a competitive game."
+ },
+ "https://dev.to/l_vminhkhang_9dd96560/compiling-watertight-game-ready-glb-fbx-3d-printable-stl-props-in-40ms-with-forma-blender-52-33ah": {
+  "zh_title": "40 毫秒编译出水密的游戏级 GLB、FBX 与可 3D 打印 STL 道具：Forma + Blender 5.2",
+  "zh_oneliner": "用纯 Rust 的 Forma 做严格水密 CSG，再接 Blender 5.2 LTS 无头管线，40 毫秒内导出带 PBR 材质的游戏道具，同时保证 3D 打印切片不破面。",
+  "en_title": "Compiling Watertight Game-Ready GLB, FBX & 3D-Printable STL Props in 40ms with Forma + Blender 5.2",
+  "en_oneliner": "Pure-Rust Forma builds strictly watertight CSG, piped into a headless Blender 5.2 LTS workflow that exports PBR-ready game props in 40 ms while keeping every mesh manifold for 3D-print slicing."
+ },
+ "https://dev.to/imxenoa/a-free-esports-news-api-for-valorant-and-cs2-tournament-news-json-rss-42dk": {
+  "zh_title": "免费电竞新闻 API：Valorant 与 CS2 赛事资讯（JSON + RSS）",
+  "zh_oneliner": "从比赛数据自动生成 Valorant 与 CS2 锦标赛战报，提供 JSON 与免 key 的 RSS 接口，免费额度每天 10 条，适合机器人与资讯站调用。",
+  "en_title": "A free esports news API for Valorant and CS2 tournament news (JSON + RSS)",
+  "en_oneliner": "Tournament recaps for Valorant and CS2 are generated automatically from match data and served as JSON plus a key-free RSS feed, free for 10 items a day — handy for bots and news sites."
+ },
+ "https://dev.to/l_vminhkhang_9dd96560/why-8-bit-heightmaps-fail-in-unreal-engine-57-and-how-i-built-gpu-hydraulic-erosion-in-16-bit-13fe": {
+  "zh_title": "为什么 8 位高度图在 Unreal Engine 5.7 里会翻车，以及我如何用 GPU 水力侵蚀做 16 位 .r16 地形",
+  "zh_oneliner": "8 位高度图只有 256 级台阶，千米级山体会被切成 3.9 米一档的梯田，作者改用 GPU 水力侵蚀流程输出 16 位 .r16，让 Unreal 地形恢复平滑。",
+  "en_title": "Why 8-Bit Heightmaps Fail in Unreal Engine 5.7 (And How I Built GPU Hydraulic Erosion in 16-Bit .r16)",
+  "en_oneliner": "An 8-bit heightmap holds only 256 height steps, slicing a kilometre-tall mountain into 3.9-metre terraces — the author rebuilt the workflow with GPU hydraulic erosion to output smooth 16-bit .r16 terrain for Unreal."
  }
 }
