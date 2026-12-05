@@ -41092,5 +41092,29 @@
   "zh_oneliner": "Antipath 团队时隔许久更新开发日志，汇报项目近况。",
   "en_title": "Dev Log #3 - Checking In",
   "en_oneliner": "The Antipath team returns after a long silence with a new dev log checking in on the project."
+ },
+ "https://dev.to/andystanly/the-hunter-does-not-kill-things-faster-it-kills-them-from-further-away-4h02": {
+  "zh_title": "猎手杀敌靠的不是更快，而是站得更远",
+  "zh_oneliner": "这篇配装指南讲的其实是走位而非伤害：猎手前二十级围绕陷阱搭建，靠全场最快的移速拉开距离，让敌人在追上之前就先倒下。",
+  "en_title": "The Hunter Does Not Kill Things Faster, It Kills Them From Further Away",
+  "en_oneliner": "This build guide is really about positioning, not damage: the Hunter's first twenty levels are built around traps, using the fastest movement speed to keep distance so enemies fall before they ever catch up."
+ },
+ "https://dev.to/arcadefightnotes/hands-off-bot-engineering-vs-direct-jetpack-brawling-cats-crash-arena-turbo-stars-and-mech-boxing-2e5h": {
+  "zh_title": "放手拼装对决亲自操控喷气背包肉搏：CATS 与 Mech Boxing 的机器人格斗对比",
+  "zh_oneliner": "两款安卓机器人格斗手游走了两条路：CATS 让玩家拼好战车后交给物理引擎自动对决，Mech Boxing 则亲自操控喷气背包近身肉搏。",
+  "en_title": "Hands-Off Bot Engineering vs Direct Jetpack Brawling: CATS: Crash Arena Turbo Stars and Mech Boxing",
+  "en_oneliner": "Two Android robot-fighting games take opposite paths: CATS has players assemble their bots and let the physics engine decide the automated duel, while Mech Boxing puts you in direct control of a jetpack brawler."
+ },
+ "https://dev.to/arcadefightnotes/time-attacks-in-real-steel-world-robot-boxing-vs-hard-mode-bosses-in-mech-boxing-4o5i": {
+  "zh_title": "计时挑战对困难 Boss 战：Real Steel 与 Mech Boxing 的进阶玩法对比",
+  "zh_oneliner": "两款机器人格斗手游用不同方式给熟手加压：Real Steel 靠计时赛和高级别锦标赛磨练时机，Mech Boxing 则用百层 Boss 塔和困难模式考验操作。",
+  "en_title": "Time Attacks in Real Steel World Robot Boxing vs Hard Mode Bosses in Mech Boxing",
+  "en_oneliner": "Two robot-fighting games pressure skilled players in different ways: Real Steel sharpens timing through time attacks and higher tournament tiers, while Mech Boxing tests execution with a 100-floor boss ladder and a hard mode."
+ },
+ "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in": {
+  "zh_title": "汇总：《异度神剑 3》Switch 2 版首批评测印象出炉",
+  "zh_oneliner": "《异度神剑 3》Switch 2 付费升级版已发售，新增神话英雄、新模式与画质提升，各家媒体的第一印象汇总在此。",
+  "en_title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
+  "en_oneliner": "The paid Switch 2 upgrade of Xenoblade Chronicles 3 is out with a new mythical hero, a new mode, and improved resolution and performance, and here is a round-up of critics' first impressions."
  }
 }
