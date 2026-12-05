@@ -41164,5 +41164,35 @@
   "zh_oneliner": "为免费浏览器 Roguelite 游戏 PokéBonk 做的非官方资料站，把 106 种招式融合、赛季攻略与配队规划做成可筛选、可试算的交互工具，解决版本更新快、资料散落各处的问题。",
   "en_title": "Building an Unofficial PokéBonk Companion Wiki: 106 Move Fusions, Tier Lists, and a Browser Build Planner",
   "en_oneliner": "An unofficial companion wiki for the free browser roguelite PokéBonk that turns 106 move fusions, tier lists, and Season 2 guides into filterable data plus an interactive build planner, so players can test loadouts before a run instead of digging through spreadsheets."
+ },
+ "https://www.indiedb.com/games/wartria/news/wartria-the-browser-demo-is-live": {
+  "zh_title": "WARTRIA：浏览器试玩版已上线",
+  "zh_oneliner": "古风 3v3 MOBA-RTS《WARTRIA》首个公开试玩版已可在浏览器里直接玩，支持打 AI 或联机对战。",
+  "en_title": "WARTRIA: the browser demo is live",
+  "en_oneliner": "The first public demo of ancient-world 3v3 MOBA-RTS WARTRIA now runs right in the browser, against AI or online opponents."
+ },
+ "https://dev.to/cleowagner/48-hour-ai-game-two-month-polish-759": {
+  "zh_title": "48 小时 AI 做游戏，两个月打磨",
+  "zh_oneliner": "作者用 Claude 在 48 小时内做出一款太空 Roguelike 原型，随后花两个月打磨，复盘 AI 编程提速之后真正的瓶颈在哪里。",
+  "en_title": "48-Hour AI Game, Two-Month Polish",
+  "en_oneliner": "The author built a space roguelike prototype with Claude in 48 hours, then spent two months polishing it, reflecting on where the real bottleneck lies once AI coding gets fast."
+ },
+ "https://dev.to/moririn/how-slow-is-unitys-sendmessage-benchmarking-it-against-interfaces-unityevent-and-c-events-with-5dhc": {
+  "zh_title": "Unity 的 SendMessage 到底有多慢？一万个敌人的实测对比",
+  "zh_oneliner": "作者在有 1 万个敌人的场景里实测 SendMessage 与接口、UnityEvent、C# 事件六种伤害调用方式的开销，给出 AI 常写的那行代码到底贵在哪里。",
+  "en_title": "How slow is Unity's SendMessage? Benchmarking it against interfaces, UnityEvent and C# events with 10,000 enemies",
+  "en_oneliner": "The author measures six ways to deliver damage calls in a scene with 10,000 enemies, showing what the SendMessage snippet AI often writes actually costs versus interfaces, UnityEvent, and C# events."
+ },
+ "https://dev.to/solangedubois/indie-game-scope-finish-small-first-4k7n": {
+  "zh_title": "独立游戏控制规模：先做完一个小的",
+  "zh_oneliner": "毁掉独立游戏最多的不是技术、美术或创意，而是规模失控，作者建议先做一个几天就能完成的小游戏，把“做完”本身练成习惯。",
+  "en_title": "Indie Game Scope: Finish Small First",
+  "en_oneliner": "What kills most indie games is not weak code, art, or ideas but runaway scope, so the author advises shipping a tiny game you can finish in days and practicing completion itself as a skill."
+ },
+ "https://dev.to/andystanly/the-priest-has-two-percent-critical-chance-and-that-is-the-point-2cmn": {
+  "zh_title": "牧师只有 2% 暴击率，而这正是关键",
+  "zh_oneliner": "一篇反常规的辅助职业配装指南：牧师不靠暴击打伤害，而是靠全队最高的冷却缩减和施法速度频繁施法，2% 暴击本身就是在提醒你别走输出路线。",
+  "en_title": "The Priest Has Two Percent Critical Chance and That Is the Point",
+  "en_oneliner": "An unconventional support-build guide: the Priest is not meant to deal damage, but to cast often with the roster's highest cooldown reduction and cast speed, and its 2% crit chance is the reminder not to build it for damage."
  }
 }
