@@ -41236,5 +41236,11 @@
   "zh_oneliner": "从 42 亿年前地球生命起源的化学过程出发，借“约束玩具箱而非玩家”的思路，谈教育游戏如何用涌现式关卡设计激发好奇心。",
   "en_title": "Early Earth Was the Ultimate Educational Sandbox: What 4.2B-Year-Old Chemistry Teaches Us About Game Design",
   "en_oneliner": "Drawing on the chemistry of life’s origins 4.2 billion years ago, this piece shows how educational games can spark curiosity through emergent level design that constrains the toybox, not the player."
+ },
+ "https://dev.to/chiweon_chung_10d2284e075/i-built-a-zero-signup-5v5-secret-crush-arrow-reveal-live-board-for-discord-parties-twitch-4gd6": {
+  "zh_title": "我做了个免注册的 5v5「暗恋箭头」实时互动板：Discord 派对与 Twitch 联动都用得上",
+  "zh_oneliner": "作者为解决直播相亲类节目里收集暗恋投票的冷场问题，做了一个免注册的实时浏览器投票板，10 名玩家匿名发箭头、50 多名观众同步看揭晓，顺带分享了零门槛设计与观众参与的心得。",
+  "en_title": "I Built a Zero-Signup 5v5 \"Secret Crush & Arrow Reveal\" Live Board for Discord Parties & Twitch Collabs",
+  "en_oneliner": "To fix the dead air of collecting secret-crush votes during livestream dating shows, the author built a free, zero-signup real-time browser board where 10 players cast anonymous arrows while 50+ spectators watch the reveal live, and shares lessons on zero-friction design and spectator engagement."
  }
 }
