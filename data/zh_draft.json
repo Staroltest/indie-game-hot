@@ -41674,5 +41674,17 @@
   "zh_oneliner": "《Clockwillows Voy Quest》开发者用一段实机视频展示了上期开发日志里定下的目标如今的完成情况，重点是游戏核心玩法的改进。",
   "en_title": "Dev Diary – Improvements to the game core",
   "en_oneliner": "The developer of Clockwillows Voy Quest shares a gameplay video showing how the goals set out in the previous dev diary have been achieved, with a focus on improvements to the game's core."
+ },
+ "https://dev.to/fa-salu/building-logic-rush-an-open-source-pixel-art-coding-puzzle-game-with-nextjs-typescript-10ke": {
+  "zh_title": "打造 Logic Rush：一款用 Next.js 与 TypeScript 开发的开源像素风编程解谜游戏",
+  "zh_oneliner": "作者开源了一款像素风编程解谜冒险游戏，并分享了用 Next.js、TypeScript 与 Zustand 搭建它的过程。",
+  "en_title": "Building Logic Rush: An Open-Source Pixel-Art Coding Puzzle Game with Next.js & TypeScript",
+  "en_oneliner": "The author open-sourced a retro pixel-art coding puzzle adventure and shares how it was built with Next.js, TypeScript, and Zustand."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/build-60-fps-canvas-particle-explosions-in-10-lines-of-js-with-ai-prompts-47f5": {
+  "zh_title": "用 10 行 JS 代码加 AI 提示词，实现 60 FPS 的 Canvas 粒子爆炸效果",
+  "zh_oneliner": "不用重型粒子库，只用原生 Canvas 2D 和几句 AI 提示词，就能给网页原型加上顺滑有力的打击感反馈。",
+  "en_title": "Build 60 FPS Canvas Particle Explosions in 10 Lines of JS with AI Prompts",
+  "en_oneliner": "Without heavy particle libraries, vanilla Canvas 2D and a few AI prompts can give web prototypes punchy, responsive game feel."
  }
 }
