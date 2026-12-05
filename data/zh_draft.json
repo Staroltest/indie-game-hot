@@ -41734,5 +41734,17 @@
   "zh_oneliner": "本教程演示如何用修正骨骼防止手指、手肘和膝盖弯曲时塌陷，并将其整合进 Rigify 骨架以复用于每个角色。",
   "en_title": "Fixing ugly deformations with corrective bones in Blender and Rigify",
   "en_oneliner": "Pierrick Picaut shows how corrective bones stop fingers, elbows and knees collapsing when they bend, and how to build them into a Rigify meta rig for reuse across characters."
+ },
+ "https://dev.to/ilhannegis/hired-guns-1993-in-a-browser-de3": {
+  "zh_title": "《Hired Guns》（1993）在浏览器里复活了",
+  "zh_oneliner": "开发者用 Canvas 2D 把 DMA Design 1993 年的 Amiga 地牢爬行游戏《Hired Guns》搬进了浏览器，不用模拟器，手机横屏也能玩，四名佣兵各自的第一人称小窗分屏设计至今仍很出彩。",
+  "en_title": "Hired Guns (1993), in a browser",
+  "en_oneliner": "A developer ported DMA Design's 1993 Amiga dungeon crawler Hired Guns to the browser with Canvas 2D and the original artwork — no emulator needed, playable on a phone in landscape, and its four-mercenary split-view design still holds up."
+ },
+ "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line": {
+  "zh_title": "《Thief》重制版对争议关卡只做轻微体验优化，开发者认为改布局就越线了",
+  "zh_oneliner": "《Thief》重制版团队谈了如何克制地打磨那些争议最大的关卡：只做细微的体验改进，动布局就违背了忠实重制的底线。",
+  "en_title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
+  "en_oneliner": "The Thief Remastered team explains its restrained approach to the game's most controversial levels: surgical quality-of-life tweaks only, because changing layouts would have crossed the line for a faithful remaster."
  }
 }
