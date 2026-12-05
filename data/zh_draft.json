@@ -41620,5 +41620,17 @@
   "zh_oneliner": "PC Gamer 就 RPG 里的制造玩法展开辩论：亲手打造一把 +1 长剑，究竟是冒险不可或缺的一环，还是该被淘汰的累赘。",
   "en_title": "The great RPG debate: Should we give crafting in RPGs the boot?",
   "en_oneliner": "PC Gamer debates crafting in RPGs: is forging your own +1 longsword a critical part of the adventure, or a chore that should go?"
+ },
+ "https://dev.to/andystanly/two-tasks-at-one-lake-that-do-not-unlock-each-other-347c": {
+  "zh_title": "开放世界里，同一湖边的两个任务为什么互不解锁",
+  "zh_oneliner": "拆解开放世界里常见的设计套路：同屏出现的两个任务，为何一个点亮、另一个却被另一条流程锁住。",
+  "en_title": "Two Tasks at One Lake That Do Not Unlock Each Other",
+  "en_oneliner": "A breakdown of a familiar open-world design trick: why two quests in the same view light up on different triggers, with one staying locked behind another sequence."
+ },
+ "https://www.blendernation.com/2026/12/05/there-is-more-to-lighting": {
+  "zh_title": "布光远不止照亮画面",
+  "zh_oneliner": "Jed Bradford 分享场景布光经验：建模与贴图只讲了一半故事，没有刻意的灯光，画面就缺了情绪。",
+  "en_title": "There is more to lighting",
+  "en_oneliner": "Jed Bradford shares his scene-lighting experience: geometry and texturing tell only half the story — without intentional lighting, your art lacks emotion."
  }
 }
