@@ -41020,5 +41020,17 @@
   "zh_oneliner": "Stephen Gillett 将于一月接任 Twitch 首席执行官，这笔捐款记录让部分用户对平台走向产生疑虑。",
   "en_title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
   "en_oneliner": "Stephen Gillett takes over Twitch in January, and his donation record has some users wondering where the platform is headed."
+ },
+ "https://80.lv/articles/pubg-creator-s-studio-goes-bankrupt-leaving-its-earth-scale-sandbox-in-limbo": {
+  "zh_title": "PUBG 创始人工作室破产，地球规模沙盒项目前途未卜",
+  "zh_oneliner": "PUBG 创始人 Brendan Greene 的工作室 PlayerUnknown Productions 被荷兰法院宣告破产，其地球规模沙盒项目与自研 Melba 引擎的后续陷入停滞。",
+  "en_title": "PUBG Creator's Studio Goes Bankrupt, Leaving Its Earth-Scale Sandbox in Limbo",
+  "en_oneliner": "PlayerUnknown Productions, the studio founded by PUBG creator Brendan Greene, has been declared bankrupt by a Dutch court, leaving its Earth-scale sandbox project and in-house Melba engine in limbo."
+ },
+ "https://dev.to/seoulsmith/one-haystack-shared-by-every-roblox-server-glj": {
+  "zh_title": "所有 Roblox 服务器共用一座干草堆",
+  "zh_oneliner": "一款 Roblox 挖草堆游戏让全服玩家共挖同一堆干草、只藏一根针，作者借此拆解了跨服共享状态时如何避开热点键与重复计数。",
+  "en_title": "One haystack shared by every Roblox server",
+  "en_oneliner": "A Roblox digging game has every server share one haystack hiding a single needle, and the author breaks down how to keep that shared state consistent without a hot key or double-counted hay."
  }
 }
