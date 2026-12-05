@@ -41632,5 +41632,17 @@
   "zh_oneliner": "Jed Bradford 分享场景布光经验：建模与贴图只讲了一半故事，没有刻意的灯光，画面就缺了情绪。",
   "en_title": "There is more to lighting",
   "en_oneliner": "Jed Bradford shares his scene-lighting experience: geometry and texturing tell only half the story — without intentional lighting, your art lacks emotion."
+ },
+ "https://dev.to/xsip/crimson-desert-20601-analysis-with-ida-26jg": {
+  "zh_title": "《绯红沙漠》2.06.01 版 IDA 逆向分析",
+  "zh_oneliner": "作者拆解《绯红沙漠》新版可执行文件，讲自定义 .reloc 段如何让 IDA 分析变难、又该怎么处理，适合对二进制分析感兴趣的开发者参考。",
+  "en_title": "Crimson Desert 2.06.01 Analysis with IDA",
+  "en_oneliner": "The author reverse-engineers Crimson Desert's updated executable, explaining how its custom .reloc section complicates IDA analysis and how to work around it — a useful reference for developers interested in binary analysis."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer": {
+  "zh_title": "如果 Dan Houser 来做 GTA 6 会怎样？《American Caper》给出一种可能答案",
+  "zh_oneliner": "Rockstar 前主笔在疫情前离职，如今他的漫画延续了那种叙事风格，或许能让人一窥他会如何讲述 GTA 6 的故事。",
+  "en_title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
+  "en_oneliner": "Rockstar's former lead writer left before the pandemic, but his sensibility lives on in his comics — offering a glimpse of how he might have approached GTA 6's story."
  }
 }
