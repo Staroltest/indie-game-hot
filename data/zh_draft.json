@@ -41338,5 +41338,23 @@
   "zh_oneliner": "用一段视频拆解角色绑定的 7 个复杂度层级，讲清新手绑定与皮克斯级绑定之间到底差在哪。",
   "en_title": "The 7 Levels of Rigging Explained",
   "en_oneliner": "A video walkthrough of the seven levels of character rigging complexity, showing what separates beginner rigs from Pixar-level ones."
+ },
+ "https://dev.to/liza_18827c15bdd387c4cd9c/shooting-games-unblocked-free-browser-shooters-with-nothing-to-install-h52": {
+  "zh_title": "免安装射击小游戏合集：打开浏览器就能玩的免费射击游戏",
+  "zh_oneliner": "一篇面向玩家的免费浏览器射击小游戏清单，无需下载安装，开发者可顺带看看这类轻量页游的流量打法。",
+  "en_title": "Shooting games unblocked: free browser shooters with nothing to install",
+  "en_oneliner": "A player-facing roundup of free browser shooters that run with nothing to install; developers may still find the lightweight web-game traffic model worth a glance."
+ },
+ "https://dev.to/puexip/structuring-data-for-a-static-game-comparison-page-without-a-backend-1g05": {
+  "zh_title": "不用后端怎么做游戏对比页：静态页面的数据结构设计",
+  "zh_oneliner": "讲如何用纯静态数据支撑一个频繁更新的游戏对比页，不用后端也能让内容改动干净可维护。",
+  "en_title": "Structuring Data for a Static Game Comparison Page Without a Backend",
+  "en_oneliner": "How to structure data for a frequently updated game comparison page as a purely static site, keeping content changes clean without a backend."
+ },
+ "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december": {
+  "zh_title": "话题：这个周末你在玩什么？（12 月 5 日）",
+  "zh_oneliner": "任天堂玩家社区的每周例行闲聊帖，邀请读者分享本周末在玩的游戏，开发者向内容较少。",
+  "en_title": "Talking Point: What Are You Playing This Weekend? (5th December)",
+  "en_oneliner": "Nintendo Life's weekly community thread inviting readers to share what they're playing this weekend; light on developer-facing content."
  }
 }
