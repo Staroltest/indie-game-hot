@@ -41356,5 +41356,35 @@
   "zh_oneliner": "任天堂玩家社区的每周例行闲聊帖，邀请读者分享本周末在玩的游戏，开发者向内容较少。",
   "en_title": "Talking Point: What Are You Playing This Weekend? (5th December)",
   "en_oneliner": "Nintendo Life's weekly community thread inviting readers to share what they're playing this weekend; light on developer-facing content."
+ },
+ "https://www.indiedb.com/games/driftlode/news/a-thinner-belt-and-a-map-worth-opening": {
+  "zh_title": "更清爽的小行星带，和一张值得打开的地图",
+  "zh_oneliner": "Driftlode 重做了开局一小时，大幅清理了小行星带的杂物，还亲手做了一套排布工具。",
+  "en_title": "A thinner belt, and a map worth opening",
+  "en_oneliner": "Driftlode rebuilt its first hour, cleared most of the clutter from the asteroid belt, and built a hand-layout tool to arrange it."
+ },
+ "https://www.indiedb.com/games/driftlode/news/how-rocks-break": {
+  "zh_title": "岩石是怎么碎裂的",
+  "zh_oneliner": "Driftlode 里一颗小行星由四十到六十块碎片以连接件拼成，激光的大小和级别决定了它碎裂的速度。",
+  "en_title": "How rocks break",
+  "en_oneliner": "An asteroid in Driftlode is forty to sixty pieces joined by bonds, and the laser's size and class decide how fast they come apart."
+ },
+ "https://dev.to/liza_18827c15bdd387c4cd9c/horror-games-unblocked-free-scary-browser-games-no-download-5ga2": {
+  "zh_title": "恐怖游戏合集：免费恐怖网页小游戏，无需下载",
+  "zh_oneliner": "一篇面向玩家的免费恐怖网页小游戏合集，可直接在浏览器里玩，与开发无关。",
+  "en_title": "Horror games unblocked: free scary browser games, no download",
+  "en_oneliner": "A player-facing roundup of free scary browser games that run in a browser tab with no download."
+ },
+ "https://dev.to/nodex-ar/why-i-built-a-zero-config-python-game-engine-for-the-browser-1ide": {
+  "zh_title": "我为什么给浏览器做了一个零配置 Python 游戏引擎",
+  "zh_oneliner": "一位 Python 开发者嫌把游戏搬上网页太折腾，于是自己写了个零配置的浏览器游戏引擎。",
+  "en_title": "Why I built a zero-config Python game engine for the browser",
+  "en_oneliner": "A Python developer tired of the hassle of putting games on the web built a zero-config game engine for the browser."
+ },
+ "https://dev.to/didacsandra/from-rigged-3d-models-to-256x256-top-down-sprite-sheets-8-directions-json-6hk": {
+  "zh_title": "从绑定好的 3D 模型到 256x256 俯视精灵图（8 方向 + JSON）",
+  "zh_oneliner": "作者试验了一条管线，把绑定好的 3D 生物直接渲染成原生 256x256 的 8 方向俯视精灵图，并打包成了素材包。",
+  "en_title": "From Rigged 3D Models to 256x256 Top-Down Sprite Sheets (8 Directions + JSON)",
+  "en_oneliner": "An experiment in turning rigged 3D creatures into native 256x256 top-down sprite sheets in 8 directions, packaged as an asset pack."
  }
 }
