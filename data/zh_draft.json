@@ -41830,5 +41830,11 @@
   "zh_oneliner": "8 位高度图只有 256 级台阶，千米级山体会被切成 3.9 米一档的梯田，作者改用 GPU 水力侵蚀流程输出 16 位 .r16，让 Unreal 地形恢复平滑。",
   "en_title": "Why 8-Bit Heightmaps Fail in Unreal Engine 5.7 (And How I Built GPU Hydraulic Erosion in 16-Bit .r16)",
   "en_oneliner": "An 8-bit heightmap holds only 256 height steps, slicing a kilometre-tall mountain into 3.9-metre terraces — the author rebuilt the workflow with GPU hydraulic erosion to output smooth 16-bit .r16 terrain for Unreal."
+ },
+ "https://dev.to/inkandchoice/interactive-fiction-with-an-llm-how-we-removed-pre-written-plot-branches-3lpi": {
+  "zh_title": "用 LLM 做互动小说：我们如何砍掉预写剧情分支",
+  "zh_oneliner": "团队把文字冒险的预写分支全部拿掉，改由 LLM 根据玩家选择实时续写剧情并记住全部前情，复盘了模型控节奏、保世界观一致性的实战经验。",
+  "en_title": "Interactive fiction with an LLM: how we removed pre-written plot branches",
+  "en_oneliner": "The team removed all pre-written branches from text adventures and let an LLM continue the story live from the player’s choices while remembering everything that happened, sharing hands-on lessons on pacing and keeping the world consistent."
  }
 }
