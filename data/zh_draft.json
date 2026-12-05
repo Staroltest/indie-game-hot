@@ -41686,5 +41686,29 @@
   "zh_oneliner": "不用重型粒子库，只用原生 Canvas 2D 和几句 AI 提示词，就能给网页原型加上顺滑有力的打击感反馈。",
   "en_title": "Build 60 FPS Canvas Particle Explosions in 10 Lines of JS with AI Prompts",
   "en_oneliner": "Without heavy particle libraries, vanilla Canvas 2D and a few AI prompts can give web prototypes punchy, responsive game feel."
+ },
+ "https://dev.to/billyplays/im-a-gamer-first-heres-how-i-build-games-apps-and-websites-with-ai-3d6l": {
+  "zh_title": "我首先是个玩家：我是如何用 AI 做游戏、应用和网站的",
+  "zh_oneliner": "独立开发者 Billy 分享自己的工作方式：先玩透同类游戏，再动手做，用 AI 辅助开发游戏、应用与网站。",
+  "en_title": "I'm a gamer first. Here's how I build games, apps and websites with AI.",
+  "en_oneliner": "Solo developer Billy shares his workflow: play the genre thoroughly first, then build games, apps and websites with AI assistance."
+ },
+ "https://dev.to/aguro_key/stop-using-wait-in-roblox-the-task-library-explained-with-a-cancellable-timeout-548k": {
+  "zh_title": "别再在 Roblox 里用 wait() 了：task 库详解（附可取消的超时实现）",
+  "zh_oneliner": "老教程里的 wait()、spawn() 走旧调度器会卡顿漂移，这篇讲如何换成 task 库，并给出可取消的超时写法。",
+  "en_title": "Stop using wait() in Roblox: the task library explained (with a cancellable timeout)",
+  "en_oneliner": "Old Roblox tutorials still rely on wait(), spawn() and delay(), which run on the legacy scheduler and can throttle or drift — this post explains the modern task library replacement, including a cancellable timeout."
+ },
+ "https://dev.to/kunz0098/any-feedback-on-my-first-unity-game-prototype-would-be-greatly-appreciated-1hca": {
+  "zh_title": "我的第一个 Unity 游戏原型，欢迎大家提意见！",
+  "zh_oneliner": "一位新手开发者晒出自己的第一个 Unity 游戏原型，邀请社区玩家试玩并给出反馈。",
+  "en_title": "Any feedback on my first Unity game prototype would be greatly appreciated!",
+  "en_oneliner": "A first-time developer shares their first Unity game prototype and invites the community to try it and give feedback."
+ },
+ "https://dev.to/blockzero_bloz/zero-dash-a-co-op-game-where-you-grow-a-planet-with-element-magic-prototype-4mch": {
+  "zh_title": "Zero Dash：一款用元素魔法培育星球的合作游戏（原型）",
+  "zh_oneliner": "合作太空奇幻生存建造游戏的原型已可浏览器试玩：收集火、水、土元素方块，组合施法，喂养种子核心，看它一步步长成星球。",
+  "en_title": "Zero Dash: a co-op game where you grow a planet with element magic (prototype)",
+  "en_oneliner": "A co-op space-fantasy survival crafting prototype playable in the browser: collect fire, water and earth blocks, mix them into spells, and feed a seed core as it grows into a living planet."
  }
 }
