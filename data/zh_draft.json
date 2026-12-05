@@ -41518,5 +41518,17 @@
   "zh_oneliner": "《十字军之王 3》游戏总监坦言，最新 DLC 的部分事件文本由 AI 撰写，质量明显低于团队标准，症结在于成稿未经人工审校就直接上线。",
   "en_title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
   "en_oneliner": "The Crusader Kings 3 game director admits AI wrote some event text in the latest DLC, with quality clearly below the team's standards — the real failure was shipping it without human review."
+ },
+ "https://www.gcores.com/articles/223186": {
+  "zh_title": "《仙剑奇侠传四》重制版定于27年5月28日发售",
+  "zh_oneliner": "仙剑四重制版以虚幻 5 全面重制，定档 2027 年 5 月 28 日发售，数字版与精装实体版定价 198 元。",
+  "en_title": "Chinese Paladin 4 Remake Launches May 28, 2027",
+  "en_oneliner": "The Unreal Engine 5 remake of Chinese Paladin 4 launches May 28, 2027, priced at 198 yuan for the digital and deluxe physical editions."
+ },
+ "https://dev.to/yishenbuilds/no-dead-ends-how-i-prove-every-board-in-my-mahjong-solitaire-can-be-cleared-4io8": {
+  "zh_title": "没有死局：我是如何证明麻将接龙的每一局都能通关",
+  "zh_oneliner": "开发者分享用求解器验证麻将接龙每局皆可通关的方法，杜绝玩到一半才发现注定失败的死局。",
+  "en_title": "No dead ends: how I prove every board in my mahjong solitaire can be cleared",
+  "en_oneliner": "A developer shares how a solver proves every mahjong solitaire board is clearable, so no run ends in a hidden dead end."
  }
 }
