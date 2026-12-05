@@ -41710,5 +41710,29 @@
   "zh_oneliner": "合作太空奇幻生存建造游戏的原型已可浏览器试玩：收集火、水、土元素方块，组合施法，喂养种子核心，看它一步步长成星球。",
   "en_title": "Zero Dash: a co-op game where you grow a planet with element magic (prototype)",
   "en_oneliner": "A co-op space-fantasy survival crafting prototype playable in the browser: collect fire, water and earth blocks, mix them into spells, and feed a seed core as it grows into a living planet."
+ },
+ "https://www.indiedb.com/games/sidehaven/news/sidehaven-out-now-on-android": {
+  "zh_title": "《Sidehaven》现已登陆 Android",
+  "zh_oneliner": "3D 虚拟社交世界 Sidehaven 正式上线 Android，玩家可以在其中自由创作、与朋友相聚放松。",
+  "en_title": "Sidehaven Out Now on Android",
+  "en_oneliner": "The vibrant 3D virtual social world Sidehaven is now fully launched on Android, a place to create freely and unwind with friends."
+ },
+ "https://www.indiedb.com/games/barely-civilized/news/barely-civilized-closing-out-alpha-1-looking-toward-alpha-2": {
+  "zh_title": "《Barely Civilized》收尾 Alpha 1，展望 Alpha 2",
+  "zh_oneliner": "开发团队打磨了 Alpha 1 的生存循环，并提前展示了定居点玩法，为下一阶段做准备。",
+  "en_title": "Barely Civilized: closing out Alpha 1, looking toward Alpha 2",
+  "en_oneliner": "The team is polishing Alpha 1's survival loop and sharing an early settlement preview as Barely Civilized heads toward Alpha 2."
+ },
+ "https://www.indiedb.com/games/iron-command/news/meet-the-smugglers-a-third-faction-built-from-scrap": {
+  "zh_title": "认识走私者——用废料拼出的第三方势力",
+  "zh_oneliner": "《Iron Command》新势力走私者登场：废料拼装的载具、能造坦克的起重机，还有一台会引发疑问的运输车。",
+  "en_title": "Meet the smugglers - a third faction built from scrap",
+  "en_oneliner": "Iron Command's third faction, the smugglers, arrives with scrap-built vehicles, a tank-building crane and a transporter that raises questions."
+ },
+ "https://www.blendernation.com/2026/12/05/fixing-ugly-deformations-with-corrective-bones-in-blender-and-rigify": {
+  "zh_title": "用修正骨骼修复 Blender 与 Rigify 中的难看形变",
+  "zh_oneliner": "本教程演示如何用修正骨骼防止手指、手肘和膝盖弯曲时塌陷，并将其整合进 Rigify 骨架以复用于每个角色。",
+  "en_title": "Fixing ugly deformations with corrective bones in Blender and Rigify",
+  "en_oneliner": "Pierrick Picaut shows how corrective bones stop fingers, elbows and knees collapsing when they bend, and how to build them into a Rigify meta rig for reuse across characters."
  }
 }
