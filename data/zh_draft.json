@@ -41386,5 +41386,41 @@
   "zh_oneliner": "作者试验了一条管线，把绑定好的 3D 生物直接渲染成原生 256x256 的 8 方向俯视精灵图，并打包成了素材包。",
   "en_title": "From Rigged 3D Models to 256x256 Top-Down Sprite Sheets (8 Directions + JSON)",
   "en_oneliner": "An experiment in turning rigged 3D creatures into native 256x256 top-down sprite sheets in 8 directions, packaged as an asset pack."
+ },
+ "https://dev.to/antgamesai/braaujaare-5tti-phri-3d-gem-kono-ddaaunlodd-baa-saain-aap-chaaddaai-ant-games-baanlaa-gaaidd-42af": {
+  "zh_title": "浏览器里免费玩 5 款 3D 游戏（无需下载、无需注册）——Ant Games 孟加拉语指南",
+  "zh_oneliner": "Ant Games 介绍了自家五款免下载、免注册的浏览器 3D 游戏，桌面与手机打开即玩，可作零门槛发行的参考。",
+  "en_title": "5 Free 3D Games in the Browser (No Download or Sign-Up) — Ant Games Bengali Guide",
+  "en_oneliner": "Ant Games presents five of its own 3D strategy and physics games playable instantly in the browser, no download or account needed — a look at zero-friction distribution."
+ },
+ "https://dev.to/antgamesai/fdl-5-lb-mtsfh-thlthy-lbd-mjny-bdwn-thmyl-w-tsjyl-dlyl-ant-games-lrby-3jp0": {
+  "zh_title": "5 款免费浏览器 3D 游戏，无需下载或注册——Ant Games 阿拉伯语指南",
+  "zh_oneliner": "阿拉伯语版：Ant Games 介绍了自家五款免下载、免注册的浏览器 3D 游戏，打开即玩，顺带展示了零门槛发行的打法。",
+  "en_title": "Best 5 Free 3D Browser Games Without Download or Registration — Ant Games Arabic Guide",
+  "en_oneliner": "The Arabic edition of Ant Games' guide to its five free 3D browser games, playable with no download or sign-up."
+ },
+ "https://dev.to/antgamesai/braaujr-men-5-mupht-3d-gem-binaa-ddaaunlodd-binaa-rjisttreshn-ant-games-hindii-gaaidd-4755": {
+  "zh_title": "浏览器里 5 款免费 3D 游戏（无需下载、无需注册）——Ant Games 印地语指南",
+  "zh_oneliner": "印地语版：Ant Games 介绍了自家五款免下载、免注册的浏览器 3D 游戏，桌面与手机打开即玩，可作零门槛发行的参考。",
+  "en_title": "5 Free 3D Games in the Browser (No Download, No Registration) — Ant Games Hindi Guide",
+  "en_oneliner": "The Hindi edition of Ant Games' guide to its five free 3D browser games, playable instantly with no download or registration."
+ },
+ "https://www.blendernation.com/2026/12/05/realtime-lens-flares-in-blender-with-the-new-compositing-and-effects-tab": {
+  "zh_title": "在 Blender 里用全新的合成与特效面板做实时镜头光晕",
+  "zh_oneliner": "Zach Reinhardt 演示了如何用 Blender 5.3 新增的合成与特效面板，在 Eevee 和 Cycles 里做出实时镜头光晕，效果直接在视口中合成可见。",
+  "en_title": "Realtime lens flares in Blender with the new Compositing and Effects tab",
+  "en_oneliner": "Zach Reinhardt shows how to add realtime lens flares in Eevee and Cycles using Blender 5.3's new Compositing and Effects tab, composited live right in the viewport."
+ },
+ "https://www.blendernation.com/2026/12/05/best-of-blender-artists-2026-49": {
+  "zh_title": "Blender Artists 本周精选：2026 年第 49 周",
+  "zh_oneliner": "BlenderNation 每周从 Blender Artists 论坛数百件作品中挑出最出彩的一批集中展示，本期是 2026 年第 49 周的精选。",
+  "en_title": "Best of Blender Artists: 2026-49",
+  "en_oneliner": "BlenderNation spotlights the best work shared on the Blender Artists forum this week — the picks for week 49 of 2026."
+ },
+ "http://www.chuapp.com/article/291817.html": {
+  "zh_title": "11月版号下发，网易《雾海之下》过审，2026年度中国电竞产业年会召开，Valve宣布取消2月Steam新品节",
+  "zh_oneliner": "11 月版号常态化下发，205 款国产与 7 款进口游戏过审，《雾海之下》在列；同期中国电竞产业年会召开，Valve 则宣布取消明年 2 月的 Steam 新品节。",
+  "en_title": "November Game Licenses Issued, NetEase's Beneath the Fog Approved, 2026 China Esports Industry Annual Conference Held, Valve Cancels February Steam Next Fest",
+  "en_oneliner": "November's license batch approved 205 domestic and 7 imported games including NetEase's Beneath the Fog; the China esports industry conference convened, and Valve announced the February Steam Next Fest is cancelled."
  }
 }
