@@ -41428,5 +41428,35 @@
   "zh_oneliner": "三类寻宝玩法看着相似、实际体验差别很大，文章逐一拆解各自的短板，帮你按场景挑到合适的那一个。",
   "en_title": "Photo scavenger hunt vs geocaching vs a treasure hunt app: what to actually pick in 2026",
   "en_oneliner": "Three treasure-hunt formats look alike but play very differently; this comparison breaks down where each one falls short so you can pick the right fit for the occasion."
+ },
+ "https://80.lv/articles/give-your-models-more-detail-with-this-extensive-fastener-library": {
+  "zh_title": "用这套海量紧固件素材库，给你的模型加更多细节",
+  "zh_oneliner": "Richard Gysler 带来 636 个按真实尺寸制作、可直接用于影视级渲染的紧固件模型，并附带一个便捷的摆放工具。",
+  "en_title": "Give Your Models More Detail With This Extensive Fastener Library",
+  "en_oneliner": "Richard Gysler offers 636 film-ready, real-size fasteners plus a handy placement tool to add fine detail to your models."
+ },
+ "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists": {
+  "zh_title": "《Thousand Hells》：今年最迷人的讲故事者，反转层出不穷",
+  "zh_oneliner": "一款以酒馆奇遇开场的叙事游戏，玩家要潜入冥界堡垒偷一款游戏，沿途全是意想不到的转折。",
+  "en_title": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
+  "en_oneliner": "A narrative game that opens with a tavern encounter and sends you to steal a game from an underworld fortress, packed with unexpected twists."
+ },
+ "https://dev.to/maolrate/playing-on-a-3d-rolling-paper-with-friends-jongime-review-2hm0": {
+  "zh_title": "和朋友一起在 3D 卷纸上玩耍（Jongi.me 评测）",
+  "zh_oneliner": "Jongi.me 把留言板变成一张可以漫步的 3D 纸面，50 人能同时涂鸦互动，脚印还会慢慢磨掉墨迹。",
+  "en_title": "Playing on a 3D rolling paper with friends (Jongi.me review)",
+  "en_oneliner": "Jongi.me turns a guestbook into a walkable 3D sheet of paper where up to 50 people can doodle together in real time, with footprints slowly wearing the ink away."
+ },
+ "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview": {
+  "zh_title": "从《Umurangi Generation》到《Penguin Colony》：这家小型原住民工作室直面世界大议题",
+  "zh_oneliner": "专访 Origame Digital 创始人 Naphtali Faulkner，聊这家原住民工作室如何用游戏回应全球性议题。",
+  "en_title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+  "en_oneliner": "An interview with Origame Digital founder Naphtali Faulkner on how the small Indigenous studio tackles the world's biggest issues through its games."
+ },
+ "https://dev.to/murabyte_tools/a-win-screen-that-froze-a-referenceerror-in-a-scope-that-never-had-the-variable-45de": {
+  "zh_title": "胜利画面卡住了：一个从未定义过的变量引发的 ReferenceError",
+  "zh_oneliner": "一篇真实的调试手记：胜利结算按钮点下毫无反应，根源是事件处理函数读取了作用域里根本不存在的变量。",
+  "en_title": "A win screen that froze: a ReferenceError in a scope that never had the variable",
+  "en_oneliner": "A real debugging diary: a win screen button that does nothing, traced to a handler reading a variable that never existed in its scope."
  }
 }
