@@ -41206,5 +41206,23 @@
   "zh_oneliner": "手把手讲一套能扛住断线的 Roblox DataStore 存档方案，涵盖重试、会话锁与 UpdateAsync 的正确用法。",
   "en_title": "Roblox DataStore tutorial: save player data safely (retries, session lock, UpdateAsync)",
   "en_oneliner": "A hands-on walkthrough of a Roblox DataStore setup that survives outages, covering retries, session locking, and proper use of UpdateAsync."
+ },
+ "https://indienova.com/indie-game-news/the-limitations-of-leveling-systems-in-game-design": {
+  "zh_title": "游戏设计中等级系统的局限性",
+  "zh_oneliner": "Game-Wisdom 创始人 Josh Bycer 反思等级系统如何偏离了角色成长的初衷，聊聊现代游戏里“升级”设计的问题所在。",
+  "en_title": "The Limitations of Leveling Systems in Game Design",
+  "en_oneliner": "Game-Wisdom founder Josh Bycer reflects on how leveling systems have drifted from their original purpose of character growth in modern games."
+ },
+ "https://dev.to/atiksh_gupta_7/trailbound-jungle-escape-browser-game-pc-mobile-3kc": {
+  "zh_title": "Trailbound：丛林逃脱网页游戏（支持 PC 与手机）",
+  "zh_oneliner": "开发者自荐的免费网页小游戏，玩家要在丛林中求生逃脱，PC 和手机浏览器打开就能玩。",
+  "en_title": "Trailbound — Jungle Escape Browser Game [PC + Mobile]",
+  "en_oneliner": "A free browser game from its developer: survive and escape the jungle, playable in a browser on PC and mobile alike."
+ },
+ "https://dev.to/kushkrg/how-to-make-a-main-menu-in-godot-4-jol": {
+  "zh_title": "如何在 Godot 4 里做主菜单",
+  "zh_oneliner": "一步步教你用 Godot 4 的 Control 节点搭建游戏主菜单，含按钮布局与场景切换，适合刚上手的新手。",
+  "en_title": "How to Make a Main Menu in Godot 4",
+  "en_oneliner": "A step-by-step guide to building a game main menu in Godot 4 with Control nodes, button layouts, and scene switching — friendly for beginners."
  }
 }
