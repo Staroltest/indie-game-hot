@@ -41596,5 +41596,11 @@
   "zh_oneliner": "给 Spark Run 加上拾取物、倒计时与重开规则，用聚焦的 AI 提示词和测试把移动角色变成完整游戏循环。",
   "en_title": "Build a browser game with AI, part 2: build the game loop",
   "en_oneliner": "Adds pickups, a countdown, and restart rules to Spark Run, turning a moving character into a complete game loop with focused AI prompts and tests."
+ },
+ "https://dev.to/bananafestdestiny/owlbear-rodeo-banned-vibe-coding-on-2-december-our-extension-had-been-in-its-store-queue-for-78-3akl": {
+  "zh_title": "Owlbear Rodeo 于 12 月 2 日禁用 vibe coding：我们的扩展在商店队列里等了 78 天，这条禁令针对的就是我们",
+  "zh_oneliner": "虚拟桌游平台 Owlbear Rodeo 新规禁止 AI 生成的扩展上架，一位用自主 Agent 从零写出舰船甲板编辑器的开发者，记录了自家扩展在 78 天等待后被新规拦下的全过程。",
+  "en_title": "Owlbear Rodeo banned vibe coding on 2 December. Our extension had been in its store queue for 78 days, and the ban is about us",
+  "en_oneliner": "Virtual tabletop platform Owlbear Rodeo now bars AI-generated extensions from its store, and a developer whose starship deck-plan editor was built entirely by an autonomous agent recounts how the new rule caught their extension after 78 days in the queue."
  }
 }
