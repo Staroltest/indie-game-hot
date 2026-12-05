@@ -41116,5 +41116,29 @@
   "zh_oneliner": "《异度神剑 3》Switch 2 付费升级版已发售，新增神话英雄、新模式与画质提升，各家媒体的第一印象汇总在此。",
   "en_title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
   "en_oneliner": "The paid Switch 2 upgrade of Xenoblade Chronicles 3 is out with a new mythical hero, a new mode, and improved resolution and performance, and here is a round-up of critics' first impressions."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/how-we-automated-game-ready-3d-asset-qa-in-blender-52-60-props-0-errors-across-unity-godot--25aj": {
+  "zh_title": "在 Blender 5.2 里自动化游戏 3D 资产质检：60 个道具、Unity/Godot/Roblox 全零错误",
+  "zh_oneliner": "作者分享用 Blender 5.2 搭建自动化质检流程的经验，60 个风格化道具在 Unity、Godot 和 Roblox 三端导入零错误，专治缩放、原点和法线翻转这类导入坑。",
+  "en_title": "How We Automated Game-Ready 3D Asset QA in Blender 5.2 (60 Props, 0 Errors Across Unity, Godot & Roblox)",
+  "en_oneliner": "The author shares how they automated QA for 60 stylized props in Blender 5.2 so they import error-free in Unity, Godot, and Roblox, catching scale, origin, and flipped-normal pitfalls before they reach the engine."
+ },
+ "https://dev.to/puexip/modeling-18-single-types-and-162-dual-type-combinations-in-the-browser-engineering-a-fast-pokemon-18ak": {
+  "zh_title": "在浏览器里建模 18 种单属性与 162 种双属性组合：打造一个快速的宝可梦队伍搭配器",
+  "zh_oneliner": "作者拆解浏览器端宝可梦队伍搭配器的工程思路：零后端调用、零账号，靠编译期快照实现每次编辑即时重算攻防覆盖。",
+  "en_title": "Modeling 18 Single Types and 162 Dual-Type Combinations in the Browser: Engineering a Fast Pokemon Team Builder",
+  "en_oneliner": "The author breaks down the engineering behind a browser-based Pokemon team builder: zero backend calls and zero accounts, with instant recalculation of defensive weaknesses and offensive coverage on every edit thanks to a build-time data snapshot."
+ },
+ "https://dev.to/yosmanalens/steam-review-score-tiers-every-label-and-what-it-takes-3d82": {
+  "zh_title": "Steam 评测分数档位全解析：每个标签要达到什么条件",
+  "zh_oneliner": "结合官方文档与 1832 个真实标签的社区核查，讲清从褒贬不一到好评如潮每个档位的好评率与评测数门槛。",
+  "en_title": "Steam review score tiers: every label and what it takes",
+  "en_oneliner": "Combining Valve's official docs with community checks of 1,832 live labels, this piece lays out the exact positive-review share and review count behind each Steam score tier, from Mixed to Overwhelmingly Positive."
+ },
+ "https://dev.to/yosmanalens/horror-games-on-steam-market-data-for-developers-2022-to-2025-25g1": {
+  "zh_title": "Steam 恐怖游戏市场数据（2022–2025）：开发者版",
+  "zh_oneliner": "基于 4817 款恐怖游戏的数据，2022 至 2025 年发行量从 655 涨到 1811 款，三分之一能拿到 50 条评测，赛道拥挤但玩家确实在找恐怖游戏。",
+  "en_title": "Horror games on Steam: market data for developers (2022 to 2025)",
+  "en_oneliner": "Drawing on data from 4,817 horror games, releases rose from 655 in 2022 to 1,811 in 2025, and a third reached 50 reviews — a crowded niche, but one players are actively seeking out."
  }
 }
