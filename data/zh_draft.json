@@ -41530,5 +41530,29 @@
   "zh_oneliner": "开发者分享用求解器验证麻将接龙每局皆可通关的方法，杜绝玩到一半才发现注定失败的死局。",
   "en_title": "No dead ends: how I prove every board in my mahjong solitaire can be cleared",
   "en_oneliner": "A developer shares how a solver proves every mahjong solitaire board is clearable, so no run ends in a hidden dead end."
+ },
+ "https://dev.to/apoorvdarshan/how-i-kept-102-ai-voice-clips-matched-to-the-right-passengers-in-my-godot-horror-game-10dm": {
+  "en_title": "How I kept 102 AI voice clips matched to the right passengers in my Godot horror game",
+  "zh_title": "我是如何在 Godot 恐怖游戏里让 102 段 AI 配音始终对上正确乘客的",
+  "zh_oneliner": "作者分享了在 Godot 恐怖游戏《Last Bus to Bellwick》中管理 102 段 AI 生成语音的实战方法：13 个声音对应 50 名乘客，靠一套命名与校验流程确保角色三章后再登场也不会串声。",
+  "en_oneliner": "The developer of the Godot horror game Last Bus to Bellwick shares a practical workflow for keeping 102 AI-generated voice clips from ElevenLabs matched to the right passengers across 50 fares and ten chapters."
+ },
+ "https://dev.to/onoz12/i-built-discans-a-free-disk-analyzer-for-pc-gamers-36me": {
+  "en_title": "I built Discans, a free disk analyzer for PC gamers",
+  "zh_title": "我做了 Discans，一款面向 PC 玩家的免费磁盘分析工具",
+  "zh_oneliner": "作者因游戏盘总被塞满，动手做了开源免费的磁盘分析器 Discans：用树状图展示各游戏库占用、调用官方卸载器、清理卸载残留，还能带校验把文件夹搬到别的盘。",
+  "en_oneliner": "Tired of a full game drive, the author built Discans, a free MIT-licensed disk analyzer for Windows that maps game library usage, runs official uninstallers, cleans leftovers, and moves folders between drives with verification."
+ },
+ "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us": {
+  "en_title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
+  "zh_title": "Nightdive 本想把《神偷》最佳 Mod 融进重制版，却被《寂静岭》音效拦住了",
+  "zh_oneliner": "Nightdive 透露，他们曾想把《神偷》最出色的 Mod 整合进重制版，但其中用到的《寂静岭》音效涉及版权问题，最终不得不放弃这个想法。",
+  "en_oneliner": "Nightdive explains why it could not fold Thief's best community mod into its remaster: the mod's Silent Hill sound effects raised licensing issues that made the idea unworkable."
+ },
+ "https://www.youxituoluo.com/535119.html": {
+  "en_title": "Putting gacha aside to 'live a life': miHoYo tries a new way of doing things",
+  "zh_title": "放下二游，改「过日子」：米哈游这次换了种新活法",
+  "zh_oneliner": "米哈游首款生活模拟游戏《星布谷地》开启全球公测，连续四天登顶 iOS 游戏下载榜：文章复盘了这家二游大厂走出舒适区、做社交种田新品类的首战表现。",
+  "en_oneliner": "miHoYo's first life-sim game, 《星布谷地》, has launched globally and topped the iOS game download chart for four straight days; the piece looks at how the gacha giant's first step outside its comfort zone is holding up."
  }
 }
