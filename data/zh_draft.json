@@ -41782,5 +41782,23 @@
   "zh_oneliner": "作者让只懂蒲福风级的 AI 评分员盲测游戏生成的海面截图，对照 NOAA 真实海况照片打分，借此把海面表现从 16 帧中 8 帧达标提升到 16 帧全达标。",
   "en_title": "Grading a sea blind: AI graders on the Beaufort scale",
   "en_oneliner": "AI graders armed with only the Beaufort scale blind-score a game's generated sea against NOAA's real sea-state photos, lifting the sea rendering from 8 of 16 frames within one force to a perfect 16 of 16."
+ },
+ "https://www.indiedb.com/games/sidehaven/news/sidehaven-out-now-on-windows": {
+  "zh_title": "Sidehaven 现已登陆 Windows",
+  "zh_oneliner": "经历 Early Alpha 之后，Sidehaven 的 Windows 完整桌面客户端正式上线，玩家登录账号即可进入共享线上世界，结识新朋友、搭建专属聚会空间、制作自定义时装与 3D 资产。",
+  "en_title": "Sidehaven Out Now on Windows",
+  "en_oneliner": "After its Early Alpha rollout, Sidehaven's full Windows desktop client is now live — sign in and jump straight into shared online worlds to meet people, build your dream hangout, and create custom fashion and 3D assets."
+ },
+ "https://www.indiedb.com/games/football-empire/news/welcome-to-football-empire-build-your-career-rule-your-club-and-claim-the-cups": {
+  "zh_title": "欢迎来到 Football Empire：打造你的职业生涯，统治俱乐部，捧起奖杯",
+  "zh_oneliner": "Football Empire 是一款浏览器端多人足球生涯与俱乐部竞技游戏，玩家可以培养自己的球员、与对手组队，在联赛中争夺奖杯。",
+  "en_title": "Welcome to Football Empire: Build Your Career, Rule Your Club, and Claim the Cups",
+  "en_oneliner": "Football Empire is a browser-based multiplayer football career and club competition game where you train your player, team up with rivals, and chase trophies."
+ },
+ "https://www.indiedb.com/games/roguegods/news/roguegods-launch-week-thank-you-first-reviews-and-whats-next": {
+  "zh_title": "RogueGods 发售首周：感谢支持、首批评测汇总与后续计划",
+  "zh_oneliner": "RogueGods 已登陆 Meta Quest 3/3S，开发团队回顾了发售首周的表现与首批媒体评测，并介绍了后续更新方向与 Indie of the Year 的支持方式。",
+  "en_title": "RogueGods launch week: thank you, first reviews and what's next",
+  "en_oneliner": "RogueGods is out on Meta Quest 3/3S, and the team looks back at its launch week, shares the first reviews, and outlines what's next plus how to support it in IndieDB's Indie of the Year."
  }
 }
