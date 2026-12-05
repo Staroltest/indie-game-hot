@@ -41758,5 +41758,29 @@
   "zh_oneliner": "《神偷》新作联合导演谈接手这一经典潜行系列的心情，聊聊老 IP 续作对开发者意味着什么。",
   "en_title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
   "en_oneliner": "The co-director of the new Thief game talks about what it means to continue a beloved stealth classic, and why the opportunity feels like a privilege."
+ },
+ "https://dev.to/idlecultivation/idle-rpg-updates-for-the-moments-between-quests-2egi": {
+  "zh_title": "放置 RPG 更新：填满任务之间的空闲时刻",
+  "zh_oneliner": "作者用一天 51 次提交打磨放置 RPG 的离线回报体验：玩家回归时能立刻看到这段静默换来了什么，而不是自己去翻账。",
+  "en_title": "Idle rpg updates for the moments between quests",
+  "en_oneliner": "In 51 commits over one day, the author polishes an idle RPG's offline rewards so returning players immediately see what their quiet time earned instead of auditing it themselves."
+ },
+ "https://dev.to/clovercase_dev/recording-real-gameplay-clips-of-a-webview-game-with-headless-playwright-and-ffmpeg-4k5f": {
+  "zh_title": "用无头 Playwright 与 ffmpeg 录制 WebView 游戏的真实玩法片段",
+  "zh_oneliner": "一款 iPhone 解谜游戏用约 25 行 Python 脚本，在无头 Chromium 里自动游玩并录下真实玩法视频，不用真机、录屏软件或模拟器就能做宣传素材。",
+  "en_title": "Recording real gameplay clips of a WebView game with headless Playwright and ffmpeg",
+  "en_oneliner": "A small iPhone puzzle game records real gameplay clips with about 25 lines of Python: headless Chromium autoplays the WebView game while Playwright captures the video, no phone, screen recorder, or simulator needed."
+ },
+ "https://dev.to/cx858888prog/catching-a-play-button-below-the-fold-how-we-playtest-49-browser-games-with-playwright-4dgc": {
+  "zh_title": "抓住折叠线下的开始按钮：用 Playwright 给 49 款网页游戏做游玩测试",
+  "zh_oneliner": "一个 Python 脚本像真人一样打开 49 款网页游戏、点开始按钮并完整玩一局，文案改动把开始按钮挤出首屏的回归问题就是它先发现的。",
+  "en_title": "Catching a Play button below the fold: how we playtest 49 browser games with Playwright",
+  "en_oneliner": "One Python script opens all 49 browser games like a real player, presses Play and finishes a full round, catching a copy change that had pushed the Play button below the fold on mobile."
+ },
+ "https://dev.to/rupertdeese/grading-a-sea-blind-ai-graders-on-the-beaufort-scale-5b8m": {
+  "zh_title": "盲评一片海：用 AI 评分员按蒲福风级给海面打分",
+  "zh_oneliner": "作者让只懂蒲福风级的 AI 评分员盲测游戏生成的海面截图，对照 NOAA 真实海况照片打分，借此把海面表现从 16 帧中 8 帧达标提升到 16 帧全达标。",
+  "en_title": "Grading a sea blind: AI graders on the Beaufort scale",
+  "en_oneliner": "AI graders armed with only the Beaufort scale blind-score a game's generated sea against NOAA's real sea-state photos, lifting the sea rendering from 8 of 16 frames within one force to a perfect 16 of 16."
  }
 }
