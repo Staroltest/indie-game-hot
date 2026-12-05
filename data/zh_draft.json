@@ -41458,5 +41458,59 @@
   "zh_oneliner": "一篇真实的调试手记：胜利结算按钮点下毫无反应，根源是事件处理函数读取了作用域里根本不存在的变量。",
   "en_title": "A win screen that froze: a ReferenceError in a scope that never had the variable",
   "en_oneliner": "A real debugging diary: a win screen button that does nothing, traced to a handler reading a variable that never existed in its scope."
+ },
+ "https://www.gcores.com/articles/223185": {
+  "zh_title": "大幕方启，虚实有迹：《白银之城》公测前瞻特别节目消息汇总",
+  "zh_oneliner": "《白银之城》将于 12 月 14 日开启全球公测，官方在前瞻特别节目中公开了 1.0 版本主线剧情、推理玩法与公测福利。",
+  "en_title": "Silver City pre-launch special recap: 1.0 content and global launch details",
+  "en_oneliner": "Silver City launches globally on December 14, with the pre-launch special revealing its 1.0 story chapter, deduction gameplay, and launch rewards."
+ },
+ "https://www.gcores.com/radios/223179": {
+  "zh_title": "《GTA6》生活压力检测器（上）",
+  "zh_oneliner": "机核几位主播借 GTA 的世界聊起生活压力，用游戏话题展开一场关于现实焦虑与减压的闲谈。",
+  "en_title": "GTA 6 life stress detector (Part 1)",
+  "en_oneliner": "The Gcores hosts use GTA as a springboard for a laid-back chat about real-life stress and how to cope with it."
+ },
+ "https://www.indiedb.com/games/fishing-land/news/housing-cooking-and-giant-boss-raids-play-fishing-land-free-in-your-browser": {
+  "zh_title": "住房、烹饪与巨型 Boss 突袭：免费浏览器畅玩《Fishing Land》",
+  "zh_oneliner": "免费 2D 在线 RPG，无需安装直接在浏览器里玩，钓鱼、升级装备、挑战巨型 Boss，还能养宠物、布置小屋、烹饪和离线自动钓鱼。",
+  "en_title": "Housing, Cooking, and Giant Boss Raids: Play Fishing Land Free in Your Browser",
+  "en_oneliner": "A free 2D online RPG that runs in your browser with no installation: fish, upgrade gear, raid giant bosses, raise pets, decorate your house, cook, and auto-fish while offline."
+ },
+ "https://www.indiedb.com/games/sundered-reach/news/dev-diary-10-from-the-hangar-into-orbit": {
+  "zh_title": "开发日志 #10：从机库走向轨道",
+  "zh_oneliner": "第十期开发日志介绍了重做的太空战斗——从航母机库徒步开场，以及新战场 Vigil Yard、士兵与飞行员的新造型和主菜单自定义战斗。",
+  "en_title": "Dev Diary #10: From the hangar into orbit",
+  "en_oneliner": "Dev diary #10 covers the rebuilt space battle that starts on foot in the carrier hangar, a new battlefield called Vigil Yard, refreshed troop and pilot looks, and custom battles from the main menu."
+ },
+ "https://www.indiedb.com/games/night-hunter/news/night-hunter-reborn-update-is-out-on-steam-rebuilt-from-scratch": {
+  "zh_title": "《Night Hunter：重生》更新已上 Steam，整款游戏从零重做",
+  "zh_oneliner": "五年前首发后原始工程因电脑故障丢失，团队把这款夜间掠食者狩猎模拟游戏从零重建，如今已在 Steam 上线，老玩家免费升级。",
+  "en_title": "Night Hunter: Reborn Update is out on Steam, rebuilt from scratch",
+  "en_oneliner": "Five years after its first release, with the original project lost in a PC crash, this night predator-hunting sim has been rebuilt from scratch and is out now on Steam, free for existing owners."
+ },
+ "https://www.indiedb.com/games/apex-drift-zero/news/v107-live-across-all-web-portals-unified-kart-drift-physics-2-slot-booster-underwater-whale-tunn": {
+  "zh_title": "v107 已登陆全部网页平台：统一卡丁车漂移手感、双槽加速器与水下鲸鱼隧道",
+  "zh_oneliner": "v107 已在 itch.io、Game Jolt 与 CrazyGames 同步上线，带来纯技术向的简化操控、双槽加速器 HUD、144 帧解锁和一条位于水下 22 米的鲸鱼隧道。",
+  "en_title": "v107 Live Across All Web Portals: Unified Kart Drift Physics, 2-Slot Booster & Underwater Whale Tunn",
+  "en_oneliner": "v107 is live on itch.io, Game Jolt, and CrazyGames with simplified pure-skill handling, a 2-slot booster HUD, a 144 FPS unlock, and a whale tunnel 22 meters underwater."
+ },
+ "https://www.indiedb.com/games/cake-stack/news/cake-stack-the-tower-of-hanoi-but-every-disc-is-a-wobbly-clay-cake": {
+  "zh_title": "《Cake Stack》：汉诺塔，但每块圆盘都是一块摇摇晃晃的黏土蛋糕",
+  "zh_oneliner": "免费浏览器益智游戏，把汉诺塔做成了黏土蛋糕：20 种口味、打乱的关卡，违规时蛋糕层还会弹回来，八层婚礼蛋糕需要 255 步才能完成。",
+  "en_title": "Cake Stack: the Tower of Hanoi, but every disc is a wobbly clay cake",
+  "en_oneliner": "A free browser puzzle that turns the Tower of Hanoi into wobbly clay cakes: twenty flavors, scrambled stages, tiers that bounce back when you break a rule, and an eight-tier wedding cake that takes 255 moves."
+ },
+ "https://dev.to/tom-ilands/your-negative-steam-reviews-are-split-in-two-and-only-one-half-is-worth-fixing-59od": {
+  "zh_title": "Steam 差评其实分两种，只有一半值得修",
+  "zh_oneliner": "作者复盘一款抢先体验解谜游戏 61% 好评背后的 18 条差评，指出按热度排序的差评多是已修复的旧 Bug，真正该修的是另一半仍在发生的抱怨。",
+  "en_title": "Your negative Steam reviews are split in two, and only one half is worth fixing",
+  "en_oneliner": "Reading 18 reviews of a small Early Access puzzle game sitting at 61% positive, the author argues negative reviews split into two kinds — and only the half describing problems that are still true is worth fixing."
+ },
+ "https://www.blendernation.com/2026/12/05/mesh-saver-export-assets-directly-to-your-game-engine": {
+  "zh_title": "Mesh Saver：一键把 Blender 资产导出到游戏引擎",
+  "zh_oneliner": "免费 Blender 插件，一键把 .blend 文件里的每个网格各导出成独立文件，省去逐个手动导出再导入引擎的麻烦。",
+  "en_title": "Mesh Saver: Export assets directly to your game engine",
+  "en_oneliner": "A free Blender add-on that exports every mesh in a .blend file as its own file in one click, so assets are ready for a game engine."
  }
 }
