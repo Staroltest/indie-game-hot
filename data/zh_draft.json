@@ -41572,5 +41572,29 @@
   "zh_oneliner": "一位独立站长分享运营免费 HTML5 游戏站的心得，讲游戏页面怎么做才能在谷歌搜索里被找到。",
   "en_title": "I Run a Free HTML5 Games Site — Here Is What I Learned About Getting Game Pages Found on Google",
   "en_oneliner": "The operator of a free HTML5 games site shares what he learned about getting game pages discovered on Google."
+ },
+ "https://www.gcores.com/radios/222861": {
+  "zh_title": "大结果，核周报 12.5",
+  "zh_oneliner": "本期核周报盘点库洛新作公布、《漫威钢铁侠》首曝、GTA6 原声登顶等一周行业要闻。",
+  "en_title": "Big Results: Gcores Weekly News 12.5",
+  "en_oneliner": "This week's roundup covers Kuro's newly announced title, the first Marvel's Iron Man trailer, the GTA 6 soundtrack topping the charts, and more industry headlines."
+ },
+ "https://dev.to/aplusgamesstudio/rpg-game-development-cost-in-2026-scope-and-budget-24g1": {
+  "zh_title": "2026 年 RPG 游戏开发成本：规模与预算",
+  "zh_oneliner": "按小型 2D 作品与中型 3D 作品分档，拆解不同规模 RPG 的成本区间与预算构成。",
+  "en_title": "RPG Game Development Cost in 2026: Scope and Budget",
+  "en_oneliner": "Breaks down RPG budgets by scope, from small 2D titles to mid-size 3D projects, with cost ranges for each tier."
+ },
+ "https://dev.to/adopscraft/building-a-zero-dependency-daily-logic-puzzle-on-cloudflare-pages-with-strict-csp-228m": {
+  "zh_title": "在 Cloudflare Pages 上用严格 CSP 搭建零依赖每日逻辑谜题",
+  "zh_oneliner": "只用语义化 DOM 与 CSS、不引任何框架和追踪器，做出轻快干净的每日逻辑谜题。",
+  "en_title": "Building a Zero-Dependency Daily Logic Puzzle on Cloudflare Pages with Strict CSP",
+  "en_oneliner": "Builds a fast, clean daily logic puzzle with semantic DOM and CSS only — no frameworks, no trackers."
+ },
+ "https://gamedevjs.com/tutorials/build-browser-game-ai-part-2-game-loop": {
+  "zh_title": "用 AI 做浏览器游戏（二）：搭建游戏循环",
+  "zh_oneliner": "给 Spark Run 加上拾取物、倒计时与重开规则，用聚焦的 AI 提示词和测试把移动角色变成完整游戏循环。",
+  "en_title": "Build a browser game with AI, part 2: build the game loop",
+  "en_oneliner": "Adds pickups, a countdown, and restart rules to Spark Run, turning a moving character into a complete game loop with focused AI prompts and tests."
  }
 }
