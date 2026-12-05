@@ -41032,5 +41032,29 @@
   "zh_oneliner": "一款 Roblox 挖草堆游戏让全服玩家共挖同一堆干草、只藏一根针，作者借此拆解了跨服共享状态时如何避开热点键与重复计数。",
   "en_title": "One haystack shared by every Roblox server",
   "en_oneliner": "A Roblox digging game has every server share one haystack hiding a single needle, and the author breaks down how to keep that shared state consistent without a hot key or double-counted hay."
+ },
+ "https://www.gcores.com/articles/222977": {
+  "zh_title": "《怪物猎人 荒野》NS2版评测：迟到一年多的掌机狩猎",
+  "zh_oneliner": "《怪物猎人：荒野》发售一年多后登陆 NS2，机核评测掌机版的狩猎体验，聊聊便携狩猎的回归。",
+  "en_title": "Monster Hunter Wilds NS2 Review: Portable Hunting, Over a Year Late",
+  "en_oneliner": "More than a year after launch, Monster Hunter Wilds arrives on Switch 2 — Gcores reviews the handheld hunting experience and the return of portable play."
+ },
+ "https://dev.to/jeon_pilgoo_e3b2c5df94af8/solving-lights-out-over-gf2-computing-exact-minimum-par-clicks-across-500-glass-boards-gb1": {
+  "zh_title": "用 GF(2) 求解 Lights-Out：500 关玻璃棋盘的精确最少点击数",
+  "zh_oneliner": "作者用 GF(2) 上的线性代数求出 500 关 Lights-Out 玻璃棋盘的精确最少点击解法，附可复用的求解思路。",
+  "en_title": "Solving Lights-Out Over GF(2): Computing Exact Minimum Par Clicks Across 500 Glass Boards",
+  "en_oneliner": "The author finds exact minimum-click solutions for 500 Lights-Out glass boards using linear algebra over GF(2), with a reusable solving approach."
+ },
+ "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately": {
+  "zh_title": "育碧：雷曼 起源 强化版不会单独发售",
+  "zh_oneliner": "育碧确认《雷曼 起源》强化版暂不单独出售，只能随《雷曼 传奇 重述版》捆绑获得。",
+  "en_title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately",
+  "en_oneliner": "Ubisoft confirms Rayman Origins: Enhanced Edition won't be sold separately for now — it's only available bundled with Rayman Legends Retold."
+ },
+ "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley": {
+  "zh_title": "Geoff Keighley：TGA 将公布一项“将彻底改变你的未来”的新技术",
+  "zh_oneliner": "Geoff Keighley 预告 The Game Awards 将揭晓一项名为“Soul”的新技术，称它会改变所有人的生活轨迹。",
+  "en_title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+  "en_oneliner": "Geoff Keighley teases a new technology called 'Soul' to be revealed at The Game Awards, claiming it will put all our lives on a new trajectory."
  }
 }
