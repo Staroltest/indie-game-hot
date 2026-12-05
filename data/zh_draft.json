@@ -41290,5 +41290,53 @@
   "zh_oneliner": "一篇显示器选购向的评测：雷鸟这款 QD-MiniLED 屏支持 4K 160Hz 与 FHD 320Hz 双模，三年只换不修，瞄准的是怕买错的玩家。",
   "en_title": "From Picture Quality to After-Sales: The Thunderbird 32U8B Aims to Minimize Buyer's Remorse",
   "en_oneliner": "A monitor review aimed at buyers who fear regretting the purchase: a QD-MiniLED panel with 4K 160Hz and FHD 320Hz dual modes and a three-year replacement-only warranty."
+ },
+ "https://dev.to/darrellbest/godot-4-2d-outline-shader-hover-and-select-outlines-that-do-not-get-clipped-2837": {
+  "zh_title": "Godot 4 2D 描边着色器：悬停与选中描边不再被裁切",
+  "zh_oneliner": "讲清描边为什么总被裁掉一半，并用 2D Shader Juice Dock Lite 在 Godot 4 里做出悬停变黄、选中变白的完整描边，还附带不用开窗口就能跑的测试。",
+  "en_title": "Godot 4 2D outline shader: hover and select outlines that do not get clipped",
+  "en_oneliner": "Explains why outlines keep getting clipped in half and builds a complete hover-yellow, select-white outline in Godot 4 with 2D Shader Juice Dock Lite, plus tests that run without opening a window."
+ },
+ "https://dev.to/darrellbest/godot-4-dialogue-system-tutorial-branching-conversations-with-a-typewriter-box-and-a-story-you-can-3lbj": {
+  "zh_title": "Godot 4 对话系统教程：打字机对话框里的分支对话，写完不用进游戏也能测",
+  "zh_oneliner": "用 Dialogue Yarn-lite 在 Godot 4 里搭一个带打字机效果的分支对话系统，并配一个命令行检查器把每条故事线都跑一遍，不用手动点着测。",
+  "en_title": "Godot 4 dialogue system tutorial: branching conversations with a typewriter box and a story you can test without playing",
+  "en_oneliner": "Builds a branching dialogue system in Godot 4 with Dialogue Yarn-lite — typewriter box, choice buttons, and a command-line checker that plays every story path so you can test a conversation without clicking through it."
+ },
+ "https://dev.to/darrellbest/godot-4-csv-data-tutorial-keep-enemy-stats-in-a-spreadsheet-catch-bad-rows-and-load-them-in-kcf": {
+  "zh_title": "Godot 4 CSV 数据教程：把敌人数值放进表格，坏行在构建时就被揪出来",
+  "zh_oneliner": "把敌人数值交给 CSV 表格管理，配上构建期校验与 JSON 构建步骤，让拼错的单元格在打包时就报错指明行号，而不是在运行时崩掉。",
+  "en_title": "Godot 4 CSV data tutorial: keep enemy stats in a spreadsheet, catch bad rows, and load them in GDScript",
+  "en_oneliner": "Keeps enemy stats in a CSV spreadsheet with a build-time checker that fails the build and names the bad row, plus a JSON build step and a small database that spawns enemies from it."
+ },
+ "https://dev.to/darrellbest/godot-mcp-tutorial-playtest-your-game-from-a-script-catch-a-health-bug-and-check-it-stays-fixed-1eni": {
+  "zh_title": "Godot MCP 教程：用脚本给游戏做自动化试玩，逮住生命值 bug 并防它复发",
+  "zh_oneliner": "把一次试玩写成可重复跑的步骤清单，让它在真实运行的游戏里按键、等待、断言数值，专治碰一下尖刺血量就从 3 掉到 0 这类每帧重复扣血的 bug。",
+  "en_title": "Godot MCP tutorial: playtest your game from a script, catch a health bug, and check it stays fixed",
+  "en_oneliner": "Turns a playtest into a repeatable script of steps that holds a key, waits, and asserts numbers on the live game — catching per-frame damage bugs like health dropping from 3 to 0 on one spike touch, and keeping them fixed."
+ },
+ "https://dev.to/cleanscrape/the-top-grossing-mobile-game-in-69-countries-on-iphone-and-android-from-one-run-2n0n": {
+  "zh_title": "69 个国家最赚钱的手游是哪款？一次抓取 137 张畅销榜后的答案",
+  "zh_oneliner": "一次性拉取 69 个国家、App Store 与 Google Play 共 137 张畅销榜、13271 条记录，对比最赚钱的手游这个答案在不同国家有多大差别。",
+  "en_title": "The top grossing mobile game in 69 countries, on iPhone and Android, from one run",
+  "en_oneliner": "Pulls 137 top-grossing charts across 69 countries on the App Store and Google Play — 13,271 entries in one run — to show how much the answer to which mobile game makes the most money depends on where you stand."
+ },
+ "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411": {
+  "zh_title": "这个周末大家都在玩什么？",
+  "zh_oneliner": "RPS 编辑部的每周固定栏目，聊聊这周末各自在玩的游戏。",
+  "en_title": "What are we all playing this weekend?",
+  "en_oneliner": "Rock Paper Shotgun's weekly column on what the editors are playing this weekend."
+ },
+ "https://dev.to/asadkhanzarin/i-sold-corn-at-8-and-built-a-free-offline-cartoon-maker-in-pakistan-1b2o": {
+  "zh_title": "8 岁卖玉米的孩子，后来在巴基斯坦做了一款免费离线卡通制作工具",
+  "zh_oneliner": "一位巴基斯坦开发者的自述：从 8 岁卖玉米贴补家用到自学做开发，最终做出一款免费离线的卡通制作工具。",
+  "en_title": "I sold corn at 8 and built a free offline cartoon maker in Pakistan",
+  "en_oneliner": "A Pakistani developer's story: from selling boiled corn at eight to building a free offline cartoon maker."
+ },
+ "https://www.blendernation.com/2026/12/05/the-7-levels-of-rigging-explained": {
+  "zh_title": "绑定进阶的 7 个层级解析：从新手骨架到皮克斯水准",
+  "zh_oneliner": "用一段视频拆解角色绑定的 7 个复杂度层级，讲清新手绑定与皮克斯级绑定之间到底差在哪。",
+  "en_title": "The 7 Levels of Rigging Explained",
+  "en_oneliner": "A video walkthrough of the seven levels of character rigging complexity, showing what separates beginner rigs from Pixar-level ones."
  }
 }
