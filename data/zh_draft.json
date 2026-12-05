@@ -41512,5 +41512,11 @@
   "zh_oneliner": "免费 Blender 插件，一键把 .blend 文件里的每个网格各导出成独立文件，省去逐个手动导出再导入引擎的麻烦。",
   "en_title": "Mesh Saver: Export assets directly to your game engine",
   "en_oneliner": "A free Blender add-on that exports every mesh in a .blend file as its own file in one click, so assets are ready for a game engine."
+ },
+ "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards": {
+  "zh_title": "《十字军之王 3》总监承认最新 DLC 用 AI 写事件文本，但更大的问题是没人审校",
+  "zh_oneliner": "《十字军之王 3》游戏总监坦言，最新 DLC 的部分事件文本由 AI 撰写，质量明显低于团队标准，症结在于成稿未经人工审校就直接上线。",
+  "en_title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+  "en_oneliner": "The Crusader Kings 3 game director admits AI wrote some event text in the latest DLC, with quality clearly below the team's standards — the real failure was shipping it without human review."
  }
 }
