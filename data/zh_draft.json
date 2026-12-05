@@ -41194,5 +41194,11 @@
   "zh_oneliner": "一篇反常规的辅助职业配装指南：牧师不靠暴击打伤害，而是靠全队最高的冷却缩减和施法速度频繁施法，2% 暴击本身就是在提醒你别走输出路线。",
   "en_title": "The Priest Has Two Percent Critical Chance and That Is the Point",
   "en_oneliner": "An unconventional support-build guide: the Priest is not meant to deal damage, but to cast often with the roster's highest cooldown reduction and cast speed, and its 2% crit chance is the reminder not to build it for damage."
+ },
+ "https://dev.to/47_robin_ebe9e47eb349d767/when-a-window-breaks-in-unity-what-should-the-fire-model-see-2l6g": {
+  "zh_title": "Unity 中窗户破碎时，火灾模型应该看到什么？",
+  "zh_oneliner": "作者以日本一所学校的全尺寸真实火灾实验数据为依据，探讨在 Unity 消防模拟游戏里如何把破碎窗户折算成通风口面积、喂给 CFAST 火灾模型。",
+  "en_title": "When a Window Breaks in Unity, What Should the Fire Model See?",
+  "en_oneliner": "Drawing on data from a full-scale fire experiment in a Japanese school, the author explores how to turn a broken window into a ventilation opening area for the CFAST fire model in a Unity firefighting sim."
  }
 }
