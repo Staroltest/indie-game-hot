@@ -41260,5 +41260,35 @@
   "zh_oneliner": "Eurogamer 编辑部每周聊聊最近在玩的游戏，本期从一款荒诞感十足的作品说起。",
   "en_title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
   "en_oneliner": "Eurogamer's editors share what they've been playing this week, starting with a game whose absurdity recalls the TV series 24."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/one-cookie-no-accounts-what-a-fan-made-krillion-roblox-warm-up-keeps-about-its-players-1227": {
+  "zh_title": "一个 Cookie、零账号：同人 Krillion Roblox 热身站如何对待玩家数据",
+  "zh_oneliner": "同人站作者自述冷门答案计分游戏的数据难题：只用一个 Cookie 做匿名统计，不建账号也能给答案打分。",
+  "en_title": "One Cookie, No Accounts: What a Fan-Made Krillion Roblox Warm-Up Keeps About Its Players",
+  "en_oneliner": "The fan-site author explains how a rare-answer scoring game counts picks with a single cookie and no accounts at all."
+ },
+ "https://dev.to/nesimrazon/new-years-eve-games-at-home-for-the-whole-family-36n3": {
+  "zh_title": "全家人在家跨年夜能玩的游戏",
+  "zh_oneliner": "一份面向家庭跨年夜的游戏清单，只用纸笔和厨房小物就能让老少同桌玩起来，顺带讲了怎么按在场的人挑游戏。",
+  "en_title": "New Year's Eve Games at Home for the Whole Family",
+  "en_oneliner": "A family-friendly list of New Year's Eve games that need little more than paper, pencils and kitchen odds and ends, plus advice on picking games for who's at the table."
+ },
+ "https://dev.to/aguro_key/how-to-build-a-safe-roblox-shop-let-the-server-decide-with-code-83b": {
+  "zh_title": "如何做一个安全的 Roblox 商店：让服务器说了算（附代码）",
+  "zh_oneliner": "别让客户端自己报价格和余额，文章给出一个可直接套用的服务端校验模式：客户端只发商品 ID，查价、扣款都在服务器完成。",
+  "en_title": "How to build a safe Roblox shop: let the server decide (with code)",
+  "en_oneliner": "A drop-in server-side pattern for Roblox shops: the client only sends an item ID while the server looks up the price, checks the balance and applies the purchase."
+ },
+ "https://dev.to/nesimrazon/3d-mascots-with-only-blender-python-scripts-no-modelling-3k36": {
+  "zh_title": "只用 Blender Python 脚本做 3D 吉祥物，不动手建模",
+  "zh_oneliner": "一位不会手捏模型的开发者分享了用 Blender 命令行跑 Python 脚本批量生成黏土风小伙伴的流程，脚本是和 AI 助手一起写的。",
+  "en_title": "3D Mascots With Only Blender Python Scripts, No Modelling",
+  "en_oneliner": "A developer who never sculpts by hand shows how to generate clay-toy companions entirely with Blender Python scripts run from the command line, written with an AI assistant's help."
+ },
+ "https://www.gameres.com/901203807.html": {
+  "zh_title": "从画质到售后：雷鸟 32U8B 把“入手后悔率”降到了最低",
+  "zh_oneliner": "一篇显示器选购向的评测：雷鸟这款 QD-MiniLED 屏支持 4K 160Hz 与 FHD 320Hz 双模，三年只换不修，瞄准的是怕买错的玩家。",
+  "en_title": "From Picture Quality to After-Sales: The Thunderbird 32U8B Aims to Minimize Buyer's Remorse",
+  "en_oneliner": "A monitor review aimed at buyers who fear regretting the purchase: a QD-MiniLED panel with 4K 160Hz and FHD 320Hz dual modes and a three-year replacement-only warranty."
  }
 }
