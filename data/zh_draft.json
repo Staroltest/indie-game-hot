@@ -41242,5 +41242,11 @@
   "zh_oneliner": "作者为解决直播相亲类节目里收集暗恋投票的冷场问题，做了一个免注册的实时浏览器投票板，10 名玩家匿名发箭头、50 多名观众同步看揭晓，顺带分享了零门槛设计与观众参与的心得。",
   "en_title": "I Built a Zero-Signup 5v5 \"Secret Crush & Arrow Reveal\" Live Board for Discord Parties & Twitch Collabs",
   "en_oneliner": "To fix the dead air of collecting secret-crush votes during livestream dating shows, the author built a free, zero-signup real-time browser board where 10 players cast anonymous arrows while 50+ spectators watch the reveal live, and shares lessons on zero-friction design and spectator engagement."
+ },
+ "https://dev.to/spleyapp/zero-ai-pure-dsp-webaudio-16-bit-wavs-free-godot-4-console-porting-60fps-glsl-shaders-without-342j": {
+  "zh_title": "零 AI 纯 DSP WebAudio 16 位 WAV 音效、免费 Godot 4 主机移植与 60fps GLSL 着色器，无需 AI 标注",
+  "zh_oneliner": "W4 Games 把免费主机移植捐给 Godot 基金会之际，作者分享用纯确定性数学做音效与着色器的做法：WebAudio DSP 生成 16 位 WAV、手写 GLSL 跑满 60fps，不用贴 AI 标签也能上架 Steam 与 itch.io。",
+  "en_title": "Zero-AI Pure-DSP WebAudio 16-Bit WAVs, Free Godot 4 Console Porting & 60fps GLSL Shaders Without the AI Tag",
+  "en_oneliner": "As W4 Games donates free console porting to the Godot Foundation, the author shows how to make game audio and shaders with pure deterministic math — WebAudio DSP for 16-bit WAVs and hand-tuned GLSL at 60fps — so nothing needs an AI disclosure tag on Steam or itch.io."
  }
 }
