@@ -41248,5 +41248,17 @@
   "zh_oneliner": "W4 Games 把免费主机移植捐给 Godot 基金会之际，作者分享用纯确定性数学做音效与着色器的做法：WebAudio DSP 生成 16 位 WAV、手写 GLSL 跑满 60fps，不用贴 AI 标签也能上架 Steam 与 itch.io。",
   "en_title": "Zero-AI Pure-DSP WebAudio 16-Bit WAVs, Free Godot 4 Console Porting & 60fps GLSL Shaders Without the AI Tag",
   "en_oneliner": "As W4 Games donates free console porting to the Godot Foundation, the author shows how to make game audio and shaders with pure deterministic math — WebAudio DSP for 16-bit WAVs and hand-tuned GLSL at 60fps — so nothing needs an AI disclosure tag on Steam or itch.io."
+ },
+ "https://dev.to/foundrybell/smoove-off-one-button-two-pads-1ea2": {
+  "zh_title": "SMOOVE OFF：一个按钮，两个挡板",
+  "zh_oneliner": "一个按钮操控两个挡板接住飞来的宝石，玩法极简的浏览器小游戏，可免费游玩。",
+  "en_title": "SMOOVE OFF: one button, two pads",
+  "en_oneliner": "A minimalist browser game where one button controls two pads to catch flying gems — free to play."
+ },
+ "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24": {
+  "zh_title": "我们最近在玩什么——荒诞得让人想起电视剧《24小时》",
+  "zh_oneliner": "Eurogamer 编辑部每周聊聊最近在玩的游戏，本期从一款荒诞感十足的作品说起。",
+  "en_title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
+  "en_oneliner": "Eurogamer's editors share what they've been playing this week, starting with a game whose absurdity recalls the TV series 24."
  }
 }
