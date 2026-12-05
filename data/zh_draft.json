@@ -41140,5 +41140,29 @@
   "zh_oneliner": "基于 4817 款恐怖游戏的数据，2022 至 2025 年发行量从 655 涨到 1811 款，三分之一能拿到 50 条评测，赛道拥挤但玩家确实在找恐怖游戏。",
   "en_title": "Horror games on Steam: market data for developers (2022 to 2025)",
   "en_oneliner": "Drawing on data from 4,817 horror games, releases rose from 655 in 2022 to 1,811 in 2025, and a third reached 50 reviews — a crowded niche, but one players are actively seeking out."
+ },
+ "https://dev.to/mileschen/the-ring-hit-the-stallholder-why-did-the-game-show-0-1i88": {
+  "zh_title": "套中摊主却得了 0 分？一次套圈游戏的反馈设计复盘",
+  "zh_oneliner": "玩 FolkPlay 这款集市套圈小游戏时发现套中摊主却判 0 分，作者从三次实测出发，聊每次投掷后应如何用落点、得分飘字和视觉区分让玩家立刻看懂结果。",
+  "en_title": "The ring hit the stallholder. Why did the game show 0?",
+  "en_oneliner": "Playing FolkPlay, a browser ring-toss game set at a Chinese market stall, the author found a ring around the stallholder scored zero — and uses three playtest notes to show how landing feedback, score popups, and clear visuals should tell players what just happened."
+ },
+ "https://dev.to/yosmanalens/steam-page-teardown-balatro-45l": {
+  "zh_title": "Steam 页面拆解：Balatro",
+  "zh_oneliner": "拆解 Balatro 的 Steam 商店页如何用“扑克 Roguelike”三个词定调，再以 12 张实机截图、统一标签和奖项区块反复印证同一卖点，让访客几秒内确认找对了游戏。",
+  "en_title": "Steam page teardown: Balatro",
+  "en_oneliner": "A teardown of Balatro's Steam page: how three words — “the poker roguelike” — set the pitch, and twelve real gameplay screenshots, consistent tags, and an awards block repeat it until a visitor knows in seconds they found the right game."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/anti-exploit-roblox-tycoon-architecture-in-strict-luau-updateasync-sessionlock-zero-trust-remotes-264h": {
+  "zh_title": "Roblox 大亨类游戏反作弊架构：严格模式 Luau 下的 UpdateAsync 会话锁、零信任远程调用与 DAG 校验",
+  "zh_oneliner": "针对 Roblox 大亨类游戏常见的跨服刷钱、远程伪造与存档损坏问题，作者给出了一套服务端权威的严格模式 Luau 架构，附可直接复用的代码与 62 项安全测试。",
+  "en_title": "Anti-Exploit Roblox Tycoon Architecture in Strict Luau: UpdateAsync SessionLock, Zero-Trust Remotes & DAG Validation",
+  "en_oneliner": "A server-authoritative Strict Luau architecture for Roblox tycoon games that tackles cross-server currency duplication, remote spoofing, and profile corruption with atomic UpdateAsync, SessionLock, zero-trust remotes, and DAG validation — with copy-pasteable code and a 62-check security suite."
+ },
+ "https://dev.to/captainchaozi_98/building-an-unofficial-pokebonk-companion-wiki-106-move-fusions-tier-lists-and-a-browser-build-21ko": {
+  "zh_title": "自建非官方 PokéBonk 伴生 Wiki：106 种招式融合、强度榜与浏览器配队规划器",
+  "zh_oneliner": "为免费浏览器 Roguelite 游戏 PokéBonk 做的非官方资料站，把 106 种招式融合、赛季攻略与配队规划做成可筛选、可试算的交互工具，解决版本更新快、资料散落各处的问题。",
+  "en_title": "Building an Unofficial PokéBonk Companion Wiki: 106 Move Fusions, Tier Lists, and a Browser Build Planner",
+  "en_oneliner": "An unofficial companion wiki for the free browser roguelite PokéBonk that turns 106 move fusions, tier lists, and Season 2 guides into filterable data plus an interactive build planner, so players can test loadouts before a run instead of digging through spreadsheets."
  }
 }
