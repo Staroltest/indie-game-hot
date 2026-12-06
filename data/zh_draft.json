@@ -42028,5 +42028,29 @@
   "zh_oneliner": "咪咕游戏独家发行《仙剑四：重制》实体版，借线下展会与实体礼盒讲国风单机 IP 的长线运营思路。",
   "en_title": "Exclusive Physical Edition of The Legend of Sword and Fairy 4 Remake: How Migu Games Keeps a Classic Chinese RPG IP Fresh",
   "en_oneliner": "Migu Games is publishing a physical edition of the Sword and Fairy 4 remake, using offline events and a collector's box to keep a classic Chinese RPG IP alive."
+ },
+ "https://gamedev.net/blogs/entry/2298804-devlog-002-giving-the-world-a-life-of-its-own": {
+  "zh_title": "开发日志 #002——让世界拥有自己的生命",
+  "zh_oneliner": "这篇开发日志分享了如何让 RPG 世界里的居民过上像模像样的日常生活，而不是只围着玩家转，并记录了本周在世界模拟、性能优化和试玩反馈上的进展。",
+  "en_title": "Devlog #002 — Giving the World a Life of Its Own",
+  "en_oneliner": "This devlog shares how to give RPG townsfolk a semblance of everyday life instead of existing only for the player, and recaps a week of world simulation, performance work, and playtest fixes."
+ },
+ "https://dev.to/aguro_key/roblox-datastore-cheat-sheet-the-5-calls-the-safe-pattern-and-when-to-save-l7d": {
+  "zh_title": "Roblox DataStore 速查表：5 个核心调用、安全写法与保存时机",
+  "zh_oneliner": "一页速查表讲清 Roblox DataStore 最常用的五个调用、各自的用途和注意事项，并给出带重试的安全封装写法，写脚本时可以随手对照。",
+  "en_title": "Roblox DataStore cheat sheet: the 5 calls, the safe pattern, and when to save",
+  "en_oneliner": "A one-page reference covering the five DataStore calls you use most, what each is for, and a retry-wrapped safe pattern to keep your saves from failing silently."
+ },
+ "https://dev.to/axevora_0414a92c2b8f10a94/building-a-lightweight-browser-based-pool-shooter-game-without-heavy-engine-bloat-7dm": {
+  "zh_title": "不用重型引擎，做一个轻量浏览器台球射击小游戏",
+  "zh_oneliner": "这篇文章聊了如何不依赖 Unity 这类重型引擎，直接在浏览器里做一个即开即玩的轻量台球射击小游戏，适合想快速验证玩法原型的开发者参考。",
+  "en_title": "Building a Lightweight Browser-Based Pool Shooter Game Without Heavy Engine Bloat",
+  "en_oneliner": "This piece looks at building a lightweight pool shooter that runs instantly in the browser with no heavy engine install, a handy reference for quickly prototyping a casual game idea."
+ },
+ "https://dev.to/selvi_8c5a58ec9c0f1eacac3/7-things-that-break-when-you-turn-an-html5-game-into-an-android-apk-2i02": {
+  "zh_title": "把 HTML5 游戏打包成 Android APK 时最容易坏的 7 件事",
+  "zh_oneliner": "用 WebView 把 HTML5 游戏包成 APK 时，音频、屏幕方向和存档最容易出问题，这篇文章逐条列出七个常见坑和各自的修复办法。",
+  "en_title": "7 Things That Break When You Turn an HTML5 Game Into an Android APK",
+  "en_oneliner": "Wrapping an HTML5 game in an Android WebView often breaks audio, orientation, and saves; this article walks through the seven most common pitfalls and how to fix each one."
  }
 }
