@@ -41854,5 +41854,35 @@
   "zh_oneliner": "团队复盘 LLM 驱动互动小说上线后的真实玩家行为，有人试图脱轨、有人捣乱，实际走向与预期大不相同。",
   "en_title": "We let players do literally anything in our LLM-driven fiction. Here's what happened",
   "en_oneliner": "A team reviews what real players actually did in its LLM-driven interactive fiction — railroading attempts, trolling, and surprises once the guardrails came off."
+ },
+ "https://www.indiedb.com/games/droploop-online/news/new-weapon-and-gear-modding-system": {
+  "zh_title": "Droplop Online 新增武器与装备改装系统",
+  "zh_oneliner": "Droplop Online v0.23 更新带来武器改装系统、3D 体素模型与更顺畅的登录体验。",
+  "en_title": "New weapon and gear modding system",
+  "en_oneliner": "Droplop Online v0.23 adds a weapon modding system, 3D voxel models, and smoother login UX."
+ },
+ "https://dev.to/aurum_revenue/i-made-a-12-minute-browser-game-where-you-are-the-tide-heres-what-its-actually-like-2ha0": {
+  "zh_title": "我做了款 12 分钟的浏览器游戏：你就是潮汐",
+  "zh_oneliner": "一款 12 分钟的浏览器小游戏让你扮演潮汐本身，九字符种子就能在任意机器上离线重现同一座城市的十二次涨落。",
+  "en_title": "I made a 12-minute browser game where you are the tide. Here's what it's actually like.",
+  "en_oneliner": "A 12-minute browser game where you play as the tide itself — a nine-character seed reproduces the same twelve tides over a tiny procedural city, offline, on any machine."
+ },
+ "https://dev.to/inkandchoice/our-paywall-was-bypassable-in-30-seconds-here-is-how-we-fixed-it-2fgp": {
+  "zh_title": "我们的付费墙 30 秒就能绕过，这是修复经过",
+  "zh_oneliner": "一款 LLM 实时写剧情的手游复盘了付费墙被 30 秒绕过的教训，分享如何堵住这个让每次生成都在烧钱的漏洞。",
+  "en_title": "Our paywall was bypassable in 30 seconds. Here is how we fixed it",
+  "en_oneliner": "A postmortem from a mobile app where an LLM writes the plot live: its paywall was bypassable in 30 seconds, and every free generation costs real inference money — here is how the team fixed it."
+ },
+ "https://dev.to/studioashbell/eight-heroes-four-slots-two-dice-52lj": {
+  "zh_title": "八位英雄、四个位置、两颗骰子",
+  "zh_oneliner": "骰子肉鸽《Ashbell: The Endless Roll》第四篇开发日志，聊四人小队与两颗十二面骰如何撑起每一回合的抉择。",
+  "en_title": "Eight heroes, four slots, two dice",
+  "en_oneliner": "Devlog #4 for dice roguelike Ashbell: The Endless Roll — how a four-hero party and a pair of twelve-sided dice shape every turn."
+ },
+ "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony": {
+  "zh_title": "黄仁勋在闭门作证时共说了 260 次“我不知道”和“我不记得”",
+  "zh_oneliner": "英伟达 CEO 黄仁勋在闭门作证中 138 次表示不知道、122 次表示不记得，合计 260 次。",
+  "en_title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+  "en_oneliner": "NVIDIA CEO Jensen Huang said \"I don't know\" 138 times and \"I do not recall\" 122 times — 260 in total — during closed-door testimony."
  }
 }
