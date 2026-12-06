@@ -42250,5 +42250,17 @@
   "zh_oneliner": "作者在 Reddit 开发者平台上做每日文字游戏时发现，常见的 Redis 重试写法在 watch 冲突时根本不会重试，而是直接抛错，文章把这个坑和另外五个实战教训一一记了下来。",
   "en_title": "Devvit's Redis throws on a watch conflict: 6 surprises building a daily Reddit game",
   "en_oneliner": "While building a daily word game on Reddit's Developer Platform, the author found the textbook Redis retry loop never retries on a watch conflict — it just throws. The post logs that bug and five other hands-on surprises."
+ },
+ "https://www.gcores.com/radios/223200": {
+  "zh_title": "不合时宜的博尔赫斯，录后谈 Aftertalk Vol.39",
+  "zh_oneliner": "机核播客《永生》上篇的录后谈，聊博尔赫斯迷宫与顿悟主题录制结束后的感想、争论与录音室花絮。",
+  "en_title": "The Untimely Borges, Aftertalk Vol.39",
+  "en_oneliner": "Gcores aftertalk for the Borges episode on mazes and epiphany, sharing post-recording thoughts, debates, and studio outtakes."
+ },
+ "https://dev.to/muxin4/how-i-built-a-3268-page-static-wow-forever-1601-database-95-line-lua-raid-auditor-on-3d7e": {
+  "zh_title": "我如何用 Next.js 15 + Cloudflare D1 零成本搭建 3268 页 WoW: Forever 静态数据库与 95 行 Lua 副本审计器",
+  "zh_oneliner": "作者把魔兽世界 Forever 1.60.1 的实时数据库表编译成 3268 个静态页面，配一个 95 行 Lua 副本审计器，全站托管成本为零，并分享了这套静态数据库的完整架构。",
+  "en_title": "How I Built a 3,268-Page Static WoW: Forever (1.60.1) Database & 95-Line Lua Raid Auditor on Next.js 15 + Cloudflare D1 ($0/mo)",
+  "en_oneliner": "The author compiled WoW Forever’s live 1.60.1 database tables into 3,268 static pages with a 95-line Lua raid auditor, keeping hosting at zero cost, and walks through the full architecture."
  }
 }
