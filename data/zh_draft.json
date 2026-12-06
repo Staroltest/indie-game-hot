@@ -42442,5 +42442,11 @@
   "zh_oneliner": "一款 Blender 诊断插件，渲染前先检查场景里的问题并告诉你该修什么，自己不改任何东西。",
   "en_title": "CG General: a diagnostic add-on that finds what's wrong with your scene before you render it",
   "en_oneliner": "A Blender add-on that diagnoses scene problems before you render, telling you what to fix without changing anything itself."
+ },
+ "https://dev.to/gilboard_boss/debut-project-devlog-2-five-talent-tracks-one-ceo-chair-free-browser-k-pop-agency-sim-beta-jd8": {
+  "zh_title": "Debut Project 开发日志 #2：五条艺人培养路线，一把 CEO 交椅（免费浏览器 K-pop 经纪公司模拟，Beta 版）",
+  "zh_oneliner": "作者用 AI 编程工具打造了一款免费浏览器 K-pop 经纪公司模拟游戏，现已开放 Beta 测试，支持韩、英、西三种语言。",
+  "en_title": "Debut Project devlog #2: five talent tracks, one CEO chair (free browser K-pop agency sim, beta)",
+  "en_oneliner": "The developer built a free browser-based K-pop agency management sim with AI coding tools; it is now in open beta in Korean, English and Spanish."
  }
 }
