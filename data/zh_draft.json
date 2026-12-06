@@ -42178,5 +42178,11 @@
   "zh_oneliner": "作者为解决多数 GTA 6 互动地图把完成度追踪锁在付费墙后的问题，做了一个静态优先、边缘分发的六语言伴侣应用，支持离线使用与多存档备份。",
   "en_title": "Building a Paywall-Free GTA 6 100% Companion: All 16 Safe Codes, 100 Vehicles & Daily Browser Games",
   "en_oneliner": "Frustrated that most GTA 6 interactive maps lock completion tracking behind a paywall, the author built a static-first, edge-delivered companion in six languages with offline support and multi-profile save backups."
+ },
+ "https://dev.to/atiksh_gupta_7/trailbound-free-browser-jungle-escape-game-pc-mobile-5ca1": {
+  "zh_title": "TrailBound——免费浏览器丛林逃脱游戏 [PC + 移动端]",
+  "zh_oneliner": "开发者自荐的免费浏览器丛林逃脱游戏，PC 与手机都能直接打开玩。",
+  "en_title": "TrailBound- Free Browser Jungle Escape Game [PC + Mobile]",
+  "en_oneliner": "A free browser-based jungle escape game from its developer, playable on PC and mobile."
  }
 }
