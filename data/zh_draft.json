@@ -42388,5 +42388,11 @@
   "zh_oneliner": "以《塞尔达传说：时之笛》重制版为例，聊重制游戏如何唤起老玩家的记忆，以及怀旧在重制开发里占的分量。",
   "en_title": "Feature: The Proustian Pleasures Of Video Game Remakes",
   "en_oneliner": "Using the Ocarina of Time remake as an example, this piece looks at how remakes stir old players' memories — and how much nostalgia weighs in remake development."
+ },
+ "https://dev.to/chromaticpact/designing-6x2-tactical-lane-combat-in-a-browser-card-game-vanguard-rearguard-domain-clashes-530": {
+  "zh_title": "设计浏览器卡牌游戏中的 6×2 战术分路战斗：前锋、后卫与领域冲突",
+  "zh_oneliner": "这篇开发日志拆解一款浏览器卡牌游戏的 6×2 战线设计：前锋挡刀保护后卫，领域展开引发全场拉锯，让每回合都有空间决策，同时把对局控制在五分钟内。",
+  "en_title": "Designing 6x2 Tactical Lane Combat in a Browser Card Game: Vanguard, Rearguard & Domain Clashes",
+  "en_oneliner": "This devlog breaks down a browser card game's 6x2 lane design: vanguards shield the rearguard, domain expansions turn the board into a tug-of-war, and every turn carries a spatial decision while matches stay under five minutes."
  }
 }
