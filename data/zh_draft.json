@@ -42316,5 +42316,41 @@
   "zh_oneliner": "十分钟跟着教程，用默认立方体捏出一个低多边形太空骑士，新手也能直接上手练手。",
   "en_title": "How to make your first 3D character in Blender",
   "en_oneliner": "Follow along for ten minutes and turn Blender's default cube into a low-poly space knight — a hands-on first character for beginners."
+ },
+ "https://www.indiedb.com/engines/sector-studio/news/caster-64-engine-v021-early-alpha-demo-available-all-5-editors-weapon-mechanics-decals": {
+  "zh_title": "Caster 64 Engine v0.2.1 早期 Alpha 演示发布（5 个编辑器、武器机制与弹孔贴花齐备）",
+  "zh_oneliner": "复古射线投射引擎 Caster 64 放出可玩的早期 Alpha 演示，五个可视化编辑器、武器弹药拾取与弹孔贴花都已就位，附带一份技术规格文档。",
+  "en_title": "Caster 64 Engine v0.2.1 — Early Alpha Demo Available (All 5 Editors, Weapon Mechanics & Decals)",
+  "en_oneliner": "The retro raycasting engine Caster 64 has a playable early alpha demo out, with all five visual editors, weapon and ammo pickups, and bullet-hole decals in place, plus a technical specification document."
+ },
+ "https://www.indiedb.com/games/openkknd3d/news/openkknd3d-1040-tankers-that-go-straight-to-work-and-a-meaner-xtreme-computer-player": {
+  "zh_title": "OpenKKND3D 1.0.40：油罐车直奔工作岗位，XTREME 难度电脑更凶了",
+  "zh_oneliner": "经典即时战略 KKnD（1997）的免费 3D 同人重制版迎来 1.0.40 更新，油罐车不再乱跑、出口不再被堵，最高难度电脑进攻更频繁，队伍颜色也更鲜明。",
+  "en_title": "OpenKKND3D 1.0.40: tankers that go straight to work and a meaner XTREME computer player",
+  "en_oneliner": "The free 3D fan remake of the 1997 RTS KKnD is out in version 1.0.40, with oil tankers that head straight to work, unblockable exit doors, a more aggressive XTREME AI, and stronger team colours."
+ },
+ "https://www.indiedb.com/games/vr-realms/news/update-048-moments-activities-voice-commands-and-a-new-hub-look": {
+  "zh_title": "VR Realms 0.4.8 更新：Moments、Activities、语音指令与全新 Hub 外观",
+  "zh_oneliner": "VR 社交世界 VR Realms 推出 0.4.8 更新，新增 Moments 与可随处放置的 Activities、语音指令与语音翻译，Hub 和菜单也换上了新外观。",
+  "en_title": "Update 0.4.8: Moments, Activities, voice commands and a new hub look",
+  "en_oneliner": "The VR social world VR Realms ships update 0.4.8, adding Moments and place-anywhere Activities, voice commands and a voice translator, plus a fresh look for the hub and menus."
+ },
+ "https://dev.to/realtechno_lab/perfect-pause-the-timing-game-that-tests-your-focus-and-reflexes-hia": {
+  "zh_title": "Perfect Pause：一款考验专注力与反应力的 timing 小游戏",
+  "zh_oneliner": "一款玩法极简的 timing 解谜小游戏：看准旋转指针与目标重合的瞬间点下，差之毫厘就得重来，完美时机才能拿三星解锁新关卡与主题。",
+  "en_title": "Perfect Pause: The Timing Game That Tests Your Focus and Reflexes",
+  "en_oneliner": "A minimal timing puzzle game where you tap the moment a spinning dial lines up with its target — miss by a hair and you start over, while perfect timing earns three stars and unlocks new levels and themes."
+ },
+ "https://dev.to/apps66/slicing-irregular-sprite-sheets-in-the-browser-iterative-bfs-alpha-islands-gpu-pot-audits-godot-3j81": {
+  "zh_title": "在浏览器里切不规则精灵图：迭代 BFS Alpha 孤岛、GPU POT 审计与 Godot 4 导出",
+  "zh_oneliner": "一篇讲浏览器端精灵图切割工具的实战文章：用迭代 BFS 找 Alpha 孤岛做自动切片，顺带审计 GPU 的 POT 显存开销，并支持 Godot 4 导出，全程本地运行不上传美术资源。",
+  "en_title": "Slicing Irregular Sprite Sheets in the Browser: Iterative BFS Alpha Islands, GPU POT Audits & Godot 4 Exports",
+  "en_oneliner": "A hands-on article about building a fully browser-local sprite sheet slicer: iterative BFS finds alpha islands for automatic slicing, audits GPU power-of-two VRAM costs, and exports for Godot 4 — without uploading your art to any server."
+ },
+ "https://dev.to/nikodim_apps/devlog-week-1-a-free-first-chapter-a-reward-exploit-and-a-test-that-failed-only-in-german-and-2p3d": {
+  "zh_title": "开发日志第一周：免费的第一章、一个奖励漏洞，以及只在德语和亚美尼亚语下失败的测试",
+  "zh_oneliner": "教人理解 AI Agent 的游戏 Way of the Agent 开启开发日志，第一周讲了三件事：用小火柴人演绎课程、把第一章改成免费，以及一个只在德语和亚美尼亚语环境下失败的测试。",
+  "en_title": "Devlog week 1: a free first chapter, a reward exploit, and a test that failed only in German and Armenian",
+  "en_oneliner": "The devlog for Way of the Agent, a game that teaches how AI agents work, opens with three stories from week one: stick-figure scenes that act out each lesson, making the first chapter free, and a test that failed only in German and Armenian."
  }
 }
