@@ -42076,5 +42076,29 @@
   "zh_oneliner": "直接把商店文案或 CSV 字符串表丢进纯文本翻译器，常会弄坏 BBCode 标签、错位占位符，作者讲如何低成本把 Steam 页面、字幕与本地化表一次做到位。",
   "en_title": "Indie Game Steam Localization: Store, CSV & Trailer SRT",
   "en_oneliner": "Pasting store copy or CSV string tables into a plain-text translator often breaks BBCode tags and shifts placeholders — the author explains how to localize Steam pages, subtitles, and string tables cheaply and correctly."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/why-2d-pixel-art-sprites-bleed-seams-in-godot-4-unity-maxrects-bssf-atlas-packing-1px-edge-515l": {
+  "zh_title": "为什么 2D 像素画精灵在 Godot 4 和 Unity 里会出现接缝——MaxRects-BSSF 图集打包与 1px 边缘扩展",
+  "zh_oneliner": "像素精灵紧贴打包时整数缩放看着没事，相机一滚动就冒出 1px 细缝，作者从 GPU 采样原理讲清成因，并给出 1px 边缘扩展加 MaxRects-BSSF 打包的解法。",
+  "en_title": "Why 2D Pixel Art Sprites Bleed Seams in Godot 4 & Unity — MaxRects-BSSF Atlas Packing + 1px Edge Extrusion in HTML5 Canvas",
+  "en_oneliner": "Pixel sprites packed edge-to-edge look fine at integer zoom until the camera scrolls and 1px hairline seams appear; the author traces the cause to GPU UV sampling and shows how 1px edge extrusion plus MaxRects-BSSF packing fixes it."
+ },
+ "https://dev.to/kushkrg/how-to-add-sound-effects-and-music-in-godot-4-11fn": {
+  "zh_title": "如何在 Godot 4 里加入音效和音乐",
+  "zh_oneliner": "从三种音频播放节点的区别讲起，手把手带你给小游戏接上跳跃、金币与背景音乐，让作品听起来像个成品。",
+  "en_title": "How to Add Sound Effects and Music in Godot 4",
+  "en_oneliner": "Starting from the differences between Godot 4's three audio player nodes, this tutorial wires jump sounds, coin dings, and background music into a small game so it sounds finished."
+ },
+ "https://dev.to/kelvariongames/how-i-built-and-shipped-a-3d-twin-stick-roguelite-with-claude-code-bot-playtests-4ngk": {
+  "zh_title": "我如何用 Claude Code 做出并发售一款 3D 双摇杆 Roguelite：机器人试玩、脚本建模、一次构建多平台上架",
+  "zh_oneliner": "一位独立开发者用 Claude Code 写了大部分代码，靠机器人试玩调平衡、Blender 脚本批量出模型，把一款双摇杆 Roguelite 同时推上了 itch.io 与 Google Play 内测。",
+  "en_title": "How I built and shipped a 3D twin-stick roguelite with Claude Code: bot playtests, Blender-by-script, one build per store",
+  "en_oneliner": "A solo developer had Claude Code write most of the code, tuned balance with bot playtests, generated models with headless Blender scripts, and shipped a twin-stick roguelite to itch.io and a Google Play closed test."
+ },
+ "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027": {
+  "zh_title": "《Mouse: P.I. For Hire》公布「无敌三人组」DLC，2027 年 2 月推出",
+  "zh_oneliner": "侦探老鼠 Jack Pepper 将携战友回归，团队预告下周公布 DLC 详情，2027 年 2 月上线。",
+  "en_title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
+  "en_oneliner": "Detective Jack Pepper returns with his war buddies in a new DLC arriving February 2027, with full details teased for next week."
  }
 }
