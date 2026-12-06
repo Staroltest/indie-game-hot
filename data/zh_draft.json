@@ -42148,5 +42148,35 @@
   "zh_oneliner": "把 PNG 或 JPG 图片转成方块网格，再导出 WorldEdit、Litematica 等工具链能读取的格式，每一步都拆解得很细。",
   "en_title": "How to Convert an Image to a Minecraft Schematic, Litematic, or Mcstructure in 2026",
   "en_oneliner": "Turn a PNG or JPEG into a block grid and export it as a WorldEdit .schem, Litematica .litematic, or .mcstructure file your toolchain can load, with each step broken down."
+ },
+ "https://dev.to/richicodes/week-in-the-lab-the-games-that-remember-pbf": {
+  "zh_title": "实验室周记：会记住的游戏",
+  "zh_oneliner": "Mozilla 联合 Mila 发布了 AI 智能体记忆系统卡草案，要求用证据而非分数说明记忆如何保存、编辑与携带，作者顺带聊了自家实验游戏如何用一份 Markdown 文件记住每一局。",
+  "en_title": "Week in the lab: the games that remember",
+  "en_oneliner": "Mozilla and Mila published a draft Agent Memory System Card asking for evidence, not scores, on how an agent's memory stores, edits, and exports what it keeps — and the author shows how the lab's own games remember each session in a plain Markdown file."
+ },
+ "https://dev.to/andystanly/the-santa-dance-template-why-it-works-in-november-and-fails-in-january-37mo": {
+  "zh_title": "圣诞老人跳舞模板：十一月灵验、一月失灵的原因",
+  "zh_oneliner": "同一个圣诞模板在十一月底是期待，到一月第二周就成了过时货，作者拆解了节日内容的注意力窗口，提醒创作者多数节日素材都因制作周期过长而错过了最佳发布时间。",
+  "en_title": "The Santa Dance Template: Why It Works in November and Fails in January",
+  "en_oneliner": "The same Santa template reads as anticipation in late November and as an artifact by mid-January; the author breaks down the attention window behind holiday formats and why most of them ship a month too late."
+ },
+ "https://dev.to/oetsu/entities-systems-and-classes-two-ways-to-structure-a-bigger-structop-program-2789": {
+  "zh_title": "实体、系统与类：给更大的 StructOp 程序定型的两种方式",
+  "zh_oneliner": "程序变大后一长串能力清单难以维护，作者用同一个迷你地牢分别以实体-组件-系统和接口组合类两种方式实现，对比了两种组织大型程序的思路。",
+  "en_title": "Entities, systems and classes: two ways to structure a bigger StructOp program",
+  "en_oneliner": "As a program grows, a flat list of abilities gets hard to follow, so the author builds the same tiny dungeon twice — once with entities and systems, once with classes composed through interfaces — to compare two ways of structuring a bigger program."
+ },
+ "https://dev.to/oetsu/build-a-real-app-in-declarations-a-terminal-game-you-can-play-test-and-rebuild-for-c-2a4n": {
+  "zh_title": "用声明式写一个真正的应用：能在终端里玩、能测试、能为 C 重建的游戏",
+  "zh_oneliner": "StructOp 系列第八集把前面七集的零件拼成一个完整应用——终端里的 Flappy Dragon，全程可玩、可无界面测试，并能从同一份源码生成 C 与 Rust 版本。",
+  "en_title": "Build a real app in declarations: a terminal game you can play, test and rebuild for C",
+  "en_oneliner": "The eighth episode of the StructOp series assembles the earlier pieces into one complete app — a playable Flappy Dragon in the terminal that can be tested headlessly and rebuilt for C and Rust from a single source."
+ },
+ "https://dev.to/muxin4/building-a-paywall-free-gta-6-100-companion-all-16-safe-codes-100-vehicles-daily-browser-games-3bpo": {
+  "zh_title": "做一个免费的 GTA 6 100% 完成度伴侣：16 个保险箱密码、100 辆载具与每日浏览器小游戏",
+  "zh_oneliner": "作者为解决多数 GTA 6 互动地图把完成度追踪锁在付费墙后的问题，做了一个静态优先、边缘分发的六语言伴侣应用，支持离线使用与多存档备份。",
+  "en_title": "Building a Paywall-Free GTA 6 100% Companion: All 16 Safe Codes, 100 Vehicles & Daily Browser Games",
+  "en_oneliner": "Frustrated that most GTA 6 interactive maps lock completion tracking behind a paywall, the author built a static-first, edge-delivered companion in six languages with offline support and multi-profile save backups."
  }
 }
