@@ -41836,5 +41836,23 @@
   "zh_oneliner": "团队把文字冒险的预写分支全部拿掉，改由 LLM 根据玩家选择实时续写剧情并记住全部前情，复盘了模型控节奏、保世界观一致性的实战经验。",
   "en_title": "Interactive fiction with an LLM: how we removed pre-written plot branches",
   "en_oneliner": "The team removed all pre-written branches from text adventures and let an LLM continue the story live from the player’s choices while remembering everything that happened, sharing hands-on lessons on pacing and keeping the world consistent."
+ },
+ "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1123-1129-part2": {
+  "zh_title": "itch 一周游戏汇：11月23日-11月29日（下）",
+  "zh_oneliner": "indienova 盘点 11 月 23 日至 29 日 itch.io 上架新游的下半部分，包括解谜小品《能撤回不？》等 Godot 作品与 Game Jam 信息。",
+  "en_title": "itch Weekly Games Roundup: Nov 23–29 (Part 2)",
+  "en_oneliner": "indienova rounds up the second half of new itch.io releases from Nov 23–29, including the Godot puzzler Can I Unsend? and Game Jam entries."
+ },
+ "https://dev.to/inkandchoice/branching-narrative-without-branches-how-our-ai-story-engine-works-37ch": {
+  "zh_title": "没有分支的分支叙事：我们的 AI 故事引擎是如何运作的",
+  "zh_oneliner": "互动小说团队分享用 AI 故事引擎实现分支叙事的思路，不靠预写分支树，而是让模型在运行时生成剧情走向。",
+  "en_title": "Branching narrative without branches: how our AI story engine works",
+  "en_oneliner": "An interactive fiction team explains how its AI story engine delivers branching narrative without pre-written branches, letting the model shape the plot at runtime."
+ },
+ "https://dev.to/inkandchoice/we-let-players-do-literally-anything-in-our-llm-driven-fiction-heres-what-happened-4n88": {
+  "zh_title": "我们让玩家在 LLM 驱动的小说里为所欲为，结果出乎意料",
+  "zh_oneliner": "团队复盘 LLM 驱动互动小说上线后的真实玩家行为，有人试图脱轨、有人捣乱，实际走向与预期大不相同。",
+  "en_title": "We let players do literally anything in our LLM-driven fiction. Here's what happened",
+  "en_oneliner": "A team reviews what real players actually did in its LLM-driven interactive fiction — railroading attempts, trolling, and surprises once the guardrails came off."
  }
 }
