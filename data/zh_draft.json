@@ -42274,5 +42274,23 @@
   "zh_oneliner": "一位独立开发者复盘同时推进两款科幻游戏的思路：一款是能驾驶整颗星球漫游太空、落地探索的慢节奏在线 RPG，另一款是三秒就能开打的浏览器 Roguelite，两款都可免费试玩。",
   "en_title": "Building Two Opposite Sci-Fi Games Solo: A Planet-Steering Online RPG (VAELOMNIA) and an Instant Browser Roguelite (Starforge Survivors)",
   "en_oneliner": "A solo developer breaks down building two opposite sci-fi games at once: a slow-paced online RPG where you steer your own planet through space and explore it on foot, and a browser roguelite that drops you into alien-swarm combat within three seconds, both free to play."
+ },
+ "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler": {
+  "zh_title": "翻数据库也能这么迷人：Inkle 新作 TR-49 把破解密文做成叙事解谜",
+  "zh_oneliner": "Inkle 的新作 TR-49 让你在数据库里翻找线索、破解密文，把枯燥的数据检索做成了一场氛围十足的叙事解谜。",
+  "en_title": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+  "en_oneliner": "Inkle's new puzzler TR-49 turns digging through databases and cracking codes into an atmospheric narrative mystery."
+ },
+ "https://dev.to/samellis/generating-5468-city-pages-without-tripping-the-near-duplicate-penalty-6k3": {
+  "zh_title": "生成 5468 个城市页面，还不触发近似重复惩罚",
+  "zh_oneliner": "一位开发者分享如何为 5468 个城市批量生成结构相同的页面，同时避开搜索引擎的近似重复内容惩罚，做程序化页面的人值得一看。",
+  "en_title": "Generating 5,468 city pages without tripping the near-duplicate penalty",
+  "en_oneliner": "A developer shares how to generate identically structured pages for 5,468 cities without triggering search engines' near-duplicate content penalty — useful reading for anyone building programmatic pages."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios": {
+  "zh_title": "《GTA 6》演员 Stephen Root：我为 Brian 录了 15000 句闲聊台词",
+  "zh_oneliner": "演员 Stephen Root 透露，他为《GTA 6》角色 Brian 录制了约 15000 句情境闲聊台词，足见这款大作在开放世界细节上的投入。",
+  "en_title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+  "en_oneliner": "Actor Stephen Root says he recorded around 15,000 lines of incidental dialogue for Grand Theft Auto 6 character Brian, showing the scale of detail going into the open world."
  }
 }
