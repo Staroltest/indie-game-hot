@@ -42130,5 +42130,11 @@
   "zh_oneliner": "多数问答游戏按对错计分，Krillion 按答案的稀有程度计分——越少人给出的答案分越高，这一规则重写了速度、风险与抉择的全部约束，值得做问答或派对游戏的开发者参考。",
   "en_title": "Seven Prompts, 25 Seconds Each: What a Rarity-Scored Trivia Round Teaches You About Game Design",
   "en_oneliner": "Most trivia games score correctness; Krillion scores rarity — the fewer players who give an answer, the more it is worth — a single rule that rewrites speed, risk, and decision-making, with lessons for anyone building quiz or party games."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/show-dev-i-built-67-zero-login-single-file-browser-tools-for-game-devs-indie-hackers-chrome-42f5": {
+  "zh_title": "展示：我做了 67 个零登录、单文件浏览器小工具，面向游戏开发者、独立黑客与 Chrome 重度用户（零框架、零 CDN）",
+  "zh_oneliner": "作者 48 小时内手写了 67 个单文件浏览器工具，覆盖像素画图集打包、着色器调试等游戏开发场景，全部本地运行、无需登录。",
+  "en_title": "Show DEV: I Built 67 Zero-Login, Single-File Browser Tools for Game Devs, Indie Hackers & Chrome Power Users (Zero Frameworks, Zero CDNs)",
+  "en_oneliner": "The author rebuilt 67 single-file browser utilities in 48 hours with zero frameworks and zero CDNs, covering pixel-art atlas packing, shader debugging, and other game-dev tasks — all running locally, no login required."
  }
 }
