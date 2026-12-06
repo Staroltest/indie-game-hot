@@ -42124,5 +42124,11 @@
   "zh_oneliner": "Mimir's Roulette 团队的新作《YGGDRA: Path of Relics》将于 12 月 15 日登陆 Steam，免费试玩版目前仍可体验，想先试玩再决定也来得及。",
   "en_title": "YGGDRA: Path of Relics launches December 15 — demo still live",
   "en_oneliner": "Path of Relics, the next game from the Mimir's Roulette team, arrives on Steam on December 15, with the free demo still live for anyone who wants a run before launch."
+ },
+ "https://dev.to/krillionplayer/seven-prompts-25-seconds-each-what-a-rarity-scored-trivia-round-teaches-you-about-game-design-4kd6": {
+  "zh_title": "七道题、每题 25 秒：稀有度计分的问答回合能教会你什么游戏设计",
+  "zh_oneliner": "多数问答游戏按对错计分，Krillion 按答案的稀有程度计分——越少人给出的答案分越高，这一规则重写了速度、风险与抉择的全部约束，值得做问答或派对游戏的开发者参考。",
+  "en_title": "Seven Prompts, 25 Seconds Each: What a Rarity-Scored Trivia Round Teaches You About Game Design",
+  "en_oneliner": "Most trivia games score correctness; Krillion scores rarity — the fewer players who give an answer, the more it is worth — a single rule that rewrites speed, risk, and decision-making, with lessons for anyone building quiz or party games."
  }
 }
