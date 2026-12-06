@@ -42100,5 +42100,29 @@
   "zh_oneliner": "侦探老鼠 Jack Pepper 将携战友回归，团队预告下周公布 DLC 详情，2027 年 2 月上线。",
   "en_title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
   "en_oneliner": "Detective Jack Pepper returns with his war buddies in a new DLC arriving February 2027, with full details teased for next week."
+ },
+ "https://dev.to/inferencekey/keep-the-model-off-the-hot-path-a-27b-decision-model-in-a-game-loop-at-076-s-dl2": {
+  "zh_title": "别让模型堵在热路径上：27B 决策模型在游戏循环里跑出 0.76 秒",
+  "zh_oneliner": "作者用《疯狂出租车》实测 27B 决策模型：每 0.31 秒做一次决策、单次回答中位耗时 0.76 秒，换算下来每次回答要空出约 27 码无人驾驶的路程，结论是实时循环里关键不是选什么模型，而是哪些决策允许模型插手。",
+  "en_title": "Keep the model off the hot path: a 27B decision model in a game loop at 0.76 s",
+  "en_oneliner": "Tested with a Crazy Taxi bot, a 27B decision model answers in a median 0.76 s while the bot decides every 0.31 s — about 27 yards of road with nobody steering per answer — so the real design question is which decisions the model is allowed to touch, not which model to pick."
+ },
+ "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards": {
+  "zh_title": "《生化危机：代号维罗妮卡》疑似亮相 The Game Awards 预热",
+  "zh_oneliner": "The Game Awards 临近之际，《生化危机：代号维罗妮卡》相关内容出现在预热消息中，引发玩家对老牌作品回归的猜测。",
+  "en_title": "Resident Evil Veronica Teased For The Game Awards",
+  "en_oneliner": "With The Game Awards almost here, a Resident Evil Veronica tease in the run-up has fans speculating about a return for the classic."
+ },
+ "https://puszke.itch.io/asepritemodelmaker": {
+  "zh_title": "Aseprite Model Maker 3D：把像素画做成 3D 模型",
+  "zh_oneliner": "一款把 Aseprite 像素画转成 3D 模型的小工具，适合想给像素风游戏快速做出立体素材的独立开发者。",
+  "en_title": "Aseprite Model Maker 3D",
+  "en_oneliner": "A small tool that turns Aseprite pixel art into 3D models — handy for indie developers who want quick dimensional assets for a pixel-art game."
+ },
+ "https://www.indiedb.com/games/mimirs-roulette/news/yggdra-path-of-relics-launches-december-15-demo-still-live": {
+  "zh_title": "《YGGDRA: Path of Relics》12 月 15 日发售，试玩版仍可体验",
+  "zh_oneliner": "Mimir's Roulette 团队的新作《YGGDRA: Path of Relics》将于 12 月 15 日登陆 Steam，免费试玩版目前仍可体验，想先试玩再决定也来得及。",
+  "en_title": "YGGDRA: Path of Relics launches December 15 — demo still live",
+  "en_oneliner": "Path of Relics, the next game from the Mimir's Roulette team, arrives on Steam on December 15, with the free demo still live for anyone who wants a run before launch."
  }
 }
