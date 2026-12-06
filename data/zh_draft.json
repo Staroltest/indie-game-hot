@@ -42184,5 +42184,17 @@
   "zh_oneliner": "开发者自荐的免费浏览器丛林逃脱游戏，PC 与手机都能直接打开玩。",
   "en_title": "TrailBound- Free Browser Jungle Escape Game [PC + Mobile]",
   "en_oneliner": "A free browser-based jungle escape game from its developer, playable on PC and mobile."
+ },
+ "https://dev.to/ganesh_rajendran_art/game-engines-world-models-how-video-games-teach-ai-reality-9f0": {
+  "zh_title": "游戏引擎与世界模型：电子游戏如何教 AI 理解现实",
+  "zh_oneliner": "游戏引擎用近五十年的因果世界搭建经验，正在成为 AI 世界模型的学习蓝本。",
+  "en_title": "Game Engines & World Models: How Video Games Teach AI Reality",
+  "en_oneliner": "Game engines spent nearly fifty years building cause-and-effect worlds, and that blueprint is now teaching AI world models."
+ },
+ "https://www.blendernation.com/2026/12/06/lodsmith-local-low-poly-game-props-from-json-recipes": {
+  "zh_title": "lodsmith：用 JSON 配方在本地生成低多边形游戏道具",
+  "zh_oneliner": "免费开源的 Blender 插件，按 JSON 配方在本地批量做出低多边形游戏道具。",
+  "en_title": "lodsmith: local low-poly game props from JSON recipes",
+  "en_oneliner": "A free, open-source Blender add-on that turns JSON recipes into low-poly game props, all locally."
  }
 }
