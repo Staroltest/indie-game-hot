@@ -42610,5 +42610,17 @@
   "zh_oneliner": "一篇来自私服运营方的挑选指南，列出核查低倍率 MU Online 私服时可验证的指标，仅供了解这类服务器的运作方式参考。",
   "en_title": "Picking a MU Online private server in December 2026: a low-rate checklist from the Zenaria team",
   "en_oneliner": "A server operator's checklist for vetting low-rate MU Online private servers, listing verifiable indicators — useful mainly as a look at how such servers present themselves."
+ },
+ "https://www.indiedb.com/games/lost-in-trash/news/lost-in-trash-announcement-trailer-is-here": {
+  "zh_title": "《Lost In Trash》公布预告片发布",
+  "zh_oneliner": "2D 放置游戏《Lost In Trash》公布首支预告，首次展示了游戏的世界、氛围与玩法。",
+  "en_title": "Lost In Trash - Announcement Trailer is HERE!",
+  "en_oneliner": "The 2D incremental game Lost In Trash has released its announcement trailer, offering a first look at its world, atmosphere, and gameplay."
+ },
+ "https://www.blendernation.com/2026/12/06/simpler-a-free-open-source-rendering-app-built-on-blender-and-cycles": {
+  "zh_title": "Simpler：一款基于 Blender 与 Cycles 的免费开源渲染应用",
+  "zh_oneliner": "免费开源的 Windows 渲染应用 Simpler 以 Blender 5.2 与 Cycles 为内核，用更简洁的界面专注建筑、室内与风景的照片级静帧渲染。",
+  "en_title": "Simpler: a free, open-source rendering app built on Blender and Cycles",
+  "en_oneliner": "Simpler is a free, GPL-licensed Windows app that puts Blender 5.2 and Cycles behind a simpler interface, focused on photorealistic stills for architecture, interiors, and landscapes."
  }
 }
