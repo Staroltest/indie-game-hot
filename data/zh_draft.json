@@ -42262,5 +42262,17 @@
   "zh_oneliner": "作者把魔兽世界 Forever 1.60.1 的实时数据库表编译成 3268 个静态页面，配一个 95 行 Lua 副本审计器，全站托管成本为零，并分享了这套静态数据库的完整架构。",
   "en_title": "How I Built a 3,268-Page Static WoW: Forever (1.60.1) Database & 95-Line Lua Raid Auditor on Next.js 15 + Cloudflare D1 ($0/mo)",
   "en_oneliner": "The author compiled WoW Forever’s live 1.60.1 database tables into 3,268 static pages with a 95-line Lua raid auditor, keeping hosting at zero cost, and walks through the full architecture."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/from-1376x768-concept-art-to-a-pixel-checked-720p-game-background-3aej": {
+  "zh_title": "从 1376×768 概念图到像素级校验的 720p 游戏背景",
+  "zh_oneliner": "作者分享如何把一张 1376×768 的雨夜小巷概念图裁成精确 16:9，再等比缩放到 720p，让霓虹招牌和水洼倒影在游戏窗口里不变形，并附上可直接复用的 Pillow 裁剪代码。",
+  "en_title": "From 1376x768 concept art to a pixel-checked 720p game background",
+  "en_oneliner": "The author shows how to crop a 1376x768 rainy-alley concept into an exact 16:9 frame and scale it evenly to 720p so neon signs and puddle reflections stay undistorted in-game, with reusable Pillow cropping code included."
+ },
+ "https://dev.to/natan_haesen_c954e539cd1f/building-two-opposite-sci-fi-games-solo-a-planet-steering-online-rpg-vaelomnia-and-an-instant-1hif": {
+  "zh_title": "一人同时做两款截然相反的科幻游戏：可驾驶星球的在线 RPG《VAELOMNIA》与即开即玩的浏览器 Roguelite《Starforge Survivors》",
+  "zh_oneliner": "一位独立开发者复盘同时推进两款科幻游戏的思路：一款是能驾驶整颗星球漫游太空、落地探索的慢节奏在线 RPG，另一款是三秒就能开打的浏览器 Roguelite，两款都可免费试玩。",
+  "en_title": "Building Two Opposite Sci-Fi Games Solo: A Planet-Steering Online RPG (VAELOMNIA) and an Instant Browser Roguelite (Starforge Survivors)",
+  "en_oneliner": "A solo developer breaks down building two opposite sci-fi games at once: a slow-paced online RPG where you steer your own planet through space and explore it on foot, and a browser roguelite that drops you into alien-swarm combat within three seconds, both free to play."
  }
 }
