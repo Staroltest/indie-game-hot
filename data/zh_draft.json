@@ -42580,5 +42580,29 @@
   "zh_oneliner": "浏览器端地牢突袭模拟器《Labyrinth Eternal》开启新一轮测试：指挥多达 64 名冒险者组成八支队伍，穿越程序生成的六边形洞穴。",
   "en_title": "Labyrinth Eternal - New Playtest",
   "en_oneliner": "Browser-based dungeon raid simulator Labyrinth Eternal opens a new playtest, letting you lead up to 64 adventurers in eight parties through procedurally generated hex caves."
+ },
+ "https://dev.to/idlecultivation/cultivation-game-devlog-saying-what-comes-next-lmo": {
+  "zh_title": "修仙游戏开发日志：先说清楚接下来要做什么",
+  "zh_oneliner": "这篇开发日志复盘了三十次提交背后的同一条纪律：每个系统在动手之前先用一句话告诉玩家它要干什么，世界 Boss、货架、丹药皆如此，并顺带介绍了统一倒计时的世界日历。",
+  "en_title": "Cultivation game devlog: saying what comes next",
+  "en_oneliner": "This devlog looks back at thirty commits guided by one discipline — every system now tells the player in a sentence what it is about to do — and introduces a single world calendar with live countdowns for bosses, raids, and events."
+ },
+ "https://dev.to/seo_expert_bf79201b6b8b07/how-to-keep-the-same-aim-when-switching-fps-games-sensitivity-edpi-and-cm360-explained-1ac9": {
+  "zh_title": "换 FPS 游戏如何保持同样的瞄准手感：灵敏度、eDPI 与 cm/360 详解",
+  "zh_oneliner": "不同射击游戏的灵敏度刻度并不通用，文章讲清灵敏度、DPI、eDPI 与 cm/360 这四个数的关系，教你换游戏时不用重新练枪。",
+  "en_title": "How to Keep the Same Aim When Switching FPS Games: Sensitivity, eDPI and cm/360 Explained",
+  "en_oneliner": "Different shooters scale mouse input differently, so copying a sensitivity number across games breaks your aim; this guide explains sensitivity, DPI, eDPI, and cm/360 so you can carry the same feel from one FPS to another."
+ },
+ "https://dev.to/techtonis/counting-every-teen-patti-hand-in-5-variations-e50": {
+  "zh_title": "数清 Teen Patti 五种变体里的每一手牌",
+  "zh_oneliner": "三张牌一共只有 22100 种组合，文章不用模拟、直接枚举，算清 AK47、Joker 等变体里百搭牌如何改变各类牌型的出现概率。",
+  "en_title": "Counting every Teen Patti hand in 5 variations",
+  "en_oneliner": "With only 22,100 possible three-card hands, there is no need to simulate — this piece counts them all directly to show how wild cards in AK47, Joker, and other Teen Patti variations shift the odds of each hand type."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026": {
+  "zh_title": "GTA 6 让 Steam 度过了史上首次同比下滑的 11 月，83% 的 Steam 新游同时在线不足 10 人，但全年仍有望创纪录",
+  "zh_oneliner": "GTA 6 吸走了玩家注意力，Steam 的 11 月出现史上首次同比下滑，83% 的新游同时在线人数不到 10 人，但全年数据仍有望创下纪录，折射出独立游戏曝光的残酷现实。",
+  "en_title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+  "en_oneliner": "GTA 6 pulled players away and Steam had its first-ever year-over-year weaker November, with 83% of new Steam games failing to reach 10 concurrent players — yet 2026 is still on track for a record year, a stark snapshot of discoverability for indies."
  }
 }
