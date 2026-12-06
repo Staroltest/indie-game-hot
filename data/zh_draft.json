@@ -41980,5 +41980,11 @@
   "zh_oneliner": "玩家从新线索推测星露谷 1.7 更新会给 JojaMart 路线加内容，让讨厌 Pierre 的玩家多一个选择。",
   "en_title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
   "en_oneliner": "Players are reading new clues as a sign that the Stardew Valley 1.7 update will expand the JojaMart route, giving Pierre-haters another option."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/designing-snappy-60-fps-action-rpg-combat-in-godot-4-unity-startup-active-recovery-i-frames--8o6": {
+  "zh_title": "在 Godot 4 与 Unity 里设计爽快的 60 FPS 动作 RPG 战斗：前摇、判定、后摇、无敌帧与输入缓冲",
+  "zh_oneliner": "把每次攻击拆成前摇、判定、后摇等确定帧窗口，再配上输入缓冲与取消窗口，附 Godot 4 与 Unity 的实作思路，让战斗手感向《黑帝斯》《空洞骑士》看齐。",
+  "en_title": "Designing Snappy 60 FPS Action-RPG Combat in Godot 4 & Unity: Startup, Active, Recovery, i-Frames & Input Buffering",
+  "en_oneliner": "Split every attack into deterministic frame windows — startup, active, recovery — and add input buffering plus cancel windows, with hands-on implementation notes for Godot 4 and Unity, to make combat feel as crisp as Hades or Hollow Knight."
  }
 }
