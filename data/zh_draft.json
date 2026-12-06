@@ -42136,5 +42136,17 @@
   "zh_oneliner": "作者 48 小时内手写了 67 个单文件浏览器工具，覆盖像素画图集打包、着色器调试等游戏开发场景，全部本地运行、无需登录。",
   "en_title": "Show DEV: I Built 67 Zero-Login, Single-File Browser Tools for Game Devs, Indie Hackers & Chrome Power Users (Zero Frameworks, Zero CDNs)",
   "en_oneliner": "The author rebuilt 67 single-file browser utilities in 48 hours with zero frameworks and zero CDNs, covering pixel-art atlas packing, shader debugging, and other game-dev tasks — all running locally, no login required."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/what-tiny-single-purpose-browser-tool-do-you-wish-existed-zero-login-zero-subscription-4834": {
+  "zh_title": "你希望存在怎样的小巧免登录浏览器工具（零登录、零订阅）？",
+  "zh_oneliner": "作者 48 小时内做了 67 个单文件免登录浏览器小工具，从 Godot 4 卡通渲染器到 Steam 页面分析器，并向读者征集还缺什么样的小工具。",
+  "en_title": "What tiny, single-purpose browser tool do you wish existed (zero login, zero subscription)?",
+  "en_oneliner": "In 48 hours the author built 67 single-file, zero-login browser utilities — from a Godot 4 toon-shader studio to Steam page analyzers — and asks readers which tiny tool they still wish existed."
+ },
+ "https://dev.to/blockartmaker/how-to-convert-an-image-to-a-minecraft-schematic-litematic-or-mcstructure-in-2026-3o3k": {
+  "zh_title": "2026 年如何把图片转成 Minecraft 原理图、Litematic 或 Mcstructure 文件",
+  "zh_oneliner": "把 PNG 或 JPG 图片转成方块网格，再导出 WorldEdit、Litematica 等工具链能读取的格式，每一步都拆解得很细。",
+  "en_title": "How to Convert an Image to a Minecraft Schematic, Litematic, or Mcstructure in 2026",
+  "en_oneliner": "Turn a PNG or JPEG into a block grid and export it as a WorldEdit .schem, Litematica .litematic, or .mcstructure file your toolchain can load, with each step broken down."
  }
 }
