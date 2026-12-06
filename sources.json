@@ -149,7 +149,10 @@
    "id": "devto-gamedev",
    "name": "Dev.to 游戏开发",
    "tier": "T3",
-   "url": "https://dev.to/feed/tag/gamedev"
+   "url": "https://dev.to/feed/tag/gamedev",
+   "link_exclude": [
+    "/liza_18827c15bdd387c4cd9c/"
+   ]
   },
   {
    "category_hint": "publishing",

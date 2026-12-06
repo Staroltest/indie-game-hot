@@ -42448,5 +42448,23 @@
   "zh_oneliner": "作者用 AI 编程工具打造了一款免费浏览器 K-pop 经纪公司模拟游戏，现已开放 Beta 测试，支持韩、英、西三种语言。",
   "en_title": "Debut Project devlog #2: five talent tracks, one CEO chair (free browser K-pop agency sim, beta)",
   "en_oneliner": "The developer built a free browser-based K-pop agency management sim with AI coding tools; it is now in open beta in Korean, English and Spanish."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/widening-the-elbow-weights-on-a-bell-sleeve-cut-peak-stretch-from-43-to-28-17jd": {
+  "zh_title": "把喇叭袖肘部权重分布拉宽，峰值拉伸从 43% 降到 28%",
+  "zh_oneliner": "骑士喇叭袖第一版在肘部弯折最深处边缘拉伸了 42.7%，把蒙皮权重变化摊到更长的一段手臂上，峰值就降到了 27.6%，一篇可复用的角色蒙皮调优手记。",
+  "en_title": "Widening the elbow weights on a bell sleeve cut peak stretch from 43% to 28%",
+  "en_oneliner": "The first pass on a knight's bell sleeve stretched 42.7% at the deepest elbow bend; spreading the skin-weight change over a longer stretch of the arm brought the peak down to 27.6% — a reusable character skinning tuning note."
+ },
+ "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest": {
+  "zh_title": "《深海迷航 2》的 Tar Trek 更新：迄今最吓人的一章，也是最聪明的一章",
+  "zh_oneliner": "Tar Trek 更新给《深海迷航 2》加了一大片焦油区域，氛围是目前最吓人的，关卡设计却也最见巧思，抢先体验更新做到这个水准值得肯定。",
+  "en_title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+  "en_oneliner": "The Tar Trek update adds a huge tar region to Subnautica 2 — the scariest chapter yet, and the smartest in design terms, the kind of early access update that earns its praise."
+ },
+ "https://dev.to/adrientorres79/i-built-a-tiny-browser-extension-to-stop-messing-up-nether-portals-in-minecraft-1fdg": {
+  "zh_title": "我做了个小浏览器插件，再也不算错《我的世界》下界传送门坐标",
+  "zh_oneliner": "下界 1 格等于主世界 8 格，凭感觉在另一头建回程门很容易偏出几百格，作者做了个叫 Portal Calc 的小插件，边玩边算，再也不用顶着恶魂的火球心算坐标。",
+  "en_title": "I Built a Tiny Browser Extension to Stop Messing Up Nether Portals in Minecraft",
+  "en_oneliner": "One block in the Nether equals eight in the Overworld, so eyeballing a return portal can land you 400 blocks from base; the author built Portal Calc, a tiny browser extension that does the math while you play."
  }
 }
