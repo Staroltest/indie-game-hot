@@ -41986,5 +41986,23 @@
   "zh_oneliner": "把每次攻击拆成前摇、判定、后摇等确定帧窗口，再配上输入缓冲与取消窗口，附 Godot 4 与 Unity 的实作思路，让战斗手感向《黑帝斯》《空洞骑士》看齐。",
   "en_title": "Designing Snappy 60 FPS Action-RPG Combat in Godot 4 & Unity: Startup, Active, Recovery, i-Frames & Input Buffering",
   "en_oneliner": "Split every attack into deterministic frame windows — startup, active, recovery — and add input buffering plus cancel windows, with hands-on implementation notes for Godot 4 and Unity, to make combat feel as crisp as Hades or Hollow Knight."
+ },
+ "https://www.gcores.com/radios/223197": {
+  "zh_title": "136.《后会友期》| 是谁把情感综艺看成了悬疑综艺？",
+  "zh_oneliner": "主播们补完《后会友期》后四集：情感综艺越看越像悬疑剧，场外线索比正片还多，边嗑糖边破案。",
+  "en_title": "Ep. 136 'See You Again': Who Turned a Dating Show into a Mystery Show?",
+  "en_oneliner": "The hosts catch up on episodes 4-7 of 'See You Again': a dating show that plays more like a mystery series, with more clues off-screen than on it."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/pure-browser-game-dev-dsp-pixel-tools-writing-a-16-bit-pcm-wav-synth-4-bit-rpg-auto-tiler-with-59lb": {
+  "zh_title": "纯浏览器游戏开发 DSP 与像素工具：零依赖手写 16 位 PCM WAV 合成器与 4 位 RPG 自动拼贴",
+  "zh_oneliner": "不用任何库，在浏览器里手写 16 位 PCM WAV 合成器与 4 位 RPG 自动拼贴工具，给 Godot、Unity 或 HTML5 Canvas 项目快速做音效和地块贴图。",
+  "en_title": "Pure Browser Game Dev DSP & Pixel Tools: Writing a 16-Bit PCM WAV Synth & 4-Bit RPG Auto-Tiler With Zero Libraries",
+  "en_oneliner": "Hand-roll a 16-bit PCM WAV synth and a 4-bit RPG auto-tiler in the browser with zero libraries, for quick sound effects and tilemaps in Godot, Unity, or HTML5 Canvas projects."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/hardening-roblox-remoteevents-in-strict-luau-server-authoritative-rate-limits-cooldowns-upgrade-4fil": {
+  "zh_title": "加固 Roblox RemoteEvents（严格 Luau）：服务器权威的速率限制、冷却与升级依赖图",
+  "zh_oneliner": "别再信任客户端传来的 RemoteEvent 参数：用服务器权威的速率限制、冷却与升级依赖图，守住 Roblox 经济系统不被攻破。",
+  "en_title": "Hardening Roblox RemoteEvents in Strict Luau: Server-Authoritative Rate Limits, Cooldowns & Upgrade DAGs",
+  "en_oneliner": "Stop trusting RemoteEvent parameters from clients: server-authoritative rate limits, cooldowns, and upgrade dependency graphs keep a Roblox economy from being broken within hours of launch."
  }
 }
