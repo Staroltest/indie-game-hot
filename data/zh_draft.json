@@ -42196,5 +42196,29 @@
   "zh_oneliner": "免费开源的 Blender 插件，按 JSON 配方在本地批量做出低多边形游戏道具。",
   "en_title": "lodsmith: local low-poly game props from JSON recipes",
   "en_oneliner": "A free, open-source Blender add-on that turns JSON recipes into low-poly game props, all locally."
+ },
+ "https://www.rockpapershotgun.com/the-sunday-papers-839": {
+  "zh_title": "周日报纸：本周游戏圈值得一读的文章合集",
+  "zh_oneliner": "RPS 每周例行栏目，汇总本周游戏及周边值得一读的文章，适合周日慢慢翻。",
+  "en_title": "The Sunday Papers",
+  "en_oneliner": "RPS's weekly roundup of game-related reads worth your Sunday afternoon."
+ },
+ "https://dev.to/cleanscrape/fewer-than-half-of-this-weeks-top-twitch-clips-are-in-english-46ok": {
+  "zh_title": "本周 Twitch 热门剪辑里不到一半是英文的",
+  "zh_oneliner": "作者拉取了 20 个大类近 2000 条热门剪辑做统计，发现非英文内容占比已过半，独立开发者做直播宣发时值得留意这个语言分布。",
+  "en_title": "Fewer than half of this week's top Twitch clips are in English",
+  "en_oneliner": "An analysis of nearly 2,000 top Twitch clips across 20 categories finds non-English clips now make up the majority — useful context for indie devs planning stream outreach."
+ },
+ "https://dev.to/xleonmoon/unity-localization-pulling-every-string-out-of-scripts-prefabs-scenes-and-assets-into-one-7bj": {
+  "zh_title": "Unity 本地化：把脚本、预制体、场景和资源里的所有文本抽成一份可翻译 CSV",
+  "zh_oneliner": "本地化的难点往往不在翻译本身，而在提取：这篇文章讲如何把散落在脚本、预制体、场景和资源文件里的字符串集中抽出，整理成一份可直接交给译者的 CSV。",
+  "en_title": "Unity localization: pulling every string out of scripts, prefabs, scenes and assets into one translation-ready CSV",
+  "en_oneliner": "Localization is often an extraction problem before it is a translation problem — this piece shows how to pull every string out of scripts, prefabs, scenes and assets into one translation-ready CSV."
+ },
+ "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best": {
+  "zh_title": "投票：《999：九人九时九之门》哪版盒装封面最好？",
+  "zh_oneliner": "Nintendo Life 的盒装封面投票栏目又来了，这回轮到《999》，来看看各地区版本封面谁更受欢迎。",
+  "en_title": "Poll: Which 999: Nine Hours, Nine Persons, Nine Doors Box Art Is The Best?",
+  "en_oneliner": "Nintendo Life's Box Art Brawl puts the regional covers of 999: Nine Hours, Nine Persons, Nine Doors to a reader vote."
  }
 }
