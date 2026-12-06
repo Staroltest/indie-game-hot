@@ -42622,5 +42622,23 @@
   "zh_oneliner": "免费开源的 Windows 渲染应用 Simpler 以 Blender 5.2 与 Cycles 为内核，用更简洁的界面专注建筑、室内与风景的照片级静帧渲染。",
   "en_title": "Simpler: a free, open-source rendering app built on Blender and Cycles",
   "en_oneliner": "Simpler is a free, GPL-licensed Windows app that puts Blender 5.2 and Cycles behind a simpler interface, focused on photorealistic stills for architecture, interiors, and landscapes."
+ },
+ "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat": {
+  "zh_title": "《Who's Aller》：千禧年兽人风怪物收集，把 Into the Breach 的战棋锤子砸向宝可梦式回合制",
+  "zh_oneliner": "一款 Y2K 兽人风怪物收集游戏，用 Into the Breach 式的网格战棋重做宝可梦回合制战斗，值得关注它如何把两种玩法拼在一起。",
+  "en_title": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat",
+  "en_oneliner": "A Y2K furry creature collector that rebuilds Pokemon-style turn-based combat with Into the Breach-like grid tactics — worth watching for how it fuses the two formulas."
+ },
+ "https://dev.to/sumit0rn/why-games-should-be-fully-customizable-and-how-players-could-outpace-the-classics-1gko": {
+  "zh_title": "游戏为什么应该完全可定制——以及玩家如何超越经典",
+  "zh_oneliner": "作者主张游戏不应止于成品，而应成为可供玩家自由改造的创作平台，并探讨了超越表皮的深度定制方向。",
+  "en_title": "Why Games Should Be Fully Customizable — And How Players Could Outpace the Classics",
+  "en_oneliner": "The author argues games should be platforms for player creativity, not finished products, and explores customization that goes far beyond cosmetics."
+ },
+ "https://dev.to/timobritz/fitting-a-60-km-view-into-a-browser-notes-from-building-a-cycling-world-in-threejs-5eh0": {
+  "zh_title": "在浏览器里塞下 60 公里视野：用 three.js 搭建骑行世界的笔记",
+  "zh_oneliner": "作者用 three.js 和真实高程数据在浏览器里搭了一个 60 公里视野的骑行世界，并分享了远景地形渲染的关键做法。",
+  "en_title": "Fitting a 60 km view into a browser: notes from building a cycling world in three.js",
+  "en_oneliner": "The author built a browser cycling world with a 60 km view in three.js using real elevation data, and shares the key tricks behind the far-terrain rendering."
  }
 }
