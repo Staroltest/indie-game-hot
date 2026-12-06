@@ -42556,5 +42556,29 @@
   "zh_oneliner": "一名改装者提前进入《GTA 6》尚未开放的僵尸小游戏，发现其中城市的细节密度高得惊人，可供独立开发者参考 3A 级场景的制作水准。",
   "en_title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
   "en_oneliner": "A modder broke into GTA 6's unreleased zombie minigame and found the city inside surprisingly detailed — a useful glimpse at AAA scene density for indie developers."
+ },
+ "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback": {
+  "zh_title": "PUBG 创始人 Greene 的工作室 PlayerUnknown Productions 疑似破产，距《Prologue: Go Wayback》停更仅数月",
+  "zh_oneliner": "PUBG 创始人 Brendan Greene 创立的工作室在裁员并终止《Prologue: Go Wayback》开发数月后疑似申请破产，独立工作室的可持续性再受拷问。",
+  "en_title": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
+  "en_oneliner": "The studio founded by PUBG creator Brendan Greene appears to have filed for bankruptcy just months after laying off staff and ending development on Prologue: Go Wayback — another warning sign for indie studio sustainability."
+ },
+ "https://www.indiedb.com/games/iron-curtain-call/news/in-my-demo-your-twitch-chat-can-send-robots-at-you-and-hug-is-the-dangerous-one": {
+  "zh_title": "这款 Demo 让 Twitch 观众用指令往你脸上派机器人，!hug 是最危险的一个",
+  "zh_oneliner": "《Iron Curtain Call》的免费 Demo 把直播互动做进了玩法：观众输入 !robot、!audit 或 !hug 就能派出一台顶着自己名字的机器人来追杀主播。",
+  "en_title": "In my demo your Twitch chat can send robots at you, and !hug is the dangerous one",
+  "en_oneliner": "The free demo of Iron Curtain Call turns livestream chat into gameplay: viewers can type !robot, !audit or !hug to send a robot bearing their own name after the streamer."
+ },
+ "https://www.indiedb.com/games/landlubber/news/landlubber-build-7-pirate-engineering": {
+  "zh_title": "《Landlubber》Build 7：海盗工程学更新",
+  "zh_oneliner": "海盗建造游戏《Landlubber》推出 Build 7，带来一批重要新功能与改进。",
+  "en_title": "Landlubber Build 7: Pirate Engineering",
+  "en_oneliner": "Pirate-building game Landlubber ships Build 7 with a batch of major new features and improvements."
+ },
+ "https://www.indiedb.com/games/labyrinth-eternal-rpg/news/labyrinth-eternal-new-playtest": {
+  "zh_title": "《Labyrinth Eternal》开启新一轮 Playtest",
+  "zh_oneliner": "浏览器端地牢突袭模拟器《Labyrinth Eternal》开启新一轮测试：指挥多达 64 名冒险者组成八支队伍，穿越程序生成的六边形洞穴。",
+  "en_title": "Labyrinth Eternal - New Playtest",
+  "en_oneliner": "Browser-based dungeon raid simulator Labyrinth Eternal opens a new playtest, letting you lead up to 64 adventurers in eight parties through procedurally generated hex caves."
  }
 }
