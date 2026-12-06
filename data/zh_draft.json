@@ -42394,5 +42394,53 @@
   "zh_oneliner": "这篇开发日志拆解一款浏览器卡牌游戏的 6×2 战线设计：前锋挡刀保护后卫，领域展开引发全场拉锯，让每回合都有空间决策，同时把对局控制在五分钟内。",
   "en_title": "Designing 6x2 Tactical Lane Combat in a Browser Card Game: Vanguard, Rearguard & Domain Clashes",
   "en_oneliner": "This devlog breaks down a browser card game's 6x2 lane design: vanguards shield the rearguard, domain expansions turn the board into a tug-of-war, and every turn carries a spatial decision while matches stay under five minutes."
+ },
+ "https://www.gcores.com/radios/223160": {
+  "zh_title": "这是一期去美国发财的保姆级教程",
+  "zh_oneliner": "从警匪题材作品里那段冷静专业的警用无线电女声说起，聊 GTA6 警察系统改成如今样子的设计思路，全程无剧透。",
+  "en_title": "A Step-by-Step Guide to Making It Big in America",
+  "en_oneliner": "Starting from the calm, professional female voice on police radio in crime dramas, this episode unpacks the design thinking behind GTA6's reworked police system, spoiler-free."
+ },
+ "https://www.indiedb.com/games/reflect89/news/reflect89-world-challenge-2026-win-90-in-steam-gift-cards": {
+  "zh_title": "REFLECT89 世界挑战赛 2026——赢取 90 欧元 Steam 礼品卡",
+  "zh_oneliner": "免费试玩 REFLECT89 试玩版并冲击世界纪录，四名优胜者可瓜分 90 欧元 Steam 礼品卡，全球开放报名至 12 月 27 日。",
+  "en_title": "REFLECT89 WORLD CHALLENGE 2026 – Win €90 in Steam Gift Cards!",
+  "en_oneliner": "Play the free REFLECT89 demo and chase the world record: four winners will share €90 in Steam Gift Cards, open worldwide until December 27, 2026."
+ },
+ "https://www.indiedb.com/games/wartorn/news/still-alive63": {
+  "zh_title": "《Wartorn》还活着",
+  "zh_oneliner": "开发团队报平安：Wartorn 正在迁移到自研游戏引擎上，项目仍在推进。",
+  "en_title": "Still Alive",
+  "en_oneliner": "A sign of life from the developers: Wartorn is moving onto its own game engine, and development continues."
+ },
+ "https://dev.to/aplusgamesstudio/simulation-game-development-cost-from-tycoon-to-sim-33ka": {
+  "zh_title": "模拟游戏开发成本：从大亨到模拟经营",
+  "zh_oneliner": "拆解不同规模模拟游戏的开发预算：任务制手游模拟器约 1.5 万至 5 万美元，带完整经济系统的大亨类约 4 万至 12 万美元。",
+  "en_title": "Simulation Game Development Cost: From Tycoon to Sim",
+  "en_oneliner": "A breakdown of simulation game budgets: a mission-based mobile simulator runs about $15,000–$50,000, while a tycoon game with a working economy costs roughly $40,000–$120,000."
+ },
+ "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo": {
+  "zh_title": "解谜游戏不必都烧脑到偏头痛，像 Woodo 这样简单直接的乐趣也很好",
+  "zh_oneliner": "不是所有解谜游戏都要让人绞尽脑汁，Woodo 用轻松直接的玩法证明，简单也能很好玩。",
+  "en_title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
+  "en_oneliner": "Not every puzzle game needs to melt your brain: Woodo shows that simple, straightforward fun works just as well."
+ },
+ "https://gamedevjs.com/tools/lsde-game-dialogue-localization-workflow": {
+  "zh_title": "LSDE 让游戏对话跨语言审校更轻松",
+  "zh_oneliner": "一款面向游戏对话本地化的工具，从翻译语境、分支剧情到生成文本、配音与导出文件，帮团队更顺畅地审校多语言对话。",
+  "en_title": "LSDE makes game dialogue easier to review across languages",
+  "en_oneliner": "A tool for localizing game dialogue, covering translation context, branching scenes, generated text, voices, and exported files, so teams can review multilingual dialogue more smoothly."
+ },
+ "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around": {
+  "zh_title": "《神偷：黑暗计划》重制版大受 Nightdive 此前重制《网络奇兵 2》之益：“同一团队上手确实快多了”",
+  "zh_oneliner": "Nightdive 团队谈重制经验：从《网络奇兵 2》里摸透了引擎底层，同一班人马做《神偷》重制明显更快。",
+  "en_title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+  "en_oneliner": "Nightdive says its System Shock 2 remaster taught the team the engine's fundamentals, so the same crew moved much faster on the Thief remaster."
+ },
+ "https://www.blendernation.com/2026/12/06/cg-general-a-diagnostic-add-on-that-finds-whats-wrong-with-your-scene-before-you-render-it": {
+  "zh_title": "CG General：一款在渲染前找出场景问题的诊断插件",
+  "zh_oneliner": "一款 Blender 诊断插件，渲染前先检查场景里的问题并告诉你该修什么，自己不改任何东西。",
+  "en_title": "CG General: a diagnostic add-on that finds what's wrong with your scene before you render it",
+  "en_oneliner": "A Blender add-on that diagnoses scene problems before you render, telling you what to fix without changing anything itself."
  }
 }
