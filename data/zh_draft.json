@@ -42466,5 +42466,17 @@
   "zh_oneliner": "下界 1 格等于主世界 8 格，凭感觉在另一头建回程门很容易偏出几百格，作者做了个叫 Portal Calc 的小插件，边玩边算，再也不用顶着恶魂的火球心算坐标。",
   "en_title": "I Built a Tiny Browser Extension to Stop Messing Up Nether Portals in Minecraft",
   "en_oneliner": "One block in the Nether equals eight in the Overworld, so eyeballing a return portal can land you 400 blocks from base; the author built Portal Calc, a tiny browser extension that does the math while you play."
+ },
+ "https://dev.to/lumiomac/we-built-a-tiny-game-engine-inside-a-macbook-notch-app-mof": {
+  "zh_title": "我们在 MacBook 刘海应用里塞进了一个微型游戏引擎",
+  "zh_oneliner": "免费 Mac 应用 Lumio 把 AI 编程助手变成刘海里的小像素办公室，每个会话都是一个会打字、会走动的小人，背后跑着带光照、昼夜循环、寻路和对话的微型游戏引擎。",
+  "en_title": "We built a tiny game engine inside a MacBook notch app",
+  "en_oneliner": "Free Mac app Lumio turns your AI coding agents into pixel people in a tiny office inside the MacBook notch — each session types, walks around and waits at its desk, powered by a small game engine with lighting, a day/night cycle, pathfinding and dialogue."
+ },
+ "https://www.indiedb.com/games/omertane/news/omertane-open-beta-no-wipe-weekly-friday-bastion-wars": {
+  "zh_title": "《Omertane》公开测试开启：不删档，每周五晚堡垒战",
+  "zh_oneliner": "免费的 1930 年代黑手党策略网游《Omertane》在浏览器里开启公开测试且不删档，加入帮派、每周五晚争夺街区，还能参与塑造游戏未来。",
+  "en_title": "Omertane Open Beta: no wipe, weekly Friday Bastion wars",
+  "en_oneliner": "Free 1930s mafia strategy MMO Omertane runs in your browser and is now in open beta with no wipe — join a syndicate, fight for neighbourhoods every Friday evening and help shape the game."
  }
 }
