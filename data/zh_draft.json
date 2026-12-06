@@ -41944,5 +41944,41 @@
   "zh_oneliner": "这篇 GoWind 系列文章把立项决策从凭感觉变成可量化的流程：25 个社区数据源汇成每小时的「游戏 K 线」，六类信号自动扫描市场空位，再用生存数学回答小团队最关心的两个问题。",
   "en_title": "Should you build that game? 25 data sources, six signals, and survival math for small studios",
   "en_oneliner": "Part 10 of the GoWind series takes on the greenlight question every small studio faces, replacing gut-feel decisions with data: 25 community sources feed hourly game candlesticks, six signal types scan for market openings, and some survival math checks whether a studio can hold its ground there."
+ },
+ "https://dev.to/eon8games/most-of-my-facebook-link-clicks-were-facebook-itself-38hd": {
+  "zh_title": "我的 Facebook 链接点击大多来自 Facebook 自己",
+  "zh_oneliner": "一位韩国独立开发者给分享链接加上来源标记后发现，Facebook 群组带来的 230 次访问几乎全是机器人流量，没有一次点进商店，提醒同行别被虚高的点击数迷惑。",
+  "en_title": "Most of my Facebook link clicks were Facebook itself",
+  "en_oneliner": "A solo developer in Korea tagged every shared link and found that most of the 230 visits from Facebook groups were bot traffic that never reached the store, a warning not to trust inflated click counts."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/game-asset-texel-density-pxm-gpu-vram-budgets-explained-with-an-interactive-336b": {
+  "zh_title": "游戏美术纹理密度（px/m）与 GPU 显存预算详解：附交互式 Blender/Godot/Unity/Roblox 计算器",
+  "zh_oneliner": "讲清纹理密度不一致如何毁掉 3D 场景观感并吃掉移动端与 WebGL 显存，给出各平台的具体数值目标，还附一个免费的在线计算器。",
+  "en_title": "Game Asset Texel Density (px/m) & GPU VRAM Budgets Explained — With an Interactive Blender/Godot/Unity/Roblox Calculator",
+  "en_oneliner": "Explains how inconsistent texel density wrecks a 3D scene and eats mobile and WebGL VRAM, with concrete per-platform targets and a free interactive calculator."
+ },
+ "https://dev.to/arcadefightnotes/5v5-tactical-mech-shooter-vs-fast-2d-physics-robot-boxing-mech-arena-and-mech-boxing-on-android-3ebj": {
+  "zh_title": "5v5 战术机甲射击 vs 快节奏 2D 物理机器人拳击：安卓上的 Mech Arena 与 Mech Boxing",
+  "zh_oneliner": "对比两款安卓机甲手游的设计差异，从小队配合的 5v5 射击到即时街机的 1v1 拳击，看看同一题材能拉开多大的玩法跨度。",
+  "en_title": "5v5 Tactical Mech Shooter vs Fast 2D Physics Robot Boxing: Mech Arena and Mech Boxing on Android",
+  "en_oneliner": "Compares two Android mech games, from squad-based 5v5 shooting to instant arcade 1v1 boxing, showing how wide one theme can stretch."
+ },
+ "https://dev.to/arcadefightnotes/why-landing-a-clean-hit-feels-so-good-in-ragdoll-hit-and-mech-boxing-4473": {
+  "zh_title": "为什么干净利落的命中感这么爽：从 Ragdoll Hit 与 Mech Boxing 看打击感",
+  "zh_oneliner": "拆解两款小游戏如何用动能、布娃娃反应和蓄力重拳做出到位的打击感，画面简单也能让命中反馈成立。",
+  "en_title": "Why Landing a Clean Hit Feels So Good in Ragdoll Hit and Mech Boxing",
+  "en_oneliner": "Breaks down how two small games sell impact through kinetic energy, ragdoll reactions and charged punches, proving simple graphics can still deliver great game feel."
+ },
+ "https://dev.to/member_ecae9f8e/why-ai-generated-2d-sprite-sheets-look-broken-in-unity-godot-and-4-engineering-fixes-that-made-16jc": {
+  "zh_title": "为什么 AI 生成的 2D 精灵表在 Unity 与 Godot 里总出问题：4 个让它真正可用的工程修复",
+  "zh_oneliner": "总结 AI 生成精灵表常见的四类毛病：透明边缘色晕、循环卡顿、滤镜错误与色带，并给出逐一修好的工程方法。",
+  "en_title": "Why AI-Generated 2D Sprite Sheets Look Broken in Unity & Godot (And 4 Engineering Fixes That Made Them Game-Ready)",
+  "en_oneliner": "Runs through the four common defects of AI-generated sprite sheets — edge halos, loop stutter, wrong texture filtering and color banding — and the engineering fixes for each."
+ },
+ "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route": {
+  "zh_title": "星露谷玩家猜测明年 1.7 更新将扩展冷酷无情的 JojaMart 路线",
+  "zh_oneliner": "玩家从新线索推测星露谷 1.7 更新会给 JojaMart 路线加内容，让讨厌 Pierre 的玩家多一个选择。",
+  "en_title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+  "en_oneliner": "Players are reading new clues as a sign that the Stardew Valley 1.7 update will expand the JojaMart route, giving Pierre-haters another option."
  }
 }
