@@ -41896,5 +41896,23 @@
   "zh_oneliner": "梳理零代码开发 Meta Quest VR 游戏的几种实在路径，从积木式编程到 AI 工具，讲清各自真正适合做什么。",
   "en_title": "How to make a VR game for Meta Quest without coding (2026)",
   "en_oneliner": "An honest guide to the real options for making a Meta Quest VR game without coding, from block-based tools to AI, and what each one is actually good for."
+ },
+ "https://dev.to/unclemel0/made-my-first-game-launcher-tho-it-is-nothing-great-and-im-still-learning-as-im-adding-stuff-to-eea": {
+  "zh_title": "我做了第一个游戏启动器：还很简陋，边学边加功能（Python/PySide6/QML）",
+  "zh_oneliner": "新手用 Python 与 PySide6 写了个桌面游戏启动器，集启动游戏、硬件监控与 QA 诊断于一体，正在边学边完善，求反馈。",
+  "en_title": "Made my first game launcher. Tho it is nothing great and im still learning as im adding stuff to it. https://github.com/unclemelo/BugSqaudLauncher I would enjoy feedback #python #pyside6 #qml",
+  "en_oneliner": "A beginner built a desktop game launcher in Python and PySide6 with hardware monitoring and QA diagnostics, and is improving it while learning — feedback welcome."
+ },
+ "https://dev.to/tidybytetools/snowrsps-mini-a-free-browser-roguelike-with-a-250-level-pass-1lna": {
+  "zh_title": "SnowRSPS Mini：一款免费浏览器 Roguelike，250 关卡等你挑战",
+  "zh_oneliner": "独立开发者 Alec 做的免费 8-bit 浏览器 Roguelike：扛住一波波敌人、每 5 关打一个 Boss、关卡间挑选祝福，手机电脑即开即玩，无需下载。",
+  "en_title": "SnowRSPS Mini: a free browser roguelike with a 250-level pass",
+  "en_oneliner": "Solo dev Alec made a free 8-bit browser roguelike: survive waves, beat a boss every 5 levels and pick blessings between stages — instant play on phone and PC, no download."
+ },
+ "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in": {
+  "zh_title": "汇总：《勇者斗恶龙 怪物仙境》媒体评分出炉",
+  "zh_oneliner": "Square Enix 新作《勇者斗恶龙 怪物仙境》本周发售，各家媒体评分汇总在此，看看口碑如何。",
+  "en_title": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In",
+  "en_oneliner": "A round-up of review scores for Square Enix's Dragon Quest Monsters: The Withered World, released this week."
  }
 }
