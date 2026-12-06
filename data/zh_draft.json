@@ -42652,5 +42652,53 @@
   "zh_oneliner": "每日扫雷游戏 Mole Sweep 用拒绝采样加求解器把关：随机布雷后只用人类会用的推理规则试解，解不开就重抽，保证每块棋盘从中心开局起全程无需猜测。",
   "en_title": "No 50/50s: how Mole Sweep proves every daily minesweeper-style board is solvable without guessing",
   "en_oneliner": "Daily minesweeper game Mole Sweep gates every board with rejection sampling plus a solver that only uses rules a careful human would: if the solver cannot clear it from the center opening, the board is redrawn, so no board ever ends in a coin flip."
+ },
+ "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men": {
+  "zh_title": "《Skarven》：丹麦民间传说版《Half-Life》，千禧之交的噩梦植物与手持巨钥的马头人",
+  "zh_oneliner": "受《Half-Life》启发的线性 FPS，把丹麦民间传说搬进架空的千禧之交，作者盛赞这种克制的线性设计。",
+  "en_title": "Skarven is a Danish folkloric take on the turn of the millenium and Half-Life filled with nightmarish plant and giant, key-wielding horse men",
+  "en_oneliner": "A Half-Life-inspired linear FPS that sets Danish folklore in an alternate turn-of-the-millennium past, praised here for its tightly curated, linear design."
+ },
+ "https://www.indiedb.com/games/manala-equinox-war/news/foam-swords-in-the-snow-manalas-winter-patch": {
+  "zh_title": "雪地里的泡沫剑：《Manala》冬季补丁上线",
+  "zh_oneliner": "户外场景积雪持续到 1 月 6 日，全员戴上红色圣诞帽，完整版营地新增道具兑换任务，免费试玩版同样换上冬装。",
+  "en_title": "Foam swords in the snow: Manala's winter patch",
+  "en_oneliner": "Snow covers Manala's outdoor rooms until January 6th, every player wears a red Christmas hat, and the full game's camps get new item trade-in quests — the free demo gets the winter look too."
+ },
+ "https://www.indiedb.com/games/tokyo-pawn-shop-simulator/news/tokyo-pawn-shop-simulator-is-out-now-on-steam": {
+  "zh_title": "《Tokyo Pawn Shop Simulator》已在 Steam 发售",
+  "zh_oneliner": "接手奶奶的当铺，与捉摸不定的顾客讨价还价、鉴别稀有收藏品，还要用拖鞋抓小偷，在东京黑市里周旋求生。",
+  "en_title": "Tokyo Pawn Shop Simulator Is Out Now on Steam!",
+  "en_oneliner": "Take over your grandma's pawn shop: haggle with unpredictable customers, spot rare collectibles, catch thieves with a slipper, and navigate Tokyo's shady black market."
+ },
+ "https://www.indiedb.com/games/the-lost-kingdom-stranger-out-of-time-demo/news/devlog-4-into-the-darkness": {
+  "zh_title": "开发日志 #4：深入黑暗",
+  "zh_oneliner": "深入雪之王国地下 800 米长的废弃矿井，在彻底的黑暗中面对神秘生物，争夺稀有的星矿石。",
+  "en_title": "Devlog #4 – Into the Darkness",
+  "en_oneliner": "Descend into an 800-meter-long abandoned mine beneath the Snow Kingdom, where total darkness, mysterious creatures, and rare star ore await."
+ },
+ "https://www.indiedb.com/games/saltwarden-online/news/one-life-is-open-a-realm-where-death-is-final": {
+  "zh_title": "《Saltwarden Online》新境界“One Life”开启：死亡即永恒",
+  "zh_oneliner": "第二境界 One Life 开放，角色死后不再复活；本周还新增可玩种族 Reedkin、旅店桌椅与会讲故事的地点。",
+  "en_title": "One Life is open: a realm where death is final",
+  "en_oneliner": "Saltwarden Online's second realm, One Life, is open — a dead character stays dead — alongside the Reedkin as a playable people, tables in the inns, and places that tell their own stories."
+ },
+ "https://dev.to/appexuk/games-are-just-discrete-event-simulations-in-disguise-1k96": {
+  "zh_title": "游戏不过是伪装成离散事件模拟的系统",
+  "zh_oneliner": "剥离画面、音效与界面后，游戏本质上是随时间演化的系统模型，作者拆解了离散事件模拟的构成模块，帮你写出更干净的系统代码。",
+  "en_title": "Games Are Just Discrete-Event Simulations in Disguise",
+  "en_oneliner": "Strip away the graphics, sound, and UI, and a game is at its core a simulation — a model of a system evolving over time in discrete slices; this piece breaks down the reusable building blocks and why understanding them leads to cleaner code."
+ },
+ "https://dev.to/toolipedia/does-flipping-the-green-channel-of-a-normal-map-lose-quality-and-how-to-flip-it-safely-3055": {
+  "zh_title": "翻转法线贴图的绿色通道会损失画质吗？如何安全翻转",
+  "zh_oneliner": "跨引擎搬运法线贴图时光照翻转是常见坑，翻转绿色通道本身不会损失画质，真正要当心的是翻转前后的处理细节，本文讲清原理并给出几种干净做法。",
+  "en_title": "Does Flipping the Green Channel of a Normal Map Lose Quality? (And How to Flip It Safely)",
+  "en_oneliner": "Moving a normal map between engines often inverts the lighting — bumps read as dents — and flipping the green channel is the fix; the flip itself loses no quality, but the steps around it can, and this post explains why and how to do it cleanly."
+ },
+ "https://aftermath.site/crusader-kings-3-iii-ai-developer": {
+  "zh_title": "《十字军之王 3》总监为新资料片中草率使用 AI 辩解",
+  "zh_oneliner": "资料片部分事件文案质量明显不达标，总监的回应被指是在为草率使用 AI 开脱，引发争议。",
+  "en_title": "Crusader Kings 3 Director Makes Extraordinary Statement Trying To Excuse His Reckless Use Of AI In The Game's Latest Expansion",
+  "en_oneliner": "A portion of the expansion's events are written well below the studio's quality standards, and the director's attempt to excuse the reckless use of AI behind them has drawn sharp criticism."
  }
 }
