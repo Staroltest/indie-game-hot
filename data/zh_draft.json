@@ -42376,5 +42376,17 @@
   "zh_oneliner": "作者为一款走红的 Roblox 游戏搭了纯静态 Wiki 站，不用后端数据库，分享了类型化 frontmatter 与内容组织的做法。",
   "en_title": "Structuring a Static Next.js Reference Site for Road to Area 51 (18 MDX Pages)",
   "en_oneliner": "The author built a fully static Next.js reference site for a breakout Roblox game, sharing how typed frontmatter and 18 MDX pages keep a community wiki lean without a backend."
+ },
+ "https://dev.to/apps66/audio-loudness-lufs-true-peak-dbtp-targets-for-spotify-youtube-apple-music-game-audio-3b5i": {
+  "zh_title": "音频响度（LUFS）与真峰值（dBTP）目标值：Spotify、YouTube、Apple Music 与游戏音频（2026）",
+  "zh_oneliner": "一份对照表帮你一次对齐各平台的响度与真峰值标准，做游戏配音和音效母带时不再被平台悄悄压低音量。",
+  "en_title": "Audio Loudness (LUFS) & True Peak (dBTP) Targets for Spotify, YouTube, Apple Music & Game Audio (2026)",
+  "en_oneliner": "A reference table to align your mixes with each platform's loudness and true-peak standards, so game voice-overs and sound effects don't get quietly turned down after upload."
+ },
+ "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes": {
+  "zh_title": "特稿：电子游戏重制版带来的普鲁斯特式愉悦",
+  "zh_oneliner": "以《塞尔达传说：时之笛》重制版为例，聊重制游戏如何唤起老玩家的记忆，以及怀旧在重制开发里占的分量。",
+  "en_title": "Feature: The Proustian Pleasures Of Video Game Remakes",
+  "en_oneliner": "Using the Ocarina of Time remake as an example, this piece looks at how remakes stir old players' memories — and how much nostalgia weighs in remake development."
  }
 }
