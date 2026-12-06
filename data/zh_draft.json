@@ -42478,5 +42478,35 @@
   "zh_oneliner": "免费的 1930 年代黑手党策略网游《Omertane》在浏览器里开启公开测试且不删档，加入帮派、每周五晚争夺街区，还能参与塑造游戏未来。",
   "en_title": "Omertane Open Beta: no wipe, weekly Friday Bastion wars",
   "en_oneliner": "Free 1930s mafia strategy MMO Omertane runs in your browser and is now in open beta with no wipe — join a syndicate, fight for neighbourhoods every Friday evening and help shape the game."
+ },
+ "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written": {
+  "zh_title": "《十字军之王 3》总监承认最新 DLC 用 AI 辅助撰写，称问题不在 AI 而在写得不好",
+  "zh_oneliner": "CK3 总监坦言新 DLC 借助 AI 写文案，争议焦点应是文本质量本身而非是否用了 AI，给纠结 AI 写作的开发者一个参考坐标。",
+  "en_title": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written",
+  "en_oneliner": "The Crusader Kings 3 director confirms AI helped write the latest DLC — and argues the real problem was the quality of the writing, not the tool that produced it."
+ },
+ "https://dev.to/aplusgamesstudio/steam-discounts-and-sales-rules-every-developer-needs-32fd": {
+  "zh_title": "Steam 折扣与促销：每个开发者都该知道的规则",
+  "zh_oneliner": "一次讲清 Steam 折扣的冷静期、折扣幅度和时长上限等硬性规则，帮开发者排好全年促销节奏、不踩红线。",
+  "en_title": "Steam Discounts and Sales: Rules Every Developer Needs",
+  "en_oneliner": "A clear rundown of Steam's discount cooldowns, percentage limits and duration caps, so you can plan a full year of sales without breaking the rules."
+ },
+ "https://dev.to/insideships/making-a-290-m-cruise-ship-feel-heavy-in-threejs-with-real-weather-50lj": {
+  "zh_title": "用 Three.js 让 290 米邮轮“沉”下来：真实天气下的重量感",
+  "zh_oneliner": "手写船舶物理加实时天气数据，让浏览器里的邮轮开起来有分量感，调校载具手感的思路值得借鉴。",
+  "en_title": "Making a 290 m Cruise Ship Feel Heavy in Three.js, With Real Weather",
+  "en_oneliner": "Hand-written ship physics plus live weather data make a browser cruise ship feel heavy — a useful reference for tuning vehicle weight in your own game."
+ },
+ "https://dev.to/html5ai/what-html5ai-is-and-what-it-isnt-1f8e": {
+  "zh_title": "HTML5.ai 是什么（以及它不是什么）",
+  "zh_oneliner": "厘清 HTML5.ai 的定位：它是一个免费的浏览器游戏发现与试玩站，不是 AI 游戏生成器，别被名字误导。",
+  "en_title": "What HTML5.ai is (and what it isn't)",
+  "en_oneliner": "HTML5.ai is a free browser-game discovery and play portal, not an AI game generator — a useful distinction before you judge it by its name."
+ },
+ "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers": {
+  "zh_title": "《Amid Evil》《Dusk》《毁灭战士》作曲家 Andrew Hulshult 在《Hunt: Showdown》里泡了近 5000 小时：“我感觉把 New Blood 的开发者们都带坏了”",
+  "zh_oneliner": "复古射击游戏作曲家沉迷《Hunt: Showdown》近 5000 小时，还顺带把同工作室的开发者们都拉进了坑。",
+  "en_title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
+  "en_oneliner": "The composer behind Amid Evil, Dusk and Doom has sunk almost 5,000 hours into Hunt: Showdown — and dragged most of New Blood's developers in with him."
  }
 }
