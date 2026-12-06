@@ -5,7 +5,7 @@
  "date": "December 7, 2026",
  "date_iso": "2026-12-07",
  "issue": 5,
- "generated_at": "2026-12-06T22:01:16.050450+00:00",
+ "generated_at": "2026-12-06T23:49:17.196369+00:00",
  "summary": "1843 items collected in the past 7 days, 10 picks (Engine & Tools 7, Devlog 1, Reviews & Postmortems 2). Headline: Data is king: What energy & offshore leaders are saying about AI-driven opportunities in real-time 3D simulation.",
  "items": [
   {
@@ -28,7 +28,7 @@
    "reason": "Official source · Covers Tools and Data",
    "is_new": false,
    "trend": "same",
-   "hot_score": 41.7,
+   "hot_score": 41.0,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -52,9 +52,9 @@
    "reason": "Covers Tools and Engine · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.2,
-   "prev_rank": 3,
-   "prev_hot_score": 65.5
+   "hot_score": 64.1,
+   "prev_rank": 4,
+   "prev_hot_score": 64.3
   },
   {
    "id": "96915f1c61f8247c41dd825cdb9ca2686429b9a3",
@@ -75,7 +75,7 @@
    "reason": "Official source · Covers Engine",
    "is_new": false,
    "trend": "same",
-   "hot_score": 43.7,
+   "hot_score": 43.0,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -98,9 +98,9 @@
    "reason": "Covers Performance · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.6,
-   "prev_rank": 11,
-   "prev_hot_score": 61.8
+   "hot_score": 60.6,
+   "prev_rank": 10,
+   "prev_hot_score": 60.7
   },
   {
    "id": "fd4bf59553c3dc89365476f51964297f76df0736",
@@ -122,7 +122,7 @@
    "reason": "Official source · Covers Tools and Engine",
    "is_new": false,
    "trend": "same",
-   "hot_score": 29.2,
+   "hot_score": 28.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -143,7 +143,7 @@
    "reason": "Official source · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 40.1,
+   "hot_score": 39.4,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -164,7 +164,7 @@
    "reason": "Official source · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 36.5,
+   "hot_score": 35.9,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -185,9 +185,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 63.8,
+   "hot_score": 62.7,
    "prev_rank": 6,
-   "prev_hot_score": 64.0
+   "prev_hot_score": 62.9
   },
   {
    "id": "a58e07f01cf153870c8604b56cf5b21908d73ff6",
@@ -206,9 +206,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.6,
-   "prev_rank": 2,
-   "prev_hot_score": 65.9
+   "hot_score": 64.5,
+   "prev_rank": 3,
+   "prev_hot_score": 64.7
   },
   {
    "id": "27c518886a3e6e7aa8b4feac82102474cb82ad66",
@@ -227,9 +227,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.0,
-   "prev_rank": 4,
-   "prev_hot_score": 65.2
+   "hot_score": 63.9,
+   "prev_rank": 5,
+   "prev_hot_score": 64.0
   }
  ]
 }

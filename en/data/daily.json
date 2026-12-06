@@ -5,8 +5,8 @@
  "date": "December 7, 2026",
  "date_iso": "2026-12-07",
  "issue": 29,
- "generated_at": "2026-12-06T22:01:16.050450+00:00",
- "summary": "140 items collected in the past 24 hours, 10 picks (Engine & Tools 5, Devlog 1, Reviews & Postmortems 3, Publishing & Marketing 1). Headline: itch Weekly Games Roundup: Nov 23–29 (Part 2).",
+ "generated_at": "2026-12-06T23:49:17.196369+00:00",
+ "summary": "140 items collected in the past 24 hours, 10 picks (Engine & Tools 7, Devlog 1, Reviews & Postmortems 2). Headline: itch Weekly Games Roundup: Nov 23–29 (Part 2).",
  "items": [
   {
    "id": "68ba8eb402b8b6e264844be3a9094d841de2ae9c",
@@ -28,9 +28,9 @@
    "reason": "Covers Tools and Engine · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.2,
-   "prev_rank": 3,
-   "prev_hot_score": 65.5
+   "hot_score": 64.1,
+   "prev_rank": 4,
+   "prev_hot_score": 64.3
   },
   {
    "id": "68626d440688f714443cec72911650dfe73a3d3c",
@@ -51,9 +51,9 @@
    "reason": "Covers Performance · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.6,
-   "prev_rank": 11,
-   "prev_hot_score": 61.8
+   "hot_score": 60.6,
+   "prev_rank": 10,
+   "prev_hot_score": 60.7
   },
   {
    "id": "4b88f8061a0e556262d8fd8a4c4af74ddaca770d",
@@ -72,9 +72,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 63.8,
+   "hot_score": 62.7,
    "prev_rank": 6,
-   "prev_hot_score": 64.0
+   "prev_hot_score": 62.9
   },
   {
    "id": "a58e07f01cf153870c8604b56cf5b21908d73ff6",
@@ -93,9 +93,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.6,
-   "prev_rank": 2,
-   "prev_hot_score": 65.9
+   "hot_score": 64.5,
+   "prev_rank": 3,
+   "prev_hot_score": 64.7
   },
   {
    "id": "27c518886a3e6e7aa8b4feac82102474cb82ad66",
@@ -114,19 +114,19 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.0,
-   "prev_rank": 4,
-   "prev_hot_score": 65.2
+   "hot_score": 63.9,
+   "prev_rank": 5,
+   "prev_hot_score": 64.0
   },
   {
-   "id": "e80fcd3fcbf5514a424a28946b09bf54d5f8ca5d",
-   "title": "Building 4 Zero-Dependency JavaScript Puzzle Engines (Sudoku, 2048, Daily Word & Spades)",
-   "link": "https://dev.to/ivigames/building-4-zero-dependency-javascript-puzzle-engines-sudoku-2048-daily-word-spades-33ma",
+   "id": "9e3f8867cecad728c5ce1b9b5d7b5896ed4953ca",
+   "title": "Does Flipping the Green Channel of a Normal Map Lose Quality? (And How to Flip It Safely)",
+   "link": "https://dev.to/toolipedia/does-flipping-the-green-channel-of-a-normal-map-lose-quality-and-how-to-flip-it-safely-3055",
    "source": "Dev.to 游戏开发",
    "source_id": "devto-gamedev",
-   "published": "2026-12-06T17:42:18+00:00",
-   "en_title": "Building 4 Zero-Dependency JavaScript Puzzle Engines (Sudoku, 2048, Daily Word & Spades)",
-   "en_oneliner": "Self-hosted daily puzzles and card-game tools need to load instantly, work offline, and produce identical results; this piece breaks down how four zero-dependency engines were built.",
+   "published": "2026-12-06T22:42:04+00:00",
+   "en_title": "Does Flipping the Green Channel of a Normal Map Lose Quality? (And How to Flip It Safely)",
+   "en_oneliner": "Moving a normal map between engines often inverts the lighting — bumps read as dents — and flipping the green channel is the fix; the flip itself loses no quality, but the steps around it can, and this post explains why and how to do it cleanly.",
    "category": "engine",
    "category_label": "Engine & Tools",
    "tier": "T3",
@@ -138,9 +138,9 @@
    "reason": "Covers Tools and Engine · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 67.2,
+   "hot_score": 69.3,
    "prev_rank": 1,
-   "prev_hot_score": 67.5
+   "prev_hot_score": 69.4
   },
   {
    "id": "3fe3d8afb05a77cb5adfb78c21f33cee925cdbe8",
@@ -162,55 +162,56 @@
    "reason": "Covers Tools and Guide · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 55.6,
+   "hot_score": 54.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
   {
-   "id": "d4a5533c1384ff38764c860ba2a162baefe3c855",
-   "title": "Steam Discounts and Sales: Rules Every Developer Needs",
-   "link": "https://dev.to/aplusgamesstudio/steam-discounts-and-sales-rules-every-developer-needs-32fd",
+   "id": "e80fcd3fcbf5514a424a28946b09bf54d5f8ca5d",
+   "title": "Building 4 Zero-Dependency JavaScript Puzzle Engines (Sudoku, 2048, Daily Word & Spades)",
+   "link": "https://dev.to/ivigames/building-4-zero-dependency-javascript-puzzle-engines-sudoku-2048-daily-word-spades-33ma",
    "source": "Dev.to 游戏开发",
    "source_id": "devto-gamedev",
-   "published": "2026-12-06T17:00:00+00:00",
-   "en_title": "Steam Discounts and Sales: Rules Every Developer Needs",
-   "en_oneliner": "A clear rundown of Steam's discount cooldowns, percentage limits and duration caps, so you can plan a full year of sales without breaking the rules.",
-   "category": "publishing",
-   "category_label": "Publishing & Marketing",
+   "published": "2026-12-06T17:42:18+00:00",
+   "en_title": "Building 4 Zero-Dependency JavaScript Puzzle Engines (Sudoku, 2048, Daily Word & Spades)",
+   "en_oneliner": "Self-hosted daily puzzles and card-game tools need to load instantly, work offline, and produce identical results; this piece breaks down how four zero-dependency engines were built.",
+   "category": "engine",
+   "category_label": "Engine & Tools",
    "tier": "T3",
    "tags": [
-    "Sales"
+    "Tools",
+    "Engine"
    ],
    "score": 65,
-   "reason": "Covers Sales · Published within 6 hours",
+   "reason": "Covers Tools and Engine · Published within 24 hours",
    "is_new": true,
-   "trend": "same",
-   "hot_score": 62.0,
-   "prev_rank": 9,
-   "prev_hot_score": 62.3
+   "trend": "down",
+   "hot_score": 61.4,
+   "prev_rank": 2,
+   "prev_hot_score": 66.3
   },
   {
-   "id": "527aa0c389f93148539f7512b9d1b588f42d60f2",
-   "title": "Making a 290 m Cruise Ship Feel Heavy in Three.js, With Real Weather",
-   "link": "https://dev.to/insideships/making-a-290-m-cruise-ship-feel-heavy-in-threejs-with-real-weather-50lj",
+   "id": "3a65bbeef325cf65e726074ade7356ef5db0a012",
+   "title": "I built a game engine inside Unity that is 4x faster than a hand-written job + mesh",
+   "link": "https://dev.to/bilgehandk/i-built-a-game-engine-inside-unity-that-is-4x-faster-than-a-hand-written-job-mesh-2gjh",
    "source": "Dev.to 游戏开发",
    "source_id": "devto-gamedev",
-   "published": "2026-12-06T16:59:59+00:00",
-   "en_title": "Making a 290 m Cruise Ship Feel Heavy in Three.js, With Real Weather",
-   "en_oneliner": "Hand-written ship physics plus live weather data make a browser cruise ship feel heavy — a useful reference for tuning vehicle weight in your own game.",
-   "category": "reviews",
-   "category_label": "Reviews & Postmortems",
+   "published": "2026-12-06T18:16:12+00:00",
+   "en_title": "I built a game engine inside Unity that is 4x faster than a hand-written job + mesh",
+   "en_oneliner": "To draw lots of 2D sprites in Unity without a GameObject per sprite, the author built Flint, a small MIT-licensed engine inside Unity 6 that outruns a hand-written job-and-mesh setup on an M2 Pro.",
+   "category": "engine",
+   "category_label": "Engine & Tools",
    "tier": "T3",
    "tags": [
-    "Lessons Learned"
+    "Engine"
    ],
    "score": 65,
-   "reason": "Covers Lessons Learned · Published within 6 hours",
+   "reason": "Covers Engine · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 62.0,
-   "prev_rank": 10,
-   "prev_hot_score": 62.3
+   "hot_score": 61.7,
+   "prev_rank": 8,
+   "prev_hot_score": 61.9
   },
   {
    "id": "3062b597c66f87970ea31f4b77b19e1e867b6d69",
@@ -229,9 +230,9 @@
    "reason": "Published within 6 hours · Relevant to indie game development",
    "is_new": true,
    "trend": "same",
-   "hot_score": 63.8,
-   "prev_rank": 5,
-   "prev_hot_score": 64.1
+   "hot_score": 62.7,
+   "prev_rank": 7,
+   "prev_hot_score": 62.9
   }
  ]
 }

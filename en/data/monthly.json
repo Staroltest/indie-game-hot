@@ -5,8 +5,8 @@
  "date": "December 7, 2026",
  "date_iso": "2026-12-07",
  "issue": 2,
- "generated_at": "2026-12-06T22:01:16.050450+00:00",
- "summary": "6447 items collected in the past 30 days, 10 picks (Engine & Tools 9, Devlog 1). Headline: Data is king: What energy & offshore leaders are saying about AI-driven opportunities in real-time 3D simulation.",
+ "generated_at": "2026-12-06T23:49:17.196369+00:00",
+ "summary": "6463 items collected in the past 30 days, 10 picks (Engine & Tools 9, Devlog 1). Headline: Data is king: What energy & offshore leaders are saying about AI-driven opportunities in real-time 3D simulation.",
  "items": [
   {
    "id": "a3f5e9d78112693bd9ebe877eaf89cf206dda107",
@@ -28,7 +28,7 @@
    "reason": "Official source · Covers Tools and Data",
    "is_new": false,
    "trend": "same",
-   "hot_score": 41.7,
+   "hot_score": 41.0,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -52,9 +52,9 @@
    "reason": "Covers Tools and Engine · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.2,
-   "prev_rank": 3,
-   "prev_hot_score": 65.5
+   "hot_score": 64.1,
+   "prev_rank": 4,
+   "prev_hot_score": 64.3
   },
   {
    "id": "0452a3c4894525c0e2e7408d7667c0d687570684",
@@ -100,7 +100,7 @@
    "reason": "Official source · Covers Engine",
    "is_new": false,
    "trend": "same",
-   "hot_score": 43.7,
+   "hot_score": 43.0,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -123,9 +123,9 @@
    "reason": "Covers Performance · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.6,
-   "prev_rank": 11,
-   "prev_hot_score": 61.8
+   "hot_score": 60.6,
+   "prev_rank": 10,
+   "prev_hot_score": 60.7
   },
   {
    "id": "b5f0043cd5b8425b97593ce35c3a133329a61b70",
@@ -195,7 +195,7 @@
    "reason": "Official source · Covers Tools and Engine",
    "is_new": false,
    "trend": "same",
-   "hot_score": 29.2,
+   "hot_score": 28.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -216,7 +216,7 @@
    "reason": "Official source · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 40.1,
+   "hot_score": 39.4,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -237,7 +237,7 @@
    "reason": "Official source · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 36.5,
+   "hot_score": 35.9,
    "prev_rank": null,
    "prev_hot_score": null
   }

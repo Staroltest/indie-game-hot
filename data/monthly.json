@@ -5,8 +5,8 @@
  "date": "2026年12月07日",
  "date_iso": "2026-12-07",
  "issue": 2,
- "generated_at": "2026-12-06T22:01:16.050450+00:00",
- "summary": "过去 30 天共收录 6447 条动态，精选 10 条（引擎与工具 9 条、开发日志 1 条）。头条：数据为王：能源与海上行业领袖谈 AI 驱动的实时 3D 仿真机遇。",
+ "generated_at": "2026-12-06T23:49:17.196369+00:00",
+ "summary": "过去 30 天共收录 6463 条动态，精选 10 条（引擎与工具 9 条、开发日志 1 条）。头条：数据为王：能源与海上行业领袖谈 AI 驱动的实时 3D 仿真机遇。",
  "items": [
   {
    "id": "a3f5e9d78112693bd9ebe877eaf89cf206dda107",
@@ -28,7 +28,7 @@
    "reason": "官方来源 · 涉及工具与数据",
    "is_new": false,
    "trend": "same",
-   "hot_score": 41.7,
+   "hot_score": 41.0,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -52,9 +52,9 @@
    "reason": "涉及工具与引擎 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.2,
-   "prev_rank": 3,
-   "prev_hot_score": 65.5
+   "hot_score": 64.1,
+   "prev_rank": 4,
+   "prev_hot_score": 64.3
   },
   {
    "id": "0452a3c4894525c0e2e7408d7667c0d687570684",
@@ -100,7 +100,7 @@
    "reason": "官方来源 · 涉及引擎",
    "is_new": false,
    "trend": "same",
-   "hot_score": 43.7,
+   "hot_score": 43.0,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -123,9 +123,9 @@
    "reason": "涉及性能 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.6,
-   "prev_rank": 11,
-   "prev_hot_score": 61.8
+   "hot_score": 60.6,
+   "prev_rank": 10,
+   "prev_hot_score": 60.7
   },
   {
    "id": "b5f0043cd5b8425b97593ce35c3a133329a61b70",
@@ -195,7 +195,7 @@
    "reason": "官方来源 · 涉及工具与引擎",
    "is_new": false,
    "trend": "same",
-   "hot_score": 29.2,
+   "hot_score": 28.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -216,7 +216,7 @@
    "reason": "官方来源 · 独立游戏开发相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 40.1,
+   "hot_score": 39.4,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -237,7 +237,7 @@
    "reason": "官方来源 · 独立游戏开发相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 36.5,
+   "hot_score": 35.9,
    "prev_rank": null,
    "prev_hot_score": null
   }
