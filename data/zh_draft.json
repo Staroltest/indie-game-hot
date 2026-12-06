@@ -42514,5 +42514,41 @@
   "zh_oneliner": "开发者把一款 40 秒街机漂移小游戏嵌进 Reddit 帖子参赛，每天一条 5 段高速赛道，评论区用指令实时往赛道里加冰面、卡车和浓雾，还顺带征求难度与手感反馈。",
   "en_title": "I built a 40-second Reddit drifting game where the comments section sabotages today’s road 🏁",
   "en_oneliner": "The developer embedded a 40-second arcade drifting mini-game in a Reddit post for a hackathon, with a fresh five-sector highway each day and comments that drop ice, trucks and fog onto the track in real time, while asking players for feedback on difficulty and handling."
+ },
+ "https://dev.to/howthtechnologyfactory/make-a-unity-save-migration-test-fail-for-the-right-reason-hjn": {
+  "zh_title": "让 Unity 存档迁移测试为正确的理由而失败",
+  "zh_oneliner": "只断言加载器返回了文档的迁移测试可能一路通过，却让玩家悄悄丢失存档；这篇文章讲如何让改名或缺失的字段真正触发失败。",
+  "en_title": "Make a Unity save migration test fail for the right reason",
+  "en_oneliner": "A migration test that only asserts the loader returned a document can stay green while players silently lose progress; this piece shows how to make renamed or missing fields actually fail the test."
+ },
+ "https://dev.to/ivigames/building-4-zero-dependency-javascript-puzzle-engines-sudoku-2048-daily-word-spades-33ma": {
+  "zh_title": "零依赖打造 4 个 JavaScript 益智游戏引擎（数独、2048、每日单词与黑桃）",
+  "zh_oneliner": "自托管的每日谜题与卡牌工具要加载飞快、离线可用且结果可复现；这篇文章拆解了四个零依赖引擎的实现思路。",
+  "en_title": "Building 4 Zero-Dependency JavaScript Puzzle Engines (Sudoku, 2048, Daily Word & Spades)",
+  "en_oneliner": "Self-hosted daily puzzles and card-game tools need to load instantly, work offline, and produce identical results; this piece breaks down how four zero-dependency engines were built."
+ },
+ "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months": {
+  "zh_title": "冬天里你最爱听的舒适游戏配乐是哪一张？",
+  "zh_oneliner": "天冷了就想听点怀旧游戏音乐，编辑部聊起各自的冬日暖心配乐，也向读者征集歌单。",
+  "en_title": "What's your go-to cosy gaming soundtrack for the winter months?",
+  "en_oneliner": "Cold weather calls for nostalgic game music; the editors share their cosy winter soundtracks and ask readers for theirs."
+ },
+ "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games": {
+  "zh_title": "《Forager: Kingdoms》是生存放置原作的增量城市建造版，居然还带着点《FarmVille》的影子",
+  "zh_oneliner": "在原作生存放置玩法上加入增量式城市建造，《Forager: Kingdoms》连 FarmVille 的影子都带上了，它的融合做法值得留意。",
+  "en_title": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games",
+  "en_oneliner": "An incremental city-building take on the survival idle original, with echoes of Farmville of all games; worth a look at how it blends the two formulas."
+ },
+ "https://dev.to/bilgehandk/i-built-a-game-engine-inside-unity-that-is-4x-faster-than-a-hand-written-job-mesh-2gjh": {
+  "zh_title": "我在 Unity 里造了个游戏引擎，比手写 Job + Mesh 快 4 倍",
+  "zh_oneliner": "不想为每个 2D 精灵都付出一个 GameObject 的代价，作者在 Unity 6 里写了个 MIT 开源小引擎 Flint，在 M2 Pro 上批量绘制精灵比手写方案快得多。",
+  "en_title": "I built a game engine inside Unity that is 4x faster than a hand-written job + mesh",
+  "en_oneliner": "To draw lots of 2D sprites in Unity without a GameObject per sprite, the author built Flint, a small MIT-licensed engine inside Unity 6 that outruns a hand-written job-and-mesh setup on an M2 Pro."
+ },
+ "https://dev.to/howthtechnologyfactory/keep-unavailable-state-in-your-unreal-release-check-report-1h43": {
+  "zh_title": "在 Unreal 发行检查报告里保留“不可用”状态",
+  "zh_oneliner": "发行检查不只要回答地图在不在、插件开了没，还得说清扫描本身读不读得到源数据；这篇文章讲怎么把“不可用”放进数据模型。",
+  "en_title": "Keep unavailable state in your Unreal release check report",
+  "en_oneliner": "A release check should report not only whether a map exists or a plugin is enabled, but whether the scan could even read its source; this piece shows how to model \"unavailable\" in the report."
  }
 }
