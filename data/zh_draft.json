@@ -42508,5 +42508,11 @@
   "zh_oneliner": "复古射击游戏作曲家沉迷《Hunt: Showdown》近 5000 小时，还顺带把同工作室的开发者们都拉进了坑。",
   "en_title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
   "en_oneliner": "The composer behind Amid Evil, Dusk and Doom has sunk almost 5,000 hours into Hunt: Showdown — and dragged most of New Blood's developers in with him."
+ },
+ "https://dev.to/meena_n/i-built-a-40-second-reddit-drifting-game-where-the-comments-section-sabotages-todays-road-4gme": {
+  "zh_title": "我做了一款 40 秒 Reddit 漂移小游戏，评论区会捣乱今天的赛道",
+  "zh_oneliner": "开发者把一款 40 秒街机漂移小游戏嵌进 Reddit 帖子参赛，每天一条 5 段高速赛道，评论区用指令实时往赛道里加冰面、卡车和浓雾，还顺带征求难度与手感反馈。",
+  "en_title": "I built a 40-second Reddit drifting game where the comments section sabotages today’s road 🏁",
+  "en_oneliner": "The developer embedded a 40-second arcade drifting mini-game in a Reddit post for a hackathon, with a fresh five-sector highway each day and comments that drop ice, trucks and fog onto the track in real time, while asking players for feedback on difficulty and handling."
  }
 }
