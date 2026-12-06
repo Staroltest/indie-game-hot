@@ -42550,5 +42550,11 @@
   "zh_oneliner": "发行检查不只要回答地图在不在、插件开了没，还得说清扫描本身读不读得到源数据；这篇文章讲怎么把“不可用”放进数据模型。",
   "en_title": "Keep unavailable state in your Unreal release check report",
   "en_oneliner": "A release check should report not only whether a map exists or a plugin is enabled, but whether the scan could even read its source; this piece shows how to model \"unavailable\" in the report."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city": {
+  "zh_title": "改装者闯入《GTA 6》僵尸小游戏，以 Jason 和 Lucia 的身份发现细节惊人的城市",
+  "zh_oneliner": "一名改装者提前进入《GTA 6》尚未开放的僵尸小游戏，发现其中城市的细节密度高得惊人，可供独立开发者参考 3A 级场景的制作水准。",
+  "en_title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+  "en_oneliner": "A modder broke into GTA 6's unreleased zombie minigame and found the city inside surprisingly detailed — a useful glimpse at AAA scene density for indie developers."
  }
 }
