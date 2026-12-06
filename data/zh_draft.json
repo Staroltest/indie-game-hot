@@ -42004,5 +42004,29 @@
   "zh_oneliner": "别再信任客户端传来的 RemoteEvent 参数：用服务器权威的速率限制、冷却与升级依赖图，守住 Roblox 经济系统不被攻破。",
   "en_title": "Hardening Roblox RemoteEvents in Strict Luau: Server-Authoritative Rate Limits, Cooldowns & Upgrade DAGs",
   "en_oneliner": "Stop trusting RemoteEvent parameters from clients: server-authoritative rate limits, cooldowns, and upgrade dependency graphs keep a Roblox economy from being broken within hours of launch."
+ },
+ "https://dev.to/hoangtuvungcao/host-a-minecraft-bedrock-pe-server-for-your-friends-no-port-forwarding-no-vps-4029": {
+  "zh_title": "不用端口转发、不用 VPS：给朋友搭一个 Minecraft 基岩版私人服务器",
+  "zh_oneliner": "手把手教你用 UDP 隧道绕过 NAT/CGNAT，让朋友直接连进你家里的基岩版服务器一起盖房子。",
+  "en_title": "Host a Minecraft Bedrock (PE) Server for Your Friends — No Port Forwarding, No VPS",
+  "en_oneliner": "A hands-on guide to putting your Bedrock server behind a public UDP tunnel so friends can join without port forwarding or a VPS."
+ },
+ "https://dev.to/yishenbuilds/a-koi-koi-ai-that-never-peeks-monte-carlo-sampling-plus-a-fairness-guard-4e67": {
+  "zh_title": "不偷看的 Koi-Koi AI：蒙特卡洛采样加公平性保障",
+  "zh_oneliner": "为花札游戏 Koi-Koi 做了一个看不见对手手牌的 AI，用蒙特卡洛采样推断隐藏信息，并加了一道公平性检查。",
+  "en_title": "A Koi-Koi AI that never peeks: Monte Carlo sampling plus a fairness guard",
+  "en_oneliner": "How to build a Koi-Koi opponent that plays fair with hidden information, using Monte Carlo sampling plus a fairness guard."
+ },
+ "https://dev.to/zen_nin_5436dd6d8af09920b/wrong-answers-are-free-time-isnt-a-small-decision-model-for-rare-answer-trivia-mog": {
+  "zh_title": "答错不扣分，时间才值钱：冷门答案问答游戏的小决策模型",
+  "zh_oneliner": "用一个简单的决策模型算清楚：在冷门答案分值更高的问答游戏里，什么时候该赌一把、什么时候该求稳。",
+  "en_title": "Wrong Answers Are Free, Time Isn't: A Small Decision Model for Rare-Answer Trivia",
+  "en_oneliner": "A small decision model for when to gamble on a rare answer — and when to play it safe — in a trivia game where rarer answers score more."
+ },
+ "https://www.youxituoluo.com/535120.html": {
+  "zh_title": "独家发行《仙剑奇侠传四：重制》实体版，咪咕游戏如何让经典国风IP“历久弥新”？",
+  "zh_oneliner": "咪咕游戏独家发行《仙剑四：重制》实体版，借线下展会与实体礼盒讲国风单机 IP 的长线运营思路。",
+  "en_title": "Exclusive Physical Edition of The Legend of Sword and Fairy 4 Remake: How Migu Games Keeps a Classic Chinese RPG IP Fresh",
+  "en_oneliner": "Migu Games is publishing a physical edition of the Sword and Fairy 4 remake, using offline events and a collector's box to keep a classic Chinese RPG IP alive."
  }
 }
