@@ -41884,5 +41884,17 @@
   "zh_oneliner": "英伟达 CEO 黄仁勋在闭门作证中 138 次表示不知道、122 次表示不记得，合计 260 次。",
   "en_title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
   "en_oneliner": "NVIDIA CEO Jensen Huang said \"I don't know\" 138 times and \"I do not recall\" 122 times — 260 in total — during closed-door testimony."
+ },
+ "https://dev.to/aguro_key/the-5-datastore-mistakes-that-wipe-roblox-player-data-plus-a-free-module-that-avoids-them-35gc": {
+  "zh_title": "5 个会清空 Roblox 玩家数据的 DataStore 错误（附免费规避模块）",
+  "zh_oneliner": "总结导致 Roblox 玩家存档丢失的五种常见 DataStore 用法错误，并附一个可直接套用的免费模块，帮开发者避开数据丢失的坑。",
+  "en_title": "The 5 DataStore mistakes that wipe Roblox player data (plus a free module that avoids them)",
+  "en_oneliner": "A rundown of five common DataStore mistakes that wipe Roblox player data, with a free drop-in module developers can use to avoid losing their saves."
+ },
+ "https://dev.to/vrbuildnotes/how-to-make-a-vr-game-for-meta-quest-without-coding-2026-glc": {
+  "zh_title": "2026 年不用写代码怎么做 Meta Quest VR 游戏",
+  "zh_oneliner": "梳理零代码开发 Meta Quest VR 游戏的几种实在路径，从积木式编程到 AI 工具，讲清各自真正适合做什么。",
+  "en_title": "How to make a VR game for Meta Quest without coding (2026)",
+  "en_oneliner": "An honest guide to the real options for making a Meta Quest VR game without coding, from block-based tools to AI, and what each one is actually good for."
  }
 }
