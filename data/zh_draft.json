@@ -42640,5 +42640,17 @@
   "zh_oneliner": "作者用 three.js 和真实高程数据在浏览器里搭了一个 60 公里视野的骑行世界，并分享了远景地形渲染的关键做法。",
   "en_title": "Fitting a 60 km view into a browser: notes from building a cycling world in three.js",
   "en_oneliner": "The author built a browser cycling world with a 60 km view in three.js using real elevation data, and shares the key tricks behind the far-terrain rendering."
+ },
+ "https://dev.to/soham_jani/can-players-tell-where-a-troop-can-move-before-they-click-1dao": {
+  "zh_title": "玩家点击前，能看清部队可以走到哪里吗？",
+  "zh_oneliner": "回合制战术游戏《Skirmish》的作者分享了一套首动测试法：让玩家先凭直觉走第一步，再问他以为点击会发生什么，从而区分选中、目的地与确认三类界面误解。",
+  "en_title": "Can players tell where a troop can move before they click?",
+  "en_oneliner": "The author of turn-based tactics game Skirmish shares a first-move test: let players make their first move on instinct, then ask what they expected the click to do, to separate selection, destination, and confirmation confusion."
+ },
+ "https://dev.to/cx858888prog/no-5050s-how-mole-sweep-proves-every-daily-minesweeper-style-board-is-solvable-without-guessing-4n3b": {
+  "zh_title": "拒绝五五开：Mole Sweep 如何证明每块每日扫雷棋盘都能靠推理解开",
+  "zh_oneliner": "每日扫雷游戏 Mole Sweep 用拒绝采样加求解器把关：随机布雷后只用人类会用的推理规则试解，解不开就重抽，保证每块棋盘从中心开局起全程无需猜测。",
+  "en_title": "No 50/50s: how Mole Sweep proves every daily minesweeper-style board is solvable without guessing",
+  "en_oneliner": "Daily minesweeper game Mole Sweep gates every board with rejection sampling plus a solver that only uses rules a careful human would: if the solver cannot clear it from the center opening, the board is redrawn, so no board ever ends in a coin flip."
  }
 }
