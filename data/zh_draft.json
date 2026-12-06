@@ -42220,5 +42220,35 @@
   "zh_oneliner": "Nintendo Life 的盒装封面投票栏目又来了，这回轮到《999》，来看看各地区版本封面谁更受欢迎。",
   "en_title": "Poll: Which 999: Nine Hours, Nine Persons, Nine Doors Box Art Is The Best?",
   "en_oneliner": "Nintendo Life's Box Art Brawl puts the regional covers of 999: Nine Hours, Nine Persons, Nine Doors to a reader vote."
+ },
+ "https://dev.to/edycutjong/300-turns-per-stall-in-3-to-17-ms-a-nightly-reddit-settle-any-player-can-re-run-5anb": {
+  "zh_title": "每摊位 300 回合仅需 3 到 17 毫秒：人人都能复算的 Reddit 夜间结算",
+  "zh_oneliner": "作者把一款跑在 Reddit 帖子里的每日夜市游戏搬上无服务器平台，用纯 TypeScript 函数在 3 到 17 毫秒内结算每摊位 300 回合，还附带哈希让玩家自行验证结果没有被动手脚。",
+  "en_title": "300 turns per stall in 3 to 17 ms: a nightly Reddit settle any player can re-run",
+  "en_oneliner": "The author moved a daily night-market game that lives inside a Reddit post onto a serverless platform, settling 300 turns per stall in 3 to 17 ms with a pure TypeScript function — and a hash lets any player verify the result wasn't rigged."
+ },
+ "https://dev.to/emma019_kagra/i-dont-even-like-wine-i-built-a-wine-exam-app-anyway-1pbm": {
+  "zh_title": "我连葡萄酒都不爱，却做了个葡萄酒考试 App",
+  "zh_oneliner": "作者为了锻炼记忆力，把备考日本葡萄酒专家考试做成了一款带剧情模式的视觉小说式刷题应用，顺带验证了自己的游戏引擎也能跑非游戏产品。",
+  "en_title": "I Don't Even Like Wine. I Built a Wine Exam App Anyway.",
+  "en_oneliner": "To train his memory, the author turned studying for Japan's Wine Expert exam into a visual-novel-style quiz app with a story mode — and along the way proved his own game engine can run non-game products too."
+ },
+ "https://www.indiedb.com/games/casa-dolce-casa/news/update-074-a-life-without-death-and-homes-that-earn-stars": {
+  "zh_title": "0.74 更新：没有死亡的人生，会赚钱的星级住宅",
+  "zh_oneliner": "《Casa Dolce Casa》新版本取消了死亡机制，生病了就免费住院，还加入了星级住宅、每日礼物和声望开门等内容。",
+  "en_title": "Update 0.74: a life without death, and homes that earn stars",
+  "en_oneliner": "Casa Dolce Casa's new update removes death entirely — the ill now go to hospital for free — and adds star-rated homes, daily gifts, prestige-locked doors and Peppe's snack cart."
+ },
+ "https://www.indiedb.com/games/pioneers-of-civilization/news/pioneers-of-civilization-gameplay-from-ancient-thera": {
+  "zh_title": "《文明先驱》实机：古锡拉岛上的聚落如何成形",
+  "zh_oneliner": "这段实机展示了一座爱琴海聚落如何在古希腊城市建造与即时战略玩法中成形，游戏计划 2027 年 1 月发布。",
+  "en_title": "Pioneers of Civilization: Gameplay from Ancient Thera",
+  "en_oneliner": "This gameplay look shows an Aegean settlement taking shape in Pioneers of Civilization, an ancient Greek city builder and RTS slated for release in January 2027."
+ },
+ "https://dev.to/edycutjong/devvits-redis-throws-on-a-watch-conflict-6-surprises-building-a-daily-reddit-game-e1g": {
+  "zh_title": "Devvit 的 Redis 在 watch 冲突时直接抛错：做 Reddit 每日游戏踩到的 6 个坑",
+  "zh_oneliner": "作者在 Reddit 开发者平台上做每日文字游戏时发现，常见的 Redis 重试写法在 watch 冲突时根本不会重试，而是直接抛错，文章把这个坑和另外五个实战教训一一记了下来。",
+  "en_title": "Devvit's Redis throws on a watch conflict: 6 surprises building a daily Reddit game",
+  "en_oneliner": "While building a daily word game on Reddit's Developer Platform, the author found the textbook Redis retry loop never retries on a watch conflict — it just throws. The post logs that bug and five other hands-on surprises."
  }
 }
