@@ -42292,5 +42292,29 @@
   "zh_oneliner": "演员 Stephen Root 透露，他为《GTA 6》角色 Brian 录制了约 15000 句情境闲聊台词，足见这款大作在开放世界细节上的投入。",
   "en_title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
   "en_oneliner": "Actor Stephen Root says he recorded around 15,000 lines of incidental dialogue for Grand Theft Auto 6 character Brian, showing the scale of detail going into the open world."
+ },
+ "https://dev.to/debatora/llm-as-judge-is-a-security-problem-not-just-a-ux-one-47e6": {
+  "zh_title": "LLM 当裁判不只是体验问题，更是安全问题",
+  "zh_oneliner": "辩论对战里让 LLM 当裁判，真正的难题不是判得准不准，而是双方玩家都在想办法“黑”裁判，作者分享了实战中遇到的提示注入攻防。",
+  "en_title": "LLM-as-judge is a security problem, not just a UX one",
+  "en_oneliner": "In a debate-duel game where an LLM judges the winner, the real problem isn't judging quality — both players actively try to hack the judge, and the author shares lessons from prompt-injection attacks in live play."
+ },
+ "https://dev.to/pocker_head_6643b92bbabab/two-games-in-bevy-in-two-weeks-the-new-editor-is-a-wrong-turn-435k": {
+  "zh_title": "两周用 Bevy 做了两款游戏：新编辑器走错了方向",
+  "zh_oneliner": "作者用 AI 流水线两周内在 Bevy 上做出两款游戏，对照 2026 开源引擎评测的乐观评价，聊了新编辑器在实战里的问题与取舍。",
+  "en_title": "Two games in Bevy in two weeks: the new editor is a wrong turn",
+  "en_oneliner": "The author built two games in Bevy in two weeks with an AI pipeline, and weighs the new editor against the glowing 2026 open-source engine reviews — with a harsher verdict from real use."
+ },
+ "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america": {
+  "zh_title": "读懂 Rockstar 的过去，才能看懂 GTA 6 的现在：它对美国的表态比以往更明确",
+  "zh_oneliner": "研究游戏史的作者回顾 Rockstar 十年来如何谈论美国，从品牌与营销角度解读 GTA 6 背后的文化表达。",
+  "en_title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+  "en_oneliner": "A games-history researcher looks back at a decade of Rockstar talking about America, reading GTA 6's cultural message through the studio's brand and marketing."
+ },
+ "https://www.blendernation.com/2026/12/06/how-to-make-your-first-3d-character-in-blender": {
+  "zh_title": "如何在 Blender 里做你的第一个 3D 角色",
+  "zh_oneliner": "十分钟跟着教程，用默认立方体捏出一个低多边形太空骑士，新手也能直接上手练手。",
+  "en_title": "How to make your first 3D character in Blender",
+  "en_oneliner": "Follow along for ten minutes and turn Blender's default cube into a low-poly space knight — a hands-on first character for beginners."
  }
 }
