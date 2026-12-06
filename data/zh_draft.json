@@ -42052,5 +42052,29 @@
   "zh_oneliner": "用 WebView 把 HTML5 游戏包成 APK 时，音频、屏幕方向和存档最容易出问题，这篇文章逐条列出七个常见坑和各自的修复办法。",
   "en_title": "7 Things That Break When You Turn an HTML5 Game Into an Android APK",
   "en_oneliner": "Wrapping an HTML5 game in an Android WebView often breaks audio, orientation, and saves; this article walks through the seven most common pitfalls and how to fix each one."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/why-most-indie-steam-itchio-capsules-fail-at-184x69px-safe-zones-rec709-grayscale-checks--48cc": {
+  "zh_title": "为什么大多数独立游戏的 Steam 与 itch.io 封面图在 184×69px 下翻车：安全区、Rec.709 灰度检查与自动化 WCAG 审计",
+  "zh_oneliner": "Steam 小胶囊图常被缩到 184×69px，细字和标题在小尺寸下糊成一团，作者给出用 Canvas、Rec.709 亮度与 WCAG 标准自动检测安全区和可读性的方法。",
+  "en_title": "Why Most Indie Steam & itch.io Capsules Fail at 184 69px: Safe Zones, Rec.709 Grayscale Checks & Automated WCAG Audits",
+  "en_oneliner": "Steam's small capsule is often shrunk to 184x69px, where fine lettering and titles turn to mush — the author shows how to catch safe-zone and legibility failures automatically with Canvas, Rec.709 luminance, and WCAG checks."
+ },
+ "https://dev.to/scottbuilds/three-ways-your-browser-games-score-lies-about-how-well-the-player-did-2lf2": {
+  "zh_title": "浏览器游戏的分数在三处撒谎，让玩家觉得被坑了",
+  "zh_oneliner": "最高分只在胜利时更新、结算屏数字自相矛盾等三类计分缺陷，单看代码都合理，一玩就露馅，作者给出复现与修复方法。",
+  "en_title": "Three ways your browser game's score lies about how well the player did",
+  "en_oneliner": "Best scores that only update on a win and end screens whose numbers contradict each other are three score-keeping defects that look fine in code but feel like cheating in play — the author shows how to reproduce and fix each one."
+ },
+ "https://dev.to/vit_anhnguyn_c77b8dbe2/writing-mobile-safe-stylized-cel-shading-inverted-hull-outlines-in-unity-urp-hlsl-vs-godot-4-1f9c": {
+  "zh_title": "写移动端安全的风格化卡通渲染与反向外壳描边：Unity URP HLSL 对比 Godot 4 .gdshader（零贴图）",
+  "zh_oneliner": "桌面显卡上好看的卡通着色器到移动端常掉帧，作者拆解三大性能陷阱，并给出 Unity URP 与 Godot 4 下零贴图的清晰卡通渲染与描边写法。",
+  "en_title": "Writing Mobile-Safe Stylized Cel-Shading & Inverted-Hull Outlines in Unity URP HLSL vs Godot 4 .gdshader (Zero Textures)",
+  "en_oneliner": "Toon shaders that look great on desktop GPUs often tank frame rates on mobile — the author breaks down the three main performance traps and shows zero-texture cel shading and outline techniques for both Unity URP and Godot 4."
+ },
+ "https://dev.to/equalangai/indie-game-steam-localization-store-csv-trailer-srt-4gpp": {
+  "zh_title": "独立游戏 Steam 本地化：商店页、CSV 与预告片字幕",
+  "zh_oneliner": "直接把商店文案或 CSV 字符串表丢进纯文本翻译器，常会弄坏 BBCode 标签、错位占位符，作者讲如何低成本把 Steam 页面、字幕与本地化表一次做到位。",
+  "en_title": "Indie Game Steam Localization: Store, CSV & Trailer SRT",
+  "en_oneliner": "Pasting store copy or CSV string tables into a plain-text translator often breaks BBCode tags and shifts placeholders — the author explains how to localize Steam pages, subtitles, and string tables cheaply and correctly."
  }
 }
