@@ -42352,5 +42352,29 @@
   "zh_oneliner": "教人理解 AI Agent 的游戏 Way of the Agent 开启开发日志，第一周讲了三件事：用小火柴人演绎课程、把第一章改成免费，以及一个只在德语和亚美尼亚语环境下失败的测试。",
   "en_title": "Devlog week 1: a free first chapter, a reward exploit, and a test that failed only in German and Armenian",
   "en_oneliner": "The devlog for Way of the Agent, a game that teaches how AI agents work, opens with three stories from week one: stick-figure scenes that act out each lesson, making the first chapter free, and a test that failed only in German and Armenian."
+ },
+ "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community": {
+  "zh_title": "《Tabletop Simulator》作者声明游戏“零 AI 素材”，回应 2.0 大更新引发的社区质疑",
+  "zh_oneliner": "2.0 更新后社区质疑新内容用了 AI 生成，作者出面澄清全部素材出自真人手工，并谈了团队对 AI 素材的立场。",
+  "en_title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
+  "en_oneliner": "After the 2.0 update raised suspicions of AI-generated content, the creator clarified that every asset was made by human hands and explained the team's stance on AI assets."
+ },
+ "https://dev.to/ai_app_mint69/zero-libraries-0mo-hosting-how-i-built-persona-style-cut-ins-3d-holographic-card-flips-a-0kb-5888": {
+  "zh_title": "零依赖、零月费：用原生 JS 实现 Persona 式过场、全息卡牌翻转与 0KB 自适应 Web Audio 合成器",
+  "zh_oneliner": "作者用 5 天做了个免费每日动漫问答浏览器 RPG，全程零外部 JS 库、零音频文件、托管零成本，分享了 4 个纯浏览器端实现技巧。",
+  "en_title": "Zero Libraries, $0/mo Hosting: How I Built Persona-Style Cut-Ins, 3D Holographic Card Flips & a 0KB Adaptive Web Audio Synth in Vanilla JS",
+  "en_oneliner": "Over five days the author shipped a free daily anime-trivia browser RPG with zero external JS libraries, zero audio files and free hosting, sharing four pure-browser techniques behind its JRPG feel."
+ },
+ "https://dev.to/silvia_games_bb7fad1b7dd4/shipping-two-non-game-android-apps-with-godot-47-what-worked-and-what-bit-me-44en": {
+  "zh_title": "用 Godot 4.7 上架两款非游戏 Android 应用：哪些管用、哪些踩了坑",
+  "zh_oneliner": "一位独立开发者用 Godot 4.7 做了 GPS 测速仪和离线健身记录两款应用并上架 Google Play，复盘了无插件调用 GPS、性能与打包上的得失。",
+  "en_title": "Shipping two non-game Android apps with Godot 4.7: what worked and what bit me",
+  "en_oneliner": "A solo developer shipped two non-game Android apps with Godot 4.7 — a GPS speedometer and an offline workout log — and reviews what worked and what bit them along the way."
+ },
+ "https://dev.to/sdkv15412/structuring-a-static-nextjs-reference-site-for-road-to-area-51-18-mdx-pages-4p0g": {
+  "zh_title": "用静态 Next.js 搭建《Road to Area 51》参考站：18 个 MDX 页面的结构实践",
+  "zh_oneliner": "作者为一款走红的 Roblox 游戏搭了纯静态 Wiki 站，不用后端数据库，分享了类型化 frontmatter 与内容组织的做法。",
+  "en_title": "Structuring a Static Next.js Reference Site for Road to Area 51 (18 MDX Pages)",
+  "en_oneliner": "The author built a fully static Next.js reference site for a breakout Roblox game, sharing how typed frontmatter and 18 MDX pages keep a community wiki lean without a backend."
  }
 }
