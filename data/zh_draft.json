@@ -43282,5 +43282,17 @@
   "zh_oneliner": "一段 Blender 新手视频，讲如何用 HDRI 以最快最简单的方式给场景打光，刚接触 3D 灯光的开发者可以直接照着做。",
   "en_title": "HDRIs for complete beginners",
   "en_oneliner": "A beginner-friendly Blender video showing how to light a scene quickly and easily with an HDRI, a good starting point for developers new to 3D lighting."
+ },
+ "https://80.lv/articles/ex-assassin-s-creed-director-s-horror-game-nightholme-gets-playtest": {
+  "zh_title": "前《刺客信条》总监的恐怖游戏《Nightholme》开启试玩",
+  "zh_oneliner": "12 人 PvEvP 玩法把宇宙恐怖与超自然能力揉在一起，前《刺客信条》总监的新作《Nightholme》开始公开试玩。",
+  "en_title": "Ex-Assassin's Creed Director's Horror Game Nightholme Gets Playtest",
+  "en_oneliner": "A 12-player PvEvP game blending cosmic horror with supernatural abilities, Nightholme — the new horror game from a former Assassin's Creed director — has opened playtesting."
+ },
+ "https://dev.to/dxstudiobizoss/one-person-six-small-games-how-i-ship-mobile-games-solo-j6g": {
+  "zh_title": "一个人，六款小游戏：我是如何独自做手游的",
+  "zh_oneliner": "白天上班、晚上哄睡两个孩子之余独自做手游，作者复盘了今年如何把六款小游戏真正送到玩家手里。",
+  "en_title": "One person, six small games: how I ship mobile games solo",
+  "en_oneliner": "Building mobile games alone between a day job and putting two kids to bed, the author breaks down what shipping six small games solo actually looks like."
  }
 }
