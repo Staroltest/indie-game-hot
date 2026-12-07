@@ -42778,5 +42778,35 @@
   "zh_oneliner": "PocketGamer.biz 编辑团队在本期播客中聊移动游戏直销收入的现状，以及 UGC 平台如何借助 AI 做游戏创作。",
   "en_title": "Mobile gaming's D2C revenue revealed and UGC's AI game creation play | Week in Mobile Games podcast",
   "en_oneliner": "In this episode, the PocketGamer.biz editors discuss mobile gaming's direct-to-consumer revenue and how UGC platforms are using AI for game creation."
+ },
+ "https://www.gcores.com/articles/223206": {
+  "zh_title": "《深空当铺：可能是偷的》免费更新“废料客”12月11日上线，新增弹药复装玩法",
+  "zh_oneliner": "《深空当铺》12月11日迎来免费更新，新增废料客开局与弹药复装系统，玩家可在打烊后亲手制作弹药。",
+  "en_title": "\"Deep Space Pawnshop: Possibly Stolen\" Free \"Scrap Dealer\" Update Arrives December 11 with Ammo Reloading",
+  "en_oneliner": "Deep Space Pawnshop's free update lands December 11, adding a scrap-dealer start and an ammo-reloading system for crafting shells after closing time."
+ },
+ "https://www.gcores.com/articles/223209": {
+  "zh_title": "《守望先锋》公布新输出英雄“哈德逊”，《猪猪侠》联动即将到来",
+  "zh_oneliner": "《守望先锋》第 6 赛季 12 月 9 日上线，新输出英雄哈德逊登场，并确认与《猪猪侠》展开联动。",
+  "en_title": "Overwatch Reveals New Damage Hero Hudson and a GG Bond Crossover",
+  "en_oneliner": "Overwatch Season 6 launches December 9 with new damage hero Hudson, plus a crossover with Chinese animated hero GG Bond on the way."
+ },
+ "https://www.indiedb.com/games/end-of-corridor/news/were-nominated-for-indie-of-the-year-meet-the-candle-duel": {
+  "zh_title": "《走廊尽头》入围 IndieDB 2026 年度独立游戏，公开烛光对决玩法",
+  "zh_oneliner": "地牢探索游戏《走廊尽头》入围 IndieDB 2026 年度独立游戏评选，同步公开了卡牌与蜡烛结合的烛光对决新玩法。",
+  "en_title": "We're nominated for Indie of the Year! Meet the Candle Duel",
+  "en_oneliner": "End of Corridor is up for IndieDB's 2026 Indie of the Year, and the team revealed the Candle Duel, a card-and-candle board game coming to the dungeon."
+ },
+ "https://www.indiedb.com/games/super-score/news/v013-expanded-character-customization-game-feel-improvements": {
+  "zh_title": "《Super Score》v0.1.3 上线：扩展角色自定义并优化游戏手感",
+  "zh_oneliner": "《Super Score》v0.1.3 更新上线，新增 15 款外观与发型自定义，并通过镜头倾斜与疾跑风效打磨游戏手感。",
+  "en_title": "v0.1.3 build now live! Expanded character customization & Game Feel improvements",
+  "en_oneliner": "Super Score v0.1.3 adds 15 new outfit and hair options and polishes game feel with camera tilt and sprint wind effects."
+ },
+ "https://dev.to/kalakal/one-game-pin-one-durable-object-building-a-tv-party-quiz-on-cloudflare-workers-49li": {
+  "zh_title": "一个游戏 PIN、一个 Durable Object：用 Cloudflare Workers 做电视派对问答游戏",
+  "zh_oneliner": "一篇实战分享：如何用一个游戏 PIN 与一个 Durable Object，在 Cloudflare Workers 上搭建电视大屏问答游戏，手机扫码即可参与。",
+  "en_title": "One game PIN, one Durable Object: building a TV party quiz on Cloudflare Workers",
+  "en_oneliner": "A hands-on walkthrough of building a TV party quiz on Cloudflare Workers with one game PIN and one Durable Object, where phones join by scanning a code."
  }
 }
