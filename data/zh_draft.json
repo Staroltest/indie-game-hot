@@ -44188,5 +44188,17 @@
   "zh_title": "Zynga 首席产品官：我的工作就是天天被人说不",
   "zh_oneliner": "Zynga 首席产品官 Scott Koenigsberg 谈游戏公司为什么需要 CPO、AI 会不会压缩产品经理的工作，以及他为什么从不强推自己的意见。",
   "en_oneliner": "Zynga CPO Scott Koenigsberg explains why a games company needs a CPO, whether AI shrinks the PM job, and why he never overrules his studios even when he disagrees."
+ },
+ "https://dev.to/yaotao3000/how-to-build-a-2d-top-down-controller-follow-camera-in-godot-4-mit-free-project-18n8": {
+  "zh_title": "在 Godot 4 中搭建 2D 俯视角角色控制器与跟随相机（附 MIT 开源项目）",
+  "zh_oneliner": "从碰撞滑动、斜向匀速这些细节讲起，手把手做一个带跟随相机的 2D 俯视角控制器，附完整开源工程可直接拿去改。",
+  "en_title": "How to Build a 2D Top-Down Controller & Follow Camera in Godot 4 (MIT Free Project)",
+  "en_oneliner": "A hands-on walkthrough of building a 2D top-down controller with a follow camera in Godot 4, covering collision sliding and diagonal speed, with the full MIT-licensed project included."
+ },
+ "https://www.blendernation.com/2026/12/07/fyr-baker-high-to-low-poly-texture-baking-inside-blender": {
+  "zh_title": "Fyr Baker：在 Blender 内完成高模到低模的贴图烘焙",
+  "zh_oneliner": "在 Blender 里把高模细节烘焙到低模贴图上，让轻量模型保留重型模型的外观，新版 1.2.5 功能一览。",
+  "en_title": "Fyr Baker: high to low poly texture baking inside Blender",
+  "en_oneliner": "Bake high-poly detail into low-poly textures without leaving Blender, so a light mesh keeps the look of the heavy one — an overview of what's new in 1.2.5."
  }
 }
