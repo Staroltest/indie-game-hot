@@ -43312,5 +43312,23 @@
   "zh_oneliner": "开发者透露《女神异闻录 4 Revival》登陆 Switch 2 的时间比预期晚，移植过程一度艰难到差点放弃，好在最终还是来了。",
   "en_title": "Atlus Nearly Gave Up On Porting Persona 4 Revival To The Switch 2",
   "en_oneliner": "Atlus developers explain why Persona 4 Revival is arriving on Switch 2 later than expected — the port was so difficult they nearly gave up on it."
+ },
+ "https://www.indiedb.com/games/dreamweaver/news/two-right-answers-and-a-job-offer": {
+  "en_title": "Two Right Answers and a Job Offer",
+  "zh_oneliner": "《Dreamweaver》的新机制：八个摊位提供可选的三题面试，答对两道招聘方当场发 Offer，接不接由你，回来 Offer 还在。",
+  "zh_title": "答对两道题就拿到工作 Offer",
+  "en_oneliner": "Dreamweaver adds an optional three-question job interview at eight booths: get two right and the recruiter offers you the job on the spot, and the offer still stands if you come back later."
+ },
+ "https://dev.to/chaodong_wen_43e1a29635c8/why-we-ripped-every-2d-shop-modal-out-of-our-threejs-rapier3d-browser-roguelike-ake": {
+  "en_title": "Why We Ripped Every 2D Shop Modal Out of Our Three.js + Rapier3D Browser Roguelike",
+  "zh_oneliner": "作者复盘浏览器 3D Roguelike《Emberforge》的迭代：扁平弹窗会打断 WebGL 氛围，干脆把商店做进 3D 世界里，Three.js + Rapier3D 全程零安装即玩。",
+  "zh_title": "为什么我们把浏览器 Roguelike 里的 2D 商店弹窗全拆了",
+  "en_oneliner": "A devlog on rebuilding the shop of browser roguelike Emberforge inside the 3D world instead of flat 2D modals, keeping the Three.js + Rapier3D dungeon atmospheric and instantly playable."
+ },
+ "https://www.pocketgamer.biz/turkiye-power-panel-spyke-agave-heron-pgc-london": {
+  "en_title": "Spyke, Agave and Heron founders join Akin Babayigit for Turkish Power panel at PGC London",
+  "zh_oneliner": "Spyke、Agave 与 Heron 三家土耳其手游公司的创始人将与知名投资人 Akin Babayigit 同台，在 1 月 18–19 日的 PGC 伦敦上聊土耳其手游出海。",
+  "zh_title": "土耳其手游三巨头创始人齐聚 PGC 伦敦“土耳其力量”圆桌",
+  "en_oneliner": "Founders of three leading Turkish mobile studios — Spyke, Agave and Heron — join investor Akin Babayigit for a Turkish Power panel at Pocket Gamer Connects London on January 18–19."
  }
 }
