@@ -43906,5 +43906,71 @@
   "en_title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
   "zh_oneliner": "初看难以入手，玩进去却不断露出隐藏深度，评测认为这款 FPS 的系统与悬念都在持续叠加，越玩越有料。",
   "zh_title": "评测：《Guns of Eschaton》：系统层层叠加、悬念不断生长的游戏世界"
+ },
+ "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design": {
+  "zh_title": "“延期一年的游戏通常会变得更糟”——EA 老将 Bing Gordon 与 Danny Bilson 谈 GTA 6、Saints Row 与游戏设计的永恒价值",
+  "zh_oneliner": "两位 EA 老将聊延期为何往往让游戏更糟，以及毕业生入行、好莱坞式制作模式和 AI 工具对游戏制作的影响。",
+  "en_title": "\"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design",
+  "en_oneliner": "Two EA veterans explain why year-long delays usually make games worse, and discuss breaking into the industry, Hollywood-style production, and how AI tools will shape game making."
+ },
+ "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry": {
+  "zh_title": "英国政府启动调查，征求意见如何“最好地支持”游戏开发者，包括中小型独立工作室",
+  "zh_oneliner": "英国议会数字文化媒体体育委员会发起调查，公开征集游戏从业者意见，探讨如何扶持包括独立工作室在内的游戏产业。",
+  "en_title": "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
+  "en_oneliner": "The UK Parliament's DCMS Committee has opened an inquiry asking game developers — including small and independent studios — how the government can best support the industry."
+ },
+ "https://dev.to/raito777/i-built-a-flight-recorder-for-my-games-socketio-traffic-40lm": {
+  "zh_title": "我给游戏的 Socket.IO 流量做了一个“黑匣子”",
+  "zh_oneliner": "多人浏览器游戏总出同步问题却查不出原因，作者索性给 Socket.IO 流量做了个飞行记录仪，把每次故障前的通信都留下来复盘。",
+  "en_title": "I built a flight recorder for my game's Socket.IO traffic",
+  "en_oneliner": "A multiplayer browser game's sync bugs kept leaving only stack traces behind, so its developer built a flight recorder for Socket.IO traffic to capture what led up to each failure."
+ },
+ "https://dev.to/mapbox/quickstart-setting-up-the-mapbox-unity-sdk-13pp": {
+  "zh_title": "快速上手：配置 Mapbox Unity SDK",
+  "zh_oneliner": "Mapbox 官方工程师手把手带你把 SDK 接进 Unity 项目，十分钟内在屏幕上跑出第一张地图，并讲清新版与 v2 的区别。",
+  "en_title": "Quickstart: Setting up the Mapbox Unity SDK",
+  "en_oneliner": "A Mapbox engineer walks through adding the Unity SDK to a project and getting a first map on screen in about ten minutes, plus what changed since v2."
+ },
+ "https://dev.to/cutefontgen/middle-word-vs-betweenle-how-alphabetical-dictionary-distance-puzzles-work-3j61": {
+  "zh_title": "Middle Word 对决 Betweenle：按字母顺序猜词的解谜玩法是怎么运作的",
+  "zh_oneliner": "这类文字游戏不考字母本身，而是考位置：靠猜测词在词典顺序中的前后与距离，一步步缩小范围找到目标词。",
+  "en_title": "Middle Word vs. Betweenle: How Alphabetical Dictionary Distance Puzzles Work",
+  "en_oneliner": "These word games quiz position, not letters: each guess reveals only where it lands in dictionary order, and the range shrinks until the hidden word is found."
+ },
+ "https://dev.to/yaotao3000/how-to-build-a-2d-combat-loop-with-i-frames-hit-feedback-in-godot-4-mit-free-project-1o7f": {
+  "zh_title": "用 Godot 4 搭建 2D 战斗循环：无敌帧与受击反馈（附 MIT 开源项目）",
+  "zh_oneliner": "一个 Godot 4.6 实战练习：用计时窗口实现无敌帧与受击反馈，附 MIT 开源的三连击训练项目，照着就能改进自己的游戏。",
+  "en_title": "How to Build a 2D Combat Loop with I-Frames & Hit Feedback in Godot 4 (MIT Free Project)",
+  "en_oneliner": "A hands-on Godot 4.6 drill for building a 2D combat loop with i-frames and hit feedback, with an MIT-licensed three-hit practice project to adapt."
+ },
+ "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy": {
+  "zh_title": "Windows 终于会告诉你，是哪个程序挡着你删文件夹了",
+  "zh_oneliner": "文件夹删不掉时系统将直接点名占用它的程序，告别再也找不到罪魁祸首的烦恼。",
+  "en_title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
+  "en_oneliner": "Windows will soon name the app blocking your folder deletion, so you can finally see which program is getting in the way."
+ },
+ "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety": {
+  "zh_title": "Intel 13 代与 14 代 CPU 确认又有新问题，这次好在不会烧芯片",
+  "zh_oneliner": "新问题出在超线程上，目前还没有修复方案，不过至少不像之前那样会损坏芯片。",
+  "en_title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
+  "en_oneliner": "The new issue affects Hyper-Threading and currently has no fix, though thankfully it won't kill the chip like earlier defects."
+ },
+ "https://www.blendernation.com/2026/12/07/smartundo-undo-only-whats-selected": {
+  "zh_title": "SmartUndo+：只撤销选中的内容",
+  "zh_oneliner": "这款 Blender 插件让撤销只作用于当前选中的对象，不再一次撤回整个线性撤销栈上的所有操作。",
+  "en_title": "SmartUndo+: Undo Only What’s Selected",
+  "en_oneliner": "This Blender add-on undoes only what's selected, so one step no longer rolls back everything on the linear undo stack."
+ },
+ "https://www.nintendolife.com/news/2026/12/uk-charts-rayman-makes-an-honest-start-but-its-not-enough-to-trouble-the-big-boys": {
+  "zh_title": "英国周榜：Rayman 开局尚可，但还撼动不了榜首大佬",
+  "zh_oneliner": "新版 Rayman 首周表现中规中矩，榜单前列依然是熟悉的面孔，GTA 6 继续领跑。",
+  "en_title": "UK Charts: Rayman Makes An Honest Start, But It's Not Enough To Trouble The Big Boys",
+  "en_oneliner": "The new Rayman had a decent first week, but the top of the UK chart is still familiar territory, with GTA 6 leading the pack."
+ },
+ "https://www.pocketgamer.biz/uk-opens-inquiry-into-funding-child-safety-and-talent-in-the-local-games-sector": {
+  "zh_title": "英国启动调查，聚焦本地游戏产业的资金、儿童安全与人才",
+  "zh_oneliner": "英国议会委员会就本地游戏产业展开调查，评估如何在资金、儿童安全与人才培养上提供支持，独立工作室同样在关注范围内。",
+  "en_title": "UK opens inquiry into funding, child safety and talent in the local games sector",
+  "en_oneliner": "A UK parliamentary committee has opened an inquiry into funding, child safety and talent in the local games sector, assessing how to support the industry including its independent studios."
  }
 }
