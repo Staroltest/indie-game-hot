@@ -98,6 +98,9 @@
   {
    "category_hint": "industry",
    "id": "chuapp",
+   "link_exclude": [
+    "article/291825.html"
+   ],
    "name": "触乐",
    "tier": "T3",
    "url": "https://www.chuapp.com/feed"

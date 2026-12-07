@@ -44104,5 +44104,17 @@
   "zh_oneliner": "Steam 上的 AI 披露含糊到近乎无用，作者认为这恐怕正是目的所在。",
   "en_title": "EA says its Iron Man game 'may have' used generative AI, and I'm pretty sure that means it did",
   "en_oneliner": "The AI disclosure on Steam is vague to the point of uselessness — and the author argues that's probably the point."
+ },
+ "https://dev.to/yaotao3000/5-free-mit-licensed-godot-46-systems-you-can-drop-into-a-2d-rpg-world-map-shop-dialogue-48eg": {
+  "zh_title": "5 套免费 MIT 协议的 Godot 4.6 系统，可直接放进 2D RPG（世界地图、商店、对话、战斗、暂停菜单）",
+  "zh_oneliner": "五套可独立运行的 Godot 4.6 RPG 系统全部 MIT 开源，涵盖世界地图、商店、对话、战斗与暂停菜单，下载解压导入就能直接跑起来改。",
+  "en_title": "5 Free MIT-Licensed Godot 4.6 Systems You Can Drop Into a 2D RPG (World Map, Shop, Dialogue, Combat, Pause Menu)",
+  "en_oneliner": "Five standalone, MIT-licensed Godot 4.6 RPG systems covering world map, shop, dialogue, combat and pause menu — download, import and run them as-is, then adapt."
+ },
+ "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio": {
+  "zh_title": "《光环》联合创始人、“士官长之父” Marcus Lehto 有意与动视新工作室聊聊",
+  "zh_oneliner": "《光环》联合创始人兼美术总监 Marcus Lehto 表示，愿意与接手该系列的动视新工作室交流。",
+  "en_title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
+  "en_oneliner": "Halo co-creator and art director Marcus Lehto says he is open to talking with the Activision studio now stewarding the series."
  }
 }
