@@ -43534,5 +43534,71 @@
   "zh_oneliner": "一篇 Godot 4 教程，用同一段 GDScript 方法串起买东西、扣钱、货架归零与篮子加一，讲清商店补货与订单系统的做法，还附 MIT 开源项目。",
   "en_title": "How to Build a Shop & Inventory System with Restock & Orders in Godot 4 (MIT Free Project)",
   "en_oneliner": "A Godot 4 tutorial showing how one GDScript method ties together buying, wallet changes, shelf stock, and basket updates — covering shop restock and order systems, with a free MIT-licensed project included."
+ },
+ "https://indiegamesplus.com/whisper-of-the-house-review-2": {
+  "zh_title": "在《Whisper of the House》中帮人整理行囊",
+  "zh_oneliner": "致敬《Unpacking》的治愈整理游戏评测：把物品从箱子里取出、放回它们该在的位置，慢节奏里藏着人情味。",
+  "en_title": "Help people with their unpacking in ‘Whisper of the House’",
+  "en_oneliner": "A cozy unpacking game in the spirit of Unpacking: take things out of boxes and put them where they belong, in a slow, warm review of Whisper of the House."
+ },
+ "https://www.gcores.com/radios/221865": {
+  "zh_title": "地下城主的魔物书丨第三页：迷宫里的饭",
+  "zh_oneliner": "机核播客新一期聊《迷宫饭》里的怪物设定：从九井谅子的融合兽讲起，拆解奇幻文本里怪物的源起与演变。",
+  "en_title": "The Dungeon Master’s Monster Book, Page 3: Delicious in Dungeon",
+  "en_oneliner": "A Gcores radio episode on the monsters of Delicious in Dungeon, tracing how Ryoko Kui’s chimera-like creatures evolved in fantasy writing."
+ },
+ "https://dev.to/irfan_sadidhrubo_17015b7/your-brain-feels-tired-try-a-5-minute-reset-2fod": {
+  "zh_title": "大脑累了？试试 5 分钟重启法",
+  "zh_oneliner": "写给久坐开发者的短休息指南：离开屏幕一分钟，深呼吸、喝水、活动肩膀，用 5 分钟给大脑清缓存。",
+  "en_title": "Your brain feels tired? Try a 5-minute reset",
+  "en_oneliner": "A short reset routine for tired developers: step away from the screen, breathe, drink water, stretch, and give your brain five minutes to clear."
+ },
+ "https://dev.to/sam_grg_8d2507373f8d96b88/how-i-built-an-interactive-3d-ice-age-sea-level-explorer-with-webgl-iei": {
+  "zh_title": "我如何用 WebGL 做了一个交互式冰河期海平面 3D 探索器",
+  "zh_oneliner": "用 WebGL 还原两万年前旧金山湾从河谷变海湾的过程：交互式 3D 地形让读者直观看到海平面上升如何改写地貌。",
+  "en_title": "How I Built an Interactive 3D Ice-Age Sea-Level Explorer with WebGL",
+  "en_oneliner": "An interactive 3D WebGL terrain explorer showing how rising seas turned the San Francisco Bay from a river valley into a bay 20,000 years ago."
+ },
+ "https://dev.to/apps66/inspecting-unity-fsb5-wwise-bnk-and-switch-bfstm-headers-in-64-kb-of-browser-memory-2026-46a3": {
+  "zh_title": "在 64 KB 浏览器内存里解析 Unity FSB5、Wwise BNK 与 Switch BFSTM 文件头（2026）",
+  "zh_oneliner": "只要读 64 KB 文件头就能看清 Unity、Wwise 与 Switch 音频包的结构：模组作者不必再盲目上传 200 MB 的整包。",
+  "en_title": "Inspecting Unity FSB5, Wwise BNK, and Switch BFSTM Headers in 64 KB of Browser Memory (2026)",
+  "en_oneliner": "You only need 64 KB of a file’s header to inspect Unity, Wwise, and Switch audio banks in the browser, with no more uploading 200 MB game banks blind."
+ },
+ "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review": {
+  "zh_title": "Maono PD200W 麦克风评测",
+  "zh_oneliner": "一支无线麦克风能做到这个音质、这个价位，确实出人意料：PC Gamer 评测 Maono PD200W。",
+  "en_title": "Maono PD200W review",
+  "en_oneliner": "A wireless mic that sounds this good at this price is a surprise: PC Gamer reviews the Maono PD200W."
+ },
+ "https://www.pocketgamer.biz/almedia-surpasses-1bn-in-revenue-for-2026": {
+  "zh_title": "Almedia 2026 年收入突破 10 亿美元",
+  "zh_oneliner": "创立六年的柏林公司 Almedia 靠 Freecash 等产品在 2026 年收入破 10 亿美元，创下新的里程碑。",
+  "en_title": "Almedia surpasses $1bn in revenue for 2026",
+  "en_oneliner": "Berlin-based Almedia passed $1 billion in revenue in 2026, six years after its founding, marking a major milestone for the Freecash developer."
+ },
+ "https://mobilegamer.biz/playrix-quietly-slashes-workforce-as-it-aims-to-get-from-4500-staff-to-under-900": {
+  "zh_title": "Playrix 悄然裁员，目标从 4500 人缩减至不足 900 人",
+  "zh_oneliner": "曾在 2022 年达到 4500 人的 Playrix 正在持续裁员，10 月又进行了一轮，目标是把团队压缩到 900 人以下。",
+  "en_title": "Playrix quietly slashes workforce as it aims to get from 4,500 staff to under 900",
+  "en_oneliner": "Playrix, which employed 4,500 people in 2022, is quietly cutting staff, with another round in October, aiming to get under 900."
+ },
+ "https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-of-sorrow-play-a-plant-in-caves-of-qud-diaspora-and-sharpshoot-with-six-hands-in-guns-of-eschaton": {
+  "zh_title": "本周 PC 游戏：扬帆《丝之歌》的悲恸之海，在《Caves of Qud: Diaspora》里扮演一株植物，用六只手在《Guns of Eschaton》中神射",
+  "zh_oneliner": "RPS 本周游戏推荐：出海探索《丝之歌》的悲恸之海、在《Caves of Qud: Diaspora》当一株植物、再去《Guns of Eschaton》体验六手神枪手。",
+  "en_title": "This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton",
+  "en_oneliner": "RPS's weekly PC games roundup: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton."
+ },
+ "https://80.lv/articles/add-realistic-liquid-effects-to-any-3d-surface-with-this-tool": {
+  "zh_title": "用这款工具给任意 3D 表面加上逼真的液体效果",
+  "zh_oneliner": "程序化液体工具 Drippy：逐帧可调的液体效果，能贴到任意 3D 表面上，适合想给场景加水渍、流淌感的开发者。",
+  "en_title": "Add Realistic Liquid Effects To Any 3D Surface With This Tool",
+  "en_oneliner": "Drippy is a procedural liquid-effects tool that adds realistic, frame-by-frame scrubbable liquid to any 3D surface."
+ },
+ "https://dev.to/xuanxu_yin_fa285069a81930/i-built-extreme-demon-packs-a-free-browser-card-pack-3x3-roguelike-for-geometry-dash-fans-4hde": {
+  "zh_title": "我做了 Extreme Demon Packs：给 Geometry Dash 粉丝的免费浏览器卡包与 3x3 Roguelike",
+  "zh_oneliner": "围绕 Geometry Dash 极限恶魔榜单做的免费浏览器小游戏：开 5 张卡包、玩 3x3 Roguelike，作者分享了开发过程。",
+  "en_title": "I built Extreme Demon Packs — a free browser card pack & 3x3 roguelike for Geometry Dash fans",
+  "en_oneliner": "A free browser card-pack and 3x3 roguelike built around Geometry Dash's Extreme Demon list, with free five-card packs and a devlog from its maker."
  }
 }
