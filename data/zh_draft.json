@@ -43840,5 +43840,71 @@
   "zh_oneliner": "作者花四年用 C 与 SH-2 汇编做 Sega 32X 游戏，音效引擎卡了数月后改用 Kiro 的规约驱动开发重写了它，还顺手压缩了 ROM 并做了个内容编辑器。",
   "en_title": "From zero to game dev hero using Kiro",
   "en_oneliner": "After four years building a Sega 32X game in C and SH-2 assembly, the author rebuilt a long-stuck sound engine with Kiro's spec-driven workflow, then compressed the ROM and built a content editor."
+ },
+ "https://80.lv/articles/aseprite-gets-blender-like-3d-editor-with-this-new-tool": {
+  "en_oneliner": "A new tool brings Blender-style 3D editing to pixel-art staple Aseprite, letting you paint and unwrap your models too.",
+  "en_title": "Aseprite Gets Blender-Like 3D Editor With This New Tool",
+  "zh_oneliner": "一款新工具给像素画神器 Aseprite 加上了 3D 编辑能力，模型还能直接上色和展 UV，像素美术的工作流又多了一种玩法。",
+  "zh_title": "Aseprite 新工具带来类似 Blender 的 3D 编辑器"
+ },
+ "https://aws.amazon.com/blogs/gametech/scale-your-game-playtesting-and-protect-your-ip-with-amazon-gamelift-streams-and-amazon-bedrock": {
+  "en_oneliner": "AWS guidance for scalable playtesting and QA lets studios upload builds, stream them to testers in the browser, protect prerelease IP, and analyze player feedback at scale with generative AI.",
+  "en_title": "Scale your game playtesting and protect your IP with Amazon GameLift Streams and Amazon Bedrock",
+  "zh_oneliner": "AWS 的可扩展测试与 QA 指南让工作室把构建上传云端、在浏览器里串流给测试员，预发布 IP 不外泄，还能用生成式 AI 大规模分析玩家反馈。",
+  "zh_title": "用 Amazon GameLift Streams 与 Bedrock 扩展游戏测试规模并保护 IP"
+ },
+ "https://dev.to/ahmedsultan3707/kintara-revisited-what-a-free-player-actually-gets-in-december-2026-5c50": {
+  "en_oneliner": "A hands-on look at what a free player actually gets in the Solana-based browser MMO Kintara, with the 1,000 $KINS gate still in place, and the updates since October.",
+  "en_title": "Kintara Revisited: What a Free Player Actually Gets in December 2026",
+  "zh_oneliner": "作者实测了零 $KINS 免费账号在 Solana 链游 Kintara 里的体验，1,000 代币门槛仍在，顺带盘点了十月以来的更新。",
+  "zh_title": "Kintara 再探：2026 年 12 月免费玩家到底能玩到什么"
+ },
+ "https://dev.to/aplusgamesstudio/trivia-and-quiz-game-development-cost-in-2026-3eem": {
+  "en_oneliner": "A single-player quiz with ads runs about $5,000–$20,000, an online head-to-head version $25,000–$70,000 — this cost breakdown by scope and timeline shows where the money really goes.",
+  "en_title": "Trivia and Quiz Game Development Cost in 2026",
+  "zh_oneliner": "单机问答带广告约 5 千到 2 万美元，带对战与排行榜的联机版 2.5 万到 7 万美元，文章按规模拆了预算带与工期，提醒题库、公平性与并发才是花钱的大头。",
+  "zh_title": "2026 年问答与 trivia 游戏开发成本"
+ },
+ "https://dev.to/member_ecae9f8e/godot-4-2d-sprite-sheet-pipeline-fixing-blurry-pixels-foot-sliding-pivots-and-loop-jitter-in-3jho": {
+  "en_oneliner": "Fuzzy edges, foot-sliding pivots and a one-frame hitch at the end of a walk cycle usually come from the export and import boundary, not Godot itself — this checklist walks through the exact sprite-sheet pipeline fixes.",
+  "en_title": "Godot 4 2D Sprite Sheet Pipeline: Fixing Blurry Pixels, Foot-Sliding Pivots, and Loop Jitter in AnimatedSprite2D",
+  "zh_oneliner": "把透明 PNG 精灵表导进 Godot 4 常遇到边缘发糊、原地滑步、走路循环末尾卡一帧，这篇按清单讲清了导入设置与 AnimatedSprite2D 的正确姿势。",
+  "zh_title": "Godot 4 二维精灵表管线：修掉模糊像素、滑步支点与循环抖动"
+ },
+ "https://www.indiedb.com/games/beyond-the-walls-of-valdoria/news/beyond-the-walls-of-valdoria-progress-toward-v03": {
+  "en_oneliner": "The v0.3 update is on its way: organic zombie hordes spreading across valleys and forests, better rock and iron mining, smoother horizon fog, and 60 FPS proximity optimizations.",
+  "en_title": "Beyond the Walls of Valdoria — Progress Toward v0.3",
+  "zh_oneliner": "v0.3 更新在路上了：有机扩散的僵尸群会漫过山谷与森林，采矿、远景雾效都做了改进，近距离还有 60 帧优化。",
+  "zh_title": "《Beyond the Walls of Valdoria》v0.3 进展"
+ },
+ "https://www.indiedb.com/games/damning-details/news/guide-six-tips-for-solving-cases-in-damning-details": {
+  "en_oneliner": "A hands-on guide for new detectives: what the briefing puzzle gives you, how Intuition points you to evidence, and why Notes and History are worth using.",
+  "en_title": "Guide: six tips for solving cases in Damning Details",
+  "zh_oneliner": "一份给侦探新手的实战指南，讲简报谜题怎么读、直觉系统如何提示搜查与举证，以及笔记与历史记录为什么值得用。",
+  "zh_title": "攻略：破案游戏《Damning Details》的六个破案技巧"
+ },
+ "https://www.indiedb.com/games/dbzee/news/old-ui-vs-new-ui-the-whole-interface-rebuilt": {
+  "en_oneliner": "DBZee rebuilt its whole UI — bigger, cleaner, and made for phones as well as desktop — with old-versus-new shots to compare.",
+  "en_title": "Old UI vs new UI: the whole interface rebuilt",
+  "zh_oneliner": "DBZee 把整个界面推倒重做，更大更干净，还同时适配手机与桌面，作者放出了新旧界面对照。",
+  "zh_title": "旧 UI 对比新 UI：整个界面重做了"
+ },
+ "https://www.indiedb.com/games/moonbound/news/moonbound-update-the-moonwell-white-wings-and-eight-new-languages": {
+  "en_oneliner": "This update adds a 50-floor climb down the Moonwell in Tavarin Meadows, soft white wings in the Moon Market, and eight new languages including Japanese, Korean and Chinese.",
+  "en_title": "Moonbound update: the Moonwell, White Wings and eight new languages",
+  "zh_oneliner": "这次更新在 Tavarin 草甸挖了一口 50 层的月亮井，月亮集市添了柔软的白翅膀，游戏还新增日、韩、中等八种语言。",
+  "zh_title": "Moonbound 更新：月亮井、白翅膀与八种新语言"
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island": {
+  "en_oneliner": "The Switch 2 version of Coral Island is an addictive, well-written farm sim in the Stardew Valley mould, with a few hiccups along the way.",
+  "en_title": "Review: Coral Island (Switch 2) - An Addictive, Well-Written Farm Sim With A Few Hiccups",
+  "zh_oneliner": "Switch 2 版《珊瑚岛》继承了星露谷式种田的舒适感，写得动人、容易沉迷，评测也点出了几处小毛病。",
+  "zh_title": "评测：《珊瑚岛》（Switch 2）：令人上瘾、文笔出色的农场模拟，小有瑕疵"
+ },
+ "https://www.pcgamer.com/games/fps/guns-of-eschaton-review": {
+  "en_oneliner": "Impossible at first glance, but it reveals hidden depths along the way — a game world whose systems keep stacking and whose intrigue keeps growing.",
+  "en_title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
+  "zh_oneliner": "初看难以入手，玩进去却不断露出隐藏深度，评测认为这款 FPS 的系统与悬念都在持续叠加，越玩越有料。",
+  "zh_title": "评测：《Guns of Eschaton》：系统层层叠加、悬念不断生长的游戏世界"
  }
 }
