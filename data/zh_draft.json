@@ -43042,5 +43042,11 @@
   "zh_oneliner": "Unity 6.6.12f1 修复了 XR 焦点恢复与特定立体渲染配置下的 UI Toolkit 渲染问题，作者附上一份给 Quest 开发者的回归测试清单。",
   "en_title": "Unity 6.6.12f1: Two XR Bugs Worth Testing on Meta Quest",
   "en_oneliner": "Unity 6.6.12f1 fixes an XR focus-recovery issue and a UI Toolkit rendering problem in a specific stereo-rendering setup, with a practical regression-testing checklist for Quest developers."
+ },
+ "https://indienova.com/indie-game-news/oral-history-of-chinese-games-series-20-xuwei": {
+  "zh_title": "中国游戏口述史系列20：成都游戏的《西天取经》——徐伟老师访谈",
+  "zh_oneliner": "徐伟老师回顾 1992 年起参与《西天取经》《齐天大圣》开发、创办斯普软件的经历，聊成都早期游戏开发的来龙去脉。",
+  "en_title": "Oral History of Chinese Games, Part 20: The Journey to the West of Chengdu Games — An Interview with Xu Wei",
+  "en_oneliner": "Xu Wei looks back on developing Journey to the West and The Monkey King in Chengdu from 1992 onward and founding Sipu Software, tracing the roots of the city's early game scene."
  }
 }
