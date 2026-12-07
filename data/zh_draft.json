@@ -43972,5 +43972,47 @@
   "zh_oneliner": "英国议会委员会就本地游戏产业展开调查，评估如何在资金、儿童安全与人才培养上提供支持，独立工作室同样在关注范围内。",
   "en_title": "UK opens inquiry into funding, child safety and talent in the local games sector",
   "en_oneliner": "A UK parliamentary committee has opened an inquiry into funding, child safety and talent in the local games sector, assessing how to support the industry including its independent studios."
+ },
+ "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry": {
+  "zh_title": "英国政府启动游戏产业现状调查",
+  "zh_oneliner": "英国议会数字文化媒体体育特别委员会启动调查，征集业界意见，研究如何支持游戏产业继续发挥经济、文化与技术贡献。",
+  "en_title": "UK Government launches enquiry into the state of the games industry",
+  "en_oneliner": "The UK Parliament's Digital, Culture, Media and Sport Select Committee has opened an inquiry into the state of the games industry, calling for evidence on how it can keep contributing economically, culturally and technologically."
+ },
+ "https://dev.to/andystanly/the-verse-of-the-day-archive-a-reading-habit-instead-of-a-feed-1032": {
+  "zh_title": "每日经文存档：把阅读习惯从信息流里拿回来",
+  "zh_oneliner": "作者做了一个可按需查阅的每日经文存档，聊为什么主动去查比被动接收推送更适合需要思考的阅读习惯。",
+  "en_title": "The Verse of the Day Archive: A Reading Habit Instead of a Feed",
+  "en_oneliner": "The author built a searchable Verse of the Day archive and explains why looking something up on purpose serves reflective reading better than letting a feed decide what you see."
+ },
+ "https://dev.to/member_ecae9f8e/unity-2d-sprite-sheet-import-pipeline-eliminating-blurry-sprites-green-halos-and-floating-pivots-4db0": {
+  "zh_title": "Unity 2D 精灵表导入管线：自动消除模糊、绿边与漂移轴心",
+  "zh_oneliner": "一套自动化导入流程，批量统一几十张动画精灵表的导入设置，解决像素画模糊、透明边缘绿晕和轴心错位这三类常见问题。",
+  "en_title": "Unity 2D Sprite Sheet Import Pipeline: Eliminating Blurry Sprites, Green Halos, and Floating Pivots Automatically",
+  "en_oneliner": "An automated import pipeline that applies consistent settings across dozens of animation sprite sheets, fixing blurry pixel art, green halos on transparent edges, and misaligned pivots."
+ },
+ "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads": {
+  "zh_title": "PlayStation Store：2026 年 11 月下载榜",
+  "zh_oneliner": "11 月 PS5 美欧下载榜由《GTA VI》领跑，免费榜则是《使命召唤：战区》登顶，可对照看看大作发售后的榜单走势。",
+  "en_title": "PlayStation Store: November 2026’s top downloads",
+  "en_oneliner": "Grand Theft Auto VI topped the PS5 download charts in the US and EU in November, while Call of Duty Warzone led the free-to-play list — a useful snapshot of post-launch chart momentum."
+ },
+ "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard": {
+  "zh_title": "暴雪确认 2027 年停办 BlizzCon，2028 年 11 月回归",
+  "zh_oneliner": "暴雪宣布 2027 年不办 BlizzCon，下一届定于 2028 年 11 月 18–19 日，中间空出一年。",
+  "en_title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+  "en_oneliner": "Blizzard will skip BlizzCon in 2027 and bring the fan convention back on 18-19 November 2028, leaving a one-year gap."
+ },
+ "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man": {
+  "zh_title": "EA《钢铁侠》的 Steam 生成式 AI 声明含糊其辞：称“可能用过”",
+  "zh_oneliner": "EA 在 Steam 上对《漫威钢铁侠》是否使用生成式 AI 的披露模棱两可，只说“可能用过”，给开发者提了个醒：AI 使用声明写不清楚会引来质疑。",
+  "en_title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+  "en_oneliner": "EA's Steam disclosure for Marvel's Iron Man vaguely says generative AI \"may have been used,\" a reminder to developers that unclear AI-use statements invite scrutiny."
+ },
+ "https://www.nintendolife.com/news/2026/12/duskfade-the-beautiful-kingdom-hearts-esque-3d-platformer-is-getting-free-dlc": {
+  "zh_title": "《Duskfade》将推出免费 DLC，即将登陆 Switch 2",
+  "zh_oneliner": "类《王国之心》风格的 3D 平台跳跃游戏《Duskfade》宣布推出免费 DLC，竞技场内容已先上 PC 版，Switch 2 版也即将到来。",
+  "en_title": "Duskfade, The Beautiful Kingdom Hearts-Esque 3D Platformer, Is Getting Free DLC",
+  "en_oneliner": "The Kingdom Hearts-esque 3D platformer Duskfade is getting free DLC, with its Coliseum content already out on PC and a Switch 2 release coming very soon."
  }
 }
