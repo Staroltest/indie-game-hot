@@ -43630,5 +43630,23 @@
   "zh_oneliner": "育碧为上周刚登陆 Switch 2 的《雷曼：传奇重制版》放出首个更新，着手修复性能问题与各类小 Bug。",
   "en_title": "Rayman Legends Retold Update Improves Switch 2 Performance, Here Are The Full Patch Notes",
   "en_oneliner": "Ubisoft has released the first title update for Rayman Legends Retold on Switch 2, starting to squash performance issues and pesky bugs."
+ },
+ "https://dev.to/esatturan/i-made-a-speed-reader-you-can-drive-with-a-game-controller-4ff3": {
+  "zh_title": "用游戏手柄驱动的速读器：一次只显示一个词，推摇杆就能读书",
+  "zh_oneliner": "作者给自己的速读工具 ReadKinetic 接上了 Xbox 和 PlayStation 手柄：连上手柄按任意键就能开始读，推摇杆加速、回拨倒退，躺着也能读书。",
+  "en_title": "I Made a Speed Reader You Can Drive With a Game Controller",
+  "en_oneliner": "The author hooked ReadKinetic, a one-word-at-a-time speed reader, up to Xbox and PlayStation controllers: connect a controller, press any button, and push the stick to read faster or pull back to rewind."
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work": {
+  "zh_title": "评测：《Mouse Work》（Switch 2）：单人或合作都可，这场鼠标模式奶酪派对魅力十足",
+  "zh_oneliner": "这款围绕 Switch 2 鼠标模式打造的派对游戏让一群老鼠为奶酪忙前忙后，评测认为它把新奇操作玩出了十足的魅力。",
+  "en_title": "Review: Mouse Work (Switch 2) - Co-Op Or Solo, This Mouse Mode Cheesefest Oozes Charm",
+  "en_oneliner": "This Switch 2 party game built around Mouse Mode sends mice scrambling for cheese, and the review finds it turns a novel control scheme into plenty of charm."
+ },
+ "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app": {
+  "zh_title": "EA 扩大与 Coda 的合作：EA App 新增 25 种本地支付方式",
+  "zh_oneliner": "EA 与 Coda 深化合作后，亚洲与中东九个市场的玩家能在 EA App 里用本地货币和 25 种本地支付方式购买游戏与内容。",
+  "en_title": "EA expands Coda partnership to bring 25 local payment methods to EA App",
+  "en_oneliner": "EA's expanded partnership with Coda lets players in nine Asian and Middle Eastern markets pay in local currencies through 25 local payment methods on the EA App."
  }
 }
