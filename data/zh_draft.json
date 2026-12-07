@@ -44320,5 +44320,11 @@
   "zh_oneliner": "一篇找车指南，讲在 GTA 6 里如何拿到 Randy 想要的 Pfister Growler，据称是游戏里最容易入手的车之一。",
   "en_title": "How to get the Pfister Growler in GTA 6",
   "en_oneliner": "A guide to finding the Pfister Growler in GTA 6, the car Randy wants and one of the easiest to pick up."
+ },
+ "https://dev.to/member_ecae9f8e/png-vs-lossless-webp-for-2d-game-sprite-sheets-real-download-bytes-decoded-rgba8-vram-and-hidden-2l25": {
+  "zh_title": "2D 游戏精灵图：PNG 与无损 WebP 的实测对比——下载体积、解码后 RGBA8 显存与隐藏 Alpha 像素",
+  "zh_oneliner": "作者用真实数据对比 PNG 与无损 WebP 在精灵图上的下载体积、解码显存占用和透明像素开销，帮 2D 开发者选更省资源的图集格式。",
+  "en_title": "PNG vs Lossless WebP for 2D Game Sprite Sheets: Real Download Bytes, Decoded RGBA8 VRAM, and Hidden Alpha Pixels",
+  "en_oneliner": "Using real measurements, the author compares PNG and lossless WebP sprite sheets on download size, decoded VRAM usage, and transparent-pixel overhead, helping 2D developers pick the leaner atlas format."
  }
 }
