@@ -42862,5 +42862,41 @@
   "zh_oneliner": "合作卡牌游戏《Arkham Horror》将推出数字版，逐卡逐规则完整还原获奖桌游，单人也能玩。",
   "en_title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
   "en_oneliner": "The co-op card game Arkham Horror is getting a digital edition that fully recreates the award-winning tabletop game, card for card and ruling for ruling, and it can be played solo too."
+ },
+ "http://www.gamelook.com.cn/2026/12/608018": {
+  "zh_title": "当“肝度内卷”成为常态，《星布谷地》为何能让玩家心甘情愿“慢下来”？",
+  "zh_oneliner": "米哈游的种田新作三轮测试后渐成气候，文章拆解它如何用“拥有一颗专属星球”的慢节奏设计，在重肝成风的市场里留住玩家。",
+  "en_title": "As Grind Culture Becomes the Norm, Why Does Starry Valley Make Players Happily Slow Down?",
+  "en_oneliner": "miHoYo's farming sim has grown through three playtests, and this piece breaks down how its slow-paced \"own a planet\" design keeps players engaged in a market obsessed with grinding."
+ },
+ "https://dev.to/usoftglobal/why-dedicated-game-servers-oom-modeling-ram-scaling-single-thread-bottlenecks-slot-vs-ram-3b9l": {
+  "zh_title": "专用游戏服务器为何会内存溢出：用 TypeScript 建模内存增长、单线程瓶颈与按槽位或按内存计价",
+  "zh_oneliner": "作者用一套 TypeScript 模型把 40 款多人游戏的服务器内存需求算清楚，帮独立开发者在选主机方案时避开“几个人分头探索就爆内存”的坑。",
+  "en_title": "Why Dedicated Game Servers OOM: Modeling RAM Scaling, Single-Thread Bottlenecks & Slot vs. RAM Pricing in TypeScript",
+  "en_oneliner": "The author models server RAM needs across 40 multiplayer titles in TypeScript, so indie developers can size dedicated hosting without hitting out-of-memory crashes mid-session."
+ },
+ "https://dev.to/eon8games/i-stopped-letting-the-app-stores-convert-my-prices-heres-the-table-i-use-instead-750": {
+  "zh_title": "我不再让应用商店替我换算价格，这是我现在用的定价表",
+  "zh_oneliner": "一位韩国独立开发者分享自己手动定价内购的经验：商店自动换算看似公平，实则让各国价格显得随意，附上他自用的分档定价表。",
+  "en_title": "I stopped letting the app stores convert my prices. Here's the table I use instead",
+  "en_oneliner": "A solo developer in Korea explains why he stopped letting Apple and Google auto-convert his in-app purchase prices and shares the pricing table he uses instead."
+ },
+ "https://www.gameres.com/901203818.html": {
+  "zh_title": "《坦克世界》假日行动2027上线：10金首次实装+自选研发分支",
+  "zh_oneliner": "《坦克世界》假日活动开启，十级金币坦克首次进入补给奖池，玩家还可自选研发分支免费领取中高阶坦克。",
+  "en_title": "World of Tanks Holiday Ops 2027 Is Live: First Tier X Premium Tank in the Loot Pool Plus a Free Tech-Tree Branch of Your Choice",
+  "en_oneliner": "World of Tanks' holiday event adds a Tier X premium tank to the supply pool for the first time and lets players claim a full tech-tree branch for free."
+ },
+ "https://www.gameres.com/901203817.html": {
+  "zh_title": "拥抱万物生灵！治愈模拟游戏《绿意新生》12月7日发售",
+  "zh_oneliner": "治愈系种植模拟游戏《绿意新生》今日登陆 Steam，主打休闲生态复苏玩法，试玩版已获特别好评，愿望单突破 5 万。",
+  "en_title": "Embrace Every Living Thing! Cozy Farming Sim Verdant Revival Launches December 7",
+  "en_oneliner": "Cozy farming sim Verdant Revival launches on Steam today, offering relaxed ecological restoration gameplay after a very positively received demo and over 50,000 wishlists."
+ },
+ "https://www.gameres.com/901203814.html": {
+  "zh_title": "12月07日—12月13日共有22款游戏开测",
+  "zh_oneliner": "本周 22 款游戏开测，涵盖篮球竞技、放置卡牌、三国 SLG 等品类，附各款测试类型一览。",
+  "en_title": "22 Games Enter Testing December 7–13",
+  "en_oneliner": "Twenty-two games start playtests this week, spanning basketball, idle card battlers, Three Kingdoms strategy and more, with each test type listed."
  }
 }
