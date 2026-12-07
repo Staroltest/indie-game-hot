@@ -42946,5 +42946,35 @@
   "zh_oneliner": "治愈系模拟经营《小小书店》的“艺术与手作”DLC 已上架 Steam，售价 25 元，新增地点、剧情、装饰与艺术创作玩法，老存档可直接沿用。",
   "en_title": "Paint Your Creativity into Bookmount Town: Tiny Bookshop's Art & Handicraft DLC Is Out Now",
   "en_oneliner": "The cozy management sim Tiny Bookshop's Art & Handicraft DLC is out on Steam for 25 yuan, adding new locations, story, decorations, and art-making gameplay, with existing saves carrying over."
+ },
+ "https://www.gcores.com/articles/223216": {
+  "en_title": "Healing Nature: Cozy Farming Sim Verdant Rebirth Now Available",
+  "zh_oneliner": "治愈系种植模拟游戏登陆 Steam，好评率达 94%，玩家可以种植物、为回归的野生动物营造栖息地，还能与古老精灵成为朋友。",
+  "zh_title": "疗愈自然：治愈模拟游戏《绿意新生》现已上线",
+  "en_oneliner": "A cozy farming sim launches on Steam with a 94% positive rating, letting players grow plants, build habitats for returning wildlife, and befriend ancient spirits."
+ },
+ "https://dev.to/zidanpratama_kin/kintara-after-october-i-played-with-0-kins-and-the-1000-token-gate-is-still-there-2jb5": {
+  "en_title": "Kintara After October: I Played With 0 $KINS, and the 1,000-Token Gate Is Still There",
+  "zh_oneliner": "一篇实测手记，记录作者在零 $KINS 的情况下体验这款 Solana 浏览器等距 MMO，以及 1000 代币门槛至今仍在的现状。",
+  "zh_title": "十月之后的 Kintara：零 $KINS 通关体验，1000 代币门槛依然存在",
+  "en_oneliner": "A hands-on account of playing the Solana browser isometric MMO Kintara with zero $KINS, and why its 1,000-token gate is still in place."
+ },
+ "https://dev.to/sugukavi/how-to-write-yoroll-dialogue-choices-that-actually-change-the-story-not-just-the-next-line-3jlm": {
+  "en_title": "How to write Yoroll dialogue choices that actually change the story (not just the next line)",
+  "zh_oneliner": "一篇分支叙事写作指南，讲怎么让对话选项真正改变故事走向，而不是选完立刻回到同一条主线。",
+  "zh_title": "如何写出真正改变故事的 Yoroll 对话选项，而不只是改变下一句台词",
+  "en_oneliner": "A branching-narrative writing guide on making dialogue choices genuinely change the story instead of funneling every pick back to the same scene."
+ },
+ "https://dev.to/jenishkumar/2026-state-of-pc-game-compression-report-empirical-study-of-7634-titles-4696-tb-saved-430k": {
+  "en_title": "2026 State of PC Game Compression Report: Empirical Study of 7,634+ Titles (46.96 TB Saved)",
+  "zh_oneliner": "一份基于 7634 款游戏的实证报告，量化了现代 PC 游戏安装包膨胀与压缩技术的实际收益，共省下近 47 TB。",
+  "zh_title": "2026 年 PC 游戏压缩现状报告：7634 款以上游戏实证研究，共省下 46.96 TB",
+  "en_oneliner": "An empirical study of 7,634+ PC titles quantifying how install sizes ballooned and what compression actually saves — 46.96 TB in total."
+ },
+ "https://dev.to/ist_me_e65b47df4d32a2e75f/building-releaseguard-an-offline-android-release-validation-tool-with-a-eu0-budget-m7l": {
+  "en_title": "Building ReleaseGuard: An Offline Android Release Validation Tool with a €0 Budget",
+  "zh_oneliner": "一位独立 Unity 开发者用零预算打造的离线工具，在发布前自动校验 Android 包的权限、原生库体积等常见翻车点。",
+  "zh_title": "打造 ReleaseGuard：一款零预算的离线 Android 发布验证工具",
+  "en_oneliner": "An indie Unity developer's zero-budget offline tool that validates an Android release before shipping, catching permission and native-library surprises early."
  }
 }
