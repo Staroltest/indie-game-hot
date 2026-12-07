@@ -43774,5 +43774,29 @@
   "zh_oneliner": "InGame Job 的新报告描绘了欧洲游戏业的现状：薪资、AI 应用与工作条件变化之下，从业者对行业的忠诚度已跌到历史最低。",
   "zh_title": "2026 年游戏行业忠诚度跌至历史低点，裁员潮仍在持续",
   "en_oneliner": "InGame Job's new report on salaries, AI adoption and working conditions across the European games industry finds industry loyalty at a record low amid ongoing layoffs."
+ },
+ "https://dev.to/gunterk/what-would-you-measure-before-letting-a-home-pc-host-a-remote-gaming-session-544c": {
+  "en_title": "What would you measure before letting a home PC host a remote gaming session?",
+  "zh_title": "让家用电脑托管远程游戏会话前，你会先测哪些指标？",
+  "zh_oneliner": "想把别人的游戏电脑变成远程串流主机，先想清楚延迟、带宽与安全这些指标该怎么测。",
+  "en_oneliner": "Before turning someone else's gaming PC into a remote streaming host, work out which latency, bandwidth and safety metrics to measure first."
+ },
+ "https://dev.to/redapplelearningkolkata/how-can-a-btech-graduate-learn-game-development-4a0": {
+  "en_title": "How Can a BTech Graduate Learn Game Development?",
+  "zh_title": "BTech 毕业生如何入门游戏开发？",
+  "zh_oneliner": "给工科毕业生的游戏开发入门路线：从该学哪些基础技能，到如何做出第一个能放进作品集的项目。",
+  "en_oneliner": "A starter roadmap for engineering graduates moving into game development, from the core skills to learn to shipping a first portfolio project."
+ },
+ "https://www.nintendolife.com/news/2026/12/persona-30th-anniversary-performance-brings-hope-for-p6-news-at-the-game-awards": {
+  "en_title": "Persona 30th Anniversary Performance Brings Hope For P6 News At The Game Awards",
+  "zh_title": "女神异闻录 30 周年演出让人期待 P6 在 The Game Awards 亮相",
+  "zh_oneliner": "女神异闻录 30 周年特别演出将登上 The Game Awards，粉丝盼着借此等到 P6 的消息。",
+  "en_oneliner": "A Persona 30th anniversary performance at The Game Awards has fans hoping it brings news of Persona 6."
+ },
+ "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers": {
+  "en_title": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
+  "zh_title": "台积电 CEO 公开吐槽设备供应商：芯片短缺是因为工具给得不够",
+  "zh_oneliner": "台积电 CEO 直言设备交付不足拖累了晶圆产能，芯片短缺的责任不在代工厂这边。",
+  "en_oneliner": "TSMC's CEO says short equipment deliveries are holding back wafer output — the chip shortage isn't the foundry's fault."
  }
 }
