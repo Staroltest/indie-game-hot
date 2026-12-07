@@ -44278,5 +44278,47 @@
   "zh_oneliner": "以多次出现机密军事情报“泄露”而闻名的《战争雷霆》论坛，将于今年年底关闭。",
   "en_title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
   "en_oneliner": "The War Thunder forum, famous for its many leaks of classified military intelligence, is closing at the end of the year."
+ },
+ "https://unity.com/blog/2d-vs-3d-games": {
+  "zh_title": "用 AI 做游戏，选 2D 还是 3D？两种选择意味着什么",
+  "zh_oneliner": "Unity 官方聊用 AI 做第一款游戏时，2D 与 3D 在描述方式、检查成本和能否做完上的差别，帮新手在动手前想清楚路线。",
+  "en_title": "2D vs 3D? What each choice means when you build video games with AI",
+  "en_oneliner": "Unity explains how choosing 2D or 3D changes what you describe to AI, what you need to check, and which one you can actually finish when building your first game with AI."
+ },
+ "https://www.indiedb.com/games/rikogol/news/rikogol-10-is-out-career-head-coach-20-and-286-named-players": {
+  "zh_title": "足球游戏 Rikogol 1.0 发布：生涯模式、主教练 2.0 与 286 名实名球员",
+  "zh_oneliner": "独立足球游戏 Rikogol 迎来 1.0，加入线下生涯模式、实时指挥的主教练 2.0 和 286 名按真实位置排布的球员，已上架 Steam。",
+  "en_title": "Rikogol 1.0 is out: Career, Head Coach 2.0 and 286 named players",
+  "en_oneliner": "Indie football game Rikogol hits 1.0 with an offline Career mode, real-time Head Coach 2.0 orders, and 286 named players in their proper positions, now on Steam for Windows and Mac."
+ },
+ "https://www.indiedb.com/games/treasure-of-trials/news/update-528": {
+  "zh_title": "《Treasure of Trials》第五次更新：换品牌、谈抢先体验计划",
+  "zh_oneliner": "《Treasure of Trials》团队汇报项目近况，包括品牌重塑与抢先体验的规划。",
+  "en_title": "Update 5",
+  "en_oneliner": "The Treasure of Trials team shares a project update covering its rebrand and plans for early access."
+ },
+ "https://www.indiedb.com/games/blasthole/news/announcing-blasthole-a-digging-game-about-lying-where-the-ground-is": {
+  "zh_title": "新作 Blasthole 公布：一款关于“谎报地面位置”的挖掘对战游戏",
+  "zh_oneliner": "四名玩家困在一块实心岩石里，通道全靠自己挖出来，Blasthole 把击杀做成精心设计的陷阱而非正面交火。",
+  "en_title": "Announcing Blasthole: a digging game about lying where the ground is",
+  "en_oneliner": "Four players share one solid block of rock with no tunnels until they cut them, and Blasthole turns kills into engineered traps rather than straight fights."
+ },
+ "https://www.indiedb.com/games/face-your-fate/news/use-a-seal-reroll-first-keep-the-shared-one": {
+  "zh_title": "先用印章重随还是留着共享重随？《Face Your Fate》的一手实战取舍",
+  "zh_oneliner": "一段实录对局展示了先用卡牌的换印效果再动共享重随的打法，火转木、打出 270 点伤害零护盾，顺带介绍了三种预设成长框架。",
+  "en_title": "Use a seal reroll first, keep the shared one?",
+  "en_oneliner": "A recorded run shows why you should spend the card's Swap Seal before the shared reroll, turning Fire into Wood for 270 damage with no shield, plus a look at three preset development frames."
+ },
+ "https://www.indiedb.com/games/excidium-moon-of-the-dead/news/4-player-co-op-gameplay-highlights-live-teammate-minimap-campaign-stats-persistent-brass": {
+  "zh_title": "《EXCIDIUM: Moon of the Dead》四人合作实机：实时队友小地图与战役统计",
+  "zh_oneliner": "新放出的 1080p60 合作试玩展示了旋转 HUD 上的实时队友小地图、按玩家统计的战役数据，以及留在战场上的持久弹壳。",
+  "en_title": "4-Player Co-op Gameplay Highlights: Live Teammate Minimap, Campaign Stats & Persistent Brass",
+  "en_oneliner": "New 1080p60 co-op playtest footage shows a live teammate minimap on the rotating HUD, per-player campaign stats, and persistent shell casings left on the battlefield."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location": {
+  "zh_title": "GTA 6 里怎么拿到 Pfister Growler",
+  "zh_oneliner": "一篇找车指南，讲在 GTA 6 里如何拿到 Randy 想要的 Pfister Growler，据称是游戏里最容易入手的车之一。",
+  "en_title": "How to get the Pfister Growler in GTA 6",
+  "en_oneliner": "A guide to finding the Pfister Growler in GTA 6, the car Randy wants and one of the easiest to pick up."
  }
 }
