@@ -43600,5 +43600,35 @@
   "zh_oneliner": "围绕 Geometry Dash 极限恶魔榜单做的免费浏览器小游戏：开 5 张卡包、玩 3x3 Roguelike，作者分享了开发过程。",
   "en_title": "I built Extreme Demon Packs — a free browser card pack & 3x3 roguelike for Geometry Dash fans",
   "en_oneliner": "A free browser card-pack and 3x3 roguelike built around Geometry Dash's Extreme Demon list, with free five-card packs and a devlog from its maker."
+ },
+ "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition": {
+  "zh_title": "《上古卷轴5》Mod「Sjolthryn」：在索瑟姆附近新增一座晨风风情小岛，追查失踪的雷多然家族远征队",
+  "zh_oneliner": "这款 Mod 为《上古卷轴5》添了一座风景如画的新岛屿，玩家要解开一支失踪的雷多然远征队的谜团，岛上还有游荡的尸体等着探索。",
+  "en_title": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition",
+  "en_oneliner": "This mod adds a scenic new island to Skyrim, where players unravel the fate of a missing House Redoran expedition amid wandering corpses."
+ },
+ "https://80.lv/articles/this-cute-ghost-and-his-shape-shifting-dog-explore-afterlife-inspired-by-seven-deadly-sins": {
+  "zh_title": "可爱小幽灵与变形狗狗的来世之旅：《Waltz and Jam》以七宗罪为灵感打造七大彩色世界",
+  "zh_oneliner": "Flyway Games 的新作让一只迷路的小幽灵和会变形的狗狗穿梭于七个色彩缤纷的国度，解环境谜题、收集道具、挑战强力 Boss。",
+  "en_title": "This Cute Ghost and His Shape-Shifting Dog Explore Afterlife Inspired by Seven Deadly Sins",
+  "en_oneliner": "Flyway Games' Waltz and Jam sends a lost ghost and a shape-shifting dog through seven colorful realms to solve environmental puzzles, find items, and battle strong bosses."
+ },
+ "https://dev.to/yaotao3000/clickable-2d-world-map-markers-in-godot-4-place-name-save-pins-free-project-1jnp": {
+  "zh_title": "Godot 4 可点击 2D 世界地图标记：放置、命名与保存图钉（附免费项目）",
+  "zh_oneliner": "作者在 Godot 4.6 里实测了可点击的地图图钉：改窗口大小、重进游戏后图钉仍钉在原地标上并保留改过的名字，附带开源的地图起始项目。",
+  "en_title": "Clickable 2D World Map Markers in Godot 4: Place, Name & Save Pins (Free Project)",
+  "en_oneliner": "The author tested clickable map pins in Godot 4.6: pins stay on their landmarks and keep edited names after resizing the window and reopening the game, with a free starter project included."
+ },
+ "https://dev.to/andystanly/faith-as-a-topic-when-the-answer-does-not-arrive-41ed": {
+  "zh_title": "以信仰为题：当答案迟迟不来",
+  "zh_oneliner": "这篇文章探讨信仰话题中搜索结果与主题本身为何常常背道而驰，以及人们在其中最容易卡住的地方。",
+  "en_title": "Faith as a Topic: When the Answer Does Not Arrive",
+  "en_oneliner": "This piece explores why search results and the subject of faith often pull in opposite directions, and where people most often get stuck on the topic."
+ },
+ "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-update-improves-switch-2-performance-here-are-the-full-patch-notes": {
+  "zh_title": "《雷曼：传奇重制版》更新提升 Switch 2 性能，完整补丁说明出炉",
+  "zh_oneliner": "育碧为上周刚登陆 Switch 2 的《雷曼：传奇重制版》放出首个更新，着手修复性能问题与各类小 Bug。",
+  "en_title": "Rayman Legends Retold Update Improves Switch 2 Performance, Here Are The Full Patch Notes",
+  "en_oneliner": "Ubisoft has released the first title update for Rayman Legends Retold on Switch 2, starting to squash performance issues and pesky bugs."
  }
 }
