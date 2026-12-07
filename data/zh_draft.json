@@ -44218,5 +44218,41 @@
   "zh_oneliner": "开发者聊新扩展的设计思路：以“镇上还有谁没买过你的书”为出发点，在艺术区埋下一段待解的谜团。",
   "en_title": "How Tiny Bookshop’s New Expansion Hides a Mystery in the Artist Quarter",
   "en_oneliner": "The developers share how the new expansion grew from one question — who in Bookstonbury hasn't bought a book from you yet — hiding a mystery in the Artist Quarter."
+ },
+ "https://dev.to/kilnbright/texture-budget-mistakes-that-make-your-game-stutter-pbm": {
+  "zh_title": "让游戏卡顿的贴图预算误区",
+  "zh_oneliner": "Profiler 显示 GPU 没问题、游戏却照样卡顿，问题往往出在贴图显存上，作者盘点了几个在美术导入阶段就能避免的常见错误。",
+  "en_title": "Texture budget mistakes that make your game stutter",
+  "en_oneliner": "When the profiler says the GPU is fine but the game still stutters, the culprit is often texture memory — the author lists a few common mistakes that can be avoided before assets ever reach the engine."
+ },
+ "https://dev.to/toprak_sekans/a-free-workflow-for-turning-a-2-hour-stream-recording-into-a-youtube-video-jll": {
+  "zh_title": "免费流程：把两小时直播录像剪成 YouTube 视频",
+  "zh_oneliner": "作者分享了一套全免费的 Windows 工作流，先用工具自动剔除静默和无聊片段，再人工精剪，把两小时直播浓缩成十几分钟的成片。",
+  "en_title": "A free workflow for turning a 2-hour stream recording into a YouTube video",
+  "en_oneliner": "The author shares a free Windows workflow that first auto-removes silent and idle segments, then hand-trims the rest, condensing a two-hour stream into a tight video people actually want to watch."
+ },
+ "https://dev.to/martin_ronald_b287554ced9/ai-image-to-3d-workflows-in-2026-3d-printing-stl-vs-game-assets-glb-41c0": {
+  "zh_title": "2026 年 AI 图生 3D 工作流：3D 打印（STL）与游戏资产（GLB）之别",
+  "zh_oneliner": "3D 打印和实时渲染对模型的要求几乎完全相反，作者拆解了两种管线的验收标准，帮开发者按用途选对 AI 3D 工具。",
+  "en_title": "AI Image-to-3D Workflows in 2026: 3D Printing (STL) vs. Game Assets (GLB)",
+  "en_oneliner": "3D printing and real-time rendering demand almost opposite things from a mesh — the author breaks down each pipeline’s acceptance criteria so developers can pick the right AI 3D tool for the job."
+ },
+ "https://dev.to/martin_ronald_b287554ced9/from-2d-concept-art-to-game-ready-glb-a-fast-base-mesh-pipeline-for-blender-unity-and-godot-3505": {
+  "zh_title": "从 2D 概念图到可直接用的 GLB：一套面向 Blender、Unity 与 Godot 的快速基础网格管线",
+  "zh_oneliner": "AI 生成的网格不适合做角色和机械，但做快速白盒与背景小道具很划算，作者给出了从概念图到轻量 PBR 校验 GLB 的完整流程。",
+  "en_title": "From 2D Concept Art to Game-Ready GLB: A Fast Base-Mesh Pipeline for Blender, Unity, and Godot",
+  "en_oneliner": "AI-generated meshes are poor for characters and machinery but great for quick blockouts and background props — the author lays out the full pipeline from concept art to lightweight, PBR-checked GLB assets."
+ },
+ "https://dev.to/franklinai/google-labs-pillowfort-combines-conversational-editing-with-a-live-game-canvas-3hmi": {
+  "zh_title": "Google Labs 的 Pillowfort：对话式编辑结合实时游戏画布",
+  "zh_oneliner": "Google Labs 推出 Pillowfort，可用对话描述改动、直接在实时画布上批注，还支持整项目 ZIP 导出，适合早期原型快速试错。",
+  "en_title": "Google Labs’ Pillowfort combines conversational editing with a live game canvas",
+  "en_oneliner": "Google Labs has released Pillowfort, an editor that combines conversational edits with comments placed directly on a live canvas, plus full-project ZIP export — handy for early prototyping."
+ },
+ "https://dev.to/cx858888prog/size-is-the-only-rule-the-three-design-rules-behind-antling-evolve-measured-with-a-headless-bot-2i0i": {
+  "zh_title": "体型就是唯一规则：Antling Evolve 背后的三条设计规则，用无头机器人实测验证",
+  "zh_oneliner": "这款 727 行代码的浏览器小游戏只用一条“体型决定谁吃谁”的规则撑起全部玩法，作者用无头机器人跑真实代码，量化了三条核心设计规则。",
+  "en_title": "Size is the only rule: the three design rules behind Antling Evolve, measured with a headless bot",
+  "en_oneliner": "This 727-line browser game runs its whole design on one rule — size decides who eats whom — and the author measured the three core design rules by running the real game headless in Node."
  }
 }
