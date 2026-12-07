@@ -44116,5 +44116,23 @@
   "zh_oneliner": "《光环》联合创始人兼美术总监 Marcus Lehto 表示，愿意与接手该系列的动视新工作室交流。",
   "en_title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
   "en_oneliner": "Halo co-creator and art director Marcus Lehto says he is open to talking with the Activision studio now stewarding the series."
+ },
+ "https://gamedevjs.com/tutorials/build-browser-game-ai-part-3-debug-patrols": {
+  "zh_title": "用 AI 做浏览器游戏（三）：调试巡逻逻辑",
+  "zh_oneliner": "给 JavaScript 游戏加上一套可预测的巡逻行为，并用可复现的示例、碰撞优先级测试和确定性输入回放来调试 AI 生成的代码。",
+  "en_title": "Build a browser game with AI, part 3: debug the patrols",
+  "en_oneliner": "Add predictable patrol behavior to a JavaScript game, and debug AI-generated code with reproducible examples, collision-precedence tests, and deterministic input replays."
+ },
+ "https://dev.to/yaotao3000/how-to-build-an-inventory-equipment-loadout-system-in-godot-4-mit-free-project-4khj": {
+  "zh_title": "在 Godot 4 里做背包与装备系统（附 MIT 开源工程）",
+  "zh_oneliner": "用两个字典分别记录玩家拥有的物品和各槽位当前装备，装备后属性面板与角色立绘随之联动，附可直接下载的 MIT 协议 Godot 示例工程。",
+  "en_title": "How to Build an Inventory & Equipment Loadout System in Godot 4 (MIT Free Project)",
+  "en_oneliner": "Track owned items and equipped slots in two dictionaries, so equipping gear updates the stat panel and portrait together, with a downloadable MIT-licensed Godot sample project included."
+ },
+ "https://www.nintendolife.com/news/2026/12/ocarina-of-time-makes-final-round-of-the-game-awards-players-voice": {
+  "zh_title": "《时之笛》闯入 The Game Awards 玩家之声奖最终轮",
+  "zh_oneliner": "The Game Awards 的玩家之声奖进入最后一轮投票，12 月 9 日截止，这项完全由玩家投票决定的奖项已公布 30 名候选。",
+  "en_title": "Ocarina Of Time Makes Final Round Of The Game Awards: Players' Voice",
+  "en_oneliner": "The Game Awards' fan-voted Players' Voice award reaches its final round, with voting closing on December 9 and 30 nominees in the running."
  }
 }
