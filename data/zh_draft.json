@@ -42808,5 +42808,41 @@
   "zh_oneliner": "一篇实战分享：如何用一个游戏 PIN 与一个 Durable Object，在 Cloudflare Workers 上搭建电视大屏问答游戏，手机扫码即可参与。",
   "en_title": "One game PIN, one Durable Object: building a TV party quiz on Cloudflare Workers",
   "en_oneliner": "A hands-on walkthrough of building a TV party quiz on Cloudflare Workers with one game PIN and one Durable Object, where phones join by scanning a code."
+ },
+ "https://www.gcores.com/articles/223207": {
+  "zh_title": "《仙剑奇侠传四：重制》公布 PC 配置要求，需 130G 可用空间",
+  "zh_oneliner": "仙剑四重制版公布 PC 配置：最低 RTX 2060 Super、12GB 内存，安装需预留 130GB 空间。",
+  "en_title": "Sword and Fairy 4 Remake Reveals PC System Requirements, Needs 130 GB of Free Space",
+  "en_oneliner": "The remake's PC specs are out: at minimum an RTX 2060 Super and 12 GB of RAM, with 130 GB of free disk space required."
+ },
+ "https://www.gcores.com/articles/223208": {
+  "zh_title": "《GTA5》在线模式“冬季庆典”预热开启，本月17日迎来雪景地图",
+  "zh_oneliner": "GTA 在线模式冬季庆典预热开启，12 月 17 日洛圣都迎来雪景，多项任务限时多倍奖励。",
+  "en_title": "GTA Online Winter Celebration Warm-Up Begins, Snowy Map Arrives December 17",
+  "en_oneliner": "GTA Online's winter celebration warm-up is live, with a snowy Los Santos arriving December 17 and double and triple GTA$ and RP bonuses on select missions."
+ },
+ "http://www.gamelook.com.cn/2026/12/607971": {
+  "zh_title": "休闲大厂Playtika再次裁员超400人：四年六次裁员、年内裁900人",
+  "zh_oneliner": "休闲手游大厂 Playtika 再裁 15%、超 400 人，四年内第六次裁员，今年累计已裁约 900 人。",
+  "en_title": "Casual Giant Playtika Lays Off Over 400 Again: Sixth Round in Four Years, 900 Cut This Year",
+  "en_oneliner": "Casual mobile giant Playtika is cutting 15% of staff, over 400 people, its sixth layoff round in four years and about 900 jobs cut this year."
+ },
+ "https://dev.to/macymesh/building-a-tank-battle-bot-for-battletraining-what-the-controller-api-actually-asks-of-you-19kg": {
+  "zh_title": "为 battle.training 写坦克对战机器人：控制器 API 到底要求你做什么",
+  "zh_oneliner": "作者用一晚时间让编程智能体对接坦克对战平台 battle.training，记录控制器 API 的实际用法与踩坑点。",
+  "en_title": "Building a tank-battle bot for battle.training: what the controller API actually asks of you",
+  "en_oneliner": "The author spent a night pointing a coding agent at the tank-battle arena battle.training, documenting what the controller API really expects and where it trips you up."
+ },
+ "https://dev.to/niko_diyagames/modeling-blackjack-hard-vs-soft-hand-totals-in-vanilla-javascript-ace-111-math-748": {
+  "zh_title": "用原生 JavaScript 建模二十一点的硬牌与软牌点数（A 牌 1/11 算法）",
+  "zh_oneliner": "讲在原生 JavaScript 里实现二十一点手牌计分时，如何用双值状态处理 A 牌的 1 与 11 两种取值。",
+  "en_title": "Modeling Blackjack Hard vs. Soft Hand Totals in Vanilla JavaScript (Ace 1/11 Math)",
+  "en_oneliner": "A walkthrough of modeling blackjack hard and soft hand totals in vanilla JavaScript, treating the Ace as a dual-value state variable worth 1 or 11."
+ },
+ "https://dev.to/mst9tools/make-a-looping-idle-animation-from-one-pixel-art-sprite-in-aseprite-amm": {
+  "zh_title": "用一张像素画精灵在 Aseprite 里做循环待机动画",
+  "zh_oneliner": "教程演示如何只用一张静态像素精灵，在 Aseprite 里做出循环待机动画，免去逐帧手绘的麻烦。",
+  "en_title": "Make a looping idle animation from one pixel-art sprite in Aseprite",
+  "en_oneliner": "A tutorial on turning a single static pixel-art sprite into a looping idle animation in Aseprite, without redrawing frames by hand."
  }
 }
