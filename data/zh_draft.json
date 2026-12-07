@@ -43294,5 +43294,23 @@
   "zh_oneliner": "白天上班、晚上哄睡两个孩子之余独自做手游，作者复盘了今年如何把六款小游戏真正送到玩家手里。",
   "en_title": "One person, six small games: how I ship mobile games solo",
   "en_oneliner": "Building mobile games alone between a day job and putting two kids to bed, the author breaks down what shipping six small games solo actually looks like."
+ },
+ "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies": {
+  "zh_title": "《星球大战：银河竞速者》首个大型更新“极速传奇”上线，新增两名竞速飞车手与私人多人房间",
+  "zh_oneliner": "《星球大战：银河竞速者》首个大型更新“极速传奇”上线，新增两位来自《魅影危机》的可玩竞速飞车手、一批新竞速场景和多人私人房间。",
+  "en_title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies",
+  "en_oneliner": "The first major update for Star Wars: Galactic Racer, Speed Legends, adds two playable podracers from The Phantom Menace, new podracing scenarios, and private multiplayer lobbies."
+ },
+ "https://dev.to/xleonmoon/how-to-find-every-hardcoded-string-in-a-unity-project-and-export-them-to-csv-for-localization-1l5f": {
+  "zh_title": "如何找出 Unity 项目里的全部硬编码字符串，并导出成 CSV 做本地化",
+  "zh_oneliner": "这篇教程教你把散落在脚本、预制体、场景和资源文件里的玩家可见文本一次性找出来，导出为 CSV，为游戏多语言本地化打好基础。",
+  "en_title": "How to find every hardcoded string in a Unity project (and export them to CSV for localization)",
+  "en_oneliner": "This tutorial shows how to track down every player-facing string scattered across scripts, prefabs, scenes, and asset files in a Unity project and export them to CSV for localization."
+ },
+ "https://www.nintendolife.com/news/2026/12/atlus-nearly-gave-up-on-porting-persona-4-revival-to-the-switch-2": {
+  "zh_title": "Atlus 曾差点放弃把《女神异闻录 4 Revival》移植到 Switch 2",
+  "zh_oneliner": "开发者透露《女神异闻录 4 Revival》登陆 Switch 2 的时间比预期晚，移植过程一度艰难到差点放弃，好在最终还是来了。",
+  "en_title": "Atlus Nearly Gave Up On Porting Persona 4 Revival To The Switch 2",
+  "en_oneliner": "Atlus developers explain why Persona 4 Revival is arriving on Switch 2 later than expected — the port was so difficult they nearly gave up on it."
  }
 }
