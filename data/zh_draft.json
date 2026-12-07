@@ -44134,5 +44134,59 @@
   "zh_oneliner": "The Game Awards 的玩家之声奖进入最后一轮投票，12 月 9 日截止，这项完全由玩家投票决定的奖项已公布 30 名候选。",
   "en_title": "Ocarina Of Time Makes Final Round Of The Game Awards: Players' Voice",
   "en_oneliner": "The Game Awards' fan-voted Players' Voice award reaches its final round, with voting closing on December 9 and 30 nominees in the running."
+ },
+ "https://gamedev.net/blogs/entry/2298808-peel-devlog-2-we-flipped-the-building-upside-down": {
+  "en_title": "PEEL devlog #2: We flipped the building upside down",
+  "zh_title": "PEEL 开发日志 #2：我们把整栋楼翻了个底朝天",
+  "zh_oneliner": "每层重复同样的玩法走到第五层就露馅了，作者干脆把楼倒过来：从顶层一路向下，每下一层就回到更古老的年代。",
+  "en_oneliner": "Five floors of the same game got old fast, so the dev flipped the building upside down: you descend from the top, and every floor down takes you further back in time."
+ },
+ "https://dev.to/dizitart/moving-my-godot-4-mobile-puzzle-to-the-browser-took-five-changes-bph": {
+  "en_title": "Moving my Godot 4 mobile puzzle to the browser took five changes",
+  "zh_title": "把我的 Godot 4 手游解谜搬上浏览器，只改了五处",
+  "zh_oneliner": "安卓版 Arclit 在 Google Play 上没什么流量，作者把前 34 关搬到 itch.io 网页版，总结了 Godot 4 手游转 Web 导出真正要动的五处地方。",
+  "en_oneliner": "Arclit barely got any traffic on Google Play, so its dev put the first 34 levels in the browser on itch.io — here are the five changes a Godot 4 mobile project actually needs for web export."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/reading-a-glb-elbow-bend-one-joint-at-a-time-3dp3": {
+  "en_title": "Reading a GLB elbow bend one joint at a time",
+  "zh_title": "逐关节读懂 GLB 里的手肘弯曲",
+  "zh_oneliner": "看袖口动很难分清两个旋转各来自哪里，作者用一个带蒙皮的 GLB 示例，手把手教你逐个节点读动画通道，定位前臂与手腕的旋转来源。",
+  "en_oneliner": "Watching the cuff move won't tell you where two rotations come from, so the author walks through a skinned GLB sample node by node to trace the forearm and wrist rotations in the animation channels."
+ },
+ "https://dev.to/ai_app_mint69/948-of-shorts-viewers-swiped-in-05s-fixing-retention-with-a-000s-neural-voice-hook-remotion-4-5b6a": {
+  "en_title": "94.8% of Shorts Viewers Swiped in 0.5s: Fixing Retention with a 0.00s Neural Voice Hook (Remotion 4 + Three.js + librosa + edge-tts)",
+  "zh_title": "94.8% 的 Shorts 观众 0.5 秒就划走：用 0 秒神经语音钩子挽回留存",
+  "zh_oneliner": "推广自家浏览器动漫问答 RPG 时，作者发现 94.8% 的观众半秒内就划走，问题出在开头像横幅广告，于是用零延迟神经语音钩子让解说在第一帧就响起。",
+  "en_oneliner": "While promoting a browser anime trivia RPG, the author found 94.8% of Shorts viewers swiped away within half a second because the opening read like a banner ad, so they built a zero-latency neural voice hook that speaks on frame zero."
+ },
+ "https://dev.to/minh27ten/how-i-built-an-offline-single-file-html-card-deck-workbench-zero-dep-pdfzip-300-dpi-png-2mhj": {
+  "en_title": "How I Built an Offline Single-File HTML Card & Deck Workbench (Zero-Dep PDF/ZIP, 300 DPI PNG, Fail-Closed SVG)",
+  "zh_title": "我如何做了一个离线单文件 HTML 卡牌工作台",
+  "zh_oneliner": "作者为卡牌工具 DeckSlab 定下苛刻约束：整个应用只是一个能双击打开的 .html 文件，零网络请求、零后端，却能导出 300 DPI 图片与 PDF。",
+  "en_oneliner": "For the card tool DeckSlab, the author set a strict constraint: the whole app ships as a single .html file that opens with a double-click, no network or backend, yet exports 300 DPI images and PDFs."
+ },
+ "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration": {
+  "en_title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
+  "zh_title": "守望先锋确认联动贝塞斯达《辐射》系列，正逢新机器人侦探英雄登场",
+  "zh_oneliner": "守望先锋第六赛季“追影”将迎来与《辐射》的联动，恰逢新机器人侦探英雄上线。",
+  "en_oneliner": "Overwatch's Season 6: Chasing Shadows brings a Fallout crossover just as the shooter's new robot detective hero arrives."
+ },
+ "https://naavik.co/weekly-digest/gta-vi-and-take-twos-post-launch-future": {
+  "en_title": "GTA VI and Take-Two's Post-Launch Future",
+  "zh_title": "GTA VI 与 Take-Two 的发售后未来",
+  "zh_oneliner": "GTA VI 首日零售额 37.9 亿美元，作者结合 Take-Two 年报拆解这笔收入结构，并推演发售后的长期走势。",
+  "en_oneliner": "GTA VI pulled in $3.79B on day one, and the author breaks down the revenue structure from Take-Two's annual reports to map out what comes after launch."
+ },
+ "https://naavik.co/f2p-mobile/the-future-of-ua-creatives-in-mobile-f2p": {
+  "en_title": "The Future of UA Creatives in Mobile F2P",
+  "zh_title": "移动免费游戏买量素材的未来",
+  "zh_oneliner": "2026 年第三季度头部 200 款免费手游新增视频素材约 45.1 万条，是两年前的 2.5 倍，作者用数据拆解买量创意正在如何内卷。",
+  "en_oneliner": "Top-200 free-to-play games saw about 451K new video creatives in Q3 2026, 2.5x the figure from two years earlier — the author uses the data to unpack how user-acquisition creative is evolving."
+ },
+ "https://www.deconstructoroffun.com/blog/zyngas-cpo-gets-told-no-for-a-living": {
+  "en_title": "Zynga's CPO Gets Told No for a Living",
+  "zh_title": "Zynga 首席产品官：我的工作就是天天被人说不",
+  "zh_oneliner": "Zynga 首席产品官 Scott Koenigsberg 谈游戏公司为什么需要 CPO、AI 会不会压缩产品经理的工作，以及他为什么从不强推自己的意见。",
+  "en_oneliner": "Zynga CPO Scott Koenigsberg explains why a games company needs a CPO, whether AI shrinks the PM job, and why he never overrules his studios even when he disagrees."
  }
 }
