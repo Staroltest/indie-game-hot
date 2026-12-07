@@ -43414,5 +43414,53 @@
   "zh_oneliner": "英国政府呼吁游戏行业加强开箱保护措施，此前新的研究发现现有措施未能充分保护未成年人。",
   "en_title": "UK government demands stronger loot box protections for children",
   "en_oneliner": "The UK government has called on the games industry to strengthen loot box protections after new research found that existing measures have not fully protected children."
+ },
+ "https://www.rockpapershotgun.com/tearing-down-virtue-and-a-sledgehammers-dystopia-is-neither-big-nor-clever-but-it-sure-makes-me-feel-better": {
+  "zh_title": "拆掉《Virtue and a Sledgehammer》的反乌托邦：既不宏大也不高明，但就是爽",
+  "zh_oneliner": "作者抄起一把撬棍，在《Virtue and a Sledgehammer》的反乌托邦里一路拆门拆墙，用最直接的破坏发泄被背叛的情绪。",
+  "en_title": "Tearing down Virtue and a Sledgehammer's dystopia is neither big nor clever, but it sure makes me feel better",
+  "en_oneliner": "The author grabs a crowbar and tears through the dystopia of Virtue and a Sledgehammer, door by door, turning betrayal into gleefully direct demolition."
+ },
+ "http://www.chuapp.com/article/291821.html": {
+  "zh_title": "《旅行青蛙：中国之旅》回归背后：灵犀互娱的一次长线选择",
+  "zh_oneliner": "原定 12 月 8 日停服的《旅行青蛙·中国之旅》在最后关头谈妥新合作继续运营，账号数据完整保留，玩家七八年的“蛙儿子”之家得以保住。",
+  "en_title": "Travel Frog: China Journey Lives On: Lingxi's Long-Term Bet Behind the Comeback",
+  "en_oneliner": "Travel Frog: China Journey was hours from shutting down on December 8, but Lingxi reached a new deal with the licensor to keep it running, with player accounts fully preserved."
+ },
+ "http://www.chuapp.com/article/291820.html": {
+  "zh_title": "触乐夜话：房地产推理",
+  "zh_oneliner": "本期夜话借日本悬疑作家雨穴的新书《地图谜案》聊起他如何把视频创作与推理小说结合，以及《怪屋谜案2》里那间多余房间的谜团。",
+  "en_title": "ChuApp Night Talk: Real Estate Deduction",
+  "en_oneliner": "Tonight's chat uses Japanese mystery novelist Uketsu's new book to look at how he blends video creation with detective fiction, and the strange extra room in The Strange House 2."
+ },
+ "https://dev.to/linfan_lei_90dd0f91eeb35f/shipping-3-zero-backend-interactive-game-calculators-with-astro-cloudflare-workers-static-assets-132i": {
+  "zh_title": "用 Astro 与 Cloudflare Workers 静态资源发布 3 个零后端互动游戏计算器",
+  "zh_oneliner": "作者用 Astro 搭了一条静态生成管线，把三款免登录的游戏配装计算器部署在 Cloudflare Workers 静态资源上，专解玩家在试玩版里反复问的配装与资源规划问题。",
+  "en_title": "Shipping 3 Zero-Backend Interactive Game Calculators with Astro & Cloudflare Workers Static Assets",
+  "en_oneliner": "The author built a small static pipeline with Astro and shipped three zero-login interactive game calculators on Cloudflare Workers Static Assets to answer the build and resource-planning questions players keep asking in demos."
+ },
+ "https://dev.to/jack_song_638b02c614b3d97/building-a-197-country-clickable-svg-world-map-with-8x-pinch-zoom-microstate-touch-hitboxes-in-1pia": {
+  "zh_title": "用原生 JS 打造 197 国可点击 SVG 世界地图：8 倍捏合缩放与微型国家触控热区",
+  "zh_oneliner": "作者在约 950 行原生 JS 里手写了矢量渲染、等距投影、8 倍捏合缩放与微型国家触控判定，给一款世界地图竞猜游戏做了一个不依赖任何地图库的交互地图。",
+  "en_title": "Building a 197-Country Clickable SVG World Map With 8x Pinch-Zoom & Microstate Touch Hitboxes in Vanilla JS",
+  "en_oneliner": "The author hand-wrote a vector renderer, Equal Earth projection, 8x pinch-zoom controller, and microstate hit detection in about 950 lines of vanilla JS for a world-map guessing game, with no mapping library involved."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen": {
+  "zh_title": "《WoW: Forever》移除了能用聊天指令解锁的故障天赋，它们只是被藏在了屏幕外一万像素的地方",
+  "zh_oneliner": "《WoW: Forever》里一批本不该出现的天赋其实一直藏在界面之外，玩家用聊天指令就能点出来，暴雪现已将其移除。",
+  "en_title": "WoW: Forever has removed, bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
+  "en_oneliner": "WoW: Forever had bugged talents hidden 10,000 pixels off-screen that players could unlock with chat commands, and Blizzard has now removed them."
+ },
+ "https://80.lv/articles/spider-man-beyond-the-spider-verse-receives-its-first-trailer": {
+  "zh_title": "《蜘蛛侠：超越蜘蛛宇宙》发布首支预告",
+  "zh_oneliner": "《蜘蛛侠：超越蜘蛛宇宙》首支预告放出，迈尔斯·莫拉莱斯将直面自己的邪恶变体。",
+  "en_title": "Spider-Man: Beyond the Spider-Verse Receives Its First Trailer",
+  "en_oneliner": "Spider-Man: Beyond the Spider-Verse has its first trailer, showing Miles Morales confronting his villainous alter ego."
+ },
+ "https://kenney.nl/assets/3d-road-tiles": {
+  "zh_title": "3D 道路地块素材包",
+  "zh_oneliner": "Kenney 新上架的 3D 道路地块素材包，共 310 个文件，覆盖道路与地块，适合快速搭建游戏场景。",
+  "en_title": "3D Road Tiles",
+  "en_oneliner": "Kenney's new 3D road tiles asset pack contains 310 files for quickly building roads and terrain in game scenes."
  }
 }
