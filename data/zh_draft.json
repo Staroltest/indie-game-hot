@@ -43048,5 +43048,41 @@
   "zh_oneliner": "徐伟老师回顾 1992 年起参与《西天取经》《齐天大圣》开发、创办斯普软件的经历，聊成都早期游戏开发的来龙去脉。",
   "en_title": "Oral History of Chinese Games, Part 20: The Journey to the West of Chengdu Games — An Interview with Xu Wei",
   "en_oneliner": "Xu Wei looks back on developing Journey to the West and The Monkey King in Chengdu from 1992 onward and founding Sipu Software, tracing the roots of the city's early game scene."
+ },
+ "https://dev.to/emilie_reads/i-read-your-shipped-games-code-instead-of-playing-it-2i3a": {
+  "zh_title": "我读你已上线游戏的代码，而不是玩它",
+  "zh_oneliner": "作者靠读浏览器游戏的打包文件做付费评审，指出玩家永远走不到的路径里藏着的四类隐蔽 bug，提醒开发者上线前先审一遍自己的 bundle。",
+  "en_title": "I read your shipped game's code instead of playing it",
+  "en_oneliner": "The author reviews shipped browser games by reading their bundles, surfacing four kinds of hidden bugs no playtester would ever hit, and argues developers should audit their own build before release."
+ },
+ "https://www.yystv.cn/p/14714": {
+  "zh_title": "不按常理出牌，这家工作室凭什么能拿下多个爆款？",
+  "zh_oneliner": "复盘魔方工作室群十六周年直面会，从《火影忍者》手游到《暗区突围》，看它如何靠跨赛道布局与长线运营连续做出爆款。",
+  "en_title": "Breaking the Mold: How Did This Studio Score Hit After Hit?",
+  "en_oneliner": "A look back at Morefun Studios' 16th anniversary showcase, tracing how cross-genre bets and long-term live operations turned titles like Naruto Mobile and Arena Breakout into lasting hits."
+ },
+ "https://www.yystv.cn/p/14713": {
+  "zh_title": "动视为《光环》单独成立全新工作室",
+  "zh_oneliner": "动视新成立 Methodical Games 专做下一部《光环》，负责人是参与过《使命召唤》《泰坦陨落》的资深 FPS 开发者 Frank Gigliotti。",
+  "en_title": "Activision Spins Up a New Studio Just for Halo",
+  "en_oneliner": "Activision has formed Methodical Games to lead the next Halo, headed by veteran FPS developer Frank Gigliotti of Call of Duty and Titanfall fame."
+ },
+ "https://www.yystv.cn/p/14712": {
+  "zh_title": "优化底层战斗系统，《王者荣耀世界》的新解法",
+  "zh_oneliner": "《王者荣耀世界》S2 大改底层战斗系统，取消双共鸣切换、改为单角色站场加共流技能，罕见地在第二个赛季就重写核心框架。",
+  "en_title": "Reworking the Core Combat System: Honor of Kings: World's New Approach",
+  "en_oneliner": "Honor of Kings: World's Season 2 overhauls its core combat, dropping dual-character switching for a single-character setup with a companion skill system — a rare core rewrite this early in a live game's life."
+ },
+ "https://www.yystv.cn/p/14711": {
+  "zh_title": "《博德之门》设计总监：做游戏做到精疲力尽，我甚至开始讨厌同行",
+  "zh_oneliner": "《博德之门》设计总监 James Ohlen 回顾三十年 RPG 生涯，从两万小时桌游 DM 谈起，聊角色原型与职业倦怠。",
+  "en_title": "Baldur's Gate Design Director: I Worked Myself to Exhaustion and Even Started to Resent My Peers",
+  "en_oneliner": "Baldur's Gate design director James Ohlen reflects on thirty years of RPG design, from twenty thousand hours as a tabletop dungeon master to burnout and where his characters really came from."
+ },
+ "https://www.yystv.cn/p/14710": {
+  "zh_title": "让生活慢下来的魔法，还真被《星布谷地》找到了",
+  "zh_oneliner": "米哈游的生活模拟新作《星布谷地》公测连登 iOS 免费榜，文章借《小王子》聊它如何用慢节奏与星球经营打动玩家。",
+  "en_title": "The Magic of Slowing Down: Starry Valley Found It",
+  "en_oneliner": "miHoYo's cozy life-sim Starry Valley topped the iOS free charts at launch, and this piece reads its slow-paced planet-tending through the lens of The Little Prince."
  }
 }
