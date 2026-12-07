@@ -43798,5 +43798,47 @@
   "zh_title": "台积电 CEO 公开吐槽设备供应商：芯片短缺是因为工具给得不够",
   "zh_oneliner": "台积电 CEO 直言设备交付不足拖累了晶圆产能，芯片短缺的责任不在代工厂这边。",
   "en_oneliner": "TSMC's CEO says short equipment deliveries are holding back wafer output — the chip shortage isn't the foundry's fault."
+ },
+ "https://gamefromscratch.com/unity-spark-hands-on": {
+  "zh_title": "Unity Spark 上手体验",
+  "zh_oneliner": "Unity 的 AI 游戏引擎 Unity Spark 已进入封闭测试，作者拿到内测资格后做了实机上手，介绍了引擎现状与加入候补名单的方式。",
+  "en_title": "Unity Spark Hands-On",
+  "en_oneliner": "Unity's AI-based game engine Unity Spark has entered closed beta, and the author goes hands-on with it after getting access, covering what the engine can do now and how to join the waitlist."
+ },
+ "https://dev.to/eshannaithani/unity-webgl-integration-with-react-and-nextjs-lifecycle-c-interop-memory-cleanup-4ljp": {
+  "zh_title": "Unity WebGL 接入 React 与 Next.js：生命周期、C# 互操作与内存清理",
+  "zh_oneliner": "把 Unity WebGL 构建嵌进 React 或 Next.js 应用不只是贴一段脚本，文章讲了如何处理服务端渲染、组件卸载时的运行时清理，以及 C# 与 JS 的互操作。",
+  "en_title": "Unity WebGL Integration with React and Next.js: Lifecycle, C# Interop & Memory Cleanup",
+  "en_oneliner": "Embedding a Unity WebGL build in a React or Next.js app takes more than pasting in a script, and this guide covers server-side rendering pitfalls, runtime cleanup on unmount, and C# interop with JavaScript."
+ },
+ "https://dev.to/andystanly/hopeless-is-not-the-same-as-nothing-p34": {
+  "zh_title": "绝望不等于虚无",
+  "zh_oneliner": "这篇随笔辨析了绝望与虚无的区别，认为绝望仍是一种对世界的判断，因而可以被审视和讨论，而不是空无一物。",
+  "en_title": "Hopeless Is Not the Same as Nothing",
+  "en_oneliner": "This essay distinguishes hopelessness from nothingness, arguing that hopelessness is still a claim about the world and can therefore be examined, rather than being the absence of thought."
+ },
+ "https://dev.to/darrellbest/godot-blackjack-tutorial-a-smug-dealer-a-deal-you-can-watch-and-an-ace-that-cannot-make-up-its-5h1f": {
+  "zh_title": "Godot 二十一点教程：傲慢的发牌员、看得见的发牌，和一枚拿不定主意的 A",
+  "zh_oneliner": "用三个脚本和一个单节点场景在 Godot 里做二十一点，讲清 A 牌按 11 还是按 1 算的判定逻辑，附带洗牌、发牌动画与胜负结算。",
+  "en_title": "Godot blackjack tutorial: a smug dealer, a deal you can watch, and an ace that cannot make up its mind",
+  "en_oneliner": "A Godot blackjack tutorial that builds the whole table with three scripts and a single-node scene, covering the tricky ace-valued-at-11-or-1 logic, shuffling, dealing animations, and win, loss, and push outcomes."
+ },
+ "https://news.xbox.com/en-us/2026/12/07/xbox-sign-in-faster-simpler-apple-google": {
+  "zh_title": "Xbox 登录更快更简单：支持 Apple 与 Google 账号",
+  "zh_oneliner": "Xbox 本周起支持用 Apple 或 Google 账号创建新账户，注册速度翻倍，后续还会有更多登录方面的改进。",
+  "en_title": "Faster, Simpler Ways to Sign In with XBOX",
+  "en_oneliner": "Xbox now lets eligible adults create an account with an Apple or Google account, making sign-up twice as fast, with more sign-in improvements promised for the new year."
+ },
+ "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before": {
+  "zh_title": "《Hell Let Loose：越南》2.0 更新：新枪、新地图与新天气，大规模战争更难打了",
+  "zh_oneliner": "《Hell Let Loose：越南》迎来 2.0 大更新，新增枪械、地图与天气系统，让大规模战斗的难度与变数再上一个台阶。",
+  "en_title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+  "en_oneliner": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map, and new weather that make its large-scale warfare harder than ever."
+ },
+ "https://aws.amazon.com/blogs/gametech/from-zero-to-game-dev-hero-using-kiro": {
+  "zh_title": "从零到游戏开发英雄：用 Kiro 重写音效引擎",
+  "zh_oneliner": "作者花四年用 C 与 SH-2 汇编做 Sega 32X 游戏，音效引擎卡了数月后改用 Kiro 的规约驱动开发重写了它，还顺手压缩了 ROM 并做了个内容编辑器。",
+  "en_title": "From zero to game dev hero using Kiro",
+  "en_oneliner": "After four years building a Sega 32X game in C and SH-2 assembly, the author rebuilt a long-stuck sound engine with Kiro's spec-driven workflow, then compressed the ROM and built a content editor."
  }
 }
