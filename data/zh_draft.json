@@ -43672,5 +43672,41 @@
   "zh_oneliner": "任天堂在圣诞节前再次为美国市场的 Switch 2 套装降价 30 美元，部分游戏也同步打折。",
   "en_title": "Nintendo Discounts Another Switch 2 Bundle Just In Time For Christmas (US)",
   "en_oneliner": "Nintendo has discounted another Switch 2 bundle in the US ahead of Christmas, saving $30, with select games discounted as well."
+ },
+ "https://indiegamesplus.com/lets-make-silly-art-preview": {
+  "zh_title": "《Let's Make Silly Art!》可爱又多彩，玩起来很有趣",
+  "zh_oneliner": "一款关于遭遇创作瓶颈的艺术家的可爱解谜游戏，色彩明快、氛围轻松，适合想做小品级治愈向游戏的开发者参考。",
+  "en_title": "‘Let’s Make Silly Art!’ is cute, colorful and fun",
+  "en_oneliner": "A cute, colorful puzzle game about an artist working through a creative block — a light, charming reference for developers exploring small-scale feel-good design."
+ },
+ "https://aftermath.site/new-york-times-letterboxd": {
+  "zh_title": "纽约时报如今拥有了 Letterboxd",
+  "zh_oneliner": "纽约时报以 3.3 亿美元收购影评社区 Letterboxd，交易将于明年完成，平台并购对独立内容社区的影响值得留意。",
+  "en_title": "The New York Times Owns Letterboxd Now",
+  "en_oneliner": "The New York Times is acquiring film community Letterboxd in a $330 million deal closing next year — a notable case of platform consolidation for indie creators to watch."
+ },
+ "https://www.indiedb.com/games/mops-mobs-a-sweeping-dungeon-novel/news/dev-log-for-the-week-from-26-11-23-particles-dragons-and-dirt-heaps": {
+  "zh_title": "开发日志：粒子、龙与土堆——《Mops & Mobs》本周进展",
+  "zh_oneliner": "地牢冒险游戏《Mops & Mobs》的开发日志：团队本周打磨了结局、神庙场景与粒子效果，适合做叙事向地牢游戏的开发者参考。",
+  "en_title": "Dev log for the week from 26-11-23: Particles, Dragons and Dirt Heaps",
+  "en_oneliner": "This week's dev log for dungeon adventure Mops & Mobs covers the ending, temple work and particle effects — a useful look at how a small team iterates on a narrative dungeon crawler."
+ },
+ "https://dev.to/aplusgamesstudio/the-game-awards-2026-what-developers-can-learn-59mb": {
+  "zh_title": "The Game Awards 2026：开发者能学到什么",
+  "zh_oneliner": "2026 年 The Game Awards 将于 12 月 10 日举行，文章梳理了评选机制与关键时间节点，讲清开发者在发售时机、媒体关系和宣发节奏上该注意什么。",
+  "en_title": "The Game Awards 2026: What Developers Can Learn",
+  "en_oneliner": "The Game Awards 2026 takes place on December 10, and this piece breaks down how nominees are chosen and what working developers can learn about release timing, press and announcement strategy."
+ },
+ "https://dev.to/andystanly/afraid-is-not-the-same-as-anxious-5gab": {
+  "zh_title": "害怕和焦虑不是一回事",
+  "zh_oneliner": "一篇区分恐惧与焦虑的随笔：恐惧有明确对象，焦虑往往没有，两者应对方式也不同，与游戏开发关联不大。",
+  "en_title": "Afraid Is Not the Same as Anxious",
+  "en_oneliner": "A short essay on why fear and anxiety are different problems: fear has an object, anxiety usually doesn't, and each calls for a different response."
+ },
+ "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe": {
+  "zh_title": "过去四年已有 200 多家工作室关闭，其中 89% 在北美和欧洲",
+  "zh_oneliner": "过去四年关闭的游戏工作室超过 200 家，89% 集中在北美和欧洲，远高于 2017 至 2021 年间的 58 家，行业收缩仍在持续。",
+  "en_title": "More than 200 studios have closed in the past four years, with 89% in North America and Europe",
+  "en_oneliner": "More than 200 studios have closed in the past four years, 89% of them in North America and Europe — far above the 58 that shut between 2017 and 2021, a sign the industry contraction is still going."
  }
 }
