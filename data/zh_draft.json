@@ -43708,5 +43708,71 @@
   "zh_oneliner": "过去四年关闭的游戏工作室超过 200 家，89% 集中在北美和欧洲，远高于 2017 至 2021 年间的 58 家，行业收缩仍在持续。",
   "en_title": "More than 200 studios have closed in the past four years, with 89% in North America and Europe",
   "en_oneliner": "More than 200 studios have closed in the past four years, 89% of them in North America and Europe — far above the 58 that shut between 2017 and 2021, a sign the industry contraction is still going."
+ },
+ "https://dev.to/dxstudiobizoss/ssumday-1010-what-shipped-in-a-korean-romance-sim-with-a-real-day-cycle-3efh": {
+  "en_title": "SSUMDAY 1.0.10: what shipped in a Korean romance sim with a real day cycle",
+  "zh_oneliner": "一人工作室的海边恋爱模拟新版本上线，两条可玩路线、昼夜时段影响对话与氛围，1.0.10 还加了新立绘、通勤事件和午休小游戏。",
+  "zh_title": "SSUMDAY 1.0.10：带真实昼夜循环的韩国恋爱模拟游戏更新了什么",
+  "en_oneliner": "A solo dev's seaside romance sim ships v1.0.10 with two playable routes, a day cycle that changes dialogue and mood by time slot, plus new close-up art, a commute event and a lunch-break mini-game."
+ },
+ "https://dev.to/gilboard_boss/debut-project-devlog-4-getting-a-free-browser-game-listed-what-directories-actually-ask-for-26p7": {
+  "en_title": "Debut Project devlog #4: getting a free browser game listed, what directories actually ask for",
+  "zh_oneliner": "免费 K-pop 经纪公司模拟游戏作者分享上架目录站的实战经验：各家要的标题、简介、标签大同小异，提前备好一套文案就能反复用。",
+  "zh_title": "Debut Project 开发日志 #4：免费网页游戏上架目录站，站方到底要什么材料",
+  "en_oneliner": "The maker of a free K-pop agency management sim shares hands-on lessons from submitting a free browser game to directories: most ask for the same title, blurbs and tags, so one reusable press kit covers them all."
+ },
+ "https://dev.to/eshannaithani/unity-6-crash-triage-a-checklist-for-android-release-builds-2ko3": {
+  "en_title": "Unity 6 Crash Triage: A Checklist for Android Release Builds",
+  "zh_oneliner": "收到 Android 稳定性告警先别急着分派修复，这份清单教你先分清托管异常、原生崩溃、ANR 与疑似内存退出，再定位到具体构建和玩家操作。",
+  "zh_title": "Unity 6 崩溃分诊：Android 正式包排障清单",
+  "en_oneliner": "Before assigning a fix for an Android stability alert, this checklist walks through telling managed exceptions, native crashes, ANRs and suspected memory exits apart, then tracing each to the exact build and player action."
+ },
+ "https://dev.to/inkandchoice/what-143-store-reviews-taught-us-about-shipping-an-llm-game-4i09": {
+  "en_title": "What 143 store reviews taught us about shipping an LLM game",
+  "zh_oneliner": "一款 4.7 分的 LLM 互动小说复盘全部评论后发现：免费档慷慨与否不重要，玩家感受到的慷慨才重要，免费额度卡在剧情高潮处最伤口碑。",
+  "zh_title": "143 条商店评论教会我们的事：怎么做一款 LLM 叙事游戏",
+  "en_oneliner": "After reading every review of a 4.7-star LLM interactive-fiction app, the author finds free tiers are judged by perceived generosity, not actual generosity, and cutting off mid-cliffhanger hurts most."
+ },
+ "https://dev.to/eshannaithani/unity-levelplay-debugging-interstitials-before-you-ship-j32": {
+  "en_title": "Unity LevelPlay: Debugging Interstitials Before You Ship",
+  "zh_oneliner": "插屏广告没弹出来别先动聚合配置，沿着初始化、加载、展示的广告生命周期逐段排查，每一段的失败原因和检查点都不同。",
+  "zh_title": "Unity LevelPlay：上线前排查插屏广告不显示的问题",
+  "en_oneliner": "When an interstitial fails to show in a Unity build, trace the ad lifecycle stage by stage — initialization, load and display each fail differently — before touching mediation settings."
+ },
+ "https://dev.to/yaotao3000/how-to-build-a-data-driven-dialogue-quest-system-in-godot-4-mit-free-project-41gn": {
+  "en_title": "How to Build a Data-Driven Dialogue & Quest System in Godot 4 (MIT Free Project)",
+  "zh_oneliner": "以渡口场景为例，把对话选项和任务更新放进 JSON，用稳定 ID 串起节点、分支条件与日志更新，附可直接跑的 MIT 开源示例工程。",
+  "zh_title": "如何在 Godot 4 里做数据驱动的对话与任务系统（MIT 开源项目）",
+  "en_oneliner": "Using a ferry-quay scene as the example, this tutorial moves dialogue choices and quest updates into JSON with stable IDs for nodes, branch conditions and journal updates, with a runnable MIT-licensed sample project."
+ },
+ "https://www.nintendolife.com/news/2026/12/inazuma-eleven-victory-road-finally-scores-a-free-demo-over-a-year-after-release": {
+  "en_title": "Inazuma Eleven Victory Road Finally Scores A Free Demo, Over A Year After Release",
+  "zh_oneliner": "Level-5 宣布 12 月 14 日上线免费试玩版，可体验游戏开头剧情与部分模式，给还在观望的玩家一个先试后买的机会。",
+  "zh_title": "《闪电十一人 胜利之路》发售一年多后终于推出免费试玩版",
+  "en_oneliner": "Level-5 will release a free demo on December 14, over a year after launch, letting players try the opening story and a couple of modes before deciding on the full game."
+ },
+ "https://mcvuk.com/business-news/industry-news-global-game-jam-2027-opens-jammer-registration-and-launches-first-ever-ignition-week": {
+  "en_title": "Global Game Jam 2027 Opens Jammer Registration and Launches First-Ever Ignition Week",
+  "zh_oneliner": "全球最大游戏创作活动 2027 年 1 月 25 日至 31 日举行，现已开放参赛者报名，还新增了 12 月 7 日至 11 日的 Ignition Week 预热周。",
+  "zh_title": "2027 全球游戏创作节开放报名，并首次推出 Ignition Week",
+  "en_oneliner": "The world's largest game jam opens registration for its January 25–31, 2027 edition and adds a first-ever Ignition Week warm-up, December 7–11."
+ },
+ "https://mcvuk.com/business-news/industry-news-xsollas-new-pay-for-results-way-to-win-back-lapsed-players": {
+  "en_title": "Xsolla's new pay-for-results way to win back lapsed players",
+  "zh_oneliner": "Xsolla 推出 Reward Tokens，开发者可用自己游戏的代币奖励回归玩家，把流失用户召回做成按效果付费的新玩法。",
+  "zh_title": "Xsolla 新推按效果付费的回流方案，帮开发者赢回流失玩家",
+  "en_oneliner": "Xsolla launches Reward Tokens, letting developers reward returning players with a token made for their game and turn lapsed-player win-back into a pay-for-results model."
+ },
+ "https://dev.to/vengi_webdev/building-a-geometry-dash-cube-customizer-bpm-speed-calculator-in-vanilla-js-3p2e": {
+  "en_title": "Building a Geometry Dash Cube Customizer & BPM Speed Calculator in Vanilla JS",
+  "zh_oneliner": "一个零依赖的浏览器小工具，帮 Geometry Dash 玩家试配色、预览跳跃动画，还能按 BPM 与速度门算出每拍毫秒数与滚动速度。",
+  "zh_title": "用原生 JS 做 Geometry Dash 方块配色器与 BPM 速度计算器",
+  "en_oneliner": "A lightweight, zero-dependency browser utility for Geometry Dash players to preview custom cube colors with a jump animation and calculate BPM scroll speeds before entering a level."
+ },
+ "https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs": {
+  "en_title": "In 2026, Games Industry Loyalty Hits Record Low Amid Ongoing Layoffs",
+  "zh_oneliner": "InGame Job 的新报告描绘了欧洲游戏业的现状：薪资、AI 应用与工作条件变化之下，从业者对行业的忠诚度已跌到历史最低。",
+  "zh_title": "2026 年游戏行业忠诚度跌至历史低点，裁员潮仍在持续",
+  "en_oneliner": "InGame Job's new report on salaries, AI adoption and working conditions across the European games industry finds industry loyalty at a record low amid ongoing layoffs."
  }
 }
