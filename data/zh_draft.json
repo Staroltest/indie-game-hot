@@ -42706,5 +42706,71 @@
   "zh_oneliner": "一位患癌的《上古卷轴》老玩家受邀提前体验《Sentinel》早期版本，他感叹这支团队对作品的热爱与投入远超外界想象。",
   "en_title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
   "en_oneliner": "An Elder Scrolls fan living with cancer was invited to play an early Sentinel build, and came away struck by how much pride and love the team puts into its work."
+ },
+ "https://blog.uwa4d.com/archives/TechSharing_503.html": {
+  "zh_title": "GameObject同一帧内反复激活和隐藏，如何定位原因",
+  "zh_oneliner": "UWA 第 503 期技术分享，精选社区热门问答，讲同一帧内 GameObject 反复激活隐藏的定位方法，以及 Shader 占用与战斗逻辑耗时拆分等实战问题。",
+  "en_title": "How to Find Why a GameObject Keeps Activating and Hiding Within the Same Frame",
+  "en_oneliner": "UWA's 503rd tech-sharing roundup collects hot community Q&As, covering how to track down a GameObject toggling on and off in the same frame, plus shader bloat and combat-logic profiling."
+ },
+ "https://blog.uwa4d.com/archives/UWA_GPM2_57.html": {
+  "zh_title": "只看账号日志不够：从单场会话读懂黑产与外挂线索｜GPM 2.0实战",
+  "zh_oneliner": "账号日志之外，GPM 2.0 的触点与单场会话数据能帮团队从玩家行为轨迹里读出黑产与外挂的线索，把性能排查的思路延伸到安全治理。",
+  "en_title": "Account Logs Aren't Enough: Reading Black-Market and Cheat Clues from a Single Session | GPM 2.0 in Practice",
+  "en_oneliner": "Beyond account logs, GPM 2.0's touchpoint and per-session data lets teams spot black-market and cheating signals in player behavior traces, extending performance triage into security work."
+ },
+ "https://blog.uwa4d.com/archives/Usparkle_DivisionPRT.html": {
+  "zh_title": "《全境封锁》PRT GI 实现详解",
+  "zh_oneliner": "USparkle 专栏详解《全境封锁》的 PRT 全局光照实现，给想自己研究实时 GI 的开发者一份可对照的参考。",
+  "en_title": "How The Division's PRT Global Illumination Works, Explained in Detail",
+  "en_oneliner": "This USparkle column walks through The Division's PRT-based global illumination implementation, a hands-on reference for developers researching real-time GI."
+ },
+ "https://blog.uwa4d.com/archives/TechSharing_502.html": {
+  "zh_title": "单个Shader占用85MB，如何定位资源并排查变体",
+  "zh_oneliner": "UWA 第 502 期技术分享，讲单个 Shader 占用 85MB 时怎么定位资源、排查变体，以及战斗中逻辑代码持续占 10ms 的拆分思路。",
+  "en_title": "One Shader Takes 85MB: How to Track Down the Asset and Audit Its Variants",
+  "en_oneliner": "UWA's 502nd tech-sharing roundup shows how to find which asset sits behind an 85MB shader and audit its variants, plus how to split up combat logic that keeps eating 10ms."
+ },
+ "https://blog.uwa4d.com/archives/UWA_GPM2_56.html": {
+  "zh_title": "性能、崩溃报表之外，我们缺失的玩家操作真相来了",
+  "zh_oneliner": "性能与崩溃报表只说哪里出了问题，GPM 2.0 的触点数据补上出问题那一刻玩家到底做了什么，让线上疑难排查有了行为上下文。",
+  "en_title": "Beyond Performance and Crash Reports: The Missing Truth About What Players Actually Did",
+  "en_oneliner": "Performance and crash reports say where things broke, but GPM 2.0's touchpoint data adds what the player was doing at that exact moment, giving live-issue triage the behavior context it was missing."
+ },
+ "https://blog.uwa4d.com/archives/TechSharing_501.html": {
+  "zh_title": "大地图拉远后，NGUI耗时为何不降反升",
+  "zh_oneliner": "UWA 第 501 期技术分享，拆解大地图拉远后 NGUI 耗时不降反升的原因，以及 Animator 调用超 350 次时哪些对象仍在更新。",
+  "en_title": "Why NGUI Costs More When You Zoom Out on a Big Map",
+  "en_oneliner": "UWA's 501st tech-sharing roundup digs into why NGUI overhead grows instead of shrinking when a large map zooms out, and which objects keep updating when Animator calls pass 350."
+ },
+ "https://blog.uwa4d.com/archives/TechSharing_500.html": {
+  "zh_title": "Spine动画只有1～3次调用，为什么仍持续产生CPU开销",
+  "zh_oneliner": "UWA 第 500 期技术分享，讲 Spine 动画调用只有一两次却持续产生 CPU 开销的原因，以及粒子系统更新超 200 次时如何定位开销来源。",
+  "en_title": "Why Spine Animations Keep Costing CPU with Only 1-3 Calls",
+  "en_oneliner": "UWA's 500th tech-sharing roundup explains why Spine animations keep burning CPU despite only a couple of calls, and how to trace the cost when particle-system updates pass 200."
+ },
+ "https://blog.uwa4d.com/archives/UWA_GPM2_55.html": {
+  "zh_title": "上万条玩家性能数据，团队还要花几天做报表吗？｜打开海量游戏数据的正确方式 — GPM 小Q MCP 实战",
+  "zh_oneliner": "上线后 GPM 2.0 会采集数万条真实玩家会话数据，这篇实战讲怎么用 GPM 小Q MCP 直接问答海量性能数据，不再花几天手工做报表。",
+  "en_title": "Tens of Thousands of Player Performance Records: Must Teams Still Spend Days on Reports? | GPM XiaoQ MCP in Practice",
+  "en_oneliner": "Once a game ships, GPM 2.0 collects tens of thousands of real player sessions; this hands-on piece shows how the GPM XiaoQ MCP turns that raw performance data into answers without days of manual reporting."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1207-1213-part-1": {
+  "zh_title": "本周 Steam 值得关注的游戏 12.07 - 12.13（一）",
+  "zh_oneliner": "本周 Steam 值得关注的新游盘点上半部分，正值 TGA 颁奖周，《丝之歌》DLC《悲恸之海》也将在本周发售，适合找发行参考与竞品的开发者扫一眼。",
+  "en_title": "Steam Games Worth Watching This Week: Dec 7-13 (Part 1)",
+  "en_oneliner": "The first half of this week's Steam watchlist lands in TGA week, with the Hollow Knight: Silksong DLC Sea of Sorrow also due out — a quick scan for developers tracking releases and competitors."
+ },
+ "https://dev.to/_9848c5582063b42abecb7/invisible-inc-makes-one-more-turn-cost-something-3l3d": {
+  "zh_title": "《Invisible, Inc.》：再多一回合也要付出代价",
+  "zh_oneliner": "以 Klei 的《Invisible, Inc.》为例，拆解回合制潜入游戏里无人发现也会涨警戒的设计，讲安静的一回合为什么不是免费的。",
+  "en_title": "Invisible, Inc. Makes One More Turn Cost Something",
+  "en_oneliner": "Using Klei's Invisible, Inc. as the case study, this piece breaks down a turn-based stealth design where the alarm rises even when nobody spots you — and why a quiet turn is never free."
+ },
+ "https://dev.to/studioashbell/sixty-one-relics-twenty-blessings-nineteen-pacts-ga7": {
+  "zh_title": "六十一件遗物、二十个祝福、十九份契约",
+  "zh_oneliner": "《Ashbell: The Endless Roll》开发日志第五期，聊跑团式 Roguelite 里遗物、祝福与契约的设计：每件拾取都是对未来的承诺，关键是代价是否看得见。",
+  "en_title": "Sixty-one relics. Twenty blessings. Nineteen pacts.",
+  "en_oneliner": "Devlog #5 for Ashbell: The Endless Roll, on designing relics, blessings, and pacts in a dice-driven roguelite: every pickup is a promise about the future, and the question is whether you can see its price before you pay it."
  }
 }
