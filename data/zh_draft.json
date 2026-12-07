@@ -44014,5 +44014,53 @@
   "zh_oneliner": "类《王国之心》风格的 3D 平台跳跃游戏《Duskfade》宣布推出免费 DLC，竞技场内容已先上 PC 版，Switch 2 版也即将到来。",
   "en_title": "Duskfade, The Beautiful Kingdom Hearts-Esque 3D Platformer, Is Getting Free DLC",
   "en_oneliner": "The Kingdom Hearts-esque 3D platformer Duskfade is getting free DLC, with its Coliseum content already out on PC and a Switch 2 release coming very soon."
+ },
+ "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit": {
+  "zh_title": "配件膨胀内幕：硬件厂商“占领桌面”的梦想如何造出一堆古怪 PC 外设",
+  "zh_oneliner": "复盘硬件厂商为“占领桌面”不断加配件的思路，指出一堆附赠外设反而拖累体验，给做硬件周边产品的开发者提了个醒。",
+  "en_title": "Inside accessory creep: How hardware makers' dreams of \"owning the desk\" produced heaps of peculiar PC kit",
+  "en_oneliner": "A look at how hardware makers' push to \"own the desk\" piled on peculiar accessories — and why the extras often hurt the experience, a cautionary note for developers making hardware-adjacent products."
+ },
+ "https://dev.to/nesimrazon/from-blender-renders-to-compose-sprite-atlas-and-layers-cad": {
+  "zh_title": "从 Blender 渲染到 Compose：精灵图集与图层",
+  "zh_oneliner": "作者把一款看似 3D 的步行游戏做成扁平贴图，分享 Blender 出图、Python 打包图集、Compose 拼帧的完整管线与取舍数据。",
+  "en_title": "From Blender Renders to Compose: Sprite Atlas and Layers",
+  "en_oneliner": "How a walking game that looks 3D is built from flat images — Blender renders, a Python script packing the sprite atlas, and Compose assembling the frames, with the numbers behind the trade-offs."
+ },
+ "https://dev.to/nesimrazon/browser-game-demos-porting-app-rules-to-javascript-22m4": {
+  "zh_title": "浏览器游戏试玩：把 App 规则移植到 JavaScript",
+  "zh_oneliner": "作者把三款安卓小游戏做成可直接在网页试玩的版本，重点不是画出来，而是保证网页版与 App 版的规则完全一致。",
+  "en_title": "Browser Game Demos: Porting App Rules to JavaScript",
+  "en_oneliner": "The author turned three Android games into playable browser demos, focusing not on drawing them but on making the web versions play by exactly the same rules as the apps."
+ },
+ "https://news.xbox.com/en-us/2026/12/07/blizzard-announces-blizzcon-2028": {
+  "zh_title": "暴雪宣布 BlizzCon 2028",
+  "zh_oneliner": "暴雪正式公布 2028 年暴雪嘉年华，关注大型展会档期的开发者可留意后续公布的日期与参展信息。",
+  "en_title": "Blizzard Announces BlizzCon 2028",
+  "en_oneliner": "Blizzard has officially announced BlizzCon 2028; developers watching major event schedules can look out for the dates and exhibitor details to follow."
+ },
+ "https://www.nintendolife.com/news/2026/12/order-invites-for-zelda-playable-and-electric-ocarinas-will-be-going-out-tomorrow-europe": {
+  "zh_title": "塞尔达可吹奏陶笛与电动陶笛明日（欧洲）开始发邀请购买",
+  "zh_oneliner": "任天堂与 HORI 的塞尔达陶笛欧洲发售在即，初期仅限受邀购买，关注限定周边发售机制的开发者可以看看这套邀请制玩法。",
+  "en_title": "Order Invites For Zelda Playable & Electric Ocarinas Will Be Going Out Tomorrow (Europe)",
+  "en_oneliner": "Nintendo's playable and electric Zelda ocarinas are about to go on sale in Europe — initially invite-only, so the ordering mechanics are worth a look for anyone tracking limited hardware drops."
+ },
+ "https://aftermath.site/war-thunder-forum-close": {
+  "zh_title": "战争雷霆论坛关闭，军事机密终于安全了",
+  "zh_oneliner": "战争雷霆论坛以玩家为争论胜负泄露军事机密文件而闻名，如今论坛关闭，这段奇葩社区史也就此落幕。",
+  "en_title": "Military Secrets Finally Safe As War Thunder Forums Close",
+  "en_oneliner": "War Thunder's forums, famous for players leaking classified military documents to win arguments, are closing — bringing a bizarre chapter of community history to an end."
+ },
+ "https://dev.to/yaotao3000/how-to-build-a-pause-persistent-settings-menu-in-godot-4-mit-free-project-5cig": {
+  "zh_title": "如何在 Godot 4 里做暂停与持久化设置菜单（MIT 免费开源项目）",
+  "zh_oneliner": "用一个 MIT 开源示例项目讲透暂停流程与设置持久化：改完显示与音量、按 Esc 关闭，重启游戏后设置依然保留。",
+  "en_title": "How to Build a Pause & Persistent Settings Menu in Godot 4 (MIT Free Project)",
+  "en_oneliner": "A MIT-licensed example project walks through pausing and persistent settings: change display and volume, close with Esc, and the values survive a full restart."
+ },
+ "https://www.indiedb.com/games/dreamrooms/news/not-alone-a-rat-named-makhsan-and-a-dream-you-can-only-reach-at-the-end": {
+  "zh_title": "并不孤单：一只叫 Makhsan 的老鼠，和只有走到尽头才能抵达的梦",
+  "zh_oneliner": "冻结期后 DreamRooms 又打磨了一轮：多了一位小伙伴、一个隐藏奖励关卡，每个梦里也都藏了新东西可找。",
+  "en_title": "Not alone: a rat named Makhsan, and a dream you can only reach at the end",
+  "en_oneliner": "Since the freeze, DreamRooms got one more pass: a small companion, a hidden bonus level, and new things to find in every dream."
  }
 }
