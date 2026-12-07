@@ -42976,5 +42976,41 @@
   "zh_oneliner": "一位独立 Unity 开发者用零预算打造的离线工具，在发布前自动校验 Android 包的权限、原生库体积等常见翻车点。",
   "zh_title": "打造 ReleaseGuard：一款零预算的离线 Android 发布验证工具",
   "en_oneliner": "An indie Unity developer's zero-budget offline tool that validates an Android release before shipping, catching permission and native-library surprises early."
+ },
+ "http://www.gamelook.com.cn/2026/12/608084": {
+  "zh_title": "谷歌公布AI游戏开发神器Pillowfort：不抽卡，边玩边改游戏、无限迭代！",
+  "zh_oneliner": "谷歌推出 AI 游戏开发工具 Pillowfort，支持边玩边改、无限迭代，开发者可实时调整玩法而无需抽卡式生成。",
+  "en_title": "Google Unveils Pillowfort, an AI Game Development Tool: Play, Tweak, and Iterate Without Gacha",
+  "en_oneliner": "Google's new AI game-making tool Pillowfort lets developers edit a game while playing it and iterate endlessly, without gacha-style generation."
+ },
+ "http://www.gamelook.com.cn/2026/12/608076": {
+  "zh_title": "年末最大赢家！《明日方舟：终末地》领跑2026年颁奖季，苹果谷歌索尼颁大奖",
+  "zh_oneliner": "《明日方舟：终末地》成为 2026 年颁奖季最大赢家，苹果、谷歌与索尼同日为其颁出年度大奖。",
+  "en_title": "Arknights: Endfield Leads the 2026 Awards Season as Apple, Google, and Sony Hand Out Top Honors",
+  "en_oneliner": "Arknights: Endfield emerged as the biggest winner of the 2026 awards season, taking top honors from Apple, Google, and Sony on the same day."
+ },
+ "https://dev.to/backburner036/kintara-revisited-the-kins-door-is-open-and-the-game-finally-grew-up-1pah": {
+  "zh_title": "Kintara 再访：$KINS 之门已开，游戏终于长大了",
+  "zh_oneliner": "基于 Solana 的浏览器等距视角 MMO《Kintara》更新归来，无需下载，钱包或邮箱登录即可进入像素世界采集钓鱼。",
+  "en_title": "Kintara Revisited: The $KINS Door Is Open — and the Game Finally Grew Up",
+  "en_oneliner": "Kintara, a browser-based isometric MMO on Solana, returns with a new update — no download needed, just sign in with a wallet or email to gather and fish in its pixel world."
+ },
+ "https://dev.to/jenishkumar/best-pc-repack-sites-for-4gb-ram-laptops-games-under-10-gb-2026-benchmarks-8dm": {
+  "zh_title": "4GB 内存笔记本最佳 PC 游戏精简版下载站与 10GB 以下游戏（2026 实测）",
+  "zh_oneliner": "一篇面向低配笔记本玩家的实测盘点，比较多家游戏精简版下载站与 10GB 以下游戏的安装体验。",
+  "en_title": "Best PC Repack Sites for 4GB RAM Laptops & Games Under 10 GB (2026 Benchmarks)",
+  "en_oneliner": "A hands-on roundup for low-spec laptop players, comparing PC game repack sites and sub-10GB titles on install size and reliability."
+ },
+ "https://dev.to/mctoolbox/mc-toolbox-mc-seed-map-free-browser-based-tools-for-minecraft-players-creators-2naa": {
+  "zh_title": "MC Toolbox 与 MC Seed Map：面向 Minecraft 玩家与创作者的免费浏览器工具",
+  "zh_oneliner": "一套免费浏览器工具，帮 Minecraft Java 与基岩版玩家查种子、转资源包、调皮肤，无需安装。",
+  "en_title": "MC Toolbox & MC Seed Map: Free Browser-Based Tools for Minecraft Players & Creators",
+  "en_oneliner": "A set of free browser tools that lets Minecraft Java and Bedrock players look up world seeds, convert resource packs, and tweak skins without installing anything."
+ },
+ "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week": {
+  "zh_title": "《火焰纹章：命运编织》免费 1.2.0 更新与扩展通行证第二波 DLC 下周上线",
+  "zh_oneliner": "Switch 2 战棋新作《火焰纹章：命运编织》下周迎来免费 1.2.0 更新与扩展通行证第二波 DLC。",
+  "en_title": "Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week",
+  "en_oneliner": "Fire Emblem: Fortune's Weave, the Switch 2 tactical RPG, gets its free 1.2.0 update and Expansion Pass Wave 2 DLC next week."
  }
 }
