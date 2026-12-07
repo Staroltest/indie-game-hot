@@ -43126,5 +43126,41 @@
   "zh_oneliner": "FC 足球文化中国行首站落地重庆，卡卡到访联动线上游戏内容与线下文旅、非遗和本土足球赛事。",
   "zh_title": "渝见卡卡，一起登场！FC足球文化中国行首站掀起重庆冬日足球热",
   "en_oneliner": "The FC Football Culture China Tour opened in Chongqing, with football legend Kaká linking in-game content to local tourism, heritage, and grassroots matches."
+ },
+ "https://dev.to/interblend/how-apex-isle-looks-good-on-a-laptop-a-temporal-upscaler-wet-road-reflections-and-honest-naming-4ebi": {
+  "zh_title": "笔记本上也能跑得漂亮的 Apex Isle：时域超分、湿路面反射与诚实命名",
+  "zh_oneliner": "一个单文件 three.js 浏览器竞速小岛，靠时域超分把渲染分辨率降到一半再重建，让集成显卡的笔记本也能流畅跑出湿路面反光的黄昏效果。",
+  "en_title": "How Apex Isle looks good on a laptop: a temporal upscaler, wet-road reflections and honest naming",
+  "en_oneliner": "A single-file three.js driving game on a 1.3 km² island that renders at half resolution and rebuilds the frame with a temporal upscaler, so an ordinary laptop with integrated graphics still gets smooth wet-road reflections at golden hour."
+ },
+ "https://dev.to/lumiogames/code-as-3d-asset-what-happens-when-a-3d-game-ships-with-zero-models-and-zero-textures-50ak": {
+  "zh_title": "代码即 3D 资产：当一款 3D 游戏零模型、零贴图出货时会发生什么",
+  "zh_oneliner": "与其让 AI 去 Blender 里建模，不如把代码本身当作资产、运行时再程序化生成世界，作者以一个 1.36MB 的单文件 FPS 为例拆解了这条 AI 原生管线。",
+  "en_title": "Code as 3D Asset: What Happens When a 3D Game Ships with Zero Models and Zero Textures?",
+  "en_oneliner": "Instead of teaching AI to model in Blender, treat code itself as the asset and compile the world at runtime — the author breaks down the approach using a 1.36 MB single-file FPS with no models or textures."
+ },
+ "https://dev.to/atomijd/a-3d-engine-inside-my-jdbasic-and-two-films-it-renders-live-4npg": {
+  "zh_title": "我的 jdBasic 里装了一个 3D 引擎，还实时渲染了两部短片",
+  "zh_oneliner": "作者给自研 BASIC 解释器加上了 3D 场景图，一个 BASIC 程序就能以 60 帧实时渲染出 120 万个三角形的雪夜硬件之城，连配乐都由解释器现场演奏。",
+  "en_title": "A 3D engine inside my jdBasic and two films it renders live",
+  "en_oneliner": "The author added a 3D scene graph to his own BASIC interpreter, so a single BASIC program renders a snow-covered city of graphics cards at 60 fps with 1.2 million triangles — soundtrack played live by the interpreter too."
+ },
+ "https://dev.to/_bd34e83944ffd3e32658f/inside-80-game-server-plans-advertised-ram-traps-slot-billing-and-renewal-jumps-2026-dataset-3nlf": {
+  "zh_title": "拆解 80 个游戏服务器套餐：标称内存陷阱、按槽计费与续费涨价（2026 数据集）",
+  "zh_oneliner": "把 10 家服务商、80 个联机生存沙盒游戏服务器套餐拉通对比后发现，标称内存、按玩家槽计费和续费涨价三类营销手法让裸价几乎无法直接比较，作者还公开了结构化数据集。",
+  "en_title": "Inside 80 Game Server Plans: Advertised RAM Traps, Slot Billing, and Renewal Jumps (2026 Dataset)",
+  "en_oneliner": "Normalizing 80 game-server plans across 10 providers shows that advertised RAM, slot-based billing and renewal price jumps make sticker prices nearly incomparable — with the structured dataset published alongside."
+ },
+ "https://dev.to/gameoptim/how-can-got-onlines-overview-report-make-performance-reviews-more-efficient-3f27": {
+  "zh_title": "GOT Online 的总览报告如何让性能复盘更高效",
+  "zh_oneliner": "对比视图、批次计数和函数提示三项更新，把性能报告从“看数据”变成可重复的复盘流程：更快定位问题、更快分派修复。",
+  "en_title": "How Can GOT Online's Overview Report Make Performance Reviews More Efficient?",
+  "en_oneliner": "Comparison views, a Batches count and inline function tips turn the Overview report into a repeatable review workflow, shortening the path from opening a report to assigning a fix."
+ },
+ "https://dev.to/zeroshost/game-server-ping-from-32-north-american-cities-to-our-canada-servers-4c13": {
+  "zh_title": "从北美 32 座城市 Ping 加拿大游戏服务器实测",
+  "zh_oneliner": "一家服务器商用 Globalping 实测了 32 座北美城市到其加拿大服务器的延迟，并与英国服务器对照：全部城市到加拿大都快 49 到 79 毫秒。",
+  "en_title": "Game Server Ping From 32 North American Cities to Our Canada Servers",
+  "en_oneliner": "Measured from 32 North American cities with Globalping, every city reached the Canada servers 49–79 ms faster than the UK server — real numbers for where to host a multiplayer game."
  }
 }
