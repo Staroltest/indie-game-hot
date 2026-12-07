@@ -42910,5 +42910,41 @@
   "zh_oneliner": "非工程师出身的独立开发者讲述如何指挥三个人工智能助手接力协作，在 3.5 天内独立完成并上线首款 iPhone 游戏。",
   "en_title": "Three AIs, One Relay, 3.5 Days: How I Shipped My First iPhone Game Alone",
   "en_oneliner": "A non-engineer indie developer explains how he directed three AI assistants working in relay to build and ship his first iPhone game alone in 3.5 days."
+ },
+ "http://www.gamelook.com.cn/2026/12/608067": {
+  "zh_title": "彭博社独家专访《流放之路2》工作室：小团队的长期主义",
+  "zh_oneliner": "彭博社专访《流放之路2》总监 Jonathan Rogers，聊这家小团队如何靠长期主义在 GTA6 的喧嚣之外稳步前行。",
+  "en_title": "Bloomberg's Exclusive Interview with the Path of Exile 2 Studio: Small Team, Long-Term Thinking",
+  "en_oneliner": "Bloomberg talks to Path of Exile 2 director Jonathan Rogers about how a small studio stays the course with long-term thinking while GTA 6 dominates the headlines."
+ },
+ "https://dev.to/nitortian/tracking-roblox-link-start-beta-floor-3-badges-race-odds-dec-11-data-wipe-with-public-apis-64c": {
+  "zh_title": "用公开 API 追踪 Roblox 游戏 Link Start 的徽章与抽卡概率",
+  "zh_oneliner": "开发者分享如何用 Roblox 公开 API 实时追踪一款开放世界 RPG 的楼层徽章与抽卡概率，并把一手数据和转载的兑换码清单区分开。",
+  "en_title": "Tracking Roblox Link Start [BETA] Floor 3 Badges, Race Odds & Dec 11 Data Wipe with Public APIs",
+  "en_oneliner": "A developer shows how to pull live progression data for the Roblox RPG Link Start [BETA] from public APIs, separating first-party telemetry from recycled promo-code lists."
+ },
+ "https://dev.to/yunseokseo/the-three-numbers-that-decide-an-indie-launch-faucetsink-ratio-time-to-wall-and-break-even-units-55h3": {
+  "zh_title": "决定独立游戏发售成败的三个数字：产出消耗比、撞墙时间与回本销量",
+  "zh_oneliner": "十年老兵总结独立游戏发售前必须算清的三笔账：经济系统何时崩坏、玩家何时卡关、销量何时回本，算不清就别急着上线。",
+  "en_title": "The Three Numbers That Decide an Indie Launch: Faucet/Sink Ratio, Time-to-Wall, and Break-Even Units",
+  "en_oneliner": "A ten-year veteran breaks down the three calculations every indie launch needs before release: when the economy breaks, when players hit the wall, and how many copies it takes to break even."
+ },
+ "https://www.youxituoluo.com/535121.html": {
+  "zh_title": "公测不足10天，再放一波猛料：这款UE5二游大作稳了？",
+  "zh_oneliner": "乐元素 UE5 二游《白银之城》公测前瞻直播放出猛料：12 月 14 日公测，不歪池、80 抽保底，付费模式终于揭晓。",
+  "en_title": "Less Than 10 Days to Open Beta, More Reveals: Is This UE5 Anime Blockbuster a Sure Thing?",
+  "en_oneliner": "Happy Elements' UE5 open-world anime game Silver City revealed its monetization ahead of its December 14 open beta: no 50/50 pity, 80-pull guarantees, and a new district plus main story chapter at launch."
+ },
+ "https://aftermath.site/podcasts/they-made-the-whole-game-out-of-horse-balls": {
+  "zh_title": "他们把整个游戏都做成了马蛋蛋",
+  "zh_oneliner": "Aftermath 播客聊 GTA VI：R 星把当年花在《荒野大镖客 2》马蛋蛋细节上的较真劲，用在了游戏里每一处日常系统上，让洗澡、吃饭、逛街这些琐事都像《模拟人生》《矮人要塞》一样层层叠叠地活了起来。",
+  "en_title": "They Made The Whole Game Out Of Horse Balls",
+  "en_oneliner": "On the Aftermath Hours podcast, the hosts argue GTA VI applies the same obsessive detail Rockstar once spent on Red Dead 2's horse testicles to every everyday system, so showering, eating and shopping feel as layered and alive as in The Sims or Dwarf Fortress."
+ },
+ "https://www.gameres.com/901203820.html": {
+  "zh_title": "把创意画进书山镇《小小书店》“艺术与手作”DLC现已发售",
+  "zh_oneliner": "治愈系模拟经营《小小书店》的“艺术与手作”DLC 已上架 Steam，售价 25 元，新增地点、剧情、装饰与艺术创作玩法，老存档可直接沿用。",
+  "en_title": "Paint Your Creativity into Bookmount Town: Tiny Bookshop's Art & Handicraft DLC Is Out Now",
+  "en_oneliner": "The cozy management sim Tiny Bookshop's Art & Handicraft DLC is out on Steam for 25 yuan, adding new locations, story, decorations, and art-making gameplay, with existing saves carrying over."
  }
 }
