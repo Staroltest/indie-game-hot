@@ -43330,5 +43330,89 @@
   "zh_oneliner": "Spyke、Agave 与 Heron 三家土耳其手游公司的创始人将与知名投资人 Akin Babayigit 同台，在 1 月 18–19 日的 PGC 伦敦上聊土耳其手游出海。",
   "zh_title": "土耳其手游三巨头创始人齐聚 PGC 伦敦“土耳其力量”圆桌",
   "en_oneliner": "Founders of three leading Turkish mobile studios — Spyke, Agave and Heron — join investor Akin Babayigit for a Turkish Power panel at Pocket Gamer Connects London on January 18–19."
+ },
+ "https://dev.to/ai_198385be87cdac7d162/engineering-zero-pop-seamless-game-loops-locally-ffmpeg-crossfades-16-lufs-loudness-12-gb-vram-1fpn": {
+  "zh_title": "本地打造零爆音无缝游戏循环音乐：FFmpeg 交叉淡化、-16 LUFS 响度与 12GB 显存调度",
+  "zh_oneliner": "作者在单张 12GB 显卡上用开源模型本地生成了 60 首无缝循环 BGM，并分享了消除循环接缝爆音、统一响度与避免显存溢出的完整工程做法。",
+  "en_title": "Engineering Zero-Pop Seamless Game Loops Locally: FFmpeg Crossfades, -16 LUFS Loudness & 12 GB VRAM Scheduling",
+  "en_oneliner": "The author generated 60 seamless-loop BGM tracks locally on a single 12 GB GPU with open-source models, and shares the full engineering workflow for removing loop clicks, normalizing loudness, and avoiding out-of-memory crashes."
+ },
+ "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel": {
+  "zh_title": "Bethesda 邀请身患绝症的老玩家提前试玩《上古卷轴 6：Sentinel》开发版",
+  "zh_oneliner": "Bethesda 请一位可能等不到游戏发售的重病老玩家到工作室，提前玩到了仍在开发中的《上古卷轴 6：Sentinel》，成为公司外第一批试玩者之一。",
+  "en_title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+  "en_oneliner": "Bethesda invited a terminally ill longtime fan who may not live to see the game's release to its studio to play an in-development build of The Elder Scrolls 6: Sentinel, making them one of the first people outside the company to try it."
+ },
+ "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot": {
+  "zh_title": "NetherRealm 老大 Ed Boon 确认：下一款《真人快打》不是重启之作",
+  "zh_oneliner": "NetherRealm 负责人 Ed Boon 亲自辟谣，下一款《真人快打》不会再走重启路线，回应了玩家对系列新作方向的猜测。",
+  "en_title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+  "en_oneliner": "NetherRealm boss Ed Boon has confirmed the next Mortal Kombat game will not be another reboot, settling fan speculation about where the series is headed next."
+ },
+ "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna": {
+  "zh_title": "《火焰纹章：Fortune's Weave》第二波扩展通行证内容与免费更新下周上线",
+  "zh_oneliner": "任天堂宣布《火焰纹章：Fortune's Weave》扩展通行证第二波内容将于 12 月 16 日登陆 Switch 2，同行的免费 1.2.0 更新还能让玩家操控一位系列经典角色。",
+  "en_title": "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
+  "en_oneliner": "Nintendo has announced the second wave of Fire Emblem: Fortune's Weave Expansion Pass content arrives on Switch 2 on December 16, alongside a free 1.2.0 update that lets players control a classic series character."
+ },
+ "https://dev.to/shraddhasinghh28/selling-your-game-shouldnt-mean-handing-over-a-chunk-of-every-sale-1651": {
+  "zh_title": "卖游戏不该意味着每笔收入都要被平台抽走一块",
+  "zh_oneliner": "作者算了一笔账：平台抽成与上架费正在挤压独立开发者的更新与新作资金，并探讨了不依赖高抽成渠道的卖游戏方式。",
+  "en_title": "Selling your game shouldn't mean handing over a chunk of every sale",
+  "en_oneliner": "The author does the math on how platform cuts and listing fees eat into an indie developer's budget for updates and future projects, and explores ways to sell games without handing over a chunk of every sale."
+ },
+ "https://80.lv/articles/every-sound-in-this-open-world-pixel-art-horror-game-was-made-with-musical-instruments": {
+  "zh_title": "这款开放世界像素恐怖游戏的全部音效都由真实乐器演奏录制",
+  "zh_oneliner": "手绘像素恐怖游戏《Unsound Love》的音效没有用现成音色库，而是全部由真实乐器手工演奏录制，文章介绍了这套做法背后的声音设计思路。",
+  "en_title": "Every Sound in This Open-World, Pixel-Art Horror Game Was Made with Musical Instruments",
+  "en_oneliner": "The hand-drawn pixel-art horror game Unsound Love uses no stock sound library — every sound effect was performed and recorded with real musical instruments, and the piece walks through the sound design thinking behind it."
+ },
+ "https://www.pocketgamer.biz/hot-five-helix-opens-ad-network-monster-hunter-outlanders-makes-20m-and-monopoly-go-reunites-chris-evans-and-scarlett-johansson": {
+  "zh_title": "本周手游五大热点：Helix 开放广告网络、《怪物猎人 Outlanders》收入 2000 万美元、《Monopoly Go》再请漫威明星代言",
+  "zh_oneliner": "本周手游圈五件大事：Helix 推出广告网络、《怪物猎人 Outlanders》收入突破 2000 万美元，以及《Monopoly Go》请回克里斯·埃文斯与斯嘉丽·约翰逊联手宣传。",
+  "en_title": "Hot Five: Helix opens ad network, Monster Hunter Outlanders makes $20m, and Monopoly Go reunites Chris Evans and Scarlett Johansson",
+  "en_oneliner": "The week's five biggest mobile gaming stories: Helix opens its ad network, Monster Hunter Outlanders passes $20m in revenue, and Monopoly Go reunites Chris Evans and Scarlett Johansson for a new campaign."
+ },
+ "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store": {
+  "zh_title": "PS5 全新机缺货到索尼官网开始接受翻新机预订",
+  "zh_oneliner": "索尼官方 Direct 商店的全新 PS5 已显示无货，如今开始接受翻新机预订，折射出这款主机当前的供货紧张。",
+  "en_title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+  "en_oneliner": "Sony's own Direct store has run out of new PlayStation 5 consoles, and is now taking pre-orders on refurbished units instead — a sign of how tight PS5 supply has become."
+ },
+ "https://gameworldobserver.com/2026/12/07/cd-projekt-red-is-open-to-acquiring-other-companies-but-does-not-plan-to-sell-itself": {
+  "zh_title": "CD PROJEKT RED 对收购其他公司持开放态度，但无意出售自己",
+  "zh_oneliner": "CD PROJEKT RED 首席财务官在接受路透社采访时表示，公司对收购其他团队持开放态度，但没有出售自身的计划。",
+  "en_title": "CD PROJEKT RED is open to acquiring other companies but does not plan to sell itself",
+  "en_oneliner": "CD PROJEKT RED CFO Piotr Nielubowicz told Reuters the company is open to acquiring other studios, but has no plans to sell itself."
+ },
+ "https://dev.to/andystanly/the-red-carpet-entrance-one-angle-one-moment-j93": {
+  "zh_title": "红毯入场镜头：一个角度，一个瞬间",
+  "zh_oneliner": "红毯入场看起来是最简单的拍摄场景，却最容易翻车，作者拆解了这一个镜头成败的关键。",
+  "en_title": "The Red Carpet Entrance: One Angle, One Moment",
+  "en_oneliner": "The red-carpet entrance looks like the easiest shot to get right, yet it fails most often — the author breaks down what makes or breaks that single moment."
+ },
+ "https://dev.to/lumiogames/stop-letting-ai-agents-guess-asset-filenames-local-folder-3d-asset-management-over-mcp-4i09": {
+  "zh_title": "别再让 AI 助手猜资源文件名了：基于 MCP 的本地 3D 资源管理",
+  "zh_oneliner": "作者介绍了一套本地文件夹 3D 资源管理方案，让 AI 编程助手通过 MCP 准确找到通过评审的模型文件，而不是靠猜文件名把草稿发进正式版本。",
+  "en_title": "Stop Letting AI Agents Guess Asset Filenames: Local-Folder 3D Asset Management over MCP",
+  "en_oneliner": "The author presents a local-folder 3D asset management setup that lets AI coding agents find reviewed models through MCP instead of guessing filenames and shipping rough drafts into a build."
+ },
+ "https://dev.to/indiecoredev/buffer-free-plan-10-posts-per-channel-limit-30f0": {
+  "zh_title": "Buffer 免费版：每个频道限发 10 条",
+  "zh_oneliner": "作者为自己的游戏做了 30 条短视频并排期发布，三周后才发现免费版的频道发帖上限让大部分内容根本没发出去。",
+  "en_title": "Buffer free plan: 10 posts per channel limit",
+  "en_oneliner": "The author scheduled 30 short videos for their games on Buffer, only to find three weeks later that the free plan's per-channel post limit had quietly blocked most of them."
+ },
+ "https://www.nintendolife.com/news/2026/12/resident-evil-requiem-feedback-reportedly-pushed-veronicas-release-date": {
+  "zh_title": "据传《生化危机：安魂曲》的反馈促使《维罗妮卡》重制版推迟发售",
+  "zh_oneliner": "据知名爆料人消息，《生化危机：维罗妮卡》重制版因《安魂曲》的玩家反馈而调整了发售窗口，预计 2027 年 8 月至 11 月之间推出。",
+  "en_title": "Resident Evil Requiem Feedback Reportedly Pushed Veronica's Release Date",
+  "en_oneliner": "According to a well-known Resident Evil leaker, feedback on Resident Evil Requiem pushed back the Veronica remake's release window, which is now expected between August and November 2027."
+ },
+ "https://www.pocketgamer.biz/uk-government-demands-stronger-loot-box-protections-for-children": {
+  "zh_title": "英国政府要求加强开箱保护措施，保护未成年人",
+  "zh_oneliner": "英国政府呼吁游戏行业加强开箱保护措施，此前新的研究发现现有措施未能充分保护未成年人。",
+  "en_title": "UK government demands stronger loot box protections for children",
+  "en_oneliner": "The UK government has called on the games industry to strengthen loot box protections after new research found that existing measures have not fully protected children."
  }
 }
