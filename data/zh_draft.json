@@ -43084,5 +43084,29 @@
   "zh_oneliner": "米哈游的生活模拟新作《星布谷地》公测连登 iOS 免费榜，文章借《小王子》聊它如何用慢节奏与星球经营打动玩家。",
   "en_title": "The Magic of Slowing Down: Starry Valley Found It",
   "en_oneliner": "miHoYo's cozy life-sim Starry Valley topped the iOS free charts at launch, and this piece reads its slow-paced planet-tending through the lens of The Little Prince."
+ },
+ "https://www.yystv.cn/p/14715": {
+  "zh_title": "当一个人决定在Cozy游戏中“上班”",
+  "zh_oneliner": "Steam 上带 cozy 标签的新作一年暴涨近两倍，其中一批把整理货架、修理旧物这类日常工作做成核心玩法，聊聊这种“上班式治愈”为何走红。",
+  "en_title": "When Someone Decides to “Clock In” in a Cozy Game",
+  "en_oneliner": "Cozy-tagged new releases on Steam nearly tripled in a year, and a wave of them turns everyday chores like shelving books and fixing old things into the core loop — a look at why this “working to relax” trend is taking off."
+ },
+ "https://dev.to/mst9tools/how-to-find-unused-scenes-scripts-and-textures-in-a-godot-4-project-180i": {
+  "zh_title": "如何在 Godot 4 项目中找出未使用的场景、脚本和贴图",
+  "zh_oneliner": "一个实测过的 Godot 插件搭配手动排查方法，帮你揪出项目里闲置的场景、脚本和贴图，给工程瘦身。",
+  "en_title": "How to find unused scenes, scripts and textures in a Godot 4 project",
+  "en_oneliner": "A tested Godot plugin plus manual techniques for tracking down unused scenes, scripts and textures to slim down your project."
+ },
+ "https://dev.to/miniantlabs/running-100-multiplayer-browser-games-on-one-platform-what-every-game-shares-53ej": {
+  "zh_title": "在一个平台上跑 100 多款多人浏览器游戏：它们共有的东西",
+  "zh_oneliner": "从第一款到第一百款，浏览器多人游戏平台要陆续补齐邀请好友、账号、排行榜等公共能力，这篇总结了其中的共性与取舍。",
+  "en_title": "Running 100+ multiplayer browser games on one platform: what every game shares",
+  "en_oneliner": "From the first game to the hundredth, a multiplayer browser-game platform has to add invites, accounts, rankings and more — this piece sums up what they all share and the trade-offs involved."
+ },
+ "https://www.youxituoluo.com/535124.html": {
+  "zh_title": "腾讯网易海外投资折戟，库洛爆新游，龙渊“一游两治”｜陀螺周报",
+  "zh_oneliner": "本周产业盘点：腾讯网易海外投资遇挫、库洛新游爆发，以及龙渊“一游两治”的新动态，附一周要点梳理。",
+  "en_title": "Tencent and NetEase's Overseas Investments Falter, Kuro's New Game Breaks Out, Longyuan's “One Game, Two Governances” | Tuoluo Weekly",
+  "en_oneliner": "This week's industry roundup covers Tencent and NetEase's overseas investment setbacks, Kuro's breakout new title, and Longyuan's “one game, two governances” move."
  }
 }
