@@ -43246,5 +43246,41 @@
   "zh_oneliner": "专注 PC 与主机游戏的独立发行商 TARK Games，两位创始人聊投资与发行的思路。",
   "en_title": "Q&A – TARK Games’ İlker Ergen and İbrahim Yıldırım",
   "en_oneliner": "The founders of TARK Games, an independent investor and publisher focused exclusively on PC and console games, talk about their approach to backing indies."
+ },
+ "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france": {
+  "zh_title": "Rockstar 向法国国家图书馆捐赠 GTA 6 开发档案",
+  "zh_oneliner": "Rockstar 把 GTA 6 的开发文档、草图、音乐等资料捐给了法国国家图书馆，这批档案未来或成研究 3A 开发流程的公开素材。",
+  "en_title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
+  "en_oneliner": "Rockstar has donated GTA 6 development documents, sketches, music and related materials to the National Library of France, a collection that could become public source material for studying AAA development."
+ },
+ "https://dev.to/thespacewaves/recording-space-waves-levels-what-our-fan-site-learned-about-keeping-difficulty-data-useful-3h0m": {
+  "zh_title": "记录 Space Waves 关卡：粉丝站如何让难度数据保持可信",
+  "zh_oneliner": "一个粉丝站分享了从游戏本体直接读取关卡难度与钻石数据、而不是凭记忆记录的经验，对做关卡数据与社区维基的开发者有参考价值。",
+  "en_title": "Recording Space Waves Levels: What Our Fan Site Learned About Keeping Difficulty Data Useful",
+  "en_oneliner": "A fan site shares how it reads level difficulty and diamond data straight from the game build instead of from memory, a useful lesson for developers maintaining level data or community wikis."
+ },
+ "https://www.nintendolife.com/news/2026/12/cast-n-chill-sequel-is-venturing-onto-switch-1-and-2-in-2027": {
+  "zh_title": "《Cast N Chill》续作《Wild n Chill》2027 年登陆 Switch 1 与 2",
+  "zh_oneliner": "钓鱼休闲游戏《Cast N Chill》的续作《Wild n Chill》定于 2027 年 8 月登陆 Switch 1 与 2，玩法转向野外采集、狩猎与制作，还支持四人合作。",
+  "en_title": "Cast N Chill Sequel Is Venturing Onto Switch 1 & 2 In 2027",
+  "en_oneliner": "The sequel to laid-back fishing game Cast N Chill, titled Wild n Chill, arrives on Switch 1 and 2 in August 2027 with foraging, hunting and crafting in a pixel-art wilderness, plus four-player co-op."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder": {
+  "zh_title": "Modder 发现 GTA 6 已内置雪天效果，节日活动猜测再起",
+  "zh_oneliner": "Modder 在 GTA 6 里挖出了已有的雪天效果，尽管游戏原型地佛罗里达并不下雪，这一发现又引发了节日限时活动的猜测。",
+  "en_title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
+  "en_oneliner": "Modders have found working snow effects already built into GTA 6, even though its Florida-inspired setting never snows, sparking fresh speculation about a festive holiday event."
+ },
+ "https://www.thegamebusiness.com/p/the-youtubification-of-steam-and": {
+  "zh_title": "Steam 的 YouTube 化，与游戏媒体之死",
+  "zh_oneliner": "这篇专栏认为 Steam 正在进入“创作者时代”，创作者正在取代传统游戏媒体成为玩家发现游戏的主要渠道，值得关注宣发策略的开发者一读。",
+  "en_title": "The YouTubification of Steam, and death of the video game media",
+  "en_oneliner": "This column argues Steam is entering an \"age of the creator,\" where creators are replacing traditional games media as the main way players discover games — essential reading for developers thinking about marketing."
+ },
+ "https://www.blendernation.com/2026/12/07/hdris-for-complete-beginners": {
+  "zh_title": "HDRI 新手入门",
+  "zh_oneliner": "一段 Blender 新手视频，讲如何用 HDRI 以最快最简单的方式给场景打光，刚接触 3D 灯光的开发者可以直接照着做。",
+  "en_title": "HDRIs for complete beginners",
+  "en_oneliner": "A beginner-friendly Blender video showing how to light a scene quickly and easily with an HDRI, a good starting point for developers new to 3D lighting."
  }
 }
