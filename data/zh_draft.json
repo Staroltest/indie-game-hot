@@ -44254,5 +44254,29 @@
   "zh_oneliner": "这款 727 行代码的浏览器小游戏只用一条“体型决定谁吃谁”的规则撑起全部玩法，作者用无头机器人跑真实代码，量化了三条核心设计规则。",
   "en_title": "Size is the only rule: the three design rules behind Antling Evolve, measured with a headless bot",
   "en_oneliner": "This 727-line browser game runs its whole design on one rule — size decides who eats whom — and the author measured the three core design rules by running the real game headless in Node."
+ },
+ "https://unity.com/blog/egor-viking-game-unity-spark": {
+  "zh_title": "Egor 思念妻子，于是用 Unity Spark 为她做了一款维京游戏",
+  "zh_oneliner": "开发者 Egor 在一次长途旅行中思念妻子，索性用 Unity Spark 为她做了一款以她为主角的维京游戏，并分享了制作动机与过程。",
+  "en_title": "Egor Missed His Wife, So He Built Her a Viking Game With Unity Spark",
+  "en_oneliner": "Developer Egor missed his wife during a long trip, so he built her a Viking game starring her with Unity Spark — and shares why he made it and how it came together."
+ },
+ "https://unity.com/blog/game-audio-for-beginners": {
+  "zh_title": "游戏音频入门：音效与音乐",
+  "zh_oneliner": "刚开始做游戏？这篇新手指南讲音效和音乐如何塑造游戏的手感，以及在用 Unity Spark 动手之前该先规划什么。",
+  "en_title": "Game audio for beginners: sound effects and music",
+  "en_oneliner": "New to game development? This beginner guide explains how sound effects and music shape how a game feels, and what to plan before building with Unity Spark."
+ },
+ "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028": {
+  "zh_title": "暴雪嘉年华要到 2028 年 11 月才会回归",
+  "zh_oneliner": "暴雪的大型粉丝节在 2026 年高调回归之后，2027 年将缺席，下一届定于 2028 年 11 月举行。",
+  "en_title": "BlizzCon won't be back until November 2028",
+  "en_oneliner": "After its big return in 2026, Blizzard's fan festival will skip 2027, with the next BlizzCon now set for November 2028."
+ },
+ "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year": {
+  "zh_title": "《战争雷霆》论坛年底关闭，那里曾多次“泄露”机密军事情报",
+  "zh_oneliner": "以多次出现机密军事情报“泄露”而闻名的《战争雷霆》论坛，将于今年年底关闭。",
+  "en_title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
+  "en_oneliner": "The War Thunder forum, famous for its many leaks of classified military intelligence, is closing at the end of the year."
  }
 }
