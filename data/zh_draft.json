@@ -44200,5 +44200,23 @@
   "zh_oneliner": "在 Blender 里把高模细节烘焙到低模贴图上，让轻量模型保留重型模型的外观，新版 1.2.5 功能一览。",
   "en_title": "Fyr Baker: high to low poly texture baking inside Blender",
   "en_oneliner": "Bake high-poly detail into low-poly textures without leaving Blender, so a light mesh keeps the look of the heavy one — an overview of what's new in 1.2.5."
+ },
+ "https://aftermath.site/ray-gunn-brad-bird": {
+  "zh_title": "《雷·冈恩》像是布拉德·伯德三十年前就有的点子",
+  "zh_oneliner": "一篇影评：这部太空动画的种族隐喻显得乏力，更像是布拉德·伯德三十年前就想到的旧点子。",
+  "en_title": "Ray Gunn Feels Like An Idea Brad Bird Had 30 Years Ago",
+  "en_oneliner": "A review finds the space adventure's spacism premise underwhelming — more like an old idea Brad Bird had thirty years ago."
+ },
+ "https://gpuopen.com/learn/dags-generative-rendering-research": {
+  "zh_title": "把冻结的扩散 Transformer 变成高保真可控渲染器",
+  "zh_oneliner": "DAGS 研究把冻结的图像扩散模型改造成可控渲染器，几何与外观可分别操控，输出稳定高保真的画面。",
+  "en_title": "Turning a frozen diffusion transformer into a high-fidelity, controllable renderer",
+  "en_oneliner": "DAGS turns a frozen image diffusion model into a controllable renderer, steering geometry and appearance independently for stable, high-fidelity frames."
+ },
+ "https://news.xbox.com/en-us/2026/12/07/how-tiny-bookshops-new-expansion-hides-a-mystery": {
+  "zh_title": "《Tiny Bookshop》新扩展把悬念藏进艺术区",
+  "zh_oneliner": "开发者聊新扩展的设计思路：以“镇上还有谁没买过你的书”为出发点，在艺术区埋下一段待解的谜团。",
+  "en_title": "How Tiny Bookshop’s New Expansion Hides a Mystery in the Artist Quarter",
+  "en_oneliner": "The developers share how the new expansion grew from one question — who in Bookstonbury hasn't bought a book from you yet — hiding a mystery in the Artist Quarter."
  }
 }
