@@ -43186,5 +43186,65 @@
   "zh_oneliner": "AI 写代码很快，但从不反驳你的烂点子，作者把游戏设计经验沉淀成开源技能，让助手在动手前先帮你把关玩法。",
   "en_title": "Stop Letting Your Coding Agent Be a Yes-Man: I Turned Designing Games Into an Open-Source Agent Skill",
   "en_oneliner": "AI coding agents prototype fast but never push back on a bad idea, so the author turned game-design judgment into an open-source agent skill that vets the design before the code gets written."
+ },
+ "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff": {
+  "zh_title": "英国《2025 年就业权利法案》：不当解雇改革即将落地，将改变游戏公司招聘、管理和裁员方式",
+  "zh_oneliner": "英国新就业法案系列解读的收官篇，梳理不当解雇改革对英国游戏公司用人与裁员流程的实际影响。",
+  "en_title": "UK Employment Rights Act 2025: Unfair dismissal reform is almost here – and it will change how games companies hire, manage, and part ways with staff",
+  "en_oneliner": "The final piece in a series on the UK's Employment Rights Act 2025, unpacking how unfair dismissal reform will reshape hiring, management, and exits at UK games companies."
+ },
+ "https://80.lv/articles/dispatch-season-2-is-in-early-development-adhoc-announced": {
+  "zh_title": "《Dispatch》第二季已进入早期开发，AdHoc 确认",
+  "zh_oneliner": "AdHoc 确认《Dispatch》第二季已启动早期开发，并透露第一季的选择将影响第二季剧情。",
+  "en_title": "Dispatch Season 2 Is in Early Development, AdHoc Announced",
+  "en_oneliner": "AdHoc has confirmed Dispatch Season 2 is in early development, teasing that choices from Season 1 will carry over into the new season."
+ },
+ "https://www.gcores.com/radios/223223": {
+  "zh_title": "读书与闲聊：特里·普拉切特的《给圣诞老人写信的电脑》，录音笔VOL.841",
+  "zh_oneliner": "机核录音笔新一期，聊特里·普拉切特的短篇《给圣诞老人写信的电脑》，顺带办公室闲聊。",
+  "en_title": "Reading and Chatting: Terry Pratchett's \"The Computer That Wrote to Santa Claus\" — Recorder Vol. 841",
+  "en_oneliner": "A new Recorder episode from GCORES chatting about Terry Pratchett's short story \"The Computer That Wrote to Santa Claus\", plus office small talk."
+ },
+ "https://www.gcores.com/radios/223218": {
+  "zh_title": "[297]杂谈回_复联5前细数漫威的罪恶",
+  "zh_oneliner": "机核杂谈回盘点《复联 4》之后漫威作品的得失，聊到战略调整与《复联 5》的新方向。",
+  "en_title": "[297] Casual Chat: Counting Marvel's Sins Before Avengers 5",
+  "en_oneliner": "A GCORES casual-chat episode reviewing Marvel's output since Avengers: Endgame and the strategy shift heading into Avengers 5."
+ },
+ "https://www.gcores.com/radios/223217": {
+  "zh_title": "Vol.273.索尼的迷惑行为大赏：抛开事实不谈，各位玩家就没有责任吗？",
+  "zh_oneliner": "机核年终盘点前哨，细数索尼这一年作为主机厂商的种种迷惑操作。",
+  "en_title": "Vol. 273: Sony's Hall of Confusing Moves — Putting Facts Aside, Don't Players Share the Blame?",
+  "en_oneliner": "A GCORES year-end preview episode counting Sony's most baffling moves as a console maker this year."
+ },
+ "https://www.indiedb.com/games/dadi-kingdom/news/dadi-kingdom-is-out-now-in-early-access": {
+  "zh_title": "《Dadi Kingdom》现已开启抢先体验",
+  "zh_oneliner": "让你亲自坐上王座的动作 RPG《Dadi Kingdom》已在 Steam 开启抢先体验，Epic 商店随后跟进，还有免费试玩版。",
+  "en_title": "Dadi Kingdom is out now in Early Access",
+  "en_oneliner": "Dadi Kingdom, the action RPG that puts you on the throne yourself, is out now in Early Access on Steam, with the Epic Games Store to follow and a free demo available."
+ },
+ "https://www.indiedb.com/games/peaks-and-penguins/news/peaks-and-penguins-beta-version-devlog": {
+  "zh_title": "《Peaks and Penguins》Beta 版开发日志",
+  "zh_oneliner": "《Peaks and Penguins》团队分享 Beta 版开发日志，介绍新版本的进展。",
+  "en_title": "Peaks and Penguins: Beta version devlog",
+  "en_oneliner": "The Peaks and Penguins team shares a devlog on the beta version and what's new in it."
+ },
+ "https://dev.to/alvy_vv_94bf290200e736aee/how-i-score-indie-games-and-videos-straight-from-my-ide-using-memotunes-mcp-server-4an3": {
+  "zh_title": "如何用 MemoTune 的 MCP 服务器直接在 IDE 里给独立游戏和视频配乐",
+  "zh_oneliner": "一位开发者分享如何用 MemoTune 的 MCP 服务器在 IDE 内直接为游戏和视频配乐，省去来回切换找音乐的折腾。",
+  "en_title": "How I Score Indie Games and Videos Straight From My IDE Using MemoTune's MCP Server",
+  "en_oneliner": "A developer shares how MemoTune's MCP server lets you score indie games and videos without leaving the IDE, cutting out the tab-switching hunt for stock music."
+ },
+ "https://www.youxituoluo.com/535125.html": {
+  "zh_title": "电竞粤超游戏体验试玩会落幕：试玩有热度，产业有链接",
+  "zh_oneliner": "电竞粤超游戏体验试玩会在深圳落幕，线下试玩与 IP 展示把玩家、制作人与产业链接到了一起。",
+  "en_title": "Esports Guangdong Super League Game Trial Event Wraps Up: Trials Drew Crowds, Industry Made Connections",
+  "en_oneliner": "The Esports Guangdong Super League game trial event wrapped up in Shenzhen, using hands-on demos and IP showcases to connect players, developers, and the local industry."
+ },
+ "https://mcvuk.com/business-news/qa-tark-games-ilker-ergen-and-ibrahim-yildirim": {
+  "zh_title": "问答：TARK Games 的 İlker Ergen 与 İbrahim Yıldırım",
+  "zh_oneliner": "专注 PC 与主机游戏的独立发行商 TARK Games，两位创始人聊投资与发行的思路。",
+  "en_title": "Q&A – TARK Games’ İlker Ergen and İbrahim Yıldırım",
+  "en_oneliner": "The founders of TARK Games, an independent investor and publisher focused exclusively on PC and console games, talk about their approach to backing indies."
  }
 }
