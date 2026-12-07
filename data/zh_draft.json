@@ -44062,5 +44062,47 @@
   "zh_oneliner": "冻结期后 DreamRooms 又打磨了一轮：多了一位小伙伴、一个隐藏奖励关卡，每个梦里也都藏了新东西可找。",
   "en_title": "Not alone: a rat named Makhsan, and a dream you can only reach at the end",
   "en_oneliner": "Since the freeze, DreamRooms got one more pass: a small companion, a hidden bonus level, and new things to find in every dream."
+ },
+ "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do": {
+  "zh_title": "「就想展示连 NewDark 都吃力的地图」：《神偷：黯淡之镜》差点回归老派，开发者想秀出重制版的实力",
+  "zh_oneliner": "重制团队聊为何放弃老派做法，转而用更大更复杂的地图展现重制版的技术底气。",
+  "en_title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
+  "en_oneliner": "The remaster team explains why they dropped the old-school approach in favor of bigger, more complex maps that show off what the remaster can do."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/the-4-line-camera-lerp-formula-every-html5-ai-game-developer-needs-5eoh": {
+  "zh_title": "每个 HTML5 与 AI 游戏开发者都需要这 4 行相机平滑插值公式",
+  "zh_oneliner": "把相机死死锁在玩家坐标上会让 2D 网页游戏显得生硬抖动，四行线性插值代码就能做出电影感的平滑跟随。",
+  "en_title": "The 4-Line Camera Lerp Formula Every HTML5 & AI Game Developer Needs",
+  "en_oneliner": "Locking the camera to the player's coordinates makes 2D browser games feel robotic; four lines of linear interpolation give you cinematic, smooth camera follow."
+ },
+ "https://www.nintendolife.com/news/2026/12/gallery-fangamers-christmas-decs-are-guaranteed-to-spread-some-indie-festive-cheer": {
+  "zh_title": "图集：Fangamer 圣诞挂饰，独立游戏味的节日气氛拉满",
+  "zh_oneliner": "Fangamer 重新上架了游戏主题圣诞挂饰，编辑部上手拍了一组图，独立游戏元素挂满圣诞树。",
+  "en_title": "Gallery: Fangamer's Christmas Decs Are Guaranteed To Spread Some Indie Festive Cheer",
+  "en_oneliner": "Fangamer has relaunched its line of game-themed Christmas decorations, and Nintendo Life photographed a set decking out the tree."
+ },
+ "https://dev.to/sparkpix-ai/why-2x4x-upscaling-melts-game-hud-text-and-the-aspect-ratio-traps-we-hit-shipping-native-4k-4a7i": {
+  "zh_title": "为什么 2 倍/4 倍放大毁掉游戏 HUD 文字，以及原生 4K 上线时踩到的宽高比坑",
+  "zh_oneliner": "整数放大糊掉 HUD 文字的锐利描边与像素阴影，作者结合自家游戏 UI 管线的实测聊宽高比陷阱与应对办法。",
+  "en_title": "Why 2x/4x Upscaling Melts Game HUD Text—and the Aspect-Ratio Traps We Hit Shipping Native 4K",
+  "en_oneliner": "Integer upscaling melts the crisp keylines and pixel shadows of HUD text; the author shares real-world aspect-ratio traps and fixes from shipping native 4K."
+ },
+ "https://dev.to/sergey_02db9b015caab9b6e0/iak-mi-pochali-z-google-forms-i-zrobili-fitnies-rpg-u-telegram-35j4": {
+  "zh_title": "我们如何从 Google Forms 起步，在 Telegram 里做了一款健身 RPG",
+  "zh_oneliner": "两人小团队零服务器起步，用 Telegram、SendPulse 和 Google Forms 搭出健身 RPG 机器人 SportBot，从提醒俯卧撑做到组队打怪。",
+  "en_title": "How We Started with Google Forms and Built a Fitness RPG in Telegram",
+  "en_oneliner": "A two-person team built the fitness RPG bot SportBot with no server of their own, using Telegram, SendPulse, and Google Forms — from push-up reminders to raid parties."
+ },
+ "https://gamedev.net/blogs/entry/2298807-dressing-a-survival-island-with-33-ai-assisted-models-what-i-check-before-release": {
+  "zh_title": "给生存岛穿上新装：33 个 AI 辅助模型，发布前我会检查什么",
+  "zh_oneliner": "作者用 AI 辅助做了 33 个统一手绘风的生存岛静态模型，从漂流者主角到符文魔法道具，分享制作流程与发布前的检查清单。",
+  "en_title": "Dressing a survival island with 33 AI-assisted models: what I check before release",
+  "en_oneliner": "The author built 33 AI-assisted static models in one painted style for a survival island — from a castaway hero to rune magic items — and shares the workflow and pre-release checklist."
+ },
+ "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did": {
+  "zh_title": "EA 称其钢铁侠游戏「可能」用了生成式 AI，我基本确定就是用了",
+  "zh_oneliner": "Steam 上的 AI 披露含糊到近乎无用，作者认为这恐怕正是目的所在。",
+  "en_title": "EA says its Iron Man game 'may have' used generative AI, and I'm pretty sure that means it did",
+  "en_oneliner": "The AI disclosure on Steam is vague to the point of uselessness — and the author argues that's probably the point."
  }
 }
