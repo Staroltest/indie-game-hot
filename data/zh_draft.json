@@ -43162,5 +43162,29 @@
   "zh_oneliner": "一家服务器商用 Globalping 实测了 32 座北美城市到其加拿大服务器的延迟，并与英国服务器对照：全部城市到加拿大都快 49 到 79 毫秒。",
   "en_title": "Game Server Ping From 32 North American Cities to Our Canada Servers",
   "en_oneliner": "Measured from 32 North American cities with Globalping, every city reached the Canada servers 49–79 ms faster than the UK server — real numbers for where to host a multiplayer game."
+ },
+ "https://80.lv/articles/fortnite-infinite-adds-barrier-bay-map-first-person-mode-more": {
+  "zh_title": "《Fortnite Infinite》新增 Barrier Bay 地图、第一人称模式等内容",
+  "zh_oneliner": "胜利后可带着上一局的装备直接开下一局，新地图与第一人称模式一并上线，值得参考其持续运营的内容更新节奏。",
+  "en_title": "Fortnite Infinite Adds Barrier Bay Map, First-Person Mode & More",
+  "en_oneliner": "After a win, you can carry your loadout into the next match, with a new map and first-person mode arriving alongside — a useful look at how a live game paces its content updates."
+ },
+ "https://80.lv/articles/concept101-launches-a-new-series-of-free-events-for-concept-artists": {
+  "zh_title": "Concept101 为概念艺术家推出全新系列免费活动",
+  "zh_oneliner": "伦敦非营利概念艺术社区改成年办至多六场百人小型活动，免费参与，是找同行交流与学习的好机会。",
+  "en_title": "Concept101 Launches a New Series of Free Events for Concept Artists",
+  "en_oneliner": "The London non-profit concept art community is switching to up to six smaller free events a year, capped at 100 attendees — a good chance to meet fellow artists and learn."
+ },
+ "https://dev.to/hu_qiyu_73fc5da4c0fe227c1/treat-stalemate-as-a-terminal-state-in-a-chess-tactics-trainer-286n": {
+  "zh_title": "在国际象棋战术训练器中把逼和当作终局状态处理",
+  "zh_oneliner": "用一个小函数在落子后先判定将死与逼和，再谈评分，讲清了棋类游戏里终局判定必须与着法生成用同一盘面快照的道理。",
+  "en_title": "Treat stalemate as a terminal state in a chess tactics trainer",
+  "en_oneliner": "Classify checkmate and stalemate right after the submitted move, before any scoring, and always from the same board snapshot — a neat lesson in terminal-state handling for board-game logic."
+ },
+ "https://dev.to/justinsky/stop-letting-your-coding-agent-be-a-yes-man-i-turned-designing-games-into-an-open-source-agent-26gp": {
+  "zh_title": "别让你的编程助手只会说好：我把游戏设计做成了一个开源 Agent 技能",
+  "zh_oneliner": "AI 写代码很快，但从不反驳你的烂点子，作者把游戏设计经验沉淀成开源技能，让助手在动手前先帮你把关玩法。",
+  "en_title": "Stop Letting Your Coding Agent Be a Yes-Man: I Turned Designing Games Into an Open-Source Agent Skill",
+  "en_oneliner": "AI coding agents prototype fast but never push back on a bad idea, so the author turned game-design judgment into an open-source agent skill that vets the design before the code gets written."
  }
 }
