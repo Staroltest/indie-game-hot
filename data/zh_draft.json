@@ -44680,5 +44680,17 @@
   "zh_oneliner": "从概念图到能上 Unity、Unreal、Godot 4 与 Roblox 的带骨骼动画角色常在贴图与导入环节翻车，作者梳理了整条管线并附免费 CC0 样例。",
   "zh_title": "从概念图到带骨骼动画的 GLB/FBX：打通 Unity、Unreal、Godot 4 与 Roblox 的角色管线",
   "en_oneliner": "Getting a rigged, animated character from concept art into Unity, Unreal, Godot 4, and Roblox often breaks at textures and import — the author maps the full pipeline and includes free CC0 samples."
+ },
+ "https://indienova.com/indie-game-review/why-hollow-knight-silksong-is-so-immersive": {
+  "zh_title": "《空洞骑士：丝之歌》为何令人沉浸？",
+  "zh_oneliner": "从内容扩充、难度曲线到本地化质量，拆解《丝之歌》发售一年后仍被反复讨论的沉浸感来源。",
+  "en_title": "Why Is Hollow Knight: Silksong So Immersive?",
+  "en_oneliner": "From expanded content and difficulty curve to localization quality, it breaks down why Silksong's sense of immersion is still debated a year after launch."
+ },
+ "https://dev.to/alexei_pogrebtsov_5480860/spec-first-was-slow-for-my-game-writing-the-specs-as-i-built-wasnt-5enb": {
+  "zh_title": "先写规格拖慢了我的游戏开发，边做边写反而更快",
+  "zh_oneliner": "作者用同一款小游戏实测两种做法，发现规格文档的价值不在写不写，而在于什么时候写。",
+  "en_title": "Spec-first was slow for my game. Writing the specs as I built wasn't",
+  "en_oneliner": "The author tested both approaches on the same small game and found the value of a spec document lies not in whether you write one, but in when you write it."
  }
 }
