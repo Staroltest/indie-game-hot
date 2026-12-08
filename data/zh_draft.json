@@ -45748,5 +45748,71 @@
   "zh_oneliner": "以 Signal Cabin 演示为例，讲解如何在 Godot 4 中实现文字缩放、高对比度和减少动态效果等无障碍设置，并附带免费示例工程。",
   "en_title": "Godot 4 Accessibility Settings Done Right: Text Scaling, High Contrast & Reduced Motion (Free Example)",
   "en_oneliner": "Using the Signal Cabin demo as an example, this guide shows how to implement accessibility settings such as text scaling, high contrast, and reduced motion in Godot 4, with a free example project included."
+ },
+ "https://news.xbox.com/en-us/2026/12/08/microsoft-flight-simulator-releases-expert-series-03-the-embraer-praetor-600": {
+  "zh_title": "《Microsoft Flight Simulator》推出 Expert Series 03：Embraer Praetor 600",
+  "zh_oneliner": "Xbox Wire 公布《Microsoft Flight Simulator》专家系列第三款机型 Embraer Praetor 600 上线，为飞行模拟玩家再添一款公务机。",
+  "en_title": "Microsoft Flight Simulator Releases Expert Series 03: The Embraer Praetor 600",
+  "en_oneliner": "Xbox Wire announces the Embraer Praetor 600 as the third Expert Series aircraft for Microsoft Flight Simulator, adding another business jet for flight-sim players."
+ },
+ "https://dev.to/0000fored/gable-guardians-revisited-dec-2026-alpha-v03261-on-chain-gable-audit-what-comes-next-56ij": {
+  "zh_title": "再访 Gable Guardians（2026 年 12 月）：Alpha v0.3.261、链上 $GABLE 审计与后续计划",
+  "zh_oneliner": "一篇复盘梳理了 Solana 上单人开发的像素 MMORPG Gable Guardians 自 10 月以来的系统更新、当前 Alpha 版本与链上代币审计情况。",
+  "en_title": "Gable Guardians Revisited (Dec 2026): Alpha v0.3.261, On-Chain $GABLE Audit & What Comes Next",
+  "en_oneliner": "A retrospective tracks the system updates, current alpha build and on-chain token audit for Gable Guardians, a solo-developed pixel MMORPG on Solana, since October."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/add-instant-game-feel-with-this-6-line-js-screen-shake-hit-stop-trick-43lh": {
+  "zh_title": "用 6 行 JS 震屏与顿帧技巧，立刻给游戏加上打击感",
+  "zh_oneliner": "教程演示如何在 2D HTML5 游戏的渲染循环里用几行 Canvas 位移代码实现带衰减的震屏，让命中和碰撞更有分量。",
+  "en_title": "Add Instant 'Game Feel' With This 6-Line JS Screen Shake & Hit-Stop Trick",
+  "en_oneliner": "A tutorial shows how a few lines of Canvas translation code in a 2D HTML5 game's render loop create damped screen shake that makes hits and collisions feel heavier."
+ },
+ "https://dev.to/tonvraiprix/jai-code-un-quiz-ou-tu-devines-le-vrai-prix-des-trucs-vanilla-js-zero-framework-3dak": {
+  "zh_title": "我用原生 JS、零框架做了一个猜真实价格的问答游戏",
+  "zh_oneliner": "18 岁作者分享网页小游戏 Ton Vrai Prix 的开发经历：给玩家看一件商品，猜它的真实售价，靠价格落差制造乐趣。",
+  "en_title": "I coded a quiz where you guess the real price of things (vanilla JS, zero framework)",
+  "en_oneliner": "An 18-year-old developer shares building Ton Vrai Prix, a small web game where players guess a product's real price and the surprise gaps provide the fun."
+ },
+ "https://dev.to/jabrik78/gable-guardians-revisited-whats-next-for-gable-41ih": {
+  "zh_title": "再访 Gable Guardians：$GABLE 下一步何去何从？",
+  "zh_oneliner": "文章回顾这款 Solana 像素 MMORPG 在万圣节活动后的新内容与周常活动，并展望其代币与玩法的后续走向。",
+  "en_title": "Gable Guardians Revisited: What's Next for $GABLE?",
+  "en_oneliner": "The piece reviews new content and weekly events added to this Solana pixel MMORPG after its Halloween event, and looks at where its token and gameplay go next."
+ },
+ "https://dev.to/swiftbotlab/gable-guardians-revisited-a-deep-mmorpg-a-busy-treasury-and-a-thin-gable-market-1hgh": {
+  "zh_title": "再访 Gable Guardians：一款内容深厚的 MMORPG、忙碌的金库与清淡的 $GABLE 市场",
+  "zh_oneliner": "复盘指出这款单人加 AI 工具开发的 Solana MMORPG 内容已扩到 100 级并登陆 Google Play，但其代币市场流动性仍然偏薄。",
+  "en_title": "Gable Guardians Revisited: a deep MMORPG, a busy treasury and a thin $GABLE market",
+  "en_oneliner": "A retrospective notes this Solana MMORPG, built solo with AI tools, now reaches level 100 and Google Play, while its token market remains thin on liquidity."
+ },
+ "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing": {
+  "zh_title": "《Back 4 Blood 2》被 SteamDB 测试条目泄露",
+  "zh_oneliner": "SteamDB 上出现疑似《Back 4 Blood 2》的 Beta 测试条目，时间恰在 The Game Awards 前两天，引发续作猜测。",
+  "en_title": "Back 4 Blood 2 leaked by SteamDB beta test listing",
+  "en_oneliner": "A suspected Back 4 Blood 2 beta listing surfaced on SteamDB just two days before The Game Awards, fueling sequel speculation."
+ },
+ "https://dev.to/simarz/i-made-my-portfolio-into-minecraft-25k4": {
+  "zh_title": "我把自己的作品集做成了 Minecraft",
+  "zh_oneliner": "作者把个人网站做成可游玩的 Minecraft 风格世界来展示作品集，甚至支持手柄操作，并附上了演示视频。",
+  "en_title": "I Made My Portfolio Into MINECRAFT",
+  "en_oneliner": "The author turned a personal portfolio site into a playable Minecraft-style world, complete with controller support and a demo video."
+ },
+ "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame": {
+  "zh_title": "Valve 关闭《Portal 2》“寻找好友”匹配，疑与新发现的 Source 引擎漏洞有关",
+  "zh_oneliner": "Valve 停用了《Portal 2》的相关匹配功能，外界猜测与本周曝光的、针对老 Source 引擎游戏的远程代码执行漏洞有关。",
+  "en_title": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
+  "en_oneliner": "Valve has disabled Portal 2's matchmaking feature, apparently in response to a remote-code-execution exploit targeting older Source engine games that surfaced this week."
+ },
+ "https://dev.to/almighty3d/zero-upload-3d-file-tools-in-the-browser-step-cad-3mf-mixamo-glb-stl-volume-math-in-typescript-3cnc": {
+  "zh_title": "浏览器内零上传 3D 文件工具：用 TypeScript 处理 STEP CAD、3MF、Mixamo GLB 与 STL 体积计算",
+  "zh_oneliner": "团队把 3D 格式转换、压缩与打印检查整套管线搬进浏览器，用 Web Workers 与 WebAssembly 本地处理大文件，避免上传未公开的模型资产。",
+  "en_title": "Zero-Upload 3D File Tools in the Browser: STEP CAD, 3MF, Mixamo GLB & STL Volume Math in TypeScript",
+  "en_oneliner": "A team moved its 3D conversion, compression and print-inspection pipeline into the browser with Web Workers and WebAssembly, processing large files locally so unreleased model assets never get uploaded."
+ },
+ "https://www.indiedb.com/games/frozen-extinction/news/frozen-extinction-new-gameplay-trailer": {
+  "zh_title": "《Frozen Extinction》新实机预告片发布",
+  "zh_oneliner": "这款讲述人类反击恐龙的故事驱动型 RTS 发布了 58 秒引擎内实机预告，展示当前玩法画面。",
+  "en_title": "Frozen Extinction: new gameplay trailer",
+  "en_oneliner": "This story-driven RTS about humanity fighting back against dinosaurs has released a 58-second in-engine gameplay trailer showing its current state."
  }
 }
