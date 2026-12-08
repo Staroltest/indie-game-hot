@@ -45880,5 +45880,29 @@
   "zh_oneliner": "教程演示如何用 AI 辅助为浏览器游戏加入 Web Audio 音效、拾取反馈、减动效、暂停与触控支持。",
   "en_title": "Build a browser game with AI, part 4: add feel and sound",
   "en_oneliner": "A tutorial on polishing a browser game with Web Audio, pickup feedback, reduced motion, pause handling, and touch controls using AI-assisted tasks."
+ },
+ "https://gamedev.net/blogs/entry/2298811-how-to-design-puzzle-hints-without-taking-away-the-challenge": {
+  "zh_title": "如何设计解谜提示，又不剥夺挑战感",
+  "zh_oneliner": "一套七阶段渐进披露模型，帮文字与逻辑解谜游戏在玩家卡住时恢复势头，同时把关键推理留给玩家自己完成。",
+  "en_title": "How to Design Puzzle Hints Without Taking Away the Challenge",
+  "en_oneliner": "A seven-stage progressive disclosure model that helps word and logic puzzle games restore a stuck player's momentum while leaving the decisive reasoning to the player."
+ },
+ "https://dev.to/himmetaga/i-built-9-offline-party-games-that-run-on-one-phone-4jk4": {
+  "zh_title": "我做了 9 款在一部手机上玩的离线派对游戏",
+  "zh_oneliner": "一位土耳其独立 iOS 开发者分享 Deadpan 的设计笔记：九款围桌轮流传递一部 iPhone 就能玩的离线派对游戏。",
+  "en_title": "I built 9 offline party games that run on one phone",
+  "en_oneliner": "A solo iOS developer from Türkiye shares design notes on Deadpan, nine offline party games played by passing a single iPhone around the table."
+ },
+ "https://news.xbox.com/en-us/2026/12/08/cairn-is-coming-to-xbox-beautiful-survival-climber-adventure": {
+  "zh_title": "《Cairn》将登陆 Xbox：这款独特的生存攀登冒险值得了解",
+  "zh_oneliner": "The Game Bakers 的攀岩生存游戏《Cairn》将于 2027 年春季登陆 Xbox Series X|S 与 Xbox on PC。",
+  "en_title": "Cairn Is Coming to XBOX – Learn More About This Unique, Beautiful ‘Survival-Climber’ Adventure",
+  "en_oneliner": "The Game Bakers' climbing survival game Cairn arrives on Xbox Series X|S and Xbox on PC in spring 2027."
+ },
+ "https://aftermath.site/gta-6-construction-drywall": {
+  "zh_title": "在《GTA VI》里，世界是由人手搭建的",
+  "zh_oneliner": "从角色组装家具、挂石膏板等细节切入，探讨游戏世界如何被建成一个真正可供居住的空间。",
+  "en_title": "In GTA VI, The World Is Built With Human Hands",
+  "en_oneliner": "A look at how details like assembling furniture and hanging drywall show a game world built to be lived in."
  }
 }
