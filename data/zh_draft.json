@@ -44866,5 +44866,77 @@
   "zh_oneliner": "Richard Yot 把 Blender 几何节点拆解为“是什么、在哪里、怎么做”三个根本问题，帮助创作者更容易理解与搭建节点图。",
   "en_title": "The 3 Questions That Make Blender Geometry Nodes Click",
   "en_oneliner": "Richard Yot breaks Blender Geometry Nodes down into three fundamental questions — what, where and how — making node graphs easier to read and build."
+ },
+ "https://www.pocketgamer.biz/five-sessions-were-looking-forward-to-at-pg-connects-london-2027": {
+  "zh_title": "PG Connects London 2027 五场值得关注的议程",
+  "zh_oneliner": "2027 年 1 月 18 至 19 日的伦敦站设有 24 个主题轨道，议题从用户获取延伸到网页商店，本文挑出五场重点分享。",
+  "en_title": "Five sessions we're looking forward to at PG Connects London 2027",
+  "en_oneliner": "The London edition on January 18-19, 2027 runs 24 tracks spanning acquisition to web stores, and this piece picks five sessions to watch."
+ },
+ "https://dev.to/edgekit/generating-godot-4-spriteframes-tres-16-bit-pcm-wav-chiptune-sfx-in-browser-js-1ep5": {
+  "zh_title": "用浏览器 JS 生成 Godot 4 SpriteFrames 与 16 位 PCM WAV 芯片音效",
+  "zh_oneliner": "文章演示在浏览器里自动切分精灵条并生成复古音效，省去在 Godot 面板手工切片和打开 DAW 调音的原型迭代成本。",
+  "en_title": "Generating Godot 4 SpriteFrames (.tres) & 16-Bit PCM WAV Chiptune SFX in Browser JS",
+  "en_oneliner": "A walkthrough of slicing sprite strips and generating retro sound effects in the browser, skipping manual SpriteFrames work and DAW tweaks during prototyping."
+ },
+ "https://dev.to/tomwright7/best-219-sites-to-buy-gmail-accounts-old-usa-4lic": {
+  "zh_title": "购买 Gmail 账号的 219 个站点盘点",
+  "zh_oneliner": "一篇推广批量购买 Gmail 账号的 Dev.to 帖子，与游戏开发无关，开发者可直接忽略。",
+  "en_title": "Best 219 Sites To Buy Gmail Accounts (Old & USA)",
+  "en_oneliner": "A Dev.to post promoting bulk Gmail account purchases, unrelated to game development and safe for developers to ignore."
+ },
+ "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit": {
+  "zh_title": "《传送门 2》合作模式在新更新中被停用，疑与危险漏洞有关",
+  "zh_oneliner": "Valve 在周一的小补丁中关闭了在线合作的伙伴匹配且未说明原因，玩家猜测与 Source 引擎的远程代码执行漏洞有关。",
+  "en_title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+  "en_oneliner": "Valve quietly disabled online co-op matchmaking in a small Monday patch, and players suspect a Source engine remote code execution exploit is behind it."
+ },
+ "https://www.gcores.com/videos/223275": {
+  "zh_title": "《铁巢重炮》制作人回答广大玩家提问！",
+  "zh_oneliner": "机核专访《铁巢重炮》制作人，汇总中国玩家的问题并由制作人逐一回应。",
+  "en_title": "Producer of Iron Nest Heavy Cannon answers a wide range of player questions",
+  "en_oneliner": "Gcores interviews the game's producer in a dedicated video, collecting questions from Chinese players for him to answer one by one."
+ },
+ "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money": {
+  "zh_title": "前暴雪首席创意官宣布 Bonfire Studios 关闭，资金耗尽",
+  "zh_oneliner": "Rob Pardo 宣布其新工作室 Bonfire Studios 因资金不足关闭，首作《Arkheron》将于 2026 年 12 月 31 日停服。",
+  "en_title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+  "en_oneliner": "Rob Pardo has announced Bonfire Studios is closing after running out of money, with its debut title Arkheron going offline on December 31, 2026."
+ },
+ "https://dev.to/guiadeti/nedo-neural-deformable-optimizer-para-simulacao-de-tecidos-bei": {
+  "zh_title": "NeDO：用于布料模拟的神经可变形优化器",
+  "zh_oneliner": "文章介绍一种学习型迭代求解器，通过反复最小化隐式欧拉增量势能来模拟布料变形。",
+  "en_title": "NeDO (Neural Deformable Optimizer) for cloth simulation",
+  "en_oneliner": "An introduction to a learned iterative solver that simulates cloth deformation by repeatedly minimizing the implicit Euler incremental potential."
+ },
+ "https://dev.to/geometrydashliteonline/keeping-a-geometry-dash-lite-level-guide-useful-what-our-fan-site-learned-4bmg": {
+  "zh_title": "让 Geometry Dash Lite 关卡攻略保持有用：一个粉丝站的经验",
+  "zh_oneliner": "非官方粉丝站作者分享维护浏览器版关卡攻略的心得，强调免下载、免安装、免账号的轻量体验。",
+  "en_title": "Keeping a Geometry Dash Lite Level Guide Useful: What Our Fan Site Learned",
+  "en_oneliner": "The author of an unofficial fan site shares lessons from maintaining a level guide for a browser version that needs no download, install, or account."
+ },
+ "https://dev.to/wgeorgeassistantia/how-i-hide-200-secrets-in-browser-games-without-breaking-them-3mb6": {
+  "zh_title": "我如何在浏览器游戏中藏下 200 多个彩蛋而不把游戏弄坏",
+  "zh_oneliner": "一位免费浏览器密室逃脱游戏作者复盘在游戏与主页各处埋设彩蛋的做法，以及如何避免破坏游玩流程。",
+  "en_title": "How I Hide 200+ Secrets in Browser Games Without Breaking Them",
+  "en_oneliner": "A free browser escape-room maker recounts hiding secrets across his games and homepage while keeping the play experience intact."
+ },
+ "https://dev.to/__6909c1f/modeling-telegram-mini-app-arpdau-rewarded-video-vs-interstitial-vs-offerwall-4hc4": {
+  "zh_title": "Telegram 小程序 ARPDAU 建模：激励视频、插屏与 OfferWall 对比",
+  "zh_oneliner": "文章拆解用单一混合 eCPM 估算各广告位收益的误区，建模比较不同广告形式对每日活跃用户平均收入的真实贡献。",
+  "en_title": "Modeling Telegram Mini App ARPDAU: Rewarded Video vs. Interstitial vs. OfferWall",
+  "en_oneliner": "A modeling breakdown of why one blended eCPM misleads ARPDAU estimates, comparing what each ad format actually contributes."
+ },
+ "https://blog.uwa4d.com/archives/TechSharing_504.html": {
+  "zh_title": "UnloadUnusedAssets耗时超600ms，切场景卡顿如何排查",
+  "zh_oneliner": "UWA 第 504 期技术分享聚焦 UnloadUnusedAssets 耗时超 600 毫秒导致的切场景卡顿排查，以及低内存回调未触发时的内存风险判断。",
+  "en_title": "UnloadUnusedAssets taking over 600ms: diagnosing scene-switch stutter",
+  "en_oneliner": "UWA's 504th tech sharing covers diagnosing scene-switch stutter when UnloadUnusedAssets exceeds 600ms and judging memory risk when low-memory callbacks fail to fire."
+ },
+ "https://mobilegamer.biz/novembers-mobile-game-download-chart-free-fire-block-blast-roblox-pubg-mobile-flash-more": {
+  "zh_title": "11 月手游下载榜：Free Fire、Block Blast、Roblox 与 PUBG Mobile Flash 等上榜",
+  "zh_oneliner": "11 月全球下载榜由大逃杀品类领跑，Free Fire 稳居榜首，PUBG Mobile 新版本挤进前十，Fortnite 安装量也明显回升。",
+  "en_title": "November’s mobile game download chart: Free Fire, Block Blast, Roblox, PUBG Mobile Flash, more",
+  "en_oneliner": "Battle royale titles led November's global download chart, with Free Fire on top, a new PUBG Mobile variant in the top ten, and Fortnite installs spiking."
  }
 }
