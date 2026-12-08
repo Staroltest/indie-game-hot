@@ -5,8 +5,8 @@
  "date": "2026年12月09日",
  "date_iso": "2026-12-09",
  "issue": 5,
- "generated_at": "2026-12-08T22:06:17.251976+00:00",
- "summary": "过去 7 天共收录 1817 条动态，精选 10 条（引擎与工具 7 条、评测与复盘 2 条、行业与融资 1 条）。头条：Egor 思念妻子，于是用 Unity Spark 为她做了一款维京游戏。",
+ "generated_at": "2026-12-08T23:45:29.993787+00:00",
+ "summary": "过去 7 天共收录 1815 条动态，精选 10 条（引擎与工具 7 条、评测与复盘 2 条、行业与融资 1 条）。头条：Egor 思念妻子，于是用 Unity Spark 为她做了一款维京游戏。",
  "items": [
   {
    "id": "39fa4bbcf4d3255f405ff229b2da0eb4b6f7816b",
@@ -25,7 +25,7 @@
    "reason": "官方来源 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.1,
+   "hot_score": 64.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -46,7 +46,7 @@
    "reason": "官方来源 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.1,
+   "hot_score": 64.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -67,9 +67,9 @@
    "reason": "官方来源 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.4,
+   "hot_score": 64.4,
    "prev_rank": 19,
-   "prev_hot_score": 65.5
+   "prev_hot_score": 64.6
   },
   {
    "id": "a35c83a323da1c2e7c1838318a06fe60810b4a05",
@@ -91,9 +91,9 @@
    "reason": "涉及案例与引擎 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 74.9,
+   "hot_score": 73.7,
    "prev_rank": 2,
-   "prev_hot_score": 74.9
+   "prev_hot_score": 73.9
   },
   {
    "id": "0f24d5c56b1fd518b2b3e9e2fbc9ad8ad712dcb6",
@@ -112,9 +112,9 @@
    "reason": "官方来源 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 72.8,
+   "hot_score": 71.7,
    "prev_rank": 9,
-   "prev_hot_score": 72.9
+   "prev_hot_score": 71.9
   },
   {
    "id": "7fa75bc880fbf8822022655f385ce8df4649a260",
@@ -135,9 +135,9 @@
    "reason": "涉及开源 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 77.1,
+   "hot_score": 75.9,
    "prev_rank": 1,
-   "prev_hot_score": 77.2
+   "prev_hot_score": 76.1
   },
   {
    "id": "d64a0b3082da7adf13d7df576c8e88a902dfe53b",
@@ -158,7 +158,7 @@
    "reason": "涉及教程 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.1,
+   "hot_score": 60.2,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -181,7 +181,7 @@
    "reason": "涉及营收 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.9,
+   "hot_score": 60.9,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -204,7 +204,7 @@
    "reason": "涉及引擎 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.5,
+   "hot_score": 61.6,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -227,9 +227,9 @@
    "reason": "涉及教程 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.8,
+   "hot_score": 64.8,
    "prev_rank": 17,
-   "prev_hot_score": 65.9
+   "prev_hot_score": 64.9
   }
  ]
 }
