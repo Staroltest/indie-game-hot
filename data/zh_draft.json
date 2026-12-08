@@ -45988,5 +45988,53 @@
   "zh_oneliner": "这款带神秘学色彩的西部魂系第一人称射击游戏今日发售，其美术氛围出自已故美术总监 Viktor Antonov 之手。",
   "en_title": "Guns of Eschaton, the occultic Western Soulslike FPS from the late art director of Half-Life 2 and Dishonored, is out now",
   "en_oneliner": "The occult Western Soulslike FPS launches today, carrying the distinctive art direction of the late Viktor Antonov."
+ },
+ "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified": {
+  "zh_title": "Bungie 产品负责人：玩家对《命运》现状的不满完全有道理",
+  "zh_oneliner": "Bungie 首席战略负责人承认玩家情绪有其缘由，并把让《命运》重回正轨称为自己的使命，对独立团队而言这也是大厂 IP 运营失衡的又一例证。",
+  "en_title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
+  "en_oneliner": "Bungie's chief strategist acknowledged that player frustration is warranted and called restoring Destiny a personal mission, another case study in big-studio IP stewardship for indie teams to watch."
+ },
+ "https://dev.to/hasanabbassorathiya/6-players-0-accounts-the-sign-in-nudge-i-shipped-to-my-idle-games-browser-demo-3m0j": {
+  "zh_title": "6 名玩家、0 个注册：我给放置游戏浏览器 Demo 加的登录引导",
+  "zh_oneliner": "一位独立开发者复盘了浏览器试玩版的真实数据，分享在不打扰游玩的前提下引导玩家注册账号的具体做法与效果。",
+  "en_title": "6 players, 0 accounts — the sign-in nudge I shipped to my idle game's browser demo",
+  "en_oneliner": "An indie developer breaks down real numbers from a browser demo and how a gentle sign-in prompt was added without interrupting play."
+ },
+ "https://devgamm.com/2026/12/08/devgamm-tickets-compared-lisbon-2026": {
+  "zh_title": "DevGAMM 里斯本 2026 各档票都包含什么",
+  "zh_oneliner": "主办方逐项对比了里斯本站不同票档的权益，从基础的演讲与游戏展示到完整的商务配对权限，方便参会者按需求选票。",
+  "en_title": "What each DevGAMM Lisbon 2026 pass included",
+  "en_oneliner": "The organizers compare every Lisbon pass tier, from talks and the Game Showcase up to full MeetToMatch business access, to help attendees pick the right ticket."
+ },
+ "https://devgamm.com/2026/12/08/how-the-devgamm-awards-2026-worked-entry-to-ceremony": {
+  "zh_title": "2026 DevGAMM 奖项是怎样评出来的",
+  "zh_oneliner": "从提交实机视频、评委试玩构建到颁奖典礼，这篇文章完整拆解了 DevGAMM 奖项的评审流程，参赛团队可据此准备材料。",
+  "en_title": "How we judged the 2026 DevGAMM Awards",
+  "en_oneliner": "From gameplay videos and judge-playable builds to the ceremony itself, this piece walks through the full DevGAMM Awards judging process for teams planning to enter."
+ },
+ "https://devgamm.com/2026/12/08/apply-to-speak-at-devgamm": {
+  "zh_title": "如何申请在 DevGAMM 上演讲",
+  "zh_oneliner": "DevGAMM 说明了演讲者申请的门槛与流程：有已上线作品、能讲清的案例或值得探讨的问题，都可以提交申请。",
+  "en_title": "How to apply to speak at DevGAMM",
+  "en_oneliner": "DevGAMM outlines who can apply to speak and how, whether you have a shipped game, a case study, or a question worth exploring with peers."
+ },
+ "https://devgamm.com/2026/12/08/follow-up-after-devgamm-lisbon-meetings": {
+  "zh_title": "DevGAMM 里斯本站之后：商务会面该如何跟进",
+  "zh_oneliner": "主办方给出会后跟进的实用建议，从优先联系对象到兑现承诺发送的材料，帮助参会者把展会人脉转化为实际合作。",
+  "en_title": "After DevGAMM Lisbon: how to follow up on your meetings",
+  "en_oneliner": "Practical post-event advice on prioritizing contacts and sending what you promised, so conference meetings turn into real partnerships."
+ },
+ "https://devgamm.com/2026/12/08/madeira-games-summit-2027-executive-summit-devgamm": {
+  "zh_title": "Madeira Games Summit 有什么可期待",
+  "zh_oneliner": "这场面向工作室负责人、发行与投资人的高管峰会为期两天，聚焦行业决策层之间的交流与合作机会。",
+  "en_title": "What to expect at Madeira Games Summit",
+  "en_oneliner": "A two-day executive summit for studio leaders, publishers, and investors, focused on decision-level networking and deal-making."
+ },
+ "https://www.blendernation.com/2026/12/08/bento-uv-standalone-gpu-uv-unwrapper-packer-with-a-1-click-blender-bridge-free-open-beta": {
+  "zh_title": "Bento UV：独立 GPU UV 展开打包工具，一键桥接 Blender，免费公开测试",
+  "zh_oneliner": "这款 C++ 编写的 GPU UV 工具专攻高密度扫描与 Nanite 级别重网格，并通过 Blender 实时桥接融入现有建模流程。",
+  "en_title": "Bento UV: Standalone GPU UV Unwrapper & Packer with a 1-Click Blender Bridge (Free Open Beta)",
+  "en_oneliner": "This C++ GPU UV tool targets heavy meshes like dense scans and Nanite geometry, with a live Blender bridge to fit existing modeling pipelines."
  }
 }
