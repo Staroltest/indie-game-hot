@@ -45544,5 +45544,35 @@
   "zh_oneliner": "开源项目 BeeEngine 与 BeeLadybug 将文档、注释和报错信息全面英文化并更新外观，作者希望借此吸引更多国际贡献者参与。",
   "en_title": "BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞",
   "en_oneliner": "The open-source BeeEngine and BeeLadybug projects have switched their docs, comments and error messages to English and refreshed their look, in hopes of attracting more international contributors."
+ },
+ "https://www.rockpapershotgun.com/the-war-thunder-forums-are-soon-to-close-which-im-sure-will-definitely-stop-classified-military-documents-being-posted-on-the-new-discord-instead": {
+  "zh_title": "War Thunder 官方论坛即将关闭，泄密文件或将转战 Discord",
+  "zh_oneliner": "War Thunder 官方论坛宣布即将关闭，这个多年来屡屡出现机密军事文件泄漏的社区将迁移到 Discord，泄密问题恐怕只会换个地方继续。",
+  "en_title": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
+  "en_oneliner": "The official War Thunder forums, long notorious for leaks of classified military documents, are set to close and move the community to Discord, where the leaking problem may simply continue in a new place."
+ },
+ "https://www.gcores.com/radios/223033": {
+  "zh_title": "【免费试听】历史中的大与小 前言",
+  "zh_oneliner": "机核免费试听节目介绍一本散装历史随笔集，收录作者十年间从陪孩子读古文到探访秦宫大墓等题材的杂文。",
+  "en_title": "[Free Preview] The Big and Small in History: Preface",
+  "en_oneliner": "A free Gcores audio preview introduces a loose collection of historical essays written over ten years, ranging from reading classical texts with children to exploring a Qin palace tomb."
+ },
+ "https://dev.to/yaotao3000/how-to-structure-reusable-control-themes-focus-navigation-in-godot-4-ui-free-open-source-sample-2lab": {
+  "zh_title": "如何在 Godot 4 UI 中组织可复用的 Control 主题与焦点导航（免费开源示例）",
+  "zh_oneliner": "一篇 Godot 教程讲解如何让菜单根节点 Control 持有 Theme 并由子节点继承，再在按钮上接好焦点导航，从而在多种视觉风格间复用同一套按钮。",
+  "en_title": "How to Structure Reusable Control Themes & Focus Navigation in Godot 4 UI (Free Open-Source Sample)",
+  "en_oneliner": "A Godot tutorial explains how to let a menu root Control own a Theme inherited by its children and wire focus navigation on the buttons, so one set of buttons can be reused across several visual styles."
+ },
+ "https://www.nintendolife.com/news/2026/12/now-nickelodeon-is-jumping-into-the-cosy-gaming-scene": {
+  "zh_title": "Nickelodeon 也要进军治愈系游戏了",
+  "zh_oneliner": "Nickelodeon 宣布将在 2027 年春季推出一款以其卡通角色为主角的生活模拟游戏，正式加入治愈系游戏赛道。",
+  "en_title": "Now Nickelodeon Is Jumping Into The Cosy Gaming Scene",
+  "en_oneliner": "Nickelodeon will launch a life-sim game starring its cartoon characters in spring 2027, formally joining the cosy gaming scene."
+ },
+ "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week": {
+  "zh_title": "PlayStation Wrap-Up 2026 本周上线，回顾你今年的游戏时光",
+  "zh_oneliner": "PlayStation 宣布 2026 年度回顾 Wrap-Up 将于本周开启，玩家可以重温自己这一年在 PlayStation 平台上的游戏历程。",
+  "en_title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
+  "en_oneliner": "PlayStation has announced that its 2026 Wrap-Up year-in-review will open this week, letting players relive their gaming year on the platform."
  }
 }
