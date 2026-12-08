@@ -44836,5 +44836,35 @@
   "zh_oneliner": "2026 新物集 BGM 游戏展上海站落幕，主办方复盘六大板块与两天现场，并宣布 2027 年 4 月广州见。",
   "en_title": "2026 New Goods Collection BGM Game Expo Shanghai Recap: Six Zones, Two Days, See You in Guangzhou in April 2027",
   "en_oneliner": "The 2026 New Goods Collection BGM game expo in Shanghai wrapped up; organizers recap its six zones and two days on site and announce the next stop in Guangzhou in April 2027."
+ },
+ "https://www.gcores.com/radios/223273": {
+  "zh_title": "随机叙事，胡说乱讲，录音笔VOL.842",
+  "zh_oneliner": "机核会员专享节目《录音笔》更新第 842 期，收录办公室日常里的短小记录与即兴闲聊。",
+  "en_title": "Random Stories and Rambling: Recorder Pen VOL.842",
+  "en_oneliner": "Gcores' members-only show Recorder Pen returns with episode 842, collecting short snippets and improvised chatter from everyday office life."
+ },
+ "https://dev.to/aguro_key/six-luau-modules-i-rewrite-for-every-roblox-project-now-packaged-and-free-21m8": {
+  "zh_title": "每个 Roblox 项目都要重写的六个 Luau 模块，现已打包免费开放",
+  "zh_oneliner": "一位 Roblox 开发者把每个项目都要重写的服务端胶水代码打包成六个免费 Luau 模块，涵盖存档重试、自动保存与排行榜等常用逻辑。",
+  "en_title": "Six Luau modules I rewrite for every Roblox project, now packaged and free",
+  "en_oneliner": "A Roblox developer has packaged the server-side glue code they rewrite for every project into six free Luau modules covering save retries, autosaving, leaderboards and more."
+ },
+ "https://dev.to/clovercase_dev/designing-a-play-first-ad-cap-for-an-iphone-puzzle-game-clover-case-50ba": {
+  "zh_title": "为 iPhone 益智游戏设计“游玩优先”的广告上限（Clover Case）",
+  "zh_oneliner": "免费 iPhone 益智游戏 Clover Case 的开发者分享其广告频次上限设计，试图在变现的同时不让玩家在开局一分钟内被广告劝退。",
+  "en_title": "Designing a Play-First Ad Cap for an iPhone Puzzle Game (Clover Case)",
+  "en_oneliner": "The developer of free iPhone puzzle game Clover Case explains their ad frequency cap, designed to monetize without driving players away in the first minute."
+ },
+ "https://dev.to/gilboard_boss/muryo-beuraujeo-geimeul-diregteorie-deungroghamyeonseo-baeun-geosdeul-debeurogeu-4-1po": {
+  "zh_title": "把免费浏览器游戏提交到游戏目录时学到的经验（开发日志 #4）",
+  "zh_oneliner": "一款用 AI 编程工具制作的 K-pop 经纪公司经营模拟游戏分享开发日志，复盘把免费浏览器游戏提交到各类游戏目录与榜单的推广经验。",
+  "en_title": "What I Learned Submitting My Free Browser Game to Game Directories (Devlog #4)",
+  "en_oneliner": "The maker of an AI-coded K-pop agency management sim shares a devlog on submitting their free browser game to game directories and top lists for promotion."
+ },
+ "https://www.blendernation.com/2026/12/08/the-3-questions-that-make-blender-geometry-nodes-click": {
+  "zh_title": "让 Blender 几何节点豁然开朗的三个问题",
+  "zh_oneliner": "Richard Yot 把 Blender 几何节点拆解为“是什么、在哪里、怎么做”三个根本问题，帮助创作者更容易理解与搭建节点图。",
+  "en_title": "The 3 Questions That Make Blender Geometry Nodes Click",
+  "en_oneliner": "Richard Yot breaks Blender Geometry Nodes down into three fundamental questions — what, where and how — making node graphs easier to read and build."
  }
 }
