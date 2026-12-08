@@ -44566,5 +44566,23 @@
   "zh_oneliner": "网易都市开放世界 RPG《无限大》公开 8 分钟实机演示，PS5 版同步开启预约，展示了城市探索与战斗玩法。",
   "en_title": "Urban Open-World RPG Ananta Reveals 8-Minute Gameplay Demo, PS5 Pre-Orders Open",
   "en_oneliner": "NetEase's urban open-world RPG Ananta has revealed an 8-minute gameplay demo, with PS5 pre-orders now open, showing off city exploration and combat."
+ },
+ "https://dev.to/aguro_key/stop-remoteevent-spam-in-roblox-with-a-30-line-rate-limiter-5dh7": {
+  "zh_title": "用 30 行代码的限流器，挡住 Roblox RemoteEvent 刷屏攻击",
+  "zh_oneliner": "客户端能以任意频率触发你暴露的 RemoteEvent，服务端一旦轻信就会被刷到卡死；这篇教程用一份 30 行的逐玩家限流器，把最危险的那类滥用挡在门外。",
+  "en_title": "Stop RemoteEvent spam in Roblox with a 30-line rate limiter",
+  "en_oneliner": "Any RemoteEvent you expose can be fired by players as often as they like, and a trusting server can be frozen by a bored player; this tutorial builds a 30-line per-player rate limiter that blocks the worst of that abuse."
+ },
+ "https://dev.to/captainchaozi_98/building-a-client-side-505-deck-legality-checker-card-database-for-digimon-alysion-5f34": {
+  "zh_title": "为数码宝贝 Alysion 做一个纯前端 50+5 卡组合法性检查器与卡牌数据库",
+  "zh_oneliner": "不用后端和账号，纯浏览器端实现卡组规则校验与卡包概率查询；这篇开发记录讲了它如何用客户端架构解决跨区玩家的查卡痛点。",
+  "en_title": "Building a Client-Side 50+5 Deck Legality Checker & Card Database for Digimon Alysion",
+  "en_oneliner": "No backend, no accounts — a browser-only checker validates deck rules and shows pack odds; this build log explains how a client-side architecture solved the card-lookup pain for players across regions."
+ },
+ "https://dev.to/captainchaozi_98/designing-a-35-minute-daily-estimation-browser-game-no-sign-up-required-3bk4": {
+  "zh_title": "设计一款 3.5 分钟的每日估算小游戏：打开即玩，无需注册",
+  "zh_oneliner": "休闲网页游戏常在第一回合前就流失玩家；这篇设计记录讲了它如何用 7 回合、每回合 30 秒的轻量结构，让完整一局控制在四分钟内，且零下载、零注册。",
+  "en_title": "Designing a 3.5-Minute Daily Estimation Browser Game (No Sign-Up Required)",
+  "en_oneliner": "Most casual browser games lose players before the first turn even starts; this design log shows how a 7-round, 30-seconds-per-round structure keeps a full session under four minutes, with zero downloads and no sign-up."
  }
 }
