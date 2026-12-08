@@ -45952,5 +45952,41 @@
   "zh_oneliner": "一位土耳其独立 iOS 开发者分享 Godloom 的设计思路：这款为 iPhone 与 iPad 打造的慢节奏上帝模拟游戏没有催促计时器和层层菜单，玩家塑造陆地与海洋、引导村庄走过时代、筑起奇观。",
   "en_title": "I built a calm god game where a small world answers every touch",
   "en_oneliner": "A solo iOS developer from Türkiye shares the design thinking behind Godloom, an unhurried god simulator for iPhone and iPad with no rushing timers or cluttered menus, where you shape land and sea, guide a village through the ages and raise wonders."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist": {
+  "zh_title": "任天堂无缘 BAFTA 2027 最佳游戏长名单",
+  "zh_oneliner": "BAFTA 公布 2027 游戏奖长名单，任天堂作品未进最佳游戏名单，不过几款作品在其他类别获得了提名。",
+  "en_title": "Nintendo Misses Out On BAFTA 2027 Best Game Longlist",
+  "en_oneliner": "BAFTA has announced its 2027 Game Awards longlist, with no Nintendo titles in the Best Game category though several picked up nominations elsewhere."
+ },
+ "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch": {
+  "zh_title": "《流放之路 2》1.0 更新日志长达 3.6 万字：正式上线前要点速览",
+  "zh_oneliner": "Grinding Gear Games 准备让这款动作 RPG 在本周晚些时候正式结束抢先体验，1.0 更新日志规模庞大。",
+  "en_title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
+  "en_oneliner": "Grinding Gear Games is preparing its action RPG to leave early access later this week, with a hefty set of 1.0 patch notes."
+ },
+ "https://dev.to/cx858888prog/two-suns-one-answer-brute-forcing-a-shadow-puzzle-to-prove-the-second-view-does-the-work-22k5": {
+  "zh_title": "两个太阳，一个答案：用暴力求解验证影子谜题中第二视角的作用",
+  "zh_oneliner": "作者用穷举求解一款影子逻辑谜题，证明单一视角存在歧义、两个视角合起来才能锁定唯一布局。",
+  "en_title": "Two suns, one answer: brute-forcing a shadow puzzle to prove the second view does the work",
+  "en_oneliner": "The author brute-forces a shadow logic puzzle to show that either view alone is ambiguous, while both views together pin down a unique layout."
+ },
+ "https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations": {
+  "zh_title": "《Biddy Blas》在 GTA VI 占大头的 BAFTA 提名中表现亮眼",
+  "zh_oneliner": "BAFTA 游戏奖提名名单出炉，在《侠盗猎车手 VI》强势入围的局面下，独立作品《Biddy Blas》也收获了关注。",
+  "en_title": "Biddy Blas rides high in Grand Theft Auto VI-heavy BAFTA nominations",
+  "en_oneliner": "The BAFTA games nominations are out, and indie title Biddy Blas stands out in a list dominated by Grand Theft Auto VI."
+ },
+ "https://dev.to/motionclerk/how-we-built-motion-clerk-auto-rigging-and-text-to-motion-for-3d-characters-in-the-browser-2n8": {
+  "zh_title": "我们如何打造 Motion Clerk：在浏览器里实现 3D 角色自动绑骨与文本生成动作",
+  "zh_oneliner": "作者分享了为独立开发者做的浏览器工具，让没有绑定师和动捕条件的个人也能让 3D 角色动起来。",
+  "en_title": "How We Built Motion Clerk: Auto-Rigging and Text-to-Motion for 3D Characters in the Browser",
+  "en_oneliner": "The author shares a browser tool built for solo developers, letting them animate 3D characters without a rigger or motion-capture setup."
+ },
+ "https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now": {
+  "zh_title": "《Guns of Eschaton》已发售：已故《半条命 2》《耻辱》美术总监参与的神秘西部魂系 FPS",
+  "zh_oneliner": "这款带神秘学色彩的西部魂系第一人称射击游戏今日发售，其美术氛围出自已故美术总监 Viktor Antonov 之手。",
+  "en_title": "Guns of Eschaton, the occultic Western Soulslike FPS from the late art director of Half-Life 2 and Dishonored, is out now",
+  "en_oneliner": "The occult Western Soulslike FPS launches today, carrying the distinctive art direction of the late Viktor Antonov."
  }
 }
