@@ -44650,5 +44650,35 @@
   "zh_oneliner": "世嘉谈了为《Sonic Racing: CrossWorlds》挑选跨界联动角色时最看重的因素：抓住每个 IP 的独特之处，联动几乎没有上限。",
   "en_title": "Sega Explains The \"Biggest Factors\" When Selecting Character Collabs For Sonic Racing: CrossWorlds",
   "en_oneliner": "Sega explains what matters most when picking crossover characters for Sonic Racing: CrossWorlds — capturing what makes each IP special, with almost no limits on collaborations."
+ },
+ "https://www.gcores.com/articles/223256": {
+  "en_title": "Hell Let Loose: Vietnam 2.0 Update Launches With New Khe Sanh Map and Broad Performance Improvements",
+  "zh_oneliner": "《人间地狱：越南》2.0 更新带来以溪山基地为原型的新地图与季风天气，并全面优化性能、武器与医疗玩法。",
+  "zh_title": "《人间地狱：越南》2.0版本更新上线：全新溪山地图登场，游戏性能全面提升",
+  "en_oneliner": "The Hell Let Loose: Vietnam 2.0 update adds a Khe Sanh-inspired map with monsoon weather, plus wide performance, weapon, and medic gameplay improvements."
+ },
+ "https://dev.to/gamepadtesterapp/debugging-controller-drift-in-the-browser-before-you-blame-the-game-1pcd": {
+  "en_title": "Debugging controller drift in the browser, before you blame the game",
+  "zh_oneliner": "手柄摇杆漂移未必是游戏的错，作者分享了在浏览器里读原始输入值、快速定位硬件问题的四个检查步骤。",
+  "zh_title": "在浏览器里先查手柄漂移，别急着怪游戏",
+  "en_oneliner": "Controller stick drift is not always the game's fault — the author shares four checks for reading raw input values in the browser to quickly pin down hardware problems."
+ },
+ "https://www.gcores.com/articles/223257": {
+  "en_title": "Retro-Futuristic Disco-Like RPG Ether & Iron Gets Its Biggest Update Yet in Version 1.4",
+  "zh_oneliner": "叙事 RPG《以太与铁》迎来迄今最大更新，新增支线任务、九处探索地点与新角色，并对战斗平衡与界面做了全面调整。",
+  "zh_title": "复古未来迪斯科Like《以太与铁》1.4版本更新上线",
+  "en_oneliner": "The narrative RPG Ether & Iron gets its biggest update yet, adding a side quest, nine new explorable locations, and new characters, plus combat rebalancing and UI improvements."
+ },
+ "https://dev.to/almighty3d/merge-mixamo-fbx-clips-into-a-single-draco-compressed-glb-for-threejs-babylonjs-no-blender-442m": {
+  "en_title": "Merge Mixamo FBX Clips into a Single Draco-Compressed GLB for Three.js & Babylon.js (No Blender Needed)",
+  "zh_oneliner": "Mixamo 动画分文件导出很麻烦，这篇教程讲如何不经 Blender、直接把多段 FBX 动画合并成单个 Draco 压缩的 GLB 供网页引擎使用。",
+  "zh_title": "不用 Blender，把 Mixamo 多段 FBX 动画合并成单个 Draco 压缩 GLB",
+  "en_oneliner": "Mixamo splits animations across files; this tutorial shows how to merge them into a single Draco-compressed GLB for web engines without touching Blender."
+ },
+ "https://dev.to/almighty3d/from-concept-art-to-rigged-animated-glb-fbx-for-unity-unreal-godot-4-roblox-free-cc0-10h": {
+  "en_title": "From Concept Art to Rigged, Animated GLB & FBX for Unity, Unreal, Godot 4 & Roblox (Free CC0 Samples)",
+  "zh_oneliner": "从概念图到能上 Unity、Unreal、Godot 4 与 Roblox 的带骨骼动画角色常在贴图与导入环节翻车，作者梳理了整条管线并附免费 CC0 样例。",
+  "zh_title": "从概念图到带骨骼动画的 GLB/FBX：打通 Unity、Unreal、Godot 4 与 Roblox 的角色管线",
+  "en_oneliner": "Getting a rigged, animated character from concept art into Unity, Unreal, Godot 4, and Roblox often breaks at textures and import — the author maps the full pipeline and includes free CC0 samples."
  }
 }
