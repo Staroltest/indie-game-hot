@@ -44386,5 +44386,47 @@
   "zh_oneliner": "一份时隐时现的 AI 使用声明，折射出大厂在生成式 AI 披露上的摇摆。",
   "en_title": "EA Says New Iron Man Game ‘May’ Have Been Created With AI, Unsays It, Says It Again",
   "en_oneliner": "A disappearing — and reappearing — AI disclosure shows how a major publisher is wavering on generative AI transparency."
+ },
+ "https://www.gcores.com/articles/223239": {
+  "zh_title": "V社再度收紧审核要求，强制开发者填写最低配置要求",
+  "zh_oneliner": "Valve 收紧 Steam 上架审核，原本选填的最低系统配置如今必须填写，已过审待发售的游戏也要补填，准备上架的开发者记得提前备好这项信息。",
+  "en_title": "Valve tightens review requirements again, forcing developers to fill in minimum system requirements",
+  "en_oneliner": "Valve has tightened Steam submission review: the minimum system requirements field, once optional, is now mandatory, and even already-approved games awaiting release must fill it in, so developers preparing a launch should have this information ready."
+ },
+ "https://www.gcores.com/articles/223243": {
+  "zh_title": "点击解谜游戏《老奶奶侦探社》定于27年3月4日发售",
+  "zh_oneliner": "法国独立团队 Team Empreintes 的点击解谜新作定于 2027 年 3 月 4 日发售，扮演爱管闲事的老奶奶趴窗观察街坊、收集线索，解开邻里间深藏的秘密。",
+  "en_title": "Click-and-solve mystery game 'Grandma Detective Agency' launches March 4, 2027",
+  "en_oneliner": "French indie team Team Empreintes will release its click-and-solve mystery game on March 4, 2027, casting players as a nosy grandma who watches the neighbors from her window, gathers clues, and uncovers the secrets hidden in the neighborhood."
+ },
+ "https://www.gcores.com/articles/223242": {
+  "zh_title": "《塔罗斯的法则3》定于27年3月12日发售",
+  "zh_oneliner": "三部曲终章定于 2027 年 3 月 12 日发售，原班创作团队带来一场关于生命、死亡与崇高的哲思之旅，在物理法则失效的异域中解开愈发复杂的谜题。",
+  "en_title": "The Talos Principle 3 launches March 12, 2027",
+  "en_oneliner": "The trilogy finale arrives March 12, 2027, with the original creative team delivering a philosophical journey about life, death, and transcendence, solving ever more complex puzzles in a strange land where the laws of physics no longer hold."
+ },
+ "https://dev.to/idlecultivation/idle-game-progression-measured-one-audit-at-a-time-4nk": {
+  "zh_title": "放置游戏的成长节奏，一次审计验证一次",
+  "zh_oneliner": "作者用三十次提交逐项审计了放置游戏的成长链：给 81 件无用道具补上用途、逐个点遍五十个页面的全部按钮，因为进度承诺只有每一环都兑现，玩家才会觉得公平。",
+  "en_title": "Idle game progression, measured one audit at a time",
+  "en_oneliner": "Across thirty commits, the author audited an idle game’s progression chain item by item: giving 81 useless items a purpose and clicking every button across fifty pages, because progression only feels fair when every link in the chain holds."
+ },
+ "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message": {
+  "zh_title": "《雷曼：传奇重制版》秘籍解锁隐藏的反 AI 语音信息",
+  "zh_oneliner": "玩家在《雷曼：传奇重制版》中发现一段隐藏音频，借无障碍朗读功能发声，直言开发者是有血有肉的人，没有开发者就没有游戏，被解读为对育碧 AI 投入的回应。",
+  "en_title": "Rayman Legends Retold Cheat Code Unlocks \"Hidden Anti-AI\" Message",
+  "en_oneliner": "Players found a hidden audio clip in Rayman Legends Retold that speaks through the text-to-speech accessibility feature, insisting that developers are people and without developers there are no games, widely read as a response to Ubisoft’s AI push."
+ },
+ "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more": {
+  "zh_title": "PlayStation Portal 更新：儿童账号可用云串流，快捷菜单重新设计",
+  "zh_oneliner": "PlayStation Portal 全球推送系统更新，儿童账号如今也能使用云串流，快捷菜单经过重新设计，家庭玩家用起来更方便。",
+  "en_title": "PlayStation Portal update brings cloud streaming for child accounts, redesigned quick menu, more",
+  "en_oneliner": "PlayStation Portal is rolling out a system update worldwide: child accounts can now use cloud streaming, and the quick menu has been redesigned, making the device handier for families."
+ },
+ "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game": {
+  "zh_title": "有人在《雷曼：传奇重制版》里藏了一段反 AI 信息：你永远达不到游戏中同样的爱、灵魂与激情",
+  "zh_oneliner": "一段复杂的秘籍能解锁隐藏语音，借无障碍朗读功能念出开发者对 AI 的回应：机器永远无法在游戏里注入同样的爱、灵魂与激情。",
+  "en_title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+  "en_oneliner": "A complex cheat code unlocks a hidden voice message delivered through the text-to-speech accessibility feature, answering AI with a developer’s message: a machine will never reach the same level of love, soul, and passion in a game."
  }
 }
