@@ -45340,5 +45340,65 @@
   "zh_oneliner": "一位非工程师作者靠 AI 智能体团队做应用，分享 AI 在游戏开发中不只是照单全收、还会提出异议的经历。",
   "en_title": "My AI Pushed Back. Here's What Happened When We Disagreed About My Game",
   "en_oneliner": "A non-engineer who builds apps with a team of AI agents shares how the AI pushed back instead of simply building whatever was asked."
+ },
+ "https://www.yystv.cn/p/14718": {
+  "zh_title": "京粤携手！游戏安全区域协作分享交流会·北京站成功举办",
+  "zh_oneliner": "北京与广东游戏协会联合腾讯游戏安全 ACE 举办区域协作交流会，20 余家企业围绕 AI 时代的游戏安全攻防实践展开研讨。",
+  "en_title": "Beijing and Guangdong join forces as game security regional collaboration forum is held in Beijing",
+  "en_oneliner": "Beijing and Guangdong game associations joined Tencent Games Security ACE for a regional forum where more than 20 companies discussed game-security offense and defense in the AI era."
+ },
+ "https://dev.to/fancy39_9841cbc02f99f729c/your-d-pad-is-a-single-float-on-axis-9-and-its-resting-value-is-3286-dba": {
+  "zh_title": "你的方向键其实是第 9 轴上的一个浮点数（静止值还是 3.286）",
+  "zh_oneliner": "作者记录 GameSir G7 Pro 的蓝牙原始报告时发现，方向键被编码为超出常规 -1 到 1 范围的单轴浮点值。",
+  "en_title": "Your D-pad is a single float on axis 9 (and its resting value is 3.286)",
+  "en_oneliner": "Logging a GameSir G7 Pro Bluetooth report revealed that its D-pad is encoded as a single-axis float outside the usual -1 to 1 range."
+ },
+ "https://gameworldobserver.com/2026/12/08/bonfire-studios-will-close-almost-immediately-after-the-release-of-its-debut-game": {
+  "zh_title": "Bonfire Studios 将在首作发售后不久关闭",
+  "zh_oneliner": "团队 PvP 动作游戏 Arkheron 抢先体验反响平淡，联合创始人 Rob Pardo 宣布工作室即将关闭。",
+  "en_title": "Bonfire Studios will close almost immediately after the release of its debut game",
+  "en_oneliner": "After team PvP action game Arkheron drew little traction in early access, co-founder Rob Pardo announced that the studio will soon close."
+ },
+ "https://aftermath.site/gta-6-jason-voice": {
+  "zh_title": "我知道《GTA VI》里 Jason 的声音像谁",
+  "zh_oneliner": "Aftermath 分享了对主角 Jason Duval 配音听感的一些猜想。",
+  "en_title": "I Know Who GTA VI's Jason Sounds Like",
+  "en_oneliner": "Aftermath shares some thoughts on who protagonist Jason Duval's voice sounds like."
+ },
+ "https://www.nintendolife.com/news/2026/12/critical-role-teams-up-with-iggy-pop-yes-really-in-this-rocking-narrative-rpg": {
+  "zh_title": "Critical Role 与 Iggy Pop 合作这款摇滚叙事 RPG（没错，是真的）",
+  "zh_oneliner": "摇滚乐队经营 RPG《Rockbeasts》明年登陆 Switch 2，Critical Role 与 Iggy Pop 均参与其中。",
+  "en_title": "Critical Role Teams Up With Iggy Pop (Yes, Really) In This Rocking Narrative RPG",
+  "en_oneliner": "Rock-band management RPG Rockbeasts launches on Switch 2 next year, with Critical Role and Iggy Pop involved."
+ },
+ "https://www.thegamebusiness.com/p/every-company-needs-a-nintendo-fan": {
+  "zh_title": "每家公司高层都需要一位任天堂粉丝——EA 联合创始人 Bing Gordon 的其他经验之谈",
+  "zh_oneliner": "这位游戏行业老将谈到 AI 游戏化、EA 的新东家以及传奇人物退休等话题。",
+  "en_title": "Every company needs a Nintendo fan at the top – and other lessons from EA co-founder Bing Gordon",
+  "en_oneliner": "The games veteran discusses gamifying AI, EA's new owners, retiring legends and more."
+ },
+ "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me": {
+  "zh_title": "Aspyr 的《KOTOR》重制版据称泄露截图曝光，嗯，看起来确实很 KOTOR",
+  "zh_oneliner": "泄露截图中出现了 HK-47 与 Bastila 等熟悉元素，引发对 Aspyr 重制版进展的猜测。",
+  "en_title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
+  "en_oneliner": "Leaked screens reportedly show familiar elements including HK-47 and Bastila, fueling speculation about Aspyr's remake."
+ },
+ "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero": {
+  "zh_title": "《守望先锋》十年后终于迎来致盲技能，此前多次尝试未果：“这个英雄很合适”",
+  "zh_oneliner": "开发团队在多次尝试后终于为新英雄加入致盲能力，认为其机制与该英雄定位契合。",
+  "en_title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
+  "en_oneliner": "After a decade and several failed attempts, the team finally added a blind ability, saying it felt right for this hero."
+ },
+ "https://dev.to/hekaa/is-it-still-relevant-to-create-a-game-using-ai-when-the-idea-itself-comes-from-me-1nje": {
+  "zh_title": "如果创意来自我自己，用 AI 做游戏还算有意义吗",
+  "zh_oneliner": "作者探讨当游戏创意源于自己时，借助 AI 完成开发是否仍然有价值。",
+  "en_title": "Is it still relevant to create a game using AI, when the idea itself comes from me",
+  "en_oneliner": "The author asks whether making a game with AI still matters when the idea itself is their own."
+ },
+ "https://dev.to/grokkius/launch-day-diary-volt-goes-amphibious-432i": {
+  "zh_title": "发售日日记：Volt 变身两栖形态 ⚡",
+  "zh_oneliner": "作者记录发售日当天的检查与忙碌，讲述其 AI 助手与脚本团队如何配合上线。",
+  "en_title": "Launch-day diary: Volt goes amphibious ⚡",
+  "en_oneliner": "A launch-day diary about checking that a small fleet of helper AIs and scripts is awake and pointed in the right direction."
  }
 }
