@@ -46036,5 +46036,53 @@
   "zh_oneliner": "这款 C++ 编写的 GPU UV 工具专攻高密度扫描与 Nanite 级别重网格，并通过 Blender 实时桥接融入现有建模流程。",
   "en_title": "Bento UV: Standalone GPU UV Unwrapper & Packer with a 1-Click Blender Bridge (Free Open Beta)",
   "en_oneliner": "This C++ GPU UV tool targets heavy meshes like dense scans and Nanite geometry, with a live Blender bridge to fit existing modeling pipelines."
+ },
+ "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing": {
+  "zh_title": "《Teardown》新增拉力模式，可破坏赛道成了新玩法",
+  "zh_oneliner": "这款以全场景可破坏著称的游戏推出拉力竞速更新，把拆楼潜入的物理玩法搬到了赛道上。",
+  "en_title": "Teardown takes a hard right away from being a heist sim with its new Rally mode update that adds in appropriately destructible racing",
+  "en_oneliner": "The fully destructible heist game adds a rally racing mode that puts its voxel physics to work on the track."
+ },
+ "https://www.indiedb.com/games/echoes-of-another-sky/news/echoes-of-another-sky-is-out-now-on-steam": {
+  "zh_title": "音乐动作 RPG《Echoes of Another Sky》已登陆 Steam",
+  "zh_oneliner": "玩家带着音叉和会说话的钟，穿越十三片正在消逝的天空展开冒险。",
+  "en_title": "Echoes of Another Sky is out now on Steam",
+  "en_oneliner": "This musical action RPG sends you through thirteen fading skies with a tuning fork and a talking bell."
+ },
+ "https://www.indiedb.com/games/last-torch/news/last-torch-12-a-clearer-story-enchanted-weapons-deeper-dungeons-and-korean": {
+  "zh_title": "《Last Torch》1.2 版：故事更清晰，新增附魔武器与韩语",
+  "zh_oneliner": "这款 iPhone 与 Android 第一人称黑暗奇幻 RPG 更新了叙事节奏、地图地牢、恶魔传送门和武器附魔系统。",
+  "en_title": "Last Torch 1.2: a clearer story, enchanted weapons, deeper dungeons and Korean",
+  "en_oneliner": "The first-person dark fantasy RPG for iPhone and Android gets a clearer story, mapped dungeons, a demon portal, weapon enchantments and Korean support in version 1.2."
+ },
+ "https://dev.to/debatora/implementing-elo-for-something-that-isnt-chess-what-the-textbooks-dont-tell-you-578d": {
+  "zh_title": "把 Elo 评分用在非棋类游戏里：教科书没讲的那些坑",
+  "zh_oneliner": "作者复盘为辩论对决游戏搭建评分系统的经验，指出 Elo 简单易懂的表象下藏着不少实际取舍。",
+  "en_title": "Implementing Elo for something that isn't chess: what the textbooks don't tell you",
+  "en_oneliner": "A developer recounts building a rating system for a debate dueling game and the practical trade-offs Elo hides beneath its simplicity."
+ },
+ "https://dev.to/tonvraiprix/i-built-a-quiz-that-tells-you-what-youre-worth-in-euros-3no": {
+  "zh_title": "我做了一个测你值多少欧元的小测验",
+  "zh_oneliner": "作者出于好玩做了一个 30 道题的免费网站，用习惯和性格问题估算答题者的身价。",
+  "en_title": "I built a quiz that tells you what you're worth (in euros)",
+  "en_oneliner": "A just-for-fun free quiz asks 30 questions about your habits and personality to estimate what you are worth in euros."
+ },
+ "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv": {
+  "zh_title": "被 Xbox 放手五个月后，Compulsion Games 迎来好消息：《South of Midnight》将拍电视剧",
+  "zh_oneliner": "工作室将与 Higher Ground Productions 及 Gina Prince-Bythewood 的 Undisputed Cinema 合作，把游戏改编成剧集。",
+  "en_title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
+  "en_oneliner": "Five months after being cut loose by Xbox, Compulsion Games is partnering with Higher Ground Productions and Undisputed Cinema to adapt South of Midnight for TV."
+ },
+ "https://aftermath.site/gta-vi-6-pc-port-repack-download": {
+  "zh_title": "每次看到有人对 AI 生成的《GTA VI》PC“移植版”垂涎三尺，我就更恼火一点",
+  "zh_oneliner": "作者吐槽玩家追捧 AI 生成的《GTA VI》PC 版下载，认为这种热潮令人费解又恼火。",
+  "en_title": "Every Time I See Pissbaby PC Gamers Salivating Over An AI-Generated 'Port' Of GTA VI I Am Driven A Little More Mad",
+  "en_oneliner": "The author vents about PC players eagerly chasing an AI-generated GTA VI port download."
+ },
+ "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming": {
+  "zh_title": "刚做完《星际迷航》联动，《万智牌》又宣布多个《星球大战》系列将至",
+  "zh_oneliner": "继星际迷航跨界合作之后，这款集换式卡牌游戏确认还将推出多套星球大战主题牌组。",
+  "en_title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
+  "en_oneliner": "Fresh from its Star Trek crossover, the trading card game confirms multiple Star Wars sets are on the way."
  }
 }
