@@ -44968,5 +44968,41 @@
   "zh_oneliner": "开发者复盘零安装浏览器钓鱼游戏 Pond Cast 的后续工程：程序化鱼群动画、植物线物理，以及用 30 个静态页做 SEO 引流的打法。",
   "en_title": "How We Built Procedural 3D Fish Animation, Plant-Line Physics, and 30 Static SEO Pages in a Zero-Install Three.js Game",
   "en_oneliner": "A devlog on the follow-up engineering behind zero-install browser fishing game Pond Cast, covering procedural fish animation, plant-line physics, and 30 static pages built for SEO traffic."
+ },
+ "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes": {
+  "zh_title": "“做游戏难得难以置信”：上线仅两周的竞技场混战游戏 Arkheron 将于年底关停，Bonfire Studios 也随之解散",
+  "zh_oneliner": "Bonfire Studios 的首作 Arkheron 抢先体验上线仅两周，便因玩家数与收入远不及维持运营所需，宣布于 12 月 31 日停服，工作室的资金也已耗尽。",
+  "en_title": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
+  "en_oneliner": "Bonfire Studios' debut game Arkheron is shutting down on December 31 after just two weeks in early access, as player numbers and revenue fell far short of what was needed and the studio ran out of funding."
+ },
+ "https://www.indiedb.com/games/fifty-one/news/introducing-fifty-one-from-family-card-games-to-pc-and-android": {
+  "zh_title": "Fifty One 登场——从家庭纸牌游戏走向 PC 与安卓",
+  "zh_oneliner": "开发者把儿时与父母玩拉米牌的记忆做成免费离线游戏 Fifty One，正在为 Windows、Linux 与安卓平台开发。",
+  "en_title": "Introducing Fifty One — from family card games to PC and Android",
+  "en_oneliner": "The developer turned childhood memories of playing rummy with their parents into Fifty One, a free offline game now in development for Windows, Linux and Android."
+ },
+ "https://www.indiedb.com/games/marauder-s/news/ifv-in-the-works": {
+  "zh_title": "步兵战车正在制作中",
+  "zh_oneliner": "该项目公布了首辆履带载具的开发进展，正在制作一辆步兵战车。",
+  "en_title": "IFV in the works",
+  "en_oneliner": "The project shares progress on its first tracked vehicle, an infantry fighting vehicle now in development."
+ },
+ "https://www.indiedb.com/games/pioneers-of-civilization/news/from-strategy-map-to-street-level-walking-through-thera": {
+  "zh_title": "从战略地图走进街头：漫步 Thera",
+  "zh_oneliner": "古希腊题材即时战略城市建造游戏 Pioneers of Civilization 展示了玩家离开战略视角后，亲自走进自己规划的聚落时会看到的变化。",
+  "en_title": "From Strategy Map to Street Level: Walking Through Thera",
+  "en_oneliner": "Ancient Greek RTS city builder Pioneers of Civilization shows what changes when you leave the strategy view and walk through the settlement you planned."
+ },
+ "https://dev.to/guessthesong/scoring-125000-artists-by-obscurity-what-broke-when-i-built-a-music-krillion-1g22": {
+  "zh_title": "按冷门程度给 12.5 万名艺人打分：我做音乐版 Krillion 时踩过的坑",
+  "zh_oneliner": "开发者复盘音乐问答游戏 Krillion 的冷门度评分系统，讲述如何用开放数据为约 12.5 万名艺人分级，以及只看听众数时为什么会失真。",
+  "en_title": "Scoring 125,000 artists by obscurity: what broke when I built a music Krillion",
+  "en_oneliner": "The developer breaks down the obscurity scoring system behind music trivia game Krillion, covering how open data ranks about 125,000 artists and why listener counts alone proved misleading."
+ },
+ "https://dev.to/skillmint/gta-6s-npcs-feel-alive-and-theres-no-generative-ai-behind-them-heres-what-that-teaches-us-21c6": {
+  "zh_title": "GTA 6 的 NPC 鲜活得像真人，背后却没有生成式 AI——这对 AI 智能体有何启示",
+  "zh_oneliner": "文章以 GTA 6 的行人行为系统为引，讨论传统游戏 AI 与大语言模型智能体的区别，指出鲜活的 NPC 来自精心编写的规则与动画而非生成式 AI。",
+  "en_title": "GTA 6's NPCs Feel Alive, and There's No Generative AI Behind Them. Here's What That Teaches Us About AI Agents.",
+  "en_oneliner": "Using GTA 6's pedestrian behaviour as a starting point, the article contrasts traditional game AI with LLM-based agents and argues that lifelike NPCs come from carefully authored rules and animation rather than generative AI."
  }
 }
