@@ -44692,5 +44692,53 @@
   "zh_oneliner": "作者用同一款小游戏实测两种做法，发现规格文档的价值不在写不写，而在于什么时候写。",
   "en_title": "Spec-first was slow for my game. Writing the specs as I built wasn't",
   "en_oneliner": "The author tested both approaches on the same small game and found the value of a spec document lies not in whether you write one, but in when you write it."
+ },
+ "https://80.lv/articles/gta-6-development-archive-joins-the-national-library-of-france": {
+  "zh_title": "《GTA 6》开发档案入藏法国国家图书馆",
+  "zh_oneliner": "《GTA 6》从创意到成型的全套开发资料被法国国家图书馆收录，供研究者查阅，大作的幕后档案正成为正式的文化史料。",
+  "en_title": "GTA 6 Development Archive Joins the National Library of France",
+  "en_oneliner": "The full archive of GTA 6's creative process has been acquired by the National Library of France, where researchers can study how a blockbuster takes shape — game development history is becoming formal cultural heritage."
+ },
+ "https://www.yystv.cn/p/14717": {
+  "zh_title": "4Divinity携类魂FPS《末世神枪》参展！12月这场游戏展值得一看",
+  "zh_oneliner": "12月18日至20日星图游戏嘉年华在上海举行，4Divinity携《半衰期 2》艺术总监维克多·安东诺夫生前参与的类魂FPS《末世神枪》参展，另有《猛兽派对》与莉莉丝新作亮相。",
+  "en_title": "4Divinity Brings Soulslike FPS 'Moshishenqiang' to This December's Game Expo — Worth a Visit",
+  "en_oneliner": "The Star Chart Game Carnival runs December 18–20 in Shanghai, where 4Divinity will show the soulslike FPS 'Moshishenqiang', a final project of late Half-Life 2 art director Viktor Antonov, alongside Party Animals and a new Lilith title."
+ },
+ "https://www.yystv.cn/p/14716": {
+  "zh_title": "多款桌游集结！12月18日，来星图游戏嘉年华玩一局",
+  "zh_oneliner": "星图游戏嘉年华同期设桌游专区，游卡桌游携《苏丹的游戏》官方授权实体桌游等6款作品亮相，设计师二宽到场签售，还有科普桌游成果展。",
+  "en_title": "Board Games Gather! Come Play a Round at the Star Chart Game Carnival on December 18",
+  "en_oneliner": "The Star Chart Game Carnival will host a board-game zone, with Yoka Games bringing six titles including the officially licensed tabletop version of 'Sultan's Game', a designer signing session, and a science board-game exhibition."
+ },
+ "https://dev.to/toanlb_dev/canvas-rebuild-and-rebatch-in-unity-ugui-why-updating-one-text-forces-your-entire-ui-to-recalculate-3o55": {
+  "zh_title": "Unity uGUI 的 Canvas 重建与重新合批：改一行文字为何让整个 UI 重新计算",
+  "zh_oneliner": "手游战斗界面里150个静态 HUD 元素常因一行文字改动触发全量 Canvas 重建，本文拆解 uGUI 重建与合批的触发机制，帮你把 UI 开销降下来。",
+  "en_title": "Canvas Rebuild and Rebatch in Unity uGUI: Why Updating One Text Forces Your Entire UI to Recalculate",
+  "en_oneliner": "A single text change in a mobile combat HUD can force all 150 static frames, borders and icons to rebuild; this piece breaks down how uGUI canvas rebuilds and rebatching are triggered, and how to keep UI costs down."
+ },
+ "https://dev.to/jadentc/handling-dual-type-matchups-without-a-pile-of-if-statements-i3d": {
+  "zh_title": "不用一堆 if 语句处理双属性克制关系",
+  "zh_oneliner": "宝可梦工具里单属性一张表就能搞定，双属性组合却让克制表成倍膨胀，作者分享了一套不用堆 if 语句的通用处理思路。",
+  "en_title": "Handling dual-type matchups without a pile of if-statements",
+  "en_oneliner": "Single-type effectiveness fits in one table, but dual-type matchups multiply the combinations; the author shares a general approach that avoids piling up if-statements."
+ },
+ "https://dev.to/almighty3d/import-rigged-animated-glb-fbx-characters-into-roblox-studio-under-10k-tris-free-cc0-orc-1ama": {
+  "zh_title": "把绑定带动画的 GLB/FBX 角色导入 Roblox Studio（1 万面以内），附免费 CC0 兽人模型",
+  "zh_oneliner": "Roblox Studio 的 MeshPart 有1万三角面上限，高模常被直接拒收，本文讲清带骨骼动画角色的导入流程与减面要点，并附一个免费 CC0 兽人练手。",
+  "en_title": "Import Rigged, Animated GLB & FBX Characters into Roblox Studio (Under 10k Tris) + Free CC0 Orc",
+  "en_oneliner": "Roblox Studio's 10,000-triangle MeshPart limit rejects many high-poly sculpts; this guide walks through importing rigged, animated characters within budget, with a free CC0 orc to practice on."
+ },
+ "https://www.nintendolife.com/news/2026/12/metroid-ravenous-decorative-cards-and-pin-set-pre-order-bonuses-revealed": {
+  "zh_title": "《银河战士 Ravenous》预购特典公开：限定卡片与徽章套装",
+  "zh_oneliner": "下月登陆 Switch 2 的《银河战士 Ravenous》陆续公布各零售商预购特典，法国渠道确认附赠限定装饰卡片与徽章套装。",
+  "en_title": "Metroid Ravenous Decorative Cards And Pin Set Pre-Order Bonuses Revealed",
+  "en_oneliner": "Metroid Ravenous arrives on Switch 2 next month, and retailers are rolling out pre-order bonuses — a French listing confirms a decorative card and pin set."
+ },
+ "https://www.gameres.com/901203831.html": {
+  "zh_title": "《末世神枪》现已登陆 PC、PlayStation 5 与 Xbox Series X|S",
+  "zh_oneliner": "末日西部题材类魂FPS《末世神枪》现已登陆 PC、PS5 与 Xbox Series X|S，支持单人或双人合作，主打策略枪战与深度配装构筑。",
+  "en_title": "'Moshishenqiang' Now Available on PC, PlayStation 5 and Xbox Series X|S",
+  "en_oneliner": "The post-apocalyptic western soulslike FPS 'Moshishenqiang' is out now on PC, PS5 and Xbox Series X|S, with solo or two-player co-op, tactical gunplay and deep loadout building."
  }
 }
