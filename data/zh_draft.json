@@ -45736,5 +45736,17 @@
   "zh_oneliner": "BAFTA 公布 2027 年游戏大奖长名单，60 款游戏由 1700 多名行业成员投票选出，进入第 23 届评选的下一阶段。",
   "en_title": "[Industry news] BAFTA announces 2027 BAFTA Games Awards Longlist",
   "en_oneliner": "BAFTA has revealed the longlist for the 2027 Games Awards, with 60 games selected by more than 1,700 industry members for the 23rd edition."
+ },
+ "https://gamefromscratch.com/tinynedo-real-time-cloth-physics-in-22kb": {
+  "zh_title": "TinyNeDO：仅 22KB 的实时布料物理",
+  "zh_oneliner": "开源项目 TinyNeDO 用仅 22KB 的神经网络权重实现实时布料物理模拟，为独立开发者提供一种轻量级的布料效果方案。",
+  "en_title": "TinyNeDO – Real Time Cloth Physics in 22KB",
+  "en_oneliner": "The open-source TinyNeDO project delivers real-time cloth physics simulation with neural network weights of just 22KB, offering indie developers a lightweight way to add cloth effects."
+ },
+ "https://dev.to/yaotao3000/godot-4-accessibility-settings-done-right-text-scaling-high-contrast-reduced-motion-free-3gap": {
+  "zh_title": "把 Godot 4 无障碍设置做对：文字缩放、高对比度与减少动态效果（附免费示例）",
+  "zh_oneliner": "以 Signal Cabin 演示为例，讲解如何在 Godot 4 中实现文字缩放、高对比度和减少动态效果等无障碍设置，并附带免费示例工程。",
+  "en_title": "Godot 4 Accessibility Settings Done Right: Text Scaling, High Contrast & Reduced Motion (Free Example)",
+  "en_oneliner": "Using the Signal Cabin demo as an example, this guide shows how to implement accessibility settings such as text scaling, high contrast, and reduced motion in Godot 4, with a free example project included."
  }
 }
