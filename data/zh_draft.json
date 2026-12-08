@@ -44740,5 +44740,23 @@
   "zh_oneliner": "末日西部题材类魂FPS《末世神枪》现已登陆 PC、PS5 与 Xbox Series X|S，支持单人或双人合作，主打策略枪战与深度配装构筑。",
   "en_title": "'Moshishenqiang' Now Available on PC, PlayStation 5 and Xbox Series X|S",
   "en_oneliner": "The post-apocalyptic western soulslike FPS 'Moshishenqiang' is out now on PC, PS5 and Xbox Series X|S, with solo or two-player co-op, tactical gunplay and deep loadout building."
+ },
+ "https://80.lv/articles/arcane-studio-fortiche-works-with-riot-games-on-a-valorant-short-film": {
+  "en_title": "Arcane Studio Fortiche Works with Riot Games on a Valorant Short Film",
+  "zh_oneliner": "《Arcane》背后的 Fortiche 工作室将与 Riot 合作制作一部 Valorant 短片，首支画面已经放出，值得关注其动画制作水准。",
+  "zh_title": "《Arcane》制作组 Fortiche 与 Riot 合作打造 Valorant 短片",
+  "en_oneliner": "Fortiche, the studio behind Arcane, is teaming up with Riot Games on a Valorant short film, with a first glimpse already out — one to watch for its animation craft."
+ },
+ "https://dev.to/aguro_key/5-datastore-mistakes-that-silently-lose-player-data-roblox-4a1i": {
+  "en_title": "5 DataStore mistakes that silently lose player data (Roblox)",
+  "zh_oneliner": "作者总结了调试他人游戏时最常见的五个 DataStore 失误，存档在工作室里看着正常，却会在正式服上悄悄吃掉付费玩家的进度。",
+  "zh_title": "5 个会悄悄丢玩家存档的 Roblox DataStore 坑",
+  "en_oneliner": "The author lists the five DataStore mistakes seen most often when debugging other people's Roblox games — saves that look fine in Studio can silently wipe a paying player's progress on a live server."
+ },
+ "https://www.youxituoluo.com/535128.html": {
+  "en_title": "Tencent and GCL invest in the same Chinese myth-themed game team one after another",
+  "zh_oneliner": "国产神话动作游戏《古神：风里希》的开发商苏州古神智能一个月内接连引入腾讯系与 GCL 旗下两家产业资本，注册资本增至 625 万元。",
+  "zh_title": "腾讯、GCL 前后脚入股同一支国产神话游戏团队",
+  "en_oneliner": "Suzhou Gushen Intelligence, developer of the Chinese myth action game Genigods: Nezha, has brought in two industrial investors — Tencent-linked Century Huixiang and a GCL subsidiary — within a month, raising its registered capital to 6.25 million yuan."
  }
 }
