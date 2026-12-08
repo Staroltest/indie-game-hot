@@ -44584,5 +44584,23 @@
   "zh_oneliner": "休闲网页游戏常在第一回合前就流失玩家；这篇设计记录讲了它如何用 7 回合、每回合 30 秒的轻量结构，让完整一局控制在四分钟内，且零下载、零注册。",
   "en_title": "Designing a 3.5-Minute Daily Estimation Browser Game (No Sign-Up Required)",
   "en_oneliner": "Most casual browser games lose players before the first turn even starts; this design log shows how a 7-round, 30-seconds-per-round structure keeps a full session under four minutes, with zero downloads and no sign-up."
+ },
+ "https://www.gcores.com/articles/223234": {
+  "zh_title": "《枪火重生》DLC“月海弦音”12月8日正式发售",
+  "zh_oneliner": "《枪火重生》新 DLC 上线，两位新英雄与四把新武器登场，同期免费更新带来全新大关、新 BOSS 与第九赛季。",
+  "en_title": "Gunfire Reborn DLC 'Melodic Moonsea' Launches December 8",
+  "en_oneliner": "Gunfire Reborn's new DLC adds two heroes and four weapons, alongside a free update with a new stage, a new boss, and Season 9."
+ },
+ "https://dev.to/sugukavi/how-to-design-yoroll-endings-players-actually-replay-the-3-ending-method-3h7k": {
+  "zh_title": "如何设计玩家愿意反复通关的多结局：三结局法",
+  "zh_oneliner": "多分支游戏常被玩家打通一次就弃坑，文章给出三结局结构的设计方法，让结局本身成为再开一局的理由。",
+  "en_title": "How to design Yoroll endings players actually replay (the 3-ending method)",
+  "en_oneliner": "Branching games are often abandoned after a single playthrough; this piece lays out a three-ending structure that makes the ending itself a reason to start again."
+ },
+ "https://dev.to/captainchaozi_98/live-previewing-and-generating-valorant-crosshair-codes-in-the-browser-1bk8": {
+  "zh_title": "在浏览器里实时预览并生成 VALORANT 准星代码",
+  "zh_oneliner": "不用启动游戏客户端，在网页上就能调准星参数并实时预览效果、直接生成可导入的准星代码，附实现思路。",
+  "en_title": "Live-Previewing and Generating VALORANT Crosshair Codes in the Browser",
+  "en_oneliner": "A browser tool that lets you tweak crosshair settings with a live preview and export importable codes, without launching the game client."
  }
 }
