@@ -45844,5 +45844,41 @@
   "zh_oneliner": "Sam Gilmore 把迪亚特洛夫山口事件做成一支预告片，假装它来自 1998 年一款并不存在的 PlayStation 恐怖游戏。",
   "en_title": "Press START to enter Dyatlov Pass",
   "en_oneliner": "Sam Gilmore turned the Dyatlov Pass incident into a trailer styled as a nonexistent 1998 PlayStation horror game."
+ },
+ "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta": {
+  "zh_title": "Camouflaj 在 Meta 险些关停后浴火重生",
+  "zh_oneliner": "VR 工作室 Camouflaj 谈团队在 Meta 险些解散后如何重整旗鼓，继续未竟的创作。",
+  "en_title": "Camouflaj rises from the ashes after near-shutdown at Meta",
+  "en_oneliner": "VR studio Camouflaj discusses how the team regrouped after nearly being shut down at Meta to continue its unfinished work."
+ },
+ "https://dev.to/jabrik78/gable-guardians-revisited-whats-next-for-gable-bik": {
+  "zh_title": "重访 Gable Guardians：$GABLE 下一步何去何从",
+  "zh_oneliner": "介绍 Solana 上的 2D 像素风 MMORPG Gable Guardians 及其战斗区域、城市与公会等玩法规划。",
+  "en_title": "Gable Guardians Revisited: What's Next for $GABLE?",
+  "en_oneliner": "An overview of Gable Guardians, a 2D pixel-art MMORPG on Solana, and its planned combat zones, cities, and guild systems."
+ },
+ "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework": {
+  "zh_title": "《Phasmophobia》推出 42 Edgefield Road 重制与自定义等更新",
+  "zh_oneliner": "Kinetic Games 为《Phasmophobia》带来经典地图 42 Edgefield Road 的重制版本及更多自定义内容。",
+  "en_title": "Phasmophobia Launches 42 Edgefield Road Rework, Customizations and More",
+  "en_oneliner": "Kinetic Games brings a reworked 42 Edgefield Road map and more customization options to Phasmophobia."
+ },
+ "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027": {
+  "zh_title": "《Payday: Aces High》将于 2027 年登陆 PS VR2",
+  "zh_oneliner": "支持单人与合作的 VR 劫案游戏《Payday: Aces High》宣布将于 2027 年初登陆 PS VR2。",
+  "en_title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
+  "en_oneliner": "The solo and co-op VR heist game Payday: Aces High is coming to PS VR2 in early 2027."
+ },
+ "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault": {
+  "zh_title": "亚马逊《辐射》真人秀走起《Traitors》路线，舞台搬进避难所",
+  "zh_oneliner": "亚马逊的《辐射》真人秀 Fallout Shelter: The Experiment 将于 1 月开播，玩法类似避难所版的背叛博弈。",
+  "en_title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
+  "en_oneliner": "Amazon's Fallout reality show Fallout Shelter: The Experiment begins in January with a Traitors-style game set in a Vault."
+ },
+ "https://gamedevjs.com/tutorials/build-browser-game-ai-part-4-feel-sound": {
+  "zh_title": "用 AI 做浏览器游戏（第 4 部分）：加入手感与音效",
+  "zh_oneliner": "教程演示如何用 AI 辅助为浏览器游戏加入 Web Audio 音效、拾取反馈、减动效、暂停与触控支持。",
+  "en_title": "Build a browser game with AI, part 4: add feel and sound",
+  "en_oneliner": "A tutorial on polishing a browser game with Web Audio, pickup feedback, reduced motion, pause handling, and touch controls using AI-assisted tasks."
  }
 }
