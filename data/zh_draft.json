@@ -45574,5 +45574,29 @@
   "zh_oneliner": "PlayStation 宣布 2026 年度回顾 Wrap-Up 将于本周开启，玩家可以重温自己这一年在 PlayStation 平台上的游戏历程。",
   "en_title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
   "en_oneliner": "PlayStation has announced that its 2026 Wrap-Up year-in-review will open this week, letting players relive their gaming year on the platform."
+ },
+ "https://dev.to/trendzbetagames/4-mobile-game-dev-lessons-from-boba-cafe-shop-simulators-level-51-update-55am": {
+  "zh_title": "《Boba Cafe: Shop Simulator》51 级更新带来的 4 条手游开发经验",
+  "zh_oneliner": "作者复盘一款手游模拟经营游戏的版本更新，指出商店元数据不一致、NPC 状态机 bug 与跨平台命名冲突等细节问题同样会悄悄损害玩家体验。",
+  "en_title": "4 Mobile Game Dev Lessons From Boba Cafe: Shop Simulator's Level 51 Update",
+  "en_oneliner": "The author looks back on a mobile shop-simulator update and shows how store-metadata drift, NPC state-machine bugs and cross-platform naming collisions can quietly hurt the player experience."
+ },
+ "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch": {
+  "zh_title": "暴雪老将 Rob Pardo 的工作室在新作发售 11 天后宣布关闭",
+  "zh_oneliner": "Bonfire Studios 的首款作品反响平平，工作室随之关门，为 Pardo 离开暴雪后长达十年的创业历程画上句号。",
+  "en_title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
+  "en_oneliner": "Bonfire Studios has closed after its debut title failed to gain traction, ending the ten-year venture Pardo began after leaving Blizzard."
+ },
+ "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing": {
+  "zh_title": "《Onimusha: Way of the Sword》三个月卖出 200 万份，开发团队惊讶于仍有这么多玩家在玩",
+  "zh_oneliner": "这款动作游戏上市约三个月销量已达 200 万份，开发团队对玩家的持续投入感到意外，并期待周四 The Game Awards 上再有斩获。",
+  "en_title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+  "en_oneliner": "The action game has reached 2 million copies sold about three months after launch, surprising its developers with how many players are still engaged ahead of Thursday's The Game Awards."
+ },
+ "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone": {
+  "zh_title": "还嫌东西不够贵？三星据报将 DRAM 价格上调 20%，祝大家节日快乐",
+  "zh_oneliner": "消息称三星计划把 DRAM 价格提高约两成，内存成本上涨的压力可能进一步传导到 PC 硬件售价上。",
+  "en_title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
+  "en_oneliner": "Samsung is reportedly raising DRAM prices by about 20 percent, adding further cost pressure that could flow through to PC hardware prices."
  }
 }
