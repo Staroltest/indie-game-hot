@@ -44512,5 +44512,59 @@
   "zh_oneliner": "一位韩国独立开发者分享把手游宣发从个人账号迁到公司主页的实测经历：41 个 Facebook 小组里有 8 个默默拒绝了公司主页发帖。",
   "en_title": "I moved my Facebook group posts to a company Page. 8 of 41 groups quietly said no",
   "en_oneliner": "A solo mobile-game dev in Korea shares what happened when he moved his game promotion from a personal profile to a company Page: 8 of 41 Facebook groups quietly rejected Page posts."
+ },
+ "https://dev.to/itsevilduck/why-unity-asset-pack-games-showed-a-white-screen-on-my-linux-handheld-30de": {
+  "zh_title": "为什么 Unity 素材包游戏在我的 Linux 掌机上显示白屏",
+  "zh_oneliner": "作者把 PC 游戏搬上 Anbernic 掌机时，发现 Android 版 Unity 游戏只剩白屏，这篇拆解了背后的原因与绕过办法。",
+  "en_title": "Why Unity asset-pack games showed a white screen on my Linux handheld",
+  "en_oneliner": "Porting PC games to an Anbernic handheld, the author traced why Android Unity builds render only a white screen, and shares a workaround."
+ },
+ "https://dev.to/kajian_du_5c58aead7d2bc8e/why-ai-coded-games-still-feel-broken-3-missing-physics-combat-rules-with-live-60fps-labs-3hke": {
+  "zh_title": "为什么 AI 生成的游戏玩起来还是别扭：缺失的 3 条物理与战斗规则（附 60fps 可交互实验）",
+  "zh_oneliner": "AI 编程助手一下午就能拼出可玩的游戏，但一上手操作手感就露馅，作者总结了三条常被忽略的物理与战斗规则并给出可跑的实验。",
+  "en_title": "Why AI-Coded Games Still Feel Broken: 3 Missing Physics & Combat Rules (With Live 60fps Labs)",
+  "en_oneliner": "AI coding agents can assemble a playable game in an afternoon, yet the feel falls apart the moment you play it — the author distills three often-missed physics and combat rules with runnable 60fps labs."
+ },
+ "http://www.gamelook.com.cn/2026/12/608162": {
+  "zh_title": "游戏变地砖！玩家热议上海徐汇“游戏星光大道”，米哈游叠纸鹰角莉莉丝齐登场",
+  "zh_oneliner": "上海徐汇把游戏元素铺进街面，做成一条“游戏星光大道”，米哈游、叠纸、鹰角、莉莉丝齐登场，在玩家圈里引发热议。",
+  "en_title": "Games Become Pavement Tiles: Players Buzz Over Shanghai Xuhui's \"Gaming Walk of Fame\" Featuring miHoYo, Paper Games, Hypergryph and Lilith",
+  "en_oneliner": "Shanghai's Xuhui district has paved game motifs into its streets as a \"gaming walk of fame\" starring miHoYo, Paper Games, Hypergryph and Lilith, and players are buzzing about it."
+ },
+ "https://www.youxituoluo.com/535126.html": {
+  "zh_title": "流水4600万却在发售日众筹：两人开发AI派对游戏，跑通商业闭环了吗？",
+  "zh_oneliner": "两人团队的 AI 派对游戏《Scam With Your Friends》抢先体验一个半月卖出约 80 万份、流水约 4600 万元，却在发售日发起众筹，这篇拆解它跑通商业闭环的路径。",
+  "en_title": "$6.6M in Revenue Yet Crowdfunding on Launch Day: Did a Two-Person AI Party Game Close the Commercial Loop?",
+  "en_oneliner": "A two-person team's AI party game Scam With Your Friends sold about 807,000 copies in six weeks of early access, yet launched a crowdfunding campaign on release day — this piece breaks down how its business loop works."
+ },
+ "http://www.gamelook.com.cn/2026/12/608155": {
+  "zh_title": "索赔2038万！冰川网络遭Unity起诉，引擎授权合规再敲行业警钟",
+  "zh_oneliner": "Unity 境内关联公司起诉冰川网络及其四家子公司、索赔 2038 万元，给游戏引擎授权合规又敲了一记警钟。",
+  "en_title": "Unity Sues Ice River Network for ¥20.38 Million, Sounding Another Alarm on Engine Licensing Compliance",
+  "en_oneliner": "Unity's China affiliate is suing Ice River Network and four subsidiaries for ¥20.38 million, putting engine licensing compliance back in the spotlight."
+ },
+ "https://dev.to/gem3match/i-generated-560-npc-voice-lines-with-tts-then-transcribed-every-one-back-short-lines-failed-twice-1g37": {
+  "zh_title": "我用 TTS 生成了 560 句 NPC 台词，又逐句转录回来验证：短句的失败率是长句的两倍",
+  "zh_oneliner": "作者为武侠游戏原型用开源 TTS 生成了 560 句 NPC 配音，又逐句转录回来验收，发现短句的出错率是长句的两倍。",
+  "en_title": "I generated 560 NPC voice lines with TTS, then transcribed every one back. Short lines failed twice as often.",
+  "en_oneliner": "For a wuxia game prototype, the author generated 560 NPC lines with an open TTS model and transcribed them all back to check quality — short lines failed twice as often."
+ },
+ "https://www.indiedb.com/games/byzen-embers-of-revolution/news/devlog-12-the-enemy-has-a-plan-now-and-your-army-can-lose-heart": {
+  "zh_title": "开发日志 #12：敌人现在有了作战计划，而你的军队也会动摇军心",
+  "zh_oneliner": "《Byzen: Embers of Revolution》的新开发日志：86 个任务中有 73 个带上了敌人真正的作战计划，士气系统也让战败有了代价。",
+  "en_title": "DevLog #12 - The enemy has a plan now, and your army can lose heart",
+  "en_oneliner": "In Byzen: Embers of Revolution, 73 of 86 missions now carry the enemy's real battle plan, and a new morale system means your army can lose heart."
+ },
+ "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide": {
+  "zh_title": "《鬼武者：剑之道》全球销量突破 200 万份",
+  "zh_oneliner": "《鬼武者：剑之道》全球销量突破 200 万份，系列时隔多年回归仍有号召力。",
+  "en_title": "Onimusha: Way Of The Sword Slices Past Two Million Sales Worldwide",
+  "en_oneliner": "Onimusha: Way of the Sword has sold over two million copies worldwide, proving the long-dormant series still draws a crowd."
+ },
+ "https://www.gcores.com/articles/223252": {
+  "zh_title": "都市开放世界RPG 《无限大》公开8分钟实机演示，PS5版同步开放预约",
+  "zh_oneliner": "网易都市开放世界 RPG《无限大》公开 8 分钟实机演示，PS5 版同步开启预约，展示了城市探索与战斗玩法。",
+  "en_title": "Urban Open-World RPG Ananta Reveals 8-Minute Gameplay Demo, PS5 Pre-Orders Open",
+  "en_oneliner": "NetEase's urban open-world RPG Ananta has revealed an 8-minute gameplay demo, with PS5 pre-orders now open, showing off city exploration and combat."
  }
 }
