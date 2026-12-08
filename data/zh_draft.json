@@ -44758,5 +44758,47 @@
   "zh_oneliner": "国产神话动作游戏《古神：风里希》的开发商苏州古神智能一个月内接连引入腾讯系与 GCL 旗下两家产业资本，注册资本增至 625 万元。",
   "zh_title": "腾讯、GCL 前后脚入股同一支国产神话游戏团队",
   "en_oneliner": "Suzhou Gushen Intelligence, developer of the Chinese myth action game Genigods: Nezha, has brought in two industrial investors — Tencent-linked Century Huixiang and a GCL subsidiary — within a month, raising its registered capital to 6.25 million yuan."
+ },
+ "https://dev.to/hasanabbassorathiya/my-idle-tycoon-game-runs-a-48-hour-challenge-this-weekend-heres-the-pre-launch-checklist-2p62": {
+  "zh_title": "我的放置类大亨游戏本周末开启 48 小时挑战——这是上线前的检查清单",
+  "zh_oneliner": "开发者分享为放置类大亨游戏 Business Mind: Money Empire 筹备 48 小时限时挑战的实操清单，包括 App Store 活动卡片的上线节奏与三件坚持不造假的事，适合正准备给自家游戏做限时活动的独立开发者参考。",
+  "en_title": "My idle tycoon game runs a 48-hour challenge this weekend — here's the pre-launch checklist",
+  "en_oneliner": "The developer of idle tycoon game Business Mind: Money Empire shares the hands-on checklist used to prepare a 48-hour in-game challenge, covering the App Store event card rollout and three things he refused to fake — a useful reference for indies planning a timed event for their own game."
+ },
+ "https://www.youxituoluo.com/535129.html": {
+  "zh_title": "动视收购 Methodical Games，下一部《光环》交给这支“零作品”工作室",
+  "zh_oneliner": "动视收购了 2022 年成立、至今无成品问世的 Methodical Games，让这支由前 Epic 与 Respawn 老兵组成的小团队主导下一部《光环》正统新作，背后是微软今年内第二次易手《光环》开发权。",
+  "en_title": "Activision Acquires Methodical Games, Hands the Next Halo to a Studio With No Shipped Titles",
+  "en_oneliner": "Activision has acquired Methodical Games, a studio founded in 2022 with no shipped titles yet, and put its team of former Epic and Respawn veterans in charge of the next mainline Halo — the second time this year the franchise has changed hands inside Microsoft."
+ },
+ "http://www.chuapp.com/article/291819.html": {
+  "zh_title": "专访P社资深制作人Dan Lind：大战略版“美国末日”要来了？",
+  "zh_oneliner": "专访 Paradox 资深制作人 Dan Lind，聊他酝酿十余年的末日题材大战略新作《后世更序》（Afterworld）如何把《群星》的程序生成与历史大战略的模拟感结合起来。",
+  "en_title": "Interview with Paradox Veteran Producer Dan Lind: A Grand Strategy “The Last of Us” Is Coming?",
+  "en_oneliner": "An interview with Paradox veteran producer Dan Lind on Afterworld, the post-apocalyptic grand strategy game he has been dreaming up for over a decade, blending Stellaris-style procedural generation with the studio's historical simulation depth."
+ },
+ "https://dev.to/ruslanower/unplugging-the-living-room-engineering-a-pass-and-play-offline-word-game-4jnn": {
+  "zh_title": "拔掉客厅的网线：打造一款离线轮流玩的文字游戏背后的工程",
+  "zh_oneliner": "开发者分享如何为家庭聚会做一款完全离线的轮流猜词游戏 Balaka，不依赖云端与账号体系，用本地优先的设计解决多人同屏的工程难题，思路值得做线下聚会类游戏的开发者借鉴。",
+  "en_title": "Unplugging the Living Room: Engineering a Pass-and-Play Offline Word Game",
+  "en_oneliner": "The developers behind Balaka share how they engineered a fully offline pass-and-play word game for family gatherings — no cloud, no accounts — and the local-first approach offers useful lessons for anyone building couch-play party games."
+ },
+ "https://www.gcores.com/articles/223264": {
+  "zh_title": "《异于天堂》“热海”及“新宿”剧情预告片公开",
+  "zh_oneliner": "世嘉公开《异于天堂 STRANGER THAN HEAVEN》第四部热海篇与第五部新宿篇的剧情预告，游戏定于 2027 年 1 月 15 日发售。",
+  "en_title": "SEGA Reveals New Story Trailers for Stranger Than Heaven's Atami and Shinjuku Chapters",
+  "en_oneliner": "SEGA has released new story trailers for the Atami and Shinjuku chapters of Stranger Than Heaven, which launches on January 15, 2027."
+ },
+ "https://www.gcores.com/articles/223259": {
+  "zh_title": "《空洞骑士：丝之歌》为何令人沉浸？",
+  "zh_oneliner": "转载自 indienova 的分析文章，从设计角度拆解《空洞骑士：丝之歌》发售一年后仍让人沉浸的原因，正值其首个大型免费 DLC“悲伤之海”即将上线。",
+  "en_title": "Why Is Hollow Knight: Silksong So Immersive?",
+  "en_oneliner": "Reposted from indienova, this analysis breaks down the design behind Hollow Knight: Silksong's lasting immersion a year after launch, as its first major free DLC, Sea of Sorrow, approaches."
+ },
+ "https://www.youxituoluo.com/535130.html": {
+  "zh_title": "网易《无限大》发布8分钟实机：高度模拟都市生活，真做“国产GTA”？",
+  "zh_oneliner": "网易二次元都市开放世界游戏《无限大》放出 8 分钟实机演示，展示新启市的都市生活模拟玩法与第二张国风都市地图凌云市。",
+  "en_title": "NetEase's Ananta Shows 8 Minutes of Gameplay: A Highly Simulated Urban Life, a Chinese GTA in the Making?",
+  "en_oneliner": "NetEase's anime-style urban open-world game Ananta has shown eight minutes of gameplay, highlighting everyday-life simulation in Nova Inception City and a second, Chinese-style city map."
  }
 }
