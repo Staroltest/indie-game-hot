@@ -45526,5 +45526,23 @@
   "zh_oneliner": "Nintendo Life 评测这款小老鼠主角的开放世界游戏，肯定其世界构建，但认为操作手感与流程拖了后腿。",
   "en_title": "Review: Hela: Of Mice & Magic (Switch 2) - An Admirable Open World, But Fiddly & Tedious",
   "en_oneliner": "Nintendo Life reviews the mouse-led open-world game, praising its world while finding the controls and pacing a drag."
+ },
+ "https://dev.to/gilboard_boss/debut-project-devlog-5-the-feedback-that-actually-stuck-week-1-of-a-free-browser-k-pop-sim-4251": {
+  "zh_title": "Debut Project 开发日志 #5：真正留下来的反馈（免费浏览器 K-pop 模拟游戏第一周）",
+  "zh_oneliner": "作者复盘免费浏览器 K-pop 经纪公司经营模拟游戏上线首周收到的玩家反馈，梳理哪些意见真正改变了后续开发方向。",
+  "en_title": "Debut Project devlog #5: the feedback that actually stuck (week 1 of a free browser K-pop sim)",
+  "en_oneliner": "The maker recaps player feedback from the first week of a free browser-based K-pop agency management sim and which comments actually shaped what to build next."
+ },
+ "https://dev.to/jsb-securedme/boss-testing-servers-simulating-npc-minds-what-anthropics-chaos-loop-teaches-next-gen-game-4k8p": {
+  "zh_title": "用 Boss 战压测服务器、模拟 NPC 思维：Anthropic 的 Chaos Loop 给下一代游戏开发者的启示",
+  "zh_oneliner": "文章借 Anthropic 的 Chaos Loop 实验，探讨如何用极端玩家行为压测多人服务器，并用 AI 模拟 NPC 思维来提前暴露系统问题。",
+  "en_title": "Boss-Testing Servers & Simulating NPC Minds: What Anthropic’s \"Chaos Loop\" Teaches Next-Gen Game Devs",
+  "en_oneliner": "Drawing on Anthropic's Chaos Loop experiment, the article explores using extreme player behaviour to stress-test multiplayer servers and AI-simulated NPC minds to surface system problems early."
+ },
+ "https://dev.to/necoz/beeengine-beeladybug-now-speak-english-got-a-new-look-and-are-looking-for-contributors-1ck4": {
+  "zh_title": "BeeEngine 与 BeeLadybug 现已支持英文、换了新外观，并开始招募贡献者",
+  "zh_oneliner": "开源项目 BeeEngine 与 BeeLadybug 将文档、注释和报错信息全面英文化并更新外观，作者希望借此吸引更多国际贡献者参与。",
+  "en_title": "BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞",
+  "en_oneliner": "The open-source BeeEngine and BeeLadybug projects have switched their docs, comments and error messages to English and refreshed their look, in hopes of attracting more international contributors."
  }
 }
