@@ -44950,5 +44950,23 @@
   "zh_oneliner": "Capcom 宣布武士动作冒险游戏《Onimusha: Way of the Sword》销量已超过 200 万套，尽管它在 The Game Awards 上关注度不高，老 IP 复活后的长尾销售仍值得独立开发者参考。",
   "en_title": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales",
   "en_oneliner": "Capcom says its samurai action-adventure Onimusha: Way of the Sword has passed 2 million copies despite limited attention at The Game Awards, a reminder of the long-tail potential when reviving older IP."
+ },
+ "https://80.lv/articles/viral-french-supermarket-wolf-ad-gets-heartwarming-sequel": {
+  "zh_title": "爆红法国超市狼广告推出暖心续集",
+  "zh_oneliner": "此前走红的法国超市狼主题广告推出续集，延续了好好吃饭的温情叙事，对做剧情短片与品牌叙事的开发者有参考价值。",
+  "en_title": "Viral French Supermarket Wolf Ad Gets Heartwarming Sequel",
+  "en_oneliner": "The viral French supermarket wolf ad gets a sequel continuing its warm eat-better narrative, a useful reference for developers working on story shorts and brand storytelling."
+ },
+ "https://80.lv/articles/how-to-build-an-anime-toon-shader-with-blender-5-3-s-lighting-nodes": {
+  "zh_title": "用 Blender 5.3 光照节点打造动漫卡通着色器",
+  "zh_oneliner": "教程演示如何用 Blender 5.3 的光照节点搭建动漫风格卡通着色器，适合想做二次元渲染的独立开发者跟练。",
+  "en_title": "How to Build an Anime Toon Shader with Blender 5.3's Lighting Nodes",
+  "en_oneliner": "A tutorial showing how to build an anime-style toon shader with Blender 5.3 lighting nodes, handy for indie developers aiming for cel-shaded rendering."
+ },
+ "https://dev.to/jasonguo/how-we-built-procedural-3d-fish-animation-plant-line-physics-and-30-static-seo-pages-in-a-7cl": {
+  "zh_title": "零安装 Three.js 游戏实录：程序化 3D 鱼动画、植物线物理与 30 个静态 SEO 页",
+  "zh_oneliner": "开发者复盘零安装浏览器钓鱼游戏 Pond Cast 的后续工程：程序化鱼群动画、植物线物理，以及用 30 个静态页做 SEO 引流的打法。",
+  "en_title": "How We Built Procedural 3D Fish Animation, Plant-Line Physics, and 30 Static SEO Pages in a Zero-Install Three.js Game",
+  "en_oneliner": "A devlog on the follow-up engineering behind zero-install browser fishing game Pond Cast, covering procedural fish animation, plant-line physics, and 30 static pages built for SEO traffic."
  }
 }
