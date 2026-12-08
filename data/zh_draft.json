@@ -44326,5 +44326,47 @@
   "zh_oneliner": "作者用真实数据对比 PNG 与无损 WebP 在精灵图上的下载体积、解码显存占用和透明像素开销，帮 2D 开发者选更省资源的图集格式。",
   "en_title": "PNG vs Lossless WebP for 2D Game Sprite Sheets: Real Download Bytes, Decoded RGBA8 VRAM, and Hidden Alpha Pixels",
   "en_oneliner": "Using real measurements, the author compares PNG and lossless WebP sprite sheets on download size, decoded VRAM usage, and transparent-pixel overhead, helping 2D developers pick the leaner atlas format."
+ },
+ "https://dev.to/aplusgamesstudio/quest-2-wind-down-what-vr-developers-should-do-next-37ae": {
+  "zh_title": "Quest 2 退役倒计时：VR 开发者接下来该做什么",
+  "zh_oneliner": "Meta 已确认 OS v2.13 是 Quest 2 与 Quest Pro 的最后一个系统版本，2027 年 3 月前完成推送，之后的新功能不再覆盖这两款头显，VR 开发者需要提前规划适配与迁移路线。",
+  "en_title": "Quest 2 Wind-Down: What VR Developers Should Do Next",
+  "en_oneliner": "Meta has confirmed OS v2.13 is the final OS release for Quest 2 and Quest Pro, rolling out by March 2027; VR developers should plan their migration and support strategy now, since no new OS features will reach these headsets afterward."
+ },
+ "https://dev.to/aplusgamesstudio/google-pillowfort-what-the-ai-game-tool-means-for-studios-58la": {
+  "zh_title": "谷歌 Pillowfort：这款 AI 游戏工具对工作室意味着什么",
+  "zh_oneliner": "Pillowfort 是 Google Labs 的实验性工具，用文字描述或随手涂鸦就能在浏览器里做出可玩的 2D/3D 游戏并导出，值得关注它会如何改变小型团队的原型制作流程。",
+  "en_title": "Google Pillowfort: What the AI Game Tool Means for Studios",
+  "en_oneliner": "Pillowfort is Google Labs' experimental tool for building, iterating on, and exporting playable 2D and 3D games in the browser from a description or a sketch — worth watching for how it could change prototyping for small teams."
+ },
+ "https://dev.to/aplusgamesstudio/godot-console-porting-goes-free-what-w4s-donation-means-5c2c": {
+  "zh_title": "Godot 主机移植免费了：W4 这次捐赠意味着什么",
+  "zh_oneliner": "W4 Games 把整套商用主机移植技术连同源码、工具链和基础设施捐给了 Godot 基金会，今后由基金会维护并免费提供，Godot 开发者上主机的门槛将大幅降低。",
+  "en_title": "Godot Console Porting Goes Free: What W4's Donation Means",
+  "en_oneliner": "W4 Games donated its full commercial console porting technology — source code, tooling, and infrastructure — to the Godot Foundation, which will maintain it and offer it for free, lowering the bar for Godot developers shipping on consoles."
+ },
+ "https://hackernoon.com/meet-the-writer-hacker-noons-contributor-ilia-zherlitsin-c-and-unreal-engine-developer?source=rss": {
+  "zh_title": "专访撰稿人：17 岁 C++ 与 Unreal Engine 开发者 Ilia Zherlitsin",
+  "zh_oneliner": "17 岁的 C++ 与 Unreal Engine 开发者 Ilia Zherlitsin 聊了他如何从一款未完成的跑酷游戏出发，做出 ISK 与 VRS 等玩法插件，以及接下来的写作计划。",
+  "en_title": "Meet the Writer: Hacker Noon's Contributor Ilia Zherlitsin, [C++ & Unreal Engine Developer]",
+  "en_oneliner": "Seventeen-year-old C++ and Unreal Engine developer Ilia Zherlitsin talks about how an unfinished parkour game led to his ISK and VRS gameplay plugins, and what he plans to write next."
+ },
+ "https://dev.to/vmlstudios/the-trash-cash-loop-behind-swept-unders-cafeteria-chaos-1im7": {
+  "zh_title": "《Swept Under》食堂乱局背后的“垃圾换钱”循环",
+  "zh_oneliner": "这篇开发日志拆解了单人 2D 动作喜剧《Swept Under》的核心循环：扮演倒霉的食堂清洁工，在越来越乱的餐桌、食客和时间压力之间，把垃圾变成收入。",
+  "en_title": "The trash-cash loop behind Swept Under's cafeteria chaos",
+  "en_oneliner": "This devlog breaks down the core loop of Swept Under, a single-player 2D action comedy where you play an underpaid cafeteria worker turning ever-growing mess into cash under mounting time pressure."
+ },
+ "https://dev.to/vmlstudios/designing-a-1-4-player-co-op-loop-for-goo-deer-a-gas-station-horror-game-1ai9": {
+  "zh_title": "为加油站恐怖游戏《Goo Deer》设计 1-4 人合作循环",
+  "zh_oneliner": "《Goo Deer》白天经营加油站、夜里对抗林中恐怖，开发日志分享了团队如何为这款第一人称恐怖游戏设计 1 到 4 人合作玩法。",
+  "en_title": "Designing a 1-4 player co-op loop for Goo Deer, a gas station horror game",
+  "en_oneliner": "Goo Deer has you running a gas station by day and surviving the hostile woods by night; this devlog shares how the team designed its 1–4 player co-op loop for the first-person horror game."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location": {
+  "zh_title": "《GTA 6》里怎么拿到白金汉温莎敞篷版",
+  "zh_oneliner": "这篇指南介绍了在《GTA 6》中获取豪华座驾白金汉温莎敞篷版的位置与方法，面向想收集稀有车辆的玩家。",
+  "en_title": "How to get the Buckingham Windsor Drop in GTA 6",
+  "en_oneliner": "This guide covers where and how to get the luxury Buckingham Windsor Drop in GTA 6, for players hunting rare vehicles."
  }
 }
