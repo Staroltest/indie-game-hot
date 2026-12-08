@@ -45070,5 +45070,35 @@
   "zh_oneliner": "网易《无限大》预计 2027 年 1 月全球上线，8 分钟实机演示展示双城市与多元玩法，文章认为“大”只是表层，内核是都市轻喜剧。",
   "en_title": "Is scale only the surface of Ananta?",
   "en_oneliner": "NetEase's Ananta is set for a global launch in January 2027, and its eight-minute gameplay video shows two cities and varied activities, with scale as the surface and urban light comedy at the core."
+ },
+ "https://www.rockpapershotgun.com/forza-horizon-6-kept-up-the-series-relentless-presence-in-the-racing-game-podium-places-this-year-despite-some-seriously-swift-competition": {
+  "zh_title": "《极限竞速：地平线6》在今年竞速游戏榜单中延续系列强势表现，尽管竞争对手速度惊人",
+  "zh_oneliner": "RPS 回顾今年竞速游戏格局，指出《极限竞速：地平线6》面对强劲对手仍稳居前列，对做竞速品类的开发者是观察头部产品定位的参考。",
+  "en_title": "Forza Horizon 6 kept up the series' relentless presence in the racing game podium places this year, despite some seriously swift competition",
+  "en_oneliner": "RPS reviews this year's racing game landscape and notes that Forza Horizon 6 remains near the top despite strong rivals, a useful reference for developers watching how leading racing titles position themselves."
+ },
+ "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900": {
+  "zh_title": "据报 Playrix 员工数从 4500 人裁至不足 900 人",
+  "zh_oneliner": "Gardenscapes 与 Township 开发商 Playrix 据报大幅缩减团队并更多依赖 AI 自动化，折射手游大厂降本与工具替代人力的趋势。",
+  "en_title": "Playrix reportedly cutting staff from 4,500 to under 900",
+  "en_oneliner": "Playrix, maker of Gardenscapes and Township, has reportedly shrunk its team sharply while leaning more on AI automation, reflecting cost-cutting and tool-driven staffing shifts at large mobile studios."
+ },
+ "https://www.pocketgamer.biz/uk-exempts-video-games-from-under-16s-social-media-ban": {
+  "zh_title": "英国将电子游戏豁免于 2027 年 5 月 26 日生效的 16 岁以下社交媒体禁令",
+  "zh_oneliner": "英国拟提高社交媒体账号最低年龄，但明确电子游戏不在禁令范围内，面向未成年玩家的产品在当地合规边界相对清晰。",
+  "en_title": "UK exempts video games from under-16s social media ban dated for May 26th, 2027",
+  "en_oneliner": "The UK plans to raise the minimum age for social media accounts but has made clear video games fall outside the ban, giving products aimed at younger players a clearer compliance boundary there."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players": {
+  "zh_title": "暴雪将重置所有玩家的《魔兽世界》UI，此前 Midnight 最新更新删除了部分玩家的宏与键位绑定",
+  "zh_oneliner": "一次更新误删部分玩家的界面配置后，暴雪计划把 UI 回滚到 12 月 1 日状态，提醒开发者做存档与配置迁移时预留回滚方案。",
+  "en_title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+  "en_oneliner": "After an update wiped some players' interface settings, Blizzard plans to roll WoW UIs back to their December 1 state, a reminder for developers to build rollback paths into save and config migrations."
+ },
+ "https://dev.to/antgamesai/warship-workshop-architecture-289-parts-41-kinds-3d-webgl2-ship-physics-full-ant-games-kap": {
+  "zh_title": "WARSHIP WORKSHOP 架构拆解：289 个部件、41 种类型与 3D WebGL2 舰船物理（附 Ant Games 五款游戏阵容）",
+  "zh_oneliner": "开发者 Ant Games 分享浏览器 3D 战舰建造与太空自动战斗游戏的技术架构，涵盖部件系统与 WebGL2 物理实现，可供网页游戏开发者参考。",
+  "en_title": "WARSHIP WORKSHOP Architecture: 289 Parts, 41 Kinds & 3D WebGL2 Ship Physics (+ Full Ant Games 5-Game Lineup)",
+  "en_oneliner": "Developer Ant Games breaks down the technical architecture of its browser-based 3D warship builder and space auto-battler, covering the parts system and WebGL2 physics implementation for web game developers to reference."
  }
 }
