@@ -45934,5 +45934,23 @@
   "zh_oneliner": "新 DLC 带来一颗磁场远比大气更棘手的星球，玩家需要建造戴森球来驯服磁力，为这款地形改造生存游戏加入新的系统挑战。",
   "en_title": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC – Out Today",
   "en_oneliner": "The new DLC adds a planet where the magnetic field is a bigger problem than the atmosphere, tasking players with building a Dyson Sphere to tame it."
+ },
+ "https://dev.to/atelier10e/wall-jump-in-godot-4-slide-coyote-time-and-input-lock-characterbody2d-4p7k": {
+  "zh_title": "Godot 4 蹬墙跳教程：贴墙滑落、土狼时间与输入锁定（CharacterBody2D）",
+  "zh_oneliner": "一篇 Godot 4 平台跳跃手感教程，讲解如何用贴墙滑落速度、蹬墙土狼时间和输入锁定三个计时器，在 CharacterBody2D 控制器里做出顺手的蹬墙跳。",
+  "en_title": "Wall jump in Godot 4: slide, coyote time and input lock (CharacterBody2D)",
+  "en_oneliner": "A Godot 4 platformer-feel tutorial showing how three small timers — wall-slide speed, wall coyote time and an input lock — make wall jumps feel right in a CharacterBody2D controller."
+ },
+ "https://dev.to/enumcase/we-built-a-service-that-turns-a-photo-letters-inside-jokes-into-a-playable-2d-pixel-game-gift-in-5h33": {
+  "zh_title": "把照片、情书和只有你们懂的梗做成可玩的 2D 像素游戏礼物，不到一小时",
+  "zh_oneliner": "一项名为 oingift 的服务，能把一张照片、两封私人信件和内嵌小游戏自动生成一款结构化的 2D 像素风游戏，作为送给伴侣或好友的定制礼物。",
+  "en_title": "We built a service that turns a photo, letters, inside jokes into a playable 2D pixel game gift in under an hour",
+  "en_oneliner": "A service called oingift automatically turns a photo, two personal letters and built-in mini games into a structured 2D pixel-art game you can give a partner or best friend."
+ },
+ "https://dev.to/himmetaga/i-built-a-calm-god-game-where-a-small-world-answers-every-touch-4ncl": {
+  "zh_title": "我做了一款安静的上帝游戏：小小世界会回应每一次触碰",
+  "zh_oneliner": "一位土耳其独立 iOS 开发者分享 Godloom 的设计思路：这款为 iPhone 与 iPad 打造的慢节奏上帝模拟游戏没有催促计时器和层层菜单，玩家塑造陆地与海洋、引导村庄走过时代、筑起奇观。",
+  "en_title": "I built a calm god game where a small world answers every touch",
+  "en_oneliner": "A solo iOS developer from Türkiye shares the design thinking behind Godloom, an unhurried god simulator for iPhone and iPad with no rushing timers or cluttered menus, where you shape land and sea, guide a village through the ages and raise wonders."
  }
 }
