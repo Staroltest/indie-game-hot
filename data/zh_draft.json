@@ -45004,5 +45004,71 @@
   "zh_oneliner": "文章以 GTA 6 的行人行为系统为引，讨论传统游戏 AI 与大语言模型智能体的区别，指出鲜活的 NPC 来自精心编写的规则与动画而非生成式 AI。",
   "en_title": "GTA 6's NPCs Feel Alive, and There's No Generative AI Behind Them. Here's What That Teaches Us About AI Agents.",
   "en_oneliner": "Using GTA 6's pedestrian behaviour as a starting point, the article contrasts traditional game AI with LLM-based agents and argues that lifelike NPCs come from carefully authored rules and animation rather than generative AI."
+ },
+ "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan": {
+  "zh_title": "Square Enix Collective 重启，将与日本以外的内容合作",
+  "zh_oneliner": "Square Enix 重启其面向 A 至 AA 级游戏的发行与投资厂牌 Square Enix Collective，计划与日本以外来源的内容合作，为独立团队多了一个潜在的发行与资金渠道。",
+  "en_title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
+  "en_oneliner": "Square Enix has relaunched Square Enix Collective, its publishing and investment label for A to AA games, to work with content originating beyond Japan, giving indie teams another potential publishing and funding channel."
+ },
+ "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav": {
+  "zh_title": "《漫威钢铁侠》Steam 页面上 EA 的“可能使用了生成式 AI”披露据报反复出现又消失",
+  "zh_oneliner": "Motive Studio《漫威钢铁侠》Steam 页面上的生成式 AI 使用披露据报一度被撤下、随后又原样恢复，关注 Steam AI 披露规范的开发者值得留意这次反复。",
+  "en_title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
+  "en_oneliner": "The generative AI disclosure on Motive Studio's Iron Man Steam page reportedly disappeared and then returned unchanged, a flip-flop worth noting for developers watching Steam's AI disclosure rules."
+ },
+ "http://www.chuapp.com/article/291824.html": {
+  "zh_title": "《无限大》宣传PV：一个不同于《GTA 6》的世界会是什么感觉？",
+  "zh_oneliner": "网易开放世界新作《无限大》发布新宣传 PV，文章探讨它在《GTA 6》话题正热时如何打出差异化，其上线节点定在 2027 年 1 月。",
+  "en_title": "Ananta promo PV: what would a world unlike GTA 6 feel like?",
+  "en_oneliner": "NetEase's open-world game Ananta has released a new promo PV, and the article explores how it can stand apart while GTA 6 dominates the conversation ahead of its January 2027 launch window."
+ },
+ "http://www.chuapp.com/article/291831.html": {
+  "zh_title": "触乐夜话：夜访俱乐部",
+  "zh_oneliner": "触乐夜话专栏的一篇随笔，从 AI 推荐的非睡眠深度休息法聊到童年回忆与重访旧居。",
+  "en_title": "Chuapp Night Talk: a night visit to the club",
+  "en_oneliner": "An essay from Chuapp's Night Talk column, moving from an AI-recommended non-sleep deep rest technique to childhood memories and a revisit to an old home."
+ },
+ "http://www.chuapp.com/article/291823.html": {
+  "zh_title": "在重庆，用48倍速逐梦“世界杯”",
+  "zh_oneliner": "一篇关于重庆业余足球“渝超”赛事的现场报道，记录普通市民球员与球迷如何把地方联赛踢出世界杯般的热闹。",
+  "en_title": "In Chongqing, chasing a \"World Cup\" dream at 48x speed",
+  "en_oneliner": "A field report on Chongqing's amateur football league, following everyday players and fans who turn a local competition into something with World Cup energy."
+ },
+ "http://www.chuapp.com/article/291830.html": {
+  "zh_title": "在《原神》里读信的第6年，把一封信寄往现实世界",
+  "zh_oneliner": "文章回顾《原神》六年来以书信承载角色情感的设计，以及玩家如何把游戏里的信寄往现实世界。",
+  "en_title": "Six years of reading letters in Genshin Impact, and sending one into the real world",
+  "en_oneliner": "The article looks back on six years of letters carrying character emotion in Genshin Impact, and how players have started sending those letters into the real world."
+ },
+ "https://dev.to/xcruta_4825ffc80161d27ee9/i-let-an-ai-agent-build-my-tank-bot-for-battletraining-heres-what-175-ranked-sets-taught-me-2h44": {
+  "zh_title": "我让 AI 智能体为 battle.training 打造坦克机器人——175 场排位赛教会我的事",
+  "zh_oneliner": "作者让 AI 智能体为 battle.training 编写坦克对战机器人，并复盘 175 场排位对局的胜负经验，该文为付费推广内容。",
+  "en_title": "I Let an AI Agent Build My Tank Bot for battle.training — Here's What 175 Ranked Sets Taught Me",
+  "en_oneliner": "The author had an AI agent build a tank battle bot for battle.training and breaks down lessons from 175 ranked sets, in a post disclosed as paid promotion."
+ },
+ "https://www.nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser": {
+  "zh_title": "宝可梦 TCG 电影新预告继续显得古怪又精彩",
+  "zh_oneliner": "以宝可梦集换式卡牌游戏为题材的动画电影《Pokémon Wild Card》发布新预告，延续了其古怪而讨喜的风格。",
+  "en_title": "Upcoming Pokémon TCG Movie Continues To Look Weird And Wonderful In New Teaser",
+  "en_oneliner": "Pokémon Wild Card, the animated movie based on the Trading Card Game, has a new teaser that keeps its weird and wonderful tone."
+ },
+ "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak": {
+  "zh_title": "《喋血复仇 2》似乎成真，Steam 封闭测试的迹象浮现",
+  "zh_oneliner": "Steam 上出现了《喋血复仇》续作封闭测试的页面迹象，暗示这款合作射击游戏的续作可能即将公布或开测。",
+  "en_title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+  "en_oneliner": "A Steam listing for a Back 4 Blood sequel closed beta has surfaced, suggesting the co-op shooter follow-up may be announced or tested soon."
+ },
+ "https://mobilegamer.biz/novembers-top-grossing-mobile-game-chart-roblox-monopoly-go-gossip-harbor-honor-of-kings-more": {
+  "zh_title": "11 月手游收入榜：Roblox、Monopoly Go、Gossip Harbor、王者荣耀等",
+  "zh_oneliner": "AppMagic 最新榜单显示王者荣耀收入明显下滑、Pokémon Go 逆势上涨，三消品类的 Royal Match 与 Candy Crush 则双双走低。",
+  "en_title": "November’s top grossing mobile game chart: Roblox, Monopoly Go, Gossip Harbor, Honor of Kings, more",
+  "en_oneliner": "AppMagic's latest chart shows a big dip for Honor of Kings, a spike for Pokémon Go, and declines for match-3 contenders Royal Match and Candy Crush."
+ },
+ "https://www.gameres.com/901203834.html": {
+  "zh_title": "大，也许只是《无限大》的表层？",
+  "zh_oneliner": "网易《无限大》预计 2027 年 1 月全球上线，8 分钟实机演示展示双城市与多元玩法，文章认为“大”只是表层，内核是都市轻喜剧。",
+  "en_title": "Is scale only the surface of Ananta?",
+  "en_oneliner": "NetEase's Ananta is set for a global launch in January 2027, and its eight-minute gameplay video shows two cities and varied activities, with scale as the surface and urban light comedy at the core."
  }
 }
