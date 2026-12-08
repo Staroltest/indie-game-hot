@@ -45904,5 +45904,35 @@
   "zh_oneliner": "从角色组装家具、挂石膏板等细节切入，探讨游戏世界如何被建成一个真正可供居住的空间。",
   "en_title": "In GTA VI, The World Is Built With Human Hands",
   "en_oneliner": "A look at how details like assembling furniture and hanging drywall show a game world built to be lived in."
+ },
+ "https://80.lv/articles/pixar-releases-renderman-28-brings-toy-story-5-rendering-to-more-vfx-pipelines": {
+  "zh_title": "Pixar 发布 RenderMan 28，把《玩具总动员 5》的渲染技术带到更多 VFX 流水线",
+  "zh_oneliner": "Pixar 的混合渲染器 XPU 新增更快的体积渲染、可恢复渲染，并能处理数百万光源的场景，想做影视级画面的独立开发者可参考其性能取舍。",
+  "en_title": "Pixar Releases RenderMan 28, Brings Toy Story 5 Rendering to More VFX Pipelines",
+  "en_oneliner": "The latest RenderMan speeds up volume rendering, lets interrupted renders pick up where they left off, and handles scenes lit by millions of lights — worth studying for film-grade indie visuals."
+ },
+ "https://www.indiedb.com/games/pokemon-mmo-3d-online/news/december-update-pvp-game-trainers-factions-and-guilds": {
+  "zh_title": "《Pokemon MMO 3D》12 月更新：PvP、训练师、阵营与公会",
+  "zh_oneliner": "这款粉丝向 MMO 新增玩家决斗与组队对战、主动挑战玩家的训练师、正邪阵营 PvP 以及公会和新聊天系统，是观察小型 MMO 社交玩法迭代的样本。",
+  "en_title": "December update: PvP, game trainers, factions and guilds",
+  "en_oneliner": "This fan-made MMO adds player duels and group battles, trainers who challenge you on sight, Heroes vs Villains faction PvP, plus guilds and a new chat system."
+ },
+ "https://dev.to/shin7725/gable-guardians-in-december-2026-what-it-costs-to-play-and-what-gable-can-and-cannot-do-2k3c": {
+  "zh_title": "《Gable Guardians》2026 年 12 月游玩成本与 $GABLE 代币能做什么、不能做什么",
+  "zh_oneliner": "一篇受付费研究任务委托、借助 AI 撰写的非官方分析，逐项核对了这款游戏的实际游玩开销与代币用途边界，涉币项目需谨慎看待。",
+  "en_title": "Gable Guardians in December 2026: What It Costs to Play, and What $GABLE Can and Cannot Do",
+  "en_oneliner": "An unofficial, AI-assisted analysis commissioned as a paid research task that itemizes what this game actually costs to play and where its token's utility stops."
+ },
+ "https://dev.to/gilboard_boss/debeurogeu-5-siljero-nameun-pideubaegdeul-muryo-beuraujeo-k-pop-geim-1juca-25cm": {
+  "zh_title": "开发日志 #5：免费浏览器 K-pop 游戏上线一周后真正留下的反馈",
+  "zh_oneliner": "一位独立作者复盘其 K-pop 经纪公司经营模拟游戏上线首周收到的玩家反馈，并分享哪些意见真正影响了后续迭代。",
+  "en_title": "Devlog #5: The Feedback That Actually Stuck (Week One of a Free Browser K-pop Game)",
+  "en_oneliner": "A solo developer looks back at the player feedback from the first week of their K-pop agency management sim and shares which comments actually shaped what came next."
+ },
+ "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris": {
+  "zh_title": "《星球工匠》Magnetaris DLC 今日上线：戴森球与磁力星球",
+  "zh_oneliner": "新 DLC 带来一颗磁场远比大气更棘手的星球，玩家需要建造戴森球来驯服磁力，为这款地形改造生存游戏加入新的系统挑战。",
+  "en_title": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC – Out Today",
+  "en_oneliner": "The new DLC adds a planet where the magnetic field is a bigger problem than the atmosphere, tasking players with building a Dyson Sphere to tame it."
  }
 }
