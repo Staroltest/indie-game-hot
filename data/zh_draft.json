@@ -45646,5 +45646,71 @@
   "zh_oneliner": "刚独立的 Grasshopper Manufacture 为 1999 年 PS1 机甲游戏提交了新商标，该作以遥控机甲而非直接驾驶的独特操作著称，后续动向尚不明确。",
   "en_title": "Grasshopper Manufacture has filed a new trademark for 90s mecha series Remote Control Dandy, which could be a simple renewal or a new mecha game from Suda51",
   "en_oneliner": "The newly independent Grasshopper Manufacture has filed a trademark for the 1999 PS1 mecha game known for remote-controlling rather than directly piloting its robot, leaving its next move unclear."
+ },
+ "https://dev.to/darrellbest/godot-mcp-server-tutorial-find-a-broken-script-a-moved-texture-and-a-dead-signal-in-godot-4-then-222p": {
+  "zh_title": "Godot MCP 服务器教程：定位坏脚本、移位贴图与失效信号，并用 CI 持续防回归",
+  "zh_oneliner": "教程演示如何借助 MCP 服务器排查 Godot 4 项目中静默失效的脚本、贴图与信号连接，并把检查纳入 CI 避免问题复发。",
+  "en_title": "Godot MCP server tutorial: find a broken script, a moved texture and a dead signal in Godot 4, then keep them fixed in CI",
+  "en_oneliner": "A tutorial on using an MCP server to track down silently broken scripts, textures and signal connections in Godot 4, then guarding against regressions in CI."
+ },
+ "https://www.rockpapershotgun.com/runescape-dragonwilds-first-big-update-lets-you-live-out-your-elven-roleplay-dreams-with-some-new-cosmetics-and-a-snazzy-lyre": {
+  "zh_title": "RuneScape: Dragonwilds 首个大型更新上线，加入精灵主题外观与里拉琴",
+  "zh_oneliner": "这款生存游戏的首个大型更新带来了精灵风格的装扮内容和一件里拉琴，为角色扮演玩法增添新花样。",
+  "en_title": "RuneScape: Dragonwilds' first big update lets you live out your elven roleplay dreams with some new cosmetics and a snazzy lyre",
+  "en_oneliner": "The survival game's first major update adds elven-themed cosmetics and a lyre, giving roleplayers new ways to express their characters."
+ },
+ "https://dev.to/darrellbest/godot-4-footstep-sounds-on-different-surfaces-read-the-floor-from-a-tilemaplayer-and-step-by-16f5": {
+  "zh_title": "Godot 4 不同地面脚步声教程：用 TileMapLayer 读地面材质、按移动距离触发步声",
+  "zh_oneliner": "教程讲解如何根据 TileMapLayer 判断脚下材质，并以实际移动距离而非计时器触发脚步声，让木地板、草地与雪地的步声各不相同。",
+  "en_title": "Godot 4 footstep sounds on different surfaces: read the floor from a TileMapLayer and step by distance, not by timer",
+  "en_oneliner": "A tutorial on reading floor material from a TileMapLayer and triggering footsteps by distance travelled rather than a timer, so wood, grass and snow each sound distinct."
+ },
+ "https://dev.to/darrellbest/godot-4-school-horror-sound-tutorial-a-bell-nobody-rang-ambience-that-changes-by-room-and-3283": {
+  "zh_title": "Godot 4 校园恐怖音效教程：无人敲响的铃声、随房间变化的氛围与 AudioStreamRandomizer",
+  "zh_oneliner": "教程以夜间校园为场景，演示如何用随房间切换的环境音和 AudioStreamRandomizer 营造恐怖氛围。",
+  "en_title": "Godot 4 school horror sound tutorial: a bell nobody rang, ambience that changes by room, and AudioStreamRandomizer",
+  "en_oneliner": "Set in a school at night, this tutorial shows how room-by-room ambience and AudioStreamRandomizer can build a horror soundscape."
+ },
+ "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time": {
+  "zh_title": "BAFTA 游戏奖长名单公布：HORSES、Mixtape、Big Walk 与 Galactic Racer 与 GTA 6 等大作同列",
+  "zh_oneliner": "本届 BAFTA 游戏奖长名单涵盖 17 个类别共 60 款游戏，多款独立作品与 GTA 6、塞尔达传说：时之笛等热门大作一同入围。",
+  "en_title": "BAFTA Game Awards longlist includes HORSES, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
+  "en_oneliner": "The BAFTA Games Awards longlist spans 60 games across 17 categories, with several indie titles listed alongside heavy hitters such as GTA 6 and Ocarina of Time."
+ },
+ "https://dev.to/morinaga/poker-hands-as-rarity-ladders-chips-x-multiplier-scoring-for-94-princess-cards-3p11": {
+  "zh_title": "把扑克牌型做成稀有度阶梯：94 张公主卡的筹码倍率计分设计",
+  "zh_oneliner": "开发者分享了其 Android 卡牌对战游戏的计分设计，用扑克牌型等级构建稀有度阶梯，并以筹码乘倍率的方式结算得分。",
+  "en_title": "Poker hands as rarity ladders: chips multiplier scoring for 94 princess cards",
+  "en_oneliner": "A developer breaks down the scoring design of an Android card battler, using poker hand rankings as rarity ladders with chips-times-multiplier scoring across 94 princess cards."
+ },
+ "https://dev.to/yaotao3000/how-to-build-a-corrupt-safe-save-load-system-in-godot-4-with-atomic-backups-mit-free-project-3m6p": {
+  "zh_title": "如何在 Godot 4 中构建防损坏的存档系统：原子写入与备份（MIT 开源项目）",
+  "zh_oneliner": "教程以 Godot 4.6 为例，演示如何用原子写入和备份机制保证崩溃后存档仍可正常读取，并附 MIT 协议的开源示例项目。",
+  "en_title": "How to Build a Corrupt-Safe Save & Load System in Godot 4 with Atomic Backups (MIT Free Project)",
+  "en_oneliner": "Using Godot 4.6, this tutorial shows how atomic writes and backups keep save files readable after a crash, with an MIT-licensed example project included."
+ },
+ "https://80.lv/articles/imagine-zelda-and-dark-souls-had-a-baby-this-game-lets-you-steal-enemy-attacks": {
+  "zh_title": "塞尔达遇上黑暗之魂：这款游戏让你偷学敌人的招式",
+  "zh_oneliner": "False Hero 将高难度 Boss 战与互联地牢结合，核心玩法是击败敌人后习得其攻击招式，逐步拼凑出自己的战斗风格。",
+  "en_title": "Imagine Zelda and Dark Souls Had a Baby: This Game Lets You Steal Enemy Attacks",
+  "en_oneliner": "False Hero mixes tough boss fights and interconnected dungeons with a combat system built around learning attacks from defeated enemies."
+ },
+ "https://dev.to/rivskiy_skulitom_af400ad1/make-a-pixel-art-walk-cycle-from-one-sprite-fci": {
+  "zh_title": "用一张精灵图做出像素风行走循环动画",
+  "zh_oneliner": "教程介绍如何借助免费开源工具 Pixelbolt，从单张精灵图出发制作像素风格的行走循环动画。",
+  "en_title": "Make a pixel art walk cycle from one sprite",
+  "en_oneliner": "A tutorial on building a pixel art walk cycle from a single sprite using Pixelbolt, a free MIT-licensed tool."
+ },
+ "https://dev.to/wilsonz/how-we-built-an-isolated-sandbox-auto-synced-directory-for-108-free-browser-games-1d1p": {
+  "zh_title": "如何为 108 款免费浏览器游戏构建隔离沙箱与自动同步目录",
+  "zh_oneliner": "作者分享了游戏门户的工程方案，用隔离沙箱运行不可信的第三方 JS，并自动同步游戏目录，解决安全与移动端适配标注等问题。",
+  "en_title": "How We Built an Isolated Sandbox & Auto-Synced Directory for 108 Free Browser Games",
+  "en_oneliner": "The author shares how their game portal runs untrusted third-party JavaScript in an isolated sandbox with an auto-synced directory for 108 free browser games."
+ },
+ "https://godotengine.org/article/release-candidate-godot-4-8-rc-3": {
+  "zh_title": "Godot 4.8 RC 3 发布候选版发布",
+  "zh_oneliner": "Godot 4.8 推出第三个发布候选版，官方感谢社区测试帮助发现并修复了多处关键回归问题，正式版已临近。",
+  "en_title": "Release candidate: Godot 4.8 RC 3",
+  "en_oneliner": "Godot 4.8 reaches its third release candidate, with the team crediting community testing for catching several critical regressions ahead of the stable release."
  }
 }
