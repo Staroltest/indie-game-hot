@@ -45448,5 +45448,83 @@
   "zh_oneliner": "玩家用有限墨水画出自己的角色并合作解谜，支持单人、双人同屏与最多四人联机，Windows 版将于 12 月 10 日在日本发售。",
   "en_title": "NICO DRAW launches December 10: draw and solve puzzles together",
   "en_oneliner": "Players draw their own character with limited ink and solve puzzles together solo, with two on one PC, or up to four online, as the Windows game launches December 10 in Japan."
+ },
+ "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece": {
+  "zh_title": "叙事设计师如何用 Unreal Engine 做出拿得出手的作品集",
+  "zh_oneliner": "一位游戏编剧分享自己补齐 Unreal Engine 技能、把叙事功底做成可展示作品的实操路径。",
+  "en_title": "How Unreal Engine helped this narrative designer build a strong portfolio piece",
+  "en_oneliner": "A game writer shares how building Unreal Engine skills turned narrative craft into a portfolio piece worth showing."
+ },
+ "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun": {
+  "zh_title": "IGN Entertainment 明年 2 月办独立游戏展示会，联动 IGN、Eurogamer 与 Rock Paper Shotgun",
+  "zh_oneliner": "Steam Next Fest 取消 2 月档后，IGN Entertainment 推出独立游戏展示直播加三站报道，对靠试玩节曝光的独立团队是值得盯的新渠道。",
+  "en_title": "IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun",
+  "en_oneliner": "After Valve cancelled the February Steam Next Fest, IGN Entertainment is launching an indie showcase stream with coverage across three sites, a new exposure channel worth watching for indie teams."
+ },
+ "https://80.lv/articles/this-stylized-blender-animation-series-about-an-unfortunate-dog-just-got-a-new-episode": {
+  "zh_title": "Blender 风格化动画短片《倒霉小狗》更新新一集",
+  "zh_oneliner": "这套用 Blender 做的风格化动画系列又出新集，这次小狗被一只嗜糖的鸽子打劫，可作独立动画风格参考。",
+  "en_title": "This Stylized Blender Animation Series About an Unfortunate Dog Just Got a New Episode",
+  "en_oneliner": "The stylized Blender animation series gets a new episode in which the pup is robbed by a sugar-craving pigeon, a handy style reference for indie animators."
+ },
+ "https://www.gcores.com/radios/223159": {
+  "zh_title": "15 年后，我终于通关了《时之笛》",
+  "zh_oneliner": "机核电台聊《塞尔达传说：时之笛》重置版的游玩体验，讨论这款 28 年前的经典为何值得一再重塑。",
+  "en_title": "15 Years Later, I Finally Beat Ocarina of Time",
+  "en_oneliner": "A Gcores podcast episode on playing the Ocarina of Time remake and why this 28-year-old classic keeps earning new versions."
+ },
+ "https://dev.to/antonioprosperi2svg/beeengine-beeladybug-now-speak-english-got-a-new-look-and-are-looking-for-contributors-1ck4": {
+  "zh_title": "开源项目 BeeEngine 与 BeeLadybug 全面英文化并招募贡献者",
+  "zh_oneliner": "作者把两个开源项目的文档、界面与报错信息从意大利语译成英文并换了新外观，公开招募社区贡献者。",
+  "en_title": "BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞",
+  "en_oneliner": "The author translated both open-source projects' docs, UI and error messages from Italian into English, refreshed their look, and is recruiting contributors."
+ },
+ "https://dev.to/yaotao3000/how-to-share-one-save-file-across-independent-godot-4-systems-without-tight-coupling-3ie1": {
+  "zh_title": "Godot 4 多个独立系统如何共用一个存档文件而不强耦合",
+  "zh_oneliner": "教程演示由游戏根节点统一持有存档、各系统通过扩展字典写入自己的状态，实现互不依赖的存档方案。",
+  "en_title": "How to Share One Save File Across Independent Godot 4 Systems (Without Tight Coupling)",
+  "en_oneliner": "A tutorial showing the game root owning the save file while each system writes its own state into an extensions dictionary, keeping systems decoupled."
+ },
+ "https://dev.to/aplusgamesstudio/unity-game-development-cost-in-2026-full-breakdown-1d3k": {
+  "zh_title": "2026 年 Unity 游戏开发成本全拆解",
+  "zh_oneliner": "文章按规模拆 Unity 项目的真实制作成本，从简单 2D 的数千美元到多人长线运营的数十万美元，并说明引擎授权费的门槛。",
+  "en_title": "Unity Game Development Cost in 2026: Full Breakdown",
+  "en_oneliner": "A cost breakdown by project scale, from a few thousand dollars for simple 2D games to hundreds of thousands for multiplayer live-service titles, plus where Unity licensing fees kick in."
+ },
+ "https://dev.to/zhiwei_224e5e15600342dc0b/i-run-a-gta-6-pc-port-tracker-here-is-why-it-has-no-progress-bar-37m9": {
+  "zh_title": "我运营 GTA 6 PC 移植追踪站，为什么它没有进度条",
+  "zh_oneliner": "追踪站作者解释各站进度数据互相矛盾的原因，以及为什么他拒绝给社区移植项目编一个完成百分比。",
+  "en_title": "I run a GTA 6 PC port tracker. Here is why it has no progress bar.",
+  "en_oneliner": "The tracker author explains why rival sites report conflicting progress numbers and why he refuses to invent a completion percentage for community port efforts."
+ },
+ "https://dev.to/harpreetsahota/i-gave-an-ai-agent-a-map-of-san-francisco-and-100-to-build-gta-36ch": {
+  "zh_title": "给 AI 智能体一张旧金山地图和 100 美元，让它做 GTA",
+  "zh_oneliner": "作者记录 AI 智能体从零搭建开放世界游戏的过程，从行人天降、汽车飞顶等翻车现场看 AI 做游戏的真实成色。",
+  "en_title": "I Gave an AI Agent a Map of San Francisco and $100 to Build GTA",
+  "en_oneliner": "A build log of an AI agent assembling an open-world game from scratch, falling pedestrians and flying cars included, showing what AI game-making really looks like."
+ },
+ "https://dev.to/harpreetsahota/build-a-gta-style-browser-game-with-claude-code-and-nexus-auto-2g0f": {
+  "zh_title": "用 Claude Code 和 Nexus Auto 做一款 GTA 风格浏览器游戏",
+  "zh_oneliner": "从没做过游戏的作者一周内上线第三人称劫案游戏 Grand Theft GPU，分享用 AI 编程工具在浏览器里交付完整游戏的经验。",
+  "en_title": "Build a GTA-Style Browser Game With Claude Code and Nexus Auto",
+  "en_oneliner": "A first-time game maker shipped the third-person heist game Grand Theft GPU in a week and shares how AI coding tools got a complete browser game out the door."
+ },
+ "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice": {
+  "zh_title": "《Warframe》创意总监：果断决策有时比做出完美选择更重要",
+  "zh_oneliner": "游戏进入新阶段之际，创意总监谈团队坚持古怪风格与快速拍板的创作哲学，对长线运营的独立团队有参考价值。",
+  "en_title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
+  "en_oneliner": "As Warframe enters a new era, its creative director talks about staying unapologetically weird and deciding fast, a useful mindset for live-service teams."
+ },
+ "https://dev.to/inkandchoice/we-let-an-llm-write-our-games-story-live-heres-the-memory-architecture-that-made-it-work-41fa": {
+  "zh_title": "让 LLM 实时写游戏剧情：撑起这套玩法的记忆架构",
+  "zh_oneliner": "叙事游戏团队分享让大模型记住全部前情、实时续写剧情的记忆架构设计，玩家每步从三个生成选项中做选择。",
+  "en_title": "We let an LLM write our game's story live. Here's the memory architecture that made it work",
+  "en_oneliner": "A narrative game team shares the memory architecture that lets an LLM remember everything and write the story live as players pick from three generated options each step."
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic": {
+  "zh_title": "《Hela: Of Mice & Magic》Switch 2 版评测：开放世界可嘉，操作却繁琐乏味",
+  "zh_oneliner": "Nintendo Life 评测这款小老鼠主角的开放世界游戏，肯定其世界构建，但认为操作手感与流程拖了后腿。",
+  "en_title": "Review: Hela: Of Mice & Magic (Switch 2) - An Admirable Open World, But Fiddly & Tedious",
+  "en_oneliner": "Nintendo Life reviews the mouse-led open-world game, praising its world while finding the controls and pacing a drag."
  }
 }
