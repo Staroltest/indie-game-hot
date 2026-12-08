@@ -45196,5 +45196,53 @@
   "zh_oneliner": "文章分享以从容节奏解开箭头谜题棋盘的新手方法，不靠计时与闪烁提示催促玩家。",
   "en_title": "7 Beginner Tips to Clear Every Arrow Puzzle Board (Without Stressing Out)",
   "en_oneliner": "The article shares beginner tips for calmly clearing arrow puzzle boards without timers or flashing alerts rushing you."
+ },
+ "https://dev.to/sergheipogor/why-most-phone-games-still-speed-up-until-you-lose-6cc": {
+  "zh_title": "为什么大多数手机游戏仍会不断加速直到你输掉",
+  "zh_oneliner": "文章追溯“游戏结束”机制的由来，探讨休闲手游靠持续加速制造失败的旧规则，以及去掉它之后游戏体验会变成什么样。",
+  "en_title": "Why most phone games still speed up until you lose",
+  "en_oneliner": "The piece traces where the game-over rule came from, why casual mobile games keep accelerating until you fail, and what a game without that rule could feel like."
+ },
+ "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now": {
+  "zh_title": "《Helldivers 2》“毁灭之翼”大更新上线，机器人大军来袭",
+  "zh_oneliner": "PlayStation 公布《Helldivers 2》最新大更新，机器人势力发起新一轮攻势，玩家将迎战其战争机器。",
+  "en_title": "Invasion of the Automatons in Helldivers 2’s Wings of Annihilation Major Update, out now",
+  "en_oneliner": "PlayStation has announced the latest major Helldivers 2 update, with the Automatons launching a fresh offensive that players must push back."
+ },
+ "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities": {
+  "zh_title": "《Helldivers 2》“毁灭之翼”更新开启机器人舰队进攻，新增任务、敌人与更大的特大城市",
+  "zh_oneliner": "这次大更新把银河战争再次推向高潮，新增机器人敌人、需要击沉的舰船任务，以及规模更大、破坏性更强的城市战场。",
+  "en_title": "Helldivers 2's Wings of Annihilation major update launches an Automaton armada assault with new missions, enemies and embiggened megacities",
+  "en_oneliner": "The major update reignites the galactic war with new Automaton enemies, ship-destroying missions, and larger, more destructible megacity battlefields."
+ },
+ "https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond": {
+  "zh_title": "《沙丘》联动登陆《Helldivers 2》",
+  "zh_oneliner": "Xbox Wire 宣布《沙丘》主题内容加入《Helldivers 2》，为潜兵带来新的传奇战争债券装扮。",
+  "en_title": "Long Live the Divers! Dune Comes to Helldivers 2",
+  "en_oneliner": "Xbox Wire has announced Dune-themed content for Helldivers 2, bringing a new Legendary Warbond for divers."
+ },
+ "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s": {
+  "zh_title": "英国社交媒体禁令不含游戏，但 16 岁以下禁用 YouTube、Twitch 与 Discord",
+  "zh_oneliner": "英国针对未成年人的社交媒体禁令将于 2027 年 5 月 26 日生效，游戏本身被排除在外，但多个视频与社区平台在受限之列。",
+  "en_title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
+  "en_oneliner": "The UK social media ban for minors takes effect on May 26, 2027, excluding gaming itself while restricting several video and community platforms."
+ },
+ "https://www.pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up": {
+  "zh_title": "Linus Torvalds 一行代码修复 Linux Wi-Fi 驱动，固件出错不再需手动重启无线",
+  "zh_oneliner": "这处简短修复解决了 Linux 笔记本 Wi-Fi 在固件异常后需要手动重启才能恢复的问题。",
+  "en_title": "Linus Torvalds' one-line Linux Wi-Fi driver fix means 'wireless no longer needs a manual restart when the firmware goes tits up'",
+  "en_oneliner": "The short fix addresses Linux laptops whose Wi-Fi needed a manual restart to recover after firmware failures."
+ },
+ "https://www.nintendolife.com/news/2026/12/cyberpunk-2077-update-improves-switch-2-performance-here-are-the-full-patch-notes": {
+  "zh_title": "《赛博朋克 2077》更新提升 Switch 2 性能，完整补丁说明公布",
+  "zh_oneliner": "CD Projekt Red 推出 2.51 补丁，包含针对 Switch 2 版性能问题的多项优化，并同步登陆各平台。",
+  "en_title": "Cyberpunk 2077 Update Improves Switch 2 Performance, Here Are The Full Patch Notes",
+  "en_oneliner": "CD Projekt Red has released Patch 2.51 across platforms, including several optimizations aimed at Switch 2 performance issues."
+ },
+ "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal": {
+  "zh_title": "为什么《女神异闻录 4 Revival》近乎“不可能”的 Switch 2 版要晚三个月？据说因为用了“大量 Unreal Engine 特性”",
+  "zh_oneliner": "该作明年初先登陆 Xbox、PlayStation 与 PC，Switch 2 版则延后约三个月，原因与 Unreal Engine 的雾效等特性移植难度有关。",
+  "en_title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+  "en_oneliner": "The game launches early next year on Xbox, PlayStation and PC, while the Switch 2 version slips by about three months due to the difficulty of porting Unreal Engine features such as its fog."
  }
 }
