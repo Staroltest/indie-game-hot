@@ -45100,5 +45100,101 @@
   "zh_oneliner": "开发者 Ant Games 分享浏览器 3D 战舰建造与太空自动战斗游戏的技术架构，涵盖部件系统与 WebGL2 物理实现，可供网页游戏开发者参考。",
   "en_title": "WARSHIP WORKSHOP Architecture: 289 Parts, 41 Kinds & 3D WebGL2 Ship Physics (+ Full Ant Games 5-Game Lineup)",
   "en_oneliner": "Developer Ant Games breaks down the technical architecture of its browser-based 3D warship builder and space auto-battler, covering the parts system and WebGL2 physics implementation for web game developers to reference."
+ },
+ "https://80.lv/articles/disney-never-asked-sega-or-paramount-for-permission-to-use-ugly-sonic-in-a-chip-n-dale-movie": {
+  "zh_title": "迪士尼在《奇奇与蒂蒂》电影中使用丑版索尼克，未向世嘉或派拉蒙申请许可",
+  "zh_oneliner": "导演透露，迪士尼法务团队为规避使用索尼克形象的法律风险做了大量工作。",
+  "en_title": "Disney Never Asked Sega or Paramount for Permission to Use Ugly Sonic in a Chip 'n Dale Movie",
+  "en_oneliner": "The director said Disney's legal team worked hard to avoid legal trouble over using Sonic's likeness."
+ },
+ "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly": {
+  "zh_title": "Sketchfab 创始人推出新 3D 平台 lepoly",
+  "zh_oneliner": "lepoly 提供 AI 视觉搜索、场景自动布置、批量上传和 3D 模型版本对比等功能。",
+  "en_title": "Sketchfab Founders Are Back With a New 3D Platform Called lepoly",
+  "en_oneliner": "lepoly offers AI-powered visual search, automated scene setup, batch uploads, and 3D model version comparison."
+ },
+ "https://80.lv/articles/undertale-is-now-playable-on-nintendo-3ds": {
+  "zh_title": "《传说之下》现可在 Nintendo 3DS 上游玩",
+  "zh_oneliner": "这一版本支持双屏显示并附带额外内容，可完整体验游戏。",
+  "en_title": "Undertale Is Now Playable On Nintendo 3DS",
+  "en_oneliner": "This version supports dual screens and includes bonus content for the full game experience."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes": {
+  "zh_title": "《GTA 6》第三个大型补丁带来更多自动存档更新与关键任务修复",
+  "zh_oneliner": "Rockstar 的新补丁继续修复自动存档问题，并处理多个大型任务中的进度卡死。",
+  "en_title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
+  "en_oneliner": "Rockstar's new patch continues fixing autosave issues and addresses progress blockers in several major missions."
+ },
+ "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr": {
+  "zh_title": "《星球大战：旧共和国武士》重制版疑似截图在游戏大奖传闻公布前流出",
+  "zh_oneliner": "据称来自该重制版的截图已在网上出现，外界猜测游戏可能在本周的游戏大奖上重新亮相。",
+  "en_title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+  "en_oneliner": "Screenshots allegedly from the remake have appeared online, fueling speculation of a re-reveal at this week's Game Awards."
+ },
+ "https://www.pocketgamer.biz/riot-games-brings-league-of-legends-and-teamfight-tactics-to-roblox": {
+  "zh_title": "Riot Games 将《英雄联盟》和《云顶之弈》带到 Roblox",
+  "zh_oneliner": "两款 Roblox 原生版本将于 12 月 9 日推出，面向移动端、PC 与主机免费游玩。",
+  "en_title": "Riot Games brings League of Legends and Teamfight Tactics to Roblox",
+  "en_oneliner": "Both Roblox-native versions launch on December 9 and will be free to play on mobile, PC, and consoles."
+ },
+ "https://www.pocketgamer.biz/the-mobile-games-market-in-2026-why-puzzle-is-growing-while-the-market-declines": {
+  "zh_title": "2026 年手游市场：为何解谜品类逆势增长而大盘下滑",
+  "zh_oneliner": "数据显示 2026 年 1 至 11 月手游内购消费与下载量同比下滑，解谜游戏收入和下载却保持增长。",
+  "en_title": "The mobile games market in 2026: Why puzzle is growing while the market declines",
+  "en_oneliner": "Data shows mobile in-app purchase spending and downloads fell year over year from January to November 2026, while puzzle revenue and downloads kept growing."
+ },
+ "https://dev.to/studioashbell/one-person-four-ai-tools-thirty-floors-42jj": {
+  "zh_title": "一人、四款 AI 工具、三十层塔",
+  "zh_oneliner": "开发者复盘独立借助四款 AI 工具完成并上架《Ashbell: The Endless Roll》的过程，游戏已在 175 个国家免费登陆 App Store。",
+  "en_title": "One person, four AI tools, thirty floors",
+  "en_oneliner": "A solo developer reflects on building and launching Ashbell: The Endless Roll with four AI tools, now free on the App Store in 175 countries."
+ },
+ "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now": {
+  "zh_title": "《传送门 2》等 Source 1 多人游戏受远程代码执行漏洞影响，《传送门 2》合作模式暂时完全关闭",
+  "zh_oneliner": "Valve 已在一次突然更新中关闭《传送门 2》的合作模式匹配，以应对影响多款 Source 1 多人游戏的远程代码执行漏洞。",
+  "en_title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
+  "en_oneliner": "Valve has disabled Portal 2 co-op matchmaking in a sudden update in response to a remote code execution exploit affecting several multiplayer Source 1 games."
+ },
+ "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates": {
+  "zh_title": "据报一家电源品牌因伪造能效证书被中国政府罚款",
+  "zh_oneliner": "报道称该品牌通过不办理正规能效认证来节省成本，最终遭到处罚。",
+  "en_title": "A PSU brand has reportedly been fined by the Chinese government for faking power efficiency certificates",
+  "en_oneliner": "The brand reportedly saved money by skipping proper efficiency certification and was fined as a result."
+ },
+ "https://www.indiedb.com/games/key-to-heaven/news/fresh-servers-open-this-friday-dec-11-and-everyone-starts-at-level-1": {
+  "zh_title": "新服务器本周五 12 月 11 日开启，所有人从 1 级开始",
+  "zh_oneliner": "《Key To Heaven》将于 12 月 11 日 20:00（CET）开启新服务器，其中一台位于巴西，游戏可在浏览器、Steam、Android 与 iPhone 上免费游玩。",
+  "en_title": "Fresh servers open this Friday, Dec 11, and everyone starts at level 1",
+  "en_oneliner": "Key To Heaven opens fresh servers on December 11 at 20:00 CET, including one in Brazil, free to play in the browser, on Steam, Android, and iPhone."
+ },
+ "https://www.indiedb.com/games/martial-soul-arena/news/martial-soul-arena-demo-regular-update-dec-08": {
+  "zh_title": "《武魂竞技场》试玩版常规更新（12 月 8 日）",
+  "zh_oneliner": "本次更新重点改进战斗玩法、装备系统与技能强化，并加入全新的自动战斗相关内容。",
+  "en_title": "Martial Soul Arena Demo – Regular Update (Dec 08)",
+  "en_oneliner": "This update focuses on combat gameplay, the equipment system, and skill enhancements, with new auto-battle content."
+ },
+ "https://www.indiedb.com/games/lifepaths/news/lifepaths-25-adds-an-in-game-radio-and-reworks-play-on-phones": {
+  "zh_title": "LifePaths 2.5 加入游戏内电台并重做手机端游玩体验",
+  "zh_oneliner": "新版为 LifeOS 加入含五个电台与 25 首曲目的 Radio.exe，手机端布局也已修订以便做出选择。",
+  "en_title": "LifePaths 2.5 adds an in-game radio and reworks play on phones",
+  "en_oneliner": "The update adds Radio.exe to LifeOS with five stations and 25 tracks, and revises the phone layout for making choices."
+ },
+ "https://www.indiedb.com/games/pirates-mystery-of-the-emerald-galleon/news/emerald-galleon-a-pirate-mmorpg-built-around-your-ship": {
+  "zh_title": "Emerald Galleon：一款围绕你的船打造的海盗 MMORPG",
+  "zh_oneliner": "这款开放世界海盗 MMORPG 让船只决定玩家的战斗定位，并介绍其 RPG 成长与海上生活设计。",
+  "en_title": "Emerald Galleon: A Pirate MMORPG Built Around Your Ship",
+  "en_oneliner": "This open-world pirate MMORPG lets your ship define your combat role, with RPG progression and life at sea."
+ },
+ "https://www.indiedb.com/games/dorsal/news/new-story-trailer-at-16-nobody-knows-your-name": {
+  "zh_title": "新剧情预告：16 岁时，没人知道你的名字",
+  "zh_oneliner": "足球生涯 RPG《DORSAL》发布新剧情预告，展现电话、合同谈判、媒体与重要比赛之夜，免费试玩版已登陆 Steam。",
+  "en_title": "New story trailer: at 16, nobody knows your name",
+  "en_oneliner": "Football career RPG DORSAL has a new story trailer covering the phone call, contract talks, press, and big nights, with a free demo now on Steam."
+ },
+ "https://dev.to/realtechno_lab/7-beginner-tips-to-clear-every-arrow-puzzle-board-without-stressing-out-3m1": {
+  "zh_title": "7 个新手技巧，轻松清空每个箭头解谜棋盘",
+  "zh_oneliner": "文章分享以从容节奏解开箭头谜题棋盘的新手方法，不靠计时与闪烁提示催促玩家。",
+  "en_title": "7 Beginner Tips to Clear Every Arrow Puzzle Board (Without Stressing Out)",
+  "en_oneliner": "The article shares beginner tips for calmly clearing arrow puzzle boards without timers or flashing alerts rushing you."
  }
 }
