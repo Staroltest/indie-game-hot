@@ -45814,5 +45814,35 @@
   "zh_oneliner": "这款讲述人类反击恐龙的故事驱动型 RTS 发布了 58 秒引擎内实机预告，展示当前玩法画面。",
   "en_title": "Frozen Extinction: new gameplay trailer",
   "en_oneliner": "This story-driven RTS about humanity fighting back against dinosaurs has released a 58-second in-engine gameplay trailer showing its current state."
+ },
+ "https://dev.to/yanxin_qiu_1706e066cb7617/what-a-christmas-carousel-taught-me-about-designing-interactive-cards-29md": {
+  "zh_title": "一台圣诞旋转木马教会我的交互卡片设计",
+  "zh_oneliner": "作者为自制贺卡工具 Fold a Wish 试验把微型旋转木马塞进连指手套造型的封面，分享小尺寸交互卡片的设计心得。",
+  "en_title": "What a Christmas carousel taught me about designing interactive cards",
+  "en_oneliner": "The author experiments with fitting a tiny carousel inside a mitten-shaped cover for the Fold a Wish greeting card maker, sharing lessons on designing small interactive cards."
+ },
+ "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title": {
+  "zh_title": "育碧开发者在新作《雷曼》中藏入反 AI 讯息",
+  "zh_oneliner": "《Rayman Legends: Retold》中藏有可用隐藏代码触发的文本，借此抗议用 AI 取代人类开发者来做游戏。",
+  "en_title": "Ubisoft developers sneak anti-AI message into new Rayman title",
+  "en_oneliner": "Rayman Legends: Retold contains hidden text activated by a secret code, protesting the use of AI in place of human game developers."
+ },
+ "https://newsletter.gamediscover.co/p/ai-usage-and-steam-games-this-is": {
+  "zh_title": "AI 使用与 Steam 游戏：接下来会发生什么",
+  "zh_oneliner": "GameDiscoverCo 探讨 AI 在 Steam 游戏中的使用接下来会如何发展，并附最新行业动态与节目更新。",
+  "en_title": "AI usage & Steam games: this is what’ll happen next",
+  "en_oneliner": "GameDiscoverCo looks at where AI use in Steam games may head next, alongside the latest industry news and show updates."
+ },
+ "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it": {
+  "zh_title": "《十字军之王3》AI 争议后，多款 Paradox 游戏开发者谈为何使用 AI",
+  "zh_oneliner": "在《十字军之王3》总监承认用 AI 辅助撰写最新 DLC 后，《群星》《维多利亚3》等作品的开发者说明了各自使用 AI 的方式与理由。",
+  "en_title": "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
+  "en_oneliner": "After the Crusader Kings 3 director admitted using AI to help write its latest DLC, developers on Stellaris, Victoria 3 and other Paradox titles explain how and why they use it."
+ },
+ "https://www.blendernation.com/2026/12/08/press-start-to-enter-dyatlov-pass": {
+  "zh_title": "按下 START，走进迪亚特洛夫山口",
+  "zh_oneliner": "Sam Gilmore 把迪亚特洛夫山口事件做成一支预告片，假装它来自 1998 年一款并不存在的 PlayStation 恐怖游戏。",
+  "en_title": "Press START to enter Dyatlov Pass",
+  "en_oneliner": "Sam Gilmore turned the Dyatlov Pass incident into a trailer styled as a nonexistent 1998 PlayStation horror game."
  }
 }
