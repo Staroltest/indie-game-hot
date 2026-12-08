@@ -44602,5 +44602,53 @@
   "zh_oneliner": "不用启动游戏客户端，在网页上就能调准星参数并实时预览效果、直接生成可导入的准星代码，附实现思路。",
   "en_title": "Live-Previewing and Generating VALORANT Crosshair Codes in the Browser",
   "en_oneliner": "A browser tool that lets you tweak crosshair settings with a live preview and export importable codes, without launching the game client."
+ },
+ "https://www.indiedb.com/games/fish-them-all/news/fish-them-all-is-out-now-on-steam-20-off-until-december-18": {
+  "zh_title": "《Fish Them All!》已登陆 Steam，12 月 18 日前八折",
+  "zh_oneliner": "钓鱼收集游戏《Fish Them All!》已上架 Steam，支持 Windows、macOS 与 Steam Deck，5 到 6 小时可钓遍一亿条鱼，首发八折持续到 12 月 18 日。",
+  "en_title": "Fish Them All! Is Out Now on Steam — 20% Off Until December 18",
+  "en_oneliner": "Fishing collection game Fish Them All! is out now on Steam for Windows, macOS and Steam Deck — catch all 100 million fish in 5–6 hours, with 20% off until December 18."
+ },
+ "https://www.indiedb.com/games/byzen-embers-of-revolution/news/devlog-15-the-enemy-has-a-plan-now-and-your-army-can-lose-heart": {
+  "zh_title": "开发日志 #15：敌人现在有了作战计划，你的军队也会丧失斗志",
+  "zh_oneliner": "《Byzen: Embers of Revolution》的新开发日志介绍了战役 AI 的升级：86 个任务中有 73 个采用了真实的敌方作战计划，士气系统还会让部队从奋勇冲锋走向溃散逃跑。",
+  "en_title": "DevLog #15 - The enemy has a plan now, and your army can lose heart",
+  "en_oneliner": "The new Byzen: Embers of Revolution devlog covers a campaign AI upgrade: 73 of 86 missions now run on real enemy battle plans, and a morale system makes armies break and run instead of fighting on."
+ },
+ "https://dev.to/alvin_xiao_6aef4959f6e4f3/why-your-ai-agent-burns-through-your-monthly-credits-in-one-afternoon-on-unity-and-how-to-stop-the-2nf8": {
+  "zh_title": "为什么你的 AI 助手一下午就能烧光一个月额度：Unity 上的教训与止损方法",
+  "zh_oneliner": "在 Unity 的 C# 项目里让 AI 助手改脚本，常常一次编译就触发连锁操作、半小时烧掉半月额度，本文拆解了这个循环的成因并给出掐断它的做法。",
+  "en_title": "Why Your AI Agent Burns Through Your Monthly Credits in One Afternoon on Unity (And How to Stop the Loop)",
+  "en_oneliner": "Asking an AI assistant to tweak a script in a Unity C# project can trigger a compile loop that burns half a month's quota in minutes; this piece breaks down why it happens and how to stop it."
+ },
+ "https://dev.to/yunseokseo/retention-cohorts-weighted-averages-and-an-ltv-model-that-admits-it-is-a-model-3779": {
+  "zh_title": "留存队列、加权平均与一个敢承认自己是模型的 LTV 模型",
+  "zh_oneliner": "独立游戏很少死于发售当天，更多是悄悄沉寂：本文用留存队列与加权平均搭了一个诚实的 LTV 模型，帮你判断上个月的更新到底有没有用。",
+  "en_title": "Retention Cohorts, Weighted Averages and an LTV Model That Admits It Is a Model",
+  "en_oneliner": "Indie games rarely die at launch — they go quiet. This piece builds an honest LTV model from retention cohorts and weighted averages to tell whether last month's update actually helped."
+ },
+ "https://dev.to/hibira/about-to-design-your-own-realtime-protocol-what-it-cost-one-game-team-3927": {
+  "zh_title": "打算自己设计实时同步协议？看看一个游戏团队为此付出的代价",
+  "zh_oneliner": "一个游戏团队接手实时同步项目后的总结：大厅、房间与状态同步看似简单，自研协议的维护成本远超预期，动手之前值得先读一读。",
+  "en_title": "About to design your own realtime protocol? What it cost one game team",
+  "en_oneliner": "A game team's hard-won lessons from taking over a realtime sync project: lobby, room and state sync look simple, but maintaining a home-grown protocol costs far more than expected."
+ },
+ "https://dev.to/sameer_shaikh_81c5047a668/how-i-built-a-free-gamepad-tester-with-the-browser-gamepad-api-h61": {
+  "zh_title": "我如何用浏览器 Gamepad API 做了一个免费手柄测试工具",
+  "zh_oneliner": "分不清是手柄坏了还是游戏的问题？作者用浏览器 Gamepad API 做了一个免下载、免注册的免费测试页，接上手柄按一按就能实时看到每个输入。",
+  "en_title": "How I Built a Free Gamepad Tester with the Browser Gamepad API",
+  "en_oneliner": "Can't tell whether your controller or the game is broken? The author built a free, no-download browser tester on the Gamepad API that shows every input live as you press it."
+ },
+ "https://dev.to/aiventurefactory/9-small-browser-games-about-the-future-robots-mars-the-moon-and-a-very-busy-squirrel-497a": {
+  "zh_title": "9 款关于未来的小浏览器游戏：机器人、火星、月亮和一只很忙的松鼠",
+  "zh_oneliner": "作者做了 9 款免安装、免账号、可离线玩的微型浏览器游戏，每款都是关于科学、自然与近未来的短篇规划或思考小品。",
+  "en_title": "9 small browser games about the future – robots, Mars, the Moon and a very busy squirrel",
+  "en_oneliner": "Nine tiny, original browser games about science, nature and the near future — no install, no account, playable offline — each a short planning or thinking game."
+ },
+ "https://www.nintendolife.com/news/2026/12/sega-explains-the-biggest-factors-when-selecting-character-collabs-for-sonic-racing-crossworlds": {
+  "zh_title": "世嘉谈挑选角色联动的“最大考量”：《Sonic Racing: CrossWorlds》",
+  "zh_oneliner": "世嘉谈了为《Sonic Racing: CrossWorlds》挑选跨界联动角色时最看重的因素：抓住每个 IP 的独特之处，联动几乎没有上限。",
+  "en_title": "Sega Explains The \"Biggest Factors\" When Selecting Character Collabs For Sonic Racing: CrossWorlds",
+  "en_oneliner": "Sega explains what matters most when picking crossover characters for Sonic Racing: CrossWorlds — capturing what makes each IP special, with almost no limits on collaborations."
  }
 }
