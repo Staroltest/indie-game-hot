@@ -45244,5 +45244,101 @@
   "zh_oneliner": "该作明年初先登陆 Xbox、PlayStation 与 PC，Switch 2 版则延后约三个月，原因与 Unreal Engine 的雾效等特性移植难度有关。",
   "en_title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
   "en_oneliner": "The game launches early next year on Xbox, PlayStation and PC, while the Switch 2 version slips by about three months due to the difficulty of porting Unreal Engine features such as its fog."
+ },
+ "https://80.lv/articles/photograph-ghosts-in-this-fatal-frame-resident-evil-inspired-survival-horror-game": {
+  "zh_title": "在这款受《零》和《生化危机》启发的生存恐怖游戏里拍下鬼魂",
+  "zh_oneliner": "生存恐怖新作 Echograph 已放出试玩版，玩家要用相机记录灵异存在。",
+  "en_title": "Photograph Ghosts In This Fatal Frame & Resident Evil-Inspired Survival Horror Game",
+  "en_oneliner": "A demo is now available for Echograph, a survival horror game where players use a camera to document ghostly presences."
+ },
+ "https://80.lv/articles/fight-scary-monsters-protect-your-castle-in-this-paper-mario-style-roguelike": {
+  "zh_title": "在这款《纸片马里奥》风格 Roguelike 里打怪守城堡",
+  "zh_oneliner": "玩家要守住一座会行走的堡垒，抵御试图攻占它的邪恶生物。",
+  "en_title": "Fight Scary Monsters & Protect Your Castle in This Paper Mario-Style Roguelike",
+  "en_oneliner": "Players defend a walking fortress against evil creatures trying to take it over."
+ },
+ "https://dev.to/focss/how-i-built-a-bot-that-plays-a-mobile-puzzle-game-and-writes-its-own-walkthroughs-5aad": {
+  "zh_title": "我如何做了一个能自己玩手游益智游戏并写攻略的机器人",
+  "zh_oneliner": "作者把 Tidy Room! 的通关到攻略发布全流程自动化，文中拆解了这条流水线的做法。",
+  "en_title": "How I Built a Bot That Plays a Mobile Puzzle Game and Writes Its Own Walkthroughs",
+  "en_oneliner": "The author automated everything from playing Tidy Room! levels to publishing guides, and walks through how the pipeline works."
+ },
+ "https://dev.to/liqiorg/building-a-read-only-windows-ble-usbip-bridge-for-the-switch-2-pro-controller-net-10-2dg7": {
+  "zh_title": "为 Switch 2 Pro 手柄打造只读的 Windows BLE + USB/IP 桥接（.NET 10）",
+  "zh_oneliner": "作者用 .NET 10 与 WPF 做了开源工具 Gamepadly Desktop，让 Switch 2 Pro 手柄在 Windows 上能被游戏识别，又不破坏与主机的原有配对。",
+  "en_title": "Building a Read-Only Windows BLE + USB/IP Bridge for the Switch 2 Pro Controller (.NET 10)",
+  "en_oneliner": "The author built the open-source Gamepadly Desktop in .NET 10 and WPF so the Switch 2 Pro Controller works in Windows games without overwriting its console pairing."
+ },
+ "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027": {
+  "zh_title": "《Nickelodeon Cozy Adventures》公布，2027 年春季登陆 PS5",
+  "zh_oneliner": "这款治愈系新作把海绵宝宝、降世神通、忍者神龟与加菲猫等角色聚到一处营地场景中。",
+  "en_title": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
+  "en_oneliner": "The cozy new title brings together characters such as SpongeBob, Avatar, TMNT and Garfield in a shared camp setting."
+ },
+ "https://www.pocketgamer.biz/infinity-nikki-nears-70m-in-player-spending-in-two-years-on-mobile": {
+  "zh_title": "《无限暖暖》移动端两年玩家消费逼近 7000 万美元",
+  "zh_oneliner": "据 AppMagic 估算，叠纸这款开放世界换装 RPG 上线两年移动端净消费约 6790 万美元，计入其他平台后总额更高。",
+  "en_title": "Infinity Nikki nears $70m in player spending in two years on mobile",
+  "en_oneliner": "AppMagic estimates Infold's open-world fashion RPG has earned about $67.9 million in net mobile spending in two years, with a higher total once other platforms are counted."
+ },
+ "https://www.blendernation.com/2026/12/08/skykit-modular-steampunk-airship-sky-city-builder-for-blender": {
+  "zh_title": "SkyKit：Blender 用的模块化蒸汽朋克飞艇与天空之城搭建套件",
+  "zh_oneliner": "这套素材包包含 135 个模块、一个插槽吸附插件和 6 个示例场景，方便在 Blender 里拼搭飞艇与浮空城镇。",
+  "en_title": "SkyKit: Modular Steampunk Airship & Sky-City Builder for Blender",
+  "en_oneliner": "The kit includes 135 modules, a socket snap add-on and six example builds for assembling airships and floating towns in Blender."
+ },
+ "https://dev.to/colotycoon/building-a-real-time-always-on-datacenter-tycoon-in-the-browser-2aj9": {
+  "zh_title": "在浏览器里打造一款实时常开的数据中心大亨游戏",
+  "zh_oneliner": "免费网页游戏 ColoTycoon 让玩家组装服务器、在 73 座城市租机柜卖托管服务，游戏时钟与真实时间同步、关掉页面世界也继续运转，文中分享了技术栈与常开世界的设计取舍。",
+  "en_title": "Building a real-time, always-on datacenter tycoon in the browser",
+  "en_oneliner": "ColoTycoon is a free browser game about assembling servers and selling hosting across 73 cities, with a world that runs on real time even when the tab is closed, and the post covers its stack and always-on design choices."
+ },
+ "https://dev.to/chaodong_wen_43e1a29635c8/how-i-built-an-83-mb-60-fps-3d-arena-fps-in-threejs-without-looking-like-a-toy-demo-2od1": {
+  "zh_title": "我如何用 Three.js 做出 8.3 MB、60 FPS 且不像玩具 Demo 的 3D 竞技场 FPS",
+  "zh_oneliner": "作者用 TypeScript、Three.js 与 Blender 把单人竞技场射击游戏 TITAN STRIKE 的完整包压到 8.5 MB 以内，文中拆解了关键工程做法。",
+  "en_title": "How I Built an 8.3 MB 60 FPS 3D Arena FPS in Three.js Without Looking Like a Toy Demo",
+  "en_oneliner": "The author built the single-player arena shooter TITAN STRIKE with TypeScript, Three.js and Blender while keeping the full bundle under 8.5 MB, and breaks down the key engineering choices."
+ },
+ "https://dev.to/sanrill96_a1bd59dcf617666/im-17-years-old-ive-always-looked-up-to-programmers-and-now-ive-decided-to-make-my-own-roblox-46l6": {
+  "zh_title": "我 17 岁，一直崇拜程序员，现在决定做自己的 Roblox 游戏",
+  "zh_oneliner": "一位几乎零编程基础的少年分享自己靠 AI 写绝大部分代码、边读边学着做 Roblox 游戏的经历。",
+  "en_title": "I'm 17 years old, I've always looked up to programmers, and now I've decided to make my own Roblox game. I'm practically a zero when it comes to programming. I use AI for 99.9% of my code, but I'm trying to learn, reading what he's written, studying, etc.",
+  "en_oneliner": "A teenager with almost no programming background shares how he is building a Roblox game with AI writing most of the code while he learns by reading it."
+ },
+ "https://dev.to/eric_dev735/i-built-a-quiz-that-guesses-your-age-from-the-games-youve-played-1h4f": {
+  "zh_title": "我做了一个靠你玩过的游戏猜年龄的小测验",
+  "zh_oneliner": "这个网页测验只问玩过哪些游戏，作者在文中讲了如何用每款游戏的发售年份与流行年代推算玩家年龄。",
+  "en_title": "I built a quiz that guesses your age from the games you've played",
+  "en_oneliner": "The browser quiz only asks which games you have played, and the author explains how each game's release year and peak years are turned into an age estimate."
+ },
+ "https://www.nintendolife.com/news/2026/12/despite-being-invite-only-zelda-playable-and-electric-ocarinas-sell-out-in-minutes-europe": {
+  "zh_title": "即便只限受邀购买，塞尔达可演奏与电子陶笛在欧洲仍几分钟售罄",
+  "zh_oneliner": "任天堂可演奏款与 HORI 电子款陶笛在欧洲首发采用邀请制，仍迅速被抢光。",
+  "en_title": "Despite Being Invite Only, Zelda Playable & Electric Ocarinas Sell Out In Minutes (Europe)",
+  "en_oneliner": "Nintendo's playable ocarina and HORI's electric version sold out within minutes in Europe despite launching on an invite-only basis."
+ },
+ "https://www.pocketgamer.biz/eu-designates-amazon-and-microsoft-as-cloud-gatekeepers-under-dma": {
+  "zh_title": "欧盟将亚马逊与微软列为《数字市场法》下的云服务守门人",
+  "zh_oneliner": "欧盟委员会把 AWS 与 Microsoft Azure 列为首批受《数字市场法》约束的云计算服务，两家公司需在期限内履行相应义务。",
+  "en_title": "EU designates Amazon and Microsoft as cloud gatekeepers under DMA",
+  "en_oneliner": "The European Commission has designated AWS and Microsoft Azure as the first cloud computing services covered by the Digital Markets Act, giving both companies a deadline to meet its obligations."
+ },
+ "https://dev.to/shootshootbang/how-my-son-and-i-built-a-3d-combat-racer-that-runs-in-a-browser-tab-51k7": {
+  "zh_title": "我和儿子如何做了一款能在浏览器标签页里跑的 3D 战斗竞速游戏",
+  "zh_oneliner": "一位有 15 年经验的开发者与十几岁的儿子一起做浏览器游戏，主打作品 Turbo Clash 是六车同场、三圈竞速并带道具与武器的战斗赛车。",
+  "en_title": "How my son and I built a 3D combat racer that runs in a browser tab",
+  "en_oneliner": "A developer with over 15 years of experience builds browser games with his teenage son, led by Turbo Clash, a six-car, three-lap combat racer with item boxes and weapons."
+ },
+ "https://dev.to/brays/tran-minh-tuan-brays-developer-2k9-hai-phong-nghi-ra-la-code-lam-that-ship-that-2mng": {
+  "zh_title": "Trần Minh Tuấn（Brays）——2009 年生海防开发者：想到就写、真做真发",
+  "zh_oneliner": "这篇介绍了一位生于 2009 年、来自海防的年轻开发者，他热衷编程与设计，信奉想到就动手做并真正发布。",
+  "en_title": "Trần Minh Tuấn (Brays) – Developer born in 2009 from Hải Phòng: think it, code it, build it for real, ship it for real",
+  "en_oneliner": "The post profiles a young developer born in 2009 in Hải Phòng who loves programming and design and believes in building and shipping for real."
+ },
+ "https://dev.to/mork_studio/my-ai-pushed-back-heres-what-happened-when-we-disagreed-about-my-game-1emo": {
+  "zh_title": "我的 AI 顶嘴了：当我们对游戏意见不合时发生了什么",
+  "zh_oneliner": "一位非工程师作者靠 AI 智能体团队做应用，分享 AI 在游戏开发中不只是照单全收、还会提出异议的经历。",
+  "en_title": "My AI Pushed Back. Here's What Happened When We Disagreed About My Game",
+  "en_oneliner": "A non-engineer who builds apps with a team of AI agents shares how the AI pushed back instead of simply building whatever was asked."
  }
 }
