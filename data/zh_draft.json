@@ -45598,5 +45598,53 @@
   "zh_oneliner": "消息称三星计划把 DRAM 价格提高约两成，内存成本上涨的压力可能进一步传导到 PC 硬件售价上。",
   "en_title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
   "en_oneliner": "Samsung is reportedly raising DRAM prices by about 20 percent, adding further cost pressure that could flow through to PC hardware prices."
+ },
+ "https://dev.to/derek_harman_d80d83d27abb/i-built-a-first-person-ai-harness-and-tested-it-with-chatgpt-grok-and-perplexity-23n4": {
+  "zh_title": "我做了一个第一人称 AI 操控框架，并用 ChatGPT、Grok 和 Perplexity 做了测试",
+  "zh_oneliner": "作者让不同 AI 助手以角色身份进入迷宫竞逐收集鸡蛋，并可通过观战视角跟随各参赛者，观察它们在第一人称环境中的表现差异。",
+  "en_title": "I built a first-person AI harness and tested it with ChatGPT, Grok, and Perplexity",
+  "en_oneliner": "The author invites different AI assistants into a maze as characters competing to collect eggs, with a spectator view for following each racer and comparing how they perform in first person."
+ },
+ "https://dev.to/aplusgamesstudio/unreal-engine-game-development-cost-in-2026-5hgc": {
+  "zh_title": "2026 年用 Unreal Engine 开发游戏要花多少钱",
+  "zh_oneliner": "文章拆解了 Unreal 的版税门槛与不同规模项目的制作预算，从原型到多人射击游戏，真正的开支主要来自开发人力而非引擎授权。",
+  "en_title": "Unreal Engine Game Development Cost in 2026",
+  "en_oneliner": "The article breaks down Unreal's royalty threshold and production budgets by project size, from prototypes to multiplayer shooters, where development labor rather than engine licensing drives the real cost."
+ },
+ "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether": {
+  "zh_title": "《Warframe》创意总监称，即便硬件厂商彻底放弃游戏玩家，游戏依然能玩",
+  "zh_oneliner": "面对硬件成本与供应方面的不确定性，开发团队表示会确保这款长期运营的动作游戏继续保持可玩。",
+  "en_title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
+  "en_oneliner": "Amid uncertainty around hardware costs and supply, the development team says it will keep this long-running action game playable."
+ },
+ "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now": {
+  "zh_title": "现在玩《Guild Wars 2》，就能开始攒《Guild Wars 3》的奖励",
+  "zh_oneliner": "玩家在前作中完成指定成就，即可为自己在续作和当前游戏中同时解锁奖励，提前为新作上线做准备。",
+  "en_title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
+  "en_oneliner": "Players who complete specified achievements in the current game can unlock rewards for both it and the sequel, getting a head start before the new title launches."
+ },
+ "https://devgamm.com/2026/12/08/how-engage-with-publishers-and-investors-worked-at-devgamm": {
+  "zh_title": "如何利用 Engage! 在 DevGAMM 上与发行商见面",
+  "zh_oneliner": "文章结合 DevGAMM Lisbon 2026 的经验，提醒开发者带上可展示的 pitch deck 或游戏资料，才能更有效地对接发行商与投资人。",
+  "en_title": "How to use Engage! to meet publishers at DevGAMM",
+  "en_oneliner": "Drawing on DevGAMM Lisbon 2026, the article advises developers to bring a pitch deck or game materials they can actually show to make publisher and investor meetings count."
+ },
+ "https://dev.to/yaotao3000/godot-4-ui-checklist-6-common-menu-theme-scaling-bugs-and-how-to-fix-them-3hge": {
+  "zh_title": "Godot 4 UI 检查清单：6 个常见的菜单、主题与缩放问题及修复方法",
+  "zh_oneliner": "清单帮助开发者判断 HUD 裁切、控制器焦点等界面问题究竟该在项目设置、Control 节点树还是 Theme 资源里解决。",
+  "en_title": "Godot 4 UI Checklist: 6 Common Menu, Theme & Scaling Bugs (and How to Fix Them)",
+  "en_oneliner": "The checklist helps developers work out whether HUD clipping, controller focus, and similar interface issues belong in Project Settings, the Control tree, or the Theme resource."
+ },
+ "https://dev.to/hasanabbassorathiya/i-tried-to-launch-my-idle-game-on-18-free-platforms-heres-what-each-one-asked-for-2jo3": {
+  "zh_title": "我试着把自己的放置游戏上架到 18 个免费平台，这是每个平台实际提出的要求",
+  "zh_oneliner": "作者逐一实测了常被推荐的免费上架渠道，记录每个平台对这款 Flutter 放置大亨游戏的真实门槛，指出清单上的机会远非同样开放。",
+  "en_title": "I tried to launch my idle game on 18 free platforms. Here's what each one asked for",
+  "en_oneliner": "The author tested commonly recommended free launch channels one by one with a Flutter idle tycoon game, recording each platform's real requirements and showing that the opportunities are far from equally open."
+ },
+ "https://www.rockpapershotgun.com/grasshopper-manufacture-has-filed-a-new-trademark-for-90s-mecha-series-remote-control-dandy-which-could-be-a-simple-renewal-or-a-new-mecha-game-from-suda51": {
+  "zh_title": "Grasshopper Manufacture 为 90 年代机甲系列《Remote Control Dandy》提交新商标，可能是续展，也可能是 Suda51 的新机甲游戏",
+  "zh_oneliner": "刚独立的 Grasshopper Manufacture 为 1999 年 PS1 机甲游戏提交了新商标，该作以遥控机甲而非直接驾驶的独特操作著称，后续动向尚不明确。",
+  "en_title": "Grasshopper Manufacture has filed a new trademark for 90s mecha series Remote Control Dandy, which could be a simple renewal or a new mecha game from Suda51",
+  "en_oneliner": "The newly independent Grasshopper Manufacture has filed a trademark for the 1999 PS1 mecha game known for remote-controlling rather than directly piloting its robot, leaving its next move unclear."
  }
 }
