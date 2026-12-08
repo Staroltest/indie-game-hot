@@ -45400,5 +45400,53 @@
   "zh_oneliner": "作者记录发售日当天的检查与忙碌，讲述其 AI 助手与脚本团队如何配合上线。",
   "en_title": "Launch-day diary: Volt goes amphibious ⚡",
   "en_oneliner": "A launch-day diary about checking that a small fleet of helper AIs and scripts is awake and pointed in the right direction."
+ },
+ "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow": {
+  "zh_title": "《刺猬索尼克 4》官方片段发布，完整预告明日上线",
+  "zh_oneliner": "Paramount Pictures 公布了索尼克电影系列新作的首支片段，完整预告片将于次日推出。",
+  "en_title": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
+  "en_oneliner": "Paramount Pictures has released the first clip from the next Sonic movie, with the full trailer arriving the following day."
+ },
+ "https://dev.to/ruxor/aqua-announcement-2631": {
+  "zh_title": "Aqua 公布：用 Godot 打造的多人 3D 社交游戏",
+  "zh_oneliner": "开发者介绍其受 Rec Room 启发、用 Godot 开发的多人 3D 社交游戏新项目 Aqua。",
+  "en_title": "Aqua Announcement",
+  "en_oneliner": "A developer introduces Aqua, a Rec Room-inspired multiplayer 3D social game being built in Godot."
+ },
+ "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan": {
+  "zh_title": "Square Enix Collective 重启：曾助力《冲就完事模拟器》发行的独立游戏发行部门将面向日本以外内容",
+  "zh_oneliner": "沉寂三年后，Square Enix 恢复其面向海外独立游戏的发行部门 Collective，该部门此前曾资助并发行多款独立作品。",
+  "en_title": "Square Enix Collective, the company's indie publishing arm that helped launch Powerwash Simulator, is relaunching for \"content originating beyond Japan\"",
+  "en_oneliner": "After three years dormant, Square Enix is reviving Collective, its international indie publishing arm that previously funded and published numerous independent games."
+ },
+ "https://dev.to/_21fd064819ff1707b8060/two-commits-16-minutes-apart-improve-the-first-screen-delete-the-first-screen-4e4c": {
+  "zh_title": "两次相隔 16 分钟的提交：先优化首屏，又删掉首屏",
+  "zh_oneliner": "作者复盘自己先在首屏加上游戏名称、随后又将其删除的两次快速提交，记录界面取舍的变化。",
+  "en_title": "Two commits, 16 minutes apart: improve the first screen, delete the first screen",
+  "en_oneliner": "The author revisits two quick commits that first added game names to the opening screen and then removed that screen altogether."
+ },
+ "https://dev.to/lovneo/i-turned-a-meta-quest-3-into-a-tracing-projector-and-spent-most-of-the-time-making-one-image-4fd0": {
+  "zh_title": "我把 Meta Quest 3 变成了描图投影仪，大部分时间却花在让一幅图静止不动上",
+  "zh_oneliner": "作者用 Meta Quest 3 把小屏幕上的构图投到大墙面上描绘，并讲述让投影图像保持稳定的难点。",
+  "en_title": "I turned a Meta Quest 3 into a tracing projector – and spent most of the time making one image stand still",
+  "en_oneliner": "The author uses a Meta Quest 3 to project small-screen compositions onto a large wall for tracing, and describes the struggle to keep the image still."
+ },
+ "https://gamemaker.io/blog/lts-update-nightly-beta": {
+  "zh_title": "GameMaker LTS 更新发布，Nightly Beta 版即将推出",
+  "zh_oneliner": "GameMaker 发布 LTS 2026.1 版本，并公布接下来推出 Nightly Beta 测试版的计划。",
+  "en_title": "GameMaker LTS Update Plus Nightly Beta Release",
+  "en_oneliner": "GameMaker releases LTS version 2026.1 and outlines its upcoming plans for nightly Beta builds."
+ },
+ "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them": {
+  "zh_title": "前暴雪首席创意官的工作室在首作抢先体验后关闭：“我们显然更擅长做游戏，而不是营销游戏”",
+  "zh_oneliner": "该工作室宣布关闭，其首款游戏 Arkheron 的服务器将于 12 月 31 日停服，团队坦言营销是短板。",
+  "en_title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+  "en_oneliner": "The studio is shutting down and Arkheron's servers will close on December 31, with the team admitting marketing was its weak point."
+ },
+ "https://www.indiedb.com/games/nico-draw/news/nico-draw-launches-december-10-draw-and-solve-puzzles-together": {
+  "zh_title": "《NICO DRAW》12 月 10 日发售：一起画画、一起解谜",
+  "zh_oneliner": "玩家用有限墨水画出自己的角色并合作解谜，支持单人、双人同屏与最多四人联机，Windows 版将于 12 月 10 日在日本发售。",
+  "en_title": "NICO DRAW launches December 10: draw and solve puzzles together",
+  "en_oneliner": "Players draw their own character with limited ink and solve puzzles together solo, with two on one PC, or up to four online, as the Windows game launches December 10 in Japan."
  }
 }
