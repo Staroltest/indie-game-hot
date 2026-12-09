@@ -47098,5 +47098,77 @@
   "zh_oneliner": "文章对比让经典主机游戏在现代 PC 上运行的两种路径，模拟是重建原硬件环境，静态重编译则在老游戏保存与移植项目中越来越常见。",
   "en_title": "Static Recompilation vs. Emulation: Understanding the Technical Differences",
   "en_oneliner": "The post contrasts two ways to run classic console games on modern PCs, emulation recreating the original hardware environment and static recompilation growing more visible in preservation and porting projects."
+ },
+ "https://dev.to/sungwoongjung/what-an-ai-coding-assistant-cannot-know-about-endoscopy-building-a-two-handed-trainer-in-threejs-53c6": {
+  "zh_title": "AI 编程助手不懂内镜检查：用 Three.js 做一款双手操作训练游戏",
+  "zh_oneliner": "一位不会写 JavaScript 的首尔消化内科医生指挥两款 AI 编程助手做浏览器游戏，复盘专业手感知识如何难以被模型凭空补齐。",
+  "en_title": "What an AI coding assistant cannot know about endoscopy: building a two-handed trainer in Three.js",
+  "en_oneliner": "A Seoul gastroenterologist who does not write JavaScript directed two AI coding assistants to build a browser game, reflecting on how specialist hands-on knowledge resists being filled in by a model."
+ },
+ "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages": {
+  "zh_title": "Assetto Corsa Evo 终于推出自由漫游模式，可在德国乡村小镇里驰骋",
+  "zh_oneliner": "抢先体验中的模拟赛车游戏 Assetto Corsa Evo 上线自由驾驶玩法，玩家能在宁静的德国村庄道路上随意兜风。",
+  "en_title": "Forza Horizon 6 gets some competition, as Assetto Corsa Evo finally debuts its free roam mode that'll let you blast through sleepy German villages",
+  "en_oneliner": "Early-access sim racer Assetto Corsa Evo has added a free-roam mode that lets players cruise at will through quiet German village roads."
+ },
+ "https://indiegamesplus.com/my-cannibal-family-preview": {
+  "zh_title": "《My Cannibal Family》让你亲手打造一座死亡陷阱",
+  "zh_oneliner": "这款经营游戏让玩家把废品回收成建材，逐步扩建一处自家经营的旅游景点，画风与题材都走黑色幽默路线。",
+  "en_title": "‘My Cannibal Family’ has you building a death trap",
+  "en_oneliner": "This management game has players recycle scrap into building materials and grow their own tourist attraction, all in a darkly comic vein."
+ },
+ "https://www.gcores.com/radios/223235": {
+  "zh_title": "游戏帝国S3 Vol.0丨导读",
+  "zh_oneliner": "机核播客《游戏帝国》第三季开篇，节目把视角从单个公司移开，尝试从产业整体回答电子游戏为何演变成今天的样子。",
+  "en_title": "Game Empire S3 Vol.0 | Introduction",
+  "en_oneliner": "The opening episode of Gcores podcast Game Empire season three shifts focus from individual companies to the industry as a whole, asking why video games became what they are today."
+ },
+ "https://www.gcores.com/radios/221881": {
+  "zh_title": "游戏帝国S3 Vol.1丨虚拟世界（上）",
+  "zh_oneliner": "本期从 1972 年肯塔基洞窟探险讲起，追溯洞穴如何启发了最早可步入探索的虚拟世界，以及先驱们各自看到的可能。",
+  "en_title": "Game Empire S3 Vol.1 | Virtual Worlds (Part 1)",
+  "en_oneliner": "This episode starts with a 1972 Kentucky cave expedition and traces how those caverns inspired the first explorable virtual worlds and the different possibilities pioneers saw in them."
+ },
+ "https://dev.to/suikeke9/im-turning-a-japanese-dice-gambling-game-into-a-roguelite-about-debt-54n5": {
+  "zh_title": "我把日本骰子赌博游戏改造成了一款关于债务的 Roguelite",
+  "zh_oneliner": "开发者借用日本传统骰子游戏 chinchiro 的牌型规则，把押注与还债压力做成 Roguelite 的核心循环。",
+  "en_title": "I'm Turning a Japanese Dice Gambling Game Into a Roguelite About Debt",
+  "en_oneliner": "A developer builds a roguelite core loop around betting and debt pressure, borrowing the hand rankings of the traditional Japanese dice game chinchiro."
+ },
+ "https://dev.to/songlessanswers/what-a-01-second-intro-actually-trains-and-why-daily-music-games-plateau-439n": {
+  "zh_title": "0.1 秒前奏到底训练了什么，以及每日音乐游戏为何停滞不前",
+  "zh_oneliner": "文章质疑每日猜歌游戏固定片段长度的设计，认为片段时长决定了玩家练的是哪种听辨能力，也解释了进步为何容易见顶。",
+  "en_title": "What a 0.1-second intro actually trains (and why daily music games plateau)",
+  "en_oneliner": "The post questions the fixed clip length in daily song-guessing games, arguing that clip duration decides which listening skill players train and why progress tends to level off."
+ },
+ "https://www.indiedb.com/games/devour-evolve/news/devour-evolve-is-out-now-on-steam": {
+  "zh_title": "《Devour & Evolve》现已登陆 Steam",
+  "zh_oneliner": "这款地牢 RPG 已在 Steam 上架 Windows 版，核心抉择是在吞食猎物求生与将其束缚带回巢穴培育下一具身体之间取舍。",
+  "en_title": "Devour & Evolve Is Out Now on Steam",
+  "en_oneliner": "This dungeon RPG is now available on Steam for Windows, built around choosing between eating prey to survive and binding it to raise the next body back at the nest."
+ },
+ "https://www.indiedb.com/games/underground-evolution/news/gang-wars-with-real-stakes-and-a-chat-that-stays-out-of-your-way-whats-new-in-vesper-city": {
+  "zh_title": "帮派战有了真代价，聊天栏也不再挡路：Vesper City 更新一览",
+  "zh_oneliner": "这款免费的 1920 年代犯罪 MMORPG 更新了帮派战争的报复与战情室机制，并加入成员活跃度、头目小队和可自由摆放的聊天栏。",
+  "en_title": "Gang wars with real stakes and a chat that stays out of your way: what's new in Vesper City",
+  "en_oneliner": "This free 1920s crime MMORPG updates gang wars with revenge and war-room mechanics, plus member activity, leader crews and a freely placeable chat rail."
+ },
+ "https://www.indiedb.com/games/park-survivors/news/park-survivors-is-now-on-steam-gameplay-trailer-and-first-look1": {
+  "zh_title": "《Park Survivors》登陆 Steam：实机预告与玩法首曝",
+  "zh_oneliner": "这款 3D 类幸存者游戏让玩家扮演护林员，用蜂箱和捕熊夹对抗偷猎者，现已开通 Steam 页面并放出玩法预告。",
+  "en_title": "Park Survivors is now on Steam: gameplay trailer and first look",
+  "en_oneliner": "This 3D survivors-like casts players as a park ranger fighting poachers with bee hives and bear traps, and now has a Steam page with a gameplay trailer."
+ },
+ "https://www.indiedb.com/games/eternal-versus/news/december-10th-public-demo": {
+  "zh_title": "12 月 10 日公开试玩版",
+  "zh_oneliner": "《Eternal Versus》宣布 12 月 10 日放出免费试玩版，完整版定于 12 月 31 日推出，玩家可先在 Steam 加入愿望单。",
+  "en_title": "December 10th Public Demo",
+  "en_oneliner": "Eternal Versus will release a free demo on December 10 ahead of the full game on December 31, with wishlisting open on Steam."
+ },
+ "https://www.indiedb.com/games/the-lost-kingdom-stranger-out-of-time-demo/news/devlog-6-ice-kingdom-complete-desert-kingdom-the-future-of-the-lost-kingdom": {
+  "zh_title": "开发日志 #6——冰雪王国完工、沙漠王国与《The Lost Kingdom》的未来",
+  "zh_oneliner": "开发日志宣布冰雪王国区域已全部完成，沙漠王国正在制作中，同时加入了各地区专属装备，并开始规划续作方向。",
+  "en_title": "Devlog #6 – Ice Kingdom Complete, Desert Kingdom & The Future of The Lost Kingdom",
+  "en_oneliner": "The devlog announces the Ice Kingdom area is fully complete, the Desert Kingdom is in production, region-specific equipment has arrived and sequel plans are taking shape."
  }
 }
