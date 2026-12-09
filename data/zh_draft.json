@@ -46792,5 +46792,83 @@
   "zh_oneliner": "粉丝站编辑分享维护单键驾驶游戏攻略的经验，强调先讲清操作方式，再展开技巧细节。",
   "en_title": "What Our Drift Boss Fan Site Learned About Keeping a One-Button Game Guide Useful",
   "en_oneliner": "A fan-site editor shares lessons from maintaining guides for a one-button driving game, stressing that controls should be explained before advanced tips."
+ },
+ "https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1": {
+  "zh_title": "“市场没有消失，只是变得更挑剔”——游戏招聘回暖的希望迹象",
+  "zh_oneliner": "从业者谈在裁员潮下新设招聘公司的时机，认为岗位需求仍在、只是雇主对人选的要求明显提高。",
+  "en_title": "\"The market hasn't disappeared; it's become more selective\" – the signs of hope in games recruitment",
+  "en_oneliner": "Recruiters launching amid industry layoffs argue hiring demand remains, but employers have become far more selective about candidates."
+ },
+ "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again": {
+  "zh_title": "《Building Relationships》再次延期至 2027 年，扮演房屋谈恋爱的玩法还要再等",
+  "zh_oneliner": "这款让建筑物彼此寻找浪漫对象的独立游戏再次推迟正式发售，玩家需等到 2027 年才能玩到完整版。",
+  "en_title": "My insatiable lust for windmill flirtation will have to stay contained until 2027, as Building Relationships has just been delayed again",
+  "en_oneliner": "The indie game about buildings seeking romance has pushed its full release back again, now slipping into 2027."
+ },
+ "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list": {
+  "zh_title": "新报告称 Nintendo Switch 2 使用名为 NDSR 的画面放大技术，类似 PS5 的 PSSR",
+  "zh_oneliner": "数据挖掘者称任天堂已在部分 Switch 2 游戏中启用专用超分辨率方案，以提升画面表现。",
+  "en_title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+  "en_oneliner": "A dataminer reports Nintendo has been using a dedicated upscaling technology called NDSR in some Switch 2 games."
+ },
+ "https://80.lv/articles/clip-studio-paint-s-latest-update-lets-you-paint-on-3d-head-models": {
+  "zh_title": "Clip Studio Paint 最新更新支持直接在 3D 头部模型上绘画",
+  "zh_oneliner": "新版本让画师把 3D 头模当作绘画参考表面，方便规划面部上色与贴图位置。",
+  "en_title": "Clip Studio Paint's Latest Update Lets You Paint On 3D Head Models",
+  "en_oneliner": "The update lets artists paint directly on 3D head models to plan facial coloring and texture placement."
+ },
+ "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion": {
+  "zh_title": "与 Xbox 分道扬镳数月后，Compulsion 宣布《South of Midnight》将改编为电视剧",
+  "zh_oneliner": "这款以美国深南地区与音乐为特色的动作冒险游戏将由奥巴马夫妇的制作公司搬上电视荧屏。",
+  "en_title": "Months after separating from Xbox, Compulsion announces a South of Midnight TV show, made by the Obama's production company",
+  "en_oneliner": "Compulsion's Deep South action-adventure will be adapted for television by the Obamas' production company."
+ },
+ "https://mobilegamer.biz/data-digest-drakes-fortnite-gig-hoyoverse-and-hybridcasual-stats-metas-ad-window-more": {
+  "zh_title": "数据速览：Drake 的 Fortnite 演出、HoYoverse 与混合休闲数据、Meta 广告窗口等",
+  "zh_oneliner": "本周汇总涵盖广告投放支出、并购动向与用户获取融资等多组移动游戏市场数据。",
+  "en_title": "Data digest: Drake’s Fortnite gig, Hoyoverse and hybridcasual stats, Meta’s ad window, more",
+  "en_oneliner": "This week's roundup covers ad spend, M&A activity, and user-acquisition funding across mobile games."
+ },
+ "https://dev.to/almighty3d/load-merged-mixamo-fbx-animations-in-threejs-from-one-named-clip-glb-typescript-guide-5e33": {
+  "zh_title": "在 Three.js 中从单个命名片段 GLB 加载合并后的 Mixamo FBX 动画（TypeScript 指南）",
+  "zh_oneliner": "教程讲解如何把 Mixamo 下载的多个 FBX 动作合并处理，解决动画轨道同名导致的加载问题。",
+  "en_title": "Load Merged Mixamo FBX Animations in Three.js From One Named-Clip GLB (TypeScript Guide)",
+  "en_oneliner": "A TypeScript guide to merging Mixamo FBX animations into one GLB so Three.js can load named clips cleanly."
+ },
+ "https://dev.to/almighty3d/generating-iso-53-involute-spur-herringbone-gears-with-nema-17-d-shaft-bores-in-typescript-ei5": {
+  "zh_title": "用 TypeScript 生成 ISO 53 渐开线直齿与人字齿轮，适配 NEMA 17 D 形轴孔",
+  "zh_oneliner": "文章介绍用代码生成可 3D 打印的公制齿轮，处理压力角、回隙补偿与电机轴孔尺寸。",
+  "en_title": "Generating ISO 53 Involute Spur & Herringbone Gears with NEMA 17 D-Shaft Bores in TypeScript",
+  "en_oneliner": "The post shows generating printable metric involute gears in code, handling backlash and NEMA 17 shaft bores."
+ },
+ "https://www.gcores.com/articles/223319": {
+  "zh_title": "800万预约，这款像素风新游还有多少潜能？",
+  "zh_oneliner": "《伍六七：暗影交锋》历经两年开发与三次内测后正式上线，预约量已超过 800 万。",
+  "en_title": "8 Million Pre-registrations: How Much Potential Does This Pixel-Art Game Still Have?",
+  "en_oneliner": "The Scissor Seven spin-off game launches after two years of development and three closed betas, with over 8 million pre-registrations."
+ },
+ "https://www.pocketgamer.biz/survey-21-of-german-games-companies-expect-workforce-to-grow-in-2027": {
+  "zh_title": "调查：21% 的德国游戏公司预计 2027 年员工规模将增长",
+  "zh_oneliner": "尽管成本上升与行业整合加剧，德国游戏企业对 2027 年自身业务前景仍保持信心。",
+  "en_title": "Survey: 21% of German games companies expect workforce to grow in 2027",
+  "en_oneliner": "German games companies remain confident about 2027 despite rising costs and industry consolidation."
+ },
+ "https://dev.to/member_ecae9f8e/2d-tilemap-tileset-pipeline-for-godot-4-unity-and-phaser-fixing-seam-bleeding-extrusion-22ci": {
+  "zh_title": "面向 Godot 4、Unity 与 Phaser 的 2D Tilemap 与 Tileset 流水线：修复接缝渗色、挤出填充与相机抖动",
+  "zh_oneliner": "教程针对瓦片地图常见的 1 像素闪烁接缝问题，给出跨引擎的素材处理与渲染设置方案。",
+  "en_title": "2D Tilemap & Tileset Pipeline for Godot 4, Unity, and Phaser: Fixing Seam Bleeding, Extrusion Padding, and Camera Jitter",
+  "en_oneliner": "A cross-engine guide to fixing tile seam bleeding and camera jitter in 2D tilemaps for Godot 4, Unity, and Phaser."
+ },
+ "https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india": {
+  "zh_title": "MetaMob Studios 融资 565 万美元，在印度打造 UGC 游戏业务",
+  "zh_oneliner": "这家位于班加罗尔的初创公司完成种子轮融资，计划面向全球市场发展用户生成内容游戏。",
+  "en_title": "MetaMob Studios raises $5.65m to build UGC gaming business in India",
+  "en_oneliner": "The Bengaluru startup raised $5.65 million in seed funding to build a global user-generated content gaming business from India."
+ },
+ "https://www.indiedb.com/games/life-in-china-a-life-sim/news/life-in-china-a-life-sim-is-now-live-in-your-browser": {
+  "zh_title": "《Life in China: A Life Sim》现已可在浏览器中游玩",
+  "zh_oneliner": "这款以中国为背景的浏览器生活模拟游戏从家庭院落与校园生活展开，带玩家探索城镇与城市。",
+  "en_title": "Life in China: A Life Sim is now live in your browser",
+  "en_oneliner": "The browser life sim set in China starts in a family courtyard and expands through school, towns, and cities."
  }
 }
