@@ -46354,5 +46354,23 @@
   "zh_oneliner": "一支用 AI 做 HTML5 小游戏的团队在做了 210 款游戏后，把剩余的背景、音乐与 UI 素材打包成小店出售，并坦承这类 AI 素材包的实际局限。",
   "en_title": "AI-generated game art, music and voice packs: what is in our small store, and the limits",
   "en_oneliner": "After shipping 210 small HTML5 games made with AI, one team packaged its leftover backgrounds, music, and UI into a small asset store and lays out the limits of such AI-generated packs."
+ },
+ "https://dev.to/motionclerk/loading-an-animated-meshopt-compressed-glb-in-playcanvas-7c9": {
+  "zh_title": "在 PlayCanvas 中加载带动画、经 meshopt 压缩的 GLB",
+  "zh_oneliner": "用可直接打开编辑的实例演示如何把外部工具导出的骨骼动画角色以 meshopt 压缩 GLB 载入 PlayCanvas，并实现多个动画片段的交叉淡入切换。",
+  "en_title": "Loading an animated, meshopt-compressed GLB in PlayCanvas",
+  "en_oneliner": "A hands-on, editable example shows how to load a rigged animated character exported as a meshopt-compressed GLB into PlayCanvas and cross-fade between multiple animation clips."
+ },
+ "https://dev.to/kelvariongames/building-a-3d-idlerts-browser-game-with-ai-agents-the-guardrails-that-mattered-4ip7": {
+  "zh_title": "用 AI 智能体做 3D 放置/RTS 浏览器游戏：真正起作用的护栏",
+  "zh_oneliner": "作者复盘用 Claude 与 Codex 等 AI 编程智能体开发科幻浏览器游戏 Signal and Static 的过程，指出模型本身很少是瓶颈，围绕多智能体协作的约束与护栏才是关键。",
+  "en_title": "Building a 3D idle/RTS browser game with AI agents: the guardrails that mattered",
+  "en_oneliner": "A postmortem on building the sci-fi browser game Signal and Static with AI coding agents such as Claude and Codex, arguing that the guardrails around multi-agent work mattered more than the models themselves."
+ },
+ "https://www.indiedb.com/games/dreamrooms/news/we-built-a-level-out-of-that-dream-you-know-the-one": {
+  "zh_title": "我们把那个梦做成了一个关卡，你懂的，就是那个梦",
+  "zh_oneliner": "Dreamrooms 团队把许多人似曾相识的梦境——夏日原野上白裙女孩在前方奔跑、总差一点追上——做成了游戏的奖励关卡。",
+  "en_title": "We built a level out of that dream. You know the one.",
+  "en_oneliner": "The Dreamrooms team turned a familiar dream of chasing a girl in a white dress across a summer field, always almost catching up, into a bonus level."
  }
 }
