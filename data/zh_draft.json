@@ -46450,5 +46450,29 @@
   "zh_oneliner": "GameRes 报道《BanG Dream! 交织的乐章》年末版本将推出 MyGO!!!!! 圣诞特别活动，含新剧情、限定造型与新曲，并优化招募机制。",
   "en_title": "Year-end update: BanG Dream! Christmas MyGO!!!!! special event is coming",
   "en_oneliner": "GameRes reports that BanG Dream!'s year-end update adds a MyGO!!!!! Christmas special event with new story, limited outfits and songs, plus changes to the recruitment system."
+ },
+ "https://www.yystv.cn/p/14722": {
+  "zh_title": "被称为“大魔王”的作家，用生命留下了最后的歌",
+  "zh_oneliner": "游研社追忆游戏剧作家兼音乐人麻枝准：他因咽喉癌于11月28日逝世，终年52岁，临终前仍赶着完成新歌，践行了自己作品里珍惜日常、带着回忆继续生活的信念。",
+  "en_title": "The Writer Nicknamed the 'Demon King' Left His Last Song With His Life",
+  "en_oneliner": "YYS TV remembers game writer and musician Jun Maeda, who died of throat cancer on November 28 at 52, still racing to finish new songs in his final weeks and living out the belief in his work about cherishing everyday life and carrying on with memories."
+ },
+ "https://dev.to/_7a15d9ce5ce729f89a8d5/why-client-side-interactive-stories-leak-spoilers-and-how-i-built-a-stateful-branching-short-drama-58gn": {
+  "zh_title": "为什么纯前端互动故事会泄露剧透：我如何做了一个带状态的分支短剧引擎",
+  "zh_oneliner": "作者拆解把全部章节塞进前端数组为何会被查看源代码剧透、静态节点跳转又为何让选择显得空洞，并分享为五章互动黑色惊悚剧 SILK & LEDGER 设计的轻量状态分支引擎。",
+  "en_title": "Why Client-Side Interactive Stories Leak Spoilers (And How I Built a Stateful Branching Short-Drama Engine)",
+  "en_oneliner": "The author explains why stuffing every chapter into a client-side array invites view-source spoilers and why static node jumps make choices feel hollow, then shares the lightweight stateful branching engine built for the five-chapter interactive neo-noir thriller SILK & LEDGER."
+ },
+ "https://dev.to/ai_app_mint69/zero-frameworks-0mo-engineering-serverless-1v1-duel-urls-0kb-adaptive-web-audio-and-4kf9": {
+  "zh_title": "零框架、每月0美元：用原生 JS 实现无服务器1v1对决链接、零体积自适应音频与行为型手感循环",
+  "zh_oneliner": "独立开发者分享如何用纯 HTML/CSS/原生 JS 加 Cloudflare Pages 与 KV，以零月费做出即开即玩的每日动漫问答 RPG DoyaLore，并拆解其异步对决与留存传播设计。",
+  "en_title": "Zero Frameworks, $0/mo: Engineering Serverless 1v1 Duel URLs, 0KB Adaptive Web Audio, and Behavioral Game-Feel Loops in Vanilla JS",
+  "en_oneliner": "A solo developer shares how pure HTML, CSS and vanilla JS on Cloudflare Pages and KV powered the instant-play daily anime trivia RPG DoyaLore at zero monthly cost, breaking down its async duel and retention design."
+ },
+ "https://dev.to/idlecultivation/idle-game-design-notes-courtesy-chips-and-readable-pay-46mn": {
+  "zh_title": "放置游戏设计笔记：礼节、筹码与看得懂的收益",
+  "zh_oneliner": "一篇放置游戏开发日志复盘三十次提交如何围绕可读性重做社交与收益数字，包括只用鞠躬回礼、拒绝社交义务绑架的轻量互动设计。",
+  "en_title": "Idle game design notes: courtesy, chips and readable pay",
+  "en_oneliner": "An idle game devlog reviews how thirty commits redesigned social and payday numbers around legibility, including a bow-and-bow-back interaction that deliberately avoids social obligation."
  }
 }
