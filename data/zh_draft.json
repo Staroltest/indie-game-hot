@@ -47026,5 +47026,77 @@
   "zh_oneliner": "用 Draco 几何压缩、WebP 贴图与 ORM 打包把臃肿的 GLB 压到可上线的体积，解决移动端 Web 3D 加载慢的问题。",
   "en_title": "Cutting 40 MB GLB Models Under 1 MB for Three.js, React Three Fiber & Babylon.js (Draco, WebP, ORM Packing)",
   "en_oneliner": "Use Draco geometry compression, WebP textures and ORM packing to shrink bloated GLB files to shippable sizes for mobile Web 3D."
+ },
+ "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash": {
+  "zh_title": "《十字军之王3》DLC 用 AI 惹争议后，Paradox 说明开发流程中如何使用 AI",
+  "zh_oneliner": "Paradox 多位负责人出面解释 AI 在开发中只是辅助工具，回应玩家对 DLC 内容的质疑。",
+  "en_title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
+  "en_oneliner": "Several Paradox leads have explained that AI serves only as an assisting tool in development, responding to player criticism over DLC content."
+ },
+ "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year": {
+  "zh_title": "拖了五年多，指控 Valve 靠 Steam 垄断的反垄断诉讼明年将开庭",
+  "zh_oneliner": "Wolfire Games 起诉 Valve 的案件历经驳回、放行并转为集体诉讼，如今终于定下庭审日期。",
+  "en_title": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+  "en_oneliner": "Wolfire Games' suit against Valve survived dismissal, was allowed to proceed, became a class action, and now finally has a trial date."
+ },
+ "https://80.lv/articles/this-lifelike-3d-self-portrait-looks-like-a-real-photo": {
+  "zh_title": "这幅逼真的 3D 自画像看起来就像一张真实照片",
+  "zh_oneliner": "艺术家称这件作品凝聚了他过去十年所学的一切。",
+  "en_title": "This Lifelike 3D Self-Portrait Looks Like a Real Photo",
+  "en_oneliner": "The artist describes the piece as the culmination of everything learned over the past ten years."
+ },
+ "https://80.lv/articles/piomotion-is-hiring-for-two-unreal-engine-roles": {
+  "zh_title": "Piomotion 正在招聘两个 Unreal Engine 相关岗位",
+  "zh_oneliner": "这家迪拜工作室在招一名能把镜头从绑定做到最终清理的技术总监，以及一名兼做 3D 角色的艺术总监。",
+  "en_title": "Piomotion Is Hiring for Two Unreal Engine Roles",
+  "en_oneliner": "The Dubai studio seeks a technical director to take shots from rigging to final cleanup and an art director who also builds 3D characters."
+ },
+ "https://dev.to/almighty3d/turbosquid-vs-ai-3d-generators-free-cc0-rigs-optimizing-downloaded-fbxobj-models-for-unity-28dg": {
+  "zh_title": "TurboSquid 对比 AI 3D 生成器与免费 CC0 绑定模型：为 Unity、Unreal 与 Three.js 优化下载的 FBX/OBJ 模型",
+  "zh_oneliner": "文章对比传统素材库与新兴 3D 市场、AI 生成和浏览器资产流水线，指出逐件授权费用与过重模型是独立开发者常见的两大痛点。",
+  "en_title": "TurboSquid vs AI 3D Generators & Free CC0 Rigs: Optimizing Downloaded FBX/OBJ Models for Unity, Unreal & Three.js",
+  "en_oneliner": "The post compares a legacy stock library with newer 3D marketplaces, AI generators and browser asset pipelines, noting per-asset licensing costs and overly heavy models as common pain points for indie developers."
+ },
+ "https://dev.to/almighty3d/converting-marketplace-fbx-obj-blend-packs-to-clean-web-glb-and-game-ready-assets-cgtrader-3l1a": {
+  "zh_title": "把市场上的 FBX、OBJ 与 BLEND 素材包转换成干净的网页 GLB 和可直接用于游戏的资产（CGTrader 工作流指南）",
+  "zh_oneliner": "指南梳理了素材包常见的贴图路径丢失、面数过高等导入问题，并对比不同市场与浏览器转换方案。",
+  "en_title": "Converting Marketplace FBX, OBJ & BLEND Packs to Clean Web GLB and Game-Ready Assets (CGTrader Workflow Guide)",
+  "en_oneliner": "The guide walks through common import problems with marketplace packs, such as missing texture paths and excessive triangle counts, and compares conversion workflows."
+ },
+ "https://dev.to/almighty3d/fixing-non-manifold-stls-decimating-meshes-converting-3d-files-in-the-browser-vs-meshlab-3fnf": {
+  "zh_title": "在浏览器里修复非流形 STL、减面与转换 3D 文件，对比 MeshLab",
+  "zh_oneliner": "文章介绍一套免安装的浏览器 3D 网格工具，用于修复破损网格、减面和格式转换，省去在 MeshLab 深层菜单里翻找。",
+  "en_title": "Fixing Non-Manifold STLs, Decimating Meshes & Converting 3D Files in the Browser vs MeshLab",
+  "en_oneliner": "The post presents zero-install browser mesh tools for repairing broken geometry, decimating models and converting formats without digging through MeshLab's nested menus."
+ },
+ "https://dev.to/sdkv15412/structuring-a-static-nextjs-reference-site-for-how-they-built-the-pyramids-18-mdx-pages-2il3": {
+  "zh_title": "为《How They Built the Pyramids》搭建静态 Next.js 参考站（18 个 MDX 页面）",
+  "zh_oneliner": "作者分享如何用纯静态导出和严格的 frontmatter 规范，为一款走红的 Steam 游戏做结构化查询站。",
+  "en_title": "Structuring a Static Next.js Reference Site for How They Built the Pyramids (18 MDX Pages)",
+  "en_oneliner": "The author shares how a purely static export with a strict frontmatter schema can power a structured lookup site for a breakout Steam game."
+ },
+ "https://dev.to/almighty3d/merging-multiple-mixamo-fbx-clips-into-one-glb-for-godot-43-skeleton3d-bonemap-retargeting-39ab": {
+  "zh_title": "把多个 Mixamo FBX 动画片段合并成一个 GLB，用于 Godot 4.3+ 的 Skeleton3D 与 BoneMap 重定向",
+  "zh_oneliner": "把角色网格与全部动画片段打包进单个多片段 GLB 再导入 Godot，可避开重复骨骼层级与缩放不一致等麻烦。",
+  "en_title": "Merging Multiple Mixamo FBX Clips into One GLB for Godot 4.3+ Skeleton3D & BoneMap Retargeting",
+  "en_oneliner": "Packing the character mesh and every animation clip into a single multi-clip GLB before importing into Godot avoids duplicate skeleton hierarchies and scale mismatches."
+ },
+ "https://dev.to/almighty3d/fixing-mixamo-to-unity-6-humanoid-avatar-mapping-gray-materials-root-motion-drift-4fap": {
+  "zh_title": "修复 Mixamo 到 Unity 6 的 Humanoid Avatar 映射、灰色材质与 Root Motion 漂移",
+  "zh_oneliner": "文章给出浏览器优先的流程，处理 Mixamo FBX 导入 Unity 6 时常见的无贴图、骨骼警告与位移动画漂移问题。",
+  "en_title": "Fixing Mixamo to Unity 6 Humanoid Avatar Mapping, Gray Materials & Root Motion Drift",
+  "en_oneliner": "The post offers a browser-first workflow for the common Mixamo FBX issues in Unity 6, including untextured imports, bone warnings and locomotion drift."
+ },
+ "https://dev.to/dregmill/get-the-ps1-horror-look-in-unity-in-10-minutes-2e73": {
+  "zh_title": "10 分钟在 Unity 里做出 PS1 恐怖游戏的画面感",
+  "zh_oneliner": "教程用低分辨率渲染、顶点吸附、仿射纹理、暗雾、抖动和顶点光照，把一条普通走廊做成经典 PSX 风格。",
+  "en_title": "Get the PS1 horror look in Unity in 10 minutes",
+  "en_oneliner": "The tutorial uses low-resolution rendering, vertex snapping, affine textures, dark fog, dithering and vertex lighting to give a plain corridor the classic PSX look."
+ },
+ "https://dev.to/no_momo/static-recompilation-vs-emulation-understanding-the-technical-differences-aon": {
+  "zh_title": "静态重编译与模拟：理解两者的技术差异",
+  "zh_oneliner": "文章对比让经典主机游戏在现代 PC 上运行的两种路径，模拟是重建原硬件环境，静态重编译则在老游戏保存与移植项目中越来越常见。",
+  "en_title": "Static Recompilation vs. Emulation: Understanding the Technical Differences",
+  "en_oneliner": "The post contrasts two ways to run classic console games on modern PCs, emulation recreating the original hardware environment and static recompilation growing more visible in preservation and porting projects."
  }
 }
