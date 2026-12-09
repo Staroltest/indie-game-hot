@@ -46630,5 +46630,41 @@
   "zh_oneliner": "作者分享用死亡轨迹数据训练 slither.io 机器人的过程，目标是让它像高手一样防守、耐心发育并择机进攻。",
   "en_title": "Teaching a Snake to Survive: Building and Tuning a slither.io Bot from Its Own Death Traces",
   "en_oneliner": "The author shares training a slither.io bot from its own death traces so it defends, grows patiently, and attacks only when the odds favor it."
+ },
+ "https://www.gcores.com/radios/223306": {
+  "zh_title": "GTA 式的丰满，和「少即是多」的悖论，录音笔 VOL.843",
+  "zh_oneliner": "机核会员节目本期借 GTA 式的丰满内容，聊「少即是多」在游戏设计中的悖论。",
+  "en_title": "GTA-Style Abundance and the Paradox of Less Is More, Recorder VOL.843",
+  "en_oneliner": "This episode of Gcores' members-only show uses GTA-style abundance to discuss the paradox of less is more in game design."
+ },
+ "https://80.lv/articles/little-nightmares-meets-tunic-in-this-mesmerizing-ice-skating-game": {
+  "zh_title": "小小梦魇遇上 Tunic：这款滑冰游戏令人着迷",
+  "zh_oneliner": "Ravine Studios 与 Devolver Digital 的俯视角动作冒险 North Shore 带玩家在 19 世纪的加拿大冰面上滑行探索。",
+  "en_title": "Little Nightmares Meets Tunic in This Mesmerizing Ice-Skating Game",
+  "en_oneliner": "North Shore, a top-down action-adventure from Ravine Studios and Devolver Digital, sends players skating through 19th-century Canada."
+ },
+ "https://dev.to/animemonwiki/animemon-player-overview-progression-tips-key-systems-and-quick-reference-4j7h": {
+  "zh_title": "ANIMEMON 玩家总览：成长技巧、核心系统与速查参考",
+  "zh_oneliner": "一篇面向 Roblox 游戏 ANIMEMON 玩家的速查，梳理前期成长规划、资源管理与核心机制。",
+  "en_title": "ANIMEMON Player Overview: Progression Tips, Key Systems, and Quick Reference",
+  "en_oneliner": "A player-focused quick reference for the Roblox game ANIMEMON covering early progression planning, resource management, and core mechanics."
+ },
+ "https://www.indiedb.com/games/escape-immersion/news/escape-immersion-v11-major-graphics-and-performance-update-now-available": {
+  "zh_title": "Escape: Immersion v1.1 上线：画面与性能大更新",
+  "zh_oneliner": "Escape: Immersion v1.1 登陆 Windows、Linux 与 macOS，带来全关卡画面升级、CPU 与 GPU 优化和更快的加载。",
+  "en_title": "Escape: Immersion v1.1 - Major Graphics and Performance Update Now Available!",
+  "en_oneliner": "Escape: Immersion v1.1 arrives on Windows, Linux, and macOS with upgraded visuals across all levels, CPU and GPU optimizations, and faster loading."
+ },
+ "https://80.lv/articles/gta-6-gets-nominated-in-11-out-of-17-bafta-games-awards-2027-categories": {
+  "zh_title": "GTA 6 获 BAFTA 游戏奖 2027 共 17 个类别中的 11 项提名",
+  "zh_oneliner": "GTA 6 领跑 BAFTA 游戏奖 2027 提名名单，007 First Light 与 Star Wars: Galactic Racer 以 10 项提名紧随其后。",
+  "en_title": "GTA 6 Gets Nominated in 11 Out of 17 BAFTA Games Awards 2027 Categories",
+  "en_oneliner": "GTA 6 leads the BAFTA Games Awards 2027 nominations, with 007 First Light and Star Wars: Galactic Racer close behind at 10 categories each."
+ },
+ "https://dev.to/nesimrazon/a-solo-android-game-launch-in-numbers-the-first-week-on-play-2eka": {
+  "zh_title": "单人 Android 游戏发行数据复盘：Google Play 第一周",
+  "zh_oneliner": "一位独立开发者公开冬季日历益智应用 Snowlings 上线首周的 94 次设备获取数据，其中约九成来自 Google Play 自身的浏览与搜索。",
+  "en_title": "A Solo Android Game Launch in Numbers: The First Week on Play",
+  "en_oneliner": "A solo developer shares first-week numbers for the winter calendar puzzle app Snowlings: 94 device acquisitions, about 90% from Google Play browsing and search."
  }
 }
