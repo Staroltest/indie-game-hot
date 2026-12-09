@@ -46258,5 +46258,41 @@
   "zh_oneliner": "一篇面向独立开发者的 Google Play 上架指南，按顺序梳理开发者账号、签名包、商店页、合规表单与封闭测试等环节。",
   "en_title": "How to Publish a Game on Google Play: The Whole Process, in Order",
   "en_oneliner": "A step-by-step Google Play publishing guide for indie developers, covering the developer account, signed bundle, store listing, compliance forms and closed testing."
+ },
+ "https://www.gcores.com/articles/223304": {
+  "zh_title": "2027电竞发展基金会俱乐部计划：驱动全球100家电竞俱乐部发展，开启全新增长机遇",
+  "zh_oneliner": "电竞发展基金会把俱乐部合作伙伴计划从2026年的40家扩到2027年的100家，意在帮各地俱乐部触达新受众、强化品牌并创造商业收入。",
+  "en_title": "Esports Foundation's 2027 Club Program: Powering 100 Clubs Worldwide Toward New Growth",
+  "en_oneliner": "The Esports Foundation is expanding its Club Partner Program from 40 clubs in 2026 to 100 in 2027, aiming to help clubs reach new audiences, strengthen their brands and create commercial revenue."
+ },
+ "http://www.gamelook.com.cn/2026/12/608337": {
+  "zh_title": "月入7亿，三消手游大佬Playrix要砍到900人！四年裁8成、原因是AI太能打？",
+  "zh_oneliner": "三消手游大厂Playrix计划把员工规模砍到约900人，四年累计裁减约八成，报道把原因指向AI带来的效率提升。",
+  "en_title": "Playrix, the Match-3 Giant Earning 700 Million a Month, Is Cutting Down to 900 Staff — 80% Gone in Four Years, Thanks to AI?",
+  "en_oneliner": "Match-3 mobile giant Playrix plans to shrink to about 900 employees, a cumulative cut of roughly 80% over four years, with reporting pointing to AI-driven efficiency gains as the cause."
+ },
+ "http://www.gamelook.com.cn/2026/12/608342": {
+  "zh_title": "游戏圈惨剧：4年200家工作室倒闭，37%被收购之后关停！",
+  "zh_oneliner": "Amir Satvat的一份报告称过去四年有200家游戏工作室倒闭，其中37%是在被收购后关停，折射出行业整合的残酷一面。",
+  "en_title": "Industry Tragedy: 200 Studios Closed in Four Years, 37% Shut Down After Being Acquired",
+  "en_oneliner": "A report shared by Amir Satvat says 200 game studios closed over the past four years, 37% of them after being acquired, reflecting the brutal side of industry consolidation."
+ },
+ "https://www.yystv.cn/p/14719": {
+  "zh_title": "育碧“炒冷饭”的火候，也越来越到位了",
+  "zh_oneliner": "育碧重制版《雷曼：传奇再叙》跳票后发售，文章拆解其产品形态、定价与内容配置，认为这次冷饭炒得比预期讲究。",
+  "en_title": "Ubisoft Is Getting Better at Reheating Its Leftovers",
+  "en_oneliner": "Ubisoft's Rayman remake has launched after a delay, and this piece breaks down its product shape, pricing and content mix, arguing the reheated dish is more carefully cooked than expected."
+ },
+ "https://www.indiedb.com/games/cordonfall/news/the-cordonfall-demo-now-has-two-versions-classic-and-a-new-3d-preview": {
+  "zh_title": "《Cordonfall》试玩版现含经典版与全新3D预览版两个版本",
+  "zh_oneliner": "僵尸生存策略游戏《Cordonfall》的免费Steam试玩版现可一键切换经典版与Unity重制的早期3D预览版，方便玩家对比两种表现形式。",
+  "en_title": "The Cordonfall demo now has two versions: classic and a new 3D preview",
+  "en_oneliner": "The free Steam demo of zombie survival strategy game Cordonfall now lets players switch between the classic version and an early 3D preview rebuilt in Unity, making the two presentations easy to compare."
+ },
+ "https://dev.to/mork_studio/zero-image-files-zero-music-files-an-iphone-game-where-ai-built-and-playtested-100-stages-3gie": {
+  "zh_title": "零图片文件、零音乐文件：一款由AI搭建并试玩100关的iPhone游戏",
+  "zh_oneliner": "非工程师作者用AI智能体团队开发iPhone拆除解谜游戏《BOOMOLE》，分享其零图片、零音乐文件且由AI生成并试玩100关的做法。",
+  "en_title": "Zero Image Files, Zero Music Files: An iPhone Game Where AI Built and Playtested 100 Stages",
+  "en_oneliner": "A non-engineer author built the iPhone demolition puzzle BOOMOLE with a team of AI agents, sharing how it ships with zero image and music files and 100 AI-built, AI-playtested stages."
  }
 }
