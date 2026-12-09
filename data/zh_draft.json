@@ -46702,5 +46702,35 @@
   "zh_oneliner": "免费 Blender 插件 Click Joints 发布 0.1.4 版，可在点击处为模型切出可打印的球关节，并自动把关节放到肢体中段。",
   "en_title": "Click Joints 0.1.4: smarter joint placement",
   "en_oneliner": "The free Blender add-on Click Joints reaches version 0.1.4, cutting printable ball joints into a figure where you click and now placing each joint in the middle of the limb."
+ },
+ "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people": {
+  "zh_title": "CDPR 正在开发内部 AI 工具提效，强调玩家所见所感仍由人创作",
+  "zh_oneliner": "CD Projekt Red 介绍其内部 AI 工具的定位：用来简化制作流程，而玩家最终看到和体验到的内容仍坚持由人来完成。",
+  "en_title": "CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\"",
+  "en_oneliner": "CD Projekt Red explains its internal AI tools are meant to streamline production, while what players ultimately see and experience remains made by people."
+ },
+ "http://www.chuapp.com/article/291822.html": {
+  "zh_title": "AI时代，创业者们涌入孵化器",
+  "zh_oneliner": "触乐走访北京等地新出现的游戏孵化器，记录小微团队和学生创业者在 AI 浪潮下借产业园区空间与服务起步的现状。",
+  "en_title": "In the AI era, founders are flocking to incubators",
+  "en_oneliner": "Chuapp visits newly emerged game incubators in Beijing and elsewhere, documenting how tiny teams and student founders are using industrial-park space and services to get started amid the AI wave."
+ },
+ "https://dev.to/tosumitdhaka/how-i-automated-unity-urp-maskmap-to-gltf-20-orm-conversion-in-headless-blender-92d": {
+  "zh_title": "如何用无头 Blender 自动化 Unity URP MaskMap 到 glTF 2.0 ORM 的转换",
+  "zh_oneliner": "作者分享一条 Python 加无头 Blender 的流水线，自动把 Unity URP 的 MaskMap 转成 glTF 2.0 ORM，解决同一批 3D 资产在 Unity 与 Godot 4 / WebGL 之间 PBR 表现不一致的问题。",
+  "en_title": "How I Automated Unity URP MaskMap to glTF 2.0 ORM Conversion in Headless Blender",
+  "en_oneliner": "The author shares a Python and headless Blender pipeline that automates converting Unity URP MaskMaps to glTF 2.0 ORM, fixing PBR mismatches when shipping the same 3D assets for Unity and Godot 4 / WebGL."
+ },
+ "https://dev.to/reyofficial/unity-for-mobile-game-development-features-benefits-and-development-process-acb": {
+  "zh_title": "用 Unity 做手游开发：功能、优势与开发流程",
+  "zh_oneliner": "一篇面向入门者的 Unity 手游开发概览，梳理其跨平台等主要优势以及面向 Android 和 iOS 的基本开发流程。",
+  "en_title": "Unity for Mobile Game Development: Features, Benefits, and Development Process",
+  "en_oneliner": "A beginner-oriented overview of Unity for mobile game development, covering its main advantages such as cross-platform support and the basic process for Android and iOS."
+ },
+ "https://dev.to/xleonmoon/unity-localization-i-spent-three-days-copying-strings-out-of-prefabs-and-scenes-by-hand-72p": {
+  "zh_title": "Unity 本地化：我花了三天手工从预制体和场景里抄字符串",
+  "zh_oneliner": "开发者复盘一次 Unity 小游戏本地化的教训：真正费时的不是翻译，而是先把散落在数百个预制体和场景中的文本完整提取出来。",
+  "en_title": "Unity localization: I spent three days copying strings out of prefabs and scenes by hand",
+  "en_oneliner": "A developer recounts localizing a small Unity game and finding the hard part was not translation, but first extracting text scattered across hundreds of prefabs and scenes."
  }
 }
