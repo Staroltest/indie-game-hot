@@ -46324,5 +46324,35 @@
   "zh_oneliner": "Eschatology Entertainment 的首作类魂 FPS《末世神枪》已登陆 PC 与主机平台，支持单人及双人合作游玩。",
   "en_title": "《末世神枪》 Is Now Available on PC, PlayStation 5, and Xbox Series X|S",
   "en_oneliner": "Eschatology Entertainment's debut soulslike FPS 《末世神枪》 has launched on PC and consoles, supporting both solo and two-player co-op play."
+ },
+ "https://dev.to/loach2009/pc-engine-cd-bios-devlog-run-conditioned-cd-activity-black-box-evidence-corrections-and-2c59": {
+  "zh_title": "PC Engine CD BIOS 开发日志：RUN 条件下的 CD 活动、黑盒证据修正与多 Bank 进展",
+  "zh_oneliner": "作者为开源项目 oss-pce-cd-bios 更新进展，目标是做一张可替代 PC Engine / TurboGrafx-CD 系统卡的开源 BIOS，本篇记录 CD 活动触发条件与多 Bank 方面的实测修正。",
+  "en_title": "PC Engine CD BIOS Devlog: RUN-Conditioned CD Activity, Black-Box Evidence Corrections, and Multibank Progress",
+  "en_oneliner": "A devlog for oss-pce-cd-bios, an open-source effort toward a replacement PC Engine / TurboGrafx-CD System Card BIOS, covering RUN-conditioned CD activity, black-box evidence corrections, and multibank progress."
+ },
+ "https://dev.to/aguro_key/the-datastore-bug-that-only-fires-when-two-servers-save-at-once-3fn3": {
+  "zh_title": "只在两台服务器同时存档时才触发的 DataStore bug",
+  "zh_oneliner": "文章剖析 Roblox DataStore 最棘手的一类存档 bug：玩家传送时新旧两台服务器都以为自己拥有该玩家数据，并发保存的间隙正是数据被覆盖的源头。",
+  "en_title": "The DataStore bug that only fires when two servers save at once",
+  "en_oneliner": "A look at the nastiest class of Roblox DataStore bugs, where a teleporting player's old and new servers both believe they own the save data and collide mid-write."
+ },
+ "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2": {
+  "zh_title": "新报告揭示任天堂为 Switch 2 自研的「NDSR」超分辨率技术",
+  "zh_oneliner": "数据挖掘者 OatmealDome 的新报告梳理了任天堂自研的 Switch 2 图像放大技术 NDSR，并列出已在实际使用它的游戏，对关注主机端画面优化的开发者有参考价值。",
+  "en_title": "New Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
+  "en_oneliner": "Dataminer OatmealDome's new report digs into Nintendo's in-house NDSR upscaling tech for Switch 2 and which games are already using it."
+ },
+ "https://dev.to/almighty3d/world-space-quaternion-humanoid-retargeting-mixamo-vroid-vrm-bvh-mmd-in-browser-typescript-3ci1": {
+  "zh_title": "浏览器 TypeScript 实现世界空间四元数人形骨骼重定向（Mixamo、VRoid VRM、BVH、MMD）",
+  "zh_oneliner": "针对 Mixamo、VRoid VRM、MMD 与 BVH 各自骨骼局部轴向不一致的问题，作者分享了一套在浏览器里用世界空间四元数统一做人形动画重定向的 TypeScript 方案。",
+  "en_title": "World-Space Quaternion Humanoid Retargeting (Mixamo, VRoid VRM, BVH, MMD) in Browser TypeScript",
+  "en_oneliner": "A browser TypeScript approach to humanoid animation retargeting using world-space quaternions, unifying the differing local bone axes of Mixamo, VRoid VRM, BVH, and MMD rigs."
+ },
+ "https://dev.to/mozagames/ai-generated-game-art-music-and-voice-packs-what-is-in-our-small-store-and-the-limits-3eo0": {
+  "zh_title": "AI 生成的游戏美术、音乐与语音素材包：我们小店里有什么，又有哪些局限",
+  "zh_oneliner": "一支用 AI 做 HTML5 小游戏的团队在做了 210 款游戏后，把剩余的背景、音乐与 UI 素材打包成小店出售，并坦承这类 AI 素材包的实际局限。",
+  "en_title": "AI-generated game art, music and voice packs: what is in our small store, and the limits",
+  "en_oneliner": "After shipping 210 small HTML5 games made with AI, one team packaged its leftover backgrounds, music, and UI into a small asset store and lays out the limits of such AI-generated packs."
  }
 }
