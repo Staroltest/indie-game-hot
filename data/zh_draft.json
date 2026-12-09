@@ -47830,5 +47830,23 @@
   "zh_oneliner": "传奇漫画家弗兰克·米勒于 12 月 6 日逝世，享年 69 岁，文章回顾其创作生涯。",
   "en_title": "Frank Miller, In Light And Darkness",
   "en_oneliner": "Legendary comic book artist Frank Miller died on December 6 at age 69, and the piece looks back on his career."
+ },
+ "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked": {
+  "zh_title": "又一款推理与翻译的文字游戏让我上头：《The Archives of Trevosa》",
+  "zh_oneliner": "《The Archives of Trevosa》把破译神秘文献做成乐趣，看着自己推敲出的译文出现在多份档案里格外上头。",
+  "en_title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
+  "en_oneliner": "The Archives of Trevosa makes deciphering mysterious documents fun, especially seeing your own tentative translations appear across multiple records."
+ },
+ "https://www.eurogamer.net/gta-6-online-summer-2027": {
+  "zh_title": "据报 GTA 6 Online 最早也要到 2027 年夏季，不像 GTA 5 和《荒野大镖客 2》那样快速推出",
+  "zh_oneliner": "新报告称 GTA 6 的线上模式最早要到 2027 年夏季才会上线，节奏明显慢于前作。",
+  "en_title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+  "en_oneliner": "A new report says GTA 6 Online will not launch until summer 2027 at the earliest, a much slower rollout than its predecessors."
+ },
+ "https://www.blendernation.com/2026/12/09/create-data-visualizations-with-geometry-nodes": {
+  "zh_title": "用 Geometry Nodes 创建数据可视化",
+  "zh_oneliner": "Ryan King Art 在 Blender 教程中用几何节点做加州人口地图的 3D 动画，并用 Krita 处理贴图。",
+  "en_title": "Create Data Visualizations with Geometry Nodes",
+  "en_oneliner": "Ryan King Art shows how to build a 3D California population map animation with Geometry Nodes in Blender, using Krita to edit the texture."
  }
 }
