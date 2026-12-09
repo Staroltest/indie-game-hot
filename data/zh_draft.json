@@ -47914,5 +47914,11 @@
   "zh_oneliner": "开发者为浏览器小游戏 Sweepy Pit 新增按颜色分拣的玩法，并分享如何用很少的代码实现这一模式。",
   "en_title": "One colour per bag: adding a ball-sorting mode to a browser vacuum game in 53 lines",
   "en_oneliner": "The developer of browser game Sweepy Pit added a colour-sorting mode and shares how it was implemented in very little code."
+ },
+ "https://store.steampowered.com/news/298269": {
+  "zh_title": "《Team Fortress 2》更新发布",
+  "zh_oneliner": "Valve 为《Team Fortress 2》推送了小更新，修复了节日饰品模型不显示、飞斧投掷失效及 Pyro 嘲讽音效等问题，其中一处修复来自社区贡献。",
+  "en_title": "Team Fortress 2 Update Released",
+  "en_oneliner": "Valve shipped a small Team Fortress 2 update fixing Festivizer models not drawing, a Festivized Flying Guillotine throw issue, and Pyro taunt sound problems, with one fix contributed by the community."
  }
 }
