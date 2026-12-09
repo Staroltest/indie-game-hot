@@ -47872,5 +47872,11 @@
   "zh_oneliner": "太空战斗作品 Fate of the Galaxy 更新至 2.0.4，新增护航机型与联机合作任务，并调整多艘舰船与语音人格。",
   "en_title": "Fate of the Galaxy Version 2.0.4 is Released!",
   "en_oneliner": "Fate of the Galaxy version 2.0.4 adds a new escort craft and a co-op multiplayer mission, alongside ship updates and new voice personas."
+ },
+ "https://dev.to/gamingirdb_ir/mnbi-khmyb-z-frkhwnyhy-trsym-ykh-bzy-strtjy-t-fdy-khly-gwshy-4kb2": {
+  "zh_title": "稀缺的资源：从一款策略游戏的绘制调用到手机的空余空间",
+  "zh_oneliner": "作者借游戏开发者论坛与手游玩家反馈两例谈资源瓶颈，指出帧率问题常源于绘制调用过多而非游戏逻辑，建议先测量真实开销再决定换引擎或删游戏。",
+  "en_title": "Scarce Resources: From a Strategy Game's Draw Calls to Free Space on a Phone",
+  "en_oneliner": "Drawing on a game developer forum and feedback from mobile players, the author argues that frame-rate problems often come from too many draw calls rather than game logic, and advises measuring the real cost before switching engines or deleting a game."
  }
 }
