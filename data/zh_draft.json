@@ -46294,5 +46294,35 @@
   "zh_oneliner": "非工程师作者用AI智能体团队开发iPhone拆除解谜游戏《BOOMOLE》，分享其零图片、零音乐文件且由AI生成并试玩100关的做法。",
   "en_title": "Zero Image Files, Zero Music Files: An iPhone Game Where AI Built and Playtested 100 Stages",
   "en_oneliner": "A non-engineer author built the iPhone demolition puzzle BOOMOLE with a team of AI agents, sharing how it ships with zero image and music files and 100 AI-built, AI-playtested stages."
+ },
+ "https://www.youxituoluo.com/535133.html": {
+  "zh_title": "9B小模型24小时打通《赛博朋克2077》，游戏代肝要失业了？",
+  "zh_oneliner": "开源小模型 Lumine 2 仅靠识别屏幕画面与模拟键鼠操作，便在约 24 小时内通关《赛博朋克2077》主线，引发对游戏代练与反作弊前景的讨论。",
+  "en_title": "A 9B Small Model Beat Cyberpunk 2077 in 24 Hours — Are Paid Grinding Services Finished?",
+  "en_oneliner": "The open-source Lumine 2 model cleared the Cyberpunk 2077 main story in about 24 hours using only screen vision and simulated keyboard and mouse input, sparking debate about the future of paid grinding and anti-cheat."
+ },
+ "https://dev.to/kanchaishaoxia/blending-a-prior-with-live-pick-rates-in-a-no-account-daily-trivia-game-2kk5": {
+  "zh_title": "在免账号每日问答游戏中融合先验分布与实时选择率",
+  "zh_oneliner": "文章探讨稀有答案游戏如何用先验分布平滑早期样本不足时的玩家选择率，避免公布的百分比既不稳定又反过来扭曲计分。",
+  "en_title": "Blending a prior with live pick rates in a no-account daily trivia game",
+  "en_oneliner": "The post explores using a prior to smooth player pick rates in a rarest-answer game while samples are still small, so published percentages stay stable without distorting scores."
+ },
+ "https://www.youxituoluo.com/535132.html": {
+  "zh_title": "一人AI研运、4天卖出约7万份，这款“挖矿”游戏火了",
+  "zh_oneliner": "一人开发并以 AI 辅助运营的独立游戏《Lost Bitcoin》发售四天卖出约七万份，最高同时在线超过一万六千人。",
+  "en_title": "Solo AI-Assisted Development, About 70,000 Copies in Four Days: This \"Mining\" Game Took Off",
+  "en_oneliner": "The solo-developed, AI-assisted indie game Lost Bitcoin sold about 70,000 copies in four days after launch, peaking at over 16,000 concurrent players."
+ },
+ "https://dev.to/martin_ronald_b287554ced9/how-to-keep-2d-sprite-sheet-frames-aligned-in-godot-4-and-unity-4ij9": {
+  "zh_title": "如何在 Godot 4 与 Unity 中保持 2D 精灵表帧对齐",
+  "zh_oneliner": "教程讲解逐帧排查精灵表动画抖动的方法，重点检查帧尺寸、锚点与根节点位置是否保持一致。",
+  "en_title": "How to Keep 2D Sprite Sheet Frames Aligned in Godot 4 and Unity",
+  "en_oneliner": "This tutorial walks through diagnosing sprite sheet animation jitter frame by frame, focusing on consistent frame sizes, pivots, and root positions."
+ },
+ "https://www.gcores.com/articles/223305": {
+  "zh_title": "《末世神枪》现已登陆 PC、PlayStation 5 与 Xbox Series X|S",
+  "zh_oneliner": "Eschatology Entertainment 的首作类魂 FPS《末世神枪》已登陆 PC 与主机平台，支持单人及双人合作游玩。",
+  "en_title": "《末世神枪》 Is Now Available on PC, PlayStation 5, and Xbox Series X|S",
+  "en_oneliner": "Eschatology Entertainment's debut soulslike FPS 《末世神枪》 has launched on PC and consoles, supporting both solo and two-player co-op play."
  }
 }
