@@ -47272,5 +47272,29 @@
   "zh_oneliner": "Naavik 梳理 AI 辅助反编译与逆向的兴起如何改变游戏移植与复刻的成本结构，对考虑多平台发行的团队有参考价值。",
   "en_title": "How AI Is Rewriting the Game Porting Playbook",
   "en_oneliner": "Naavik examines how AI-assisted decompilation and reverse engineering are changing the economics of game porting and multi-platform releases."
+ },
+ "https://dev.to/mindfeedlab/your-brain-runs-netcode-prediction-interpolation-and-the-100-ms-you-never-notice-55nj": {
+  "zh_title": "你的大脑也在跑网络同步代码：预测、插值与那察觉不到的 100 毫秒",
+  "zh_oneliner": "文章借多人游戏里收到的状态总是已经过时这一核心难题，讲解预测与插值如何掩盖几十毫秒的网络延迟，让联机画面看起来流畅自然。",
+  "en_title": "Your Brain Runs Netcode: Prediction, Interpolation and the 100 ms You Never Notice",
+  "en_oneliner": "Using the core multiplayer problem that received state is always already out of date, the article explains how prediction and interpolation hide tens of milliseconds of network latency so online play feels smooth and natural."
+ },
+ "https://dev.to/darrellbest/godot-4-audio-bus-tutorial-a-hull-loop-under-the-floor-and-a-sonar-ping-that-stays-on-top-3e7a": {
+  "zh_title": "Godot 4 音频总线教程：让船体底噪沉在底层、声呐 ping 浮在上层",
+  "zh_oneliner": "教程用 Godot 4 的音频总线分层处理水下场景，把持续的船体轰鸣与低频隆隆声压到底层，同时让声呐等信号音清晰地浮在上面。",
+  "en_title": "Godot 4 audio bus tutorial: a hull loop under the floor and a sonar ping that stays on top",
+  "en_oneliner": "The tutorial uses Godot 4 audio buses to layer an underwater scene, pushing the constant hull hum and low rumble into the bed while keeping signal sounds like sonar pings clear on top."
+ },
+ "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games": {
+  "zh_title": "Sony 给发行商设下新 PlayStation 游戏光盘订购截止期",
+  "zh_oneliner": "Sony 要求发行商在 2027 年 12 月 1 日前订购新 PlayStation 游戏的光盘，并仍计划于 2028 年 1 月停止实体盘生产，实体发行窗口正在收紧。",
+  "en_title": "Sony issues deadline for publishers to order discs for new PlayStation games",
+  "en_oneliner": "Sony has told publishers to order discs for new PlayStation games by December 1, 2027, and still plans to end physical production by January 2028, tightening the window for physical releases."
+ },
+ "https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced": {
+  "zh_title": "《Gran Turismo 7》Spec IV 第二部分今日上线，Playerbase 获胜者公布",
+  "zh_oneliner": "《Gran Turismo 7》Spec IV 第二部分今日推出，带来新车辆与新挑战，官方同时公布了 Playerbase 活动的获胜者。",
+  "en_title": "Gran Turismo 7 Spec IV (Part 2) launches today, The Playerbase winner announced",
+  "en_oneliner": "Gran Turismo 7 Spec IV Part 2 arrives today with new cars and fresh challenges, and the official blog also announces the winner of The Playerbase."
  }
 }
