@@ -46198,5 +46198,47 @@
   "zh_oneliner": "Steam 公布2026年12月首周全球销量榜，《战锤40K：战争黎明4》登顶，《赛博朋克2077》紧随其后。",
   "en_title": "Steam Weekly Top Sellers: Warhammer 40K: Dawn of War IV Tops the Chart | First Week of December 2026",
   "en_oneliner": "Steam released its global top sellers for the first week of December 2026, led by Warhammer 40K: Dawn of War IV with Cyberpunk 2077 close behind."
+ },
+ "https://www.gcores.com/articles/223281": {
+  "zh_title": "节目继续，体验更新：GPASS冬季特惠正式开启！",
+  "zh_oneliner": "机核公布 GPASS 冬季特惠与新一季会员节目安排，包含《游戏帝国》第三季等游戏文化内容更新。",
+  "en_title": "Shows Continue, Experience Updated: GPASS Winter Promotion Officially Begins",
+  "en_oneliner": "Gcores announced a GPASS winter promotion and its new season of member programs, including the third season of Game Empire and other game-culture shows."
+ },
+ "https://dev.to/octopus_si/gable-guardians-revisited-whats-next-for-gable-dec-2026-on-chain-audit-30kh": {
+  "zh_title": "Gable Guardians 再访：$GABLE 下一步与 2026 年 12 月链上审计",
+  "zh_oneliner": "一篇为赏金任务撰写的分析回顾了 Solana 上像素风 MMORPG《Gable Guardians》的版本进展、活动与代币经济设计。",
+  "en_title": "Gable Guardians Revisited: What's Next for $GABLE? (Dec 2026 On-Chain Audit)",
+  "en_oneliner": "An analysis written for a bounty task reviews the version progress, events, and token-economy design of Gable Guardians, a pixel-art MMORPG on Solana."
+ },
+ "https://dev.to/jolycky/daily-mix-my-first-reddit-game-built-for-reddits-game-of-the-day-hackathon-2ld3": {
+  "zh_title": "Daily Mix：为 Reddit 每日游戏黑客松打造的首款 Reddit 游戏",
+  "zh_oneliner": "开发者分享了在 Reddit 帖子内运行的每日调色小游戏《Daily Mix》，玩家需在有限滴数内调出当日目标颜色并与社区比拼接近程度。",
+  "en_title": "Daily Mix: my first Reddit game, built for Reddit's Game of the Day Hackathon",
+  "en_oneliner": "A developer shares Daily Mix, a daily color-mixing game that runs inside a Reddit post, where players use a limited number of drops to match the day's target color and compare results with the community."
+ },
+ "https://dev.to/joshua_isla_560439b549285/magicdream-unwritten-free-browser-mmorpg-gameplay-3-5c66": {
+  "zh_title": "《MagicDream: Unwritten》免费浏览器 MMORPG 实机演示 #3",
+  "zh_oneliner": "一段实机视频展示了可在手机与电脑浏览器中直接游玩的免费 3D 沙盒 MMORPG《MagicDream: Unwritten》。",
+  "en_title": "MagicDream: Unwritten - Free Browser MMORPG Gameplay #3",
+  "en_oneliner": "A gameplay video shows MagicDream: Unwritten, a free 3D sandbox MMORPG that can be played directly in a phone or computer browser."
+ },
+ "http://www.gamelook.com.cn/2026/12/608262": {
+  "zh_title": "AI 把 Steam 塞爆之后，V 社开始查作业：最低配置写不全，别想过审",
+  "zh_oneliner": "有独立开发者发现 Steam 商店页的硬件规格已改为必填项，Valve 正在收紧新游戏提交时的配置信息审核。",
+  "en_title": "After AI Flooded Steam, Valve Starts Checking Homework: Incomplete Minimum Specs Will Not Pass Review",
+  "en_oneliner": "Indie developers have noticed that hardware specifications on Steam store pages are now mandatory, as Valve tightens its review of configuration information for new game submissions."
+ },
+ "http://www.gamelook.com.cn/2026/12/608280": {
+  "zh_title": "公测后首波大改！蛮啾《蓝色星原》发长信：减负、优化与免费时装全安排",
+  "zh_oneliner": "蛮啾网络公布《蓝色星原：旅谣》公测后的首轮调整计划，重点包括降低日常负担、性能优化与免费时装。",
+  "en_title": "First Major Post-Beta Changes: Manjuu's Blue Star Origin Sends a Long Letter on Burden Reduction, Optimization, and Free Outfits",
+  "en_oneliner": "Manjuu announced the first round of post-beta adjustments for Blue Star Origin: Journeys, focusing on reducing daily grind, performance optimization, and free outfits."
+ },
+ "http://www.gamelook.com.cn/2026/12/608263": {
+  "zh_title": "首测前先道歉？库洛《不完全燃烧》自曝短板，用坦诚换信任",
+  "zh_oneliner": "库洛游戏在多人动作游戏《不完全燃烧》首测前发布制作人手信，主动说明当前版本的不足并争取玩家理解。",
+  "en_title": "Apologizing Before the First Test? Kuro Games' Incomplete Combustion Admits Its Shortcomings to Earn Trust Through Candor",
+  "en_oneliner": "Before the first test of its multiplayer action game Incomplete Combustion, Kuro Games published a producer letter candidly explaining the current version's shortcomings and asking for players' understanding."
  }
 }
