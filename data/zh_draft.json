@@ -46132,5 +46132,23 @@
   "zh_oneliner": "《军团要塞 2》推送新更新，重启游戏后自动应用，主要内容是修复 Mann vs. Machine 模式的安全问题。",
   "en_title": "Team Fortress 2 Update Released",
   "en_oneliner": "Team Fortress 2 has received an update that applies automatically on restart, mainly fixing security issues in Mann vs. Machine mode."
+ },
+ "https://www.gcores.com/articles/223283": {
+  "zh_title": "近四年超200家游戏工作室倒闭，89%位于欧美",
+  "zh_oneliner": "分析师 Amir Satvat 的统计显示，近四年关闭的逾 200 家工作室近九成位于欧美，倒闭的平均是运营十年、约 58 人的团队，亚洲同期关闭数量明显更少。",
+  "en_title": "Over 200 Game Studios Closed in Nearly Four Years, 89% in Europe and North America",
+  "en_oneliner": "Analyst Amir Satvat's tally shows nearly nine in ten of the 200-plus studios closed over the past four years were in Europe or North America, typically decade-old teams of about 58 people, while closures in Asia were far fewer."
+ },
+ "https://www.gcores.com/articles/223280": {
+  "zh_title": "光速关服：原《魔兽世界》首席设计师打造的《Arkheron》宣布年末关服",
+  "zh_oneliner": "Rob Pardo 联合创立的 Bonfire Studios 宣布，开发约六年、融资 8000 万美元的 PvPvE 游戏《Arkheron》将在上线 35 天后于年末停服，工作室同步关闭并为玩家全额退款。",
+  "en_title": "Arkheron, from former World of Warcraft lead designer Rob Pardo, to shut down at year-end",
+  "en_oneliner": "Bonfire Studios, co-founded by Rob Pardo, will close its PvPvE game Arkheron at year-end just 35 days after launch and shut the studio, refunding players in full after roughly six years and $80 million of development."
+ },
+ "https://dev.to/aguro_key/the-20-minute-checklist-i-run-before-every-roblox-update-22n3": {
+  "zh_title": "每次 Roblox 更新前我都会跑的 20 分钟检查清单",
+  "zh_oneliner": "一位 Roblox 开发者分享发布前约二十分钟的例行检查，专抓那些人人都以为查过的小问题，并从全新服务器和新玩家视角开始验证。",
+  "en_title": "The 20-minute checklist I run before every Roblox update",
+  "en_oneliner": "A Roblox developer shares a roughly twenty-minute pre-release checklist that catches the small issues everyone meant to check, starting from a fresh server and a new player's view."
  }
 }
