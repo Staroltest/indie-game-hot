@@ -46150,5 +46150,53 @@
   "zh_oneliner": "一位 Roblox 开发者分享发布前约二十分钟的例行检查，专抓那些人人都以为查过的小问题，并从全新服务器和新玩家视角开始验证。",
   "en_title": "The 20-minute checklist I run before every Roblox update",
   "en_oneliner": "A Roblox developer shares a roughly twenty-minute pre-release checklist that catches the small issues everyone meant to check, starting from a fresh server and a new player's view."
+ },
+ "https://www.gcores.com/articles/223282": {
+  "zh_title": "暴雪嘉年华将于2028年回归，2027年举行线上发布会",
+  "zh_oneliner": "暴雪确认嘉年华将于2028年11月重返安纳海姆，2027年上半年先以开发者主导的线上节目分享各团队新动态。",
+  "en_title": "BlizzCon Returns in 2028, With an Online Showcase Planned for 2027",
+  "en_oneliner": "Blizzard confirmed BlizzCon will return to Anaheim in November 2028, preceded by developer-led online shows in the first half of 2027."
+ },
+ "https://www.gcores.com/articles/223288": {
+  "zh_title": "《罗马帝国II》正式公布，将于2027年发售",
+  "zh_oneliner": "Kalypso Media 公布融合战术战斗的历史城市建设新作，玩家要把小聚落经营成繁荣的地中海大都市，计划2027年发售。",
+  "en_title": "Roman Empire II Officially Announced, Launching in 2027",
+  "en_oneliner": "Kalypso Media announced a historical city-builder blending tactical battles, where players grow a small settlement into a Mediterranean metropolis, due in 2027."
+ },
+ "http://www.gamelook.com.cn/2026/12/608227": {
+  "zh_title": "不抽卡怎么玩？《无限大》在尝试另一种版本答案",
+  "zh_oneliner": "GameLook 观察《无限大》试图跳出抽卡二游的饱和套路，探索不被卡池牵制的养成与版本设计。",
+  "en_title": "How Do You Play Without Gacha? 《无限大》 Tries a Different Answer",
+  "en_oneliner": "GameLook examines how 《无限大》 tries to break from saturated gacha-game formulas and card-pool-driven progression."
+ },
+ "http://www.gamelook.com.cn/2026/12/608246": {
+  "zh_title": "游戏成AI+图形学落地样本？图形学顶会揭示最新应用案例",
+  "zh_oneliner": "GameLook 报道图形学顶会上的 AI 应用案例，游戏正成为 AI 与图形学结合落地的典型场景。",
+  "en_title": "Games as a Testbed for AI Plus Graphics? Top Graphics Conference Reveals Latest Use Cases",
+  "en_oneliner": "GameLook reports on AI use cases at a top graphics conference, with games emerging as a prime proving ground for AI-driven graphics."
+ },
+ "https://dev.to/franklinai/one-prompt-three-very-different-browser-games-38b7": {
+  "zh_title": "一个提示词，三款截然不同的浏览器游戏",
+  "zh_oneliner": "作者用同一提示词让三个不同档位的 AI 模型各做一款浏览器钉板街机游戏，对比生成结果的差异。",
+  "en_title": "One Prompt, Three Very Different Browser Games",
+  "en_oneliner": "The author gave three AI model tiers the same prompt to build a browser peg-board arcade game and compared how differently they turned out."
+ },
+ "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-0-here-are-the-full-patch-notes": {
+  "zh_title": "《Pokémon Pokopia》更新至3.0.0版，完整补丁说明公布",
+  "zh_oneliner": "《Pokémon Pokopia》推出3.0.0版更新，紧随第二弹扩展票内容之后，官方公布了全部新增功能。",
+  "en_title": "Pokémon Pokopia Updated To Version 3.0.0, Here Are The Full Patch Notes",
+  "en_oneliner": "Pokémon Pokopia has been updated to version 3.0.0 following its second Expansion Pass content, with the full list of new features now available."
+ },
+ "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-here-are-the-patch-notes": {
+  "zh_title": "《塞尔达传说：王国之泪》1.5.0版更新上线，补丁说明公布",
+  "zh_oneliner": "《王国之泪》在 Switch 2 上推出1.5.0版小更新，为游戏文本新增泰语支持。",
+  "en_title": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes",
+  "en_oneliner": "Tears of the Kingdom received a small version 1.5.0 update on Switch 2 that adds Thai language support for in-game text."
+ },
+ "https://www.gcores.com/articles/223287": {
+  "zh_title": "Steam周销量排行榜：《战锤40K：战争黎明4》登顶 | 2026年12月第1周",
+  "zh_oneliner": "Steam 公布2026年12月首周全球销量榜，《战锤40K：战争黎明4》登顶，《赛博朋克2077》紧随其后。",
+  "en_title": "Steam Weekly Top Sellers: Warhammer 40K: Dawn of War IV Tops the Chart | First Week of December 2026",
+  "en_oneliner": "Steam released its global top sellers for the first week of December 2026, led by Warhammer 40K: Dawn of War IV with Cyberpunk 2077 close behind."
  }
 }
