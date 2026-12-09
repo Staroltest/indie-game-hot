@@ -46666,5 +46666,41 @@
   "zh_oneliner": "一位独立开发者公开冬季日历益智应用 Snowlings 上线首周的 94 次设备获取数据，其中约九成来自 Google Play 自身的浏览与搜索。",
   "en_title": "A Solo Android Game Launch in Numbers: The First Week on Play",
   "en_oneliner": "A solo developer shares first-week numbers for the winter calendar puzzle app Snowlings: 94 device acquisitions, about 90% from Google Play browsing and search."
+ },
+ "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away": {
+  "zh_title": "据报索尼为新 PlayStation 游戏订购光盘设下不到一年的截止期限",
+  "zh_oneliner": "据报发行商与开发者订购新 PlayStation 游戏光盘的期限为 2027 年 12 月 1 日，此后新作预计只提供数字版，对实体发行计划有直接影响。",
+  "en_title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+  "en_oneliner": "Publishers and developers reportedly have until 1 December 2027 to order discs for new PlayStation games, after which new releases are expected to be digital only, directly affecting physical release plans."
+ },
+ "https://www.pocketgamer.biz/pg-connects-london-indie-expo-tickets-absurd-value-offer-alert": {
+  "zh_title": "PG Connects London 独立游戏展区门票推出超值优惠",
+  "zh_oneliner": "PG Connects London 将于 1 月 18 日回归，其独立游戏展区门票正推出优惠，适合计划参展或寻找合作机会的独立团队关注。",
+  "en_title": "PG Connects London indie expo tickets absurd value offer alert",
+  "en_oneliner": "PG Connects London returns on 18 January, and tickets for its indie expo are on special offer, worth a look for indie teams planning to exhibit or seek partners."
+ },
+ "http://www.chuapp.com/article/291828.html": {
+  "zh_title": "触乐夜话：要是现实中健身也和游戏里一样就好了",
+  "zh_oneliner": "触乐夜话借《GTA6》中细致的健身系统，聊起现实锻炼若能像游戏里那样反馈明确、乐趣十足该有多好。",
+  "en_title": "Chuapp Night Talk: If Real-Life Fitness Worked Like It Does in Games",
+  "en_oneliner": "Chuapp's night talk uses the detailed fitness system in GTA 6 to muse on how good it would be if real-life exercise gave the same clear feedback and fun as it does in games."
+ },
+ "https://www.yystv.cn/p/14728": {
+  "zh_title": "谁会想到，《守望先锋》能这样度过自己的十周年",
+  "zh_oneliner": "游研社回顾《守望先锋》十周年：OWCS 全球总决赛落幕之际，暴雪去掉名称中的“2”、重置赛季编号并大幅扩充英雄阵容。",
+  "en_title": "Who Would Have Thought Overwatch Would Mark Its Tenth Anniversary Like This",
+  "en_oneliner": "YYSTV looks back on Overwatch's tenth anniversary, as the OWCS global final wraps up and Blizzard drops the '2' from the name, resets season numbering, and greatly expands the hero roster."
+ },
+ "https://mcvuk.com/business-news/interview-g5s-ceo-vlad-suglobov": {
+  "zh_title": "【访谈】G5 首席执行官 Vlad Suglobov",
+  "zh_oneliner": "MCV/Develop 在 G5 成立 25 周年之际专访其首席执行官 Vlad Suglobov，谈这家休闲免费游戏开发发行商的业务布局。",
+  "en_title": "[Interview] G5’s CEO, Vlad Suglobov",
+  "en_oneliner": "MCV/Develop interviews G5 CEO Vlad Suglobov as the casual free-to-play developer and publisher marks 25 years in business, discussing how the company is structured."
+ },
+ "https://www.blendernation.com/2026/12/09/click-joints-0-1-4-smarter-joint-placement": {
+  "zh_title": "Click Joints 0.1.4：更智能的关节放置",
+  "zh_oneliner": "免费 Blender 插件 Click Joints 发布 0.1.4 版，可在点击处为模型切出可打印的球关节，并自动把关节放到肢体中段。",
+  "en_title": "Click Joints 0.1.4: smarter joint placement",
+  "en_oneliner": "The free Blender add-on Click Joints reaches version 0.1.4, cutting printable ball joints into a figure where you click and now placing each joint in the middle of the limb."
  }
 }
