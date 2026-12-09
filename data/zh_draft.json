@@ -46588,5 +46588,47 @@
   "zh_oneliner": "微信推出可接入 AI 工具的「小游戏开发者助手」Skill，覆盖创意、试玩、上线到运营全链路，并附常用提示词与生态扶持指引，帮助开发者降低创作门槛。",
   "en_title": "\"WeChat Mini Game Developer Assistant\" Skill Is Ready: From a One-Sentence Idea to Launch",
   "en_oneliner": "WeChat has launched a \"Mini Game Developer Assistant\" Skill that plugs into AI tools and covers the full path from idea and playtesting to launch and operations, with common prompts and ecosystem support guidance to lower the barrier for developers."
+ },
+ "https://indienova.com/indie-game-news/the-game-awards-2026-winners": {
+  "zh_title": "TGA 2026 获奖&提名名单",
+  "zh_oneliner": "indienova 汇总 TGA 2026 获奖与提名名单，附颁奖典礼时间与往年名单链接，供开发者关注年度奖项动向。",
+  "en_title": "TGA 2026 Winners and Nominees List",
+  "en_oneliner": "indienova rounds up the TGA 2026 winners and nominees, with ceremony timing and links to past years' lists for developers tracking the annual awards."
+ },
+ "https://dev.to/thewizardaaps/how-we-built-a-22-country-game-deal-32-server-outage-radar-on-nodejs-22-ssr-firestore-1fnk": {
+  "zh_title": "我们如何用 Node.js 22 SSR + Firestore 打造覆盖 22 国的游戏优惠与 32 台服务器故障雷达",
+  "zh_oneliner": "作者复盘一款聚合 22 国游戏价格与服务器状态的工具，分享 Node.js 22 SSR 与 Firestore 的架构取舍。",
+  "en_title": "How We Built a 22-Country Game Deal & 32-Server Outage Radar on Node.js 22 SSR + Firestore",
+  "en_oneliner": "The author breaks down building a tool aggregating game prices across 22 countries and server status, sharing Node.js 22 SSR and Firestore architecture trade-offs."
+ },
+ "https://dev.to/futuretechlc/i-built-a-detective-puzzle-game-set-in-1995-egypt-and-now-google-wants-real-people-to-open-it-232": {
+  "zh_title": "我做了一款以 1995 年埃及为背景的侦探解谜游戏，现在 Google 要求真人来打开它",
+  "zh_oneliner": "一位埃及独立开发者分享点选式侦探解谜游戏 File 13 进入 Google Play 封闭测试的经历与上架门槛。",
+  "en_title": "I built a detective puzzle game set in 1995 Egypt, and now Google wants real people to open it",
+  "en_oneliner": "A solo developer from Egypt shares how the point-and-click detective puzzle game File 13 reached Google Play closed testing and its release hurdles."
+ },
+ "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions": {
+  "zh_title": "《午夜之南》将被奥巴马的媒体公司 Higher Ground Productions 改编为电视剧",
+  "zh_oneliner": "Compulsion Games 的《午夜之南》将由奥巴马夫妇创办的 Higher Ground Productions 制作电视剧版，游戏 IP 影视化再添一例。",
+  "en_title": "South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions",
+  "en_oneliner": "Compulsion Games' South of Midnight is being adapted for television by Higher Ground Productions, the company founded by Barack and Michelle Obama."
+ },
+ "https://dev.to/antgamesai/opengames-stopping-ai-coding-agents-from-shipping-primitive-browser-game-slop-42jp": {
+  "zh_title": "OpenGames：阻止 AI 编程代理交付粗糙的浏览器游戏垃圾",
+  "zh_oneliner": "文章剖析 AI 编程代理从零做浏览器游戏时的常见失败模式，并提出 OpenGames 的约束思路。",
+  "en_title": "OpenGames: Stopping AI Coding Agents From Shipping Primitive Browser Game Slop",
+  "en_oneliner": "The post dissects common failure modes when AI coding agents build browser games from scratch and proposes OpenGames as a set of constraints."
+ },
+ "https://dev.to/_6113e847c27e588598b50/how-i-score-a-fortnite-quiz-with-more-than-one-right-answer-1fjm": {
+  "zh_title": "我如何为一道有多个正确答案的 Fortnite 问答题计分",
+  "zh_oneliner": "作者介绍 Fort Krillion 中多答案问答的计分设计，分享为不同正确答案赋予差异化分值的思路。",
+  "en_title": "How I score a Fortnite quiz with more than one right answer",
+  "en_oneliner": "The author explains scoring design for quiz questions with multiple correct answers in Fort Krillion, assigning different values to different answers."
+ },
+ "https://dev.to/mayankkuthar/teaching-a-snake-to-survive-building-and-tuning-a-slitherio-bot-from-its-own-death-traces-231m": {
+  "zh_title": "教一条蛇活下去：用它自己的死亡轨迹构建并调优 slither.io 机器人",
+  "zh_oneliner": "作者分享用死亡轨迹数据训练 slither.io 机器人的过程，目标是让它像高手一样防守、耐心发育并择机进攻。",
+  "en_title": "Teaching a Snake to Survive: Building and Tuning a slither.io Bot from Its Own Death Traces",
+  "en_oneliner": "The author shares training a slither.io bot from its own death traces so it defends, grows patiently, and attacks only when the odds favor it."
  }
 }
