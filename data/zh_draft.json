@@ -46732,5 +46732,65 @@
   "zh_oneliner": "开发者复盘一次 Unity 小游戏本地化的教训：真正费时的不是翻译，而是先把散落在数百个预制体和场景中的文本完整提取出来。",
   "en_title": "Unity localization: I spent three days copying strings out of prefabs and scenes by hand",
   "en_oneliner": "A developer recounts localizing a small Unity game and finding the hard part was not translation, but first extracting text scattered across hundreds of prefabs and scenes."
+ },
+ "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027": {
+  "zh_title": "《Ardenfall》将于 2027 年 1 月开启抢先体验，主打 Morrowind 式世界与会评判玩家的 NPC",
+  "zh_oneliner": "这款致敬 Morrowind 的开放世界 RPG 将在 2027 年 1 月进入抢先体验，NPC 会对玩家行为作出评判，敌人 AI 也更讲究策略。",
+  "en_title": "Ardenfall, with its Morrowind-like world full of judgy NPCs and clever baddies, makes its way into early access in January 2027",
+  "en_oneliner": "This Morrowind-inspired open-world RPG enters early access in January 2027, with NPCs that judge player behavior and enemy AI designed to fight more cleverly."
+ },
+ "https://80.lv/articles/grab-this-free-spider-verse-inspired-comic-shader-for-blender": {
+  "zh_title": "免费领取一款受《蜘蛛侠：平行宇宙》启发的 Blender 漫画风着色器",
+  "zh_oneliner": "艺术家 Tawan Sunflower 免费分享了这款漫画风格着色器，以此致敬该系列电影背后的美术团队。",
+  "en_title": "Grab This Free Spider-Verse-Inspired Comic Shader for Blender",
+  "en_oneliner": "Artist Tawan Sunflower shared this comic-style shader for free as a tribute to the art teams behind the Spider-Verse films."
+ },
+ "https://80.lv/articles/obamas-higher-ground-will-make-a-south-of-midnight-based-tv-series": {
+  "zh_title": "奥巴马夫妇的 Higher Ground 将把《South of Midnight》改编成电视剧",
+  "zh_oneliner": "Higher Ground 计划将 Compulsion Games 2025 年的作品改编为剧集，延续游戏 IP 向影视跨界的趋势。",
+  "en_title": "Obamas' Higher Ground Will Make a South of Midnight-Based TV Series",
+  "en_oneliner": "Higher Ground plans to adapt Compulsion Games' 2025 title into a TV series, continuing the trend of game IP crossing into film and television."
+ },
+ "https://dev.to/statementdrop/tracking-a-roblox-rpg-with-a-community-wiki-46-heroes-7-codes-and-a-sources-policy-lpp": {
+  "zh_title": "用社区 Wiki 追踪一款 Roblox RPG：46 位英雄、7 个兑换码与来源规范",
+  "zh_oneliner": "作者介绍如何用社区 Wiki 系统记录 Anime Pixel Legends 频繁更新的兑换码、英雄平衡与版本变化，并制定信息来源规范。",
+  "en_title": "Tracking a Roblox RPG With a Community Wiki: 46 Heroes, 7 Codes, and a Sources Policy",
+  "en_oneliner": "The author explains how a community wiki systematically tracks Anime Pixel Legends' fast-changing codes, hero balance, and updates under a clear sources policy."
+ },
+ "https://dev.to/echoredgrowth/what-a-small-browser-trivia-game-taught-me-about-answer-matching-4c27": {
+  "zh_title": "一款小型浏览器问答游戏教会我的答案匹配经验",
+  "zh_oneliner": "独立开发者分享制作浏览器问答游戏 Free Krillion Unlimited 时，在模糊答案判定与匹配规则上踩过的坑与解法。",
+  "en_title": "What a small browser trivia game taught me about answer matching",
+  "en_oneliner": "A solo developer shares the pitfalls and solutions encountered in fuzzy answer judging and matching while building the browser trivia game Free Krillion Unlimited."
+ },
+ "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock": {
+  "zh_title": "攻略：《Pokémon Pokopia》如何获得道具搜索升级",
+  "zh_oneliner": "该升级随 2026 年 12 月的 Dazzling Decorations DLC 与 3.0.0 补丁上线，玩家下载更新后即可解锁使用。",
+  "en_title": "Guide: How To Get The Item-Search Upgrade In Pokémon Pokopia",
+  "en_oneliner": "The upgrade arrived with the December 2026 Dazzling Decorations DLC and 3.0.0 patch, and players can unlock it after downloading the update."
+ },
+ "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin": {
+  "zh_title": "攻略：如何开启《Pokémon Pokopia》的 Dazzling Decorations DLC",
+  "zh_oneliner": "这是该作第二个大型 DLC，持有扩展通行证的玩家可从 2026 年 12 月起进入新增内容。",
+  "en_title": "Guide: How To Start The Dazzling Decorations DLC In Pokémon Pokopia",
+  "en_oneliner": "This is the game's second major DLC, and Expansion Pass owners can access the new content starting in December 2026."
+ },
+ "https://dev.to/lion_zhanl_74eb3870e22a92/building-a-cheap-ai-trivia-judge-with-cloudflare-workers-ai-and-edge-caching-amd": {
+  "zh_title": "用 Cloudflare Workers AI 与边缘缓存打造低成本 AI 问答裁判",
+  "zh_oneliner": "作者为浏览器游戏 Unkrillion 搭建了低成本 AI 判定系统，用边缘缓存控制调用开销并为玩家线索打分。",
+  "en_title": "Building a cheap AI trivia judge with Cloudflare Workers AI and edge caching",
+  "en_oneliner": "The author built a low-cost AI judging system for the browser game Unkrillion, using edge caching to control call costs while scoring player clues."
+ },
+ "https://dev.to/dawgin/ten-voxel-basketball-players-in-the-browser-in-about-400-lines-of-webgl-1-3l9e": {
+  "zh_title": "用约 400 行 WebGL 1 代码，在浏览器里渲染十名体素篮球运动员",
+  "zh_oneliner": "浏览器篮球经理游戏 Dawgin 在原有 2D 精灵旁新增 3D 层，用体素模型呈现十名球员、裁判、篮球与双方篮筐。",
+  "en_title": "Ten voxel basketball players in the browser, in about 400 lines of WebGL 1",
+  "en_oneliner": "Browser basketball manager Dawgin adds a 3D layer beside its 2D sprites, rendering ten voxel players, a referee, the ball, and both baskets."
+ },
+ "https://dev.to/playdriftboss/what-our-drift-boss-fan-site-learned-about-keeping-a-one-button-game-guide-useful-33e9": {
+  "zh_title": "我们的 Drift Boss 粉丝站如何让一款单键游戏的攻略保持有用",
+  "zh_oneliner": "粉丝站编辑分享维护单键驾驶游戏攻略的经验，强调先讲清操作方式，再展开技巧细节。",
+  "en_title": "What Our Drift Boss Fan Site Learned About Keeping a One-Button Game Guide Useful",
+  "en_oneliner": "A fan-site editor shares lessons from maintaining guides for a one-button driving game, stressing that controls should be explained before advanced tips."
  }
 }
