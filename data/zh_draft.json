@@ -47296,5 +47296,101 @@
   "zh_oneliner": "《Gran Turismo 7》Spec IV 第二部分今日推出，带来新车辆与新挑战，官方同时公布了 Playerbase 活动的获胜者。",
   "en_title": "Gran Turismo 7 Spec IV (Part 2) launches today, The Playerbase winner announced",
   "en_oneliner": "Gran Turismo 7 Spec IV Part 2 arrives today with new cars and fresh challenges, and the official blog also announces the winner of The Playerbase."
+ },
+ "https://dev.to/itsevilduck/running-ruby-18-game-scripts-on-modern-ruby-without-editing-the-game-hjm": {
+  "zh_title": "不改游戏代码，在现代 Ruby 上跑 Ruby 1.8 游戏脚本",
+  "zh_oneliner": "作者分享如何让 RPG Maker XP 时代的 Ruby 1.8 脚本在现代 Ruby 环境里直接运行，免去逐个改老游戏代码的麻烦，对维护老项目和同人游戏的开发者有参考价值。",
+  "en_title": "Running Ruby 1.8 game scripts on modern Ruby without editing the game",
+  "en_oneliner": "The author shows how Ruby 1.8 scripts from the RPG Maker XP era can run directly on modern Ruby, sparing developers from editing old game code piece by piece when maintaining legacy and fan projects."
+ },
+ "https://dev.to/aplusgamesstudio/version-control-for-game-teams-git-perforce-or-uvcs-394h": {
+  "zh_title": "游戏团队的版本控制怎么选：Git、Perforce 还是 UVCS",
+  "zh_oneliner": "文章按团队规模和资产类型对比三种方案，指出小团队和代码为主的项目适合 Git 加 LFS，大型二进制资产多的项目则更适合 Perforce 一类工具。",
+  "en_title": "Version Control for Game Teams: Git, Perforce or UVCS",
+  "en_oneliner": "The piece compares the three options by team size and asset profile, suggesting Git with LFS for small, code-heavy teams and Perforce-style tools for projects full of large binary assets."
+ },
+ "https://dev.to/debatora/we-put-a-timer-on-arguments-heres-what-dies-first-g3g": {
+  "zh_title": "给辩论加上计时器：最先消失的是什么",
+  "zh_oneliner": "开发者复盘一款竞技辩论游戏的核心设计，把每回合的硬性时限当作玩法支柱，并观察它如何改变玩家的论证方式。",
+  "en_title": "We put a timer on arguments. Here's what dies first.",
+  "en_oneliner": "A developer looks back at making a hard per-turn timer the core mechanic of a competitive debate game, and at how that constraint reshaped the way players argue."
+ },
+ "https://www.pocketgamer.biz/december-2026-collabs-corner": {
+  "zh_title": "2026 年 12 月联动盘点：Fortnite 里的 Drake、Zynga 的环保行动与愤怒的小鸟电影",
+  "zh_oneliner": "PocketGamer.biz 汇总本月手游联动与跨界合作案例，看看大 IP 如何借联动维持热度和用户活跃。",
+  "en_title": "December 2026's Collabs Corner: Drake in Fortnite, Zynga's conservation, Angry Birds prepares for movie, and more",
+  "en_oneliner": "PocketGamer.biz rounds up this month's mobile game crossovers and partnerships, looking at how big IPs use collaborations to stay visible and keep players engaged."
+ },
+ "https://dev.to/iamasadshah/how-i-made-one-2048-board-identical-for-everyone-5hje": {
+  "zh_title": "我如何让所有人玩到同一块 2048 棋盘",
+  "zh_oneliner": "作者介绍每日挑战的确定性生成做法：用日期作种子产生固定的方块序列，让所有玩家在同一天面对完全相同的局面。",
+  "en_title": "How I Made One 2048 Board Identical for Everyone",
+  "en_oneliner": "The author explains a deterministic daily-challenge setup that seeds the tile sequence from the date, so every player faces exactly the same board on a given day."
+ },
+ "https://80.lv/articles/this-breathtaking-scene-with-traditional-japanese-buildings-was-created-using-custom-pcg-tools": {
+  "zh_title": "用自研 PCG 工具打造的日式传统建筑场景惊艳亮相",
+  "zh_oneliner": "艺术家 Candy Yi 分享用 Unreal Engine 和自制程序化生成工具搭建的山间神社场景，展示 PCG 在氛围场景中的用法。",
+  "en_title": "This Breathtaking Scene with Traditional Japanese Buildings Was Created Using Custom PCG Tools",
+  "en_oneliner": "Artist Candy Yi shares a mountain sanctuary scene built in Unreal Engine with custom procedural tools, showing how PCG can serve atmospheric environment work."
+ },
+ "https://dev.to/almighty3d/converting-glb-to-vrm-0x-and-vrm-10-in-browser-typescript-humanoid-bone-mapping-texture-redraw-bom": {
+  "zh_title": "在浏览器里用 TypeScript 把 GLB 转成 VRM 0.x 与 1.0",
+  "zh_oneliner": "文章介绍纯浏览器端的模型转换流程，涵盖人形骨骼映射、纹理重绘和自动绑定，省去装 Unity 和 UniVRM 的步骤。",
+  "en_title": "Converting GLB to VRM 0.x and VRM 1.0 in Browser TypeScript (Humanoid Bone Mapping, Texture Redraw & Auto-Rigging)",
+  "en_oneliner": "The article walks through an all-browser conversion pipeline covering humanoid bone mapping, texture redraw and auto-rigging, skipping the Unity and UniVRM install entirely."
+ },
+ "https://mobilegamer.biz/game-companies-cant-stop-the-flood-of-dodgy-retro-handhelds-sold-through-amazon": {
+  "zh_title": "游戏公司挡不住亚马逊上泛滥的山寨复古掌机",
+  "zh_oneliner": "报道指出亚马逊上大量预装盗版游戏的复古掌机难以根除，背后是平台审核与版权维权都很难覆盖的灰色市场。",
+  "en_title": "Game companies can’t stop the flood of dodgy retro handhelds sold through Amazon",
+  "en_oneliner": "The report argues that retro handhelds preloaded with pirated games keep flooding Amazon because platform moderation and copyright enforcement struggle to cover this grey market."
+ },
+ "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-movie-trailer-features-amy-time-travel-and-references-galore": {
+  "zh_title": "《刺猬索尼克 4》电影预告发布：艾米登场，还有时间旅行",
+  "zh_oneliner": "派拉蒙与 SEGA 放出索尼克第四部电影的首支预告，艾米正式亮相，预告里还埋了大量致敬原作的细节。",
+  "en_title": "Sonic The Hedgehog 4 Movie Trailer Features Amy, Time Travel & References Galore",
+  "en_oneliner": "Paramount and SEGA have released the first trailer for the fourth Sonic movie, introducing Amy and packing in plenty of nods to the games."
+ },
+ "https://store.steampowered.com/news/group/4145017/view/696531338090514086": {
+  "zh_title": "Steam 开发者、发行商与系列特卖工具更新",
+  "zh_oneliner": "Steam 为创作者主页上线新工具，开发者可以直接在自己的主页上举办限时特卖活动，方便集中推广旗下作品。",
+  "en_title": "Updates to Developer, Publisher, and Franchise Sales On Steam",
+  "en_oneliner": "Steam has rolled out new creator homepage tools that let developers run limited-time sale events directly on their own page to promote their catalogue."
+ },
+ "https://80.lv/articles/recreating-angelina-jolie-in-3d-with-metahuman-unreal-engine": {
+  "zh_title": "用 MetaHuman 与 Unreal Engine 在 3D 里重现安吉丽娜·朱莉",
+  "zh_oneliner": "3D 艺术家复盘重做真人肖像的过程，分享多年追求照片级真实感的心得，以及用 XGen 制作碎发的方法。",
+  "en_title": "Recreating Angelina Jolie in 3D with MetaHuman & Unreal Engine",
+  "en_oneliner": "A 3D artist revisits rebuilding a photoreal likeness, sharing lessons from years of chasing realism and how XGen was used for stray hair detail."
+ },
+ "https://dev.to/camphalfbloodquiz/designing-a-personality-quiz-that-doesnt-sort-everyone-into-poseidon-4hco": {
+  "zh_title": "设计一个不会把所有人都分到波塞冬的人格测试",
+  "zh_oneliner": "作者拆解同人性格测试常见的结果扎堆问题，分享如何通过题目与计分设计让结果分布更均衡。",
+  "en_title": "Designing a personality quiz that doesn't sort everyone into Poseidon",
+  "en_oneliner": "The author dissects why fan personality quizzes funnel almost everyone into one result, and how question and scoring design can balance the distribution."
+ },
+ "https://dev.to/almighty3d/decimating-high-poly-sculpted-meshes-hollowing-for-resin-generating-base-sculpt-meshes-in-jio": {
+  "zh_title": "浏览器里减面、掏空与生成基础雕刻网格，对比 ZBrush",
+  "zh_oneliner": "文章对比浏览器工具与 ZBrush 在高模减面、树脂打印掏空等环节的表现，探讨独立团队绕开订阅成本的可能。",
+  "en_title": "Decimating High-Poly Sculpted Meshes, Hollowing for Resin & Generating Base Sculpt Meshes in Browser vs ZBrush",
+  "en_oneliner": "The piece compares browser tools with ZBrush for decimating high-poly sculpts and hollowing models for resin printing, exploring ways indie teams can avoid subscription costs."
+ },
+ "https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks": {
+  "zh_title": "报道：沙特 PIF 或在数周内宣布 EA 与 Savvy Games Group 合并",
+  "zh_oneliner": "据金融时报消息，沙特主权基金可能把 EA 并入其游戏部门 Savvy，交易细节预计在未来几周公布。",
+  "en_title": "Report: Saudi Arabia’s PIF may announce deal to merge EA and Savvy Games Group in coming weeks",
+  "en_oneliner": "According to the Financial Times, Saudi Arabia's sovereign fund may fold EA into its Savvy Games Group, with deal details expected in the coming weeks."
+ },
+ "https://www.indiedb.com/games/rollout-rally/news/rollout-rally-free-demo-is-out-now-on-steam": {
+  "zh_title": "《Rollout Rally》免费试玩版已在 Steam 上线",
+  "zh_oneliner": "这款弹珠竞速游戏放出免费 Demo，玩家可体验 Confetti Coast 世界和多种模式，为抢先体验版预热愿望单。",
+  "en_title": "Rollout Rally free demo is out now on Steam",
+  "en_oneliner": "The marble racing game has released a free demo featuring the Confetti Coast world and several modes, building wishlists ahead of its Early Access launch."
+ },
+ "https://www.indiedb.com/games/hearts-gone-black/news/hearts-gone-black-new-zombie-survival-official-gameplay-trailer": {
+  "zh_title": "《Hearts Gone Black》公布实机预告：俯视角开放世界僵尸生存",
+  "zh_oneliner": "新预告展示这款僵尸生存游戏的探索、制造、幸存者管理和角色成长系统，主打大规模尸潮。",
+  "en_title": "Hearts Gone Black | NEW Zombie Survival | Official Gameplay Trailer",
+  "en_oneliner": "The new trailer shows off exploration, crafting, survivor management and character progression in this top-down zombie survival game built around massive hordes."
  }
 }
