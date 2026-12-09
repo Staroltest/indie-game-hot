@@ -46966,5 +46966,65 @@
   "zh_oneliner": "作者用约三周时间与 AI 协作做了 14 款小型网页游戏并发布到门户站，坦诚分享了实际表现数据。",
   "en_title": "I shipped 14 HTML5 games to Playgama with an AI pair. Here are my real numbers.",
   "en_oneliner": "The author spent about three weeks building 14 small web games with an AI pair, published them on a portal, and shares the real performance numbers."
+ },
+ "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson": {
+  "zh_title": "GTA 6 深度访谈：Rockstar 如何打造一部现代经典",
+  "zh_oneliner": "Rockstar 高层谈 GTA 6 的创作取舍与团队文化，给想理解大作打磨方式的开发者提供一手视角。",
+  "en_title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
+  "en_oneliner": "Rockstar leadership discusses GTA 6's creative trade-offs and studio culture, offering developers a first-hand look at how a blockbuster gets polished."
+ },
+ "https://dev.to/almighty3d/parametric-hexagonal-octagonal-dd-dice-rolling-tray-stls-in-browser-typescript-felt-liner-51p4": {
+  "zh_title": "浏览器 TypeScript 生成参数化六边形与八边形 D&D 骰盘 STL",
+  "zh_oneliner": "用浏览器端参数化建模生成可 3D 打印的骰盘，带毛毡衬垫凹槽与骰子暂存仓，适合桌游配件 DIY 与程序化建模练习。",
+  "en_title": "Parametric Hexagonal & Octagonal D&D Dice Rolling Tray STLs in Browser TypeScript (Felt Liner Pocket + Dice Staging Vault)",
+  "en_oneliner": "Parametric modelling in the browser generates 3D-printable dice trays with a felt-liner pocket and dice staging vault, handy for tabletop DIY and procedural modelling practice."
+ },
+ "https://www.rockpapershotgun.com/the-horrible-tension-at-the-heart-of-whiskerwood-makes-it-one-of-the-best-city-builders-of-2026": {
+  "zh_title": "《Whiskerwood》核心的残酷张力让它成为 2026 年最佳城市建造游戏之一",
+  "zh_oneliner": "这篇评测拆解 Whiskerwood 如何用资源压力与取舍张力驱动城市建造循环，对模拟经营设计有参考价值。",
+  "en_title": "The horrible tension at the heart of Whiskerwood makes it one of the best city builders of 2026",
+  "en_oneliner": "This review breaks down how Whiskerwood uses resource pressure and hard trade-offs to drive its city-building loop, a useful reference for simulation design."
+ },
+ "https://80.lv/articles/amazon-s-fallout-reality-tv-show-unveils-first-official-trailer": {
+  "zh_title": "Amazon《辐射》真人秀发布首支正式预告",
+  "zh_oneliner": "Amazon 为《辐射》真人秀放出首支预告，游戏 IP 向综艺形态延伸的又一例，值得关注跨媒介运营的开发者留意。",
+  "en_title": "Amazon's Fallout Reality TV Show Unveils First Official Trailer",
+  "en_oneliner": "Amazon has released the first trailer for its Fallout reality show, another case of a game IP expanding into unscripted TV for developers watching cross-media moves."
+ },
+ "https://www.gameres.com/901203843.html": {
+  "zh_title": "没有实机也能让玩家“上车”？这款多人合作微恐新作的首曝巧在哪？",
+  "zh_oneliner": "网易新作《代号：无限列车》首曝不用实机画面，改用 ARG 车站网站造势，拆解其如何提前传达玩法与氛围。",
+  "en_title": "No gameplay, yet players boarded? How a co-op micro-horror game's reveal pulled it off",
+  "en_oneliner": "NetEase's Codename: Infinite Train skipped gameplay footage for its reveal and used an ARG station website instead; this piece unpacks how it conveyed gameplay and mood early."
+ },
+ "https://dev.to/almighty3d/generating-3d-printable-iso-metric-bolts-and-nuts-in-browser-typescript-035-mm-fdm-radial-3g1g": {
+  "zh_title": "在浏览器 TypeScript 中生成可 3D 打印的 ISO 公制螺栓与螺母",
+  "zh_oneliner": "针对 FDM 打印调整径向间隙的参数化螺纹生成方法，解决标准 CAD 螺纹在塑料打印上过紧的问题。",
+  "en_title": "Generating 3D-Printable ISO Metric Bolts and Nuts in Browser TypeScript (0.35 mm FDM Radial Clearance)",
+  "en_oneliner": "A parametric thread generator tuned with radial clearance for FDM printing, fixing how standard CAD threads fit too tightly in printed plastic."
+ },
+ "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation": {
+  "zh_title": "Tripo AI 发布 H3.5 模型，主打高面数游戏资产生成",
+  "zh_oneliner": "Tripo AI 新模型面向高面数游戏资产与 3D 打印，可从参考图生成 3D 模型，关注 AI 资产管线的开发者值得一试。",
+  "en_title": "Tripo AI launches H3.5 model for high-poly game asset generation",
+  "en_oneliner": "Tripo AI's new model targets high-poly game assets and 3D printing, generating 3D models from reference images for developers tracking AI asset pipelines."
+ },
+ "https://dev.to/almighty3d/real-time-3d-polygon-budgets-why-4k-pngs-eat-89-mb-of-gpu-vram-in-threejs-quest-vr-godot-18aj": {
+  "zh_title": "实时 3D 多边形预算：为何 4K PNG 在 Three.js、Quest VR 与 Godot 中吃掉 89 MB 显存",
+  "zh_oneliner": "算清各平台的三角形与贴图显存预算，帮开发者在导入高面数角色前先判断性能红线。",
+  "en_title": "Real-Time 3D Polygon Budgets & Why 4K PNGs Eat 89 MB of GPU VRAM in Three.js, Quest VR & Godot",
+  "en_oneliner": "Work through triangle and texture VRAM budgets per platform so you can spot performance red lines before importing high-poly characters."
+ },
+ "https://dev.to/almighty3d/fixing-mixamo-to-unreal-engine-54-ik-retargeter-hip-drift-scale-missing-fbx-textures-l9j": {
+  "zh_title": "修复 Mixamo 到 Unreal Engine 5.4+ IK Retargeter 的髋部漂移、缩放与 FBX 贴图丢失",
+  "zh_oneliner": "梳理 Mixamo 角色导入 UE5 后材质变灰、髋部漂移与缩放异常的成因与修复步骤，适合做动画重定向的开发者对照排查。",
+  "en_title": "Fixing Mixamo to Unreal Engine 5.4+ IK Retargeter Hip Drift, Scale & Missing FBX Textures",
+  "en_oneliner": "Covers why Mixamo characters land in UE5 with grey materials, hip drift and scale issues, with fixes for developers doing animation retargeting."
+ },
+ "https://dev.to/almighty3d/cutting-40-mb-glb-models-under-1-mb-for-threejs-react-three-fiber-babylonjs-draco-webp-orm-1old": {
+  "zh_title": "把 40 MB 的 GLB 模型压到 1 MB 以内：面向 Three.js、React Three Fiber 与 Babylon.js",
+  "zh_oneliner": "用 Draco 几何压缩、WebP 贴图与 ORM 打包把臃肿的 GLB 压到可上线的体积，解决移动端 Web 3D 加载慢的问题。",
+  "en_title": "Cutting 40 MB GLB Models Under 1 MB for Three.js, React Three Fiber & Babylon.js (Draco, WebP, ORM Packing)",
+  "en_oneliner": "Use Draco geometry compression, WebP textures and ORM packing to shrink bloated GLB files to shippable sizes for mobile Web 3D."
  }
 }
