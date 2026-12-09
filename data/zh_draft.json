@@ -47782,5 +47782,53 @@
   "zh_oneliner": "Mark Frost 与 David Lynch 的经典剧集《双峰》将被改编成一款复古风格的生存恐怖游戏，灵感来自《恐龙危机》与《生化危机》。",
   "en_title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
   "en_oneliner": "Mark Frost and David Lynch's Twin Peaks is being adapted into a retro-style survival horror game inspired by Dino Crisis and Resident Evil."
+ },
+ "https://dev.to/idlecultivation/xianxia-game-development-the-store-meets-you-at-the-limit-27jj": {
+  "zh_title": "仙侠游戏开发：商店只在极限处与你相遇",
+  "zh_oneliner": "开发者复盘 3D 版经济系统的成型过程，强调商店设计应守住仙侠题材的成长幻想，不靠售卖捷径破坏攀登感。",
+  "en_title": "Xianxia game development: the store meets you at the limit",
+  "en_oneliner": "A developer looks back on shaping the 3D edition's economy, arguing the store should protect the xianxia power fantasy rather than sell shortcuts that undermine the climb."
+ },
+ "https://dev.to/ggamehost/running-a-dont-starve-together-dedicated-server-shards-tokens-and-mods-explained-11j6": {
+  "zh_title": "《饥荒：联机版》专用服务器搭建：分片、令牌与模组详解",
+  "zh_oneliner": "文章介绍为何长期运行的世界更适合用专用服务器托管，并讲解分片架构、令牌配置与模组管理等搭建要点。",
+  "en_title": "Running a Don't Starve Together Dedicated Server: Shards, Tokens and Mods Explained",
+  "en_oneliner": "The guide explains why long-running worlds suit dedicated servers and walks through shards, token setup, and mod management."
+ },
+ "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2": {
+  "zh_title": "《Lost Twins 2》新更新加入呼声最高的在线合作功能",
+  "zh_oneliner": "这款通过滑动世界碎片开辟道路的解谜平台游戏，在新更新中加入了玩家呼声最高的在线合作玩法。",
+  "en_title": "The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update",
+  "en_oneliner": "The puzzle platformer about sliding pieces of the world to open new paths adds its most requested online co-op feature in a new update."
+ },
+ "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year": {
+  "zh_title": "《Salt and Sacrilege》公布，明年登陆 PS5",
+  "zh_oneliner": "Salt and Sanctuary 系列第三作公布，是一款强调弹反战斗、迷宫式开放世界与多样角色构筑的 2D 类魂游戏，计划明年登陆 PS5。",
+  "en_title": "Salt and Sacrilege announced, coming to PS5 next year",
+  "en_oneliner": "The third Salt and Sanctuary title is announced as a grim 2D Soulslike with parry-heavy combat, a labyrinthine open world, and diverse character builds, coming to PS5 next year."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location": {
+  "zh_title": "如何在《GTA 6》中获得 Pegassi Toros",
+  "zh_oneliner": "攻略指出几个可以找到 Pegassi Toros 并将其开走的位置。",
+  "en_title": "How to get the Pegassi Toros in GTA 6",
+  "en_oneliner": "The guide points to a couple of good spots to find a Pegassi Toros and steal it."
+ },
+ "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated": {
+  "zh_title": "EA 联合创始人认为宫本茂早期曾被低估",
+  "zh_oneliner": "EA 联合创始人 Bing Gordon 在访谈中盛赞任天堂与宫本茂，称其为游戏业的迈克尔·乔丹，并认为他早期曾未得到应有的重视。",
+  "en_title": "EA Co-Founder Thinks Shigeru Miyamoto Was Initially \"Underappreciated\"",
+  "en_oneliner": "EA co-founder Bing Gordon praised Nintendo and Shigeru Miyamoto in an interview, calling him the Michael Jordan of the game business and saying he was initially underappreciated."
+ },
+ "https://dev.to/yaotao3000/free-mit-game-dev-assets-for-an-rpg-ui-1-theme-40-vector-icons-50-sounds-2-pixel-fonts-53od": {
+  "zh_title": "免费 MIT 游戏开发素材：RPG UI 主题、40 个矢量图标、50 个音效与 2 款像素字体",
+  "zh_oneliner": "一套 MIT 许可的免费 RPG UI 素材包，包含一个主题、40 个矢量图标、50 个音效与 2 款像素字体，适合先做一个可用的背包界面原型。",
+  "en_title": "Free MIT Game Dev Assets for an RPG UI: 1 Theme, 40 Vector Icons, 50 Sounds & 2 Pixel Fonts",
+  "en_oneliner": "A free MIT-licensed RPG UI asset pack with one theme, 40 vector icons, 50 sounds, and two pixel fonts, suited to prototyping a working inventory screen first."
+ },
+ "https://aftermath.site/frank-miller-dark-knight-returns-batman-daredevil-obituary": {
+  "zh_title": "弗兰克·米勒：于光明与黑暗之中",
+  "zh_oneliner": "传奇漫画家弗兰克·米勒于 12 月 6 日逝世，享年 69 岁，文章回顾其创作生涯。",
+  "en_title": "Frank Miller, In Light And Darkness",
+  "en_oneliner": "Legendary comic book artist Frank Miller died on December 6 at age 69, and the piece looks back on his career."
  }
 }
