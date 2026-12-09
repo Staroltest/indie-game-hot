@@ -47878,5 +47878,41 @@
   "zh_oneliner": "作者借游戏开发者论坛与手游玩家反馈两例谈资源瓶颈，指出帧率问题常源于绘制调用过多而非游戏逻辑，建议先测量真实开销再决定换引擎或删游戏。",
   "en_title": "Scarce Resources: From a Strategy Game's Draw Calls to Free Space on a Phone",
   "en_oneliner": "Drawing on a game developer forum and feedback from mobile players, the author argues that frame-rate problems often come from too many draw calls rather than game logic, and advises measuring the real cost before switching engines or deleting a game."
+ },
+ "https://dev.to/kilnbright/blender-to-unity-8-import-pitfalls-that-make-your-model-look-wrong-1m21": {
+  "zh_title": "Blender 导入 Unity 的 8 个坑：模型为什么变样",
+  "zh_oneliner": "梳理 FBX 从 Blender 进 Unity 后常见的朝向、法线、平滑与材质问题，帮独立开发者少走导入返工的弯路。",
+  "en_title": "Blender to Unity: 8 import pitfalls that make your model look wrong",
+  "en_oneliner": "A rundown of common FBX import problems between Blender and Unity — orientation, normals, smoothing and materials — to save indie developers rework."
+ },
+ "https://dev.to/ifustudios/what-it-takes-to-build-an-mmo-backend-for-thousands-of-players-in-one-match-5cpp": {
+  "zh_title": "让成千上万玩家同场对战，MMO 后端要做些什么",
+  "zh_oneliner": "探讨大量玩家在同一对局中互相可见并实时交互时，后端架构面临的同步与扩容挑战。",
+  "en_title": "What it takes to build an MMO backend for thousands of players in one match",
+  "en_oneliner": "An exploration of the synchronisation and scaling challenges when thousands of players must see and affect each other in a single match."
+ },
+ "https://dev.to/shokkontent__df8fcbc5e/recreating-2004-gravity-defied-in-html5-canvas-120-hz-spring-damper-physics-28-tracks-across-5-1122": {
+  "zh_title": "用 HTML5 Canvas 复刻 2004 年《Gravity Defied》：120Hz 弹簧阻尼物理与 28 条赛道",
+  "zh_oneliner": "一款致敬经典摩托特技游戏的浏览器作品分享其物理与内容大改版，包括高频弹簧阻尼模拟和跨五个联赛的赛道。",
+  "en_title": "Recreating 2004 Gravity Defied in HTML5 Canvas: 120 Hz spring-damper physics, 28 tracks across 5 leagues & physical crash debris",
+  "en_oneliner": "A browser tribute to the classic moto trials game shares a major physics and content overhaul, including high-rate spring-damper simulation and tracks across five leagues."
+ },
+ "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died": {
+  "zh_title": "Lucasfilm Games 元老 Hal Barwood 逝世",
+  "zh_oneliner": "曾主导《夺宝奇兵：亚特兰蒂斯之谜》的 Lucasfilm Games 资深开发者 Hal Barwood 去世，业界缅怀其冒险游戏生涯。",
+  "en_title": "Lucasfilm Games veteran Hal Barwood has died",
+  "en_oneliner": "Hal Barwood, the Lucasfilm Games veteran who led Indiana Jones and the Fate of Atlantis, has died, prompting tributes to his adventure-game career."
+ },
+ "https://dev.to/racunhemat/i-let-an-ai-agent-tune-a-tank-bot-for-a-week-the-replay-loop-mattered-more-than-the-model-25gh": {
+  "zh_title": "让 AI 智能体调了一周坦克机器人：回放闭环比模型更重要",
+  "zh_oneliner": "作者让智能体在一周内迭代坦克对战机器人，发现决定进步速度的是回放与评估的反馈闭环，而非模型本身。",
+  "en_title": "I Let an AI Agent Tune a Tank Bot for a Week — the Replay Loop Mattered More Than the Model",
+  "en_oneliner": "After a week of an agent iterating on a tank-battle bot, the author found the replay and evaluation feedback loop mattered more than the model itself."
+ },
+ "https://dev.to/cx858888prog/one-colour-per-bag-adding-a-ball-sorting-mode-to-a-browser-vacuum-game-in-53-lines-jke": {
+  "zh_title": "一袋一色：用 53 行代码给浏览器吸尘游戏加分拣模式",
+  "zh_oneliner": "开发者为浏览器小游戏 Sweepy Pit 新增按颜色分拣的玩法，并分享如何用很少的代码实现这一模式。",
+  "en_title": "One colour per bag: adding a ball-sorting mode to a browser vacuum game in 53 lines",
+  "en_oneliner": "The developer of browser game Sweepy Pit added a colour-sorting mode and shares how it was implemented in very little code."
  }
 }
