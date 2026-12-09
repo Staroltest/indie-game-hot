@@ -47848,5 +47848,29 @@
   "zh_oneliner": "Ryan King Art 在 Blender 教程中用几何节点做加州人口地图的 3D 动画，并用 Krita 处理贴图。",
   "en_title": "Create Data Visualizations with Geometry Nodes",
   "en_oneliner": "Ryan King Art shows how to build a 3D California population map animation with Geometry Nodes in Blender, using Krita to edit the texture."
+ },
+ "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future": {
+  "zh_title": "Substrata：一款设定在极遥远未来混凝土与金属巨构中的多人射击游戏",
+  "zh_oneliner": "由 Tunic、Devil Daggers 等作品相关开发者打造的多人 FPS Substrata 把战场搬进压抑的巨型混凝土金属结构，值得看看小团队如何用极端尺度营造氛围。",
+  "en_title": "Substrata is a multiplayer shooter set in an asphyxiating blend of concrete and metal one nonillion years in the future",
+  "en_oneliner": "Substrata is a multiplayer FPS from developers linked to Tunic and Devil Daggers, set inside oppressive concrete-and-metal megastructures in the far future."
+ },
+ "https://www.indiedb.com/games/the-word/news/the-word-nativity-demo-available-for-a-limited-time-only": {
+  "zh_title": "《The Word: Nativity》限时节日试玩版上线",
+  "zh_oneliner": "密码谜题游戏 The Word 推出限时节日试玩版，收录完整版中的 50 多道密码字谜，是一次用季节内容为正式版引流的做法。",
+  "en_title": "The Word: Nativity Demo - Available for a Limited Time Only!",
+  "en_oneliner": "The Word offers a limited-time holiday demo featuring more than 50 cryptogram puzzles from the full game."
+ },
+ "https://www.indiedb.com/games/lucky-draw-poker/news/devlog-1-a-worldwide-ranking-and-a-weekly-bingo-tournament": {
+  "zh_title": "Lucky Draw Poker 开发日志 #1：全球排行榜与每周宾果锦标赛",
+  "zh_oneliner": "日式游戏咖啡馆风格的视频扑克 Lucky Draw Poker 新增全球统一排行榜，并以每周六的宾果锦标赛作为留住玩家的运营抓手。",
+  "en_title": "Devlog #1: A worldwide ranking and a weekly Bingo Tournament",
+  "en_oneliner": "Lucky Draw Poker introduces one global leaderboard and weekly Saturday bingo events as retention hooks for its video-poker players."
+ },
+ "https://www.indiedb.com/games/fate-of-the-galaxy/news/fate-of-the-galaxy-version-204-is-released": {
+  "zh_title": "Fate of the Galaxy 2.0.4 版发布",
+  "zh_oneliner": "太空战斗作品 Fate of the Galaxy 更新至 2.0.4，新增护航机型与联机合作任务，并调整多艘舰船与语音人格。",
+  "en_title": "Fate of the Galaxy Version 2.0.4 is Released!",
+  "en_oneliner": "Fate of the Galaxy version 2.0.4 adds a new escort craft and a co-op multiplayer mission, alongside ship updates and new voice personas."
  }
 }
