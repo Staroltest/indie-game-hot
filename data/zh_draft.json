@@ -46120,5 +46120,17 @@
   "zh_oneliner": "itch.io 公布 Creator Day 与黑五促销的时间安排，其中黑五特卖持续至 12 月 2 日太平洋时间上午 10 点。",
   "en_title": "Creator Day & Black Friday 2026 is live!",
   "en_oneliner": "itch.io outlines the schedule for Creator Day and its Black Friday sale, with the Black Friday promotion running until 10:00 AM PT on December 2."
+ },
+ "https://devblogs.microsoft.com/directx/directx-compute-graph-compiler26-and-plans-ahead": {
+  "zh_title": "DirectX 计算图编译器（DXCGC）2026 进展与规划",
+  "zh_oneliner": "微软回顾 DirectX 计算图编译器 DXCGC 的已完成工作与后续规划，这套基于 MLIR 的编译与运行时架构旨在优化以计算图形式运行的复杂机器学习负载。",
+  "en_title": "DirectX Compute Graph Compiler (DXCGC) ’26",
+  "en_oneliner": "Microsoft reviews what is done and what comes next for DXCGC, its MLIR-based compiler and runtime architecture for optimizing complex machine-learning workloads expressed as computation graphs."
+ },
+ "https://store.steampowered.com/news/298076": {
+  "zh_title": "《军团要塞 2》发布更新",
+  "zh_oneliner": "《军团要塞 2》推送新更新，重启游戏后自动应用，主要内容是修复 Mann vs. Machine 模式的安全问题。",
+  "en_title": "Team Fortress 2 Update Released",
+  "en_oneliner": "Team Fortress 2 has received an update that applies automatically on restart, mainly fixing security issues in Mann vs. Machine mode."
  }
 }
