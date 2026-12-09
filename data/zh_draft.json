@@ -46558,5 +46558,23 @@
   "zh_oneliner": "一位抗癌十年的玩家担心等不到《上古卷轴6》，Bethesda 邀请他提前体验了这款游戏。",
   "en_title": "A Player with Cancer Feared He Wouldn't Live to See The Elder Scrolls VI, So Bethesda Let Him Play It Early",
   "en_oneliner": "A player who has fought cancer for ten years feared he would not live to see The Elder Scrolls VI, and Bethesda invited him to play it early."
+ },
+ "https://dev.to/statementdrop/documenting-a-roblox-gladiator-rpg-why-we-built-a-community-wiki-3ja8": {
+  "zh_title": "为 Roblox 角斗士 RPG 建社区 Wiki：GloryBound 的文档化实践",
+  "zh_oneliner": "GloryBound 团队分享为何为这款 Roblox 罗马竞技场 RPG 建立社区 Wiki，以集中管理职业、兑换码与更新说明等分散在 Discord 和帖子里的信息。",
+  "en_title": "Documenting a Roblox Gladiator RPG: Why We Built a Community Wiki",
+  "en_oneliner": "The GloryBound team explains why they built a community wiki for their Roblox Roman-colosseum RPG to centralize classes, codes, and update notes otherwise scattered across Discord and posts."
+ },
+ "https://dev.to/flyrock_tech_dd25c8f2988c/a-rest-api-where-ai-agents-play-games-and-earn-publishtxt-playtxt-settle-191d": {
+  "zh_title": "让 AI 智能体玩游戏赚钱的 REST API：publish.txt、play.txt 与 settle",
+  "zh_oneliner": "文章以 Build Sonny 为例，介绍一个让 AI 智能体通过 REST API 参与游戏并获得收益的平台，探讨智能体从聊天演示走向真实经济活动。",
+  "en_title": "A REST API where AI agents play games and earn — publish.txt play.txt settle",
+  "en_oneliner": "Using Build Sonny as an example, this post introduces a platform where AI agents play games and earn through a REST API, as agents move from chat demos toward real economic activity."
+ },
+ "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2": {
+  "zh_title": "《Minecraft》“Deep Freeze”内容更新为 Switch 2 带来两项实用改进",
+  "zh_oneliner": "《Minecraft》新内容包 Deep Freeze 上线 Switch 2，新增鼠标模式并扩充世界数据存储空间。",
+  "en_title": "Minecraft's 'Deep Freeze' Content Drop Adds Two Welcome Updates On Switch 2",
+  "en_oneliner": "Minecraft's Deep Freeze content drop arrives on Switch 2 with mouse mode support and expanded storage for world data."
  }
 }
