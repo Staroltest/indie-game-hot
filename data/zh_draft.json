@@ -46396,5 +46396,59 @@
   "zh_oneliner": "教程演示如何把 AO、粗糙度、金属度等灰度贴图打包进 ORM 通道并用 Sobel 算子生成法线贴图，减少 GPU 上分离 PNG 的显存与加载开销。",
   "en_title": "Packing PBR ORM Textures and Sobel Normal Maps in Browser Canvas 2D for Three.js, Unity, and Unreal",
   "en_oneliner": "A tutorial on packing AO, roughness and metallic maps into ORM channels and generating normal maps with a Sobel filter in browser Canvas 2D, cutting the GPU cost of separate grayscale PNGs."
+ },
+ "https://dev.to/clovercase_dev/why-i-removed-every-ad-from-my-ios-puzzle-game-noodle-pop-1pn1": {
+  "zh_title": "为什么我把 iOS 益智游戏 Noodle Pop 里的广告全删了",
+  "zh_oneliner": "一位独立开发者复盘为何在 1.0.4 版移除全部横幅与插屏广告：小体量下广告收入微乎其微、全屏视频又赶走追求安静的玩家，改为免费游玩加可选支持者包。",
+  "en_title": "Why I removed every ad from my iOS puzzle game (Noodle Pop)",
+  "en_oneliner": "An indie developer explains why version 1.0.4 removed all banner and interstitial ads: at small scale ad revenue was negligible and full-screen video drove away players seeking a quiet puzzle, replaced by free play with optional supporter packs."
+ },
+ "https://dev.to/_ed179994b6c24a61b5e3db/a-reload-safe-hint-ladder-for-browser-puzzles-1ck2": {
+  "zh_title": "为浏览器益智游戏做一个刷新安全的提示阶梯",
+  "zh_oneliner": "用三级提示状态替代单一的显示答案开关，让页面刷新后恢复玩家已请求的帮助程度，又不让新谜题继承上一题的答案。",
+  "en_title": "A reload-safe hint ladder for browser puzzles",
+  "en_oneliner": "A three-step hint state replaces a single show-answer flag so a page reload restores how much help the player asked for without letting a new puzzle inherit the previous answer."
+ },
+ "https://www.gcores.com/articles/223309": {
+  "zh_title": "《流浪地球3》公布首支正片片段“蚂蚁”",
+  "zh_oneliner": "机核报道《流浪地球3》首支正片片段曝光感官投影等新概念，上下两部连拍、预算翻倍，上部定档 2027 年春节。",
+  "en_title": "The Wandering Earth 3 releases its first feature clip, \"Ant\"",
+  "en_oneliner": "Gcores reports that the first feature clip from The Wandering Earth 3 introduces concepts such as sensory projection, with the two parts shot back to back on double the budget and part one dated for Lunar New Year 2027."
+ },
+ "https://dev.to/motionclerk/three-tiny-browser-games-where-you-play-as-your-own-3d-character-1dpa": {
+  "zh_title": "三款能用自己的 3D 角色游玩的迷你浏览器游戏",
+  "zh_oneliner": "Motion Clerk 用 Three.js 做了三款免安装的浏览器小游戏，玩家可导入自己的 3D 角色文件当主角，也可直接用演示角色。",
+  "en_title": "Three tiny browser games where you play as your own 3D character",
+  "en_oneliner": "Motion Clerk built three install-free browser games in Three.js where players can import their own 3D character file as the hero or use the demo character instead."
+ },
+ "https://dev.to/almighty3d/convert-equirectangular-hdri-panoramas-to-6-face-cubemap-skyboxes-with-aces-filmic-tone-mapping-in-3n07": {
+  "zh_title": "用 TypeScript 把等距柱状 HDRI 全景转成带 ACES Filmic 色调映射的六面立方体天空盒",
+  "zh_oneliner": "教程给出纯浏览器端的 HDRI 转立方体天空盒流水线，涵盖 Radiance RGBE 解码、面到方向投影、双线性球面采样与 ACES Filmic 色调映射，避免极点挤压与逐像素三角函数开销。",
+  "en_title": "Convert Equirectangular HDRI Panoramas to 6-Face Cubemap Skyboxes with ACES Filmic Tone Mapping in TypeScript",
+  "en_oneliner": "A pure browser pipeline for turning HDRI panoramas into cubemap skyboxes, covering Radiance RGBE decoding, face-to-direction projection, bilinear spherical sampling and ACES Filmic tone mapping to avoid polar pinching and per-pixel trigonometry."
+ },
+ "https://dev.to/scottbuilds/your-canvas-went-black-but-your-fps-counter-went-up-29g6": {
+  "zh_title": "画布黑了，FPS 计数器却涨了",
+  "zh_oneliner": "手机浏览器在切应用或锁屏时可能丢弃 WebGL 上下文，渲染循环却继续空转让帧率计数虚高，作者拆解这一假象的成因与检测办法。",
+  "en_title": "Your canvas went black but your FPS counter went up",
+  "en_oneliner": "Mobile browsers can drop the WebGL context when switching apps or locking the screen while the render loop keeps spinning and inflating the frame-rate counter, and the author breaks down why and how to detect it."
+ },
+ "https://www.gcores.com/radios/223307": {
+  "zh_title": "Vol.148 《复联5》上映前夕，回顾漫威最好的导演",
+  "zh_oneliner": "机核播客在《复仇者联盟5》上映前回顾乔斯·韦登的创作生涯，从《复联》两部曲谈到他为早期漫威影业打下的群像与幽默风格。",
+  "en_title": "Vol.148 Ahead of Avengers 5, revisiting Marvel's best director",
+  "en_oneliner": "A Gcores podcast revisits Joss Whedon's career ahead of Avengers 5, from his two Avengers films to the ensemble writing and humour he established for early Marvel Studios."
+ },
+ "https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-164": {
+  "zh_title": "NOVA 海外独立游戏见闻 Vol.164",
+  "zh_oneliner": "indienova 第 164 期海外见闻汇总 11 月 30 日至 12 月 6 日行业动态，头条是 Valve 因审核积压取消 2027 年 2 月 Steam 新品节及业内两种截然不同的反应。",
+  "en_title": "NOVA Overseas Indie Game News Vol.164",
+  "en_oneliner": "Indienova's 164th overseas roundup covers industry news from November 30 to December 6, led by Valve cancelling the February 2027 Steam Next Fest over review backlogs and the split reaction from developers."
+ },
+ "https://www.gameres.com/901203839.html": {
+  "zh_title": "年末版本重磅更新！《BanG Dream! 交织的乐章》圣诞节 MyGO!!!!! 特别活动即将登场",
+  "zh_oneliner": "GameRes 报道《BanG Dream! 交织的乐章》年末版本将推出 MyGO!!!!! 圣诞特别活动，含新剧情、限定造型与新曲，并优化招募机制。",
+  "en_title": "Year-end update: BanG Dream! Christmas MyGO!!!!! special event is coming",
+  "en_oneliner": "GameRes reports that BanG Dream!'s year-end update adds a MyGO!!!!! Christmas special event with new story, limited outfits and songs, plus changes to the recruitment system."
  }
 }
