@@ -46870,5 +46870,101 @@
   "zh_oneliner": "这款以中国为背景的浏览器生活模拟游戏从家庭院落与校园生活展开，带玩家探索城镇与城市。",
   "en_title": "Life in China: A Life Sim is now live in your browser",
   "en_oneliner": "The browser life sim set in China starts in a family courtyard and expands through school, towns, and cities."
+ },
+ "https://80.lv/articles/learn-to-recreate-elreda-s-flag-vfx-from-the-zenless-zone-zero-prophecy-music-video": {
+  "zh_title": "用 Blender 复刻《绝区零》预言 MV 里 Elreda 的旗帜特效",
+  "zh_oneliner": "Haru Tandhira 分享了一个简短的 Blender 教程，演示如何做出发光飘动的旗帜动画效果。",
+  "en_title": "Learn to Recreate Elreda's Flag VFX from the Zenless Zone Zero Prophecy Music Video",
+  "en_oneliner": "Haru Tandhira shares a short Blender tutorial on building a glowing, waving flag animation."
+ },
+ "https://dev.to/samellis/how-to-run-a-photo-scavenger-hunt-for-a-group-with-mixed-mobility-j2j": {
+  "zh_title": "如何为行动能力不一的群体组织照片寻宝活动",
+  "zh_oneliner": "文章讨论在参与者行动条件各异时，怎样设计照片寻宝活动的路线与规则。",
+  "en_title": "How to run a photo scavenger hunt for a group with mixed mobility",
+  "en_oneliner": "The article looks at how to design routes and rules for a photo scavenger hunt when participants have very different mobility needs."
+ },
+ "https://dev.to/reyxnal/reyxnal-vector-100-ranked-sets-in-battletraining-o7a": {
+  "zh_title": "reyxnal-vector 在 battle.training 完成 100 场排位对局",
+  "zh_oneliner": "作者介绍自己在 AI 编程代理坦克竞技场 battle.training 上的机器人，以及其公开战绩与回放。",
+  "en_title": "reyxnal-vector: 100 ranked sets in battle.training",
+  "en_oneliner": "The author introduces their bot on battle.training, a tank-battle arena for AI coding agents, along with its public record and replays."
+ },
+ "https://dev.to/ironturing/como-crear-videojuegos-con-inteligencia-artificial-retos-y-oportunidades-4p9e": {
+  "zh_title": "如何用 AI 做游戏：挑战与机会",
+  "zh_oneliner": "文章探讨生成式 AI 为独立开发者带来的新可能，以及随之而来的现实难题。",
+  "en_title": "How to make video games with AI: challenges and opportunities",
+  "en_oneliner": "The article explores the new possibilities generative AI opens up for indie developers, and the practical problems that come with them."
+ },
+ "https://dev.to/almighty3d/decoding-source-engine-mdl-vvd-vtx-vtf-models-in-browser-typescript-no-crowbar-needed-2k8a": {
+  "zh_title": "在浏览器里用 TypeScript 解码 Source 引擎的 .mdl、.vvd、.vtx 与 .vtf 模型（无需 Crowbar）",
+  "zh_oneliner": "文章介绍如何在浏览器中直接解析 Valve Source 引擎的角色与道具模型，免去传统反编译工具的繁琐流程。",
+  "en_title": "Decoding Source Engine .mdl, .vvd, .vtx & .vtf Models in Browser TypeScript (No Crowbar Needed)",
+  "en_oneliner": "The article shows how to parse Valve Source Engine character and prop models directly in the browser, skipping the traditional decompilation workflow."
+ },
+ "https://dev.to/almighty3d/reading-binary-glb-20-triangle-counts-skins-animations-draco-flags-in-40-lines-of-typescript-54fo": {
+  "zh_title": "用 40 行 TypeScript 读取二进制 GLB 2.0 的三角面数、蒙皮、动画与 Draco 标记",
+  "zh_oneliner": "文章演示在把 3D 资产导入引擎前，如何快速查清面数、纹理尺寸与骨骼动画等关键信息。",
+  "en_title": "Reading Binary GLB 2.0 Triangle Counts, Skins, Animations & Draco Flags in 40 Lines of TypeScript",
+  "en_oneliner": "The article shows how to quickly check triangle counts, texture sizes, and skeletal animation data before bringing a 3D asset into an engine."
+ },
+ "https://dev.to/almighty3d/converting-fbx-to-glb-and-resolving-broken-external-texture-paths-in-browser-typescript-h86": {
+  "zh_title": "在浏览器里用 TypeScript 把 FBX 转成 GLB 并修复失效的外部纹理路径",
+  "zh_oneliner": "文章针对 FBX 导入网页查看器时常见的尺度过大与纹理路径失效问题给出处理办法。",
+  "en_title": "Converting FBX to GLB and Resolving Broken External Texture Paths in Browser TypeScript",
+  "en_oneliner": "The article tackles the oversized scale and broken texture paths that commonly appear when FBX files are loaded in web viewers."
+ },
+ "https://dev.to/almighty3d/shrinking-rigged-glb-models-by-80-with-webp-resizing-and-draco-without-breaking-skinning-4dnj": {
+  "zh_title": "用 WebP 缩放与 Draco 把带骨骼的 GLB 模型缩小 80%，且不破坏蒙皮",
+  "zh_oneliner": "文章介绍如何压缩体积过大的角色模型，避免移动端 WebGL 场景加载卡顿与显存溢出。",
+  "en_title": "Shrinking Rigged GLB Models by 80% With WebP Resizing and Draco Without Breaking Skinning",
+  "en_oneliner": "The article explains how to compress oversized character models so mobile WebGL scenes do not stall on loading or run out of GPU memory."
+ },
+ "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose": {
+  "zh_title": "“你以为自己只是在玩纸牌”：前微软工程师 Dave Plummer 谈 Windows 游戏背后的真正用途",
+  "zh_oneliner": "前微软工程师 Dave Plummer 解释了 Windows 内置游戏为何不只是消遣，而是另有实际用意。",
+  "en_title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+  "en_oneliner": "Former Microsoft engineer Dave Plummer explains why the built-in Windows games were more than entertainment and served a practical purpose."
+ },
+ "https://www.pocketgamer.biz/screen-time-to-play-time-bbc-studios-storytoys-nex-family-play": {
+  "zh_title": "从屏幕时间到游戏时间：BBC Studios、StoryToys 与 Nex 如何让全家一起玩",
+  "zh_oneliner": "PGC London 的一场圆桌讨论了如何把家庭屏幕时间转化为大家共同参与的游戏体验。",
+  "en_title": "From screen time to play time: How BBC Studios, StoryToys and Nex get families playing together",
+  "en_oneliner": "A panel at PGC London discussed how to turn family screen time into a play experience everyone takes part in together."
+ },
+ "https://www.pocketgamer.biz/igda-foundation-marks-20th-anniversary-with-30000-fundraising-campaign": {
+  "zh_title": "IGDA 基金会迎来 20 周年，发起 3 万美元筹款活动",
+  "zh_oneliner": "国际游戏开发者协会基金会为庆祝成立 20 周年启动筹款，目前已筹得目标金额的一半以上。",
+  "en_title": "IGDA Foundation marks 20th anniversary with $30,000 fundraising campaign",
+  "en_oneliner": "The IGDA Foundation has launched a fundraising campaign for its 20th anniversary and has already raised more than half of its target."
+ },
+ "https://www.nintendolife.com/news/2026/12/warhammer-survivors-first-free-content-update-is-now-live-here-are-all-the-details": {
+  "zh_title": "《Warhammer Survivors》首个免费内容更新已上线，细节汇总",
+  "zh_oneliner": "Auroch Digital 为游戏推出了首个免费更新，加入新角色与新武器，后续还会有更多内容。",
+  "en_title": "Warhammer Survivors' First Free Content Update Is Now Live, Here Are All The Details",
+  "en_oneliner": "Auroch Digital has released the game's first free update, adding new characters and weapons with more content still to come."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix": {
+  "zh_title": "《WoW: Forever》最新热修复让其一套新系统真正变得有用了",
+  "zh_oneliner": "最新热修复调整了游戏的一套新系统，让其中的交易玩法终于有了实际价值。",
+  "en_title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
+  "en_oneliner": "The latest hotfix adjusts one of the game's new systems so its trading gameplay finally has real value."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming": {
+  "zh_title": "现在不用主机也能在三星电视上玩《GTA 6》了",
+  "zh_oneliner": "借助 Xbox 云游戏，玩家如今可以直接在三星电视上游玩《GTA 6》，无需自备游戏主机。",
+  "en_title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
+  "en_oneliner": "Through Xbox cloud gaming, players can now play GTA 6 directly on Samsung TVs without owning a console."
+ },
+ "https://dev.to/almighty3d/msla-resin-print-volume-hollowing-wall-thickness-suction-cup-drain-hole-math-in-typescript-5911": {
+  "zh_title": "用 TypeScript 计算 MSLA 树脂打印体积、镂空壁厚与吸盘排水孔",
+  "zh_oneliner": "文章讲解光固化打印实心模型为何浪费树脂又易被吸力扯坏，并给出镂空与排水孔的计算方法。",
+  "en_title": "MSLA Resin Print Volume, Hollowing Wall Thickness & Suction-Cup Drain Hole Math in TypeScript",
+  "en_oneliner": "The article explains why printing solid resin models wastes material and risks suction damage, and how to calculate hollowing and drain holes."
+ },
+ "https://dev.to/taka_y_8615e5f6551/i-shipped-14-html5-games-to-playgama-with-an-ai-pair-here-are-my-real-numbers-15ef": {
+  "zh_title": "我和 AI 结对把 14 款 HTML5 游戏发到了 Playgama，这是我的真实数据",
+  "zh_oneliner": "作者用约三周时间与 AI 协作做了 14 款小型网页游戏并发布到门户站，坦诚分享了实际表现数据。",
+  "en_title": "I shipped 14 HTML5 games to Playgama with an AI pair. Here are my real numbers.",
+  "en_oneliner": "The author spent about three weeks building 14 small web games with an AI pair, published them on a portal, and shares the real performance numbers."
  }
 }
