@@ -47434,5 +47434,47 @@
   "zh_oneliner": "拆解一款五人团队的作品如何抓住被西方手游忽视的女性玩家需求，并证明这一市场依然存在。",
   "en_title": "Dressmaker Is a Glass of Water in Hell",
   "en_oneliner": "A teardown of how a five-person team's game captured demand from women players overlooked by Western mobile studios and proved the market still exists."
+ },
+ "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself": {
+  "zh_title": "《The House Before》评测：一座拼凑腐朽游戏设计的赛博格宅邸，拼命想超越自身",
+  "zh_oneliner": "Rock Paper Shotgun 评测这款怪诞新作，认为它把诸多陈旧玩法缝进一座宅邸，野心与荒诞感并存。",
+  "en_title": "The House Before review: a cyborg mansion of rotten videogame designs, desperate to transcend itself",
+  "en_oneliner": "Rock Paper Shotgun reviews this bizarre new release, finding an ambitious mansion stitched together from stale game design ideas."
+ },
+ "https://dev.to/evgen_b_f050a786f521f1d93/cheapest-ai-song-generator-with-commercial-rights-in-2026-suno-vs-udio-vs-song-maker-lep": {
+  "zh_title": "2026 年带商用授权的最便宜 AI 歌曲生成器：Suno、Udio 与 Song Maker 对比",
+  "zh_oneliner": "文章对比三款 AI 音乐工具的商用授权与价格，帮需要原创配乐的开发者避开免费版的权利陷阱。",
+  "en_title": "Cheapest AI Song Generator With Commercial Rights in 2026: Suno vs Udio vs Song Maker",
+  "en_oneliner": "The article compares commercial licensing and pricing across three AI music tools, helping developers who need original music avoid the rights traps of free tiers."
+ },
+ "https://dev.to/darrellbest/godot-parallax2d-tutorial-an-endless-space-background-because-the-universe-should-not-end-at-640-mea": {
+  "zh_title": "Godot Parallax2D 教程：做一片无尽太空背景，别让宇宙在 640 像素处到头",
+  "zh_oneliner": "教程用 Parallax2D 解决太空射击原型里背景图很快被飞船甩到边缘的问题，实现可无限滚动的星空。",
+  "en_title": "Godot Parallax2D tutorial: an endless space background, because the universe should not end at 640 pixels",
+  "en_oneliner": "The tutorial uses Parallax2D to fix space shooter prototypes where the ship quickly outruns the background image, creating an endlessly scrolling starfield."
+ },
+ "https://dev.to/kevinmakesapps/farflung-a-free-daily-geography-game-where-obscure-answers-score-more-kilometers-3ggl": {
+  "zh_title": "Farflung：一款免费的每日地理游戏，答案越冷门得分公里数越多",
+  "zh_oneliner": "作者介绍自己做的浏览器地理谜题，玩家靠给出冷门地点来累积公里数，与 Wordle 式每日一题玩法不同。",
+  "en_title": "Farflung — A Free Daily Geography Game Where Obscure Answers Score More Kilometers",
+  "en_oneliner": "The author introduces a browser geography puzzle where players earn kilometers by naming obscure places, a twist on the Wordle-style daily format."
+ },
+ "https://dev.to/yaotao3000/a-portable-game-ui-art-pipeline-with-svg-9-slice-panels-and-sprite-atlases-177n": {
+  "zh_title": "一套可移植的游戏 UI 美术流水线：SVG、九宫格面板与精灵图集",
+  "zh_oneliner": "文章分享用 SVG、九宫格切图和图集应对不同分辨率与多语言标签长度，让菜单边框在各尺寸下都不变形。",
+  "en_title": "A portable game UI art pipeline with SVG, 9-slice panels, and sprite atlases",
+  "en_oneliner": "The article shares how SVG, nine-slice panels and atlases handle different resolutions and translated label lengths so menu frames stay intact at any size."
+ },
+ "https://80.lv/articles/transfer-hair-from-zbrush-to-blender-in-one-click": {
+  "zh_title": "一键把毛发从 ZBrush 转移到 Blender",
+  "zh_oneliner": "80 Level 介绍一种把 ZBrush 毛发系统搬进 Blender 的方法，转移后附着、遮罩与着色都已就绪可直接渲染。",
+  "en_title": "Transfer Hair From ZBrush To Blender In One Click",
+  "en_oneliner": "80 Level shows a way to move a ZBrush hair system into Blender with attachment, masking and shading ready for rendering."
+ },
+ "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout": {
+  "zh_title": "惊喜！《辐射》猫咪主题找物衍生作今日上线，是《辐射》宠物庆祝活动的一部分",
+  "zh_oneliner": "PC Gamer 报道《辐射》系列一款以猫为主题的隐藏物品小游戏突然发布，配合系列内的宠物主题活动推出。",
+  "en_title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+  "en_oneliner": "PC Gamer reports that a cat-themed Fallout hidden object spin-off has suddenly launched as part of a broader celebration of pets in the series."
  }
 }
