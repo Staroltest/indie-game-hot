@@ -47752,5 +47752,35 @@
   "zh_oneliner": "AMD 在 GPUOpen 开放了 WorldMotion TetCageAPI 研究源码，包含两个笼构建器和五个 DirectX 光线追踪与 Vulkan 示例，可拿自己的动画内容试用。",
   "en_title": "Building and rendering tetrahedral cages for animated geometry",
   "en_oneliner": "AMD has released the WorldMotion TetCageAPI research source on GPUOpen, with two cage builders and five DirectX Raytracing and Vulkan samples to try on your own animated content."
+ },
+ "https://80.lv/articles/unity-6-7-lts-is-out-now-with-real-time-bounce-lighting-without-baking": {
+  "zh_title": "Unity 6.7 LTS 发布：无需烘焙的实时反弹光照",
+  "zh_oneliner": "Unity 6.7 LTS 带来了免烘焙的实时全局光照与神经纹理压缩，并新增能提前标出 Unity 7 迁移隐患的 Project Auditor 视图，适合正在规划引擎升级的团队评估。",
+  "en_title": "Unity 6.7 LTS is Out Now With Real-Time Bounce Lighting Without Baking",
+  "en_oneliner": "Unity 6.7 LTS brings bake-free real-time global illumination and neural texture compression, plus a Project Auditor view that flags Unity 7 migration risks early, making it worth evaluating for teams planning an engine upgrade."
+ },
+ "https://dev.to/l_vminhkhang_9dd96560/debugging-a-drone-repel-deadlock-in-battletrainings-deterministic-quickjs-tank-arena-276h": {
+  "zh_title": "调试 battle.training 确定性 QuickJS 坦克竞技场中的无人机驱离死锁",
+  "zh_oneliner": "作者复盘了一场镜像对局的失利：侦察无人机被驱离逻辑推离敌人，导致导弹发射器无目标可用，是个排查确定性 AI 行为死锁的实战案例。",
+  "en_title": "Debugging a Drone Repel Deadlock in battle.training's Deterministic QuickJS Tank Arena",
+  "en_oneliner": "The author dissects a lost mirror match where drone-repel logic pushed reconnaissance drones away from enemies and left missile launchers with no targets, a practical case study in debugging deterministic AI deadlocks."
+ },
+ "https://dev.to/yaotao3000/build-crisp-pixel-game-fonts-from-a-grid-with-python-and-fonttools-hgn": {
+  "zh_title": "用 Python 与 fontTools 从网格构建清晰的像素游戏字体",
+  "zh_oneliner": "教程讲解如何把网格字形做成边缘锐利的像素字体，并排查半像素偏移、小数缩放与光栅化平滑等导致灰边的常见原因。",
+  "en_title": "Build Crisp Pixel Game Fonts from a Grid with Python and fontTools",
+  "en_oneliner": "This tutorial shows how to turn grid glyphs into sharp-edged pixel fonts and track down gray fringes caused by half-pixel offsets, fractional scaling, and rasterizer smoothing."
+ },
+ "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards": {
+  "zh_title": "《漫威争锋》玩家猜测新英雄德古拉只是掩护毁灭博士登场 TGA 的幌子",
+  "zh_oneliner": "部分《漫威争锋》玩家认为官方公布的新英雄德古拉只是烟雾弹，真正要在 The Game Awards 上揭晓的可能是毁灭博士。",
+  "en_title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
+  "en_oneliner": "Some Marvel Rivals players suspect the announced hero Dracula is a decoy, and that Doctor Doom is the real reveal planned for The Game Awards."
+ },
+ "https://www.eurogamer.net/twin-peaks-the-game-announced": {
+  "zh_title": "《双峰》将改编为受《恐龙危机》与《生化危机》启发的游戏",
+  "zh_oneliner": "Mark Frost 与 David Lynch 的经典剧集《双峰》将被改编成一款复古风格的生存恐怖游戏，灵感来自《恐龙危机》与《生化危机》。",
+  "en_title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
+  "en_oneliner": "Mark Frost and David Lynch's Twin Peaks is being adapted into a retro-style survival horror game inspired by Dino Crisis and Resident Evil."
  }
 }
