@@ -47920,5 +47920,35 @@
   "zh_oneliner": "Valve 为《Team Fortress 2》推送了小更新，修复了节日饰品模型不显示、飞斧投掷失效及 Pyro 嘲讽音效等问题，其中一处修复来自社区贡献。",
   "en_title": "Team Fortress 2 Update Released",
   "en_oneliner": "Valve shipped a small Team Fortress 2 update fixing Festivizer models not drawing, a Festivized Flying Guillotine throw issue, and Pyro taunt sound problems, with one fix contributed by the community."
+ },
+ "https://mobilegamer.biz/embracer-owned-deca-to-acquire-stillfronts-north-american-business-for-30m": {
+  "zh_title": "Embracer 旗下 Deca 以 3000 万美元收购 Stillfront 北美业务",
+  "zh_oneliner": "Stillfront 退出北美市场，出售《BitLife》开发商 Candywriter 及 Storm8、Kixeye 等工作室，6 Waves 将被精简，《Supremacy: Warhammer 40,000》则遭取消。",
+  "en_title": "Embracer-owned Deca to acquire Stillfront’s North American business for $30m",
+  "en_oneliner": "Stillfront is exiting North America by selling BitLife maker Candywriter and studios including Storm8 and Kixeye, while 6 Waves will be streamlined and Supremacy: Warhammer 40,000 has been cancelled."
+ },
+ "https://aftermath.site/paradox-ai-crusader-kings-euv-vic3": {
+  "zh_title": "Paradox 试图“澄清”全公司 AI 使用政策，结果公开翻车",
+  "zh_oneliner": "Paradox 发文说明 AI 在公司内部的使用方式，本想澄清争议，却弄巧成拙，反而让自己陷入更尴尬的舆论局面。",
+  "en_title": "Paradox Tries To 'Clarify' Company-Wide AI Usage, Commits Public Self-Own Instead",
+  "en_oneliner": "Paradox published a statement explaining how AI is used across the company, but the attempt to clarify the controversy backfired and left it in a more awkward public position."
+ },
+ "https://dev.to/supervisory_intelligence_/exploring-prescription-medication-information-and-pharmaceutical-resources-6me": {
+  "zh_title": "探索处方药信息与医药资源",
+  "zh_oneliner": "一篇介绍处方药信息与医药资源的文章，内容与游戏开发无关。",
+  "en_title": "Exploring Prescription Medication Information and Pharmaceutical Resources",
+  "en_oneliner": "An article about prescription medication information and pharmaceutical resources, unrelated to game development."
+ },
+ "https://www.indiedb.com/games/kalendor-online/news/kalendor-online-is-open-to-everyone": {
+  "zh_title": "《Kalendor Online》正式向所有玩家开放",
+  "zh_oneliner": "这款以魔法学校为背景的免费浏览器 MMORPG 在公开测试后已于 12 月 4 日正式开放，文中介绍了游戏现有内容与后续更新计划。",
+  "en_title": "Kalendor Online is open to everyone",
+  "en_oneliner": "This free browser MMORPG set in a school of magic opened to everyone on 4 December after an open beta, with a look at what is in the game now and what comes next."
+ },
+ "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm": {
+  "zh_title": "我们如何用智能体集群把 Unreal Engine 5.9 送上 Web",
+  "zh_oneliner": "一支小团队各自指挥多名 Claude Code 智能体，用七天时间把 Unreal Engine 5.9 带到桌面与 iPhone 浏览器，并复盘了过程中的有效做法与待改进之处。",
+  "en_title": "How we shipped Unreal Engine 5.9 for the web with an agent swarm",
+  "en_oneliner": "A small team, each running a fleet of Claude Code agents, brought Unreal Engine 5.9 to desktop and iPhone browsers in seven days and shares what worked and what they would change."
  }
 }
