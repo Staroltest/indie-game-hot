@@ -47644,5 +47644,29 @@
   "zh_oneliner": "经典剧集《双峰》的官方改编游戏正式公布，平台为 Switch 2。",
   "en_title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
   "en_oneliner": "An official game adaptation of the classic series Twin Peaks has been announced for Switch 2."
+ },
+ "https://unity.com/blog/hell-maiden-unity-timeline-level-design": {
+  "zh_title": "《Hell Maiden》如何用 Unity Timeline 编排 Roguelite 关卡",
+  "zh_oneliner": "AstralShift 为 Roguelite 游戏《Hell Maiden》自研了 Unity Timeline 轨道与片段，用来编排每局约 12 分钟内的敌人波次、任务与 Boss 战节奏。",
+  "en_title": "How Hell Maiden uses Unity’s Timeline for roguelite levels",
+  "en_oneliner": "AstralShift built custom Unity Timeline tracks and clips to choreograph enemy waves, quests, and boss fights across each roughly 12-minute run of the roguelite Hell Maiden."
+ },
+ "https://dev.to/slotspreviewai_team_32062/how-to-keep-a-slot-game-title-readable-on-small-tiles-1nd1": {
+  "zh_title": "如何让老虎机游戏标题在小图块上依然清晰可读",
+  "zh_oneliner": "从标题与背景图的对比、避开边角位置，到拿最小尺寸的文件做最终检查，梳理小图块上游戏标题保持可读性的几个要点。",
+  "en_title": "How to Keep a Slot Game Title Readable on Small Tiles",
+  "en_oneliner": "From contrast against the artwork and staying clear of the corners to a final check at the smallest file size, this walks through what keeps a game title readable on a small tile."
+ },
+ "https://dev.to/yaotao3000/synthesize-cozy-rpg-ui-sounds-in-python-with-modal-dsp-4mlg": {
+  "zh_title": "用 Python 模态 DSP 合成治愈系 RPG 的 UI 音效",
+  "zh_oneliner": "作者用 Python 的模态合成方法，为治愈系 RPG 制作木质背包菜单的悬停声、金币落在柜台上的声音等短促 UI 音效。",
+  "en_title": "Synthesize Cozy RPG UI Sounds in Python with Modal DSP",
+  "en_oneliner": "Using modal synthesis in Python, the author creates short UI sounds for a cozy RPG, from a hover cue under a wooden inventory menu to a coin landing on a counter."
+ },
+ "https://dev.to/awesome-websites/play-block-breakers-a-browser-arcade-built-around-the-first-click-hfc": {
+  "zh_title": "《Block Breakers》：一款围绕第一次点击设计的浏览器街机游戏",
+  "zh_oneliner": "这款浏览器打砖块把玩家的第一次点击当作教学入口，让人在决定投入之前，先通过实际操作弄懂玩法。",
+  "en_title": "Play Block Breakers: A Browser Arcade Built Around the First Click",
+  "en_oneliner": "This browser brick-breaker treats the player's first click as the tutorial, letting people learn the game by playing before they commit to it."
  }
 }
