@@ -46474,5 +46474,89 @@
   "zh_oneliner": "一篇放置游戏开发日志复盘三十次提交如何围绕可读性重做社交与收益数字，包括只用鞠躬回礼、拒绝社交义务绑架的轻量互动设计。",
   "en_title": "Idle game design notes: courtesy, chips and readable pay",
   "en_oneliner": "An idle game devlog reviews how thirty commits redesigned social and payday numbers around legibility, including a bow-and-bow-back interaction that deliberately avoids social obligation."
+ },
+ "https://dev.to/almighty3d/make-any-photo-a-seamless-tileable-pbr-texture-in-pure-typescript-delighting-toroidal-seam-blend-23jm": {
+  "zh_title": "用纯 TypeScript 把任意照片做成无缝可平铺的 PBR 纹理（去光照、环面接缝融合与周期 Sobel 法线）",
+  "zh_oneliner": "教程演示如何把手机拍的砖墙、木纹等照片处理成游戏可用的无缝 PBR 材质，省去 Substance Sampler 或 Photoshop 手工修接缝的流程。",
+  "en_title": "Make Any Photo a Seamless Tileable PBR Texture in Pure TypeScript (Delighting, Toroidal Seam Blend & Periodic Sobel Normals)",
+  "en_oneliner": "A tutorial showing how to turn smartphone photos of brick or wood grain into game-ready seamless PBR materials, without Substance Sampler or manual Photoshop seam fixing."
+ },
+ "https://80.lv/articles/ex-blizzard-cco-s-diablo-style-pvp-game-closing-a-month-after-launch": {
+  "zh_title": "前暴雪首席创意官的暗黑式 PvP 游戏上线一个月后宣布停运",
+  "zh_oneliner": "Arkheron 开发商称上线后的玩家与收入远未达标，游戏将关闭且所有购买都会退款。",
+  "en_title": "Ex-Blizzard CCO's Diablo-Style PvP Game Closing a Month After Launch",
+  "en_oneliner": "Arkheron's developer says players and revenue after launch fell well short of what was needed, so the game will close and all purchases will be refunded."
+ },
+ "https://dev.to/almighty3d/parametric-tabletop-miniature-bases-with-flush-z0-neodymium-magnet-sockets-in-pure-typescript-3e17": {
+  "zh_title": "用纯 TypeScript 参数化生成带齐平 Z=0 钕磁铁槽的桌面微缩模型底座",
+  "zh_oneliner": "文章介绍如何为战锤 40K 等桌面战棋批量生成不同尺寸、可嵌入磁铁的 3D 打印底座，替代静态 STL 包。",
+  "en_title": "Parametric Tabletop Miniature Bases with Flush Z=0 Neodymium Magnet Sockets in Pure TypeScript",
+  "en_oneliner": "The article shows how to generate 3D-printable miniature bases in many sizes with embedded magnet sockets for games like Warhammer 40k, replacing static STL packs."
+ },
+ "https://dev.to/dolphin_studio_ddd7da97a2/how-we-make-number-clue-garden-puzzles-that-never-need-a-guess-563k": {
+  "zh_title": "我们如何制作永远不用猜的数字线索花园谜题",
+  "zh_oneliner": "开发者分享数字线索网格谜题的生成方法，重点是保证每块棋盘都能靠推理完整解出，而不是靠试错。",
+  "en_title": "How we make number-clue garden puzzles that never need a guess",
+  "en_oneliner": "The developers share how they generate number-clue grid puzzles, focusing on guaranteeing every board can be finished by reasoning rather than trial and error."
+ },
+ "https://dev.to/no_momo/what-is-game-decompilation-a-practical-introduction-for-developers-2dlp": {
+  "zh_title": "什么是游戏反编译？给开发者的实用入门",
+  "zh_oneliner": "文章梳理反编译如何把经典主机游戏带到现代 PC，并为想参与开源复刻项目的开发者提供入门路径。",
+  "en_title": "What Is Game Decompilation? A Practical Introduction for Developers",
+  "en_oneliner": "The article explains how decompilation brings classic console games to modern PCs and offers an entry path for developers interested in open-source revival projects."
+ },
+ "https://www.indiedb.com/games/embers-iron-rain/news/embers-iron-rain-free-tower-defense-demo-with-randomized-hero-and-tower-traits": {
+  "zh_title": "《Embers & Iron Rain》免费塔防 Demo 上线，英雄与防御塔词条随机",
+  "zh_oneliner": "这款塔防游戏的免费 Windows Demo 已登陆 Steam，玩家可为英雄和防御塔抽取词条、调整防线并反复重试不同构筑。",
+  "en_title": "Embers & Iron Rain: free tower defense demo with randomized hero and tower traits",
+  "en_oneliner": "The free Windows demo of this tower defense game is now on Steam, letting players roll traits for heroes and towers, rearrange defenses, and retry different builds."
+ },
+ "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop": {
+  "zh_title": "提醒：《Power Rangers: Battle for the Grid》即将从 eShop 下架",
+  "zh_oneliner": "这款格斗游戏在发售七年多后将于本周从 Switch eShop 及其他平台下架，想收藏的玩家需抓紧时间。",
+  "en_title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop",
+  "en_oneliner": "More than seven years after release, this fighting game will be delisted from the Switch eShop and other platforms later this week, so collectors should act soon."
+ },
+ "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2": {
+  "zh_title": "报告揭秘任天堂为 Switch 2 自研的「NDSR」超分辨率技术",
+  "zh_oneliner": "数据挖掘者 OatmealDome 的新报告分析了任天堂自研的 Switch 2 图像放大技术，并列出已在使用的游戏。",
+  "en_title": "Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
+  "en_oneliner": "A new report by dataminer OatmealDome analyzes Nintendo's in-house Switch 2 upscaling technology and lists the games already using it."
+ },
+ "https://www.indiedb.com/games/the-omins/news/demo-30-the-umak-and-spells": {
+  "zh_title": "《The Omins》Demo 3.0：Umak 与神术登场",
+  "zh_oneliner": "新版 Demo 引入不死的半神 Umak，玩家可直接操控他或让他协助管理与保卫村庄，并解锁强大的神圣法术。",
+  "en_title": "Demo 3.0: The Umak and spells",
+  "en_oneliner": "The new demo introduces Umak, an immortal demigod players can control directly or have help manage and defend the village, alongside powerful divine spells."
+ },
+ "https://www.yystv.cn/p/14727": {
+  "zh_title": "独立游戏团队该怎么搞发行？我们和《幻兽帕鲁》社区与发行负责人聊了聊",
+  "zh_oneliner": "游研社与《幻兽帕鲁》社区与发行负责人对谈，探讨独立团队在爆款之后如何做发行与社区运营。",
+  "en_title": "How Should an Indie Team Handle Publishing? A Talk with Palworld's Community and Publishing Lead",
+  "en_oneliner": "YYSTV talks with Palworld's community and publishing lead about how an indie team handles publishing and community work after a breakout hit."
+ },
+ "https://www.yystv.cn/p/14725": {
+  "zh_title": "英格兰政府计划把游戏设计纳入“中考”课程",
+  "zh_oneliner": "英格兰政府公布中小学教育改革计划，拟在 GCSE 框架内增设游戏设计相关职业课程，鼓励年轻人参与制作游戏。",
+  "en_title": "England Plans to Add Game Design to Its GCSE-Equivalent Curriculum",
+  "en_oneliner": "England's government has unveiled school reforms that would add game design-related vocational courses within the GCSE framework, encouraging young people to make games."
+ },
+ "https://www.yystv.cn/p/14724": {
+  "zh_title": "在斯德哥尔摩，欧洲电竞豪门为什么把筹码押给了“搜打撤”？",
+  "zh_oneliner": "2026《三角洲行动》烽火世界杯在斯德哥尔摩落幕，中国战队 RSG 夺冠，欧洲电竞豪门为何押注「搜打撤」品类值得一看。",
+  "en_title": "In Stockholm, Why Did European Esports Giants Bet on Extraction Shooters?",
+  "en_oneliner": "The 2026 Delta Force World Cup wrapped up in Stockholm with China's RSG taking the title, raising the question of why European esports giants are betting on extraction shooters."
+ },
+ "https://www.yystv.cn/p/14723": {
+  "zh_title": "枪娘、舰娘之后，为什么现在才有人做“赛车娘”？",
+  "zh_oneliner": "上海虹吸工作室公开竞速新作《无限速》首支 PV 与实机演示，以「赛车娘」题材切入二次元赛道。",
+  "en_title": "After Gun Girls and Ship Girls, Why Is Someone Only Now Making Racing Girls?",
+  "en_oneliner": "Shanghai studio Hongxi unveiled the first PV and gameplay demo of its racing game, entering the anime-style market with a racing-girl theme."
+ },
+ "https://www.yystv.cn/p/14726": {
+  "zh_title": "患癌玩家担心等不到《上古卷轴6》，B社请他提前玩了",
+  "zh_oneliner": "一位抗癌十年的玩家担心等不到《上古卷轴6》，Bethesda 邀请他提前体验了这款游戏。",
+  "en_title": "A Player with Cancer Feared He Wouldn't Live to See The Elder Scrolls VI, So Bethesda Let Him Play It Early",
+  "en_oneliner": "A player who has fought cancer for ten years feared he would not live to see The Elder Scrolls VI, and Bethesda invited him to play it early."
  }
 }
