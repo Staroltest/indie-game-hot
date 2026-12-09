@@ -46372,5 +46372,29 @@
   "zh_oneliner": "Dreamrooms 团队把许多人似曾相识的梦境——夏日原野上白裙女孩在前方奔跑、总差一点追上——做成了游戏的奖励关卡。",
   "en_title": "We built a level out of that dream. You know the one.",
   "en_oneliner": "The Dreamrooms team turned a familiar dream of chasing a girl in a white dress across a summer field, always almost catching up, into a bonus level."
+ },
+ "https://www.yystv.cn/p/14721": {
+  "zh_title": "《塔塔冒险队》《猛兽派对》参展！星图嘉年华这届“萌度”超标",
+  "zh_oneliner": "2026 星图游戏嘉年华将于 12 月 18 日至 20 日在上海西岸国际会展中心举办，莉莉丝《塔塔冒险队》、Hit Academy 与波克等将携作品参展并搭建线下主题展位。",
+  "en_title": "Tata Adventure Team and Party Animals join Xingtu Carnival, this year's edition is off the cute charts",
+  "en_oneliner": "The 2026 Xingtu Game Carnival runs December 18-20 at Shanghai's West Bund International Convention and Exhibition Center, with Lilith's Tata Adventure Team, Hit Academy and Boke among the exhibitors building themed booths."
+ },
+ "https://dev.to/gilboard_boss/devlog-5-el-feedback-que-de-verdad-se-quedo-semana-1-de-un-juego-de-navegador-k-pop-gratuito-1ade": {
+  "zh_title": "开发日志 #5：真正留下来的反馈（免费 K-pop 浏览器游戏第一周）",
+  "zh_oneliner": "免费 K-pop 经纪公司模拟浏览器游戏 Debut Project 的作者复盘上线第一周收到的玩家反馈，梳理哪些意见真正影响了后续迭代方向。",
+  "en_title": "Devlog #5: el feedback que de verdad se quedó (semana 1 de un juego de navegador K-pop gratuito)",
+  "en_oneliner": "The creator of Debut Project, a free K-pop agency management sim that runs in the browser, looks back at the player feedback from its first week and which comments actually shaped what came next."
+ },
+ "https://dev.to/tatianakoval/legal-setup-for-a-game-studio-or-it-team-in-ukraine-entity-code-ownership-contractors-and-tax-1lo": {
+  "zh_title": "在乌克兰为游戏工作室或 IT 团队做法律架构：主体、代码归属、承包商与税务",
+  "zh_oneliner": "一家基辅律所汇总外国游戏与软件公司在乌克兰雇佣开发者时反复遇到的法律问题，涵盖实体设立、代码知识产权归属、承包商关系与税务安排。",
+  "en_title": "Legal setup for a game studio or IT team in Ukraine: entity, code ownership, contractors and tax",
+  "en_oneliner": "A Kyiv law firm collects the recurring legal questions foreign game and software companies ask when employing developers in Ukraine, covering entity setup, code ownership, contractor arrangements and tax."
+ },
+ "https://dev.to/almighty3d/packing-pbr-orm-textures-and-sobel-normal-maps-in-browser-canvas-2d-for-threejs-unity-and-unreal-15ma": {
+  "zh_title": "在浏览器 Canvas 2D 里打包 PBR ORM 纹理与 Sobel 法线贴图，面向 Three.js、Unity 与 Unreal",
+  "zh_oneliner": "教程演示如何把 AO、粗糙度、金属度等灰度贴图打包进 ORM 通道并用 Sobel 算子生成法线贴图，减少 GPU 上分离 PNG 的显存与加载开销。",
+  "en_title": "Packing PBR ORM Textures and Sobel Normal Maps in Browser Canvas 2D for Three.js, Unity, and Unreal",
+  "en_oneliner": "A tutorial on packing AO, roughness and metallic maps into ORM channels and generating normal maps with a Sobel filter in browser Canvas 2D, cutting the GPU cost of separate grayscale PNGs."
  }
 }
