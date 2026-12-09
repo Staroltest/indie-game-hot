@@ -47950,5 +47950,23 @@
   "zh_oneliner": "一支小团队各自指挥多名 Claude Code 智能体，用七天时间把 Unreal Engine 5.9 带到桌面与 iPhone 浏览器，并复盘了过程中的有效做法与待改进之处。",
   "en_title": "How we shipped Unreal Engine 5.9 for the web with an agent swarm",
   "en_oneliner": "A small team, each running a fleet of Claude Code agents, brought Unreal Engine 5.9 to desktop and iPhone browsers in seven days and shares what worked and what they would change."
+ },
+ "https://gamedev.net/blogs/entry/2298812-scoping-a-cosy-farming-or-life-sim-game-for-pc-seven-systems-a-small-uk-team-should-prove-first": {
+  "zh_title": "为 PC 做一款治愈系种田/生活模拟游戏：英国小团队应先验证的七个系统",
+  "zh_oneliner": "种田与生活模拟看似温和，底层却是小团队能接的最重系统之一，文章建议先逐个验证作物、季节、村民、制作与背包等核心系统，再考虑扩规模。",
+  "en_title": "Scoping a Cosy Farming or Life-Sim Game for PC: Seven Systems a Small UK Team Should Prove First",
+  "en_oneliner": "Cosy farming and life-sim games hide some of the heaviest systems a small team can take on, so the post argues for proving crops, seasons, villagers, crafting and inventory first before scaling up."
+ },
+ "https://dev.to/semenklenov/making-a-game-project-from-idea-to-vertical-slice-1ga4": {
+  "zh_title": "做一款游戏项目：从想法到垂直切片",
+  "zh_oneliner": "很多新手一上来就打开引擎搭梦想中的世界，几个月后项目大到做不完，文章梳理了工作室常用的阶段顺序，帮助开发者把规模控制在能交付的范围内。",
+  "en_title": "Making a game project: from idea to vertical slice",
+  "en_oneliner": "Many beginners open an engine and start building their dream world, only to end up months later with a project too big to finish, so the post walks through the standard studio stage sequence that keeps scope under control."
+ },
+ "https://aftermath.site/video-game-updates-teardown-rally-steam-pc": {
+  "zh_title": "多年后回头发现更新已把一款游戏彻底变样，这种感觉真好",
+  "zh_oneliner": "作者感慨多年后重访一款游戏、发现持续更新已让它面目全非的惊喜，聊的是长线运营如何悄悄重塑一款作品。",
+  "en_title": "I Love Discovering, Years Down The Line, That Updates Have Completely Transformed A Game",
+  "en_oneliner": "A reflection on the joy of revisiting a game years later and finding that ongoing updates have completely transformed it."
  }
 }
