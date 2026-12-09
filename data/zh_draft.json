@@ -47392,5 +47392,47 @@
   "zh_oneliner": "新预告展示这款僵尸生存游戏的探索、制造、幸存者管理和角色成长系统，主打大规模尸潮。",
   "en_title": "Hearts Gone Black | NEW Zombie Survival | Official Gameplay Trailer",
   "en_oneliner": "The new trailer shows off exploration, crafting, survivor management and character progression in this top-down zombie survival game built around massive hordes."
+ },
+ "https://dev.to/inkandchoice/we-taught-our-llm-to-punish-bad-decisions-it-made-the-game-fair-1bh0": {
+  "zh_title": "我们教会 LLM 惩罚错误决策，游戏反而变得公平了",
+  "zh_oneliner": "互动小说里模型总想让玩家赢、把每个选择都圆成成功，作者分享如何让后果真正落地、恢复选择的重量。",
+  "en_title": "We taught our LLM to punish bad decisions. It made the game fair",
+  "en_oneliner": "In interactive fiction the model wants the player to win and bends every choice toward success, so the author shares how to make consequences stick and restore the weight of decisions."
+ },
+ "https://dev.to/darrellbest/godot-4-spell-effects-tutorial-a-2d-fireball-projectile-hit-effects-that-play-once-and-a-pool-4ifh": {
+  "zh_title": "Godot 4 法术特效教程：2D 火球投射物、只播一次的命中特效与 AnimatedSprite2D 对象池",
+  "zh_oneliner": "从零搭一套小型法术系统，涵盖投射物命中回报、播完自清理的冲击特效、可刷新状态与避免节点爆炸的对象池。",
+  "en_title": "Godot 4 spell effects tutorial: a 2D fireball projectile, hit effects that play once, and a pool for AnimatedSprite2D",
+  "en_oneliner": "Building a small spell system from scratch, covering projectile hit reporting, impact effects that clean up after playing, refreshable statuses and a pool that prevents node explosion."
+ },
+ "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender": {
+  "zh_title": "这款 Cascadeur 风格工具让 Blender 里的角色摆姿势更容易",
+  "zh_oneliner": "摆好的姿势可以打关键帧，也可以录下整段摆姿过程直接生成动画。",
+  "en_title": "This Cascadeur-Style Tool Makes Character Posing Easier In Blender",
+  "en_oneliner": "Poses can be keyframed, or an entire posing session can be recorded to create animations directly."
+ },
+ "https://dev.to/raabesmps/how-carol-shaw-fit-an-entire-world-into-4kb-5gmb": {
+  "zh_title": "Carol Shaw 如何把整个世界塞进 4KB",
+  "zh_oneliner": "1982 年的 River Raid 在 Atari 2600 的极端限制下实现连续移动与广阔环境，至今仍是约束下做工程取舍的经典案例。",
+  "en_title": "How Carol Shaw fit an entire world into 4KB",
+  "en_oneliner": "River Raid from 1982 delivered continuous movement and a vast environment under the Atari 2600's extreme limits, and remains a classic case of engineering trade-offs under constraint."
+ },
+ "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas": {
+  "zh_title": "“这几乎更像艺术而非科学”：十年后《守望先锋》仍靠 Team 4 的庞大创意储备推出新英雄技能",
+  "zh_oneliner": "团队透露多年积累的技能想法仍在持续转化为新英雄能力，火焰喷射器之类的点子也早已在清单上。",
+  "en_title": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas",
+  "en_oneliner": "The team says years of accumulated ability ideas keep turning into new hero abilities, with concepts like a flamethrower long on the list."
+ },
+ "https://www.pocketgamer.biz/users-are-already-here-roblox-mohamed-el-sheakh-arab-builders": {
+  "zh_title": "“用户已经在这里了”：Roblox 的 Mohamed El Sheakh 为何想让阿拉伯玩家成为创作者",
+  "zh_oneliner": "他指出当地玩家众多但创作者极少，真正的难点不在获客，而在上线之后如何把玩家转化成创作者。",
+  "en_title": "\"The users are already here\": Why Roblox's Mohamed El Sheakh wants Arab players to become builders",
+  "en_oneliner": "He notes the region has many players but very few creators, and the real challenge is not acquiring users but turning players into builders after launch."
+ },
+ "https://www.deconstructoroffun.com/blog/dressmaker-is-a-glass-of-water-in-hell": {
+  "zh_title": "Dressmaker：地狱里的一杯水",
+  "zh_oneliner": "拆解一款五人团队的作品如何抓住被西方手游忽视的女性玩家需求，并证明这一市场依然存在。",
+  "en_title": "Dressmaker Is a Glass of Water in Hell",
+  "en_oneliner": "A teardown of how a five-person team's game captured demand from women players overlooked by Western mobile studios and proved the market still exists."
  }
 }
