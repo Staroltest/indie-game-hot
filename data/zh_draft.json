@@ -47554,5 +47554,53 @@
   "zh_oneliner": "Rock Paper Shotgun 报道中世纪佣兵战术 RPG《Wartales》推出免费更新加入马匹繁育系统，并同步发布以骑士与叛乱为主题的付费扩展内容。",
   "en_title": "A new free Wartales update brings horse breeding to the mercenary tactics game, alongside a fresh bit of DLC filled with knights and rebellion",
   "en_oneliner": "Rock Paper Shotgun reports that medieval mercenary tactics RPG Wartales has a free update adding horse breeding, alongside new DLC themed around knights and rebellion."
+ },
+ "https://news.xbox.com/en-us/2026/12/09/xbox-insiders-february-2027-console-features-2": {
+  "zh_title": "Xbox Insiders 年末更新：自定义动态背景、新徽章等功能上线",
+  "zh_oneliner": "Xbox 面向 Insiders 推出年末个性化更新，加入自定义动态背景与成就徽章，其主机端展示与发现体验的运营思路值得留意。",
+  "en_title": "Available for XBOX Insiders: Close Out the Year with Custom Dynamic Backgrounds, New Badges, and More",
+  "en_oneliner": "Xbox is rolling out a year-end personalization update for Insiders with custom dynamic backgrounds and achievement badges, offering a look at how the platform handles presentation and discovery on console."
+ },
+ "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1": {
+  "zh_title": "Bethesda 授权的找猫版 Fallout 登陆 Steam，可惜没叫 Fallout: Mew Vegas",
+  "zh_oneliner": "一款经 Bethesda 授权、在废土场景中找猫的 Fallout 衍生小品已上架 Steam，是大 IP 轻量化授权合作的一个有趣案例。",
+  "en_title": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas",
+  "en_oneliner": "A Bethesda-authorized Fallout spin-off about finding cats in wasteland scenes has launched on Steam, an interesting example of a lightweight licensing collaboration around a big IP."
+ },
+ "https://dev.to/yaotao3000/one-token-file-six-rpg-ui-themes-9-slice-for-godot-unity-gamemaker-and-web-221j": {
+  "zh_title": "一份 Token 文件生成六套 RPG UI 主题：9-Slice 适配 Godot、Unity、GameMaker 与 Web",
+  "zh_oneliner": "作者演示如何用同一套设计令牌驱动六种 RPG 界面主题，并处理 9-Slice 缩放时边框随倍率变化的细节。",
+  "en_title": "One Token File, Six RPG UI Themes: 9-Slice for Godot, Unity, GameMaker and Web",
+  "en_oneliner": "The author shows how a single set of design tokens can drive six RPG interface themes, including how 9-slice borders need to scale with export size."
+ },
+ "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike": {
+  "zh_title": "这款 3D 打印鼠标用脚操作，原为行动不便者设计",
+  "zh_oneliner": "名为 FreeStep 的 3D 打印脚控鼠标主打无障碍输入，也让作者好奇它在射击游戏中的实际手感。",
+  "en_title": "You use this 3D-printed mouse with your foot, and I know it's for people with mobility issues but I really wanna try this in Counter-Strike",
+  "en_oneliner": "The FreeStep is a 3D-printed foot-operated mouse aimed at accessible input, and the author is curious how it would feel in a shooter."
+ },
+ "https://dev.to/thethirdcup/6-for-influencer-mimicry-5c63": {
+  "zh_title": "花 6 美元模仿网红",
+  "zh_oneliner": "作者记录了一次低成本模仿网红内容的尝试，并顺带谈到自己克服恐惧与练习英文的心得。",
+  "en_title": "$6 for influencer mimicry",
+  "en_oneliner": "The author documents a low-cost attempt at mimicking influencer content, alongside reflections on overcoming personal fears and practicing English."
+ },
+ "https://dev.to/darrellbest/godot-4-typewriter-effect-richtextlabel-text-that-types-letter-by-letter-with-typing-sounds-that-3fjn": {
+  "zh_title": "Godot 4 打字机效果：RichTextLabel 逐字显示且打字音互不打断",
+  "zh_oneliner": "教程拆解 Godot 4 中逐字显现文本的实现，并解决连续打字音效互相截断的问题。",
+  "en_title": "Godot 4 typewriter effect: RichTextLabel text that types letter by letter, with typing sounds that do not cut each other off",
+  "en_oneliner": "A tutorial breaking down letter-by-letter text reveal in Godot 4, including how to stop consecutive typing sounds from cutting each other off."
+ },
+ "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests": {
+  "zh_title": "Battle.net 汇总了你 30 年的游戏数据：作者在 Overwatch 的推车距离相当于 20.6 座珠峰",
+  "zh_oneliner": "Battle.net 推出跨三十年的个人游戏统计回顾，作者以自己在 Overwatch 中累计的推车距离为例展示其趣味性。",
+  "en_title": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests",
+  "en_oneliner": "Battle.net has rolled out a personal stats recap spanning thirty years, illustrated by the author's cumulative payload-pushing distance in Overwatch."
+ },
+ "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86": {
+  "zh_title": "讣告：LucasArts 元老 Hal Barwood 逝世，享年 86 岁",
+  "zh_oneliner": "曾在 LucasArts 创作经典作品并担任顾问的电影人与游戏设计师 Hal Barwood 去世，享年 86 岁。",
+  "en_title": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
+  "en_oneliner": "Filmmaker and game designer Hal Barwood, who created classics at LucasArts and worked as a consultant, has died at 86."
  }
 }
