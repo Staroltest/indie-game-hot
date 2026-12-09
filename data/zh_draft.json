@@ -47224,5 +47224,53 @@
   "zh_oneliner": "一篇文章拆解如何让计算机模拟绳索打结这一看似简单、实则极难的物理问题，对做物理玩法的开发者很有启发。",
   "en_title": "Exploring Rope Physics & Knot-Tying Simulation In 3D",
   "en_oneliner": "A deep dive into teaching a computer to simulate rope knot-tying, a deceptively hard physics problem with lessons for physics-driven gameplay."
+ },
+ "https://dev.to/astute-beta-ob55/astute-beta-ob55-1egf": {
+  "zh_title": "Astute Beta OB55 APK v2.133.1 安卓下载指南",
+  "zh_oneliner": "一篇面向玩家的 Free Fire 测试服安装说明，梳理该测试版本能提供什么、又有哪些限制。",
+  "en_title": "Astute Beta OB55 APK v2.133.1 - Download Guide for Android",
+  "en_oneliner": "A player-facing guide to a Free Fire test build, covering what the beta offers and where its limits lie."
+ },
+ "https://dev.to/studioashbell/twelve-testers-fourteen-days-and-a-six-day-silence-hj9": {
+  "zh_title": "十二名测试员、十四天与六天的沉默",
+  "zh_oneliner": "Ashbell: The Endless Roll 开发日志记录其安卓版通过 Google Play 审核、在 178 个国家上架，并与 iOS 版同步更新的曲折过程。",
+  "en_title": "Twelve testers, fourteen days, and a six-day silence",
+  "en_oneliner": "The Ashbell: The Endless Roll devlog recounts its Android launch on Google Play across 178 countries and the update that brought it in line with iOS."
+ },
+ "https://dev.to/iceonfire/claude-code-is-a-senior-engineer-it-still-doesnt-have-my-spider-sense-4cka": {
+  "zh_title": "Claude Code 像高级工程师，但仍没有我的直觉",
+  "zh_oneliner": "Inglorious Forge 作者分享与 Claude Code 协作一晚的经历，并质疑用 AI 替代高级工程师招聘的流行想法。",
+  "en_title": "Claude Code Is a Senior Engineer. It Still Doesn't Have My Spider-Sense.",
+  "en_oneliner": "The Inglorious Forge author recounts an evening coding with Claude Code and questions the idea of hiring around senior engineers because of AI."
+ },
+ "https://dev.to/rudolfblodstrupmoen/why-win-rate-recommendation-systems-break-in-competitive-games-and-how-to-fix-the-ux-372j": {
+  "zh_title": "为什么胜率推荐系统在竞技游戏中失效，以及如何修好体验",
+  "zh_oneliner": "文章指出只按原始胜率排序的配装推荐在实战中站不住脚，并从实时辅助工具的经验出发提出更合理的呈现方式。",
+  "en_title": "Why Win-Rate Recommendation Systems Break in Competitive Games (And How to Fix the UX)",
+  "en_oneliner": "Raw win-rate rankings make for clean dashboards but poor in-match advice, and this piece draws on a real-time coaching overlay to suggest a better approach."
+ },
+ "https://www.gamesindustry.biz/from-games-youtuber-to-game-dev-studio-how-fateless-built-a-community-first-then-made-a-game-for-them": {
+  "zh_title": "从游戏 YouTuber 到开发工作室：Fateless 如何先建社区再做游戏",
+  "zh_oneliner": "Fateless 反着传统保密开发的路子走，先聚拢玩家社区再为他们做游戏，文章复盘这条路径的得失。",
+  "en_title": "From games YouTuber to game dev studio: How Fateless built a community first, then made a game for them",
+  "en_oneliner": "Fateless flipped the usual secretive development model by building a player community first and then making a game for them."
+ },
+ "https://gameworldobserver.com/2026/12/09/in-2026-the-global-video-game-market-will-earn-more-than-expected-according-to-analytics": {
+  "zh_title": "分析机构上调预期：2026 年全球游戏市场收入将高于此前预测",
+  "zh_oneliner": "Newzoo 在年末修订 2026 年全球游戏市场预测，给出比此前更高的收入数字，值得关注行业大盘走向的开发者留意。",
+  "en_title": "In 2026, the global video game market will earn more than expected, according to analytics",
+  "en_oneliner": "Newzoo has revised its 2026 global games market forecast upward near year-end, a useful signal on where the overall market is heading."
+ },
+ "https://dev.to/mork_studio/no-music-a-black-launch-screen-and-german-that-didnt-fit-bugs-you-only-find-on-a-real-iphone-ahi": {
+  "zh_title": "没音乐、黑启动屏、德语塞不下：只有真机 iPhone 才会暴露的 Bug",
+  "zh_oneliner": "非工程师出身的作者用 AI 团队做 iPhone 游戏 BOOMOLE，复盘几个只在真机上出现的故障及其排查过程。",
+  "en_title": "No Music, a Black Launch Screen, and German That Didn't Fit: Bugs You Only Find on a Real iPhone",
+  "en_oneliner": "A non-engineer building the iPhone game BOOMOLE with AI agents recounts faults that only appeared on a real device and how each was tracked down."
+ },
+ "https://naavik.co/ai-gaming/how-ai-is-rewriting-the-game-porting-playbook": {
+  "zh_title": "AI 如何改写游戏移植的打法",
+  "zh_oneliner": "Naavik 梳理 AI 辅助反编译与逆向的兴起如何改变游戏移植与复刻的成本结构，对考虑多平台发行的团队有参考价值。",
+  "en_title": "How AI Is Rewriting the Game Porting Playbook",
+  "en_oneliner": "Naavik examines how AI-assisted decompilation and reverse engineering are changing the economics of game porting and multi-platform releases."
  }
 }
