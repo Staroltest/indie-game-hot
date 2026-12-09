@@ -47602,5 +47602,47 @@
   "zh_oneliner": "曾在 LucasArts 创作经典作品并担任顾问的电影人与游戏设计师 Hal Barwood 去世，享年 86 岁。",
   "en_title": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
   "en_oneliner": "Filmmaker and game designer Hal Barwood, who created classics at LucasArts and worked as a consultant, has died at 86."
+ },
+ "https://80.lv/articles/inside-several-very-different-game-studios-supporting-a-shared-cause": {
+  "zh_title": "走进几家风格迥异、却为共同目标聚在一起的游戏工作室",
+  "zh_oneliner": "Xsolla TwitchCon 慈善包背后的几支团队聊了各自的行业经历，以及让各自作品与众不同的地方。",
+  "en_title": "Inside Several Very Different Game Studios Supporting a Shared Cause",
+  "en_oneliner": "Teams behind Xsolla's TwitchCon Bundle talk about their industry experience and what makes each of their games distinct."
+ },
+ "https://dev.to/krillionverse_dev/engineering-synchronized-25-second-timers-and-answer-scoring-for-browser-word-games-41eg": {
+  "zh_title": "为浏览器文字游戏做同步的 25 秒计时与答题计分",
+  "zh_oneliner": "一篇实作记录，拆解实时浏览器文字游戏里倒计时同步和答案评分容易踩的坑。",
+  "en_title": "Engineering Synchronized 25-Second Timers and Answer Scoring for Browser Word Games",
+  "en_oneliner": "A hands-on write-up on the pitfalls of synchronizing countdowns and scoring answers in real-time browser word games."
+ },
+ "https://dev.to/end3r/restarting-gamedevjs-survey-2026-52an": {
+  "zh_title": "Gamedev.js Survey 2026 调查重启",
+  "zh_oneliner": "今年的 Gamedev.js 开发者调查重新开启，截止延到 12 月 18 日，作者先为此前的波折致歉说明。",
+  "en_title": "Restarting Gamedev.js Survey 2026",
+  "en_oneliner": "This year's Gamedev.js developer survey has reopened with a December 18 deadline, after the author explained and apologized for the earlier hiccup."
+ },
+ "https://news.xbox.com/en-us/2026/12/09/ea-sports-week": {
+  "zh_title": "EA SPORTS 主题周重返 Xbox",
+  "zh_oneliner": "12 月 10 日至 13 日可免费游玩并享最高六折优惠，符合条件还有额外奖励。",
+  "en_title": "EA SPORTS Week Returns to XBOX",
+  "en_oneliner": "Play free from December 10 to 13 with up to 60% off and bonus rewards for eligible players."
+ },
+ "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck": {
+  "zh_title": "《双峰》电子游戏设定在 90 年代，画面也满是 90 年代味",
+  "zh_oneliner": "这款改编游戏把年代感做足，从设定到美术都刻意还原那个时期的质感。",
+  "en_title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
+  "en_oneliner": "The adaptation leans fully into its era, with both its setting and art deliberately evoking the period."
+ },
+ "https://www.eurogamer.net/playstation-plus-december-2026-games": {
+  "zh_title": "12 月 PS Plus Premium 与 Extra 新增游戏名单公布",
+  "zh_oneliner": "Sony 公布本月入库阵容，包含《宇宙机器人》等近年的口碑佳作。",
+  "en_title": "Here are our PS Plus Premium and Extra games for December",
+  "en_oneliner": "Sony has revealed this month's additions, including recent acclaimed titles such as Astro Bot."
+ },
+ "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2": {
+  "zh_title": "《双峰》官方游戏公布，将登陆 Switch 2",
+  "zh_oneliner": "经典剧集《双峰》的官方改编游戏正式公布，平台为 Switch 2。",
+  "en_title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
+  "en_oneliner": "An official game adaptation of the classic series Twin Peaks has been announced for Switch 2."
  }
 }
