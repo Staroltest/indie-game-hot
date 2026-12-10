@@ -48328,5 +48328,35 @@
   "zh_oneliner": "《梦幻合宠》开启全平台预约并计划于 2027 年 1 月上线，主打妖宠合成、挖宝与自由转职等轻量养成玩法。",
   "en_title": "Menghuan Hechong Opens Cross-Platform Pre-registration with Demon-Pet Fusion at Its Core",
   "en_oneliner": "Menghuan Hechong has opened cross-platform pre-registration ahead of a planned January 2027 launch, built around demon-pet fusion, treasure digging, and free class switching."
+ },
+ "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time": {
+  "zh_title": "《Silksong》DLC《Sea of Sorrow》何时发售？",
+  "zh_oneliner": "PC Gamer 梳理了《空洞骑士：丝之歌》DLC《Sea of Sorrow》目前已知的发售窗口线索。",
+  "en_title": "When does Silksong: Sea of Sorrow release?",
+  "en_oneliner": "PC Gamer rounds up what is currently known about the release window for Silksong's Sea of Sorrow DLC."
+ },
+ "https://dev.to/rex_wang_c4d43a6d8b3b592d/what-i-learned-shipping-a-fan-made-puzzle-solver-for-a-new-mmo-mode-26ac": {
+  "zh_title": "为 MMO 新模式上线粉丝向解谜工具后，我学到了什么",
+  "zh_oneliner": "作者复盘了为《魔兽世界：至暗之夜》新解谜玩法做免费网页工具的经验，并提炼出可迁移到其他项目的做法。",
+  "en_title": "What I learned shipping a fan-made puzzle solver for a new MMO mode",
+  "en_oneliner": "The author reflects on shipping a free web tool for World of Warcraft: Midnight's new vault puzzles and the lessons that carry over to other projects."
+ },
+ "https://dev.to/loach2009/pc-engine-cd-bios-devlog-normal-dev-goes-multibank-23-of-81-routines-and-stronger-real-core-4gm3": {
+  "zh_title": "PC Engine CD BIOS 开发日志：普通 DEV 转向多 Bank，81 个例程完成 23 个",
+  "zh_oneliner": "开源 PC Engine CD BIOS 替代项目更新进展，普通 DEV 已切到多 Bank 结构，并补强了真实核心的验证证据。",
+  "en_title": "PC Engine CD BIOS Devlog: Normal DEV Goes Multibank, 23 of 81 Routines, and Stronger Real-Core Evidence",
+  "en_oneliner": "The open-source PC Engine CD BIOS replacement project moves its normal DEV build to a multibank layout and strengthens its real-core verification evidence."
+ },
+ "https://www.nintendolife.com/news/2026/12/psa-switch-game-vouchers-expire-at-the-end-of-january-2027": {
+  "zh_title": "提醒：Switch 游戏兑换券将于 2027 年 1 月底过期",
+  "zh_oneliner": "任天堂 Switch 游戏兑换券将在 2027 年 1 月底到期，且兑换目录不再新增游戏，持有者需在此前用掉。",
+  "en_title": "PSA: Switch Game Vouchers Expire At The End Of January 2027",
+  "en_oneliner": "Nintendo Switch Game Vouchers expire at the end of January 2027 with no further games joining the catalog, so holders should redeem them before then."
+ },
+ "https://www.youxituoluo.com/535135.html": {
+  "zh_title": "11月收入榜：Roblox以5.1亿元接棒榜首，柠檬微趣《Gossip Harbor》4.6亿元位列第三",
+  "zh_oneliner": "AppMagic 数据显示 11 月全球手游内购收入约 32 亿美元、同比下滑明显，Roblox 登顶收入榜。",
+  "en_title": "November revenue chart: Roblox tops at 510 million yuan, Microfun's Gossip Harbor third at 460 million",
+  "en_oneliner": "AppMagic data puts November global mobile game in-app revenue at about $3.2 billion, down sharply year on year, with Roblox topping the chart."
  }
 }
