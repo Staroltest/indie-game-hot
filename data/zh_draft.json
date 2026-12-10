@@ -49852,5 +49852,17 @@
   "zh_oneliner": "开发者分享了《Black Dash》商店系统重做的最新进展，新菜单已支持深色与浅色主题，还将加入每日免费掉落机制。",
   "en_title": "Dark Shopping",
   "en_oneliner": "A work-in-progress update on the Black Dash shop overhaul, with a new menu that works in both dark and light themes and Daily Drops on the way."
+ },
+ "https://dev.to/md_almamunmamun_857ec/how-we-built-an-offline-tower-defense-game-that-plays-anywhere-without-wi-fi-4c07": {
+  "zh_title": "我们如何用 Defold 打造一款随时随地可玩的离线塔防游戏",
+  "zh_oneliner": "开发者分享用 Defold 实现塔防全程离线的经验：十个关卡全部本地运行，断网也不打断策略节奏，适合想做移动端离线玩法的独立开发者参考。",
+  "en_title": "How We Built an Offline Tower Defense Game That Plays Anywhere Without Wi-Fi",
+  "en_oneliner": "The developer shares how Mochi Mayhem was built in Defold to run fully offline, with all ten stages playable locally so a lost connection never interrupts the strategy."
+ },
+ "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks": {
+  "zh_title": "《生化奇兵》重制版更名为 Legacy Editions，新增扩展世界观的报纸与日记收集品及体验优化",
+  "zh_oneliner": "《生化奇兵》重制版换上 Legacy Editions 新名，加入扩充剧情的报纸与日记收集品，并做了一批体验优化，《无限》也在其中。",
+  "en_title": "The Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks",
+  "en_oneliner": "The Bioshock remasters have been renamed Bioshock Legacy Editions, adding lore-expanding newspaper and journal collectibles plus quality-of-life tweaks, with Bioshock Infinite included."
  }
 }
