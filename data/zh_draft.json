@@ -48568,5 +48568,17 @@
   "zh_oneliner": "填字游戏看似是绘图问题，实则是搜索问题，作者用小型 JavaScript 实验说明随机重启如何帮助布局算法跳出死局。",
   "en_title": "Why a Crossword Maker Needs Random Restarts: A Small JavaScript Layout Experiment",
   "en_oneliner": "A crossword looks like a drawing problem but is really a search problem, and this small JavaScript experiment shows how random restarts help a layout algorithm escape dead ends."
+ },
+ "https://80.lv/articles/tripo-introduces-h3-5-a-new-model-built-for-printing-and-high-poly-assets": {
+  "zh_title": "Tripo 推出 H3.5：面向 3D 打印与高面数资产的新模型",
+  "zh_oneliner": "Tripo 新模型 H3.5 可把参考图转成保留比例、结构与细节的 3D 形态，专为 3D 打印和高面数游戏资产打造。",
+  "en_title": "Tripo Introduces H3.5, a New Model Built for Printing and High-Poly Assets",
+  "en_oneliner": "Tripo's new H3.5 model turns a reference image into a 3D form that preserves proportions, structure, and fine detail, built for 3D printing and high-poly game assets."
+ },
+ "https://www.gcores.com/articles/223346": {
+  "zh_title": "体感音乐游戏《旋转音律》今日起永久免费，3.0版本同步上线",
+  "zh_oneliner": "Dream Engine Games 的体感音乐游戏《旋转音律》上线 3.0 版本并转为永久免费，带来新主线、赛季活动与新增曲目。",
+  "en_title": "Motion-Controlled Rhythm Game Rotaeno Goes Permanently Free as Version 3.0 Launches",
+  "en_oneliner": "Dream Engine Games' motion-controlled rhythm game Rotaeno has launched its 3.0 update and switched to permanently free, adding a new story chapter, seasonal events, and extra tracks."
  }
 }
