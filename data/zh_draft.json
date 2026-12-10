@@ -48358,5 +48358,17 @@
   "zh_oneliner": "AppMagic 数据显示 11 月全球手游内购收入约 32 亿美元、同比下滑明显，Roblox 登顶收入榜。",
   "en_title": "November revenue chart: Roblox tops at 510 million yuan, Microfun's Gossip Harbor third at 460 million",
   "en_oneliner": "AppMagic data puts November global mobile game in-app revenue at about $3.2 billion, down sharply year on year, with Roblox topping the chart."
+ },
+ "https://dev.to/rei_wang_2e2bb5bf9ee833fb/how-i-built-a-pure-procedural-threejs-parametric-starship-cad-studio-15-second-mechazilla-catch-2j7a": {
+  "zh_title": "我如何用纯程序化 Three.js 打造参数化星舰 CAD 工作室与 15 秒 Mechazilla 捕获游戏（零静态 GLB）",
+  "zh_oneliner": "作者分享了不用预制模型、完全靠代码程序化生成星舰与捕获塔场景的 Three.js 实践，对想在网页里做轻量参数化 3D 的开发者有参考价值。",
+  "en_title": "How I Built a Pure Procedural Three.js Parametric Starship CAD Studio & 15-Second Mechazilla Catch Game (Zero Static GLBs)",
+  "en_oneliner": "A developer shares a fully procedural Three.js build of a parametric starship studio and catch-tower game with no pre-made models, a useful reference for lightweight parametric 3D on the web."
+ },
+ "https://dev.to/devboxzeroops/gable-guardians-revisited-whats-next-for-gable-live-on-chain-audit-2027-roadmap-3ooi": {
+  "zh_title": "Gable Guardians 再探：$GABLE 下一步如何？链上实时审计与 2027 路线图",
+  "zh_oneliner": "这篇为悬赏而写的分析梳理了一款 Solana 链上像素 MMORPG 的代币审计情况与 2027 年路线图，并声明不构成投资建议。",
+  "en_title": "Gable Guardians Revisited: What's Next for $GABLE? Live On-Chain Audit & 2027 Roadmap",
+  "en_oneliner": "Written for a bounty, this analysis reviews the token audit and 2027 roadmap of a Solana-based pixel MMORPG and states it is not investment advice."
  }
 }
