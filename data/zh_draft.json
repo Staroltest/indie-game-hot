@@ -49174,5 +49174,53 @@
   "zh_oneliner": "Meshwright 发布免费 Blender 插件 FaceKeys Check，可将虚拟形象的形态键与 VRChat 期望的面部追踪键逐一核对。",
   "en_title": "FaceKeys Check: free add-on that checks an avatar for VRChat’s face tracking keys",
   "en_oneliner": "Meshwright released FaceKeys Check, a free Blender add-on that checks an avatar's shape keys against the face tracking keys VRChat expects."
+ },
+ "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening": {
+  "zh_title": "格斗 RPG《Unrivaled Under The Sun》靠做饭种地磨练拳脚",
+  "zh_oneliner": "这款新公布的横版格斗 RPG 让主角从菜鸟起步，靠烹饪与园艺日常逐步练出能打进格斗大赛的身手。",
+  "en_title": "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening",
+  "en_oneliner": "This newly announced beat 'em up RPG has its hero start out hopeless at fighting and build toward a tournament through cooking and gardening."
+ },
+ "https://www.nintendolife.com/news/2026/12/new-professor-layton-game-has-already-cleared-half-a-million-sales": {
+  "zh_title": "《雷顿教授》新作上市不久销量已破 50 万",
+  "zh_oneliner": "Level-5 公布《雷顿教授与蒸汽新世界》12 月 9 日发售后迅速卖过 50 万份，为老牌解谜系列开了个好头。",
+  "en_title": "New Professor Layton Game Has Already Cleared Half A Million Sales",
+  "en_oneliner": "Level-5 says Professor Layton and The New World of Steam passed 500,000 copies soon after its December 9 launch, a strong start for the puzzle series."
+ },
+ "https://www.gamerefinery.com/mobile-game-market-review-november-2026": {
+  "zh_title": "GameRefinery 分析简报：2026 年 11 月手游市场回顾",
+  "zh_oneliner": "GameRefinery 复盘 11 月手游市场，重点谈《GTA VI》长达 13 年等待后的发售如何连带搅动移动端格局。",
+  "en_title": "Analyst Bulletin: Mobile game market review November 2026",
+  "en_oneliner": "GameRefinery reviews the November mobile market, focusing on how the long-awaited GTA VI launch also shook up mobile."
+ },
+ "https://dev.to/_0f238580f03dfe40f07e8b/two-players-one-keyboard-design-notes-from-a-browser-game-guide-page-3g5c": {
+  "zh_title": "两人共用一块键盘：浏览器游戏指南页的设计笔记",
+  "zh_oneliner": "文章借本地分屏的悄然回潮，拆解双人同键盘玩法为何无需大厅、账号、第二只手柄或联机代码。",
+  "en_title": "Two players, one keyboard: design notes from a browser-game guide page",
+  "en_oneliner": "The post uses local split-screen's quiet comeback to unpack why two-player keyboard play needs no lobby, account, second controller or netcode."
+ },
+ "https://dev.to/_0f238580f03dfe40f07e8b/the-demo-info-page-problem-answer-eight-questions-before-anyone-scrolls-5chn": {
+  "zh_title": "Demo 信息页难题：在访客滚动之前先答完八个问题",
+  "zh_oneliner": "文章指出试玩页的任务很窄，要让访客判断免费下载是否值得，并消除那些让人直接离开的小含糊。",
+  "en_title": "The demo-info page problem: answer eight questions before anyone scrolls",
+  "en_oneliner": "The post argues a demo page has one narrow job: show whether the free download is worth a visitor's time and remove the small ambiguities that make them leave."
+ },
+ "https://80.lv/articles/building-an-overgrown-futuristic-city-in-unreal-engine-5": {
+  "zh_title": "用虚幻引擎 5 打造草木丛生的未来城市",
+  "zh_oneliner": "Sadik Haque 分享他如何从沼泽采风中汲取灵感，并用顶点绘制混合三种纹理，做出作品《Fishing with an Old Friend》的场景。",
+  "en_title": "Building an Overgrown Futuristic City in Unreal Engine 5",
+  "en_oneliner": "Sadik Haque explains how swamp visits inspired his scene Fishing with an Old Friend and how vertex painting blended three textures across it."
+ },
+ "https://dev.to/no_momo/demo-proof-of-concept-and-playable-build-whats-the-difference-2ajc": {
+  "zh_title": "Demo、概念验证与可玩版本：三者到底差在哪",
+  "zh_oneliner": "文章厘清三种早期版本各自要证明什么，提醒开发者几秒实机画面就会改变外界对项目的认知。",
+  "en_title": "Demo, Proof of Concept, and Playable Build: What's the Difference?",
+  "en_oneliner": "The post clarifies what each early build type is meant to prove, noting that a few seconds of gameplay can reshape how a project is perceived."
+ },
+ "https://gamedev.net/blogs/entry/2298816-from-prompt-rerolls-to-reusable-sets-what-3d-changes-for-ai-cinematics": {
+  "zh_title": "从反复抽提示词到可复用场景组：3D 如何改变 AI 过场制作",
+  "zh_oneliner": "文章指出单个五秒镜头的说服力只是起点，镜头一切换还要保持场景一致，才是 AI 过场工作流更难的生产问题。",
+  "en_title": "From Prompt Rerolls to Reusable Sets: What 3D Changes for AI Cinematics",
+  "en_oneliner": "The post argues a convincing five-second shot is only the start, since keeping a scene consistent across camera changes is the harder production problem for AI cinematics."
  }
 }
