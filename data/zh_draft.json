@@ -48406,5 +48406,29 @@
   "zh_oneliner": "机核播客 EP37 聊程序员 Jin 这几年被 AI 改变的工作与生活：工作上更敢放手，生活里更有余力折腾设备，他自认靠观察而非编程吃饭。",
   "en_title": "EP37 AI in Use: The programmer who finally has time to see friends — how has AI changed him over the past few years? · Case",
   "en_oneliner": "Gcores podcast EP37 talks with programmer Jin about how AI changed his work and life: more willing to let go at work, more energy for tinkering, and a belief that he earns his living by observing rather than coding."
+ },
+ "http://www.gamelook.com.cn/2026/12/608415": {
+  "zh_title": "微信小游戏新爆款！《我要去修行》杀入畅销榜Top 10，文字RPG的“文艺复兴”？",
+  "zh_oneliner": "微信小游戏《我要去修行》冲进畅销榜前十，GameLook 借此探讨文字 RPG 在小游戏平台重新走红的原因与机会。",
+  "en_title": "A new WeChat mini-game hit: 《我要去修行》 breaks into the top-grossing top 10 — a text RPG renaissance?",
+  "en_oneliner": "The WeChat mini-game 《我要去修行》 has reached the top ten of the top-grossing chart, and GameLook uses it to examine why text RPGs are finding a second life on mini-game platforms."
+ },
+ "https://dev.to/synthplaygames/jelly-orchard-free-puzzle-browser-game-built-with-canvas-2d-position-based-soft-body-1dlp": {
+  "zh_title": "《JELLY ORCHARD》：用 Canvas 2D 与位置式软体物理做的免费浏览器益智游戏",
+  "zh_oneliner": "开发者分享一款浏览器益智游戏的做法：用 Canvas 2D 和位置动力学把果冻水果做成可戳压、会合并的软体，堆得太高就会溢出。",
+  "en_title": "JELLY ORCHARD: Free PUZZLE Browser Game Built with Canvas 2D & Position-based soft body",
+  "en_oneliner": "A developer shares how a browser puzzle game uses Canvas 2D and position-based dynamics to make jelly fruits that can be poked, squashed and merged, with the pile spilling over if it grows too tall."
+ },
+ "https://dev.to/gtelocalize/game-strings-are-not-documents-building-a-string-table-translators-can-work-with-2i21": {
+  "zh_title": "游戏文本不是文档：如何做一张译者真正能用的字符串表",
+  "zh_oneliner": "文章从开发者一侧拆解本地化翻车的根源，讲文本外置、上下文标注与导出格式如何决定译者拿到手的东西是否真的可用。",
+  "en_title": "Game Strings Are Not Documents: Building a String Table Translators Can Work With",
+  "en_oneliner": "This post looks at localisation failures from the developer side, covering how externalising text, adding context and choosing export formats decide whether translators receive something they can actually work with."
+ },
+ "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards": {
+  "zh_title": "《不义联盟 3》疑似在 The Game Awards 前夕泄露",
+  "zh_oneliner": "PC Gamer 报道《不义联盟 3》疑似在 The Game Awards 前夕被泄露，新版蝙蝠战衣的造型成为讨论焦点。",
+  "en_title": "Looks like Injustice 3 has leaked right before The Game Awards",
+  "en_oneliner": "PC Gamer reports that Injustice 3 appears to have leaked just ahead of The Game Awards, with the new Batsuit design drawing most of the attention."
  }
 }
