@@ -48580,5 +48580,23 @@
   "zh_oneliner": "Dream Engine Games 的体感音乐游戏《旋转音律》上线 3.0 版本并转为永久免费，带来新主线、赛季活动与新增曲目。",
   "en_title": "Motion-Controlled Rhythm Game Rotaeno Goes Permanently Free as Version 3.0 Launches",
   "en_oneliner": "Dream Engine Games' motion-controlled rhythm game Rotaeno has launched its 3.0 update and switched to permanently free, adding a new story chapter, seasonal events, and extra tracks."
+ },
+ "https://dev.to/chithraka_kalanamith_7a40/fixing-unity-20213-freezing-on-linux-during-beebackend-stdin-canary-deadlock-5dcf": {
+  "zh_title": "修复 Unity 2021.3 在 Linux 上因 bee_backend 死锁而卡死的问题",
+  "zh_oneliner": "讲解 Unity 2021.3 项目迁移到较新 Linux 发行版后，编辑器在启动阶段因 bee_backend 死锁而无限冻结的排查与修复方法。",
+  "en_title": "Fixing Unity 2021.3 Freezing on Linux During bee_backend (--stdin-canary Deadlock)",
+  "en_oneliner": "How to diagnose and fix Unity 2021.3 freezing indefinitely during startup on newer Linux distributions due to a bee_backend deadlock after moving a project from another platform."
+ },
+ "https://dev.to/ruslanower/anti-peek-ux-and-asymmetric-tactics-running-flawless-offline-spy-games-3967": {
+  "zh_title": "防偷看体验设计与非对称战术：让线下间谍游戏流畅运行",
+  "zh_oneliner": "探讨线下间谍派对游戏中如何通过防偷看的界面设计与非对称战术，避免玩家瞥见他人词语而破坏整局体验。",
+  "en_title": "Anti-Peek UX and Asymmetric Tactics: Running Flawless Offline Spy Games",
+  "en_oneliner": "Exploring how anti-peek interface design and asymmetric tactics in offline spy party games prevent players from glimpsing others' words and ruining the round."
+ },
+ "https://www.gcores.com/articles/223351": {
+  "zh_title": "【会员抽奖】国产克系搜打撤DIY卡牌肉鸽游戏《至暗之影》今日发售",
+  "zh_oneliner": "国产独立开发者糟糕的树懒的克苏鲁题材卡牌肉鸽《至暗之影》今日发售，主打自制卡牌、塔罗牌正逆位与搜打撤式撤离机制。",
+  "en_title": "[Member Giveaway] Chinese Lovecraftian DIY Card Roguelike with Extraction Mechanics, 《至暗之影》, Launches Today",
+  "en_oneliner": "Chinese indie developer 糟糕的树懒's Lovecraftian card roguelike 《至暗之影》 launches today, featuring DIY card crafting, upright and reversed tarot effects, and extraction-style retreat mechanics."
  }
 }
