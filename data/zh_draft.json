@@ -49666,5 +49666,41 @@
   "zh_oneliner": "Epic 发布 Unreal Engine 5.9 的同时大幅调整了许可协议，文章梳理了对开发者的主要利好变化。",
   "en_title": "Unreal Engine 5.9 Released – EULA Changes",
   "en_oneliner": "Epic released Unreal Engine 5.9 alongside major license changes, and this post outlines the main improvements for developers."
+ },
+ "https://news.xbox.com/en-us/2026/12/10/return-to-arrakis-with-microsoft-flight-simulator-2024-dune-ornithopter-expansion": {
+  "zh_title": "重返厄拉科斯：《微软飞行模拟 2024》推出《沙丘》扑翼机扩展",
+  "zh_oneliner": "Xbox 宣布《微软飞行模拟 2024》新增《沙丘》主题扑翼机扩展内容，玩家可驾驶扑翼机重返厄拉科斯。",
+  "en_title": "Return to Arrakis with Microsoft Flight Simulator 2024 Dune Ornithopter Expansion",
+  "en_oneliner": "Xbox announced a Dune-themed ornithopter expansion for Microsoft Flight Simulator 2024, letting players fly back to Arrakis."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/juicy-2d-screen-shake-hit-stop-in-vanilla-js-using-ai-prompts-4jh9": {
+  "zh_title": "用 AI 提示词在原生 JS 里实现带感的 2D 屏震与顿帧",
+  "zh_oneliner": "一篇文章演示如何只用少量 Canvas 变换和帧计数，在原生 JavaScript 里做出屏震与顿帧打击感，无需引入重型库。",
+  "en_title": "Juicy 2D Screen Shake & Hit-Stop in Vanilla JS Using AI Prompts",
+  "en_oneliner": "A tutorial shows how a few Canvas transforms and frame counters can add screen shake and hit-stop in vanilla JavaScript without heavy libraries."
+ },
+ "https://aftermath.site/darn-tough-socks-review": {
+  "zh_title": "我所有的袜子都是 Darn Tough 做的",
+  "zh_oneliner": "Aftermath 作者分享自己只穿 Darn Tough 袜子的理由，提到其佛蒙特制造与终身保修。",
+  "en_title": "The Only Socks I Own Are Made By Darn Tough",
+  "en_oneliner": "An Aftermath writer explains why Darn Tough socks, made in Vermont with a lifetime guarantee, are the only ones they want to wear."
+ },
+ "https://www.indiedb.com/games/compass-of-war-frontline-rts/news/the-siege-of-c3-in-a-persistent-multiplayer-world": {
+  "zh_title": "持久多人世界中的 C3 围攻战",
+  "zh_oneliner": "《Compass of War》开发日志以 C3 基地攻防为例，展示玩家建造的墙体、电力与空中支援如何配合，浏览器测试版已开放体验。",
+  "en_title": "The siege of C3 in a persistent multiplayer world",
+  "en_oneliner": "A Compass of War devlog uses the siege of the C3 base to show how player-built walls, power and air support work together in its browser beta."
+ },
+ "https://dev.to/supercodeide/open-sourcing-9-native-120-fps-android-3d-demos-c-java-kotlin-python-webgl2-5-offline-apk-3p22": {
+  "zh_title": "开源 9 个原生 120 FPS Android 3D 演示与 5 个离线 APK 模板",
+  "zh_oneliner": "作者开源了一套 MIT 许可的移动端模板，包含 C++、Java、Kotlin、Python 与 WebGL2 的 120 FPS 3D 演示，可在 Android 8.0 以上设备完全离线运行。",
+  "en_title": "Open-Sourcing 9 Native 120 FPS Android 3D Demos (C++, Java, Kotlin, Python, WebGL2) & 5 Offline APK Templates",
+  "en_oneliner": "A developer open-sourced MIT-licensed mobile templates with 120 FPS 3D demos in C++, Java, Kotlin, Python and WebGL2 that run fully offline on Android 8.0 and later."
+ },
+ "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times": {
+  "zh_title": "《流放之路 2》各地区上线时间一览",
+  "zh_oneliner": "PC Gamer 整理了《流放之路 2》结束抢先体验正式上线时各地区的解锁时间。",
+  "en_title": "Here's the Path of Exile 2 release time for your region",
+  "en_oneliner": "PC Gamer lists the regional unlock times for Path of Exile 2 as the free-to-play action RPG leaves early access."
  }
 }
