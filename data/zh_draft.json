@@ -49816,5 +49816,17 @@
   "zh_oneliner": "开发者用 Rust 重建了童年记忆中的分路派兵策略游戏《Warlords: Call to Arms》。",
   "en_title": "Flash Died, So I Rebuilt My Childhood Strategy Game in Rust",
   "en_oneliner": "The developer rebuilt the lane-based strategy game Warlords: Call to Arms from childhood in Rust."
+ },
+ "https://gamedev.net/blogs/entry/2298819-ball-battle-is-live-on-iphone-a-note-from-the-developers": {
+  "zh_title": "《Ball Battle》登陆 iPhone：开发者的一封上线手记",
+  "zh_oneliner": "开发者复盘了这款选球进竞技场自动对战的游戏如何长出在线排位与带升级和 Boss 战的无尽模式，并分享了难度曲线打磨的心得。",
+  "en_title": "Ball Battle is live on iPhone – a note from the developers",
+  "en_oneliner": "The developers look back on how their pick-two-balls arena battler grew online ranked play and an endless mode with upgrades and boss fights, and what they learned tuning its difficulty curve."
+ },
+ "https://gamedev.net/blogs/entry/2298817-ten-days-one-browser-tab-the-brief-for-the-webq3-browser-game-jam": {
+  "zh_title": "十天、一个浏览器标签页：WEBQ3 Browser Game Jam 规则公布",
+  "zh_oneliner": "这场 2027 年 1 月 8 日至 17 日在 itch.io 举行的免费游戏果酱要求作品必须能在浏览器标签页里直接运行，个人开发者和团队均可参加。",
+  "en_title": "Ten days, one browser tab: the brief for the WEBQ3 Browser Game Jam",
+  "en_oneliner": "This free game jam on itch.io, running January 8–17, 2027, requires entries to play directly in a browser tab and welcomes both solo developers and teams."
  }
 }
