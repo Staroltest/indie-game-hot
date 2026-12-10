@@ -48934,5 +48934,59 @@
   "zh_oneliner": "NVIDIA Reflex 2 带着 Frame Warp 技术登陆《THE FINALS》，官方称 PC 延迟最高可降 74%，支持全部 GeForce RTX 显卡与 RTX Spark 系统，SDK 后续开放。",
   "en_title": "NVIDIA Reflex 2 with Frame Warp is out now, cutting latency in THE FINALS by up to 74%",
   "en_oneliner": "NVIDIA Reflex 2 with Frame Warp has landed in THE FINALS, with claimed PC latency reductions of up to 74% across GeForce RTX GPUs and RTX Spark systems, and an SDK to follow."
+ },
+ "https://80.lv/articles/vfx-layout-artist-on-disney-s-star-wars-series-shared-a-vfx-breakdown": {
+  "zh_title": "迪士尼《星球大战》剧集的 VFX Layout 艺术家分享特效拆解",
+  "zh_oneliner": "Carolina Jiménez García 拆解了《Andor》中镜头如何由特效团队精细打磨，对做影视化演出与镜头布局的开发者有参考价值。",
+  "en_title": "VFX Layout Artist on Disney's Star Wars Series Shared a VFX Breakdown",
+  "en_oneliner": "Carolina Jiménez García breaks down how the shots in Andor were carefully crafted by the VFX team, a useful reference for developers working on cinematic staging and shot layout."
+ },
+ "https://80.lv/articles/this-super-mario-sunshine-inspired-cleaning-platformer-is-out-now": {
+  "zh_title": "受《超级马力欧阳光》启发的清洁平台游戏现已发售",
+  "zh_oneliner": "Speldosa Interactive 自行发行的治愈冒险《Muri: Wildwoods》已上线，玩家扮演小生灵用水枪让森林岛屿重焕生机。",
+  "en_title": "This Super Mario Sunshine-Inspired Cleaning Platformer Is Out Now",
+  "en_oneliner": "Speldosa Interactive's self-published cozy adventure Muri: Wildwoods is out now, casting you as a tiny creature bringing a forest island back to life with a water gun."
+ },
+ "https://dev.to/no_momo/why-reconstructing-a-games-source-code-is-harder-than-it-looks-2kpf": {
+  "zh_title": "为什么重建一款游戏的源代码比看起来难得多",
+  "zh_oneliner": "文章指出，即便看懂汇编并摸清函数用途，也很难还原原始 C 代码的本来面貌，逆向与保存老游戏远非逐行翻译。",
+  "en_title": "Why Reconstructing a Game's Source Code Is Harder Than It Looks",
+  "en_oneliner": "Even after reading a game's assembly and figuring out what a function does, recovering what the original C source looked like is far from a line-by-line translation."
+ },
+ "http://www.chuapp.com/article/291835.html": {
+  "zh_title": "触乐夜话：进行了一些回忆",
+  "zh_oneliner": "触乐夜话借麻枝准去世，回忆起 2010 年前后在土豆网追《Angel Beats!》的时光，感慨熟悉的创作者正陆续离去。",
+  "en_title": "Chuapp Night Talk: Some Recollections",
+  "en_oneliner": "Chuapp's night talk mourns Jun Maeda's passing while recalling watching Angel Beats! on Tudou around 2010, as familiar creators keep leaving us."
+ },
+ "http://www.chuapp.com/article/291834.html": {
+  "zh_title": "我们偷偷潜入新联邦，为你揭秘《鸣潮：永明的烬焰》",
+  "zh_oneliner": "触乐参加广州试玩会后认为《鸣潮》进步明显，4.0 年度篇章开放了新角色安娜、露希尔与可穿戴机甲“隧铠”等内容。",
+  "en_title": "Sneaking into the New Federation: a first look at Wuthering Waves' upcoming annual chapter",
+  "en_oneliner": "After a Guangzhou hands-on, Chuapp finds Wuthering Waves much improved, with its 4.0 annual chapter showing new characters Anna and Lucille plus wearable mecha."
+ },
+ "https://nordicgame.com/nordic-game-trailer-park-6-five-more-nordic-games-worth-watching": {
+  "zh_title": "Nordic Game Trailer Park 第 6 期：再推五款值得关注的北欧游戏",
+  "zh_oneliner": "Nordic Game 这一系列继续聚焦北欧新作与待发游戏，本期又挑出五款值得开发者与发行方留意。",
+  "en_title": "Nordic Game Trailer Park 6 – Five More Nordic Games Worth Watching",
+  "en_oneliner": "The sixth Nordic Game Trailer Park spotlights five more new and upcoming Nordic games worth a look from developers and publishers."
+ },
+ "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge": {
+  "zh_title": "《双峰》终于要有官方游戏了：大卫·林奇遗产方授权的等距视角黑屋冒险",
+  "zh_oneliner": "这款获林奇遗产方祝福的《双峰》官方游戏采用等距视角，舞台设在剧中标志性的黑屋。",
+  "en_title": "Twin Peaks is finally getting an official videogame with the David Lynch estate's blessing, and it's an isometric adventure set in the Black Lodge",
+  "en_oneliner": "The officially blessed Twin Peaks game is an isometric adventure set in the show's iconic Black Lodge."
+ },
+ "https://dev.to/samellis/running-a-photo-scavenger-hunt-after-dark-light-timing-and-safety-1p1f": {
+  "zh_title": "夜间办照片寻宝活动：光线、时机与安全",
+  "zh_oneliner": "文章分享把照片寻宝活动改到天黑后举办的经验，重点在补光、时间安排与参与者安全。",
+  "en_title": "Running a photo scavenger hunt after dark: light, timing and safety",
+  "en_oneliner": "Lessons from moving a photo scavenger hunt to after dark, covering lighting, timing and keeping participants safe."
+ },
+ "https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games": {
+  "zh_title": "Stillfront 以 3000 万美元把北美游戏业务卖给 DECA Games",
+  "zh_oneliner": "Stillfront 将北美游戏及相关资产以约 3.11 亿瑞典克朗出售给 Embracer 旗下的 DECA Games。",
+  "en_title": "Stillfront divests North American games in $30m sale to DECA Games",
+  "en_oneliner": "Stillfront is selling its North American games and related assets to Embracer Group's DECA Games for about SEK 311 million."
  }
 }
