@@ -48544,5 +48544,29 @@
   "zh_oneliner": "八位堂猎3代青春炫彩 NS 版手柄全平台开售，定价 179 元，配备 TMR 磁阻摇杆、可编程背键、蓝牙与六轴体感。",
   "en_title": "8BitDo Lie 3 Youth Colorful NS Edition Goes on Sale Today",
   "en_oneliner": "8BitDo's Lie 3 Youth Colorful NS Edition controller is now on sale across platforms at 179 yuan, featuring TMR magnetic sticks, programmable back buttons, Bluetooth and six-axis motion sensing."
+ },
+ "https://www.gcores.com/articles/223345": {
+  "zh_title": "ROG玩家国度官宣成为《流浪地球3》电脑行业战略合作伙伴",
+  "zh_oneliner": "ROG 将为《流浪地球3》美术组提供拍摄所需的硬件、AI 算力与生产力支持，合作从品牌露出深入到制作环节。",
+  "en_title": "ROG Announces Strategic PC Partnership With The Wandering Earth 3",
+  "en_oneliner": "ROG will supply hardware, AI computing power and productivity support to the art department of The Wandering Earth 3, taking the partnership beyond brand placement into production."
+ },
+ "https://dev.to/no_momo/github-activity-is-not-the-same-as-software-progress-37ah": {
+  "zh_title": "GitHub 活跃度不等于软件进度",
+  "zh_oneliner": "仓库星标、复刻和频繁提交营造的热闹，未必意味着软件正接近可用，作者提醒开发者别把活动量误当交付进展。",
+  "en_title": "GitHub Activity Is Not the Same as Software Progress",
+  "en_oneliner": "Stars, forks and frequent commits can make a repository look busy without bringing the software closer to usable, so developers should not mistake activity for delivery progress."
+ },
+ "https://www.indiedb.com/mods/jackies-tapes/news/the-burning-man-inversion-dlc": {
+  "zh_title": "《The Burning Man》Inversion DLC 发布",
+  "zh_oneliner": "这款 DLC 带来两张以扭曲、颠倒的地点为共同主题的地图，生存玩法在两种对照鲜明的环境中展开。",
+  "en_title": "The Burning Man: Inversion DLC Release",
+  "en_oneliner": "The DLC adds two maps built around distorted, inverted locations, with survival gameplay unfolding across two sharply contrasting environments."
+ },
+ "https://dev.to/dolphin_studio_ddd7da97a2/why-a-crossword-maker-needs-random-restarts-a-small-javascript-layout-experiment-1hon": {
+  "zh_title": "为什么填字游戏生成器需要随机重启：一次小型 JavaScript 布局实验",
+  "zh_oneliner": "填字游戏看似是绘图问题，实则是搜索问题，作者用小型 JavaScript 实验说明随机重启如何帮助布局算法跳出死局。",
+  "en_title": "Why a Crossword Maker Needs Random Restarts: A Small JavaScript Layout Experiment",
+  "en_oneliner": "A crossword looks like a drawing problem but is really a search problem, and this small JavaScript experiment shows how random restarts help a layout algorithm escape dead ends."
  }
 }
