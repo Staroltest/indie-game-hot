@@ -49762,5 +49762,47 @@
   "zh_oneliner": "Godot 官方介绍 4.8 版本如何把各个新部件拼成完整图景，既分享成品，也讲述组装过程的乐趣。",
   "en_title": "Godot 4.8 – Putting all the pieces together",
   "en_oneliner": "The Godot team introduces how version 4.8 brings its many new pieces together into a complete picture, sharing both the finished product and the joy of assembling it."
+ },
+ "https://gamedev.net/blogs/entry/2298820-ims-creators-desktop-099-search-replace-the-first-refactoring-tools-and-an-updated-project-menu": {
+  "zh_title": "IMS Creators Desktop 0.9.9：搜索替换、首批重构工具与更新的项目菜单",
+  "zh_oneliner": "IMS Creators Desktop 0.9.9 让文档支持跨多个元素查找并替换片段，加入首批重构工具并更新项目菜单，主打日常项目工作的便利与可靠。",
+  "en_title": "IMS Creators Desktop 0.9.9: search, replace, the first refactoring tools and an updated project menu",
+  "en_oneliner": "IMS Creators Desktop 0.9.9 adds find-and-replace across multiple elements in documents, introduces its first refactoring tools, and updates the project menu to make everyday project work more convenient and reliable."
+ },
+ "https://gamefromscratch.com/godot-4-8-released": {
+  "zh_title": "Godot 4.8 正式发布",
+  "zh_oneliner": "Godot 4.8 已正式发布，带来多项新功能、能力提升与易用性修复，独立开发者可以开始评估升级。",
+  "en_title": "Godot 4.8 Released",
+  "en_oneliner": "Godot 4.8 is now officially released with several new features, capability improvements, and usability fixes for indie developers to evaluate."
+ },
+ "https://dev.to/darrellbest/godot-4-metroidvania-movement-double-jump-wall-jump-dash-and-coyote-time-in-one-characterbody2d-3ggi": {
+  "zh_title": "Godot 4 类银河战士移动：在一个 CharacterBody2D 脚本里实现二段跳、墙跳、冲刺与土狼时间",
+  "zh_oneliner": "一篇 Godot 4 教程把二段跳、墙跳、冲刺和土狼时间收进单个 CharacterBody2D 脚本，并处理每个动作只播放一次的音效。",
+  "en_title": "Godot 4 metroidvania movement: double jump, wall jump, dash and coyote time in one CharacterBody2D script, with sounds that play once",
+  "en_oneliner": "A Godot 4 tutorial packs double jump, wall jump, dash, and coyote time into a single CharacterBody2D script, with each move's sound playing only once."
+ },
+ "https://dev.to/andronaft/im-making-four-puzzle-games-for-my-mum-because-the-ones-on-her-phone-are-mostly-ads-ck8": {
+  "zh_title": "我在为妈妈做四款益智游戏，因为她手机上的同类游戏大多是广告",
+  "zh_oneliner": "作者因母亲手机上的倒水、泡泡射击、弹珠连锁和三消游戏充斥广告、体力与计时限制，决定亲手重做这四款益智游戏。",
+  "en_title": "I'm making four puzzle games for my mum, because the ones on her phone are mostly ads",
+  "en_oneliner": "Frustrated that the water sort, bubble shooter, marble chain, and match-3 games on his mum's phone are full of ads, lives, and timers, the author is remaking all four himself."
+ },
+ "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale": {
+  "zh_title": "Epic 游戏商城 2026 假日特卖免费送出首款所谓“4A”游戏",
+  "zh_oneliner": "Epic 游戏商城年度假日特卖已开启，期间可免费领取一款被宣传为首款“4A”级别的游戏。",
+  "en_title": "Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sale",
+  "en_oneliner": "The Epic Games Store's annual holiday sale is live, with a game billed as the first quadruple-A title available for free."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected": {
+  "zh_title": "WoW: Forever 新团本难度远超 Blizzard 预期，官方承认做得太难",
+  "zh_oneliner": "WoW: Forever 的新团本把玩家打得比 Blizzard 预想中惨得多，官方承认难度偏高并表示削弱即将到来。",
+  "en_title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
+  "en_oneliner": "WoW: Forever's new raid is proving far harder than Blizzard intended, and the team acknowledges the difficulty overshoot with nerfs coming soon."
+ },
+ "https://www.blendernation.com/2026/12/10/polygraph-check-your-scene-against-real-budgets-and-see-exactly-what-to-cut": {
+  "zh_title": "Polygraph：按真实预算检查 Blender 场景，明确该砍哪里",
+  "zh_oneliner": "Duck Initiative 的 Blender 插件 Polygraph 在侧栏实时显示游戏引擎实际导入的顶点数，并按真实平台预算检查场景、指出需要削减之处。",
+  "en_title": "Polygraph: check your scene against real budgets and see exactly what to cut",
+  "en_oneliner": "Polygraph, a Blender add-on from Duck Initiative, shows the vertex count a game engine will really import live in the sidebar and checks the scene against real platform budgets to show exactly what to cut."
  }
 }
