@@ -48184,5 +48184,29 @@
   "zh_oneliner": "经典游戏《天使之翼2》已可在网页端游玩，支持存档、键盘操作与手机竖屏虚拟摇杆。",
   "en_title": "The classic Captain Tsubasa 2 is now playable in the browser",
   "en_oneliner": "The classic Captain Tsubasa 2 is playable on the web with save support, keyboard controls, and a virtual joystick for portrait phones."
+ },
+ "https://www.gcores.com/articles/223325": {
+  "zh_title": "《失落星船：马拉松》现已正式实装“共生”更新，免费试玩周同步开启",
+  "zh_oneliner": "Bungie 的《失落星船：马拉松》上线“共生”更新，加入首个永久 PvE 合作 roguelite 模式“远征”，并同步开启免费试玩周。",
+  "en_title": "Marathon's Symbiosis update is live, with a free-play week now open",
+  "en_oneliner": "Bungie's Marathon has launched its Symbiosis update, adding Expedition as its first permanent PvE co-op roguelite mode alongside a free-play week."
+ },
+ "https://www.gcores.com/articles/223323": {
+  "zh_title": "PlayStation亚服2026年度回顾现已开启",
+  "zh_oneliner": "索尼开启 PlayStation 亚服 2026 年度回顾，汇总玩家常玩游戏、游玩时长、奖杯与 DualSense 使用等数据，其他地区将于本周稍后跟进。",
+  "en_title": "PlayStation Asia's 2026 year-in-review is now open",
+  "en_oneliner": "Sony has opened the PlayStation Asia 2026 year-in-review, summarising most-played games, playtime, trophies and DualSense usage, with other regions following later this week."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist": {
+  "zh_title": "如何在《GTA 6》中完成一次完美的卡特尔抢劫",
+  "zh_oneliner": "PC Gamer 拆解《GTA 6》卡特尔抢劫的打法要点，围绕多拿现金、保全队友与避开漫长逃亡展开。",
+  "en_title": "How to pull off the perfect Cartel Heist in GTA 6",
+  "en_oneliner": "PC Gamer breaks down how to pull off the Cartel Heist in GTA 6, focusing on taking more cash, keeping the crew alive and avoiding long escapes."
+ },
+ "https://monogame.net/blog/2026-12-05-3.8.7-preview-1": {
+  "zh_title": "有人说 Web 吗？MonoGame 3.8.7 预览版带来 Web 平台",
+  "zh_oneliner": "MonoGame 3.8.7 Preview 1 首次放出 Web 平台预览，另含 MonoGame hub 公开版与 Shader Pipeline 初版，Web 构建目前建议用 dotnet publish 后自行托管输出。",
+  "en_title": "Did someone say Web?",
+  "en_oneliner": "MonoGame 3.8.7 Preview 1 introduces the first preview of its Web platform, alongside the public MonoGame hub and an initial Shader Pipeline, with dotnet publish and self-hosting recommended for Web builds for now."
  }
 }
