@@ -49276,5 +49276,59 @@
   "zh_oneliner": "这篇观点文章认为《生化危机》系列应放下沉重的叙事包袱，文章含《生化危机：安魂曲》关键剧情剧透。",
   "en_title": "Opinion: Resident Evil Needs To Kill Its Past To Thrive In The Future",
   "en_oneliner": "This opinion piece argues Resident Evil should shed its narrative baggage to thrive, and warns it contains major spoilers for Resident Evil Requiem."
+ },
+ "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles": {
+  "zh_title": "《007 First Light》免费 DLC 只许活一次：战役永久死亡、Roguelite 挑战模式与弱点探测眼镜齐上阵",
+  "zh_oneliner": "IO Interactive 为《007 First Light》推出免费 DLC，以战役永久死亡和 Roguelite 挑战模式拉高重玩压力，并加入能探测弱点的科技眼镜。",
+  "en_title": "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles",
+  "en_oneliner": "IO Interactive's free DLC for 007 First Light raises replay pressure with campaign permadeath and a roguelite challenge mode, plus techno goggles that detect weaknesses."
+ },
+ "https://www.nintendolife.com/news/2026/12/minecraft-finally-updated-with-the-switch-2-control-scheme-we-all-wanted": {
+  "zh_title": "《Minecraft》终于更新，Switch 2 版补上大家一直想要的操作方案",
+  "zh_oneliner": "《Minecraft》Switch 2 版更新补齐了此前缺失的操作方案，弥补了 10 月移植版上线时手感不到位的遗憾。",
+  "en_title": "Minecraft Finally Updated With The Switch 2 Control Scheme We All Wanted",
+  "en_oneliner": "Minecraft on Switch 2 has been updated with the control scheme players had been asking for, fixing a shortcoming of the October port."
+ },
+ "https://dev.to/chromaticpact/guia-de-arquetipos-em-card-games-taticos-aggro-de-vanguarda-controle-territorial-e-combo-de-4dbm": {
+  "zh_title": "战术卡牌游戏原型指南：先锋快攻、领地控制与升华连招",
+  "zh_oneliner": "这篇设计指南拆解战术卡牌中快攻、控制与中速的经典克制关系，并探讨加入先锋列等物理站位后原型如何变化。",
+  "en_title": "A Guide to Archetypes in Tactical Card Games: Vanguard Aggro, Territorial Control and Ascension Combos",
+  "en_oneliner": "This design guide breaks down the classic aggro-control-midrange triangle in tactical card games and how physical vanguard columns change the archetypes."
+ },
+ "https://dev.to/gostock_61c26e9ef89e9319a/43-of-the-first-46-games-ended-in-bankruptcy-so-i-rebalanced-my-no-backspace-typing-game-1k38": {
+  "zh_title": "前 46 局有 43 局破产，于是我重新平衡了这款不能按退格的打字游戏",
+  "zh_oneliner": "浏览器打字游戏《No Delite》禁用退格键、打错就扣钱，作者复盘了绝大多数对局以破产告终后如何调整数值平衡。",
+  "en_title": "43 of the first 46 games ended in bankruptcy, so I rebalanced my no-backspace typing game",
+  "en_oneliner": "No Delite is a browser typing game where Backspace does not work and typos cost money; its maker explains rebalancing after most early games ended in bankruptcy."
+ },
+ "https://dev.to/earst_rarsg_c9147bc260138/how-were-turning-everyday-walking-into-a-gamified-mobile-experience-1dfo": {
+  "zh_title": "我们如何把日常步行变成游戏化的移动体验",
+  "zh_oneliner": "团队分享如何把散步从每日任务感改造成推进游戏进度的体验，聊了步行游戏化移动应用的设计思路。",
+  "en_title": "How We’re Turning Everyday Walking Into a Gamified Mobile Experience",
+  "en_oneliner": "The team shares how it is turning everyday walking from a daily obligation into something that feels like progressing through a game."
+ },
+ "https://dev.to/felix-helleckes/one-unknown-event-stopped-my-whole-wow-addon-from-loading-so-i-load-test-all-16-without-starting-5cbl": {
+  "zh_title": "一个未知事件让我的 WoW 插件整个加载失败，于是我不开游戏就对 16 个插件做加载测试",
+  "zh_oneliner": "一位《魔兽世界》插件作者分享如何不开客户端就对自己维护的 16 个插件做加载测试，避免单个未知事件拖垮整个插件。",
+  "en_title": "One unknown event stopped my whole WoW addon from loading, so I load-test all 16 without starting the game",
+  "en_oneliner": "A World of Warcraft addon author explains load-testing all 16 of their addons without starting the game, after one unknown event broke loading entirely."
+ },
+ "https://dev.to/aikahub/how-we-built-a-space-mmo-that-runs-in-the-browser-plain-es-modules-threejs-and-cloudflare-g1i": {
+  "zh_title": "我们如何用原生 ES 模块、Three.js 和 Cloudflare Durable Objects 做一款浏览器太空 MMO",
+  "zh_oneliner": "《Longlight Online》团队拆解浏览器太空 MMO 的技术选型：原生 ES 模块加 Three.js 渲染，Cloudflare Durable Objects 撑起多人世界。",
+  "en_title": "How we built a space MMO that runs in the browser: plain ES modules, Three.js and Cloudflare Durable Objects",
+  "en_oneliner": "The Longlight Online team breaks down its browser space MMO stack: plain ES modules, Three.js rendering, and Cloudflare Durable Objects for the multiplayer world."
+ },
+ "https://dev.to/pricedproper/roblox-timed-events-without-a-scheduler-hourly-and-weekly-from-ostime-1875": {
+  "zh_title": "不用调度器的 Roblox 定时事件：用 os.time() 做每小时与每周活动",
+  "zh_oneliner": "这篇教程用 os.time() 取模实现跨服务器同步的 Roblox 每小时与每周定时活动，无需定时循环也不用 DataStore。",
+  "en_title": "Roblox timed events without a scheduler: hourly and weekly from os.time()",
+  "en_oneliner": "This tutorial uses os.time() modulo arithmetic for server-synced hourly and weekly Roblox events, with no timer loop and no DataStore."
+ },
+ "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location": {
+  "zh_title": "《Forza Horizon 6》Takashiro 地区宝藏猎手活动位置在哪",
+  "zh_oneliner": "这篇攻略指出《Forza Horizon 6》Takashiro 地区宝藏猎手活动的宝箱位置，位于一座山丘顶部。",
+  "en_title": "Where to find the Takashiro region Treasure Hunt in Forza Horizon 6",
+  "en_oneliner": "This guide points out where to find the Takashiro region Treasure Hunt chest in Forza Horizon 6, on top of a hill."
  }
 }
