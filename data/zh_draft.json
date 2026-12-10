@@ -49606,5 +49606,41 @@
   "zh_oneliner": "《Control Resonant》现已在 Steam 提供免费试玩版，同时推出加入拍照模式和“故事模式”难度选项的重大更新。",
   "en_title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
   "en_oneliner": "Control Resonant now has a free demo on Steam, alongside a major update adding a photo mode and a 'Story mode' difficulty option."
+ },
+ "https://aftermath.site/ai-ads-riseguide": {
+  "zh_title": "影视从业者同样讨厌 AI 生成的广告",
+  "zh_oneliner": "影视行业从业者公开表达对 AI 生成广告的不满，观众也指出这类广告更容易出现冒犯性内容，给用 AI 做宣发素材的团队提了个醒。",
+  "en_title": "Film Workers Hate AI-Generated Ads As Much As You Do",
+  "en_oneliner": "Film industry workers are speaking out against AI-generated ads, with viewers noting such ads more easily turn offensive, a warning for teams using AI for marketing material."
+ },
+ "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee": {
+  "zh_title": "LightSpeed Studios 推出 AI 游戏创作平台 Kubee",
+  "zh_oneliner": "腾讯光子工作室群旗下 LightSpeed Studios 上线 AI 游戏创作与社交游玩平台 Kubee，用户可制作、发布并二次改编游戏，桌面网页版已全球开放。",
+  "en_title": "LightSpeed Studios launches AI-powered game creation platform Kubee",
+  "en_oneliner": "LightSpeed Studios has launched Kubee, an AI game creation and social play platform where users can build, publish, and remix games, now available globally on desktop web."
+ },
+ "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278": {
+  "zh_title": "MetaHuman 5.9 发布",
+  "zh_oneliner": "随 Unreal Engine 5.9 一同发布的 MetaHuman 工具迎来多项更新与改进，可通过 Epic Games Launcher、GitHub 或 Linux 页面下载。",
+  "en_title": "MetaHuman 5.9 Released!",
+  "en_oneliner": "MetaHuman tools get a round of updates and improvements alongside Unreal Engine 5.9, downloadable via the Epic Games Launcher, GitHub, or the Linux page."
+ },
+ "https://www.rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates": {
+  "zh_title": "《Darktide》新职业 Sister Novitiate 上手：既能惩戒异端，也能闪瞎队友",
+  "zh_oneliner": "作者体验了《Warhammer 40,000: Darktide》的新辅助职业 Sister Novitiate，认为其技能设计出色，只是满屏光效容易误伤队友的眼睛。",
+  "en_title": "I'm enjoying my time as a Darktide Sister Novitiate, whose kit is ideal for smiting heretics and blinding teammates",
+  "en_oneliner": "A hands-on with Darktide's new Sister Novitiate support class, whose kit is great for smiting heretics even if its screen-filling light effects tend to blind teammates."
+ },
+ "https://dev.to/oktobox_aad55f644f8/how-i-built-online-1m-installs-tic-tac-toe-android-game-with-firebase-and-jetpack-compose-no-16h3": {
+  "zh_title": "如何用 Firebase 与 Jetpack Compose 给百万下载的井字棋游戏加上在线对战（无账号、无自建后端）",
+  "zh_oneliner": "开发者分享把一款下载量超百万的安卓井字棋游戏用 Kotlin 与 Jetpack Compose 重写、并借助 Firebase 实现免注册、无需自建服务器的在线对战全过程。",
+  "en_title": "How I built online 1M + installs Tic Tac Toe android game with Firebase and Jetpack Compose (no accounts, no backend)",
+  "en_oneliner": "A developer shares rebuilding a million-download Android Tic Tac Toe game in Kotlin and Jetpack Compose, adding online play via Firebase with no sign-up and no server to maintain."
+ },
+ "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274": {
+  "zh_title": "Unreal Engine 5.9 发布",
+  "zh_oneliner": "Unreal Engine 5.9 把更多工作流搬进编辑器：扩展 Python 脚本自动化、通过 Unreal Assistant 与 Unreal MCP 接入常用 AI 智能体，并可在 Unreal Canvas 中生成资产。",
+  "en_title": "Unreal Engine 5.9 Released",
+  "en_oneliner": "Unreal Engine 5.9 brings more workflow into the editor, with expanded Python scripting automation, AI agent access via Unreal Assistant and Unreal MCP, and asset generation in Unreal Canvas."
  }
 }
