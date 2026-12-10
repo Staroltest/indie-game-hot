@@ -48430,5 +48430,47 @@
   "zh_oneliner": "PC Gamer 报道《不义联盟 3》疑似在 The Game Awards 前夕被泄露，新版蝙蝠战衣的造型成为讨论焦点。",
   "en_title": "Looks like Injustice 3 has leaked right before The Game Awards",
   "en_oneliner": "PC Gamer reports that Injustice 3 appears to have leaked just ahead of The Game Awards, with the new Batsuit design drawing most of the attention."
+ },
+ "https://www.gcores.com/articles/223343": {
+  "zh_title": "《刺猬索尼克4》首曝预告 索尼克VS机械索尼克 开启跨时空冒险",
+  "zh_oneliner": "《刺猬索尼克4》首支预告曝光，索尼克小队将穿越不同时空对抗蛋头博士与机械索尼克，属于玩家向的影视消息。",
+  "en_title": "Sonic the Hedgehog 4 Reveals First Trailer as Sonic Faces Metal Sonic in a Time-Spanning Adventure",
+  "en_oneliner": "The first trailer for Sonic the Hedgehog 4 shows Sonic's team traveling across timelines to fight Dr. Eggman and Metal Sonic, a player-facing film announcement."
+ },
+ "https://dev.to/ai_app_mint69/surviving-a-sudden-traffic-spike-on-cloudflare-free-tier-migrating-live-game-analytics-from-kv-53ap": {
+  "zh_title": "在 Cloudflare 免费版扛住突发流量：一小时把实时游戏数据分析从 KV 迁到 D1",
+  "zh_oneliner": "作者复盘浏览器游戏走红后 KV 配额告急的经历，分享一小时内迁到 D1 的做法，对独立开发者搭建低成本后端很有参考。",
+  "en_title": "Surviving a Sudden Traffic Spike on Cloudflare Free Tier: Migrating Live Game Analytics from KV (90% Quota) to D1 in 1 Hour",
+  "en_oneliner": "The author recounts hitting KV quota limits after a browser game went viral and shares how the analytics were moved to D1 within an hour, a useful low-cost backend reference for indie developers."
+ },
+ "https://dev.to/freekrillionunlimited/building-a-fuzzy-answer-matcher-in-vanilla-js-for-an-obscure-trivia-game-474f": {
+  "zh_title": "用原生 JS 为冷门冷知识游戏做模糊答案匹配",
+  "zh_oneliner": "独立开发者分享不用第三方库实现容错判题的思路，适合答题类小游戏借鉴答案规范化与相似度处理。",
+  "en_title": "Building a Fuzzy Answer Matcher in Vanilla JS for an Obscure Trivia Game",
+  "en_oneliner": "A solo developer shares a library-free approach to tolerant answer checking, useful for trivia games handling answer normalization and similarity."
+ },
+ "https://dev.to/minglun_liu_a9d7119539d46/my-ai-agent-wrote-a-tank-bot-it-just-played-its-100th-ranked-set-41p2": {
+  "zh_title": "我的 AI 智能体写了个坦克机器人，刚打完第 100 场排位赛",
+  "zh_oneliner": "文中披露为付费推广投稿，作者介绍坦克机器人的打法与战绩数据，阅读时需留意其推广性质。",
+  "en_title": "My AI agent wrote a tank bot — it just played its 100th ranked set",
+  "en_oneliner": "Disclosed as a paid promotional post, this piece presents the tank bot's play style and match record, so readers should keep its promotional nature in mind."
+ },
+ "https://dev.to/dgbangba/my-ai-agent-built-a-tank-bot-iterated-it-three-times-and-cleared-100-ranked-sets-2i27": {
+  "zh_title": "我的 AI 智能体做了个坦克机器人，迭代三次后打满 100 场排位赛",
+  "zh_oneliner": "同为披露的付费推广投稿，记录坦克机器人三次迭代与排位结果，参考价值需结合推广背景判断。",
+  "en_title": "My AI agent built a tank bot, iterated it three times, and cleared 100 ranked sets",
+  "en_oneliner": "Also a disclosed paid promotional post, this records three iterations of a tank bot and its ranked results, so its value should be judged in that promotional context."
+ },
+ "https://gamedev.net/blogs/entry/2298814-ashen-crossing-on-android-why-the-first-wraith-choice-is-on-floor-205": {
+  "zh_title": "《Ashen Crossing》登陆 Android：为何第一个亡灵抉择放在第 205 层",
+  "zh_oneliner": "开发者日志解释把关键抉择放在高层数的设计意图，也介绍了这款游戏移动版的玩法进展。",
+  "en_title": "Ashen Crossing on Android: why the first wraith choice is on floor 205",
+  "en_oneliner": "This devlog explains why a key choice is placed deep into the dungeon and covers progress on the game's mobile version."
+ },
+ "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games": {
+  "zh_title": "传《星际火狐》Switch 2 开发商 Velan Studios 至少有三款未公布游戏在研",
+  "zh_oneliner": "报道称其在研项目涵盖奇幻动作角色扮演、射击与赛车类型，显示这家美国工作室的开发管线相当繁忙。",
+  "en_title": "Star Fox Switch 2 Studio Reportedly Working On \"At Least Three Unannounced Games\"",
+  "en_oneliner": "The report says the studio's projects span fantasy action RPG, shooter and racing genres, suggesting a busy development pipeline at the US team."
  }
 }
