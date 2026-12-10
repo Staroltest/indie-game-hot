@@ -48844,5 +48844,95 @@
   "zh_oneliner": "Xsolla 为其年度阿塞拜疆游戏产业研究启动了问卷调研，邀请当地工作室、开发者和市场参与者分享信息，新兴市场的产业数据正在被逐步补齐。",
   "en_title": "Xsolla Is Preparing a New Report on Azerbaijan’s Game Industry",
   "en_oneliner": "Xsolla launched a survey for its annual study of Azerbaijan's game industry, inviting local studios, developers and other market participants to share information as data on emerging markets fills in."
+ },
+ "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand": {
+  "zh_title": "报道称 GTA 6 在线模式或迟至 2027 年夏季后才推出",
+  "zh_oneliner": "报道称 GTA 6 的在线模式可能要到 2027 年夏季甚至更晚，Rockstar 或可借此先把 PC 玩家拉进来。",
+  "en_title": "GTA 6's online mode may not arrive until summer 2027 or later, report claims, which would give Rockstar a nice window to get PC folks on board beforehand",
+  "en_oneliner": "A report suggests GTA 6's online mode may not launch until summer 2027 or later, potentially giving Rockstar time to bring PC players on board first."
+ },
+ "https://80.lv/articles/3d-modeling-weathering-18k-triangle-m79-grenade-launcher-prop": {
+  "zh_title": "用 1.8 万三角面建模并做旧一把 M79 榴弹发射器道具",
+  "zh_oneliner": "Vladyslav Sydorov 分享了为 The Weapon Room 挑战制作 M79 道具的流程，包括在 Substance 3D Painter 中用高度细节营造磨损感。",
+  "en_title": "3D Modeling & Weathering 18K-Triangle M79 Grenade Launcher Prop",
+  "en_oneliner": "Vladyslav Sydorov walks through making an M79 prop for The Weapon Room challenge, including using height detail in Substance 3D Painter to create its worn look."
+ },
+ "https://www.indiedb.com/games/damning-details/news/guide-your-first-full-case-in-damning-details-in-eight-steps": {
+  "zh_title": "指南：八步打通 Damning Details 的第一个完整案件",
+  "zh_oneliner": "这篇指南拆解了 Damning Details 首个完整案件的玩法，从接案、简报与逻辑谜题，到回合消耗、三类证据与指认流程。",
+  "en_title": "Guide: your first full case in Damning Details, in eight steps",
+  "en_oneliner": "This guide breaks down the first full case in Damning Details, from taking the case and its logic puzzle to turn costs, three kinds of evidence, and making an accusation."
+ },
+ "https://www.indiedb.com/games/portable-troopers-the-squad-management-voxel-war-game/news/working-hard-on-multiplayer": {
+  "zh_title": "正在全力推进多人模式",
+  "zh_oneliner": "Portable Troopers 团队坦言多人模式的实装比预想更耗时，开发仍在推进中。",
+  "en_title": "Working hard on multiplayer",
+  "en_oneliner": "The Portable Troopers team admits implementing multiplayer is taking longer than expected, with work still under way."
+ },
+ "https://www.indiedb.com/engines/sector-studio/news/enemystudio-first-ai-implementation": {
+  "zh_title": "EnemyStudio 与首个 AI 实装",
+  "zh_oneliner": "Sector Studio 展示了首个 AI 实装：如何在 EnemyStudio 中创建敌人、放入场景并在游戏中测试，Alpha 版本即将到来。",
+  "en_title": "EnemyStudio & First AI Implementation",
+  "en_oneliner": "Sector Studio shows its first AI implementation, covering how enemies are created in EnemyStudio, placed in a scene, and tested in game, with an alpha build coming soon."
+ },
+ "https://www.indiedb.com/games/ashbell-the-endless-roll/news/ashbell-devlog-7-twelve-testers-fourteen-days-and-a-six-day-silence": {
+  "zh_title": "Ashbell 开发日志 #7：12 名测试者、14 天与 6 天的沉默",
+  "zh_oneliner": "Ashbell 已在 iOS 与 Android 双平台免费上线，1.1.0 更新同晚登陆 Google Play，本篇复盘了 Android WebView 构建与封闭测试的经历。",
+  "en_title": "Ashbell Devlog #7: twelve testers, fourteen days, and a six-day silence",
+  "en_oneliner": "Ashbell is now free on iOS and Android with the 1.1.0 update landing on Google Play the same night, and this devlog recaps the Android WebView build and closed-test experience."
+ },
+ "https://www.indiedb.com/games/red-wind-dojo/news/squad-battles-card-packs-and-a-sixth-fighter": {
+  "zh_title": "小队战斗、卡包与第六名格斗家",
+  "zh_oneliner": "Red Wind Dojo 公布了可操控同伴的 4 对 6 战斗、游戏内卡包、新角色弓手 Reo，并开启 Steam Playtest 报名。",
+  "en_title": "Squad battles, card packs and a sixth fighter",
+  "en_oneliner": "Red Wind Dojo reveals 4-vs-6 battles with controllable companions, in-game card packs, new archer Reo, and Steam Playtest sign-ups."
+ },
+ "https://dev.to/temu_in_4e961c4c073cd5cc2/i-pointed-my-coding-agent-at-a-tank-arena-and-it-built-tejo-krayon-1f8p": {
+  "zh_title": "我让编程智能体去打坦克竞技场，它做出了 tejo-krayon",
+  "zh_oneliner": "作者披露这是一篇带赞助性质的投稿，记录了让编程智能体在 battle.training 中构建 tejo-krayon 的过程与数据。",
+  "en_title": "I pointed my coding agent at a tank arena and it built tejo-krayon",
+  "en_oneliner": "The author discloses this is a sponsored post documenting how a coding agent built tejo-krayon in battle.training, along with the resulting numbers."
+ },
+ "https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo": {
+  "zh_title": "Playstudios 与 ARB Interactive 达成发行合作，将 50 多款游戏带上 Modo",
+  "zh_oneliner": "Playstudios 旗下 Studio:P 的游戏将登陆社交游戏平台 Modo，其中五款已于 12 月 9 日上线。",
+  "en_title": "Playstudios signs distribution deal with ARB Interactive to bring over 50 games to Modo",
+  "en_oneliner": "Games from Playstudios' Studio:P are coming to social gaming platform Modo, with five of them launching on December 9."
+ },
+ "https://www.pocketgamer.biz/bernard-kim-to-take-the-stage-at-pgc-london": {
+  "zh_title": "Bernard Kim 将登台 PGC London",
+  "zh_oneliner": "移动游戏行业资深高管 Bernard Kim 将在 1 月的 PGC London 上参加炉边对谈。",
+  "en_title": "Bernard Kim to take the stage at PGC London",
+  "en_oneliner": "Mobile games industry veteran Bernard Kim will take part in a fireside chat at PGC London in January."
+ },
+ "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue": {
+  "zh_title": "Coin Master 开发商 Moon Active 营收创新高仍裁员 200 人",
+  "zh_oneliner": "据 CTech 报道，Moon Active 今年第三次裁员，尽管管理层预计今年营收将创历史最佳、2027 年还会更高。",
+  "en_title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
+  "en_oneliner": "CTech reports Moon Active is making its third round of layoffs this year, even as management expects record revenue this year and more growth in 2027."
+ },
+ "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios": {
+  "zh_title": "腾讯再向育碧投资 4.48 亿欧元，其中 3.5 亿投向子公司 Vantage Studios",
+  "zh_oneliner": "腾讯进一步加码育碧，新增投资中大部分流向其子公司 Vantage Studios。",
+  "en_title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
+  "en_oneliner": "Tencent has increased its stake in Ubisoft with a further investment, most of it directed to subsidiary Vantage Studios."
+ },
+ "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots": {
+  "zh_title": "《星球大战：旧共和国武士》重制版再公布被微软商店泄露，截图预告全曝光",
+  "zh_oneliner": "微软商店抢先泄露了《星球大战：旧共和国武士》重制版的再公布物料，包括截图与预告片，赶在 The Game Awards 之前。",
+  "en_title": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
+  "en_oneliner": "The Microsoft Store leaked the Star Wars: Knights of the Old Republic Remake re-reveal ahead of The Game Awards, including screenshots and a trailer."
+ },
+ "https://dev.to/creatiosoftin/server-side-geofencing-for-a-real-money-poker-room-from-ip-geolocation-to-radar-5ad": {
+  "zh_title": "真钱扑克室的服务端地理围栏：从 IP 定位到 Radar",
+  "zh_oneliner": "作者复盘了如何为只能在美国单一州内运营的真钱扑克室做服务端地理围栏，从 MaxMind IP 定位一路演进到 Radar 方案。",
+  "en_title": "Server-Side Geofencing for a Real-Money Poker Room: From IP Geolocation to Radar",
+  "en_oneliner": "The author recounts building server-side geofencing for a real-money poker room restricted to a single US state, evolving from MaxMind IP geolocation to a Radar-based approach."
+ },
+ "https://www.gameres.com/901203855.html": {
+  "zh_title": "搭载 Frame Warp 技术的 NVIDIA Reflex 2 现已发布，THE FINALS 延迟最高降低 74%",
+  "zh_oneliner": "NVIDIA Reflex 2 带着 Frame Warp 技术登陆《THE FINALS》，官方称 PC 延迟最高可降 74%，支持全部 GeForce RTX 显卡与 RTX Spark 系统，SDK 后续开放。",
+  "en_title": "NVIDIA Reflex 2 with Frame Warp is out now, cutting latency in THE FINALS by up to 74%",
+  "en_oneliner": "NVIDIA Reflex 2 with Frame Warp has landed in THE FINALS, with claimed PC latency reductions of up to 74% across GeForce RTX GPUs and RTX Spark systems, and an SDK to follow."
  }
 }
