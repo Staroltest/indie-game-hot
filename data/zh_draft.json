@@ -49570,5 +49570,41 @@
   "zh_oneliner": "发售一周后，《战锤40K：战争黎明4》推出首个重大补丁，重点改善多人对局的重新加入速度与输入延迟。",
   "en_title": "Warhammer 40,000: Dawn of War 4's first major patch makes getting back into multiplayer matches a lot quicker and does away with that pesky input delay problem",
   "en_oneliner": "A week after launch, Warhammer 40,000: Dawn of War 4 receives its first major patch, focusing on faster re-entry into multiplayer matches and fixing input delay."
+ },
+ "https://80.lv/articles/powerful-impact-vfx-with-destruction-in-unreal-engine-5": {
+  "zh_title": "Unreal Engine 5 中带破坏效果的强力冲击 VFX",
+  "zh_oneliner": "Jenny Liu 分享了她制作 Light Ground Slam 项目的方法，展示如何在 Unreal Engine 5 中实现带破坏效果的冲击视觉特效。",
+  "en_title": "Powerful Impact VFX With Destruction In Unreal Engine 5",
+  "en_oneliner": "Jenny Liu shares her approach to the Light Ground Slam project, showing how to build impactful destruction VFX in Unreal Engine 5."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness": {
+  "zh_title": "Rockstar 选择《GTA 6》地点的原因是“佛罗里达能带来各种疯狂”",
+  "zh_oneliner": "Rockstar 谈到以佛罗里达为灵感的 Leonida，称这片土地的多样性为《GTA 6》提供了丰富的疯狂元素。",
+  "en_title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
+  "en_oneliner": "Rockstar discusses Leonida, its Florida-inspired setting, saying the state's variety gives GTA 6 a wide range of craziness to draw on."
+ },
+ "https://dev.to/super_lewis/preparing-flat-2d-art-for-rive-spine-2d-after-effects-occlusion-aware-layer-decomposition-mcp-5bc2": {
+  "zh_title": "为 Rive、Spine 2D 与 After Effects 准备平面 2D 美术：遮挡感知图层分解 + MCP",
+  "zh_oneliner": "文章介绍一种遮挡感知的图层分解流程，帮助把平面概念图拆成可用于 Rive、Spine 2D、Live2D 或 After Effects 绑定的图层。",
+  "en_title": "Preparing Flat 2D Art for Rive, Spine 2D & After Effects: Occlusion-Aware Layer Decomposition + MCP",
+  "en_oneliner": "This post introduces an occlusion-aware layer decomposition workflow for turning flat concept art into layers ready for rigging in Rive, Spine 2D, Live2D, or After Effects."
+ },
+ "https://dev.to/member_489cf350/gable-guardians-revisited-what-the-pixel-art-mmorpg-on-solana-is-building-3m42": {
+  "zh_title": "再访《Gable Guardians》：这款 Solana 上的像素风 MMORPG 正在做什么",
+  "zh_oneliner": "这是一篇为 Mycelium Finance 赏金任务而作的 AI 生成介绍，回顾了 Solana 区块链上的 2D 像素风 MMORPG《Gable Guardians》及其正在建设的内容。",
+  "en_title": "Gable Guardians Revisited: what the pixel-art MMORPG on Solana is building",
+  "en_oneliner": "This AI-created post for a Mycelium Finance bounty revisits Gable Guardians, a 2D pixel-art MMORPG on the Solana blockchain, and what it is building."
+ },
+ "https://80.lv/articles/hi3d-releases-v3-0-flash-a-faster-model-built-for-3d-printing-and-rapid-prototyping": {
+  "zh_title": "Hi3D 发布 V3.0 Flash：面向 3D 打印与快速原型的更快模型",
+  "zh_oneliner": "Hi3D 新发布的 V3.0 Flash 平均约 18 秒即可生成完整的 3D 几何网格，定位于打印前检查比例与结构。",
+  "en_title": "Hi3D Releases V3.0 Flash, a Faster Model Built for 3D Printing and Rapid Prototyping",
+  "en_oneliner": "Hi3D's new V3.0 Flash generates a complete 3D geometry mesh in an average of about 18 seconds, positioned for checking proportion and structure before printing."
+ },
+ "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty": {
+  "zh_title": "《Control Resonant》在 Steam 推出免费试玩版，并迎来加入拍照模式与“故事模式”难度的大更新",
+  "zh_oneliner": "《Control Resonant》现已在 Steam 提供免费试玩版，同时推出加入拍照模式和“故事模式”难度选项的重大更新。",
+  "en_title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+  "en_oneliner": "Control Resonant now has a free demo on Steam, alongside a major update adding a photo mode and a 'Story mode' difficulty option."
  }
 }
