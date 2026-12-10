@@ -49222,5 +49222,59 @@
   "zh_oneliner": "文章指出单个五秒镜头的说服力只是起点，镜头一切换还要保持场景一致，才是 AI 过场工作流更难的生产问题。",
   "en_title": "From Prompt Rerolls to Reusable Sets: What 3D Changes for AI Cinematics",
   "en_oneliner": "The post argues a convincing five-second shot is only the start, since keeping a scene consistent across camera changes is the harder production problem for AI cinematics."
+ },
+ "https://dev.to/darrellbest/godot-4-button-sounds-hover-and-click-sounds-for-every-button-from-one-autoload-that-survive-3b44": {
+  "zh_title": "Godot 4 按钮音效：用一个 autoload 给所有按钮加悬停与点击声，切换场景和暂停菜单也不失效",
+  "zh_oneliner": "教程用单个 autoload 统一管理 Godot 4 全部按钮的悬停与点击音效，并处理重复触发、锁定按钮误响等细节，场景切换与暂停时也能正常工作。",
+  "en_title": "Godot 4 button sounds: hover and click sounds for every button from one autoload, that survive scene changes and the pause menu",
+  "en_oneliner": "A tutorial uses a single autoload to manage hover and click sounds for every Godot 4 button, handling double triggers and locked buttons so audio still works across scene changes and pause menus."
+ },
+ "https://www.pocketgamer.biz/angry-birds-visual-identity-and-the-classic-vs-movie-universe": {
+  "zh_title": "《愤怒的小鸟》的视觉识别：经典版与电影宇宙有何不同",
+  "zh_oneliner": "文章拆解《愤怒的小鸟》经典版与电影版两套视觉语言的差异，提醒开发者美术往往是玩家最先看到、也最先形成印象的部分。",
+  "en_title": "Angry Birds' visual identity and the Classic vs Movie universe",
+  "en_oneliner": "The piece compares the classic and movie visual languages of Angry Birds, noting that art is often the first thing players see and judge."
+ },
+ "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people": {
+  "zh_title": "CD Projekt Red 据报在开发 AI 工具提效，但强调玩家看到的内容仍由人创作",
+  "zh_oneliner": "据报道 CD Projekt Red 正在内部开发 AI 工具以提升开发效率，同时对外强调玩家最终看到的内容依然由人亲手创作。",
+  "en_title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+  "en_oneliner": "CD Projekt Red is reportedly building internal AI tools to improve efficiency while insisting that everything players see is still created by people."
+ },
+ "https://dev.to/cometforge/7-best-solo-print-and-play-games-under-5-you-can-play-tonight-no-box-needed-384d": {
+  "zh_title": "7 款 5 美元以内的单人打印即玩桌游，今晚就能开玩（无需盒装）",
+  "zh_oneliner": "这份清单推荐了 7 款低价单人打印即玩桌游，从 2d6 骰子谜题到地牢探索都有，适合想低成本测试桌游机制的开发者参考。",
+  "en_title": "7 Best Solo Print and Play Games Under $5 You Can Play Tonight (No Box Needed)",
+  "en_oneliner": "This roundup recommends seven low-cost solo print-and-play games, from 2d6 dice puzzles to dungeon descents, as cheap references for testing tabletop mechanics."
+ },
+ "https://dev.to/fancy39_9841cbc02f99f729c/i-drew-my-demo-sprite-with-an-ellipse-equation-a-32x32-slime-in-30-lines-2jn6": {
+  "zh_title": "我用椭圆方程画了 Demo 精灵（约 30 行代码画出 32×32 史莱姆）",
+  "zh_oneliner": "作者为自己的精灵表工具用椭圆方程以约 30 行代码程序化生成了一个循环动画的 32×32 史莱姆，解决工具缺少示例图的问题。",
+  "en_title": "I Drew My Demo Sprite With an Ellipse Equation (a 32 32 Slime in ~30 Lines)",
+  "en_oneliner": "The author procedurally drew a looping 32×32 slime with an ellipse equation in about 30 lines to give their sprite sheet tool a built-in sample image."
+ },
+ "https://gameworldobserver.com/2026/12/10/tencent-will-invest-nearly-half-a-billion-euros-more-in-ubisoft": {
+  "zh_title": "腾讯将再向育碧投资近 5 亿欧元",
+  "zh_oneliner": "育碧与腾讯达成新投资协议，腾讯将投入 4.48 亿欧元，换取其子公司 Vantage Studios 的更多股份。",
+  "en_title": "Tencent will invest nearly half a billion euros more in Ubisoft",
+  "en_oneliner": "Ubisoft has agreed a new Tencent investment of €448 million in exchange for a larger stake in its Vantage Studios subsidiary."
+ },
+ "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch": {
+  "zh_title": "Ampere Analysis：《GTA 6》发售后两周内，超过 35 万名 PS4 玩家升级到 PS5",
+  "zh_oneliner": "Ampere Analysis 数据显示，《GTA 6》发售的 12 天里有超过 35 万名 PS4 玩家升级到 PS5，显示大作发售对主机换代的拉动作用。",
+  "en_title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+  "en_oneliner": "Ampere Analysis data shows more than 350,000 PS4 owners upgraded to PS5 during GTA 6's 12-day launch period, underlining how a major release can drive console transitions."
+ },
+ "https://www.thegamebusiness.com/p/the-greatest-video-game-marketing": {
+  "zh_title": "2026 年最出色的电子游戏营销案例",
+  "zh_oneliner": "The Game Business 公布其营销奖获奖名单，盘点从《Pokémon Go》到《GTA 6》等 2026 年值得开发者借鉴的游戏营销打法。",
+  "en_title": "The greatest video game marketing campaigns of 2026",
+  "en_oneliner": "The Game Business reveals its Marketing Awards winners, highlighting 2026 campaigns from Pokémon Go to GTA 6 that developers can learn from."
+ },
+ "https://www.nintendolife.com/features/opinion-resident-evil-needs-to-kill-its-past-to-thrive-in-the-future": {
+  "zh_title": "观点：《生化危机》需要告别过去，才能在未来焕发生机",
+  "zh_oneliner": "这篇观点文章认为《生化危机》系列应放下沉重的叙事包袱，文章含《生化危机：安魂曲》关键剧情剧透。",
+  "en_title": "Opinion: Resident Evil Needs To Kill Its Past To Thrive In The Future",
+  "en_oneliner": "This opinion piece argues Resident Evil should shed its narrative baggage to thrive, and warns it contains major spoilers for Resident Evil Requiem."
  }
 }
