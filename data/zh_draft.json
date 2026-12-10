@@ -48688,5 +48688,41 @@
   "zh_oneliner": "知乎与 BGM 游戏展在北京举办制作人大师课，三位制作人横跨 3A 角色扮演、生存叙事与竞技射击分享经验。",
   "en_title": "Zhihu Salon Hosts a Game Masterclass: Three Legendary Producers Share Candid Lessons",
   "en_oneliner": "Zhihu and the BGM game expo held a producers' masterclass in Beijing, with three producers spanning AAA RPGs, survival narrative, and competitive shooters sharing experience."
+ },
+ "https://www.gcores.com/radios/223349": {
+  "zh_title": "想吃好吃的肉夹馍，录音笔VOL.844",
+  "zh_oneliner": "机核会员节目《录音笔》第844期记录办公室日常琐事，这一期从想吃好吃的肉夹馍聊起。",
+  "en_title": "Craving a good roujiamo — Recorder VOL.844",
+  "en_oneliner": "Episode 844 of Gcores' member-only Recorder series captures short office-life moments, this time themed around craving a good roujiamo."
+ },
+ "https://mcvuk.com/business-news/industry-news-commodore-launches-commodore-mobile-cellular-service-as-its-callback-8020-flip-phone-starts-to-ship": {
+  "zh_title": "[行业新闻] Commodore 推出 Commodore Mobile 移动服务，Callback 8020 翻盖手机开始出货",
+  "zh_oneliner": "Commodore International 进军移动通信服务，推出 Commodore Mobile，同时其 Callback 8020 翻盖手机开始发货。",
+  "en_title": "[Industry news] Commodore Launches ‘Commodore Mobile’ Cellular Service as its Callback 8020 Flip Phone Starts to Ship",
+  "en_oneliner": "Commodore is entering mobile service with Commodore Mobile while shipments of its Callback 8020 flip phone get under way."
+ },
+ "https://dev.to/hetianstudio/i-built-a-project-health-check-for-unity-then-my-own-process-broke-it-for-29-hours-3jkm": {
+  "zh_title": "我为 Unity 做了个项目健康检查，然后自己的流程让它坏了 29 小时",
+  "zh_oneliner": "作者把 Godot 插件逐个移植到 Unity，首个是扫描整个工程的项目健康检查工具，并复盘了让它停摆 29 小时的流程问题。",
+  "en_title": "I built a project health check for Unity. Then my own process broke it for 29 hours.",
+  "en_oneliner": "A developer porting Godot plugins to Unity recounts building a project health-check tool and how their own process broke it for 29 hours."
+ },
+ "https://dev.to/metacubegames/building-an-open-source-167m-block-3d-voxel-browser-mmo-with-c20wasm-react-three-fiber-and-go-216e": {
+  "zh_title": "用 C++20/WASM、React Three Fiber 和 Go 打造开源 1670 万方块 3D 体素浏览器 MMO",
+  "zh_oneliner": "小团队以 MIT 协议开源 Metacube: Quantum Resistance，一款免费的浏览器 3D 体素 MMO，世界由约 1670 万个方块构成。",
+  "en_title": "Building an Open-Source 16.7M-Block 3D Voxel Browser MMO with C++20/WASM, React Three Fiber, and Go",
+  "en_oneliner": "Clashware Sarl open-sourced Metacube: Quantum Resistance under MIT, a free-to-play browser voxel MMO built with C++20/WASM, React Three Fiber and Go."
+ },
+ "https://www.indiedb.com/games/grim-guild/news/grim-guild-v11015-update-now-in-fifteen-languages": {
+  "zh_title": "Grim Guild v1.10.15 更新：现已支持十五种语言",
+  "zh_oneliner": "Grim Guild 的 v1.10.15 版本新增十二种语言，包括韩语、俄语、乌克兰语、波兰语、捷克语、德语和法语等，总数达到十五种。",
+  "en_title": "Grim Guild v1.10.15 update: now in fifteen languages",
+  "en_oneliner": "Grim Guild v1.10.15 adds twelve languages including Korean, Russian, Ukrainian, Polish, Czech, German and French, bringing the total to fifteen."
+ },
+ "https://www.indiedb.com/games/dead-copies/news/dead-copies-demo-press-and-creators-get-in-on-10-december": {
+  "zh_title": "DEAD COPIES 试玩版：媒体与创作者 12 月 10 日先行体验",
+  "zh_oneliner": "DEAD COPIES 试玩版自 12 月 10 日起向媒体和内容创作者开放，比 12 月 17 日面向所有人开放提前一周，且没有保密期。",
+  "en_title": "DEAD COPIES demo: press and creators get in on 10 December",
+  "en_oneliner": "Press and creators can play the DEAD COPIES demo from 10 December, a week before it opens to everyone on 17 December, with no embargo."
  }
 }
