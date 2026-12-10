@@ -49702,5 +49702,41 @@
   "zh_oneliner": "PC Gamer 整理了《流放之路 2》结束抢先体验正式上线时各地区的解锁时间。",
   "en_title": "Here's the Path of Exile 2 release time for your region",
   "en_oneliner": "PC Gamer lists the regional unlock times for Path of Exile 2 as the free-to-play action RPG leaves early access."
+ },
+ "https://dev.to/idlecultivation/what-a-season-teaches-browser-idle-games-2061": {
+  "zh_title": "一次赛季更新给浏览器放置游戏带来的启示",
+  "zh_oneliner": "作者复盘 Myriad Immortal Sect 3D 版一天十次提交，重点谈六周赛季进度轨道与世界地图标注如何兼顾信息呈现和低性能设备体验。",
+  "en_title": "What a season teaches browser idle games",
+  "en_oneliner": "The developer recaps ten commits in one day on the 3D edition of Myriad Immortal Sect, focusing on a six-week season track and world-map labels that stay readable on slow devices."
+ },
+ "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement": {
+  "zh_title": "《Arkheron》宣布停运后玩家回升，开发商发起最后自救",
+  "zh_oneliner": "Bonfire Studios 本周早些时候宣布关闭游戏，如今借玩家数回升再做一次挽救尝试，为独立团队的停运沟通与社区动员提供现实样本。",
+  "en_title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
+  "en_oneliner": "Bonfire Studios announced the game's closure earlier this week and is now making one final rescue attempt after player numbers rose, a real-world case in shutdown communication and community mobilisation."
+ },
+ "https://80.lv/articles/80-level-contest-win-steam-keys-for-whisper-mountain-outbreak-pixelated-co-op-survival-horror": {
+  "zh_title": "80 Level 抽奖：赢取像素风合作生存恐怖游戏《Whisper Mountain Outbreak》Steam 激活码",
+  "zh_oneliner": "活动奖品是这款合作生存恐怖游戏的 Steam 激活码，玩家需在废弃建筑中搜集资源、应对怪物并寻找出路。",
+  "en_title": "80 Level Contest: Win Steam Keys for Whisper Mountain Outbreak, Pixelated Co-Op Survival Horror",
+  "en_oneliner": "The contest offers Steam keys for the co-op survival horror game, where players scavenge abandoned buildings, fight monsters and look for a way out."
+ },
+ "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit": {
+  "zh_title": "ESA 呼吁美国为电子游戏设立税收抵免",
+  "zh_oneliner": "ESA 发表公开信向国会陈述游戏产业价值，希望在拟议的好莱坞税收抵免之外，也为游戏行业争取同类政策支持。",
+  "en_title": "The ESA calls for a US video game tax credit",
+  "en_oneliner": "The ESA published an open letter to Congress making the case for a video game industry tax credit alongside a proposed one for Hollywood."
+ },
+ "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2": {
+  "zh_title": "《生化奇兵合集》突袭更新，Switch 2 版获得强化",
+  "zh_oneliner": "合集免费更新并更名为 BioShock: Legacy Collection，新增报纸与日志收藏品，Switch 2 上还支持 60fps 与更高分辨率。",
+  "en_title": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2",
+  "en_oneliner": "The free update renames the bundle BioShock: Legacy Collection, adds newspaper and journal collectibles, and brings 60fps and higher resolution on Switch 2."
+ },
+ "https://mcvuk.com/business-news/industry-news-testronic-appoints-james-featherstone-as-global-qa-director": {
+  "zh_title": "Testronic 任命 James Featherstone 为全球 QA 总监",
+  "zh_oneliner": "游戏 QA 服务商 Testronic 宣布这一任命，称将继续投入人员、流程与技术能力，帮助开发者和发行商交付更稳定的玩家体验。",
+  "en_title": "[Industry news] Testronic appoints James Featherstone as Global QA Director",
+  "en_oneliner": "Games QA specialist Testronic announced the appointment as it continues investing in people, processes and technical expertise for developers and publishers."
  }
 }
