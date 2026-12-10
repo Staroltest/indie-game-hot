@@ -48370,5 +48370,41 @@
   "zh_oneliner": "这篇为悬赏而写的分析梳理了一款 Solana 链上像素 MMORPG 的代币审计情况与 2027 年路线图，并声明不构成投资建议。",
   "en_title": "Gable Guardians Revisited: What's Next for $GABLE? Live On-Chain Audit & 2027 Roadmap",
   "en_oneliner": "Written for a bounty, this analysis reviews the token audit and 2027 roadmap of a Solana-based pixel MMORPG and states it is not investment advice."
+ },
+ "https://dev.to/moojungmakes/building-an-android-apk-from-a-web-game-without-gradle-aapt2-javac-d8-apksigner-55j4": {
+  "zh_title": "不用 Gradle 把网页游戏打包成 Android APK（aapt2、javac、d8、apksigner）",
+  "zh_oneliner": "作者为静态网页游戏手动走 aapt2、javac、d8 与 apksigner 流程打 APK，避开 Android Studio 与 Gradle 工程，适合只想套一层 WebView 的轻量发布。",
+  "en_title": "Building an Android APK from a web game without Gradle (aapt2, javac, d8, apksigner)",
+  "en_oneliner": "The author manually runs aapt2, javac, d8 and apksigner to package a static web game as an APK, skipping Android Studio and Gradle for a lightweight WebView wrapper."
+ },
+ "https://www.gcores.com/articles/223342": {
+  "zh_title": "【会员抽奖】赶牛群、造哥布林筏：《Moove》与《Raftcraft》12月10日正式发售",
+  "zh_oneliner": "The Gang Studio 两款最多四人合作的物理冒险新作今日登陆 Steam，其中 Moove 以抢先体验形式推出，首发两周享九折。",
+  "en_title": "Member giveaway: Herd cattle and build goblin rafts as Moove and Raftcraft launch on December 10",
+  "en_oneliner": "The Gang Studio's two physics-driven co-op adventures for up to four players arrive on Steam today, with Moove in early access and a 10% launch discount for two weeks."
+ },
+ "https://www.gcores.com/articles/223341": {
+  "zh_title": "一家葡萄牙的独立游戏工作室，正在复刻30年前的二次元",
+  "zh_oneliner": "文章走访一家葡萄牙独立工作室，看它如何重现上世纪八九十年代手绘动画的质感，以及这种手作风格在工业化流程中为何日渐稀少。",
+  "en_title": "A Portuguese indie game studio is recreating the anime style of 30 years ago",
+  "en_oneliner": "A visit to a Portuguese indie studio recreating the hand-drawn anime feel of the 1980s and 1990s, and why that handmade quality has faded under industrial production."
+ },
+ "https://dev.to/leopixtv/from-nano-banana-3-rgba-layers-to-living-live2d-avatars-without-20-hours-of-cubism-rigging-1928": {
+  "zh_title": "从 Nano Banana 3 的 RGBA 分层到可动的 Live2D 形象，省去 20 小时 Cubism 绑定",
+  "zh_oneliner": "作者尝试用 Nano Banana 3 的原生分层与透明通道生成动漫角色素材，再衔接 Live2D 制作流程，绕开传统 Cubism 手工绑定的漫长工时。",
+  "en_title": "From Nano Banana 3 RGBA Layers to Living Live2D Avatars Without 20 Hours of Cubism Rigging",
+  "en_oneliner": "The author uses Nano Banana 3's native layer decomposition and RGBA transparency to create anime character art for Live2D, bypassing the long manual Cubism rigging process."
+ },
+ "https://www.gcores.com/articles/223340": {
+  "zh_title": "【会员抽奖】赌石赌到开灵视，珠宝工坊经营游戏《地渊珠宝匠》现已正式发售！",
+  "zh_oneliner": "克苏鲁题材珠宝工坊经营游戏《地渊珠宝匠》正式发售，首发两周八八折，并与三款国产独立游戏推出联动捆绑包。",
+  "en_title": "Member giveaway: Betting on rough stones until spirit sight awakens — jewellery workshop game 《地渊珠宝匠》 is officially out",
+  "en_oneliner": "The Lovecraftian jewellery-workshop management game 《地渊珠宝匠》 has launched with a 12% discount for two weeks and crossover bundles with three other Chinese indie games."
+ },
+ "https://www.gcores.com/radios/223339": {
+  "zh_title": "EP37 AI 在用：终于有空见朋友的程序员——AI 这几年改变了他什么？· Case",
+  "zh_oneliner": "机核播客 EP37 聊程序员 Jin 这几年被 AI 改变的工作与生活：工作上更敢放手，生活里更有余力折腾设备，他自认靠观察而非编程吃饭。",
+  "en_title": "EP37 AI in Use: The programmer who finally has time to see friends — how has AI changed him over the past few years? · Case",
+  "en_oneliner": "Gcores podcast EP37 talks with programmer Jin about how AI changed his work and life: more willing to let go at work, more energy for tinkering, and a belief that he earns his living by observing rather than coding."
  }
 }
