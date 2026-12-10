@@ -48208,5 +48208,41 @@
   "zh_oneliner": "MonoGame 3.8.7 Preview 1 首次放出 Web 平台预览，另含 MonoGame hub 公开版与 Shader Pipeline 初版，Web 构建目前建议用 dotnet publish 后自行托管输出。",
   "en_title": "Did someone say Web?",
   "en_oneliner": "MonoGame 3.8.7 Preview 1 introduces the first preview of its Web platform, alongside the public MonoGame hub and an initial Shader Pipeline, with dotnet publish and self-hosting recommended for Web builds for now."
+ },
+ "https://www.gcores.com/articles/223329": {
+  "zh_title": "《酒鬼女神的酒诡》销量突破百万",
+  "zh_oneliner": "Alliance Arts 宣布本周二发售的恶魔酒吧轮盘豪饮游戏销量已破百万，为小体量叙事玩法靠话题性爆发提供了一个参照。",
+  "en_title": "The Drunken Goddess Game Sells Over One Million Copies",
+  "en_oneliner": "Alliance Arts announced that its demon-bar Russian-roulette drinking game, released this Tuesday, has sold over one million copies, offering a reference point for small narrative games breaking out on buzz."
+ },
+ "https://www.gcores.com/articles/223330": {
+  "zh_title": "《魔筑时光》2027年4月23日登陆 PC 与主机平台",
+  "zh_oneliner": "Tiny Kiwi Games 与热脉游戏在 Women-Led Games Showcase 宣布，这款治愈系魔法装扮解谜游戏将于 2027 年 4 月 23 日登陆 PC 与三大主机平台。",
+  "en_title": "Magic-Building Time Launches on PC and Consoles on April 23, 2027",
+  "en_oneliner": "Tiny Kiwi Games and publisher Heat Pulse announced at the Women-Led Games Showcase that their cozy magic decorating puzzle game will launch on PC and all three console platforms on April 23, 2027."
+ },
+ "https://www.gcores.com/articles/223327": {
+  "zh_title": "《当铺人生银河》正式公布，即将开启抢先体验",
+  "zh_oneliner": "太空当铺经营游戏正式公布并将开启 Steam 抢先体验，玩家靠与外星顾客谈判、参与拍卖与投资，逐步把小飞船生意做大。",
+  "en_title": "Pawnshop Life Galaxy Officially Announced, Early Access Coming Soon",
+  "en_oneliner": "This space pawnshop management game has been officially announced for Steam Early Access, with players growing a small spaceship business by negotiating with alien customers, joining auctions and investing."
+ },
+ "https://www.gcores.com/articles/223326": {
+  "zh_title": "坚定不移：索尼敲定实体光盘停产节点",
+  "zh_oneliner": "据 Game File 报道，索尼已设定 PlayStation 实体光盘的最终生产节点，发行商须在 2027 年 12 月 1 日前提交生产订单，此后新作基本只发数字版。",
+  "en_title": "Firm Resolve: Sony Sets an End Date for Physical Disc Production",
+  "en_oneliner": "According to Game File, Sony has set a final production deadline for physical PlayStation discs, with publishers required to submit disc orders by December 1, 2027, after which new releases will essentially be digital-only."
+ },
+ "https://dev.to/niko_diyagames/simulating-triple-six-chains-1216-odds-and-safe-square-spacing-in-board-games-4n5": {
+  "zh_title": "模拟桌游中的三连六（1/216 概率）与安全格间距",
+  "zh_oneliner": "文章用模拟方法分析单骰桌游中连掷三个 6 的概率与安全格间距，探讨奖励回合上限如何避免连锁失控。",
+  "en_title": "Simulating Triple-Six Chains (1/216 Odds) and Safe-Square Spacing in Board Games",
+  "en_oneliner": "This article uses simulation to analyze the odds of rolling three sixes in a row and safe-square spacing in single-die board games, exploring how bonus-turn caps prevent runaway chains."
+ },
+ "https://dev.to/wilxondosm/blender-keyboard-shortcuts-that-actually-speed-up-your-workflow-c91": {
+  "zh_title": "真正能提速工作流的 Blender 快捷键",
+  "zh_oneliner": "文章梳理 Blender 建模中最值得熟练掌握的键盘快捷键，帮助开发者减少鼠标点菜单的时间并加快建模节奏。",
+  "en_title": "Blender Keyboard Shortcuts That Actually Speed Up Your Workflow",
+  "en_oneliner": "This article rounds up the Blender modeling keyboard shortcuts most worth mastering, helping developers spend less time clicking through menus and model at a faster pace."
  }
 }
