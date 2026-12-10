@@ -49828,5 +49828,29 @@
   "zh_oneliner": "这场 2027 年 1 月 8 日至 17 日在 itch.io 举行的免费游戏果酱要求作品必须能在浏览器标签页里直接运行，个人开发者和团队均可参加。",
   "en_title": "Ten days, one browser tab: the brief for the WEBQ3 Browser Game Jam",
   "en_oneliner": "This free game jam on itch.io, running January 8–17, 2027, requires entries to play directly in a browser tab and welcomes both solo developers and teams."
+ },
+ "https://store.steampowered.com/news/298588": {
+  "zh_title": "《军团要塞 2》更新发布",
+  "zh_oneliner": "Valve 为《军团要塞 2》推送了一次更新，修复了“调整异画”滑块误影响其他效果的问题，重启游戏即可自动应用。",
+  "en_title": "Team Fortress 2 Update Released",
+  "en_oneliner": "Valve shipped an update for Team Fortress 2 that fixes the Adjust Unusual slider affecting other effects; it applies automatically when you restart the game."
+ },
+ "https://www.indiedb.com/games/zift/news/zift-is-coming-to-steam-a-turn-based-pixel-rpg-where-a-spell-is-a-crime": {
+  "zh_title": "《Zift》即将登陆 Steam：一款施法即犯罪的回合制像素 RPG",
+  "zh_oneliner": "流亡者手持木棍、只掌握两句禁咒，在永无止境的像素世界里展开回合制冒险，火焰、闪电与音高交织成这场旅程的核心。",
+  "en_title": "Zift is coming to Steam: a turn-based pixel RPG where a spell is a crime",
+  "en_oneliner": "Zift is a turn-based pixel RPG where casting a spell is a crime, following an exile with a stick and two forbidden syllables through a pixel world of fire, lightning and pitch."
+ },
+ "https://www.indiedb.com/games/condotta/news/how-battles-and-castles-have-changed-in-condotta-demo-update-030": {
+  "zh_title": "《Condotta》试玩版 0.3.0 更新：战斗与城堡玩法大改",
+  "zh_oneliner": "这款以卡牌为单位的回合制战术游戏在 0.3.0 试玩更新中增强了远程单位的生命值、加入敌人撤退机制并重做了城堡系统。",
+  "en_title": "How battles and castles have changed in Condotta: demo update 0.3.0",
+  "en_oneliner": "Condotta, a turn-based tactics game where every fighter is a card, gets a demo update that buffs ranged fighters, lets enemies retreat and reworks the castle."
+ },
+ "https://www.indiedb.com/games/black-dash/news/dark-shopping": {
+  "zh_title": "《Black Dash》商店系统“Dark Shopping”开发进展",
+  "zh_oneliner": "开发者分享了《Black Dash》商店系统重做的最新进展，新菜单已支持深色与浅色主题，还将加入每日免费掉落机制。",
+  "en_title": "Dark Shopping",
+  "en_oneliner": "A work-in-progress update on the Black Dash shop overhaul, with a new menu that works in both dark and light themes and Daily Drops on the way."
  }
 }
