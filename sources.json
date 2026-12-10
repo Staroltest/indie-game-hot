@@ -437,6 +437,13 @@
    "name": "itch.io 博客",
    "tier": "T2",
    "url": "https://itch.io/blog.rss"
+  },
+  {
+   "category_hint": "engine",
+   "id": "cocos-forum",
+   "name": "Cocos 论坛",
+   "tier": "T3",
+   "url": "https://forum.cocos.org/latest.rss"
   }
  ]
 }
