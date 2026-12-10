@@ -48790,5 +48790,59 @@
   "zh_oneliner": "作者复盘用 AI 快速交付小型网页游戏的经历，并把素材管理流程沉淀成可复用的 Agent Skill。",
   "en_title": "I disappeared to build 3 web games with AI — and ended up making an Agent Skill to manage my assets",
   "en_oneliner": "The author recounts shipping small web games quickly with AI and turning the asset-management workflow into a reusable Agent Skill."
+ },
+ "https://www.nintendolife.com/news/2026/12/mr-records-looks-like-itll-be-our-new-rhythm-obsession-in-march-2027": {
+  "zh_title": "《Mr. Records》定档 2027 年 3 月，节奏游戏新作亮相 Day of the Devs",
+  "zh_oneliner": "节奏游戏《Mr. Records》在 TGA 期间的 Day of the Devs 展示中公布了 2027 年 3 月的发售窗口，是独立团队借大型颁奖季活动抢曝光的典型打法。",
+  "en_title": "'Mr. Records' Looks Like It'll Be Our New Rhythm Obsession In March 2027",
+  "en_oneliner": "Rhythm game Mr. Records revealed a March 2027 release window during the Day of the Devs showcase around TGA, a classic example of an indie team borrowing awards-season attention."
+ },
+ "https://80.lv/articles/disney-research-develops-new-framework-for-more-controllable-robot-movement": {
+  "zh_title": "Disney Research 推出 StyleWarp，让机器人步态更可控",
+  "zh_oneliner": "Disney Research 的 StyleWarp 只需动画师做几段步态循环，就能生成风格化、速度可调的移动动画，这套思路对独立游戏的角色动画管线也有借鉴价值。",
+  "en_title": "Disney Research Develops New Framework For More Controllable Robot Movement",
+  "en_oneliner": "Disney Research's StyleWarp turns just a few animator-authored gait cycles into stylized, velocity-controllable locomotion, an approach indie teams can borrow for character animation pipelines."
+ },
+ "https://80.lv/articles/apparently-paradox-uses-ai-to-debug-crashes-write-content-perform-testing-much-more": {
+  "zh_title": "Paradox 被曝已把 AI 用到崩溃调试、内容编写与测试等多个环节",
+  "zh_oneliner": "《Afterworld》总监 Dan Lind 分享了 Paradox 团队在多个部门使用 AI 的做法，从查崩溃到写内容再到做测试，大厂的 AI 工作流正在快速铺开。",
+  "en_title": "Apparently, Paradox Uses AI to Debug Crashes, Write Content, Perform Testing & Much More",
+  "en_oneliner": "Afterworld game director Dan Lind explained how Paradox uses AI across several departments, from debugging crashes to writing content and testing, as big-studio AI workflows spread fast."
+ },
+ "https://dev.to/xusj0609/building-a-zero-cookie-browser-auto-battler-1-page-printable-escape-rooms-with-strict-csp-and-ajc": {
+  "zh_title": "用严格 CSP 与 SQLite 打造零 Cookie 浏览器自走棋与一页纸密室逃脱",
+  "zh_oneliner": "一位独立开发者用一周时间上线了 GameJoyDen，把像素风浏览器自走棋和可打印的一页纸密室逃脱拼在一起，全程零注册、零 Cookie，隐私友好的轻量做法值得参考。",
+  "en_title": "Building a Zero-Cookie Browser Auto Battler & 1-Page Printable Escape Rooms with Strict CSP and SQLite",
+  "en_oneliner": "An indie developer shipped GameJoyDen in a week, combining a pixel-art browser auto battler with printable one-page escape rooms, with zero signups and zero cookies in a privacy-friendly lightweight build."
+ },
+ "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast": {
+  "zh_title": "《星球大战：旧共和国武士》重制版新预告曝光，Ebon Hawk 与重塑角色阵容亮相",
+  "zh_oneliner": "Saber Interactive 的《旧共和国武士》重制版在游戏大奖周放出了新预告与截图，经典飞船 Ebon Hawk 和重新设计的角色阵容成为玩家讨论的焦点。",
+  "en_title": "Star Wars: Knights of the Old Republic remake trailer and screenshots escape Geoff Keighley's tractor beam, showing off new Ebon Hawk and redesigned cast",
+  "en_oneliner": "Saber Interactive's Knights of the Old Republic remake showed a new trailer and screenshots during Game Awards week, with the Ebon Hawk and a redesigned cast drawing most of the attention."
+ },
+ "https://80.lv/articles/behind-the-scenes-of-the-red-bull-x-free-fire-cinematic-trailer": {
+  "zh_title": "Red Bull 与 Free Fire 联动 CG 预告幕后：跑酷式角色动作如何做出来",
+  "zh_oneliner": "动画师 Luigi De Roxas 拆解了 Red Bull 与《Free Fire》联动预告片的制作过程，重点讲了跑酷风格角色动作的塑造方法，对做过场动画的独立团队有参考价值。",
+  "en_title": "Behind the Scenes of the Red Bull x Free Fire Cinematic Trailer",
+  "en_oneliner": "Animator Luigi De Roxas broke down how the Red Bull x Free Fire cinematic trailer was made, focusing on parkour-style character movement that indie teams doing cutscenes can learn from."
+ },
+ "https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus": {
+  "zh_title": "MaliyoCon 2 在拉各斯开幕，聚焦 AI 与非洲游戏产业",
+  "zh_oneliner": "Maliyo Games 在尼日利亚拉各斯举办第二届 MaliyoCon，三天活动包含演讲、投资路演和游戏节，主题是 AI 与非洲游戏，非洲独立游戏生态正在加速成形。",
+  "en_title": "MaliyoCon 2 kicks off in Lagos with AI and gaming focus",
+  "en_oneliner": "Maliyo Games launched the second MaliyoCon in Lagos, Nigeria, with three days of talks, investor pitches and a games festival themed around AI and gaming in Africa."
+ },
+ "http://www.gamelook.com.cn/2026/12/608298": {
+  "zh_title": "京粤携手！游戏安全区域协作分享交流会·北京站成功举办",
+  "zh_oneliner": "北京与广东的游戏产业协会联合腾讯游戏安全 ACE 在国家会议中心办了游戏安全区域协作交流会，京粤两地围绕游戏安全治理展开分享，做国内发行的团队可留意合规风向。",
+  "en_title": "Beijing and Guangdong team up as game security regional collaboration event lands in Beijing",
+  "en_oneliner": "Beijing and Guangdong game industry associations joined Tencent Game Security ACE at the China National Convention Center for a regional game-security collaboration event, a compliance signal worth watching for teams publishing in China."
+ },
+ "https://gameworldobserver.com/2026/12/10/xsolla-is-preparing-a-new-report-on-azerbaijans-game-industry": {
+  "zh_title": "Xsolla 正在筹备阿塞拜疆游戏产业新报告，已启动行业调研",
+  "zh_oneliner": "Xsolla 为其年度阿塞拜疆游戏产业研究启动了问卷调研，邀请当地工作室、开发者和市场参与者分享信息，新兴市场的产业数据正在被逐步补齐。",
+  "en_title": "Xsolla Is Preparing a New Report on Azerbaijan’s Game Industry",
+  "en_oneliner": "Xsolla launched a survey for its annual study of Azerbaijan's game industry, inviting local studios, developers and other market participants to share information as data on emerging markets fills in."
  }
 }
