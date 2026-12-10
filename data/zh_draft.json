@@ -48766,5 +48766,29 @@
   "zh_oneliner": "腾讯进一步增持 Ubisoft 旗下掌控《刺客信条》等核心 IP 的子公司，Ubisoft 将因此再获得近 5 亿美元投资。",
   "en_title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
   "en_oneliner": "Tencent is increasing its stake in the Ubisoft subsidiary that controls core IPs including Assassin's Creed, bringing Ubisoft nearly $500 million in additional investment."
+ },
+ "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon": {
+  "zh_title": "英伟达 Reflex 2 终于在《The Finals》中上线，宣称延迟最高降低 74%",
+  "zh_oneliner": "Reflex 2 依靠 Frame Warp 技术压低输入延迟并先在《The Finals》落地，后续能否推广到更多游戏值得开发者关注其接入成本与实际收益。",
+  "en_title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
+  "en_oneliner": "Reflex 2 uses Frame Warp to cut input latency and debuts in The Finals, so developers should watch its integration cost and real-world gains as more games consider adopting it."
+ },
+ "https://mcvuk.com/business-news/event-news-silver-lining-interactive-announces-pitches-pints-is-levelling-up-with-a-new-expanded-event-for-indie-developers-in-may-2027": {
+  "zh_title": "Silver Lining Interactive 宣布 Pitches & Pints 升级为 2027 年 5 月面向独立开发者的扩大版活动",
+  "zh_oneliner": "这场面向独立开发者的路演活动将扩大为完整的独立线下活动，独立团队可借此向发行方当面推介自己的项目。",
+  "en_title": "[Event news] Silver Lining Interactive Announces Pitches & Pints is Levelling Up with a New Expanded Event for Indie Developers in May 2027",
+  "en_oneliner": "The pitching event for indie developers will grow into a full standalone in-person event, giving indie teams a chance to pitch their projects to a publisher face to face."
+ },
+ "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2": {
+  "zh_title": "Digital Foundry 发布《异度神剑 3》Switch 2 版技术评测",
+  "zh_oneliner": "Digital Foundry 检验了 Switch 2 强化版的画面与性能提升幅度，可作为开发者评估移植升级效果的参考。",
+  "en_title": "Digital Foundry Delivers Its Tech Review For Xenoblade Chronicles 3 On Switch 2",
+  "en_oneliner": "Digital Foundry examines how much the Switch 2 edition improves visuals and performance, offering developers a reference for judging port upgrade results."
+ },
+ "https://dev.to/elysianx/i-disappeared-to-build-3-web-games-with-ai-and-ended-up-making-an-agent-skill-to-manage-my-assets-195e": {
+  "zh_title": "我用 AI 做了 3 款网页游戏，最后顺手做了一个管理素材的 Agent Skill",
+  "zh_oneliner": "作者复盘用 AI 快速交付小型网页游戏的经历，并把素材管理流程沉淀成可复用的 Agent Skill。",
+  "en_title": "I disappeared to build 3 web games with AI — and ended up making an Agent Skill to manage my assets",
+  "en_oneliner": "The author recounts shipping small web games quickly with AI and turning the asset-management workflow into a reusable Agent Skill."
  }
 }
