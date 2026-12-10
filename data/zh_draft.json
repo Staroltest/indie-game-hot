@@ -48724,5 +48724,47 @@
   "zh_oneliner": "DEAD COPIES 试玩版自 12 月 10 日起向媒体和内容创作者开放，比 12 月 17 日面向所有人开放提前一周，且没有保密期。",
   "en_title": "DEAD COPIES demo: press and creators get in on 10 December",
   "en_oneliner": "Press and creators can play the DEAD COPIES demo from 10 December, a week before it opens to everyone on 17 December, with no embargo."
+ },
+ "https://forum.cocos.org/t/topic/178389": {
+  "zh_title": "【无偿/用爱发电】非对称社交推理游戏《暗室疑云》寻 Cocos 合伙人（前端/后端）",
+  "zh_oneliner": "一名策划为融合阵营对抗与微恐追逐的非对称社交推理游戏招募 Cocos 前后端合伙人，项目以无偿协作为主。",
+  "en_title": "[Unpaid / passion project] Asymmetric social deduction game \"Dark Room Mystery\" seeks Cocos partners (frontend/backend)",
+  "en_oneliner": "A designer is recruiting Cocos frontend and backend partners for an asymmetric social deduction game blending faction confrontation with light-horror chases, on an unpaid, passion-project basis."
+ },
+ "https://forum.cocos.org/t/topic/178388": {
+  "zh_title": "《从主体到流量主：微信/OPPO/快手小游戏等多个平台，几个卡点我踩过》",
+  "zh_oneliner": "作者复盘小游戏在微信、OPPO、快手等多个平台上架时遇到的主体、软著与流量门槛等卡点，供准备提审的开发者参考。",
+  "en_title": "From business entity to traffic owner: pitfalls I hit launching mini games on WeChat, OPPO, Kuaishou and more",
+  "en_oneliner": "The author recaps the entity registration, software copyright and traffic-threshold pitfalls encountered when launching mini games on WeChat, OPPO, Kuaishou and other platforms, as a reference for developers preparing submissions."
+ },
+ "https://forum.cocos.org/t/topic/178387": {
+  "zh_title": "【资源分享】飞花令·古诗词填字｜Cocos Creator 2.4.15 归档工程实测（¥2）",
+  "zh_oneliner": "一份基于 Cocos Creator 2.4.15 的古诗词填字归档工程实测分享，介绍其玩法控件与工程构成，适合做填字或题库玩法的开发者评估。",
+  "en_title": "[Resource] Flying Flower Order poetry fill-in game | Hands-on test of an archived Cocos Creator 2.4.15 project (¥2)",
+  "en_oneliner": "A hands-on look at an archived classical-poetry fill-in game project built with Cocos Creator 2.4.15, covering its gameplay controls and project structure for developers considering word-fill or question-bank mechanics."
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3": {
+  "zh_title": "《进击的巨人3》（Switch 2）评测：玩法独特有吸引力，但这一版本仍需大改",
+  "zh_oneliner": "Nintendo Life 评测 Switch 2 版《进击的巨人3》，认为其切入点有新意，但当前版本的问题仍相当明显。",
+  "en_title": "Review: Attack On Titan 3 (Switch 2) - Uniquely Engaging, But This Version Needs Some Serious Work",
+  "en_oneliner": "Nintendo Life reviews the Switch 2 version of Attack On Titan 3, finding its angle fresh but the current release still clearly in need of substantial fixes."
+ },
+ "https://mcvuk.com/business-news/industry-news-costar-network-strengthens-sustainability-support-for-emerging-creative-technology-businesses": {
+  "zh_title": "【行业新闻】CoSTAR Network 加强对新兴创意科技企业的可持续发展支持",
+  "zh_oneliner": "英国 CoSTAR Network 扩充旗下行业计划，为游戏、影视与数字娱乐领域的新兴创意科技企业提供更多可持续发展支持。",
+  "en_title": "[Industry news] CoSTAR Network strengthens sustainability support for emerging creative technology businesses",
+  "en_oneliner": "The UK's CoSTAR Network is expanding its industry programmes to give emerging creative technology businesses in games, film, TV and digital entertainment more sustainability support."
+ },
+ "https://www.blendernation.com/2026/12/10/stylized-geometry-node-animation-techniques-using-math": {
+  "zh_title": "用数学实现风格化几何节点动画的技巧",
+  "zh_oneliner": "一则简短的 Blender 教程演示如何用几何节点做风格化动画，涵盖二帧动画、减少模拟中的粒子生成与循环等手法。",
+  "en_title": "Stylized geometry node animation techniques using math",
+  "en_oneliner": "A short Blender tutorial shows how to create stylized animation with geometry nodes, covering animating on twos, reducing particle spawning in simulations, looping and more."
+ },
+ "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios": {
+  "zh_title": "腾讯增持掌控《刺客信条》《彩虹六号》《孤岛惊魂》的子公司，Ubisoft 将再获近 5 亿美元",
+  "zh_oneliner": "腾讯进一步增持 Ubisoft 旗下掌控《刺客信条》等核心 IP 的子公司，Ubisoft 将因此再获得近 5 亿美元投资。",
+  "en_title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+  "en_oneliner": "Tencent is increasing its stake in the Ubisoft subsidiary that controls core IPs including Assassin's Creed, bringing Ubisoft nearly $500 million in additional investment."
  }
 }
