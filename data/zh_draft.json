@@ -48304,5 +48304,29 @@
   "zh_oneliner": "文章梳理安装前核查应用来源与权限的基本方法，也提醒开发者用户信任来自可验证的发布渠道。",
   "en_title": "Cách Kiểm Tra Độ An Toàn Của Ứng Dụng Trước Khi Cài Đặt",
   "en_oneliner": "The post walks through basic checks of an app's source and permissions before installation, a reminder that user trust rests on verifiable distribution channels."
+ },
+ "https://www.gameres.com/901203849.html": {
+  "zh_title": "95款东方游戏特卖开启 《东方红魔乡：新典》首次打折",
+  "zh_oneliner": "Steam 上 95 款东方官方与二次创作游戏开启限时特卖至 12 月 18 日，其中《东方红魔乡：新典》迎来发售后首次降价，可作同人游戏促销定价的参考。",
+  "en_title": "95 Touhou Games Go on Sale, with a First Discount for Touhou Koumakyou: New Canon",
+  "en_oneliner": "A Steam sale running through December 18 features 95 official and fan-made Touhou games, including the first post-launch discount for Touhou Koumakyou: New Canon, a useful pricing reference for fan-game promotions."
+ },
+ "https://dev.to/sobosuba/d-2e0e": {
+  "zh_title": "在边缘网络上设计反热门度答题计分与实时 1v1 房间",
+  "zh_oneliner": "作者复盘 Krillion Unlimited 如何用反热门度计分制造答题张力，并在边缘网络上实现实时 1v1 对局房间。",
+  "en_title": "Designing Reverse-Popularity Trivia Scoring & Live 1v1 Rooms on the Edge",
+  "en_oneliner": "The author breaks down how Krillion Unlimited uses reverse-popularity scoring to create trivia tension and runs live 1v1 rooms on the edge."
+ },
+ "https://dev.to/brianfpf186/i-sent-my-coding-agent-into-a-tank-arena-what-battletraining-taught-me-in-one-evening-46d7": {
+  "zh_title": "我把编程智能体送进坦克竞技场：battle.training 一晚教会我的事",
+  "zh_oneliner": "这是一篇付费推广文，作者记录让编程智能体进入 battle.training 坦克竞技场参赛一晚的亲身体验与收获。",
+  "en_title": "I Sent My Coding Agent Into a Tank Arena: What battle.training Taught Me in One Evening",
+  "en_oneliner": "In this paid placement, the author recounts entering a coding agent into the battle.training tank arena and what one evening of competition taught them."
+ },
+ "https://www.gameres.com/901203847.html": {
+  "zh_title": "万妖相合，神宠自成！《梦幻合宠》今日正式开启全平台预约！",
+  "zh_oneliner": "《梦幻合宠》开启全平台预约并计划于 2027 年 1 月上线，主打妖宠合成、挖宝与自由转职等轻量养成玩法。",
+  "en_title": "Menghuan Hechong Opens Cross-Platform Pre-registration with Demon-Pet Fusion at Its Core",
+  "en_oneliner": "Menghuan Hechong has opened cross-platform pre-registration ahead of a planned January 2027 launch, built around demon-pet fusion, treasure digging, and free class switching."
  }
 }
