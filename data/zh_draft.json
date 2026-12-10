@@ -47968,5 +47968,29 @@
   "zh_oneliner": "作者感慨多年后重访一款游戏、发现持续更新已让它面目全非的惊喜，聊的是长线运营如何悄悄重塑一款作品。",
   "en_title": "I Love Discovering, Years Down The Line, That Updates Have Completely Transformed A Game",
   "en_oneliner": "A reflection on the joy of revisiting a game years later and finding that ongoing updates have completely transformed it."
+ },
+ "https://dev.to/no_momo/how-classic-console-games-become-native-pc-applications-3bp": {
+  "zh_title": "经典主机游戏如何变成原生 PC 应用",
+  "zh_oneliner": "文章拆解经典主机游戏移植到 PC 时看似简单的启动体验背后，开发者要处理的运行与适配工作。",
+  "en_title": "How Classic Console Games Become Native PC Applications",
+  "en_oneliner": "The article breaks down the runtime and adaptation work behind the seemingly simple experience of bringing classic console games to PC as native applications."
+ },
+ "https://dev.to/superlaunchermc/we-built-a-minecraft-launcher-that-merges-modrinth-and-curseforge-into-one-search-26ka": {
+  "zh_title": "我们做了一个把 Modrinth 与 CurseForge 合并为一次搜索的 Minecraft 启动器",
+  "zh_oneliner": "乌克兰小团队介绍免费启动器 SuperLauncher，把分散在 Modrinth 与 CurseForge 的模组整合到统一搜索中，现已开放测试。",
+  "en_title": "We built a Minecraft launcher that merges Modrinth and CurseForge into one search",
+  "en_oneliner": "A small Ukrainian team introduces SuperLauncher, a free Minecraft launcher that unifies mod search across Modrinth and CurseForge, now in open beta."
+ },
+ "https://dev.to/aethercaststudio/i-built-a-roblox-magic-combat-kit-that-runs-on-r6-and-r15-with-zero-animation-ids-1lmo": {
+  "zh_title": "我做了一套无需动画 ID、同时兼容 R6 与 R15 的 Roblox 魔法战斗套件",
+  "zh_oneliner": "作者针对 Roblox 战斗套件常见的动画 ID 失效与骨架不兼容问题，打造了一套可跨 R6、R15 使用的魔法战斗方案。",
+  "en_title": "I built a Roblox magic combat kit that runs on R6 and R15 with zero animation IDs",
+  "en_oneliner": "The author built a Roblox magic combat kit designed to avoid broken animation IDs and work across both R6 and R15 rigs."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1207-1213-part-4": {
+  "zh_title": "本周 Steam 值得关注的游戏 12.07 - 12.13（四）",
+  "zh_oneliner": "indienova 整理 12 月 7 日至 13 日 Steam 即将发售名单中值得关注的新作，本文为该系列第四部分。",
+  "en_title": "Steam Games to Watch This Week, Dec 7-13 (Part 4)",
+  "en_oneliner": "indienova rounds up notable upcoming Steam releases for December 7-13 in the fourth part of its weekly watchlist."
  }
 }
