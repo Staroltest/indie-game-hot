@@ -49540,5 +49540,35 @@
   "zh_oneliner": "Polygon Runway 演示如何在 Blender 中制作中世纪盾牌，并分享几个实用的曲线小技巧。",
   "en_title": "Medieval Shield Tutorial",
   "en_oneliner": "Polygon Runway shows how to model a medieval shield in Blender, sharing a few handy curve tricks along the way."
+ },
+ "https://www.indiedb.com/games/the-lost-kingdom-stranger-out-of-time-beta/news/devlog-7-the-final-stretch-extended-beta-release": {
+  "zh_title": "开发日志 #7——最后冲刺与延长版 Beta 发布",
+  "zh_oneliner": "《The Lost Kingdom: Stranger Out of Time》主线已完成、开发进入收尾阶段，延长版 Beta 提供完整的 Green Realm 体验，约有 3–4 小时流程。",
+  "en_title": "Devlog #7 – The Final Stretch & Extended Beta Release",
+  "en_oneliner": "The main storyline of The Lost Kingdom: Stranger Out of Time is complete and development is in its final stage, with an extended beta offering the full Green Realm experience across roughly 3–4 hours of gameplay."
+ },
+ "https://www.indiedb.com/games/lofi-cozy-room/news/let-the-ceiling-fan-handle-the-multitasking-lofi-cozy-room": {
+  "zh_title": "让吊扇来处理多任务——《Lofi Cozy Room》",
+  "zh_oneliner": "已发布的桌面小房间游戏《Lofi Cozy Room》分享一刻安静日常，伴着环境声与身边的狗，提醒玩家先喘口气再专注做一件事。",
+  "en_title": "Let the Ceiling Fan Handle the Multitasking — Lofi Cozy Room",
+  "en_oneliner": "The released desktop room game Lofi Cozy Room shares a quiet everyday moment with ambient sounds and a dog nearby, inviting players to take a breather before focusing on one thing at a time."
+ },
+ "https://dev.to/ma_egnineer_90b1eb2aee297/building-a-zero-dependency-html5-canvas-scratch-off-card-916-story-poster-exporter-in-vanilla-js-532l": {
+  "zh_title": "用原生 JS 打造零依赖的 HTML5 Canvas 刮刮卡与 9:16 故事海报导出工具",
+  "zh_oneliner": "一篇实作教程，讲解不用外部框架时如何让刮卡等触感互动显得真实，同时避免打包大量音频素材。",
+  "en_title": "Building a Zero-Dependency HTML5 Canvas Scratch-Off Card & 9:16 Story Poster Exporter in Vanilla JS",
+  "en_oneliner": "A hands-on tutorial on making tactile interactions like scratch-off cards feel physical without external frameworks, while avoiding shipping megabytes of audio clips."
+ },
+ "https://aws.amazon.com/blogs/gametech/faster-unreal-engine-servers-on-aws-graviton-with-amazon-gamelift-servers": {
+  "zh_title": "在 AWS Graviton 上用 Amazon GameLift Servers 跑更快的 Unreal Engine 服务器",
+  "zh_oneliner": "AWS GameTech 讲解如何把 UE5 专用服务器从默认编译调优为 Arm64 构建，结合 ThinLTO 与 PGO，充分发挥 Graviton 性能。",
+  "en_title": "Faster Unreal Engine servers on AWS Graviton with Amazon GameLift Servers",
+  "en_oneliner": "AWS GameTech explains how to tune a UE5 dedicated server from a stock compile into an Arm64 build with ThinLTO and PGO to make full use of Graviton performance."
+ },
+ "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem": {
+  "zh_title": "《战锤40K：战争黎明4》首个大补丁让重返多人对局更快，并解决输入延迟问题",
+  "zh_oneliner": "发售一周后，《战锤40K：战争黎明4》推出首个重大补丁，重点改善多人对局的重新加入速度与输入延迟。",
+  "en_title": "Warhammer 40,000: Dawn of War 4's first major patch makes getting back into multiplayer matches a lot quicker and does away with that pesky input delay problem",
+  "en_oneliner": "A week after launch, Warhammer 40,000: Dawn of War 4 receives its first major patch, focusing on faster re-entry into multiplayer matches and fixing input delay."
  }
 }
