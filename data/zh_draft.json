@@ -49738,5 +49738,29 @@
   "zh_oneliner": "游戏 QA 服务商 Testronic 宣布这一任命，称将继续投入人员、流程与技术能力，帮助开发者和发行商交付更稳定的玩家体验。",
   "en_title": "[Industry news] Testronic appoints James Featherstone as Global QA Director",
   "en_oneliner": "Games QA specialist Testronic announced the appointment as it continues investing in people, processes and technical expertise for developers and publishers."
+ },
+ "https://dev.to/volcmen/i-didnt-want-to-read-morrowinds-journal-so-i-vibe-coded-quest-markers-for-it-3g5g": {
+  "zh_title": "不想读《晨风》日志，我用氛围编程给它加了任务标记",
+  "zh_oneliner": "一名玩家分享自己借助 AI 编程为《上古卷轴3：晨风》补上任务标记的经历，源于童年不爱读日志、只能靠攻略推进的困扰。",
+  "en_title": "I didn't want to read Morrowind's journal, so I vibe-coded quest markers for it",
+  "en_oneliner": "A player shares how they used AI-assisted coding to add quest markers to Morrowind, after a childhood spent skipping its journal and relying on guides to get through the game."
+ },
+ "https://news.xbox.com/en-us/2026/12/10/bringing-runescapes-iconic-prayer-skill-to-dragonwilds": {
+  "zh_title": "《RuneScape》标志性的祈祷技能来到 Dragonwilds",
+  "zh_oneliner": "为庆祝《RuneScape》25周年，Dragonwilds 的最新更新把系列标志性的祈祷技能带到了 Ashenfall。",
+  "en_title": "Bringing RuneScape’s Iconic Prayer Skill to Dragonwilds",
+  "en_oneliner": "To celebrate RuneScape's 25th anniversary, the latest Dragonwilds update brings the series' iconic Prayer skill to Ashenfall."
+ },
+ "https://aftermath.site/dressmaker-update-december-update-sheer-fabric": {
+  "zh_title": "《Dressmaker》更新加入非常非常透的面料",
+  "zh_oneliner": "《Dressmaker》本次更新加入了透视度极高的面料，文章提醒玩家不要低估这些布料有多透。",
+  "en_title": "Dressmaker Update Adds Really, Really Sheer Fabrics",
+  "en_oneliner": "The latest Dressmaker update adds extremely sheer fabrics, and the article warns players not to underestimate just how see-through they are."
+ },
+ "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together": {
+  "zh_title": "Godot 4.8：把所有拼图拼到一起",
+  "zh_oneliner": "Godot 官方介绍 4.8 版本如何把各个新部件拼成完整图景，既分享成品，也讲述组装过程的乐趣。",
+  "en_title": "Godot 4.8 – Putting all the pieces together",
+  "en_oneliner": "The Godot team introduces how version 4.8 brings its many new pieces together into a complete picture, sharing both the finished product and the joy of assembling it."
  }
 }
