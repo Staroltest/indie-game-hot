@@ -47992,5 +47992,197 @@
   "zh_oneliner": "indienova 整理 12 月 7 日至 13 日 Steam 即将发售名单中值得关注的新作，本文为该系列第四部分。",
   "en_title": "Steam Games to Watch This Week, Dec 7-13 (Part 4)",
   "en_oneliner": "indienova rounds up notable upcoming Steam releases for December 7-13 in the fourth part of its weekly watchlist."
+ },
+ "https://80.lv/articles/interview-castlevania-belmont-s-curse-built-its-2d-look-with-layers-of-3d-depth": {
+  "zh_title": "访谈：《恶魔城：贝尔蒙特的诅咒》如何用多层 3D 纵深做出 2D 画面",
+  "zh_oneliner": "Evil Empire 与 Konami 分享了在 Unity 里搭建哥特风巴黎、为 Rose Belmont 做双向动画，以及鞭子能勾住一切时踩过的坑。",
+  "en_title": "Interview: Castlevania Belmont’s Curse Built Its 2D Look With Layers of 3D Depth",
+  "en_oneliner": "Evil Empire and Konami explain building a Gothic Paris in Unity, animating Rose Belmont in both directions, and the trouble when the whip could latch onto anything."
+ },
+ "https://www.nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed": {
+  "zh_title": "《真人快打》开发商的下一款格斗游戏疑似曝光",
+  "zh_oneliner": "据称新作的主视觉图与截图已泄露，NetherRealm 此前表示重心已从《真人快打1》转到下一个项目。",
+  "en_title": "Mortal Kombat Dev's Next Fighting Game Seemingly Revealed",
+  "en_oneliner": "Key art and screenshots have reportedly leaked for NetherRealm's next project after it shifted focus away from Mortal Kombat 1."
+ },
+ "https://forum.cocos.org/t/topic/178386": {
+  "zh_title": "Cocos 4.0 音频更新｜`.aac` 文件可以直接导入为 AudioClip",
+  "zh_oneliner": "Cocos 4.0 已支持把 .aac 音频直接导入为 AudioClip，沿用原有播放方式，省掉导入前转格式的一步。",
+  "en_title": "Cocos 4.0 audio update: .aac files can now be imported directly as AudioClip",
+  "en_oneliner": "Cocos 4.0 now imports .aac audio directly as AudioClip with the usual playback workflow, removing the need to convert formats first."
+ },
+ "https://forum.cocos.org/t/topic/178385": {
+  "zh_title": "【技术分享】Spine 4.3 动画怎么进 Cocos Creator 3.8：两条可行路径和一个坑",
+  "zh_oneliner": "Creator 3.8 内置的是 Spine 3.8 运行时，4.3 导出的动画不能直接用，帖子给出序列帧等两条落地方案。",
+  "en_title": "[Tech share] Getting Spine 4.3 animation into Cocos Creator 3.8: two workable paths and one pitfall",
+  "en_oneliner": "Creator 3.8 ships the Spine 3.8 runtime, so 4.3 exports will not run directly; the post lays out two workable routes, including sprite sequences."
+ },
+ "https://forum.cocos.org/t/topic/178384": {
+  "zh_title": "第一款微信小游戏上线，分享 3 个踩过的坑",
+  "zh_oneliner": "新人分享首款微信小游戏上线后踩的三个坑，包括云测卡顿率虚高、节点缺 UITransform 报错打日志等问题。",
+  "en_title": "My first WeChat mini game is live: three pitfalls I hit",
+  "en_oneliner": "A newcomer shares three lessons from launching a first WeChat mini game, including inflated cloud-test jank readings and missing UITransform components spamming errors."
+ },
+ "https://forum.cocos.org/t/topic/178383": {
+  "zh_title": "【技术分享】Cocos Creator 3.8.8 实现纹理画笔、水彩叠色和透明橡皮擦",
+  "zh_oneliner": "用 Creator 3.8.8 实现带纹理的画笔、水彩叠色与透明橡皮擦，附演示视频与截图说明效果。",
+  "en_title": "[Tech share] Textured brushes, watercolor layering and a transparent eraser in Cocos Creator 3.8.8",
+  "en_oneliner": "A demo of textured brushes, watercolor-style color layering and a transparent eraser built in Creator 3.8.8, with video and screenshots."
+ },
+ "https://forum.cocos.org/t/topic/178382": {
+  "zh_title": "【技术分享】Cocos Creator 3.8.8 实现纹理画笔、水彩叠色和橡皮擦",
+  "zh_oneliner": "同一套轨迹采样与盖印流程既能画彩虹条纹笔迹，也能画渐变笔迹，帖子拆解了笔刷与橡皮擦的实现。",
+  "en_title": "[Tech share] Textured brushes, watercolor layering and an eraser in Cocos Creator 3.8.8",
+  "en_oneliner": "One stroke-sampling and stamping pipeline produces both rainbow-striped and gradient brush strokes; the post breaks down the brush and eraser implementation."
+ },
+ "https://forum.cocos.org/t/topic/178381": {
+  "zh_title": "《滑到送达》：5×5 滑行解谜的 Cocos 3.8 原型，想找人看看第一关能不能自己看懂",
+  "zh_oneliner": "竖屏 5×5 滑行解谜原型：滑动送货员取包裹送到收件点，共 10 关，作者想验证第一关引导是否自明。",
+  "en_title": "Slide to Deliver: a 5x5 sliding-puzzle prototype in Cocos 3.8, looking for feedback on whether level one teaches itself",
+  "en_oneliner": "A portrait 5x5 sliding puzzle where a courier slides to pick up parcels and stop at the drop-off across 10 short levels, with the author checking if the first level is self-explanatory."
+ },
+ "https://forum.cocos.org/t/topic/178378": {
+  "zh_title": "playable兼职",
+  "zh_oneliner": "一位有六年试玩广告开发经验的开发者在论坛寻找兼职合作，称熟悉 2D、3D 与海外各平台对接。",
+  "en_title": "Playable ads, looking for part-time work",
+  "en_oneliner": "A developer with six years of playable-ads experience is looking for part-time work, citing 2D, 3D and overseas platform integration experience."
+ },
+ "https://forum.cocos.org/t/topic/178377": {
+  "zh_title": "CocosDashboard-v2.2.2-win-091515无法安装",
+  "zh_oneliner": "用户在 Windows 11 上安装 Cocos Dashboard 时遇到 Windows Installer 服务无法访问的报错，前来求助。",
+  "en_title": "CocosDashboard v2.2.2 for Windows will not install",
+  "en_oneliner": "A user on Windows 11 hits a Windows Installer service error while installing Cocos Dashboard and asks for help."
+ },
+ "https://forum.cocos.org/t/topic/178376": {
+  "zh_title": "CocosDashboard-v2.2.2-win-091515无法安装",
+  "zh_oneliner": "官网下载的 Cocos Dashboard 安装包在 Windows 11 家庭版上报 Installer 服务无法访问，其他软件安装正常。",
+  "en_title": "CocosDashboard v2.2.2 for Windows will not install",
+  "en_oneliner": "The official Cocos Dashboard installer reports the Windows Installer service is inaccessible on Windows 11 Home, while other installers work fine."
+ },
+ "https://forum.cocos.org/t/topic/178374": {
+  "zh_title": "pink求助",
+  "zh_oneliner": "游戏已上架 OpenPaas，作者询问游玩入口在哪、如何买量以及怎样联系对接人。",
+  "en_title": "PinK help wanted",
+  "en_oneliner": "After listing a game on OpenPaas, the author asks where the play entry is, how to buy traffic, and how to reach a contact person."
+ },
+ "https://forum.cocos.org/t/topic/178373": {
+  "zh_title": "为什么cocos打不过unity，godot也打不过，差在哪里呢",
+  "zh_oneliner": "论坛热议 Cocos 与 Unity、Godot 的差距到底在技术还是理念，帖子已有三十余条回复。",
+  "en_title": "Why can't Cocos beat Unity, or even Godot? Where is the gap?",
+  "en_oneliner": "A forum thread debates whether Cocos trails Unity and Godot on technology or on philosophy, drawing more than thirty replies."
+ },
+ "https://forum.cocos.org/t/topic/178372": {
+  "zh_title": "怎么发布微信小游戏",
+  "zh_oneliner": "用 PinK 开发的微信小游戏构建打包后直接达到 30M，作者询问如何瘦身发布。",
+  "en_title": "How do I publish a WeChat mini game?",
+  "en_oneliner": "A WeChat mini game built with PinK comes out at 30 MB, and the author asks how to trim it for release."
+ },
+ "https://forum.cocos.org/t/topic/178371": {
+  "zh_title": "【作品分享】用 Cocos Creator 3.8 做的第一款微信小游戏《萌宠爆方块》，求大佬们试玩指点",
+  "zh_oneliner": "个人开发者用 Creator 3.8 做的萌宠题材微信小游戏已上线，10 章 100 关，邀请大家试玩指点。",
+  "en_title": "[Showcase] My first WeChat mini game, Pet Block Blast, built with Cocos Creator 3.8 — feedback welcome",
+  "en_oneliner": "A solo developer's pet-themed WeChat mini game built in Creator 3.8 is live with 10 chapters and 100 levels, and invites playtesting feedback."
+ },
+ "https://forum.cocos.org/t/topic/178370": {
+  "zh_title": "请问一下审核被判代码同质化",
+  "zh_oneliner": "小游戏审核被判代码同质化，作者询问如何解决，并表示愿意有偿请人处理技术难题。",
+  "en_title": "Review flagged my code as homogenized — what now?",
+  "en_oneliner": "A mini game was flagged in review for code homogenization, and the author asks how to fix it, offering to pay for technical help."
+ },
+ "https://forum.cocos.org/t/topic/178369": {
+  "zh_title": "盲盒公仔到手",
+  "zh_oneliner": "用户晒出收到的盲盒公仔照片，询问头部脱落的公仔能否补发一个。",
+  "en_title": "Blind-box figure arrived",
+  "en_oneliner": "A user posts photos of a blind-box figure they received and asks whether one with a detached head can be replaced."
+ },
+ "https://forum.cocos.org/t/topic/178359": {
+  "zh_title": "踩坑！小游戏备案",
+  "zh_oneliner": "作者误以为小游戏备案审核完成才能上线，白等十天，其实开发版审核通过后发布按钮变绿即可上线。",
+  "en_title": "Pitfall: mini game filing",
+  "en_oneliner": "The author waited ten days thinking filing approval was required to launch, when in fact a green publish button after dev-version review is enough."
+ },
+ "https://forum.cocos.org/t/topic/178357": {
+  "zh_title": "HelloPinK iOS 1.0.9 / Android 1.0.8 版本发布",
+  "zh_oneliner": "HelloPinK 发布 iOS 1.0.9 与 Android 1.0.8，涉及本地网络权限引导、runtime debugger 与 auth 过期回调修复。",
+  "en_title": "HelloPinK iOS 1.0.9 / Android 1.0.8 released",
+  "en_oneliner": "HelloPinK ships iOS 1.0.9 and Android 1.0.8, covering local-network permission guidance, the runtime debugger, and an auth-expiry callback fix."
+ },
+ "https://forum.cocos.org/t/topic/178353": {
+  "zh_title": "2 天开发完，上线，然后慢慢等死，然后又有新想法...",
+  "zh_oneliner": "两天赶工的小游戏上线后冷启动平平，作者记录了项目躺平又冒出新想法的独立开发日常。",
+  "en_title": "Built in two days, launched, slowly dying — then a new idea",
+  "en_oneliner": "A two-day mini game launched to a flat cold start; the author reflects on watching it stall while a new idea takes shape."
+ },
+ "https://forum.cocos.org/t/topic/178352": {
+  "zh_title": "作品展示】流沙物理 + 挖文物收集，第一个微信小游戏《流沙考古》上线，求首批反馈！",
+  "zh_oneliner": "结合流沙下落与考古挖文物的微信小游戏《流沙考古》上线，清理流沙挖出文物并收进博物馆展柜。",
+  "en_title": "[Showcase] Quicksand physics plus artifact digging: my first WeChat mini game, Quicksand Archaeology, is live",
+  "en_oneliner": "Quicksand Archaeology, a WeChat mini game mixing falling-sand physics with digging up artifacts for a museum collection, is live and seeking first feedback."
+ },
+ "https://forum.cocos.org/t/topic/178350": {
+  "zh_title": "3.8.8怎么在编辑器模式下直接预览播放骨骼动画",
+  "zh_oneliner": "作者询问 Creator 3.x 能否像 2.x 那样加一段代码就在编辑器模式下直接预览播放骨骼动画。",
+  "en_title": "How to preview skeletal animation directly in editor mode in 3.8.8?",
+  "en_oneliner": "The author asks whether Creator 3.x can still preview skeletal animation in the editor with a snippet of code, as 2.x allowed."
+ },
+ "https://forum.cocos.org/t/topic/178349": {
+  "zh_title": "个人开发者能否上架？",
+  "zh_oneliner": "微信小游戏注册需要企业或个体资质，作者询问上架 OpenPaas 的电子版权应以个人还是个体名义办理。",
+  "en_title": "Can an individual developer publish?",
+  "en_oneliner": "WeChat mini game registration requires a company or sole-proprietor license, so the author asks whose name the OpenPaas e-copyright should be under."
+ },
+ "https://forum.cocos.org/t/topic/178347": {
+  "zh_title": "《颠早茶》小更新：点心更好认，长按能看下层",
+  "zh_oneliner": "微信小游戏《颠早茶》更新点心模型配色花纹以便辨认，并支持长按蒸笼展开查看下层点心。",
+  "en_title": "Dim Sum Tower update: clearer dim sum, long-press to see lower layers",
+  "en_oneliner": "The WeChat mini game Dim Sum Tower refreshes its dim sum models for readability and adds long-press to peek at up to three stacked layers."
+ },
+ "https://forum.cocos.org/t/topic/178346": {
+  "zh_title": "求助，有大佬知道OpenPaas的高性能怎么开吗",
+  "zh_oneliner": "作者询问 OpenPaas 的高性能模式该如何开启，帖子附有截图。",
+  "en_title": "Help: does anyone know how to enable high-performance mode on OpenPaas?",
+  "en_oneliner": "The author asks how to turn on OpenPaas high-performance mode, with a screenshot attached."
+ },
+ "https://forum.cocos.org/t/topic/178345": {
+  "zh_title": "求助，store个人提现开发票需要提交开票确认，怎么获取？",
+  "zh_oneliner": "个人在 store 提现开发票需要提交开票确认，作者询问代开增值税发票所需的这份确认如何获取。",
+  "en_title": "Help: store withdrawals by individuals need an invoice confirmation — how do I get one?",
+  "en_oneliner": "Withdrawing as an individual from the store requires an invoice confirmation for VAT invoicing, and the author asks how to obtain it."
+ },
+ "https://forum.cocos.org/t/topic/178344": {
+  "zh_title": "用 Cocos 做的微信小游戏《早茶开打》上线了",
+  "zh_oneliner": "广式早茶题材微信小游戏《早茶开打》用 Creator 3.8 制作并上线，操控点心英雄守茶席、波次间换装备。",
+  "en_title": "Morning Tea Battle, a WeChat mini game made with Cocos, is live",
+  "en_oneliner": "Morning Tea Battle, a Cantonese dim-sum-themed WeChat mini game built in Creator 3.8, has launched; you defend the tea table and swap gear between waves."
+ },
+ "https://forum.cocos.org/t/topic/178342": {
+  "zh_title": "有做海外游戏的朋友吗？一起交流一下",
+  "zh_oneliner": "作者觉得国内游戏太卷、只能做 IAA，想找做海外游戏的同行交流经验。",
+  "en_title": "Anyone here making games for overseas markets? Let's talk",
+  "en_oneliner": "Finding the domestic market too crowded and limited to IAA, the author looks for peers building games for overseas markets."
+ },
+ "https://forum.cocos.org/t/topic/178341": {
+  "zh_title": "Videoplayer组件在鸿蒙微信上的适配问题",
+  "zh_oneliner": "Creator 3.8.8 的 VideoPlayer 在鸿蒙微信上窗口很小、其他手机微信全屏正常，作者询问适配办法。",
+  "en_title": "VideoPlayer component adaptation issue on HarmonyOS WeChat",
+  "en_oneliner": "In Creator 3.8.8, VideoPlayer renders in a tiny window on HarmonyOS WeChat while other phones show fullscreen, and the author asks for a fix."
+ },
+ "https://forum.cocos.org/t/topic/178340": {
+  "zh_title": "PinK 0.0.2.3 Beta版本发布",
+  "zh_oneliner": "PinK 0.0.2.3 Beta 发布，Chat 可启动、重启并操控编辑器内预览，执行按键点击等待截图并读取警告错误。",
+  "en_title": "PinK 0.0.2.3 Beta released",
+  "en_oneliner": "PinK 0.0.2.3 Beta lets Chat start, restart and drive the in-editor preview with key presses, clicks, waits and screenshots, reading back warnings and errors."
+ },
+ "https://forum.cocos.org/t/topic/178339": {
+  "zh_title": "你的 ccc-skeleton-viewer-v3 插件与当前 Cocos 4.0.0-beta.2 的 API 不兼容",
+  "zh_oneliner": "ccc-skeleton-viewer-v3 插件与 Cocos 4.0.0-beta.2 的 API 不兼容，启动时抛异常打断了 CocosHost 初始化链路。",
+  "en_title": "Your ccc-skeleton-viewer-v3 plugin is incompatible with the current Cocos 4.0.0-beta.2 API",
+  "en_oneliner": "The ccc-skeleton-viewer-v3 plugin throws at startup against the Cocos 4.0.0-beta.2 API, breaking the CocosHost initialization chain and later tool bridging."
+ },
+ "https://forum.cocos.org/t/topic/178338": {
+  "zh_title": "经典游戏《天使之翼2》可以在网页端玩了",
+  "zh_oneliner": "经典游戏《天使之翼2》已可在网页端游玩，支持存档、键盘操作与手机竖屏虚拟摇杆。",
+  "en_title": "The classic Captain Tsubasa 2 is now playable in the browser",
+  "en_oneliner": "The classic Captain Tsubasa 2 is playable on the web with save support, keyboard controls, and a virtual joystick for portrait phones."
  }
 }
