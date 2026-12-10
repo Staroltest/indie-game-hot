@@ -49432,5 +49432,77 @@
   "zh_oneliner": "PlayStation Studios 首席技术官 Luis Villegas 表示，一些工作室开始重新考虑项目规模，而他认为 AI 才是真正的解法。",
   "en_title": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
   "en_oneliner": "PlayStation Studios CTO Luis Villegas says some studios are reconsidering project scope, while he sees AI as the real solution."
+ },
+ "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia": {
+  "zh_title": "继 Timberborn 与 Whiskerwood 之后，松鼠也加入动物城市建造热潮：《Nutopia》",
+  "zh_oneliner": "新作把城市建造的主角换成松鼠，延续近年来以不同动物经营聚落的独立游戏风潮。",
+  "en_title": "Following Timberborn and Whiskerwood, the squirrels are getting in on the animal city-building craze with Nutopia",
+  "en_oneliner": "The new city-builder puts squirrels in charge, continuing the recent indie trend of animal-led settlement games."
+ },
+ "https://dev.to/fox123616/portable-save-transfer-codes-in-vanilla-js-browser-games-no-backend-needed-5hm3": {
+  "zh_title": "无需后端：在原生 JS 浏览器游戏中实现可移植存档转移码",
+  "zh_oneliner": "文章介绍用约 45 行原生 JavaScript 把进度压缩编码成备份码，让玩家无需账号或数据库即可跨设备转移存档。",
+  "en_title": "Portable Save-Transfer Codes in Vanilla JS Browser Games (No Backend Needed)",
+  "en_oneliner": "The post shows how roughly 45 lines of vanilla JavaScript can encode progress into a backup code, letting players move saves across devices without accounts or a database."
+ },
+ "https://dev.to/iamasadshah/build-a-deterministic-daily-puzzle-in-typescript-one-seed-per-day-3l7c": {
+  "zh_title": "用 TypeScript 构建确定性每日谜题：一天一个种子",
+  "zh_oneliner": "教程用约 40 行 TypeScript 以日期生成统一种子，让所有设备在同一天得到完全相同的谜题开局。",
+  "en_title": "Build a Deterministic Daily Puzzle in TypeScript: One Seed per Day",
+  "en_oneliner": "The tutorial uses about 40 lines of TypeScript to derive a seed from the date so every device generates the same puzzle board each day."
+ },
+ "https://dev.to/ifustudios/what-makes-a-farming-game-economy-last-21m1": {
+  "zh_title": "什么让农场游戏的经济系统经久不衰",
+  "zh_oneliner": "文章从资源互联、生产链与持续可见的升级目标出发，拆解农场经营游戏能长期留住玩家的原因。",
+  "en_title": "What makes a farming game economy last",
+  "en_oneliner": "The article breaks down how interconnected resources, production chains, and always-visible upgrade goals help farming games retain players over the long term."
+ },
+ "https://dev.to/hero_brian_e87c52f044251e/idempotent-purchase-handling-the-roblox-processreceipt-case-2f1c": {
+  "zh_title": "幂等购买处理：以 Roblox ProcessReceipt 为例",
+  "zh_oneliner": "文章借 Roblox 的购买回调说明支付重试时如何避免重复发放或扣款无货，并把这套原则推广到各类 webhook。",
+  "en_title": "Idempotent purchase handling: the Roblox ProcessReceipt case",
+  "en_oneliner": "Using Roblox purchase callbacks as an example, the article explains how to avoid double grants or lost purchases when payment events are retried, and how the same principles apply to webhooks."
+ },
+ "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026": {
+  "zh_title": "免费游玩日——EA SPORTS 接管周：《FC 27》《Madden NFL 27》《NHL 27》等",
+  "zh_oneliner": "Xbox 会员可在 12 月 10 日至 13 日限时免费试玩多款 EA SPORTS 体育游戏。",
+  "en_title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
+  "en_oneliner": "Xbox members can try several EA SPORTS titles for free for a limited time from December 10 to 13."
+ },
+ "https://www.pocketgamer.biz/the-us-supreme-court-takes-up-steering-what-it-could-mean-for-your-web-store-3687403": {
+  "zh_title": "美国最高法院受理“引导”案：这对你的网页商店意味着什么",
+  "zh_oneliner": "文章分析 Apple 与 Epic 案件后续听证可能如何改变美国手游开发者把玩家引导至网页商店的做法。",
+  "en_title": "The US Supreme Court takes up steering: What it could mean for your web store",
+  "en_oneliner": "The article examines how upcoming proceedings following the Apple and Epic case could change how US mobile developers steer players to web stores."
+ },
+ "https://www.aiandgames.com/p/whats-coming-to-ai-and-games-in-2027": {
+  "zh_title": "2027 年 AI 与游戏将迎来什么 | 10/12/27",
+  "zh_oneliner": "本期展望 2027 年 AI 在游戏中的应用，并谈及 Steam 上无人游玩的低质作品与 Fortnite 的变化。",
+  "en_title": "What’s Coming to AI and Games in 2027 | 10/12/27",
+  "en_oneliner": "This issue looks ahead to AI in games in 2027 and also discusses unplayed low-quality Steam releases and changes around Fortnite."
+ },
+ "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9": {
+  "zh_title": "Unreal Engine 5.9 的 EULA 有哪些变化",
+  "zh_oneliner": "5.9 版附带新版最终用户许可协议，旨在让开发者更容易使用、修改引擎并分享改动。",
+  "en_title": "What’s changing in the Unreal Engine EULA with 5.9",
+  "en_oneliner": "Version 5.9 ships with a new end user license agreement intended to make it easier to use and modify the engine and share changes."
+ },
+ "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available": {
+  "zh_title": "Unreal Engine 5.9 现已发布",
+  "zh_oneliner": "5.9 版通过 Unreal Canvas、Unreal Assistant 与扩展的 Unreal MCP 把 AI 智能体带入工作流，并新增动画与渲染等工具。",
+  "en_title": "Unreal Engine 5.9 is now available",
+  "en_oneliner": "Version 5.9 brings AI agents into the workflow through Unreal Canvas, Unreal Assistant, and an expanded Unreal MCP, alongside new animation and rendering tools."
+ },
+ "https://www.nintendolife.com/news/2026/12/final-fantasy-resonance-update-lands-on-switch-soon-here-are-the-full-patch-notes": {
+  "zh_title": "《最终幻想 Resonance》更新即将登陆 Switch，完整补丁说明公布",
+  "zh_oneliner": "Square Enix 已在 Steam 发布新更新，加入可跳过 Resonance 过场等便利功能，Switch 版也将很快跟进。",
+  "en_title": "Final Fantasy Resonance Update Lands On Switch Soon, Here Are The Full Patch Notes",
+  "en_oneliner": "Square Enix has released a Steam update adding conveniences such as skipping Resonance cutscenes, with the Switch version to follow soon."
+ },
+ "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million": {
+  "zh_title": "腾讯向 Ubisoft 注资近 5 亿美元，为其输血",
+  "zh_oneliner": "腾讯的追加投资为正在重组的 Ubisoft 提供资金支持，帮助其维持运营。",
+  "en_title": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
+  "en_oneliner": "Tencent's additional investment provides financial support to Ubisoft as it undergoes restructuring."
  }
 }
