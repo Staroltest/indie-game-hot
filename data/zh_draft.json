@@ -49804,5 +49804,17 @@
   "zh_oneliner": "Duck Initiative 的 Blender 插件 Polygraph 在侧栏实时显示游戏引擎实际导入的顶点数，并按真实平台预算检查场景、指出需要削减之处。",
   "en_title": "Polygraph: check your scene against real budgets and see exactly what to cut",
   "en_oneliner": "Polygraph, a Blender add-on from Duck Initiative, shows the vertex count a game engine will really import live in the sidebar and checks the scene against real platform budgets to show exactly what to cut."
+ },
+ "https://dev.to/cx858888prog/feed-grow-come-back-a-localstorage-aquarium-for-a-doodle-fish-game-4f13": {
+  "zh_title": "喂养、成长、再回来：为涂鸦小鱼游戏打造 localStorage 水族箱",
+  "zh_oneliner": "开发者为浏览器小游戏 Doodle Reef 加入 localStorage 持久化，让玩家亲手画出的小鱼在关闭标签页后也能保留下来。",
+  "en_title": "Feed, grow, come back: a localStorage aquarium for a doodle fish game",
+  "en_oneliner": "The developer added localStorage persistence to the browser game Doodle Reef so hand-drawn fish survive after the tab is closed."
+ },
+ "https://dev.to/izzudd/flash-died-so-i-rebuilt-my-childhood-strategy-game-in-rust-1bf0": {
+  "zh_title": "Flash 已逝，我用 Rust 重做了童年策略游戏",
+  "zh_oneliner": "开发者用 Rust 重建了童年记忆中的分路派兵策略游戏《Warlords: Call to Arms》。",
+  "en_title": "Flash Died, So I Rebuilt My Childhood Strategy Game in Rust",
+  "en_oneliner": "The developer rebuilt the lane-based strategy game Warlords: Call to Arms from childhood in Rust."
  }
 }
