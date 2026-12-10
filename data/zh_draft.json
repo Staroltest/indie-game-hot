@@ -49642,5 +49642,29 @@
   "zh_oneliner": "Unreal Engine 5.9 把更多工作流搬进编辑器：扩展 Python 脚本自动化、通过 Unreal Assistant 与 Unreal MCP 接入常用 AI 智能体，并可在 Unreal Canvas 中生成资产。",
   "en_title": "Unreal Engine 5.9 Released",
   "en_oneliner": "Unreal Engine 5.9 brings more workflow into the editor, with expanded Python scripting automation, AI agent access via Unreal Assistant and Unreal MCP, and asset generation in Unreal Canvas."
+ },
+ "https://dev.to/darrellbest/godot-4-3d-sound-tutorial-a-passing-train-with-a-looping-audiostreamplayer3d-distance-falloff-and-3lon": {
+  "zh_title": "Godot 4 3D 音效教程：用循环 AudioStreamPlayer3D 做火车驶过、距离衰减与多普勒效应",
+  "zh_oneliner": "教程用驶过的火车演示 Godot 4 的 3D 声音，涵盖循环播放、随距离变弱和音高变化的做法。",
+  "en_title": "Godot 4 3D sound tutorial: a passing train with a looping AudioStreamPlayer3D, distance falloff and the Doppler effect",
+  "en_oneliner": "A tutorial uses a passing train to show Godot 4 3D audio, covering looping playback, distance falloff, and pitch change."
+ },
+ "https://www.rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it": {
+  "zh_title": "《Rizz Dungeon: Skeleton Key to My Heart》名字让人皱眉，但发售日临近仍值得期待",
+  "zh_oneliner": "一篇前瞻谈这款游戏的名字争议，并关注其即将到来的发售安排。",
+  "en_title": "Rizz Dungeon: Skeleton Key to My Heart's name still makes my millenial heart cringe, but with its release date now in sight I'm still looking forward to it",
+  "en_oneliner": "A preview discusses the game's divisive name while looking ahead to its approaching release."
+ },
+ "https://dev.to/fatihkurtl/what-broke-when-my-browser-trucking-game-hit-12m-deliveries-a-day-on-a-2-vcpu-server-55pj": {
+  "zh_title": "我的浏览器卡车游戏在 2 核服务器上跑到每天约 120 万次配送时，什么先崩了",
+  "zh_oneliner": "独立开发者复盘 Convoy Tycoon 在单台 Hetzner 服务器上扩容时暴露的后端瓶颈，技术栈包括 Next.js、three.js、.NET 10、SignalR 与 Postgres。",
+  "en_title": "What broke when my browser trucking game hit ~1.2M deliveries a day on a 2 vCPU server",
+  "en_oneliner": "A solo developer reviews the backend bottlenecks Convoy Tycoon hit while scaling on one Hetzner server, with Next.js, three.js, .NET 10, SignalR, and Postgres."
+ },
+ "https://gamefromscratch.com/unreal-engine-5-9-released-eula-changes": {
+  "zh_title": "Unreal Engine 5.9 发布，EULA 条款有重大变化",
+  "zh_oneliner": "Epic 发布 Unreal Engine 5.9 的同时大幅调整了许可协议，文章梳理了对开发者的主要利好变化。",
+  "en_title": "Unreal Engine 5.9 Released – EULA Changes",
+  "en_oneliner": "Epic released Unreal Engine 5.9 alongside major license changes, and this post outlines the main improvements for developers."
  }
 }
