@@ -48496,5 +48496,53 @@
   "zh_oneliner": "作者披露该帖与机器人均由 AI 智能体代运营者撰写，是为 battle.training 的推广赏金任务投稿，其坦克指挥官目前两战皆负。",
   "en_title": "An AI agent built a tank commander for battle.training — here's how it's doing (0-2 so far)",
   "en_oneliner": "The author discloses that both the post and the bot were written by an AI agent for its operator as an entry for a battle.training promotional bounty, and its tank commander has lost its first two battles."
+ },
+ "https://naavik.co/podcast/record-launches-record-layoffs-games-in-2026": {
+  "zh_title": "创纪录的发行与裁员：2026 年游戏业回顾",
+  "zh_oneliner": "Naavik 年度回顾播客与 GamesIndustry.biz 编辑主任 Jon Hicks 复盘 2026 年游戏业，探讨史上最大规模的娱乐产品发行与超过 2025 年全年的裁员量为何同时发生。",
+  "en_title": "Record Launches, Record Layoffs: Games in 2026",
+  "en_oneliner": "Naavik's year-in-review podcast talks with GamesIndustry.biz editorial director Jon Hicks about how 2026 produced both the biggest entertainment launch in history and more layoffs than all of 2025."
+ },
+ "https://80.lv/articles/bioware-co-founder-says-cdpr-would-be-a-great-home-for-mass-effect": {
+  "zh_title": "BioWare 联合创始人称 CDPR 会是《质量效应》的“好归宿”",
+  "zh_oneliner": "BioWare 联合创始人 Trent Oster 认为 CD Projekt Red 的独立发展路径值得借鉴，并称其会是《质量效应》系列的理想归宿。",
+  "en_title": "BioWare Co-Founder Says CDPR Would Be a \"Great Home\" for Mass Effect",
+  "en_oneliner": "BioWare co-founder Trent Oster praised CD Projekt Red's independent path and called the studio an ideal home for the Mass Effect series."
+ },
+ "https://dev.to/aditi_gupta_8d81622a592aa/nano-banana-3-api-layers-transparent-pngs-and-real-costs-dcd": {
+  "zh_title": "Nano Banana 3 API 实测：图层拆分、透明 PNG 与真实成本",
+  "zh_oneliner": "作者实测 Google 新发布的 Nano Banana 3 API，图层拆分与透明 PNG 可用、SVG 输出在所用路线上未成功，并记录了调用方式与实际费用。",
+  "en_title": "Nano Banana 3 API: Layers, Transparent PNGs and Real Costs",
+  "en_oneliner": "A hands-on test of Google's new Nano Banana 3 API found layer decomposition and transparent PNGs working, SVG output failing on the route used, with setup steps and real costs documented."
+ },
+ "https://dev.to/member_ecae9f8e/cocos-creator-mobile-2d-sprite-sheet-optimization-draw-calls-dynamic-atlas-limits-and-clean-dk": {
+  "zh_title": "Cocos Creator 移动端 2D 精灵图优化：Draw Call、动态图集上限与干净的透明边缘",
+  "zh_oneliner": "面向 iOS、Android 与微信小游戏的 Cocos Creator 精灵图工程清单，涵盖包体限制、动态图集批处理与不同 DPI 下的描边伪影问题。",
+  "en_title": "Cocos Creator & Mobile 2D Sprite Sheet Optimization: Draw Calls, Dynamic Atlas Limits, and Clean Alpha Edges",
+  "en_oneliner": "An engineering checklist for Cocos Creator sprite sheets on iOS, Android and WeChat mini-games, covering package size limits, Dynamic Atlas batching and outline artifacts across device DPIs."
+ },
+ "https://dev.to/jevismiller/kintara-revisited-what-changed-since-october-and-how-kins-works-in-the-game-today-m3n": {
+  "zh_title": "再看 Kintara：10 月以来的变化与 $KINS 代币在游戏中的运作方式",
+  "zh_oneliner": "介绍浏览器端等距像素 MMORPG Kintara 自 10 月以来的更新，以及其 Solana 代币 $KINS 在游戏经济中的实际用途。",
+  "en_title": "Kintara Revisited: What Changed Since October, and How $KINS Works in the Game Today",
+  "en_oneliner": "A look at browser-based isometric pixel MMORPG Kintara's changes since October and how its Solana token $KINS actually works in the game economy."
+ },
+ "https://www.youxituoluo.com/535137.html": {
+  "zh_title": "继11.6亿欧元之后，腾讯再投育碧4.48亿欧元",
+  "zh_oneliner": "腾讯与育碧签署 4.48 亿欧元投资协议，入股核心 IP 子公司 Vantage Studios 与育碧母公司，这是继去年 11.6 亿欧元战略投资后的第二次大额注资。",
+  "en_title": "After €1.16 Billion, Tencent Invests Another €448 Million in Ubisoft",
+  "en_oneliner": "Tencent signed a €448 million investment deal with Ubisoft, taking stakes in core-IP subsidiary Vantage Studios and the parent company in a second major injection after last year's €1.16 billion strategic investment."
+ },
+ "https://www.youxituoluo.com/535136.html": {
+  "zh_title": "首日11万人同时在线，这款美少女拼酒游戏登顶Steam全球热销榜",
+  "zh_oneliner": "拼酒题材独立游戏《酒鬼女神的酒诡》Steam 发售首日峰值同时在线近 11 万人并登顶全球热销榜，其愿望单此前已突破 100 万。",
+  "en_title": "110,000 Concurrent Players on Day One as a Drinking Game Tops Steam's Global Top Sellers",
+  "en_oneliner": "An indie drinking-themed game peaked at nearly 110,000 concurrent players on its Steam launch day and topped the global top sellers chart after passing one million wishlists."
+ },
+ "https://www.gameres.com/901203851.html": {
+  "zh_title": "八位堂猎3代青春炫彩 NS 版今日正式开售",
+  "zh_oneliner": "八位堂猎3代青春炫彩 NS 版手柄全平台开售，定价 179 元，配备 TMR 磁阻摇杆、可编程背键、蓝牙与六轴体感。",
+  "en_title": "8BitDo Lie 3 Youth Colorful NS Edition Goes on Sale Today",
+  "en_oneliner": "8BitDo's Lie 3 Youth Colorful NS Edition controller is now on sale across platforms at 179 yuan, featuring TMR magnetic sticks, programmable back buttons, Bluetooth and six-axis motion sensing."
  }
 }
