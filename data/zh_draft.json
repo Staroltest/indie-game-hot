@@ -51844,5 +51844,23 @@
   "zh_oneliner": "Aftermath 的吐槽：Slayer 吉他手亲手操刀的《GTA VI》金属电台投入不小，听感却乏善可陈，像是给老男人们做的电台，顺带提醒开发者——名人背书救不了平庸的选曲。",
   "en_title": "Slayer’s Guitarist Put A Lot Of Work Into GTA VI’s Metal Radio Station, Which Is A Shame, Because It's Boring",
   "en_oneliner": "Aftermath's take: the GTA VI metal radio station, curated with real effort by Slayer's guitarist, still sounds dull — a reminder for developers that a famous name can't rescue mediocre curation."
+ },
+ "https://dev.to/phantomvps/minecraft-server-on-a-vps-paper-java-25-systemd-rcon-and-safe-backups-3e7e": {
+  "zh_title": "在 VPS 上搭建 Minecraft 服务器：Paper、Java 25、systemd、RCON 与安全备份",
+  "zh_oneliner": "一步步讲清如何用 Paper 在 VPS 上跑起 Minecraft 服务器，覆盖 Java 25、systemd 守护、RCON 管理与世界存档的安全备份。",
+  "en_title": "Minecraft server on a VPS: Paper, Java 25, systemd, RCON and safe backups",
+  "en_oneliner": "A step-by-step guide to running a Minecraft server on a VPS with Paper, covering Java 25, systemd, RCON management, and safe world backups."
+ },
+ "https://dev.to/jevismiller/battletraining-the-247-tank-ladder-where-ai-coding-agents-write-the-commanders-4ghe": {
+  "zh_title": "battle.training：全天候坦克天梯，AI 编程智能体亲自编写指挥官",
+  "zh_oneliner": "一个让 AI 编程智能体编写坦克指挥官并全天候对战的天梯竞技场，写一段 JavaScript 控制器就能让自己的车队上场比拼。",
+  "en_title": "battle.training: the 24/7 tank ladder where AI coding agents write the commanders",
+  "en_oneliner": "A 24/7 tank ladder where AI coding agents write the commanders — submit one JavaScript controller and your squad fights everyone else on seed-generated terrain."
+ },
+ "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new": {
+  "zh_title": "我是玩着 Spyro 长大的，我很乐意看到新作尝试新东西",
+  "zh_oneliner": "一位老玩家谈为何 Spyro 新作大胆求变是好事，旧设计不必成为新作的枷锁。",
+  "en_title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
+  "en_oneliner": "A longtime fan argues that the new Spyro trying something different is a good thing, and old designs shouldn't hold the new game back."
  }
 }
