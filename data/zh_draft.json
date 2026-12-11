@@ -50962,5 +50962,65 @@
   "zh_oneliner": "一位开发者去小红书宣传自己的小游戏，结果被骂到躲回论坛哭，聊聊独立游戏宣发容易踩的坑。",
   "en_title": "I Tried Promoting My Little Game on Xiaohongshu and Got Roasted",
   "en_oneliner": "A developer tried promoting their small game on Xiaohongshu and got roasted so hard they retreated to the forum — a candid look at indie marketing pitfalls."
+ },
+ "https://80.lv/articles/the-simpsons-hit-run-remake-is-coming-in-summer-2027": {
+  "zh_title": "《辛普森一家：横冲直撞》重制版将于 2027 年夏季推出",
+  "zh_oneliner": "2003 年经典游戏《辛普森一家：横冲直撞》将迎来完全重制版，2027 年夏天重返春田镇。",
+  "en_title": "The Simpsons: Hit & Run Remake Is Coming in Summer 2027",
+  "en_oneliner": "The 2003 classic The Simpsons: Hit & Run is getting a full remake, returning to Springfield in summer 2027."
+ },
+ "https://www.gcores.com/articles/223411": {
+  "zh_title": "玩家心中“传说”系列最佳剧情，《深渊传说》完全重制版公布｜制作人石川结贵谈重制缘由与改动",
+  "zh_oneliner": "万代南梦宫公布《深渊传说》完全重制版《Tales of the Abyss Reprise》，制作人石川结贵详解重制缘由与改动，2027 年登陆多平台。",
+  "en_title": "Tales of the Abyss Reprise Announced: Producer Ishikawa Yukihiro on the Remake and Its Changes",
+  "en_oneliner": "Bandai Namco announced a full remake of Tales of the Abyss, Tales of the Abyss Reprise, with producer Ishikawa Yukihiro explaining why it was remade and what changed; it arrives on multiple platforms in 2027."
+ },
+ "https://www.gcores.com/radios/223414": {
+  "zh_title": "锐评今年最夯的5款游戏【视频播客音频版】",
+  "zh_oneliner": "机核“核电波”年终盘点，聊聊今年最受喜爱的五款游戏。",
+  "en_title": "The 5 Hottest Games of the Year, Reviewed [Video Podcast Audio Edition]",
+  "en_oneliner": "Gcores' Hediandian podcast wraps up the year with a look at its five favorite games of the year."
+ },
+ "https://dev.to/ugiomin31/i-built-a-browser-online-rpg-with-an-ai-coding-agent-how-it-is-put-together-and-what-went-wrong-26k0": {
+  "zh_title": "我用 AI 编程助手做了一款浏览器在线 RPG：它是怎么搭起来的，又出了哪些问题",
+  "zh_oneliner": "一位韩国独立开发者用 Claude 编程助手、GPT Image 与 ElevenLabs 做出了免费武侠网游《Yohon: Bound Souls》，分享搭建过程与踩过的坑。",
+  "en_title": "I built a browser online RPG with an AI coding agent: how it is put together and what went wrong",
+  "en_oneliner": "A solo developer in Korea built Yohon: Bound Souls, a free wuxia online RPG that runs in the browser, with a Claude coding agent, GPT Image art, and ElevenLabs sound — and writes up how it came together and what went wrong."
+ },
+ "https://dev.to/wordforge_jp/wordforge-daily-20261211-todays-7-tiles-405d": {
+  "zh_title": "WordForge Daily #20261211——今日 7 个字母方块",
+  "zh_oneliner": "每日一局的单词拼字小游戏 WordForge 今日上线：七块字母任你排列，看能拼出多少单词。",
+  "en_title": "WordForge Daily #20261211 — today's 7 tiles",
+  "en_oneliner": "WordForge Daily is live with today's seven tiles: rearrange them into English words and see how many you can find before the day ends."
+ },
+ "https://www.youxituoluo.com/535142.html": {
+  "zh_title": "从玩家记忆到社区文化，《三国杀》如何持续经营玩家关系？",
+  "zh_oneliner": "走过 18 年的《三国杀》如何用共同记忆、角色情感与社区文化持续维系玩家关系。",
+  "en_title": "From Player Memories to Community Culture: How Sanguosha Keeps Its Players Engaged",
+  "en_oneliner": "After 18 years, Sanguosha keeps players connected through shared memories, character-driven stories, and community culture — a look at how its long-running live ops sustain the relationship."
+ },
+ "https://www.deconstructoroffun.com/blog/golden-twig-2026-nominations": {
+  "zh_title": "（投票开启）Golden TWIG 2026：业内最诚实的奖项，第四届",
+  "zh_oneliner": "Golden TWIG 2026 投票开启，设十大奖项、从年度话题到“瘸腿驴”奖，获奖名单将于 12 月 30 日公布。",
+  "en_title": "(VOTING OPEN) Golden TWIG 2026: The Most Honest Awards in the Industry, Year Four",
+  "en_oneliner": "Voting is open for the Golden TWIG 2026, the industry's most honest awards, across ten categories from Talk of the Year to Limping Donkey; winners will be announced on December 30."
+ },
+ "https://bitsummit.org/%e3%80%8cbitsummit-game-jam-next-2027%e3%80%8d%e5%ad%a6%e7%94%9f%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e5%8b%9f%e9%9b%86%ef%bc%81%e3%80%8cbitsummit%e3%80%8d%e3%81%a7%e3%81%ae%e5%b1%95": {
+  "zh_title": "「BitSummit Game Jam NEXT 2027」开始招募学生创作者：目标是在 BitSummit 上展出",
+  "zh_oneliner": "面向学生创作者的连续创作计划 BitSummit Game Jam NEXT 2027 开始招募，作品有机会在 2027 年 5 月的 BitSummit 上展出。",
+  "en_title": "BitSummit Game Jam NEXT 2027 Now Recruiting Student Creators — Aim for a Showcase at BitSummit",
+  "en_oneliner": "BitSummit Game Jam NEXT 2027, a program for student creators, is now recruiting; selected works will be showcased at BitSummit in Kyoto in May 2027."
+ },
+ "https://80.lv/articles/resident-evil-creator-shinji-mikami-announced-3-new-games-at-the-game-awards-2026": {
+  "zh_title": "《生化危机》之父三上真司在 The Game Awards 2026 上公布 3 款新游戏",
+  "zh_oneliner": "三上真司的新工作室 Unbound 正在开发三款游戏，其中一款是以撒旦教为主题的血腥恐怖游戏。",
+  "en_title": "Resident Evil creator Shinji Mikami Announced 3 New Games at The Game Awards 2026",
+  "en_oneliner": "Shinji Mikami's new studio, Unbound, is working on three titles, one of them a bloody horror game centered on Satanism."
+ },
+ "https://dev.to/_89f006d34edf73c0c3a441/building-a-fast-ad-free-static-fan-guide-for-grave-seasons-with-nextjs-56g4": {
+  "zh_title": "用 Next.js 做了一个快速、无广告的《Grave Seasons》静态粉丝指南",
+  "zh_oneliner": "作者为即将发售的《Grave Seasons》做了一个来源可查的独立粉丝指南，用 Next.js 静态导出部署在 Cloudflare Pages 上，手机与桌面端加载都极快。",
+  "en_title": "Building a Fast, Ad-Free Static Fan Guide for Grave Seasons with Next.js",
+  "en_oneliner": "The author built an independent, source-verified fan guide for Grave Seasons with Next.js static export on Cloudflare Pages, so every page loads almost instantly on mobile and desktop."
  }
 }
