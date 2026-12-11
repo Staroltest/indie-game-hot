@@ -50872,5 +50872,59 @@
   "zh_title": "《GTA 6》中如何获得 Devil's Rope Gauntlet",
   "zh_oneliner": "《GTA 6》里以 Bravado Gauntlet Hellfire 为原型打造的防弹座驾 Devil's Rope Gauntlet，这篇指南讲了具体拿法。",
   "en_oneliner": "A bulletproof ride based on the Bravado Gauntlet Hellfire — this guide shows how to get the Devil's Rope Gauntlet in GTA 6."
+ },
+ "https://www.gcores.com/articles/223407": {
+  "zh_title": "《风中行者》1.0 正式版定档 2027 年 3 月 4 日",
+  "zh_oneliner": "Motion Twin 在 TGA 上宣布《风中行者》将于 2027 年 3 月 4 日推出 1.0 正式版，并公开了终局头目与新区域的预告。",
+  "en_title": "Windblown 1.0 launches March 4, 2027",
+  "en_oneliner": "Motion Twin announced at The Game Awards that Windblown will leave early access with its 1.0 release on March 4, 2027, revealing the final boss and endgame biome in a new trailer."
+ },
+ "https://www.gcores.com/articles/223406": {
+  "zh_title": "《人类 2》将于 2027 年 3 月 16 日开启抢先体验",
+  "zh_oneliner": "Amplitude 在 TGA 上宣布历史策略新作《人类 2》将于 2027 年 3 月 16 日在 PC 开启抢先体验，并将与社区共同打磨。",
+  "en_title": "Humankind 2 enters early access on March 16, 2027",
+  "en_oneliner": "Amplitude announced at The Game Awards that Humankind 2 will enter early access on PC on March 16, 2027, continuing the studio's community-driven development approach."
+ },
+ "https://www.gcores.com/articles/223405": {
+  "zh_title": "《坦克狂途 TankRat》试玩版现已免费登陆 Steam",
+  "zh_oneliner": "开普勒互动与 Alpha Channel 在 TGA 上宣布载具动作冒险游戏《坦克狂途》的免费试玩版已上线 Steam，还公布了配音阵容。",
+  "en_title": "TankRat demo now free on Steam",
+  "en_oneliner": "Kepler Interactive and Alpha Channel announced at The Game Awards that the free demo for vehicle action-adventure TankRat is now live on Steam, alongside its voice cast reveal."
+ },
+ "https://www.gcores.com/articles/223403": {
+  "zh_title": "《深渊传奇 重响》将于 2027 年发售",
+  "zh_oneliner": "万代南梦宫在 TGA 2026 上宣布《深渊传奇 重响》将于 2027 年登陆 PS5、Switch 2、Xbox Series 与 Steam，并放出最新宣传片。",
+  "en_title": "Tales of the Abyss Remastered coming in 2027",
+  "en_oneliner": "Bandai Namco announced at The Game Awards 2026 that Tales of the Abyss Remastered will launch in 2027 on PS5, Switch 2, Xbox Series X|S and Steam, with a new trailer."
+ },
+ "https://dev.to/yirenlabs/your-atlasjson-is-broken-and-the-engine-only-tells-you-the-frame-index-3hh": {
+  "zh_title": "你的 atlas.json 坏了，引擎只告诉你帧编号",
+  "zh_oneliner": "一篇图集调试手记：精灵贴图错位时控制台只报帧编号，作者拆解了如何从帧索引反推图集坐标定位问题。",
+  "en_title": "Your atlas.json is broken and the engine only tells you the frame index",
+  "en_oneliner": "A debugging note on sprite atlases: when a tile shows the wrong pixels, the console only reports a frame index — the author shows how to trace it back to atlas coordinates."
+ },
+ "https://www.gameres.com/901203869.html": {
+  "zh_title": "《命运扳机》12 月 11 日「双生测试」开启，双模式上线",
+  "zh_oneliner": "《命运扳机》于 12 月 11 日开启付费删档「双生测试」，同时上线梦核撤离与战术竞技两种模式，并配套充值返还与福利活动。",
+  "en_title": "Fate Trigger's Twin Test begins December 11 with two modes",
+  "en_oneliner": "Fate Trigger opened its paid, data-wiping Twin Test on December 11, launching a dream-core extraction mode and a revamped tactical arena mode with top-up rebates and rewards."
+ },
+ "https://www.gcores.com/articles/223409": {
+  "zh_title": "《仙剑奇侠传四：重制》定档 2027 年 5 月 28 日",
+  "zh_oneliner": "方块游戏与 DENMU ÉDITIONS 宣布国产单机 RPG《仙剑奇侠传四：重制》将于 2027 年 5 月 28 日全球同步发售，登陆 PS5 与 PC。",
+  "en_title": "Chinese Sword and Fairy 4 Remake launches May 28, 2027",
+  "en_oneliner": "Cube Game and DENMU EDITIONS announced that the Chinese single-player RPG Chinese Sword and Fairy 4 Remake will launch worldwide on May 28, 2027 for PS5 and PC."
+ },
+ "https://www.youxituoluo.com/535139.html": {
+  "zh_title": "3500万预约、亮相TGA，年末压轴的二游大作把老外看麻了",
+  "zh_oneliner": "乐元素研发的《白银之城》在 TGA 上放出新宣传片并宣布 12 月 14 日全平台开启预下载，这款维多利亚风工业奇幻二游已积累 3500 万预约。",
+  "en_title": "Silver City wows TGA with 35 million pre-registrations",
+  "en_oneliner": "Happy Elements' Silver City showed a new trailer at The Game Awards and announced pre-downloads open December 14 across platforms, with over 35 million pre-registrations for the Victorian industrial-fantasy RPG."
+ },
+ "https://dev.to/blockartmaker/how-to-put-a-photo-on-bedrock-edition-maps-in-2026-35o6": {
+  "zh_title": "如何在 2026 年把照片放进基岩版 Minecraft 地图",
+  "zh_oneliner": "基岩版读不了 Java 版的地图 .dat 文件，这篇教程讲了如何把地图记录写进世界数据库、再把对应的填充地图放进物品栏来实现照片上图。",
+  "en_title": "How to Put a Photo on Bedrock Edition Maps in 2026",
+  "en_oneliner": "Bedrock Edition cannot read Java map .dat files — this tutorial explains how to write map records into the world database and place the matching filled maps to get a photo onto a map."
  }
 }
