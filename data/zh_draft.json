@@ -50470,5 +50470,95 @@
   "zh_oneliner": "《Ready or Not》将推出单人衍生作，玩家扮演便衣警察执行抓捕任务，战术射击换个视角做单人体验。",
   "en_title": "Here comes a singleplayer Ready or Not spinoff where you arrest people as a plain clothes cop",
   "en_oneliner": "A singleplayer Ready or Not spinoff is coming, putting players in the shoes of a plain-clothes cop making arrests."
+ },
+ "https://blog.uwa4d.com/archives/UWA_GOTOnline36.html": {
+  "zh_title": "包体越做越大、重复资源难定位？UWA资源分析能力再升级",
+  "zh_oneliner": "UWA GOT Online 新一期带来资源分析能力升级，帮开发者揪出包体里被复制几十份、名字各异却属性相同的重复资源，定位体积大户。",
+  "en_title": "Game Build Getting Bloated and Duplicate Assets Hard to Track? UWA Upgrades Its Asset Analysis",
+  "en_oneliner": "The latest UWA GOT Online upgrades asset analysis to help developers hunt down resources duplicated dozens of times under different names and find what is really bloating the build."
+ },
+ "https://dev.to/zhiwei_224e5e15600342dc0b/how-i-built-a-percy-jackson-godly-parent-quiz-weighted-scoring-across-18-cabins-no-backend-2m69": {
+  "zh_title": "我如何做了一个《波西·杰克逊》神裔归属测试：18 个神殿加权计分、零后端",
+  "zh_oneliner": "作者分享用加权计分覆盖全部 18 个神殿的神裔归属测试实现思路，全程无需后端，适合想做轻量互动小应用的开发者参考。",
+  "en_title": "How I built a Percy Jackson godly parent quiz: weighted scoring across 18 cabins, no backend",
+  "en_oneliner": "The author shares how to build a godly-parent quiz covering all 18 cabins with weighted scoring and no backend, a handy reference for lightweight interactive toys."
+ },
+ "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027": {
+  "zh_title": "《Spyro：A Realm Beyond》将于 2027 年 4 月登陆 Switch 2",
+  "zh_oneliner": "经典小龙 Spyro 推出开放世界新作，2027 年 4 月 2 日登陆 Switch 2，系列老玩家值得留意。",
+  "en_title": "Spyro: A Realm Beyond Takes Flight On Switch 2 In April 2027",
+  "en_oneliner": "Spyro goes open-world in a new mainline adventure landing on Switch 2 on April 2, 2027."
+ },
+ "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed": {
+  "zh_title": "《The Fall of Sil Myrrha》公布：以《Chants of Sennaar》宇宙为背景的解谜冒险",
+  "zh_oneliner": "《Chants of Sennaar》团队的新作在 The Game Awards 2026 上亮相，延续同一宇宙的解谜冒险，语言解谜爱好者值得关注。",
+  "en_title": "The Fall of Sil Myrrha Revealed: A Puzzle-Adventure Set in the Universe of Chants of Sennaar",
+  "en_oneliner": "Rundisc unveiled a new puzzle-adventure set in the Chants of Sennaar universe at The Game Awards 2026."
+ },
+ "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc": {
+  "zh_title": "《生化危机》将推出 Animatrix 风格动画选集，并有《Requiem》新 DLC",
+  "zh_oneliner": "《生化危机》系列将推出动画选集，并为《Requiem》带来新 DLC，系列粉丝可以留意后续详情。",
+  "en_title": "Resident Evil is getting a wild, Animatrix-style animated anthology and new Requiem DLC",
+  "en_oneliner": "Resident Evil gets an Animatrix-style animated anthology plus new DLC for Requiem."
+ },
+ "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel": {
+  "zh_title": "Josef Fares 宣布《双人成行》续作",
+  "zh_oneliner": "Josef Fares 在 The Game Awards 上宣布《双人成行》续作，合作玩法爱好者可以期待后续消息。",
+  "en_title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
+  "en_oneliner": "Josef Fares announced a sequel to It Takes Two at The Game Awards."
+ },
+ "https://www.gcores.com/articles/223389": {
+  "zh_title": "《白银之城》全新预告片登陆TGA 2026，全球预约突破3500万",
+  "zh_oneliner": "乐元素虚幻 5 大世界侦探 ARPG《白银之城》在 TGA 2026 放出全新预告，全球预约突破 3500 万，12 月 14 日开启全球公测。",
+  "en_title": "Silver Palace Drops New Trailer at TGA 2026 as Global Pre-Registrations Pass 35 Million",
+  "en_oneliner": "Happy Elements unveiled a new trailer for its Unreal Engine 5 detective ARPG Silver Palace at TGA 2026, with global pre-registrations past 35 million ahead of a December 14 open beta."
+ },
+ "https://aftermath.site/big-walk-game-awards-free-palestine": {
+  "zh_title": "《Big Walk》开发者在 TGA 上发声，呼吁抵制 Xbox",
+  "zh_oneliner": "《Big Walk》开发者在 The Game Awards 颁奖现场发声，呼吁抵制 Xbox，引发颁奖礼内外的讨论。",
+  "en_title": "Big Walk Dev Says Free Palestine, Urges People To Boycott Xbox At Game Awards",
+  "en_oneliner": "The Big Walk developers spoke out on stage at The Game Awards, urging a boycott of Xbox and sparking discussion around the show."
+ },
+ "https://www.gcores.com/articles/223390": {
+  "zh_title": "《燕云十六声》获TGA年度最佳手机游戏大奖",
+  "zh_oneliner": "《燕云十六声》拿下 TGA 2026 年度最佳手机游戏，以东方武侠开放世界在一众二次元与 IP 改编作品中突围，被视为国产工业化出海的代表。",
+  "en_title": "Where Winds Meet Wins Best Mobile Game at The Game Awards 2026",
+  "en_oneliner": "Where Winds Meet took Best Mobile Game at TGA 2026, standing out among anime-style and IP adaptations with its wuxia open world and marking a milestone for Chinese AAA-style games going global."
+ },
+ "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026": {
+  "zh_title": "《装甲核心：Prisoner's Vigil》是 FromSoftware 下一款单人游戏，2027 年发售",
+  "zh_oneliner": "FromSoftware 在 TGA 2026 上公布装甲核心新作《Prisoner's Vigil》，为单人作品，2027 年发售，机甲爱好者值得期待。",
+  "en_title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+  "en_oneliner": "FromSoftware revealed a new Armored Core, Prisoner's Vigil, at The Game Awards 2026 — a single-player title coming in 2027."
+ },
+ "https://80.lv/articles/bioshock-creator-ken-levine-s-judas-returns-at-the-game-awards-with-2027-release-date": {
+  "zh_title": "《生化奇兵》之父 Ken Levine 新作《Judas》亮相 TGA，定档 2027 年",
+  "zh_oneliner": "《生化奇兵》创作者 Ken Levine 的新作《Judas》在 TGA 上再亮相，定档 2027 年，玩家将在一艘失事殖民船上靠结盟与抉择左右剧情走向。",
+  "en_title": "BioShock Creator Ken Levine’s Judas Returns at The Game Awards with 2027 Release Date",
+  "en_oneliner": "Ken Levine’s sci-fi shooter Judas returned at The Game Awards with a 2027 release date, putting players aboard a failing colony ship where alliances and choices carry major consequences."
+ },
+ "https://www.gcores.com/articles/223392": {
+  "zh_title": "《装甲核心》新作《ARMORED CORE PRISONER’S VIGIL》公布，3月发售",
+  "zh_oneliner": "FromSoftware 在 TGA 公布装甲核心新作《ARMORED CORE PRISONER’S VIGIL》，预计 2027 年 3 月登陆 PS5、Xbox Series X|S 与 Steam。",
+  "en_title": "Armored Core’s New Entry ARMORED CORE PRISONER’S VIGIL Revealed, Launching in March",
+  "en_oneliner": "FromSoftware revealed a new Armored Core, PRISONER’S VIGIL, at TGA, launching in March 2027 on PS5, Xbox Series X|S, and Steam."
+ },
+ "https://dev.to/al_fian_a73e7cd2415528b7e/gable-guardians-what-the-game-actually-earns-and-where-it-could-grow-4nh7": {
+  "zh_title": "《Gable Guardians》实际赚了多少，还能往哪长",
+  "zh_oneliner": "作者拆解链游《Gable Guardians》的实际收入与增长空间，角色、武器与技能均可交易，适合关心链游变现模式的开发者参考。",
+  "en_title": "Gable Guardians: what the game actually earns, and where it could grow",
+  "en_oneliner": "The author breaks down what the Solana browser RPG Gable Guardians actually earns and where it could grow, with tradable characters, weapons, and skills."
+ },
+ "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil": {
+  "zh_title": "FromSoftware 公布《装甲核心 6》后续作品《Prisoner’s Vigil》",
+  "zh_oneliner": "FromSoftware 在 TGA 上公布《装甲核心 6》的后续作品《Prisoner’s Vigil》，机甲系列粉丝可以期待。",
+  "en_title": "FromSoftware announces Armored Core 6 follow-up, Prisoner’s Vigil",
+  "en_oneliner": "FromSoftware announced Prisoner’s Vigil, the follow-up to Armored Core 6, at The Game Awards."
+ },
+ "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026": {
+  "zh_title": "CD Projekt Red 公布又一部赛博朋克剧集《Night City Stories》",
+  "zh_oneliner": "CD Projekt Red 在 TGA 2026 上公布新的赛博朋克剧集《Night City Stories》，系列粉丝又多一部可追的作品。",
+  "en_title": "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories",
+  "en_oneliner": "CD Projekt Red revealed a new Cyberpunk TV project, Night City Stories, at The Game Awards 2026."
  }
 }
