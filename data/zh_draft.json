@@ -51160,5 +51160,83 @@
   "zh_oneliner": "PG Connects London 将于 2027 年 1 月 18 日至 19 日举行，指南汇总了这场手游行业大会的日程与参会信息。",
   "en_title": "Everything you need to know about PG Connects London 2027",
   "en_oneliner": "PG Connects London returns on January 18–19, 2027, and this guide covers everything attendees need to know about the mobile games conference."
+ },
+ "https://www.gcores.com/articles/223426": {
+  "zh_title": "《007 初露锋芒》DLC“阿列夫之王”正式公布",
+  "zh_oneliner": "IO Interactive 公布《007 初露锋芒》首个 DLC「阿列夫之王」，2027 年 2 月推出，莱尼·克拉维茨与 Doja Cat 加盟配音阵容。",
+  "en_title": "007 First Light DLC 'King of Aleph' Officially Announced",
+  "en_oneliner": "IO Interactive revealed the first DLC for 007 First Light, 'King of Aleph,' arriving in February 2027 with Lenny Kravitz and Doja Cat joining the cast."
+ },
+ "https://www.gcores.com/radios/223423": {
+  "zh_title": "从One More Round谈起我心爱的FTG",
+  "zh_oneliner": "一期播客从线下格斗游戏比赛聊起，分享两位主播各自的格斗游戏记忆与最爱作品榜单。",
+  "en_title": "From One More Round: My Beloved Fighting Games",
+  "en_oneliner": "A podcast episode sparked by an offline fighting-game tournament, sharing the hosts' fighting-game memories and favorite picks."
+ },
+ "https://www.gcores.com/articles/223427": {
+  "zh_title": "电影式RPG《LOST ORDER 落逝录》新预告片发布",
+  "zh_oneliner": "Cygames 发布电影式 RPG《LOST ORDER 落逝录》新预告，本作 2027 年全球同步上线，Steam 与移动端免费游玩。",
+  "en_title": "Cinematic RPG 'LOST ORDER' Gets a New Trailer",
+  "en_oneliner": "Cygames released a new trailer for cinematic RPG LOST ORDER, launching worldwide in 2027 as a free-to-play title on Steam and mobile."
+ },
+ "https://dev.to/manootech_apps/match-3-boards-that-stay-readable-in-the-dark-49d6": {
+  "zh_title": "让三消棋盘在暗色模式下依然清晰可读",
+  "zh_oneliner": "作者分享开发三消游戏 Brixy 时总结的棋盘可读性经验，重点是在暗色下如何一眼看清局面。",
+  "en_title": "Match-3 boards that stay readable in the dark",
+  "en_oneliner": "The author shares lessons from building match-3 game Brixy on keeping the board readable at a glance, even in dark mode."
+ },
+ "https://dev.to/permitcore/detecting-clock-rollback-in-offline-license-checks-monotonic-clocks-and-signed-time-2jbc": {
+  "zh_title": "离线授权校验如何防时钟回拨：单调时钟与签名时间",
+  "zh_oneliner": "文章讲解离线授权校验中如何用单调时钟与签名时间戳识别设备时钟回拨。",
+  "en_title": "Detecting Clock Rollback in Offline License Checks: Monotonic Clocks and Signed Time",
+  "en_oneliner": "The article explains how to detect device clock rollback in offline license checks using monotonic clocks and signed timestamps."
+ },
+ "https://dev.to/mitron01/building-a-clean-room-lidgrennetwork-gen3-udp-transport-sans-io-in-pure-rust-37mp": {
+  "zh_title": "用纯 Rust 从零实现 Lidgren.Network Gen3 UDP 传输层",
+  "zh_oneliner": "作者用纯 Rust 复刻 Lidgren.Network Gen3 的 UDP 传输，面向星露谷多人服务器等无头部署场景。",
+  "en_title": "Building a Clean-Room Lidgren.Network Gen3 UDP Transport (Sans-I/O) in Pure Rust",
+  "en_oneliner": "The author rebuilds Lidgren.Network Gen3's UDP transport in pure Rust for lightweight headless multiplayer servers."
+ },
+ "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-release-date-coming-next-week-in-new-presentation": {
+  "zh_title": "《洛克人：双重超越》发售日下周公布，纪念直播定档",
+  "zh_oneliner": "Capcom 将于 12 月 16 日举办洛克人周年特别直播，届时公布《洛克人：双重超越》的发售日期。",
+  "en_title": "Mega Man: Dual Override Release Date Coming Next Week In New Presentation",
+  "en_oneliner": "Capcom will host a Mega Man anniversary presentation on December 16 to reveal the release date for Mega Man: Dual Override."
+ },
+ "https://www.eurogamer.net/duskbloods-limited-edition-switch-2": {
+  "zh_title": "《The Duskbloods》限定版 Switch 2 售价 520 美元，同步推出 amiibo 与收藏版",
+  "zh_oneliner": "任天堂公布《The Duskbloods》主题限定版 Switch 2，售价 520 美元，同日发售 amiibo 与收藏版。",
+  "en_title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+  "en_oneliner": "Nintendo announced a The Duskbloods-themed limited edition Switch 2 for $520, launching alongside an amiibo and a Collector's Edition."
+ },
+ "https://www.youxituoluo.com/535143.html": {
+  "zh_title": "今年TGA吵不起来：《GTA6》8提7中，《影之刃零》拿下最佳动作",
+  "zh_oneliner": "本届 TGA 上《GTA6》8 提 7 中横扫全场，《影之刃零》摘得最佳动作游戏。",
+  "en_title": "A Quiet TGA This Year: GTA 6 Wins 7 of 8 Nominations, Phantom Blade Zero Takes Best Action",
+  "en_oneliner": "GTA 6 swept this year's The Game Awards with seven wins from eight nominations, while Phantom Blade Zero took Best Action Game."
+ },
+ "https://www.pocketgamer.biz/new-release-roundup-dispatch-lailas-arcane-quarry-gothic-ii-complete-classic-and-more": {
+  "zh_title": "新游速递：《Dispatch》《Laila's Arcane Quarry》《哥特王朝 II 完整经典版》等",
+  "zh_oneliner": "本周新游盘点，涵盖《Dispatch》、Laila's Arcane Quarry 与《哥特王朝 II 完整经典版》等作品。",
+  "en_title": "New release roundup: Dispatch, Laila's Arcane Quarry, Gothic II Complete Classic, and more",
+  "en_oneliner": "This week's new release roundup covers Dispatch, Laila's Arcane Quarry, Gothic II Complete Classic, and more."
+ },
+ "https://www.gameres.com/901203871.html": {
+  "zh_title": "养成属于你的粉毛美少年 女性向养成微恐《囚生症》定档2027年1月8日",
+  "zh_oneliner": "女性向养成微恐游戏《囚生症》定档 2027 年 1 月 8 日登陆 Steam，试玩 Demo 已开放。",
+  "en_title": "Otome Horror 'Prison Syndrome' Launches January 8, 2027",
+  "en_oneliner": "Otome horror raising sim Prison Syndrome launches on Steam on January 8, 2027, with a playable demo available now."
+ },
+ "https://forum.cocos.org/t/topic/178397": {
+  "zh_title": "Pink充值后，在官网找不到退款操作",
+  "zh_oneliner": "用户反馈在 Cocos 官网充值后找不到退款入口，希望客服协助处理。",
+  "en_title": "After Topping Up Pink, I Can't Find the Refund Option on the Website",
+  "en_oneliner": "A user reports they cannot find a refund option on the Cocos website after topping up Pink and asks support for help."
+ },
+ "http://www.chuapp.com/article/291839.html": {
+  "zh_title": "触乐夜话：一些美食，一些仪式",
+  "zh_oneliner": "本期触乐夜话聊做饭：主播结束长期点外卖的状态，亲自下厨，从日常饮食里聊出一些仪式感。",
+  "en_title": "ChuApp Night Talk: Some Food, Some Ritual",
+  "en_oneliner": "In this ChuApp Night Talk, the host talks about cooking: giving up daily takeout, making meals at home, and finding a little ritual in everyday food."
  }
 }
