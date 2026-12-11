@@ -50662,5 +50662,95 @@
   "zh_oneliner": "这款经典 RPG 的重制版也将登陆 Switch 2，给任天堂新主机的角色扮演阵容再添一款重磅作品。",
   "en_title": "Star Wars: Knights Of The Old Republic Remake Revitalises Classic RPG For Switch 2",
   "en_oneliner": "The classic RPG remake is also coming to Switch 2, adding another heavyweight to the new console's role-playing lineup."
+ },
+ "https://80.lv/articles/the-game-awards-2026-winners-gta-6-takes-home-top-honors": {
+  "zh_title": "TGA 2026 获奖名单公布：《侠盗猎车手6》斩获年度最佳",
+  "zh_oneliner": "《侠盗猎车手6》拿下年度最佳在内的多项大奖，本届 TGA 也表彰了最佳美术指导与独立游戏等多个奖项。",
+  "en_title": "The Game Awards 2026 Winners: GTA 6 Takes Home Top Honors",
+  "en_oneliner": "GTA 6 took home Game of the Year and several other awards, while the night also honored the year's best art direction and independent games."
+ },
+ "https://www.gcores.com/articles/223375": {
+  "zh_title": "《侠盗猎车手6》大获全胜：TGA 2026获奖名单汇总",
+  "zh_oneliner": "TGA 2026 完整获奖名单出炉，《侠盗猎车手6》包揽年度最佳、最佳游戏指导等多项大奖。",
+  "en_title": "GTA 6 Sweeps The Game Awards 2026: Full Winners List",
+  "en_oneliner": "The full TGA 2026 winners list is out, with GTA 6 sweeping Game of the Year, Best Game Direction, and more."
+ },
+ "https://www.gcores.com/articles/223387": {
+  "zh_title": "《生化危机 安魂曲》DLC《史班瑟的回响》宣传片公布，3月19日上线",
+  "zh_oneliner": "《生化危机 安魂曲》DLC《史班瑟的回响》在 TGA 公布宣传片，2027 年 3 月 19 日上线，同日还将推出周年版。",
+  "en_title": "Resident Evil Requiem DLC \"Echoes of Spencer\" Trailer Revealed, Launching March 19",
+  "en_oneliner": "The Resident Evil Requiem DLC \"Echoes of Spencer\" got a trailer at TGA and launches March 19, 2027, alongside an anniversary edition."
+ },
+ "https://www.gcores.com/radios/223394": {
+  "zh_title": "写给「麻枝 准」的悼词",
+  "zh_oneliner": "一期悼念麻枝准的节目，回顾这位泣系游戏奠基人从 Key 时代到《绯染天空》的创作轨迹。",
+  "en_title": "An Elegy for Jun Maeda",
+  "en_oneliner": "A memorial episode for Jun Maeda, tracing the Key writer's career from the crying-game classics to Heaven Burns Red."
+ },
+ "https://www.gcores.com/radios/223393": {
+  "zh_title": "Vol.277 天津港车贸往事",
+  "zh_oneliner": "嘉宾梅森三度做客，聊聊天津港汽车贸易往事。",
+  "en_title": "Vol.277: Tales of the Tianjin Port Car Trade",
+  "en_oneliner": "Guest Mason returns for a third visit to talk about the old days of the car trade at Tianjin Port."
+ },
+ "https://dev.to/hoangtuvungcao/host-a-game-server-at-home-without-port-forwarding-14g8": {
+  "zh_title": "不用端口转发，在家开游戏服务器",
+  "zh_oneliner": "在自家电脑上跑服务器，再挂一个隧道客户端连到公共中继，朋友无需改路由器设置就能加入联机。",
+  "en_title": "Host a Game Server at Home Without Port Forwarding",
+  "en_oneliner": "Run the server on your own PC and pair it with a small tunnel client to a public relay, so friends can join without touching router settings or port forwarding."
+ },
+ "https://dev.to/captainchaozi_98/building-plain-game-a-no-login-daily-estimation-game-powered-by-497-curated-facts-8p3": {
+  "zh_title": "做一款无需登录的每日估算小游戏：497 条精选冷知识驱动",
+  "zh_oneliner": "作者用 497 条精选冷知识做了一款每日估算小游戏，七轮数感挑战三分钟玩完，全程无需登录。",
+  "en_title": "Building Plain Game: A No-Login Daily Estimation Game Powered by 497 Curated Facts",
+  "en_oneliner": "The author built a no-login daily estimation game around 497 curated facts, packing seven quick rounds of number-guessing into about three minutes."
+ },
+ "https://dev.to/crispyanarchy/how-we-built-a-11-mirror-nether-spiral-galaxy-end-and-live-web-spawn-finder-for-minecraft-1211-5g40": {
+  "zh_title": "如何为 Minecraft 1.21.1 打造 1:1 镜像下界、螺旋星系末地与实时网页出生点查询",
+  "zh_oneliner": "作者分享了自建 Minecraft 服务器的实践：1:1 镜像下界、螺旋星系末地，以及一个能实时查出生点的网页工具。",
+  "en_title": "How We Built a 1:1 Mirror Nether, Spiral-Galaxy End, and Live Web Spawn Finder for Minecraft 1.21.1",
+  "en_oneliner": "The author shares how they built a modded Minecraft server with a 1:1 mirror Nether, a spiral-galaxy End, and a live web tool for finding spawn points."
+ },
+ "https://www.nintendolife.com/news/2026/12/capcom-announces-ace-attorney-next-chapter-for-switch-2": {
+  "zh_title": "卡普空公布《逆转裁判：新篇章》，登陆 Switch 2",
+  "zh_oneliner": "成步堂龙一时隔多年回归，《逆转裁判：新篇章》确认登陆 Switch 2 及多平台，现已可加入愿望单。",
+  "en_title": "Capcom Announces Ace Attorney: Next Chapter For Switch 2",
+  "en_oneliner": "Phoenix Wright returns after a long wait in Ace Attorney: Next Chapter, confirmed for Switch 2 and multiple other platforms, with wishlisting open now."
+ },
+ "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo": {
+  "zh_title": "《秘密关卡》第二季参演游戏公布：这次微软点头让《光环》入选了",
+  "zh_oneliner": "《秘密关卡》第二季改编游戏阵容公布，除了《光环》，《魔兽争霸》和《乓》也榜上有名。",
+  "en_title": "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
+  "en_oneliner": "The games featured in Secret Level Season 2 have been announced, including Halo, Warcraft, and Pong — this time Microsoft said yes."
+ },
+ "https://www.gcores.com/articles/223376": {
+  "zh_title": "《生化奇兵》新作公布：TGA 2026游戏资讯汇总",
+  "zh_oneliner": "TGA 2026 各大厂商新资讯汇总：《生化奇兵》新作、《C2135》《围攻小队》等多款重磅新作集中亮相。",
+  "en_title": "New BioShock Announced: TGA 2026 Game News Roundup",
+  "en_oneliner": "A roundup of the big reveals from TGA 2026, including a new BioShock, C2135, Siege Squad, and more."
+ },
+ "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6": {
+  "zh_title": "TGA 2026 年度最佳游戏：《侠盗猎车手6》",
+  "zh_oneliner": "TGA 2026 落幕，《侠盗猎车手6》当选年度最佳，任天堂也拿下多个奖项。",
+  "en_title": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
+  "en_oneliner": "The Game Awards 2026 has wrapped, with Grand Theft Auto 6 crowned Game of the Year and Nintendo picking up multiple awards."
+ },
+ "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026": {
+  "zh_title": "从春田镇到冲绳：Xbox 在 TGA 2026 公布的新消息",
+  "zh_oneliner": "Xbox 在本届 TGA 带来多项新消息，既有对今年佳作的表彰，也有对未来新作的首次亮相。",
+  "en_title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
+  "en_oneliner": "Xbox brought fresh announcements to this year's show, honoring the games of the past year and previewing what's next."
+ },
+ "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027": {
+  "zh_title": "《生化危机：维罗妮卡》将于 2027 年秋季推出",
+  "zh_oneliner": "系列中最另类的《生化危机：维罗妮卡》终于要重制归来，定于 2027 年秋季推出。",
+  "en_title": "Resident Evil: Veronica is coming fall 2027",
+  "en_oneliner": "One of the weirder Resident Evil entries is finally getting some love, with Resident Evil: Veronica coming in fall 2027."
+ },
+ "https://www.gameres.com/901203863.html": {
+  "zh_title": "TGA多款科幻大作集中亮相：太空沙盒《For The Stars》新预告引关注，2027或迎科幻游戏大年？",
+  "zh_oneliner": "TGA 2026 多款科幻大作集中亮相，蜗牛自研太空沙盒《For The Stars》发布实机新预告，2027 或迎科幻游戏大年。",
+  "en_title": "TGA 2026 Brings a Wave of Sci-Fi Blockbusters: Space Sandbox For The Stars Shows New Trailer, 2027 Could Be a Big Year for Sci-Fi Games",
+  "en_oneliner": "Several sci-fi blockbusters took the stage at TGA 2026, with Snail Games' space sandbox For The Stars showing a new gameplay trailer — 2027 could be a big year for sci-fi games."
  }
 }
