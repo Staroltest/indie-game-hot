@@ -51472,5 +51472,113 @@
   "zh_oneliner": "英国唯一的电子游戏博物馆在创纪录的一年后发起 3 万英镑募捐，呼吁游戏行业支持其教育与文化遗产工作。",
   "en_title": "[Industry news] National Videogame Museum launches £30,000 appeal to build on a landmark year for videogame culture",
   "en_oneliner": "The UK's only videogame museum launches a £30,000 appeal to build on a landmark year of education, visitor engagement and videogame heritage work."
+ },
+ "https://www.nintendolife.com/news/2026/12/chants-of-sennaar-dev-returns-with-more-language-puzzles-in-the-fall-of-sil-myrrha": {
+  "zh_title": "《Chants of Sennaar》开发商回归，新作《The Fall of Sil Myrrha》带来更多语言解谜",
+  "zh_oneliner": "曾凭语言解谜惊艳众人的 Rundisc 在 The Game Awards 上公布了续作，继续用破译陌生语言的方式讲故事。",
+  "en_title": "Chants Of Sennaar Dev Returns With More Language Puzzles In 'The Fall Of Sil Myrrha'",
+  "en_oneliner": "Rundisc, the studio behind the language-puzzle hit Chants of Sennaar, announced a sequel at The Game Awards that keeps telling its story through deciphering unfamiliar languages."
+ },
+ "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list": {
+  "zh_title": "Valve 给《Deadlock》圣诞更新里的不良玩家发煤：圣诞礼物只给“乖孩子名单”上的人",
+  "zh_oneliner": "Valve 把圣诞“好孩子／坏孩子”的梗做进了《Deadlock》的节日更新，行为良好的玩家拿礼物，毒瘤玩家只配得一颗煤。",
+  "en_title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
+  "en_oneliner": "Valve turned the Christmas naughty-or-nice joke into a Deadlock holiday update: well-behaved players get gifts, while toxic players get a lump of coal."
+ },
+ "https://unity.com/blog/vespertales-flood-fill-light": {
+  "zh_title": "《Vespertales》如何在 Unity 里用自定义泛洪填充光照",
+  "zh_oneliner": "Nebli Games 分享了他们为程序化生成的《Vespertales》打造的自定义泛洪填充光照系统，让动态光照与柔和阴影落进一个不断变化的世界。",
+  "en_title": "How Vespertales uses custom flood fill lighting in Unity",
+  "en_oneliner": "Nebli Games explains the custom flood fill lighting system they built for the procedurally generated Vespertales, bringing dynamic lighting and soft shadows into a world that keeps changing."
+ },
+ "https://www.rockpapershotgun.com/the-witcher-4s-second-great-cosmic-collision-of-worlds-could-mean-far-more-than-just-strange-new-monsters-to-fight-judging-by-past-games-lore-books": {
+  "zh_title": "《巫师 4》第二次天球交汇远不止带来新怪物：从系列 lore 书看，它可能改写整个世界",
+  "zh_oneliner": "新预告确认《巫师 4》将迎来第二次天球交汇，对照前作的 lore 书来看，这次碰撞对剧情与世界的影响可能比新怪物本身大得多。",
+  "en_title": "The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books",
+  "en_oneliner": "The new trailer confirms a second Conjunction of the Spheres in The Witcher 4, and judging by the lore books of past games, its impact on the story and world may run far deeper than just new monsters to fight."
+ },
+ "https://indiegamesplus.com/lemonade-apocalypse-preview": {
+  "zh_title": "在《Lemonade Apocalypse》里经营一家成功的小生意",
+  "zh_oneliner": "一款画风亮眼的增量经营小游戏，让玩家在末世里靠卖柠檬水把小摊做大，值得留意它如何用美术在同类作品中脱颖而出。",
+  "en_title": "Run a successful small business in ‘Lemonade Apocalypse’",
+  "en_oneliner": "A bright-looking incremental game about running a lemonade stand through the apocalypse, and a good example of how strong art direction can make a small business sim stand out in a crowded genre."
+ },
+ "https://80.lv/articles/capcom-announces-resident-evil-animated-anthology-requiem-dlc": {
+  "zh_title": "Capcom 公布《生化危机》动画选集与《Requiem》DLC",
+  "zh_oneliner": "Capcom 一口气公布了两个 2027 年的《生化危机》项目：一部动画选集和《Requiem》的 DLC。",
+  "en_title": "Capcom Announces Resident Evil Animated Anthology & Requiem DLC",
+  "en_oneliner": "Capcom announced two Resident Evil projects for 2027: an animated anthology and DLC for Requiem."
+ },
+ "https://80.lv/articles/3-major-destiny-preservation-projects-shut-down-after-meeting-with-bungie": {
+  "zh_title": "三个大型《Destiny》玩家保存项目在与 Bungie 会面后关闭",
+  "zh_oneliner": "三个致力于保存《命运》内容的玩家项目在与 Bungie 会面后宣布关闭，团队强调这一决定并非 Bungie 或索尼强迫。",
+  "en_title": "3 Major Destiny Preservation Projects Shut Down After Meeting with Bungie",
+  "en_oneliner": "Three major community projects dedicated to preserving Destiny content shut down after meeting with Bungie, with the teams stressing the decision was not forced by Bungie or Sony."
+ },
+ "https://gamedev.net/blogs/entry/2298822-the-first-minute-after-a-browser-game-goes-live-four-checks-i-now-run": {
+  "zh_title": "浏览器游戏上线后的第一分钟：我现在必跑的四项检查",
+  "zh_oneliner": "一位开发者分享了自己发布小游戏后总结的经验：上线后头一分钟里陌生访客最容易踩的坑，和每次分享链接前必做的四项检查。",
+  "en_title": "The first minute after a browser game goes live: four checks I now run",
+  "en_oneliner": "A developer shares the lessons from launching a small browser game: the traps a first-time visitor hits in the opening minute, and the four checks to run before sharing the link."
+ },
+ "https://www.indiedb.com/games/that-damn-grass/news/that-damn-grass-is-out-now-on-steam": {
+  "zh_title": "《That Damn Grass》已在 Steam 发售",
+  "zh_oneliner": "一款 1 至 4 人合作割草游戏正式登陆 Steam，从指甲刀起步、逐步换上更好工具，在杂草丛生的庄园里寻找丢失的婚戒。",
+  "en_title": "That Damn Grass is out now on Steam",
+  "en_oneliner": "A co-op lawn-mowing game for 1 to 4 players is out on Steam: start with a nail cutter, earn better tools, and search an overgrown mansion estate for a missing wedding ring."
+ },
+ "https://www.indiedb.com/games/a-better-gun/news/a-better-gun-devlog-buy-gun-parts-levels-7-to-10-open-aliens-in-three-sizes": {
+  "zh_title": "《A Better Gun》开发日志：可购买枪械零件，7 至 10 关开放，三种体型外星人登场",
+  "zh_oneliner": "本周的《A Better Gun》更新带来了枪械工作台零件购买、面向所有玩家开放的 7 至 10 关，以及三种体型的新外星敌人和 67 套新外观。",
+  "en_title": "A Better Gun devlog: buy gun parts, levels 7 to 10 open, aliens in three sizes",
+  "en_oneliner": "This week's A Better Gun update adds buyable gun parts on the Gun Bench, levels 7 to 10 open to everyone, aliens in three sizes, and 67 new looks."
+ },
+ "https://www.indiedb.com/games/voxel-valley/news/voxel-valley-beta-082-adds-photo-ratings-to-a-changing-barycz-valley": {
+  "zh_title": "《Voxel Valley》Beta 0.8.2：拍照评分上线，Barycz 山谷随四季变化",
+  "zh_oneliner": "体素摄影游戏《Voxel Valley》的 0.8.2 测试版加入了按光线、构图与瞬间打分的照片评级，山谷本身也随四季重建，森林、水面与冬景都更丰富。",
+  "en_title": "Voxel Valley Beta 0.8.2 adds photo ratings to a changing Barycz Valley",
+  "en_oneliner": "The voxel photography game Voxel Valley's beta 0.8.2 adds photo ratings for light, composition and the moment, while the valley itself is rebuilt across four seasons with richer forests, water and winter scenery."
+ },
+ "https://www.indiedb.com/games/neolithicto-the-end/news/dd-308-the-holy-and-the-damned": {
+  "zh_title": "开发日志 #308：圣者与罪人",
+  "zh_oneliner": "《Neolithicto The End》第 308 期开发日志：圣徒教会的神圣义体、黑帮的邪恶义体，以及韩语与俄语本地化进展。",
+  "en_title": "DD# 308 The Holy and The Damned",
+  "en_oneliner": "Dev diary #308 for Neolithicto The End covers holy cyberware from the Samujier Church, nasty cyberware from the Katan Outlaws, and Korean and Russian localization progress."
+ },
+ "https://dev.to/sprint_cea47899ab0b0952f7/free-sound-effects-you-can-actually-use-commercially-a-2026-license-check-4o0p": {
+  "zh_title": "2026 年授权核查：真正能商用的免费音效去哪找",
+  "zh_oneliner": "这篇 2026 年授权核查梳理了“免费”音效的常见陷阱：仅限个人使用、需要署名、免费套餐不含商用授权，帮开发者避开上线后才发现的版权坑。",
+  "en_title": "Free Sound Effects You Can Actually Use Commercially: A 2026 License Check",
+  "en_oneliner": "This 2026 license check walks through the common traps behind \"free\" sound effects — personal-use-only terms, forgotten credit lines, free tiers without commercial rights — so developers avoid copyright trouble after launch."
+ },
+ "https://dev.to/mechafrontier/showing-25-loot-drops-at-once-without-losing-the-original-game-interface-4fcj": {
+  "zh_title": "一次展示 25 个掉落物，还不破坏原有游戏界面",
+  "zh_oneliner": "《Mecha Frontier》团队分享了他们如何在一屏内排布 25 件战利品：保留原有开箱界面，用三行居中布局让每件物品的名字与稀有度颜色都清晰可见。",
+  "en_title": "Showing 25 loot drops at once without losing the original game interface",
+  "en_oneliner": "The Mecha Frontier team explains how they fit 25 loot drops on one screen without replacing the original opening: three centred rows that keep every item's name and rarity colour readable."
+ },
+ "https://dev.to/playgama/playgama-opens-its-ad-network-to-any-game-site-and-lets-owners-manage-it-from-their-ai-assistant-37li": {
+  "zh_title": "Playgama 广告网络向所有游戏网站开放，还能用 AI 助手管理",
+  "zh_oneliner": "网页游戏平台 Playgama 取消了广告网络的邀请制，任何游戏网站都能接入变现，还可以直接在 AI 助手里查看配置与收益。",
+  "en_title": "Playgama opens its ad network to any game site and lets owners manage it from their AI assistant",
+  "en_oneliner": "Web game platform Playgama dropped the invite-only gate on its ad network, so any game site can sign up and monetize, and owners can check setup and earnings from their AI assistant."
+ },
+ "https://www.nintendolife.com/news/2026/12/video-final-fantasy-vii-revelation-unveils-new-battle-for-the-planet-trailer": {
+  "zh_title": "视频：《最终幻想 VII Revelation》公布“为星球而战”新预告",
+  "zh_oneliner": "Square Enix 在 The Game Awards 上放出了《最终幻想 VII Revelation》的新预告，这是重制三部曲的终章，2027 年 4 月 8 日登陆 Switch 2 等平台。",
+  "en_title": "Video: Final Fantasy VII Revelation Unveils New 'Battle For The Planet' Trailer",
+  "en_oneliner": "Square Enix dropped a new trailer for Final Fantasy VII Revelation at The Game Awards, the final chapter of the Remake trilogy, coming to Switch 2 and other platforms on 8 April 2027."
+ },
+ "https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80": {
+  "zh_title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁",
+  "zh_oneliner": "英国计算机先驱、Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁，他参与缔造的 BBC Micro 影响了一代英国游戏开发者。",
+  "en_title": "Acorn Computers co-founder Chris Curry passes away at 80",
+  "en_oneliner": "Chris Curry, co-founder of Acorn Computers and a pioneer of British computing, has died at 80; the BBC Micro he helped create shaped a generation of British game developers."
+ },
+ "https://www.nintendolife.com/news/2026/12/temu-leon-resident-evil-fans-are-up-in-arms-over-requiems-new-protagonist": {
+  "zh_title": "“拼多多版 Leon”：《生化危机》玩家对《Requiem》新主角议论纷纷",
+  "zh_oneliner": "Capcom 在 The Game Awards 上公布了《生化危机 Requiem》的资料片《Echoes of Spencer》，但新主角撞脸 Leon 的长相引发玩家热议，戏称他是“拼多多版 Leon”。",
+  "en_title": "\"Temu Leon\" - Resident Evil Fans Are Up In Arms Over Requiem's New Protagonist",
+  "en_oneliner": "Capcom unveiled Echoes of Spencer, an expansion for Resident Evil Requiem, at The Game Awards — but the new protagonist's resemblance to Leon has fans jokingly calling him \"Temu Leon\"."
  }
 }
