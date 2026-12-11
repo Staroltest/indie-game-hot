@@ -52306,5 +52306,35 @@
   "zh_oneliner": "作者分享如何只用 Cloudflare 免费层做出带持久排位的天梯答题应用，让学生第二天还愿意回来接着打，聊的是低成本联机排行榜的落地做法。",
   "en_title": "Building a ranked quiz ladder for grades 1-12 on Cloudflare's free tier",
   "en_oneliner": "The author shares how to build a ranked quiz app with a persistent ladder using only Cloudflare's free tier, so students keep coming back the next day — a practical take on low-cost online leaderboards."
+ },
+ "https://www.indiedb.com/games/monday-meltdown/news/update-30-co-op-gamemode-new-weapons-better-blood-more": {
+  "zh_title": "《Monday Meltdown》第 30 次更新：合作模式、新武器、更血腥的战斗等",
+  "zh_oneliner": "游戏新增了带专属敌人、地图与武器的合作模式，还换了新生命值界面、修了 bug 并改进了机器人 AI。",
+  "en_title": "Update #30 - CO-OP GAMEMODE - new weapons, better blood & more!",
+  "en_oneliner": "The game adds a co-op mode with unique enemies, maps and weapons, plus a new health HUD, bug fixes and improved bot AI."
+ },
+ "https://www.indiedb.com/games/sidera-imperii/news/sidera-imperii-devlog-1-supply-runs-a-fleet-battle-and-a-planetary-invasion": {
+  "zh_title": "《Sidera Imperii》开发日志 #1：补给线、舰队战与行星登陆战",
+  "zh_oneliner": "这款 PC 平台实时 4X 太空策略游戏的首篇开发日志展示了补给运输、对抗 Vyr 族的舰队战和一场地面战斗。",
+  "en_title": "Sidera Imperii Devlog #1: Supply runs, a fleet battle and a planetary invasion",
+  "en_oneliner": "The first devlog for this real-time 4X space strategy game on PC shows supply runs, a fleet battle against the Vyr and a ground battle."
+ },
+ "https://dev.to/pengeszikra/spider-diorama-lets-face-our-inner-fears-2fda": {
+  "zh_title": "蜘蛛立体画：直面内心的恐惧！",
+  "zh_oneliner": "作者分享用 CSS 3D 制作蜘蛛主题立体场景的经历，从两年前的卡牌游戏竞赛一路聊到直面恐惧的创作心路。",
+  "en_title": "Spider Diorama: let's face our inner fears!",
+  "en_oneliner": "The author shares how CSS 3D turned a card game into a spider-themed diorama, tracing the journey from a game jam two years ago to facing inner fears through making."
+ },
+ "https://dev.to/ancoachstudio/thai-text-that-nobody-could-read-fixing-small-textmesh-pro-labels-in-a-16-language-unity-mobile-3ae6": {
+  "zh_title": "泰文小到没人能看清：修复 16 语言 Unity 手游里的 TextMesh Pro 小字标签",
+  "zh_oneliner": "一位韩国独立开发者分享上线后收到泰国玩家反馈的经历，讲了如何修好 16 种语言版本里小到几乎无法阅读的泰文标签。",
+  "en_title": "Thai text that nobody could read: fixing small TextMesh Pro labels in a 16-language Unity mobile game",
+  "en_oneliner": "A solo developer in Korea shares how feedback from a Thai player led him to fix tiny, nearly unreadable Thai labels in his 16-language Unity mobile game."
+ },
+ "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life": {
+  "zh_title": "《生化奇兵》重制版将完整呈现初代未能实现的 Rapture：当年很多野心都被迫缩水，如今终于能让愿景完整落地",
+  "zh_oneliner": "团队表示，距离初代发售已近二十年，技术进步让他们终于能完整实现当年因条件所限而缩水的 Rapture 愿景。",
+  "en_title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
+  "en_oneliner": "The team says that nearly twenty years after the original, modern technology finally lets them fully realize the Rapture they once had to scale back."
  }
 }
