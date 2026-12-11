@@ -51622,5 +51622,107 @@
   "zh_oneliner": "TGA 新预告之后，本作登 Switch 2 的消息加上内容上的加法，让这款重制看起来比单纯的画面翻新更有分量。",
   "en_title": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake",
   "en_oneliner": "After the new TGA trailer — and with a Switch 2 release on the way — this remake is shaping up to be more than a simple visual refresh."
+ },
+ "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold": {
+  "zh_title": "《杀手：暗杀世界》玩家达 8800 万，累计销量突破 2800 万份",
+  "zh_oneliner": "IO Interactive 公布长线运营成绩，8800 万玩家与 2800 万销量说明单机潜行 IP 靠持续内容更新仍能保持增长。",
+  "en_title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
+  "en_oneliner": "IO Interactive reports 88 million players and 28 million units sold, showing a single-player stealth IP can keep growing through long-term live content."
+ },
+ "https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender": {
+  "zh_title": "Blender 终极风格化着色器与灯光调试工具包 MANI NPR",
+  "zh_oneliner": "一套面向 Blender 的非真实感渲染工具，可做出动漫、卡通、漫画与油画风格，适合想给独立游戏定视觉基调的开发者参考。",
+  "en_title": "Ultimate Stylized Shader & LookDev Toolkit For Blender",
+  "en_oneliner": "A Blender NPR toolkit for anime, toon, comic, manga and painterly looks — a handy reference for indie devs defining their game's visual style."
+ },
+ "https://gamedev.net/blogs/entry/2298824-break-everything-be-the-grinch-this-christmas": {
+  "zh_title": "拆光一切：这个圣诞节来当一次格林奇",
+  "zh_oneliner": "一篇圣诞主题的破坏玩法开发日志，把节日装饰变成可砸可拆的游戏素材，聊破坏快感怎么做才好玩。",
+  "en_title": "Break Everything: Be the Grinch This Christmas",
+  "en_oneliner": "A Christmas-themed dev blog about turning holiday decorations into smashable game material and making destruction feel fun."
+ },
+ "https://gamedev.net/blogs/entry/2298823-playgama-opens-its-ad-network-to-any-game-site-and-lets-owners-manage-it-from-their-ai-assistant": {
+  "zh_title": "Playgama 广告网络向所有游戏网站开放，站长可用 AI 助手管理",
+  "zh_oneliner": "游戏网站无需邀请即可接入 Playgama 广告变现，并能用 AI 助手查看配置、逐步搭建完整广告栈。",
+  "en_title": "Playgama opens its ad network to any game site and lets owners manage it from their AI assistant",
+  "en_oneliner": "Game sites can now join Playgama's ad network without an invitation and manage their setup through an AI assistant while growing into a full ad stack."
+ },
+ "https://www.gcores.com/articles/223444": {
+  "zh_title": "《女神异闻录》系列 30 周年纪念视频亮相 The Game Awards 2026",
+  "zh_oneliner": "系列累计销量突破 3000 万份，30 周年特别视频在 The Game Awards 2026 现场伴随管弦乐演奏播出。",
+  "en_title": "Persona Series 30th Anniversary Video Debuts at The Game Awards 2026",
+  "en_oneliner": "The Persona series, with over 30 million copies sold, marked its 30th anniversary with a special video shown live at The Game Awards 2026."
+ },
+ "https://www.gcores.com/articles/223443": {
+  "zh_title": "《黎明杀机》WePlay 上海站圆满收官，留下令人难忘的中国之旅",
+  "zh_oneliner": "时隔近十年重返中国，Behaviour 团队在 WePlay 上海站与玩家面对面交流，分享新消息并感受中国玩家的热情。",
+  "en_title": "Dead by Daylight Wraps Up a Memorable China Trip at WePlay Shanghai",
+  "en_oneliner": "Returning to China after nearly a decade, the Behaviour Interactive team met fans face to face at WePlay Shanghai, sharing news and feeling the local community's enthusiasm."
+ },
+ "https://dev.to/tnaruto/why-rust-over-c-for-native-and-wasm-spritestudios-7-engine-2d-core-nh": {
+  "zh_title": "为什么 SpriteStudio 的 2D 核心选 Rust 而不用 C++：原生与 Wasm 通吃",
+  "zh_oneliner": "七个 2D 动画运行时共用一个 Rust 核心，覆盖 Unity、Godot 等多个引擎，网页版压缩后仅约 120KB，聊跨平台动画架构的取舍。",
+  "en_title": "Why Rust Over C++ for Native and Wasm: SpriteStudio's 7-Engine 2D Core",
+  "en_oneliner": "Seven 2D animation runtimes share one Rust core across Unity, Godot and more, with a web build of about 120 KB gzipped — a look at cross-platform animation architecture trade-offs."
+ },
+ "https://dev.to/taylor_prime/i-built-market-meadows-a-free-1m-multiplayer-stock-options-game-3h9": {
+  "zh_title": "我做了 Market Meadows：一款免费的百万美元多人股票期权游戏",
+  "zh_oneliner": "一位开发者用虚拟资金与真实行情做了款多人股票交易游戏，可与朋友或电脑对手比拼资产增长。",
+  "en_title": "I built Market Meadows: a free $1M multiplayer stock & options game",
+  "en_oneliner": "A developer built a free multiplayer stock-trading game with $1M in virtual cash, real market prices and races against friends or AI rivals."
+ },
+ "https://gamedevjs.com/articles/building-syslife-plural-systems": {
+  "zh_title": "打造 SysLife：一款为多重人格系统设计的模拟人生游戏",
+  "zh_oneliner": "开发者分享如何借鉴同伴支持经验，用 React 做一款关于多重人格系统、集体决策与个体需求的人生模拟游戏。",
+  "en_title": "Building SysLife: creating a life simulation game for plural systems",
+  "en_oneliner": "A developer shares how peer support shaped SysLife, a React life sim about plural systems, collective decisions and individual needs."
+ },
+ "https://dev.to/muktari_abubakariomary_4/how-i-built-dunda-my-first-lightweight-html5-arcade-game-from-tanzania-1969": {
+  "zh_title": "我如何打造 DUNDA：我的第一款轻量 HTML5 街机游戏（来自坦桑尼亚）",
+  "zh_oneliner": "一位坦桑尼亚开发者分享自己从零做出第一款轻量 HTML5 街机游戏的经历，聊独立开发的起步与收获。",
+  "en_title": "How I Built DUNDA: My First Lightweight HTML5 Arcade Game from Tanzania.",
+  "en_oneliner": "A developer from Tanzania shares building his first lightweight HTML5 arcade game from scratch, and what he learned getting started in indie dev."
+ },
+ "https://dev.to/darrellbest/godot-4-farming-game-tutorial-till-plant-water-and-harvest-on-a-tilemaplayer-with-custom-data-2l65": {
+  "zh_title": "Godot 4 种田游戏教程：用 TileMapLayer 自定义数据实现翻土、播种、浇水与收获",
+  "zh_oneliner": "一篇 Godot 4 种田玩法教程，讲如何用 TileMapLayer 的自定义数据与 set_cell 实现翻土播种浇水收获，并用存档保留作物状态。",
+  "en_title": "Godot 4 farming game tutorial: till, plant, water and harvest on a TileMapLayer, with custom data, set_cell and a save file that keeps your crops",
+  "en_oneliner": "A Godot 4 farming-game tutorial on tilling, planting, watering and harvesting with TileMapLayer custom data and set_cell, plus a save file that keeps your crops."
+ },
+ "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine": {
+  "zh_title": "在 Unreal Engine 里复刻《奥术》风格的手绘场景",
+  "zh_oneliner": "作者分享如何用手绘贴图还原《奥术》的油画质感，并靠太阳角度把场景从白天推向黄昏，直至电车灯亮起。",
+  "en_title": "Recreating a Painterly Arcane Environment in Unreal Engine",
+  "en_oneliner": "The author explains how hand-painted diffuse maps capture Arcane's painterly look, and how the sun's angle carries the scene from daylight to sunset until the tram lights come on."
+ },
+ "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff": {
+  "zh_title": "PCGamesN 与 Pocket Tactics 出版商 Network N 裁减大部分编辑人员",
+  "zh_oneliner": "游戏媒体出版商 Network N 正大幅裁员，旗下 PCGamesN 与 Pocket Tactics 的多数编辑岗位受影响，折射游戏媒体的生存压力。",
+  "en_title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
+  "en_oneliner": "Games media publisher Network N is laying off most editorial staff at PCGamesN and Pocket Tactics, a sign of the pressure on games media."
+ },
+ "https://www.nintendolife.com/news/2026/12/gallery-the-golden-idol-saga-deluxe-physical-is-irresistable-for-detective-fans": {
+  "zh_title": "图集：《黄金偶像传奇》豪华实体版让侦探迷无法抗拒",
+  "zh_oneliner": "《黄金偶像传奇》豪华实体版图集来了，喜欢侦探解谜的玩家值得一看的收藏版本。",
+  "en_title": "Gallery: The Golden Idol Saga Deluxe Physical Is Irresistable For Detective Fans",
+  "en_oneliner": "A look at the Golden Idol Saga Deluxe physical edition — a collector's release detective fans will find hard to resist."
+ },
+ "https://www.pocketgamer.biz/investors-tell-african-studios-to-prove-retention-and-discovery-before-pitching": {
+  "zh_title": "投资人告诫非洲工作室：先证明留存与曝光，再来谈融资",
+  "zh_oneliner": "拉各斯 MaliyoCon 2 的投资人小组建议非洲工作室尽早验证需求、留存与曝光，先证明玩家想要这款游戏再动手做。",
+  "en_title": "Investors tell African studios to prove retention and discovery before pitching",
+  "en_oneliner": "At MaliyoCon 2 in Lagos, an investor panel urged African studios to test demand, retention and discovery early — prove players want the game before building it."
+ },
+ "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine": {
+  "zh_title": "如何在 Unreal Engine 里做出游戏可用的二战英国皇家空军飞行员 3D 模型",
+  "zh_oneliner": "作者分享如何用 Marvelous Designer 的布料压力做出飞行员救生衣与降落伞，再于 Unreal Engine 里混合崭新与磨损两种帆布质感。",
+  "en_title": "How to Build Game-Ready 3D Model of WWII RAF Pilot in Unreal Engine",
+  "en_oneliner": "The author explains shaping an RAF pilot's life preserver and parachute with cloth pressure in Marvelous Designer, then blending intact and worn canvas in Unreal Engine."
+ },
+ "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so": {
+  "zh_title": "DDR5 现货价连跌五周，内存危机要结束了吗？我倒希望如此",
+  "zh_oneliner": "DDR5 现货价格连续五周下跌，作者聊内存危机是否真的接近尾声，以及为什么现在下结论还太早。",
+  "en_title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+  "en_oneliner": "DDR5 spot prices have fallen for five straight weeks — the author asks whether the memory crisis is finally ending, and why it's too soon to say so."
  }
 }
