@@ -51382,5 +51382,77 @@
   "zh_oneliner": "两家约旦工作室分享 AI 落地经验：AI 几分钟能写出设计文档，但修补要花几小时，关键在于找到真正省力的用法。",
   "en_title": "A design document in minutes, then hours of fixes: What two Jordanian studios learned about getting value from AI",
   "en_oneliner": "Two Jordanian studios share what they learned about getting real value from AI: an agent can draft a design document in minutes, but fixing it takes hours."
+ },
+ "https://www.rockpapershotgun.com/assured-and-arresting-control-resonant-saw-remedys-hack-n-slash-gamble-win-big": {
+  "zh_title": "《Control Resonant》：Remedy 的砍杀豪赌大获成功，稳健又惊艳",
+  "zh_oneliner": "Remedy 把《Control》的世界搬进一座上下颠倒、街道如海沟般扭曲的城市，靠一把变形锤和芬兰民谣完成了一次大胆的类型转身。",
+  "en_title": "Assured and arresting, Control Resonant saw Remedy's hack 'n' slash gamble win big",
+  "en_oneliner": "Remedy drops Control's world into an upside-down city of trench-shaped streets and teleporting buses, and the gamble on a shapeshifting hammer and Finnish folk bangers pays off."
+ },
+ "https://80.lv/articles/3d-fantasy-sky-city-with-airships-docked-above-the-clouds": {
+  "zh_title": "奇幻天空之城 3D 场景：飞艇停泊于云端之上",
+  "zh_oneliner": "作者 Weltris 用 Blender 与 Photoshop 打造了空中城市 Aetheria，把地中海建筑与工业细节融进云端之上的飞艇码头。",
+  "en_title": "3D Fantasy Sky City With Airships Docked Above the Clouds",
+  "en_oneliner": "Weltris built the airborne city of Aetheria in Blender and Photoshop, blending Mediterranean architecture with industrial detail around airships docked above the clouds."
+ },
+ "https://www.gcores.com/articles/223435": {
+  "zh_title": "这届TGA，藏着多少跨国协作的新故事？",
+  "zh_oneliner": "TGA 2026 不只是颁奖礼，更是一面折射全球游戏工业风向的棱镜，文章从跨国协作的视角拆解今年大奖背后的品类跃迁与产业信号。",
+  "en_title": "This Year's TGA: How Many New Stories of Cross-Border Collaboration Are Hidden in It?",
+  "en_oneliner": "Beyond the awards, TGA 2026 works as a prism for the global games industry, and this piece reads this year's show through cross-border collaboration and the genres on the rise."
+ },
+ "https://www.gcores.com/articles/223433": {
+  "zh_title": "R星把我毁了｜机事本12.5-12.11",
+  "zh_oneliner": "机核编辑部每周五的随笔合集，本周从全成就收集癖聊到被 R 星“毁掉”的日常，轻松随性。",
+  "en_title": "Rockstar Ruined Me | Gcores Notebook, Dec 5-11",
+  "en_oneliner": "The Gcores editors' loose Friday notebook, this week drifting from all-achievement collecting habits to everyday life 'ruined' by Rockstar."
+ },
+ "https://www.yystv.cn/p/14742": {
+  "zh_title": "开拓芯、4Divinity、波克将参展，200余款游戏齐聚星图游戏嘉年华",
+  "zh_oneliner": "12 月 18 日至 20 日，2026 星图游戏嘉年华将在上海西岸举办，200 余款游戏参展，开拓芯携 15 款投资作品亮相。",
+  "en_title": "开拓芯, 4Divinity and 波克 to Exhibit as 200+ Games Gather at the Star Map Games Carnival",
+  "en_oneliner": "From December 18 to 20, the 2026 Star Map Games Carnival takes over Shanghai West Bund with over 200 games, including 15 investment-backed titles from 开拓芯."
+ },
+ "https://dev.to/silver_exch/game-development-in-2026-building-better-interactive-experiences-76": {
+  "zh_title": "2026 年的游戏开发：打造更出色的互动体验",
+  "zh_oneliner": "文章盘点 2026 年游戏开发的演变，从引擎、画面到多人联机，提醒开发者在性能、体验与跨设备兼容上同步下功夫。",
+  "en_title": "Game Development in 2026: Building Better Interactive Experiences",
+  "en_oneliner": "A broad survey of how game development is changing in 2026, from engines and graphics to multiplayer, with a reminder to keep performance, experience and cross-device compatibility in step."
+ },
+ "https://dev.to/no_momo/why-a-successful-build-doesnt-guarantee-a-working-pc-port-437i": {
+  "zh_title": "编译成功，不代表 PC 移植就能正常运行",
+  "zh_oneliner": "编译通过只是第一步，黑屏、闪退、音画不同步、存档与手柄问题都可能在启动后才冒出来，文章拆解了移植中常见的隐性坑。",
+  "en_title": "Why a Successful Build Doesn't Guarantee a Working PC Port",
+  "en_oneliner": "A clean compile is only the first step: black screens, crashes, audio drift and save or controller issues can all surface after launch, and this piece walks through the hidden traps of PC porting."
+ },
+ "https://dev.to/samellis/how-to-run-a-photo-scavenger-hunt-for-a-birthday-party-in-a-park-200e": {
+  "zh_title": "如何在公园里为生日派对策划一场照片寻宝游戏",
+  "zh_oneliner": "一篇与游戏开发无关的派对策划指南，讲怎么选公园路线、写线索并防备天气，纯属误入游戏开发频道的杂项。",
+  "en_title": "How to run a photo scavenger hunt for a birthday party in a park",
+  "en_oneliner": "A party-planning guide that wandered into the game-dev feed: how to pick a park route, write clues and plan for the weather at a birthday scavenger hunt."
+ },
+ "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide": {
+  "zh_title": "攻略：宝可梦 Pokopia 信使鸟礼物交换活动指南，从红白礼物盒到派对蛋糕",
+  "zh_oneliner": "Pokopia 的节日限定活动 12 月 11 日开启，收集红白礼物盒可兑换家具与道具，本篇是完整的活动流程指南。",
+  "en_title": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To Party Cake",
+  "en_oneliner": "Pokopia's holiday event runs December 11 to January 10: collect white and red gift boxes to trade for furniture and items, with this guide covering the full two-part event."
+ },
+ "https://www.blendernation.com/2026/12/11/blender-jobs-for-december-11-2026": {
+  "zh_title": "Blender 招聘速递：2026 年 12 月 11 日",
+  "zh_oneliner": "本周 Blender 岗位汇总，涵盖移动游戏广告技术美术、高级灯光师与几何节点/Python 插件开发等远程与兼职机会。",
+  "en_title": "Blender Jobs for December 11, 2026",
+  "en_oneliner": "This week's roundup of Blender jobs, from technical artists for mobile game ads to senior lighting artists and Geometry Nodes and Python add-on work."
+ },
+ "https://www.nintendolife.com/news/2026/12/resident-evil-fragments-tells-stories-from-the-first-nine-mainline-games": {
+  "zh_title": "《生化危机 Fragments》：动画选集讲述前九部正传的故事",
+  "zh_oneliner": "Capcom 公布动画选集《生化危机 Fragments》，由不同动画工作室分别讲述正传前九部作品中未曾公开的故事。",
+  "en_title": "Resident Evil Fragments Tells Stories From The First Nine Mainline Games",
+  "en_oneliner": "Capcom has revealed Resident Evil Fragments, an animated anthology in which different studios tell untold stories from the first nine mainline games."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable": {
+  "zh_title": "《魔兽世界：Forever》首批团本近战伤害下调 25%：“团本理应人人能打”",
+  "zh_oneliner": "暴雪把《魔兽世界：Forever》首批团本的近战伤害削了四分之一，理由是团本战斗应该让普通玩家也打得动。",
+  "en_title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
+  "en_oneliner": "Blizzard cut melee damage in WoW: Forever's first raids by 25%, saying raid encounters should generally be approachable for regular players."
  }
 }
