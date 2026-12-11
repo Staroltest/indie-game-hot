@@ -51238,5 +51238,71 @@
   "zh_oneliner": "本期触乐夜话聊做饭：主播结束长期点外卖的状态，亲自下厨，从日常饮食里聊出一些仪式感。",
   "en_title": "ChuApp Night Talk: Some Food, Some Ritual",
   "en_oneliner": "In this ChuApp Night Talk, the host talks about cooking: giving up daily takeout, making meals at home, and finding a little ritual in everyday food."
+ },
+ "https://80.lv/articles/indie-game-that-skipped-demo-release-due-to-possible-ai-clones-sold-1m-copies-in-a-day": {
+  "zh_title": "因担心 AI 克隆而跳过试玩版发行的独立游戏，首日销量破百万",
+  "zh_oneliner": "《Drunken Goddess Reflux》为防 AI 克隆放弃试玩版，却在发售首日卖出 100 万份，给独立开发者一个关于试玩版与防克隆取舍的真实案例。",
+  "en_title": "Indie Game That Skipped Demo Release Due to Possible AI Clones Sold 1M Copies in a Day",
+  "en_oneliner": "Drunken Goddess Reflux skipped its demo over fears of AI clones — and still sold 1M copies on day one, a real-world case study on the demo-vs-clone tradeoff for indie devs."
+ },
+ "https://indienova.com/indie-game-news/tga-2026-new-games-collections": {
+  "zh_title": "TGA 2026 新游戏汇总",
+  "zh_oneliner": "整理 TGA 2026 颁奖典礼期间公布的新游戏，并收录 Wholesome Snack 与 Day of the Devs 两场特别节目的独立游戏信息。",
+  "en_title": "TGA 2026 New Games Roundup",
+  "en_oneliner": "A roundup of the new games announced at The Game Awards 2026, plus indie titles from the Wholesome Snack and Day of the Devs special showcases."
+ },
+ "https://dev.to/shinsongsw/i-built-an-infinite-grid-canvas-where-every-visitor-draws-on-the-same-map-5714": {
+  "zh_title": "我做了一个无限网格画布，所有访客都在同一张地图上作画",
+  "zh_oneliner": "一个无需安装、无需建房的共享绘画实验：所有访客在同一张无限网格上作画，顺带展示了实时协同画布的一种轻量实现思路。",
+  "en_title": "I built an infinite grid canvas where every visitor draws on the same map",
+  "en_oneliner": "A free, no-install shared drawing experiment where every visitor draws on the same infinite grid — a lightweight take on building a real-time collaborative canvas."
+ },
+ "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028": {
+  "zh_title": "《双人成行》续作将于 2028 年登陆 Switch 2，继续带来合作混乱",
+  "zh_oneliner": "Hazelight 在 TGA 上宣布《双人成行》续作《It Takes Another Two》，2028 年登陆 Switch 2，关注合作玩法续作如何延续前作的成功。",
+  "en_title": "It Takes Two Sequel Is Bringing More Co-Op Chaos To Switch 2 In 2028",
+  "en_oneliner": "Hazelight announced It Takes Another Two at The Game Awards, coming to Switch 2 in 2028 — a look at how a co-op sequel follows up a breakout hit."
+ },
+ "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine": {
+  "zh_title": "《无题鹅游戏》与《Big Walk》开发者在 TGA 舞台上呼吁抵制 Xbox：“Free Palestine”",
+  "zh_oneliner": "House House 联合创始人 Jake Strasser 在 TGA 2026 颁奖礼上公开呼吁抵制 Xbox 产品，独立开发者在大型颁奖礼上的政治表态再次引发行业讨论。",
+  "en_title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+  "en_oneliner": "House House co-founder Jake Strasser called for a boycott of Xbox products live at The Game Awards 2026, putting indie devs' political statements on gaming's biggest stage back in the spotlight."
+ },
+ "https://defold.com/2026/12/10/Defold-1-14-2": {
+  "zh_title": "Defold 1.14.2 发布",
+  "zh_oneliner": "Defold 1.14.2 带来弧线与贝塞尔曲线文字等新功能与大量修复，正在用 Defold 的开发者可以对照更新日志评估升级。",
+  "en_title": "Defold release 1.14.2",
+  "en_oneliner": "Defold 1.14.2 ships new features including text on arcs and Bézier curves plus many fixes — worth a look at the changelog if you build with Defold."
+ },
+ "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer": {
+  "zh_title": "Firstpoint VC 合伙人：资金不足地区的小工作室将凭借 AI 胜出",
+  "zh_oneliner": "Firstpoint VC 合伙人 Mike Fischer 认为尼日利亚等地的小工作室不缺技术、只缺资金，AI 正在拉平这种差距，值得关注新兴市场独立开发的机会。",
+  "en_title": "Small studios in undercapitalised regions will win with AI, says Firstpoint VC's Mike Fischer",
+  "en_oneliner": "Firstpoint VC's Mike Fischer argues small studios in undercapitalised regions like Nigeria have the talent but lack capital — and AI is closing that gap, a signal worth watching for indie devs eyeing emerging markets."
+ },
+ "https://www.gameres.com/901203875.html": {
+  "zh_title": "从性能调校到装机快拆，技嘉主板易用性功能盘点",
+  "zh_oneliner": "盘点技嘉主板在性能调校、内存优化与快拆设计上的易用性功能，供装机参考。",
+  "en_title": "From Performance Tuning to Tool-Free Assembly: A Roundup of Gigabyte Motherboard Usability Features",
+  "en_oneliner": "A roundup of Gigabyte motherboards' usability features, from performance tuning and memory optimization to tool-free assembly design."
+ },
+ "https://www.gameres.com/901203874.html": {
+  "zh_title": "双12装机推荐！技嘉暖冬送嘉礼活动不容错过！",
+  "zh_oneliner": "技嘉双 12 暖冬活动将发放限量优惠券，覆盖主板、显卡与 OLED 显示器等品类。",
+  "en_title": "Double 12 PC Build Picks: Don't Miss Gigabyte's Winter Gift Event!",
+  "en_oneliner": "Gigabyte's Double 12 winter event offers limited coupons across motherboards, GPUs, and OLED monitors, with stackable discounts and giveaways."
+ },
+ "https://www.gameres.com/901203873.html": {
+  "zh_title": "双12装机推荐！技嘉暖冬送嘉礼活动不容错过！",
+  "zh_oneliner": "技嘉双 12 暖冬盛典今晚 8 点发放限量优惠券，覆盖主板、显卡、OLED 显示器与机电散热等品类。",
+  "en_title": "Double 12 PC Build Picks: Don't Miss Gigabyte's Winter Gift Event!",
+  "en_oneliner": "Gigabyte's Double 12 winter event drops limited coupons tonight at 8pm across motherboards, GPUs, OLED monitors, and cooling gear, with stackable perks."
+ },
+ "https://www.gameres.com/901203872.html": {
+  "zh_title": "年末换新正当时！技嘉OLED显示器精选，满足游戏竞技与高品质视听需求",
+  "zh_oneliner": "技嘉年末推出多款定位不同的 OLED 显示器，从高性价比全能款到旗舰电竞装备，覆盖游戏竞技与高品质视听需求。",
+  "en_title": "Year-End Upgrade Season: Gigabyte OLED Monitor Picks for Competitive Gaming and Premium Viewing",
+  "en_oneliner": "Gigabyte's year-end OLED monitor lineup ranges from value all-rounders to flagship esports displays, aimed at competitive gaming and premium viewing."
  }
 }
