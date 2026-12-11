@@ -51760,5 +51760,59 @@
   "zh_oneliner": "Xbox 官方每周前瞻，汇总 12 月 14 日至 18 日登陆 Xbox Series X|S、Xbox One、PC 与 Game Pass 的新游戏，适合想蹭平台档期的独立开发者对表。",
   "en_title": "Next Week on XBOX: New Games for December 14 to 18",
   "en_oneliner": "Xbox's weekly preview rounds up the games arriving December 14–18 on Xbox Series X|S, Xbox One, PC, and Game Pass — a handy release calendar for indie developers timing their own launches."
+ },
+ "https://dev.to/inkandchoice/the-economics-of-an-llm-powered-game-honestly-1ofm": {
+  "zh_title": "LLM 驱动游戏的真实成本账，老实说",
+  "zh_oneliner": "互动小说的每一步都是实时 LLM 调用，作者算了一笔账：这笔成本如何左右每一个产品决策。",
+  "en_title": "The economics of an LLM-powered game, honestly",
+  "en_oneliner": "Every step in an interactive-fiction app is a live LLM call, so the author works through the real costs — and how they shape every product decision."
+ },
+ "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura": {
+  "zh_title": "2026 年终回顾，与 Mark DeLoura 对谈",
+  "zh_oneliner": "Game Developer 拉上 Mark DeLoura 回望 2026，盘点这一年行业的变化与走向。",
+  "en_title": "End-of-year reflections on 2026, ft. Mark DeLoura",
+  "en_oneliner": "Game Developer looks back at 2026 with Mark DeLoura, taking stock of the year's shifts in the industry."
+ },
+ "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness": {
+  "zh_title": "《生化奇兵 Memento Mori》亮相：北极掩体城市，还是传送异象",
+  "zh_oneliner": "沉寂多年的《生化奇兵 4》以 Memento Mori 之名重新现身，北极掩体城市设定之外，还藏着传送与怪异能力的线索。",
+  "en_title": "Bioshock Memento Mori looks like it's about an arctic bunker city, I said moments before a colleague pointed out that it's probably about head-shooty teleportation weirdness",
+  "en_oneliner": "After years of trouble and layoffs at Cloud Chamber, BioShock resurfaces as Memento Mori — an arctic bunker city with hints of head-shooty teleportation weirdness."
+ },
+ "https://gamefromscratch.com/sbox-goes-free-new-c-renderer": {
+  "zh_title": "s&box 免费开放：全新 C# 渲染器上线",
+  "zh_oneliner": "Garry's Mod 精神续作 s&box 将于 12 月 15 日免费开放，并带来全新的 C# 渲染器。",
+  "en_title": "s&box Goes Free – New C# Renderer",
+  "en_oneliner": "The Garry's Mod spiritual successor s&box goes free to play on December 15, with a new C# renderer in tow."
+ },
+ "https://dev.to/inkandchoice/the-economics-of-an-llm-powered-game-honestly-2lkb": {
+  "zh_title": "LLM 驱动游戏的真实成本账，老实说",
+  "zh_oneliner": "互动小说的每一步都是实时 LLM 调用，作者算了一笔账：这笔成本如何左右每一个产品决策。",
+  "en_title": "The economics of an LLM-powered game, honestly",
+  "en_oneliner": "Every step in an interactive-fiction app is a live LLM call, so the author works through the real costs — and how they shape every product decision."
+ },
+ "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners": {
+  "zh_title": "结果出炉：GTA 6 成今年 TGA 最大赢家，创下该奖项历史纪录",
+  "zh_oneliner": "GTA 6 横扫八项大奖，包括年度游戏与最佳叙事，成为 The Game Awards 史上获奖最多的作品。",
+  "en_title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+  "en_oneliner": "GTA 6 took eight categories, including Game of the Year and Best Narrative, making it the biggest winner in The Game Awards' history."
+ },
+ "https://www.blendernation.com/2026/12/11/infracity-generator-demo": {
+  "zh_title": "InfraCity 生成器演示：纯几何节点的程序化城市",
+  "zh_oneliner": "InfraCity Generator 是完全用 Blender 几何节点搭建的程序化城市生成器，演示展示了它的生成效果。",
+  "en_title": "InfraCity Generator Demo",
+  "en_oneliner": "InfraCity Generator is a procedural city generator for Blender built entirely with Geometry Nodes, and the demo shows what it can produce."
+ },
+ "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners": {
+  "zh_title": "教程：Blender 完整新手动画入门",
+  "zh_oneliner": "面向零基础的 Blender 动画入门教程，从头讲起，适合想给独立游戏做动画的开发者跟着练。",
+  "en_title": "Tutorial: Animation In Blender For Complete Beginners",
+  "en_oneliner": "A complete beginner's guide to animation in Blender, starting from zero — a practical walkthrough for developers who want to animate for their own indie games."
+ },
+ "https://dev.to/maolrate/zhi-noshang-wobu-keru3dji-seshu-kiwo-threejswoyametezi-qian-webgl2dezuo-rizhi-sitage-ren-kai-fa--2g5p": {
+  "zh_title": "能在纸上行走的 3D 寄语板：弃用 three.js，改用自研 WebGL2 重写（个人开发）",
+  "zh_oneliner": "作者把纸上 3D 寄语板小游戏 Jongi 从 three.js 迁移到自研 WebGL2，分享了重写的经过与取舍。",
+  "en_title": "紙の上を歩ける3D寄せ書きを、three.jsをやめて自前WebGL2で作り直した（個人開発）",
+  "en_oneliner": "The author rebuilt Jongi, a 3D message-board game you walk across on a sheet of paper, dropping three.js for a hand-rolled WebGL2 renderer — and shares how the rewrite went."
  }
 }
