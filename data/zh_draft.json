@@ -52042,5 +52042,47 @@
   "zh_oneliner": "这篇专栏探讨 AI 对游戏工作室的冲击，独立开发者可以从中思考在 AI 时代如何守住自己的位置。",
   "en_title": "AI's existential threat to game studios",
   "en_oneliner": "A column on how AI threatens the survival of game studios — and what indie developers can do to hold their ground."
+ },
+ "https://gamedev.net/blogs/entry/2298827-peel-devlog-3-she-sounded-like-she-was-reading-a-grocery-list": {
+  "zh_title": "PEEL 开发日志 #3：她念台词像在念购物清单",
+  "zh_oneliner": "主角边干活边自言自语，第一版台词毫无感情，团队重写时定下一条规则：她平时总是情绪饱满，只有累垮时才平淡，重点聊了厌恶感的拿捏与台词时机的打磨。",
+  "en_title": "PEEL devlog #3: She sounded like she was reading a grocery list",
+  "en_oneliner": "The protagonist talks to herself while she works, and the first pass of her lines fell flat, so the team rewrote them around one rule — she is usually intense, flat only when exhausted — with notes on calibrating disgust and fixing line timing."
+ },
+ "https://gamedev.net/blogs/entry/2298825-devlog-2-oasis-city-now-has-over-2000-residents": {
+  "zh_title": "开发日志 #2：绿洲城居民已突破 2000 人",
+  "zh_oneliner": "团队分享绿洲城人口突破两千的里程碑，以及一路支撑这个项目的团队氛围与信念。",
+  "en_title": "DevLog #2: Oasis City now has over 2,000 residents",
+  "en_oneliner": "The team marks Oasis City passing 2,000 residents and reflects on the shared mindset and atmosphere that carried the project to this milestone."
+ },
+ "https://dev.to/danieljsaldana/token-club-cuatro-relojes-de-arena-y-mas-opciones-para-el-avatar-331b": {
+  "zh_title": "Token Club：四枚沙漏奖杯与更多头像自定义选项",
+  "zh_oneliner": "在 Token Club 里累计游玩一小时可解锁四枚沙漏造型奖杯，头像自定义也新增了服饰选项，值得打开衣柜转一圈看看细节。",
+  "en_title": "Token Club: cuatro relojes de arena y más opciones para el avatar",
+  "en_oneliner": "An hour of play in Token Club now earns four hourglass-shaped trophies, and the avatar wardrobe has new clothing options worth checking from every angle."
+ },
+ "https://dev.to/and0/build-your-first-sega-genesis-rom-with-c-and-sgdk-2gip": {
+  "zh_title": "用 C 与 SGDK 打造你的第一个世嘉 Genesis ROM",
+  "zh_oneliner": "一篇快速上手指南，用 sgdkx 一键搭好 SGDK 开发环境与模拟器，写几行 C 就能跑出自己的第一个 Genesis ROM。",
+  "en_title": "Build Your First Sega Genesis ROM with C and SGDK",
+  "en_oneliner": "A quick-start guide that uses sgdkx to set up the SGDK toolchain and emulator in one go, so a few lines of C get your first Genesis ROM running."
+ },
+ "https://dev.to/korogaricheese/color-mix-studio-a-free-3d-oil-paint-mixing-game-in-the-browser-62c": {
+  "zh_title": "Color Mix Studio：一款免费的浏览器 3D 油彩调色小游戏",
+  "zh_oneliner": "从八支颜料管里挤出油彩、用调色刀在 3D 调色板上混色，混色基于 Kubelka-Munk 颜料模型而非 RGB，调出目标色即可得分。",
+  "en_title": "Color Mix Studio: a free 3D oil-paint mixing game in the browser",
+  "en_oneliner": "A free browser game where you squeeze oil paint from eight tubes and blend it on a 3D palette, with mixing modeled on Kubelka-Munk pigment physics instead of RGB."
+ },
+ "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva": {
+  "zh_title": "印象：宝可梦 Pokopia 的华丽装饰让我变成了“戏精”",
+  "zh_oneliner": "一篇玩家向体验手记，聊 Pokopia 的装饰玩法如何让人沉迷给宝可梦搭配礼帽与蝴蝶结、为拍出时髦照片反复折腾。",
+  "en_title": "Impressions: Pokémon Pokopia's Dazzling Decorations Has Turned Me Into A Diva",
+  "en_oneliner": "A player-side impressions piece on how Pokopia's decoration play turns you into a diva, fussing over top hats for Hitmonchan and trendy photos for Galcremie."
+ },
+ "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale": {
+  "zh_title": "社区锦标赛如何启发了 Super Animal Royale 的竞技模式",
+  "zh_oneliner": "开发者复盘社区自发锦标赛如何塑造了竞技模式的设计：在保持友善社区氛围的同时，给高水平竞技留出空间。",
+  "en_title": "How Community Tournaments Inspired Super Animal Royale’s Competitive Mode",
+  "en_oneliner": "The developers look back at how community-run tournaments shaped the competitive mode, balancing the game's wholesome community with serious competitive play."
  }
 }
