@@ -51862,5 +51862,155 @@
   "zh_oneliner": "一位老玩家谈为何 Spyro 新作大胆求变是好事，旧设计不必成为新作的枷锁。",
   "en_title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
   "en_oneliner": "A longtime fan argues that the new Spyro trying something different is a good thing, and old designs shouldn't hold the new game back."
+ },
+ "https://www.gamedeveloper.com/console/untitled": {
+  "zh_title": "《GTA VI》横扫 2026 年游戏大奖",
+  "zh_oneliner": "Rockstar 新作几乎包揽全部提名奖项，成了今年颁奖季的最大赢家。",
+  "en_title": "Grand Theft Auto VI dominates the 2026 Game Awards",
+  "en_oneliner": "Rockstar's latest swept nearly every category it was nominated in, making it the biggest winner of this year's awards season."
+ },
+ "https://gamedev.net/blogs/entry/2298826-i-made-a-blender-add-on-that-turns-one-picture-into-a-game-ready-3d-model-on-your-own-gpu": {
+  "zh_title": "一张图变游戏级 3D 模型：独立开发者自研 Blender 插件 Make It 3D 2.0 发布",
+  "zh_oneliner": "输入一张概念图或照片就能在 Blender 里直接生成带贴图的轻量模型，本地 GPU 运行，不用订阅也不上传。",
+  "en_title": "I made a Blender add-on that turns one picture into a game-ready 3D model on your own GPU",
+  "en_oneliner": "Feed it one concept image or photo and it builds a textured, game-ready model inside Blender, running locally on your own GPU with no subscription and nothing uploaded."
+ },
+ "https://www.indiedb.com/games/lurking-exploit/news/introducing-lurking-exploit-a-space-mmo-built-by-one-developer": {
+  "zh_title": "一人打造的太空 MMO《Lurking Exploit》亮相",
+  "zh_oneliner": "单人开发的沙盒太空 MMO 拥有 200 多个星系的持久宇宙，封闭测试进行中，2027 年 6 月 Steam Next Fest 开放测试后上架抢先体验。",
+  "en_title": "Introducing Lurking Exploit, a space MMO built by one developer",
+  "en_oneliner": "A solo-built sandbox space MMO with a persistent galaxy of 200+ star systems, now in closed beta and heading to open beta at Steam Next Fest in June 2027 before Early Access on Steam."
+ },
+ "https://www.indiedb.com/games/loot-express-delivery-service/news/version-20-loot-express-rebuilt": {
+  "zh_title": "《Loot Express》2.0 重制版发布：Godot 4 重构",
+  "zh_oneliner": "快递题材合作游戏用 Godot 4 彻底重做，新增敌人、带军衔的船员、无人机无线电指令和手柄支持等内容。",
+  "en_title": "Version 2.0: Loot Express, Rebuilt",
+  "en_oneliner": "The delivery co-op game rebuilt in Godot 4, adding new enemies, a ranked named crew, drone orders by radio, controller support and more."
+ },
+ "https://www.indiedb.com/games/age-of-forsaken/news/age-of-forsaken-devjournal-002-the-systems-to-define-the-game": {
+  "zh_title": "《Age of Forsaken》开发日志 #002：定义游戏的核心系统",
+  "zh_oneliner": "本期日志讲首个完整敌人族群、战斗与界面改进，以及角色成长、抗性与超自然 Dread 机制的基础设计。",
+  "en_title": "Age of Forsaken - DevJournal #002: The Systems to Define the Game",
+  "en_oneliner": "This journal covers the first completed enemy family, combat and UI improvements, and the foundational design of character progression, resistances and the supernatural Dread mechanic."
+ },
+ "https://www.indiedb.com/games/cubed-commander/news/two-turns-before-they-call-it-in": {
+  "zh_title": "《Cubed Commander》12 月开发日志：开火前最后两回合",
+  "zh_oneliner": "本期日志讲敌军炮艇报告、两场关联战役行动与翻新的战场界面。",
+  "en_title": "Two Turns Before They Call It In",
+  "en_oneliner": "The December devlog covers enemy gunship reports, two linked campaign operations and the revamped battlefield UI."
+ },
+ "https://www.indiedb.com/games/nightbound-cursed-merchant/news/nightbound-cursed-merchant-developer-log-13-how-our-enemies-fight": {
+  "zh_title": "《Nightbound：诅咒商人》开发日志 #13：敌人如何战斗",
+  "zh_oneliner": "本期日志拆解游戏里敌人的战斗行为设计。",
+  "en_title": "Nightbound: Cursed Merchant - Developer Log #13 - How Our Enemies Fight",
+  "en_oneliner": "This devlog breaks down how the game's enemies fight."
+ },
+ "https://www.indiedb.com/games/mountain-monks/news/meet-mountain-monks-a-calm-idle-game-about-a-fire-on-a-dark-mountain": {
+  "zh_title": "认识《Mountain Monks》：围着山火打坐的佛系放置游戏",
+  "zh_oneliner": "单人开发的宁静放置策略游戏，僧侣围着魔法篝火冥想，山间寺院一层层生长，火焰代代相传直至光芒穿透夜空。",
+  "en_title": "Meet Mountain Monks: a calm idle game about a fire on a dark mountain",
+  "en_oneliner": "A calm idle strategy game by a solo developer, where monks meditate around a magic fire and a mountain monastery grows floor by floor until its light breaks through the night sky."
+ },
+ "https://dev.to/demofestgames/building-demo-fest-2027-a-free-indie-game-demo-festival-after-valve-cancelled-february-next-fest-kj5": {
+  "zh_title": "2 月 Next Fest 取消后，两人小团队自办免费独立游戏 Demo 节 Demo Fest 2027",
+  "zh_oneliner": "Valve 取消 2027 年 2 月 Next Fest 后，一家两人工作室决定自己办一场免费线上 Demo 节，定于 2027 年 2 月 22 日至 3 月 1 日举行。",
+  "en_title": "Building Demo Fest 2027: a free indie game demo festival after Valve cancelled February Next Fest",
+  "en_oneliner": "After Valve cancelled the February 2027 Next Fest, a two-person studio decided to run its own free online demo festival, scheduled for February 22 to March 1, 2027."
+ },
+ "https://dev.to/agnialto/making-light-and-noise-matter-in-wakeshaft-an-android-horror-game-j8m": {
+  "zh_title": "《Wakeshaft》如何让光线与噪音成为安卓恐怖游戏的核心玩法",
+  "zh_oneliner": "这款 Unity 安卓恐怖游戏让玩家扮演电工深入废弃设施，奔跑的溅水声会引来潜伏者，潜行与灯光成了生存的关键抉择。",
+  "en_title": "Making light and noise matter in Wakeshaft, an Android horror game",
+  "en_oneliner": "In this Unity Android horror game you play an electrician inside a long-abandoned facility, where sprinting through flooded floors draws the stalker and light and quiet movement become survival choices."
+ },
+ "https://dev.to/flowdown/i-built-a-river-battle-royale-in-godot-4-that-runs-in-your-browser-soon-on-ios-and-android-1jnk": {
+  "zh_title": "我用 Godot 4 做了款“河流大逃杀”：浏览器能玩，iOS 与安卓版将至",
+  "zh_oneliner": "每位玩家都是一条河流，顺着山谷汇流、吞并小河，躲避身后的干旱，最先抵达大海者获胜，浏览器免费游玩、支持跨平台。",
+  "en_title": "I built a river battle royale in Godot 4 that runs in your browser, soon on iOS and android (crossplay)",
+  "en_oneliner": "Every player is a river flowing down a mountain island, drinking lakes and absorbing smaller rivers while a drought chases from behind, with the first river to reach the sea winning — free in the browser, with crossplay coming to iOS and Android."
+ },
+ "https://dev.to/member_ecae9f8e/how-to-make-seamless-2d-idle-walk-attack-sprite-cycles-from-a-single-character-image-without-52af": {
+  "zh_title": "如何用一张角色图做出无闪烁、无滑步的 2D 待机/行走/攻击循环",
+  "zh_oneliner": "文章总结了把单张 AI 生成角色图转成 Unity、Godot 4 或 Cocos Creator 可用精灵循环时最常见的四个 workflow 失误及规避方法。",
+  "en_title": "How to Make Seamless 2D Idle, Walk & Attack Sprite Cycles From a Single Character Image (Without Frame Flicker or Foot Drift)",
+  "en_oneliner": "The article sums up the four most common workflow mistakes when turning a single AI-generated character image into sprite cycles for Unity, Godot 4 or Cocos Creator, and how to avoid them."
+ },
+ "https://dev.to/_9f58d702d6d94745c2c6f0/why-browser-scaling-ruins-pixel-art-nearest-neighbor-scale2x-epx-and-bayeratkinson-dithering-15kj": {
+  "zh_title": "浏览器缩放为什么毁掉像素画：最近邻、Scale2x 与抖动算法的 TypeScript 实践",
+  "zh_oneliner": "文章拆解了浏览器默认双线性缩放让像素画变糊的三个坑，并给出最近邻、Scale2x 与 Bayer/Atkinson 抖动的 TypeScript 做法。",
+  "en_title": "Why Browser Scaling Ruins Pixel Art: Nearest-Neighbor, Scale2x (EPX), and Bayer/Atkinson Dithering in TypeScript",
+  "en_oneliner": "The article breaks down the three browser rendering traps that blur pixel art by default, and shows how nearest-neighbor, Scale2x and Bayer/Atkinson dithering fix them in TypeScript."
+ },
+ "https://dev.to/gamescrazy/why-your-browser-game-keeps-moving-after-you-switch-tabs-2o4i": {
+  "zh_title": "切换标签页后浏览器游戏为什么还在动：丢失 keyup 的输入卡死问题",
+  "zh_oneliner": "玩家切走标签页时松开按键，游戏收不到 keyup 就会一直走，文章讲如何用画布焦点与输入状态管理堵住这个坑。",
+  "en_title": "Why your browser game keeps moving after you switch tabs",
+  "en_oneliner": "When a player releases a key while the tab is in the background, the game never sees the keyup and the character keeps walking — the article shows how canvas focus and input-state handling close the gap."
+ },
+ "https://news.xbox.com/en-us/2026/12/11/ark-survival-ascended-2026-and-beyond": {
+  "zh_title": "《ARK：生存飞升》2026 年及未来展望",
+  "zh_oneliner": "Xbox Wire 回顾 ARK 过去一年的玩家故事，并展望游戏 2026 年及以后的更新方向。",
+  "en_title": "Inside ARK: Survival Ascended’s 2026 and Beyond",
+  "en_oneliner": "Xbox Wire looks back at a year of ARK player stories and ahead to where the game is heading in 2026 and beyond."
+ },
+ "https://www.pcgamer.com/software/security/it-feels-like-were-already-in-the-cyberpocalypse": {
+  "zh_title": "感觉我们已经身处“赛博末日”",
+  "zh_oneliner": "重大网络安全事件几乎天天发生，文章聊了聊这种无处不在的失控感。",
+  "en_title": "It feels like we're already in the cyberpocalypse",
+  "en_oneliner": "Major cybersecurity incidents seem to happen almost daily, and the piece reflects on that sense of creeping loss of control."
+ },
+ "https://www.pocketgamer.biz/uk-games-industry-success-the-future-of-loot-boxes-angry-birds-visual-identity-and-the-future-of-family-gaming-week-in-views": {
+  "zh_title": "本周观点：英国游戏业、开箱未来与《愤怒的小鸟》视觉焕新",
+  "zh_oneliner": "PocketGamer.biz 团队每周一评，本期聊英国游戏业成绩、开箱机制前景、《愤怒的小鸟》视觉形象与家庭游戏的未来。",
+  "en_title": "UK games industry success, the future of loot boxes, Angry Birds' visual identity and the future of family gaming | Week in Views",
+  "en_oneliner": "The PocketGamer.biz team shares its weekly takes on the UK games industry, the future of loot boxes, Angry Birds' visual identity and family gaming."
+ },
+ "https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m": {
+  "zh_title": "AI 游戏平台 Astrocade 完成 6000 万美元 B 轮融资",
+  "zh_oneliner": "Astrocade 用 AI 生成可玩游戏与创作工具，本轮融资将用于扩大平台规模。",
+  "en_title": "AI-powered games platform Astrocade raises $60m",
+  "en_oneliner": "The AI-powered games platform, which offers user-made playable games and the tools to build them, will use the Series B funding to grow."
+ },
+ "https://www.blendernation.com/2026/12/11/toon-shading-in-blender-5-3-new-eevee-light-nodes-give-you-control-over-each-light": {
+  "zh_title": "Blender 5.3 卡通渲染：新 EEVEE 灯光节点让每盏灯单独可控",
+  "zh_oneliner": "教程演示 Blender 5.3 的 EEVEE 灯光节点如何在单个着色器里分别控制每盏灯的柔化程度与纹理，做出更精细的卡通渲染效果。",
+  "en_title": "Toon shading in Blender 5.3: new EEVEE light nodes give you control over each light",
+  "en_oneliner": "The tutorial shows how Blender 5.3's new EEVEE light nodes let you control each light's softness and texture inside a single shader for finer toon shading."
+ },
+ "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines": {
+  "zh_title": "用 AI 智能体与管线自动处理 3D 数据：Unity 专家的四种工作流",
+  "zh_oneliner": "Unity 专家分享四种 AI 智能体工作流，用 Asset Transformer、Asset Manager 与 Pipeline Automation 自动完成 3D 数据准备，不需要专职人员。",
+  "en_title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
+  "en_oneliner": "Unity experts share four AI-agent workflows that automate 3D data preparation with Asset Transformer, Asset Manager and Pipeline Automation, no specialist required."
+ },
+ "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features": {
+  "zh_title": "《装甲核心：囚徒守夜》更大更阴郁，加入合作模式与手动瞄准",
+  "zh_oneliner": "系列第七部正统续作把战场搬进茧状世界，新增合作玩法与手动瞄准，整体氛围比《机战佣兵 VI》更阴沉。",
+  "en_title": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features",
+  "en_oneliner": "The seventh mainline entry moves the fight into a cocooned world, adding co-op and manual aiming in a gloomier package than Armored Core VI."
+ },
+ "https://dev.to/chadtdyar/i-built-a-free-game-about-bottlenecks-in-a-day-5dnj": {
+  "zh_title": "一天做了一款讲“瓶颈”的免费游戏",
+  "zh_oneliner": "作者用一天时间做了款小游戏 Bottleneck，把“多数性能问题其实是流程出了错”这个想法做成玩法：找出卡住的环节，AI 教练还会当场反驳你。",
+  "en_title": "I built a free game about bottlenecks in a day",
+  "en_oneliner": "The author spent a day building Bottleneck, a small game about the idea that most performance problems are broken processes, not broken people: find where work stalls while a live AI coach pushes back."
+ },
+ "https://dev.to/gta6glitches/building-a-patch-status-tracker-for-gta-6-glitches-lessons-from-versioned-content-e2p": {
+  "zh_title": "给 GTA 6 漏洞做补丁状态追踪：版本化内容的经验",
+  "zh_oneliner": "游戏攻略过期比什么都快，作者分享运营 GTA 6 漏洞站的经验：把每篇攻略当作变更日志来写，附上版本信息，避免过时内容继续误导玩家。",
+  "en_title": "Building a Patch-Status Tracker for GTA 6 Glitches: Lessons From Versioned Content",
+  "en_oneliner": "Game guides go stale faster than almost anything online, and the author shares how a small GTA 6 glitches site versions every guide like a changelog entry so outdated content stops misleading players."
+ },
+ "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi": {
+  "zh_title": "本周分享：《Grand Theft Auto VI》玩家精彩瞬间",
+  "zh_oneliner": "PlayStation Blog 征集玩家用 #PSshare 分享的《GTA VI》精彩时刻，本周精选出炉。",
+  "en_title": "Share of the Week: Grand Theft Auto VI",
+  "en_oneliner": "PlayStation Blog rounds up this week's best player moments from Grand Theft Auto VI, shared with #PSshare."
+ },
+ "https://www.pcgamer.com/games/action/silksong-groll-egg-locations-egg-gathering": {
+  "zh_title": "《空洞骑士：丝之歌》全部 Groll 蛋位置：如何完成集蛋委托",
+  "zh_oneliner": "攻略汇总 Pharloom Bay 许愿墙“集蛋”委托所需的全部 Groll 蛋位置。",
+  "en_title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
+  "en_oneliner": "A guide to every Groll Egg location needed to finish the Egg Gathering request on the Pharloom Bay wish wall."
  }
 }
