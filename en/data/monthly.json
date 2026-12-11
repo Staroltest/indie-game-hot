@@ -5,8 +5,8 @@
  "date": "December 12, 2026",
  "date_iso": "2026-12-12",
  "issue": 2,
- "generated_at": "2026-12-11T22:04:55.452215+00:00",
- "summary": "7340 items collected in the past 30 days, 10 picks (Engine & Tools 7, Devlog 1, Publishing & Marketing 1, Industry & Funding 1). Headline: Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts.",
+ "generated_at": "2026-12-11T23:50:52.464823+00:00",
+ "summary": "7345 items collected in the past 30 days, 10 picks (Engine & Tools 7, Devlog 1, Industry & Funding 1, Publishing & Marketing 1). Headline: Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts.",
  "items": [
   {
    "id": "e74f2109b3fe4b51f508b01571322d62a2c5e94d",
@@ -28,9 +28,9 @@
    "reason": "Official source · Covers Data and Workflow · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 73.3,
-   "prev_rank": 6,
-   "prev_hot_score": 73.3
+   "hot_score": 72.1,
+   "prev_rank": 7,
+   "prev_hot_score": 72.1
   },
   {
    "id": "ca328f862b864b2757f9234ca695b64a76cdd88e",
@@ -53,7 +53,7 @@
    "reason": "Official source · Covers Tools and Engine",
    "is_new": false,
    "trend": "same",
-   "hot_score": 55.4,
+   "hot_score": 54.5,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -74,9 +74,9 @@
    "reason": "Official source · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 84.9,
+   "hot_score": 83.6,
    "prev_rank": 1,
-   "prev_hot_score": 85.0
+   "prev_hot_score": 83.6
   },
   {
    "id": "90ddbde74bc3d902c39cf55e553a03d88686a025",
@@ -98,7 +98,7 @@
    "reason": "Official source · Covers Tools and Engine",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.5,
+   "hot_score": 60.5,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -122,7 +122,7 @@
    "reason": "Official source · Covers Engine and Workflow",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.3,
+   "hot_score": 60.4,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -145,10 +145,10 @@
    "score": 80,
    "reason": "Covers Data and Revenue · Published within 24 hours",
    "is_new": false,
-   "trend": "new",
-   "hot_score": 66.1,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "trend": "same",
+   "hot_score": 65.0,
+   "prev_rank": 20,
+   "prev_hot_score": 65.0
   },
   {
    "id": "6e4d17091d5050328064d2ac1a0fa0a502e631a4",
@@ -167,9 +167,32 @@
    "reason": "Official source · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.2,
+   "hot_score": 64.1,
    "prev_rank": null,
    "prev_hot_score": null
+  },
+  {
+   "id": "edab0ae55355d0deb6e66122177583afcc18907d",
+   "title": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream",
+   "link": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream",
+   "source": "80 Level",
+   "source_id": "80level",
+   "published": "2026-12-11T18:10:00+00:00",
+   "en_title": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream",
+   "en_oneliner": "When done well, in-game ads turn players who never pay into a revenue stream players genuinely enjoy.",
+   "category": "industry",
+   "category_label": "Industry & Funding",
+   "tier": "T2",
+   "tags": [
+    "Revenue"
+   ],
+   "score": 80,
+   "reason": "Covers Revenue · Published within 6 hours",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 75.9,
+   "prev_rank": 2,
+   "prev_hot_score": 75.9
   },
   {
    "id": "446f3fba928fb935bf690d55249a12a0320e5a97",
@@ -190,7 +213,7 @@
    "reason": "Official source · Covers Engine",
    "is_new": false,
    "trend": "same",
-   "hot_score": 39.1,
+   "hot_score": 38.5,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -213,30 +236,7 @@
    "reason": "Covers Revenue · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.3,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "46efbecbc2a75b0ffa7273ff5379fb428216f0be",
-   "title": "Maltese Studios Pie Menu: four radial menus for everyday Blender work",
-   "link": "https://www.blendernation.com/2026/12/11/maltese-studios-pie-menu-four-radial-menus-for-everyday-blender-work",
-   "source": "BlenderNation",
-   "source_id": "blendernation",
-   "published": "2026-12-11T08:00:00+00:00",
-   "en_title": "Maltese Studios Pie Menu: four radial menus for everyday Blender work",
-   "en_oneliner": "The author shares the pie menu he built for his own Blender workflow — four radial menus under the mouse buttons that adjust values while you drag or scroll, without leaving the viewport.",
-   "category": "industry",
-   "category_label": "Industry & Funding",
-   "tier": "T2",
-   "tags": [
-    "Workflow"
-   ],
-   "score": 75,
-   "reason": "Covers Workflow · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 65.8,
+   "hot_score": 60.3,
    "prev_rank": null,
    "prev_hot_score": null
   }
