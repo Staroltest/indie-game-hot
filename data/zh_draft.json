@@ -50560,5 +50560,107 @@
   "zh_oneliner": "CD Projekt Red 在 TGA 2026 上公布新的赛博朋克剧集《Night City Stories》，系列粉丝又多一部可追的作品。",
   "en_title": "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories",
   "en_oneliner": "CD Projekt Red revealed a new Cyberpunk TV project, Night City Stories, at The Game Awards 2026."
+ },
+ "https://dev.to/hero_brian_e87c52f044251e/token-bucket-rate-limiting-for-roblox-remoteevents-15-lines-of-luau-jjg": {
+  "zh_title": "用令牌桶给 Roblox RemoteEvent 做限流（15 行 Luau 代码）",
+  "zh_oneliner": "外挂客户端能每秒狂发数千次远程事件，作者用每名玩家每个远程一个令牌桶、15 行代码给买东西、合成、造成伤害这类高价值操作加上限流与参数校验。",
+  "en_title": "Token-bucket rate limiting for Roblox RemoteEvents (15 lines of Luau)",
+  "en_oneliner": "Exploit clients can fire a RemoteEvent thousands of times per second, so the author rate-limits every remote per player with a 15-line token bucket plus argument validation for high-value actions like buying, crafting and dealing damage."
+ },
+ "https://80.lv/articles/resident-evil-veronica-remake-finally-shows-first-look-at-gameplay-coming-fall-2027": {
+  "zh_title": "《生化危机：维罗妮卡》重制版首曝实机，2027 年秋季发售",
+  "zh_oneliner": "Capcom 在 TGA 上放出重制版首支实机预告，克莱尔重返洛克福特岛，2027 年秋季推出。",
+  "en_title": "Resident Evil Veronica Remake Finally Shows First Look at Gameplay, Coming Fall 2027",
+  "en_oneliner": "Capcom showed the first gameplay of the remake at The Game Awards, bringing Claire Redfield back to Rockfort Island for a fall 2027 release."
+ },
+ "https://dev.to/musebyforest/kintara-revisited-the-034-gate-now-opens-a-much-bigger-world-5ag7": {
+  "zh_title": "Kintara 再访：0.34 美元的入场门票背后世界变大了",
+  "zh_oneliner": "这款浏览器 MMO 仍以 1000 个代币作为入场门槛，但门后新增了新区域、新技能、四人 Boss 与按月分红的地产经济。",
+  "en_title": "Kintara Revisited: The $0.34 Gate Now Opens a Much Bigger World",
+  "en_oneliner": "The browser MMO still charges 1,000 tokens at the gate, but behind it now sit a new region, a new skill, a four-player boss and a property economy that pays monthly."
+ },
+ "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march": {
+  "zh_title": "《生化危机：维罗妮卡》锁定秋季发售，《安魂曲》DLC 三月上线",
+  "zh_oneliner": "TGA 带来两则生化危机消息：维罗妮卡重制版定档 2027 年秋季，《安魂曲》的 Echoes of Spencer DLC 将于明年三月登陆 Switch 2。",
+  "en_title": "Resident Evil Veronica Locks In 'Fall' Release, Requiem 'Echoes Of Spencer DLC Out March",
+  "en_oneliner": "The Game Awards brought two Resident Evil updates: the Veronica remake lands in fall 2027, and Requiem's Echoes of Spencer DLC arrives on Switch 2 in March."
+ },
+ "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix": {
+  "zh_title": "基努·里维斯宣布《赛博朋克》Netflix 动画选集",
+  "zh_oneliner": "《夜之城故事》共八集、由七家动画工作室制作，基努·里维斯在 TGA 上宣布了这部赛博朋克动画选集。",
+  "en_title": "'I f**kin' love Johnny Silverhand': Keanu Reeves announces new Cyberpunk anthology on Netflix",
+  "en_oneliner": "Night City Stories will run eight episodes from seven animation studios, as Keanu Reeves announced the Cyberpunk anthology on Netflix."
+ },
+ "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul": {
+  "zh_title": "《Judas》2027 年发售，用手掌植入的灵魂追踪你的选择",
+  "zh_oneliner": "那段神秘的“新技术”预告原来是游戏世界观的一部分，这款 2027 年发售的作品会用植入主角手掌的灵魂记录玩家的每个选择。",
+  "en_title": "Judas is coming in 2027 and tracking your choices with a hand-implanted soul",
+  "en_oneliner": "The mysterious 'new technology' teaser turned out to be part of the game's world, and the 2027 release tracks every choice through a soul implanted in the protagonist's hand."
+ },
+ "https://www.eurogamer.net/persona-6-game-awards-2026": {
+  "zh_title": "《女神异闻录 6》亮相 TGA 2026，先听为快：首曝音乐与主角一瞥",
+  "zh_oneliner": "Atlus 在 TGA 现场演奏了《女神异闻录 6》的首批音乐，并惊鸿一瞥了新主角，画面内容仍属点到为止。",
+  "en_title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
+  "en_oneliner": "Atlus played some of Persona 6's first music live at The Game Awards and offered a brief glimpse of the new protagonist, with little else shown."
+ },
+ "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026": {
+  "zh_title": "《生化危机：维罗妮卡》在 TGA 2026 定档 2027 年秋季",
+  "zh_oneliner": "这款重制版如期登上 TGA 舞台，确认 2027 年秋季发售。",
+  "en_title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
+  "en_oneliner": "The remake appeared on The Game Awards stage as expected, confirming an autumn 2027 release date."
+ },
+ "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026": {
+  "zh_title": "《直到黎明 2》新预告：热带恐怖，2026 年 1 月 28 日发售",
+  "zh_oneliner": "这款阳光普照的恐怖续作在 1 月 28 日登陆 PS5 之前放出新实机预告。",
+  "en_title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
+  "en_oneliner": "The sun-soaked horror sequel shared fresh gameplay ahead of its January 28 arrival on PlayStation 5."
+ },
+ "https://www.gameres.com/901203862.html": {
+  "zh_title": "Adjust Ignite 2026 揭示中国出海智能增长新范式",
+  "zh_oneliner": "Adjust 在广州举办 Ignite 2026 出海营销峰会，发布《2026 年出海应用报告》，围绕 AI 增长与游戏出海等议题探讨长效增长打法。",
+  "en_title": "Adjust Ignite 2026 Reveals a New Paradigm for Intelligent Global Growth from China",
+  "en_oneliner": "Adjust hosted its Ignite 2026 summit in Guangzhou and released its 2026 overseas app report, discussing AI-driven growth and game publishing abroad."
+ },
+ "https://www.gameres.com/901203861.html": {
+  "zh_title": "Mundfish 于 TGA 2026 首曝《原子之心：The CUBE》实机，揭晓旋转世界",
+  "zh_oneliner": "这款共享世界 RPG 射击新作以旋转立方体世界为核心，已开放试玩注册，将登陆 PC 与主机平台。",
+  "en_title": "Mundfish Reveals Atomic Heart: The CUBE Gameplay at TGA 2026, Unveiling a Rotating World",
+  "en_oneliner": "The shared-world RPG shooter set in the Atomic Heart universe centers on a rotating cube world, with playtest registration open for PC and consoles."
+ },
+ "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research": {
+  "zh_title": "神经纹理压缩的各向异性过滤技术",
+  "zh_oneliner": "AF-NTC 在 SIGGRAPH Asia 2026 上亮相，利用每个像素足迹的大小、形状与方向，为神经纹理压缩带来一次解码即得的无噪各向异性过滤。",
+  "en_title": "Anisotropic filtering for neural texture compression",
+  "en_oneliner": "Presented at SIGGRAPH Asia 2026, AF-NTC brings anisotropic filtering to neural texture compression, returning one filtered, noise-free value per decode from each pixel's footprint."
+ },
+ "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026": {
+  "zh_title": "《不义联盟 3》确认存在，2027 年 4 月发售",
+  "zh_oneliner": "NetherRealm 在 TGA 2026 上正式公布《不义联盟 3》，这款 DC 超级英雄格斗续作将于 2027 年 4 月推出。",
+  "en_title": "Injustice 3 is real and it's coming April 2027",
+  "en_oneliner": "NetherRealm officially unveiled Injustice 3 at The Game Awards 2026, with the DC superhero fighting sequel arriving in April 2027."
+ },
+ "https://80.lv/articles/star-wars-kotor-remake-finally-resurfaces-five-years-after-its-reveal": {
+  "zh_title": "《星球大战：旧共和国武士》重制版五年后终于再现身",
+  "zh_oneliner": "Saber Interactive 接手 BioWare 经典 RPG 的重制，巴斯蒂拉、达斯·马拉克与黑鹰号回归，战斗系统采用新打法。",
+  "en_title": "Star Wars: KOTOR Remake Finally Resurfaces Five Years After Its Reveal",
+  "en_oneliner": "Saber Interactive's take on BioWare's classic RPG brings back Bastila Shan, Darth Malak and the Ebon Hawk, with a new approach to combat."
+ },
+ "https://www.nintendolife.com/news/2026/12/injustice-3-brings-dc-superhero-battles-to-switch-2-next-april": {
+  "zh_title": "《不义联盟 3》明年四月登陆 Switch 2",
+  "zh_oneliner": "泄露成真，NetherRealm 的 DC 超级英雄格斗新作将于明年四月登陆 Switch 2。",
+  "en_title": "Injustice 3 Brings DC Superhero Battles To Switch 2 Next April",
+  "en_oneliner": "The leaks were real: NetherRealm's DC superhero fighter comes to Switch 2 next April."
+ },
+ "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise": {
+  "zh_title": "《极限竞速：地平线 6》DLC“车手天堂”1 月 21 日上线",
+  "zh_oneliner": "Playground Games 在 TGA 上公布首个扩展“车手天堂”，把玩家带到拥有独特汽车文化的热带岛屿冲绳，2027 年 1 月 21 日推出。",
+  "en_title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
+  "en_oneliner": "Playground Games debuted the first expansion at The Game Awards, taking players to the tropical island of Okinawa on January 21, 2027."
+ },
+ "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-revitalises-classic-rpg-for-switch-2": {
+  "zh_title": "《星球大战：旧共和国武士》重制版为 Switch 2 注入新活力",
+  "zh_oneliner": "这款经典 RPG 的重制版也将登陆 Switch 2，给任天堂新主机的角色扮演阵容再添一款重磅作品。",
+  "en_title": "Star Wars: Knights Of The Old Republic Remake Revitalises Classic RPG For Switch 2",
+  "en_oneliner": "The classic RPG remake is also coming to Switch 2, adding another heavyweight to the new console's role-playing lineup."
  }
 }
