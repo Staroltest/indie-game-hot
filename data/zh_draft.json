@@ -50806,5 +50806,23 @@
   "zh_oneliner": "一人一月用 AI 做了 99% 内容的像素动作肉鸽，12 月 12 日上 Steam，支持 1 至 4 人联机，国区首发折后 19.8 元。",
   "en_title": "Gear Master Launches on Steam December 12: A Pixel Action Roguelike Made 99% with AI by One Person in One Month",
   "en_oneliner": "A pixel action roguelike that one person built 99% with AI in a single month, launching on Steam December 12 with 1–4 player co-op, priced at 19.8 yuan at launch in China."
+ },
+ "https://dev.to/instant_games/fixed-timestep-game-loops-in-javascript-same-speed-on-60hz-and-120hz-screens-56im": {
+  "zh_title": "JavaScript 固定步长游戏循环：60Hz 与 120Hz 屏幕速度一致",
+  "zh_oneliner": "同一款 canvas 游戏在 120Hz 手机上会比 60Hz 笔记本快一倍，根源是一行按帧移动的代码，本文给出一个可直接套进多数 HTML5 游戏的小修复。",
+  "en_title": "Fixed Timestep Game Loops in JavaScript: Same Speed on 60Hz and 120Hz Screens",
+  "en_oneliner": "The same canvas game can run twice as fast on a 120Hz phone as on a 60Hz laptop, all because of one line that moves things per frame; this post shows a small fix you can drop into most HTML5 games."
+ },
+ "https://dev.to/xibbax/getting-a-painted-unity-webgl-game-from-308-s-to-3-s-of-waiting-12an": {
+  "zh_title": "手绘风 Unity WebGL 游戏加载等待从 30.8 秒压到 3 秒",
+  "zh_oneliner": "作者把手绘风 2.5D 平台游戏 Ochrebound 的冷启动等待从 30.8 秒压到 3 秒，分享了 Unity 6.6 WebGL 加载过程与主线程卡顿的优化思路。",
+  "en_title": "Getting a painted Unity WebGL game from 30.8 s to 3 s of waiting",
+  "en_oneliner": "The author cut the cold-start wait of Ochrebound, a hand-painted 2.5D platformer, from 30.8 seconds to 3 seconds, sharing how they optimized Unity 6.6 WebGL loading and main-thread stalls."
+ },
+ "https://aftermath.site/game-awards-2026-celebrities": {
+  "zh_title": "明星云集的 TGA 背后，游戏行业正在崩塌",
+  "zh_oneliner": "今年的 The Game Awards 请来了史上最豪华的明星阵容，却与行业大面积裁员倒闭形成刺眼反差，Aftermath 聊了这场盛典背后的尴尬。",
+  "en_title": "Geoff Keighley Hosts His Most Star-Studded Game Awards Yet As The Video Game Industry Collapses",
+  "en_oneliner": "This year's Game Awards brought out the most star-studded lineup yet, an uneasy contrast with an industry in collapse, and Aftermath looks at the awkwardness behind the show."
  }
 }
