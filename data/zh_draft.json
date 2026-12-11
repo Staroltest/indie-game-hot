@@ -50926,5 +50926,41 @@
   "zh_oneliner": "基岩版读不了 Java 版的地图 .dat 文件，这篇教程讲了如何把地图记录写进世界数据库、再把对应的填充地图放进物品栏来实现照片上图。",
   "en_title": "How to Put a Photo on Bedrock Edition Maps in 2026",
   "en_oneliner": "Bedrock Edition cannot read Java map .dat files — this tutorial explains how to write map records into the world database and place the matching filled maps to get a photo onto a map."
+ },
+ "https://dev.to/finnellis/tc-games-a-complete-guide-to-playing-android-games-on-pc-39lo": {
+  "zh_title": "TC Games：在 PC 上玩安卓游戏的完整指南",
+  "zh_oneliner": "不装模拟器也能在电脑上玩手游，TC Games 把真机画面投屏到 PC，用键鼠直接操控，适合想在桌面端体验手游的开发者参考。",
+  "en_title": "TC Games: A Complete Guide to Playing Android Games on PC",
+  "en_oneliner": "Play Android games on your PC without an emulator: TC Games mirrors your real phone to the desktop and lets you control it with keyboard and mouse."
+ },
+ "https://dev.to/rahul_s_f40cee43f54a2f60a/bookrpg-a-text-rpg-in-your-terminal-with-an-ai-game-master-that-remembers-3n1m": {
+  "zh_title": "BookRPG：终端里的文字 RPG，带一个记得住剧情的 AI 地下城主",
+  "zh_oneliner": "在终端里跑的文字 RPG，AI 地下城主会叙事、掷骰、扮演所有 NPC，还能记住跨场次的剧情，适合想做 AI 叙事实验的开发者看看。",
+  "en_title": "BookRPG – a text RPG in your terminal with an AI Game Master that remembers",
+  "en_oneliner": "A text RPG that runs in your terminal, where an AI Game Master narrates, rolls dice, plays every NPC, and remembers your campaign across sessions."
+ },
+ "https://www.gcores.com/articles/223413": {
+  "zh_title": "Pearl Abyss《红色沙漠：增强版》荣获2026年游戏大奖“最佳社区支持奖”",
+  "zh_oneliner": "《红色沙漠：增强版》拿下 TGA 最佳社区支持奖，评的是发售后的沟通、反馈采纳与持续更新，Pearl Abyss 的社区运营值得独立团队参考。",
+  "en_title": "Pearl Abyss's Crimson Desert: Enhanced Edition Wins Best Community Support at The Game Awards 2026",
+  "en_oneliner": "Crimson Desert: Enhanced Edition took Best Community Support at The Game Awards 2026, an award for post-launch communication, feedback, and updates — a useful reference for how Pearl Abyss runs its community."
+ },
+ "https://www.gcores.com/articles/223412": {
+  "zh_title": "《地铁2039》在TGA公布最新预告片",
+  "zh_oneliner": "《地铁2039》在 TGA 2026 放出实机预告，定于 2027 年 2 月 5 日登陆 PS5、Xbox 与 PC，刚宣布进厂压盘一周。",
+  "en_title": "Metro 2039 Reveals New Trailer at The Game Awards",
+  "en_oneliner": "Metro 2039 showed a new in-engine trailer at The Game Awards 2026 and launches February 5, 2027 on PS5, Xbox, and PC, a week after going gold."
+ },
+ "https://www.gcores.com/articles/223410": {
+  "zh_title": "《007 初露锋芒》开发者介绍1.4.0版本更新",
+  "zh_oneliner": "《007 初露锋芒》开发者在 TGA 介绍了 1.4.0 更新，不少内容直接来自玩家反馈，还加了可反复游玩的 Roguelite 战术模拟模式。",
+  "en_title": "007 First Light Developers Walk Through the 1.4.0 Update",
+  "en_oneliner": "The 007 First Light team walked through the 1.4.0 update at The Game Awards, with much of it driven by player feedback, plus a replayable roguelite tactical-sim mode."
+ },
+ "https://forum.cocos.org/t/topic/178395": {
+  "zh_title": "想着去小红书宣传一下自己的小游戏，结果被骂穿了",
+  "zh_oneliner": "一位开发者去小红书宣传自己的小游戏，结果被骂到躲回论坛哭，聊聊独立游戏宣发容易踩的坑。",
+  "en_title": "I Tried Promoting My Little Game on Xiaohongshu and Got Roasted",
+  "en_oneliner": "A developer tried promoting their small game on Xiaohongshu and got roasted so hard they retreated to the forum — a candid look at indie marketing pitfalls."
  }
 }
