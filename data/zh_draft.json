@@ -51022,5 +51022,23 @@
   "zh_oneliner": "作者为即将发售的《Grave Seasons》做了一个来源可查的独立粉丝指南，用 Next.js 静态导出部署在 Cloudflare Pages 上，手机与桌面端加载都极快。",
   "en_title": "Building a Fast, Ad-Free Static Fan Guide for Grave Seasons with Next.js",
   "en_oneliner": "The author built an independent, source-verified fan guide for Grave Seasons with Next.js static export on Cloudflare Pages, so every page loads almost instantly on mobile and desktop."
+ },
+ "https://dev.to/tyrboai/how-to-get-game-ready-assets-with-ai-without-stitching-ten-tools-together-4be2": {
+  "en_title": "How to get game-ready assets with AI, without stitching ten tools together",
+  "zh_title": "用 AI 做出能直接进游戏的美术资源，不用再拼十个工具",
+  "zh_oneliner": "图像模型吐出的图还不算游戏资源，文章讲如何用一条管线把风格统一、抠图、命名、接入引擎的“最后一公里”一次做完。",
+  "en_oneliner": "An image model's output isn't a game asset yet — this guide shows how a single pipeline handles the last mile: consistent style, cutouts, naming, and wiring assets straight into the engine."
+ },
+ "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision": {
+  "en_title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+  "zh_title": "等了 24 年，《辛普森一家：撞击逃逸》重制版真的来了，由动视的 Crash Team Racing 工作室操刀",
+  "zh_oneliner": "动视在 TGA 上宣布推出《辛普森一家：撞击逃逸》的现代重制版，结束了长达 24 年的传闻与取消担忧。",
+  "en_oneliner": "Activision announced a modern take on The Simpsons: Hit & Run at The Game Awards, ending 24 years of remake rumors and cancellation worries."
+ },
+ "https://www.gameres.com/901203870.html": {
+  "en_title": "Left 4 Dead fans rejoice! Back 4 Blood 2 debuts at TGA with huge maps and giant roaming bosses — Turtle Rock finally gets it",
+  "zh_title": "求生之路玩家狂喜！《喋血复仇2》带着大地图和巨型游荡boss亮相TGA，龟岩这次真的开窍了！",
+  "zh_oneliner": "Turtle Rock 在 TGA 2026 公布《喋血复仇2》，2027 年 5 月 27 日登陆多平台，UE5 打造动态大地图与巨型游荡 Boss，还支持自定义玩法与社区 Mod。",
+  "en_oneliner": "Turtle Rock revealed Back 4 Blood 2 at TGA 2026, launching May 27, 2027 on multiple platforms with UE5-powered dynamic maps, giant roaming bosses, custom gameplay options, and community mod support."
  }
 }

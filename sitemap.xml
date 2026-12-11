@@ -31,7 +31,6 @@
 <url><loc>https://indie-game-hot.pages.dev/topics/source-code.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/topics/case-study.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/topics/postmortem.html</loc><lastmod>2026-12-11</lastmod></url>
-<url><loc>https://indie-game-hot.pages.dev/items/530c16bbe3935a4432c8df296c6eb6073fd86c57.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/items/de7f5b4e4cc57711da242a6f0532393d946d9ed2.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/items/e339dc463b8d4af4ba8b9fae60915700883b8b9e.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/items/552c98faf428dd1dde51f367a69bf6f98e3c31f9.html</loc><lastmod>2026-11-11</lastmod></url>
@@ -7336,6 +7335,10 @@
 <url><loc>https://indie-game-hot.pages.dev/items/da913e7b3c37083e4f9f719cdeae24c0d7554937.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/items/f59a75cf810af0e5a0326f651b75dc61a1f76d9d.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/items/d4ac5d3851b621895a4056122a6c38bf12693391.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://indie-game-hot.pages.dev/items/6e5de37a136fd4d380d05f03bc924aada8f4606d.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://indie-game-hot.pages.dev/items/5bf551b7288d9d4bb966ed71c996e9c6220b3420.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://indie-game-hot.pages.dev/items/1e3b6304764161e3997e4051d0278a3f01abc029.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://indie-game-hot.pages.dev/items/7e371419c8ea9f8a2d3744adc1941ddf86cb027d.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/daily/2026-11-10.html</loc><lastmod>2026-11-10</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/daily/2026-11-11.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/daily/2026-11-12.html</loc><lastmod>2026-11-12</lastmod></url>
@@ -7375,8 +7378,6 @@
 <url><loc>https://indie-game-hot.pages.dev/weekly/2026-W50.html</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/monthly/2026-11.html</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/monthly/2026-12.html</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://indie-game-hot.pages.dev/items/8423161878181c815859be699fcea4df1d034c71.html</loc><lastmod>2026-12-11</lastmod></url>
-<url><loc>https://indie-game-hot.pages.dev/items/d5e8b0f9eb76da887d35e7d92a0a2e01465ec04b.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/all.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/hot.html</loc><lastmod>2026-12-11</lastmod></url>
@@ -7407,7 +7408,6 @@
 <url><loc>https://indie-game-hot.pages.dev/en/topics/source-code.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/topics/case-study.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/topics/postmortem.html</loc><lastmod>2026-12-11</lastmod></url>
-<url><loc>https://indie-game-hot.pages.dev/en/items/530c16bbe3935a4432c8df296c6eb6073fd86c57.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/items/de7f5b4e4cc57711da242a6f0532393d946d9ed2.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/items/e339dc463b8d4af4ba8b9fae60915700883b8b9e.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/items/552c98faf428dd1dde51f367a69bf6f98e3c31f9.html</loc><lastmod>2026-11-11</lastmod></url>
@@ -14712,6 +14712,10 @@
 <url><loc>https://indie-game-hot.pages.dev/en/items/da913e7b3c37083e4f9f719cdeae24c0d7554937.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/items/f59a75cf810af0e5a0326f651b75dc61a1f76d9d.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/items/d4ac5d3851b621895a4056122a6c38bf12693391.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://indie-game-hot.pages.dev/en/items/6e5de37a136fd4d380d05f03bc924aada8f4606d.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://indie-game-hot.pages.dev/en/items/5bf551b7288d9d4bb966ed71c996e9c6220b3420.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://indie-game-hot.pages.dev/en/items/1e3b6304764161e3997e4051d0278a3f01abc029.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://indie-game-hot.pages.dev/en/items/7e371419c8ea9f8a2d3744adc1941ddf86cb027d.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/daily/2026-11-10.html</loc><lastmod>2026-11-10</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/daily/2026-11-11.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/daily/2026-11-12.html</loc><lastmod>2026-11-12</lastmod></url>
@@ -14751,6 +14755,4 @@
 <url><loc>https://indie-game-hot.pages.dev/en/weekly/2026-W50.html</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/monthly/2026-11.html</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://indie-game-hot.pages.dev/en/monthly/2026-12.html</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://indie-game-hot.pages.dev/en/items/8423161878181c815859be699fcea4df1d034c71.html</loc><lastmod>2026-12-11</lastmod></url>
-<url><loc>https://indie-game-hot.pages.dev/en/items/d5e8b0f9eb76da887d35e7d92a0a2e01465ec04b.html</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
