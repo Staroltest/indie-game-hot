@@ -52228,5 +52228,65 @@
   "zh_oneliner": "GOG 冬季促销有 600 多款游戏售价不到 2 美元，看看低价策略如何拉动老游戏的长尾销量。",
   "en_title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
   "en_oneliner": "GOG’s Winter Sale puts more than 600 games under $2 — a look at how deep discounts drive long-tail sales for older titles."
+ },
+ "https://godotengine.org/article/godot-wild-jam-100": {
+  "zh_title": "Godot Wild Jam 第 100 届",
+  "zh_oneliner": "Godot Wild Jam 迎来第 100 届，创始人回顾了这场游戏创作马拉松从一句设想起步的历程。",
+  "en_title": "Godot Wild Jam #100",
+  "en_oneliner": "Godot Wild Jam reaches its 100th edition, with the jam's founder looking back at how it grew from a single idea."
+ },
+ "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend": {
+  "zh_title": "多位开发者在 The Game Awards 上呼吁支持巴勒斯坦，打破多年沉默",
+  "zh_oneliner": "多位开发者在今年 The Game Awards 上公开表达立场，Xbox 也回应了玩家抵制平台的呼吁，行业政治表态的风向正在变化。",
+  "en_title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
+  "en_oneliner": "Several developers spoke out at this year's Game Awards, and Xbox responded to a player boycott call, signaling a shift in how the industry handles political statements."
+ },
+ "https://www.indiedb.com/games/byzen-embers-of-revolution/news/thank-you-byzen-made-the-2026-indie-of-the-year-top-100": {
+  "zh_title": "感谢支持！《Byzen》入选 2026 年度独立游戏 Top 100",
+  "zh_oneliner": "《Byzen：革命余烬》凭借玩家投票入选 2026 年度独立游戏 Top 100，决赛投票现已开启。",
+  "en_title": "Thank you! Byzen made the 2026 Indie of the Year Top 100",
+  "en_oneliner": "Byzen: Embers of Revolution made the 2026 Indie of the Year Top 100 on player votes, and the final round of voting is now open."
+ },
+ "https://www.indiedb.com/games/before-dawn/news/before-dawn-gold-a-collapsing-hall-a-new-death-moment-and-a-hand-drawn-sketchbook": {
+  "zh_title": "《Before Dawn》黄金版：坍塌的大厅、全新的死亡瞬间与手绘素描本",
+  "zh_oneliner": "《Before Dawn》黄金版已登陆 Windows 与 Mac，第二章以坍塌与电梯收尾，死亡有了明确的演出时刻，素描本也改为手绘风格。",
+  "en_title": "Before Dawn Gold: a collapsing hall, a new death moment and a hand-drawn sketchbook",
+  "en_oneliner": "The Gold build of Before Dawn is out on Windows and Mac, with Chapter 2 ending in a collapse and an elevator ride, a clearer death moment, and a hand-drawn sketchbook."
+ },
+ "https://www.indiedb.com/games/prehistoric-hunt/news/game-update-0133-immersive-world-update": {
+  "zh_title": "《Prehistoric Hunt》0.133 更新：沉浸世界大升级",
+  "zh_oneliner": "0.133 更新带来尸体腐烂系统、更浓的环境氛围、恐龙音效与动画改进，以及更好的载具操控。",
+  "en_title": "Game Update 0.133 – Immersive World Update",
+  "en_oneliner": "Update 0.133 adds a corpse decay system, richer environmental atmosphere, improved dinosaur audio and animation, and better vehicle handling."
+ },
+ "https://dev.to/qmmughal/i-gave-gpt-63-astra-a-simple-instruction-4f5b": {
+  "zh_title": "我只给 GPT-6.3 Astra 写了一句话指令，它就做出了一个 3D 无人机训练游戏",
+  "zh_oneliner": "一句“做个无人机训练游戏”的提示词，生成了一个完整的 3D 无人机训练游戏，作者展示了一句话 AI 做游戏的现状。",
+  "en_title": "I gave GPT-6.3 Astra a simple instruction",
+  "en_oneliner": "One prompt — \"build a game for training drone\" — produced a complete 3D drone training game, showing what one-shot AI game generation looks like today."
+ },
+ "https://dev.to/ronildosouza/monogame-387-preview-release-2a78": {
+  "zh_title": "MonoGame 3.8.7 预览版发布",
+  "zh_oneliner": "MonoGame 3.8.7 预览版带来万众期待的 Web 平台支持，游戏可用 C# 与 .NET 直接跑在浏览器里，同时还公开了 MonoGame Hub 与着色器管线预览。",
+  "en_title": "MonoGame 3.8.7 Preview Release",
+  "en_oneliner": "The MonoGame 3.8.7 preview brings the long-awaited Web platform, letting games run in the browser with C# and .NET, plus a public MonoGame Hub and a shader pipeline preview."
+ },
+ "https://dev.to/zeusyo369commits/selling-in-game-items-for-usdt-in-a-unity-webgl-build-and-granting-them-safely-1e6b": {
+  "zh_title": "在 Unity WebGL 构建中用 USDT 卖游戏内道具，并安全发放",
+  "zh_oneliner": "这篇教程讲如何在 Unity WebGL 游戏里接入 USDT 支付并安全发放道具，作者同时披露自己就是文中所用支付服务的开发者。",
+  "en_title": "Selling in-game items for USDT in a Unity WebGL build (and granting them safely)",
+  "en_oneliner": "A tutorial on accepting USDT payments and safely granting items in a Unity WebGL build, with the author disclosing they build the payment service used in it."
+ },
+ "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players": {
+  "zh_title": "《Sea of Sorrow》把《丝之歌》送回 Steam 榜首，补丁日同时在线超 25 万",
+  "zh_oneliner": "免费大型更新《Sea of Sorrow》上线当天，《丝之歌》同时在线玩家突破 25 万，重回 Steam 热门榜。",
+  "en_title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+  "en_oneliner": "The free Sea of Sorrow update pushed Silksong past 250,000 concurrent players on patch day, returning it to the top of the Steam charts."
+ },
+ "https://www.blendernation.com/2026/12/11/from-intact-house-to-ruin-with-geometry-nodes-in-blender": {
+  "zh_title": "用几何节点把完好的房子变成废墟",
+  "zh_oneliner": "Timberwright 用同一套几何节点生成器，把半木结构房屋从完好做到废墟，四个破损阶段由损伤种子决定断裂位置。",
+  "en_title": "From intact house to ruin with Geometry Nodes in Blender",
+  "en_oneliner": "Timberwright turns a half-timbered house from intact to ruined with a single Geometry Nodes generator, with four wear stages and a damage seed deciding where it breaks."
  }
 }
