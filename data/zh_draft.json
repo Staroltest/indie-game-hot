@@ -51346,5 +51346,41 @@
   "zh_oneliner": "《Persona 6》意外现身 The Game Awards，预告片极短、主角首次露面，大部分时间留给了系列 30 周年音乐演出。",
   "en_title": "Persona 6 Shows Off Its New Protagonist In A Brief Teaser",
   "en_oneliner": "Persona 6 made a surprise appearance at The Game Awards with a very brief teaser revealing its new protagonist, framed by a 30th-anniversary musical performance."
+ },
+ "https://80.lv/articles/ubisoft-s-skull-and-bones-deluxe-edition-is-free-on-epic-games-store": {
+  "zh_title": "育碧《碧海黑帆》豪华版 Epic 限时免费领取",
+  "zh_oneliner": "育碧海盗题材游戏《碧海黑帆》豪华版在 Epic 商城开启 12 月限时免费领取，独立开发者可以留意这种限时免费发行的打法。",
+  "en_title": "Ubisoft's Skull and Bones Deluxe Edition Is Free on Epic Games Store",
+  "en_oneliner": "Ubisoft's pirate game Skull and Bones Deluxe Edition is free for a limited time on the Epic Games Store this December — a useful case study in free giveaways and limited-time promotion."
+ },
+ "https://www.yystv.cn/p/14741": {
+  "zh_title": "一场420万美元的比赛，与SNK玩家的30年",
+  "zh_oneliner": "游研社回顾 SNK 格斗玩家三十年与一场 420 万美元奖金的比赛，讲电竞赛事如何把老玩家社群凝聚成跨越国界的共同记忆。",
+  "en_title": "A $4.2 Million Tournament and 30 Years with SNK Players",
+  "en_oneliner": "Yystv looks back on thirty years of SNK fighting-game players and a $4.2 million tournament, showing how esports events bind a veteran community across borders."
+ },
+ "https://dev.to/no_momo/what-does-progress-actually-mean-in-a-game-port-project-bed": {
+  "zh_title": "游戏移植项目里，“有进展”到底意味着什么？",
+  "zh_oneliner": "一篇移植开发手记：能进主菜单、能跑能跳，未必等于移植真正接近完成，作者拆解了移植进度该如何衡量。",
+  "en_title": "What Does Progress Actually Mean in a Game Port Project?",
+  "en_oneliner": "A porting dev diary on what progress really means in a game port project — reaching the main menu and moving around does not necessarily mean the port is nearly done."
+ },
+ "https://www.nintendolife.com/news/2026/12/sea-of-stars-devs-next-game-is-a-nostalgic-throwback-to-n64-3d-adventures": {
+  "zh_title": "《星之海》开发商新作致敬 N64 时代 3D 冒险游戏",
+  "zh_oneliner": "Sabotage 工作室继《信使》《星之海》之后，把怀旧目光投向 N64 时代的 3D 冒险游戏，新作延续了工作室的复古路线。",
+  "en_title": "Sea Of Stars Dev's Next Game Is A Nostalgic Throwback To N64 3D Adventures",
+  "en_oneliner": "After The Messenger and Sea of Stars, Sabotage Studio turns its nostalgic eye to N64-era 3D adventure games with its next title."
+ },
+ "https://mobilegamer.biz/new-game-digest-lost-order-silver-palace-another-new-century-beta-dispatch-bugsnax-gothic-ii-more": {
+  "zh_title": "本周新游速览：《失落秩序》《银宫》等多款新游与测试动态",
+  "zh_oneliner": "本周移动新游汇总：Lost Order、Silver Palace 等新作与多款游戏的测试消息，附带腾讯 AI 做游戏应用与中国区《饥荒》新作等动态。",
+  "en_title": "New game digest: Lost Order, Silver Palace, another new Century beta, Dispatch, Bugsnax, Gothic II, more",
+  "en_oneliner": "This week's mobile new-game round-up covers Lost Order, Silver Palace and more, plus new betas, Tencent's AI game-making app and a China-only Don't Starve launch."
+ },
+ "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan": {
+  "zh_title": "几分钟写出设计文档，再花几小时修：两家约旦工作室谈如何真正用好 AI",
+  "zh_oneliner": "两家约旦工作室分享 AI 落地经验：AI 几分钟能写出设计文档，但修补要花几小时，关键在于找到真正省力的用法。",
+  "en_title": "A design document in minutes, then hours of fixes: What two Jordanian studios learned about getting value from AI",
+  "en_oneliner": "Two Jordanian studios share what they learned about getting real value from AI: an agent can draft a design document in minutes, but fixing it takes hours."
  }
 }
