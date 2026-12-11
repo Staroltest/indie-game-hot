@@ -49882,5 +49882,65 @@
   "zh_oneliner": "科乐美宣布《恶魔城：贝尔蒙特的诅咒》将迎来 1.1.5 版更新，Switch 等平台即将上线，复古系列的持续维护值得关注。",
   "en_title": "Castlevania: Belmont's Curse Update Announced (Version 1.1.5)",
   "en_oneliner": "Konami has announced version 1.1.5 for Castlevania: Belmont’s Curse, coming soon to Switch and other platforms — a small but steady update for the retro revival series."
+ },
+ "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1130-1206-part1": {
+  "zh_title": "itch 一周游戏汇：11月30日-12月6日（上）",
+  "zh_oneliner": "每周盘点 itch.io 上可免费网页试玩的新游戏，本期收录模拟清洁、解谜等数款小品，适合快速找灵感和参考玩法。",
+  "en_title": "itch.io Weekly Game Roundup: Nov 30–Dec 6 (Part 1)",
+  "en_oneliner": "A weekly roundup of free, browser-playable new games on itch.io, covering this week's small simulation and puzzle picks — handy for quick inspiration and mechanic references."
+ },
+ "https://www.gcores.com/articles/223370": {
+  "zh_title": "《星际迷航：航海家号 - 穿越未知》最终扩展通行证 DLC 今日上线",
+  "zh_oneliner": "《星际迷航：航海家号》扩展通行证最后一款 DLC“Year of Hell”上线，登陆 PC 与主机，Switch 2 版 12 月 28 日推出，本体同步七折。",
+  "en_title": "Star Trek: Voyager – Across the Unknown Final Season Pass DLC 'Year of Hell' Launches Today",
+  "en_oneliner": "The final DLC in the Star Trek: Voyager – Across the Unknown season pass, 'Year of Hell,' is out now on PC and consoles, with the Switch 2 version arriving December 28 and the base game 30% off."
+ },
+ "https://www.gcores.com/articles/223368": {
+  "zh_title": "《光环：闪点》桌游中文版众筹开启",
+  "zh_oneliner": "官方授权的《光环》微缩模型战棋桌游中文版开启众筹，支持 2 人对战，指挥斯巴达小队在桌面上打遭遇战。",
+  "en_title": "Halo: Flashpoint Board Game Chinese Edition Crowdfunding Now Live",
+  "en_oneliner": "The officially licensed Halo miniature skirmish board game launches its Chinese edition crowdfunding, built around two-player Spartan squad battles on the tabletop."
+ },
+ "https://dev.to/youngjae_lee_8f1bb0f8ded9/i-built-a-camera-motion-game-for-my-family-because-nex-playground-costs-299-89year-50p": {
+  "zh_title": "嫌 Nex Playground 太贵，我给家人做了个体感相机游戏",
+  "zh_oneliner": "作者嫌 Nex Playground 主机加年费太贵，索性自己做了一款用摄像头捕捉动作的家庭体感游戏 XK Cube，分享了从零搭建的思路。",
+  "en_title": "I built a camera motion game for my family because Nex Playground costs $299 + $89/year",
+  "en_oneliner": "Faced with a $299 box plus an $89 yearly subscription, the author built XK Cube, a camera-based motion game for the family, and shares how he put it together from scratch."
+ },
+ "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-update-you-only-live-once": {
+  "zh_title": "《007 First Light》推出免费 DLC 更新“你只有一次生命”",
+  "zh_oneliner": "IO Interactive 为《007 First Light》推出免费 DLC 更新“You Only Live Once”，本作将于明年 3 月登陆 Switch 2。",
+  "en_title": "007 First Light Unveils Free DLC Update 'You Only Live Once'",
+  "en_oneliner": "IO Interactive rolls out a free 'You Only Live Once' DLC update for 007 First Light, which arrives on Switch 2 next March."
+ },
+ "https://devgamm.com/2026/12/11/sponsor-or-exhibit-at-devgamm": {
+  "zh_title": "如何在 DevGAMM 上赞助或参展",
+  "zh_oneliner": "DevGAMM 官方指南，讲清楚赞助与参展的流程、适合对接的人群，帮想去现场谈合作的团队少走弯路。",
+  "en_title": "How to sponsor or exhibit at DevGAMM",
+  "en_oneliner": "DevGAMM's official guide to sponsoring or exhibiting, covering the process and who you'll meet, so teams heading to the event can plan their outreach."
+ },
+ "https://devgamm.com/2026/12/11/who-comes-to-devgamm-decision-makers-business-types": {
+  "zh_title": "谁会去 DevGAMM？按届次看参会人群构成",
+  "zh_oneliner": "以里斯本 2026 为例拆解 DevGAMM 的参会人群：1052 人来自 55 个国家，其中 473 位决策者、407 家公司，帮参展方判断值不值得去。",
+  "en_title": "Who comes to DevGAMM? The audience by edition",
+  "en_oneliner": "A breakdown of DevGAMM's audience by edition: Lisbon 2026 drew 1,052 attendees from 55 countries, including 473 decision-makers from 407 companies, to help exhibitors judge whether it's worth going."
+ },
+ "https://devgamm.com/2026/12/11/find-clients-game-services-devgamm-lisbon-2025": {
+  "zh_title": "在 DevGAMM 上为游戏服务找客户",
+  "zh_oneliner": "面向卖游戏服务的工作室，讲怎么在 DevGAMM 上把目标客户排进会面清单、提前约到关键人。",
+  "en_title": "Finding clients for game services at DevGAMM",
+  "en_oneliner": "For studios selling game services, a guide to lining up target clients at DevGAMM and getting the right people onto your meeting list."
+ },
+ "https://devgamm.com/2026/12/11/book-meetings-in-advance-at-devgamm-lisbon": {
+  "zh_title": "参会前如何用 MeetToMatch 提前约好会面",
+  "zh_oneliner": "先列出想见的人、再确认通行证权限，DevGAMM 官方分享的 MeetToMatch 会前约会面实操方法。",
+  "en_title": "How to plan your MeetToMatch meetings before a conference",
+  "en_oneliner": "Start with the people you want to meet, then check what your pass allows — DevGAMM's practical guide to booking MeetToMatch meetings before the conference."
+ },
+ "https://devgamm.com/2026/12/11/meet-publishers-without-a-paid-stand-devgamm": {
+  "zh_title": "不买展位也能在 DevGAMM 上见到发行商",
+  "zh_oneliner": "不买展位也能约到发行商：DevGAMM 官方以里斯本 2026 为例，介绍提前预约会面等几种低成本对接方式。",
+  "en_title": "How to meet publishers at DevGAMM without buying a stand",
+  "en_oneliner": "You don't need a stand to meet publishers at DevGAMM — the official guide covers advance meeting bookings and other low-cost options, using Lisbon 2026 as the example."
  }
 }
