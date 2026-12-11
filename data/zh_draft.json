@@ -52138,5 +52138,23 @@
   "zh_oneliner": "软启动常败在埋点混乱上：作者分享如何提前规划事件命名与口径，让上线三周后打开看板时每个数字都能回答一个具体问题。",
   "en_title": "Writing an Analytics Event Plan for a Unity Game Before a US Soft Launch",
   "en_oneliner": "Most soft launches fail on messy analytics: plan your Unity game's event names and definitions before the US soft launch so every dashboard number answers a real question."
+ },
+ "https://dev.to/justatech/running-nitrogen-ai-on-windows-11-from-dependency-fixes-to-anti-cheat-realities-5hfc": {
+  "zh_title": "在 Windows 11 上跑通 NitroGen AI：从依赖修复到反作弊现实",
+  "zh_oneliner": "独立开发者手记：把 NVIDIA 开源视觉动作模型 NitroGen 接进 Windows 11 游戏进程的完整踩坑记录，涵盖依赖冲突、ZeroMQ 端口占用与反作弊 DLL 注入的取舍。",
+  "en_title": "Running NitroGen AI on Windows 11: From Dependency Fixes to Anti-Cheat Realities",
+  "en_oneliner": "An indie developer's hands-on walkthrough of wiring NVIDIA's open-source NitroGen vision-action model into a Windows 11 game process, covering dependency conflicts, ZeroMQ port clashes, and the trade-offs of anti-cheat DLL injection."
+ },
+ "https://www.pcgamer.com/games/action/silksong-squib-jig-locations": {
+  "zh_title": "《丝之歌》全部 Squib Jig 位置",
+  "zh_oneliner": "一份收集指南，标出《空洞骑士：丝之歌》里散落在各岛屿上的全部 Squib Jig 怪虫位置，方便想全收集的玩家按图索骥。",
+  "en_title": "All Silksong Squib Jig locations",
+  "en_oneliner": "A collectible guide mapping every Squib Jig bug location across the islands of Hollow Knight: Silksong, for completionists tracking them all down."
+ },
+ "https://developers.meta.com/vr/blog/meet-the-winners-meta-vr-start-developer-competition-2026": {
+  "zh_title": "2026 Meta VR Start 开发者大赛获奖作品揭晓",
+  "zh_oneliner": "本届 VR Start 大赛的获奖名单出炉，入选作品涵盖空中画符施法、从纸面捏出格斗家等手势交互玩法，值得 VR 开发者借鉴创意。",
+  "en_title": "Meet the Winners of the Meta VR Start Developer Competition 2026",
+  "en_oneliner": "The winners of this year's VR Start competition are out, with entries spanning air-drawn spellcasting, fighters pinched off a sketched page, and other hand-tracking ideas worth borrowing."
  }
 }
