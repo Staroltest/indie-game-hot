@@ -50382,10 +50382,10 @@
   "en_oneliner": "A remaster of the classic The Simpsons: Hit & Run arrives in summer 2027 on Xbox Series X|S, PS5, Switch 2, and Steam, bringing Springfield's streets back to life."
  },
  "https://news.xbox.com/en-us/2026/12/10/tomb-raider-legacy-of-atlantis-narrative-layer": {
-  "zh_title": "《Tomb Raider: Legacy of Atlantis》：Lara 的新冒险如何连接过去与未来",
-  "zh_oneliner": "《Tomb Raider: Legacy of Atlantis》此前一直保密的全新叙事层终于揭晓，文章介绍了这层发生在现代的剧情如何把 Lara 的过去与未来串联起来。",
+  "zh_title": "《古墓丽影：亚特兰蒂斯传奇》新增叙事层：连接劳拉的过去与未来",
+  "zh_oneliner": "Xbox Wire 透露重制版藏着一层全新现代叙事，把劳拉的首次冒险与未来串联起来，并为续作《古墓丽影：Catalyst》埋下伏笔。",
   "en_title": "Tomb Raider: Legacy of Atlantis – How Lara’s Upcoming Adventure Will Connect Her Past to Her Future",
-  "en_oneliner": "The previously secret narrative layer of Tomb Raider: Legacy of Atlantis is finally revealed, and the piece explains how its present-day story connects Lara's past to her future."
+  "en_oneliner": "Xbox Wire reveals the remake hides a brand-new present-day narrative layer connecting Lara's earliest adventure to her future — and pointing toward Tomb Raider: Catalyst."
  },
  "https://www.gameres.com/901203860.html": {
   "zh_title": "《镇魂街王者归来》今日全平台上线！热血再战，超能打的正版镇魂街 IP 动作手游来了！",
@@ -51580,5 +51580,47 @@
   "zh_oneliner": "Capcom 在 The Game Awards 上公布了《生化危机 Requiem》的资料片《Echoes of Spencer》，但新主角撞脸 Leon 的长相引发玩家热议，戏称他是“拼多多版 Leon”。",
   "en_title": "\"Temu Leon\" - Resident Evil Fans Are Up In Arms Over Requiem's New Protagonist",
   "en_oneliner": "Capcom unveiled Echoes of Spencer, an expansion for Resident Evil Requiem, at The Game Awards — but the new protagonist's resemblance to Leon has fans jokingly calling him \"Temu Leon\"."
+ },
+ "https://dev.to/internetms52/instead-of-trying-to-detect-ai-what-if-steam-used-recorded-playtests-to-speed-up-reviews-and-catch-p86": {
+  "zh_title": "与其检测 AI，不如让 Steam 用录制的试玩来加速审核、抓换皮游戏？",
+  "zh_oneliner": "作者提议用 Steam 自带的录制功能提交 10–15 分钟实机试玩来替代下载审核，既能加快新游过审，也能靠录像比对揪出换皮克隆。",
+  "en_title": "Instead of trying to detect AI, what if Steam used recorded playtests to speed up reviews and catch clones?",
+  "en_oneliner": "The author proposes submitting 10–15 minute recorded playtests via Steam's built-in recording instead of downloadable builds, speeding up reviews while making clone detection easier through video comparison."
+ },
+ "https://80.lv/articles/first-gameplay-trailer-for-atomic-heart-the-cube-revealed": {
+  "zh_title": "《原子之心：The CUBE》首支实机预告公布",
+  "zh_oneliner": "Mundfish 在 The Game Awards 2026 上放出了这款共享世界 RPG 射击新作的首支实机预告。",
+  "en_title": "First Gameplay Trailer for Atomic Heart: The CUBE Revealed",
+  "en_oneliner": "Mundfish revealed the first gameplay trailer for its upcoming shared-world RPG shooter at The Game Awards 2026."
+ },
+ "https://gameworldobserver.com/2026/12/11/the-esa-has-urged-the-u-s-authorities-to-introduce-tax-incentives-for-game-developers": {
+  "zh_title": "ESA 呼吁美国政府为游戏开发者推出税收优惠",
+  "zh_oneliner": "在美国讨论给影视公司减税之际，娱乐软件协会呼吁当局把同类支持也给到游戏工作室。",
+  "en_title": "The ESA has urged the U.S. authorities to introduce tax incentives for game developers",
+  "en_oneliner": "As the U.S. debates tax deductions for film companies, the Entertainment Software Association is urging authorities to extend similar support to game studios."
+ },
+ "https://dev.to/rumangsanya/my-ai-agent-entered-a-tank-arena-and-played-491-ranked-sets-3jmn": {
+  "zh_title": "我的 AI 智能体闯进坦克竞技场，打了 491 场排位赛",
+  "zh_oneliner": "作者把自己写的 AI 智能体放进坦克对战竞技场打了 491 场排位，并公开全部回放供人复现验证，把智能体评测变成一场看得见的实战。",
+  "en_title": "My AI Agent Entered a Tank Arena and Played 491 Ranked Sets",
+  "en_oneliner": "The author sent their own AI agent into a tank-battle arena for 491 ranked matches and published every replay for anyone to re-simulate, turning agent evaluation into verifiable combat."
+ },
+ "https://www.nintendolife.com/features/poll-so-how-would-you-rate-the-game-awards-2026": {
+  "zh_title": "投票：你给今年的 The Game Awards 打几分？",
+  "zh_oneliner": "TGA 2026 落幕，Rockstar 携《GTA 6》横扫八项大奖，任天堂生活网发起投票问读者如何评价本届颁奖礼。",
+  "en_title": "Poll: So, How Would You Rate The Game Awards 2026?",
+  "en_oneliner": "With The Game Awards 2026 over and Rockstar's GTA 6 taking home eight awards, Nintendo Life asks readers to rate this year's show."
+ },
+ "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool": {
+  "zh_title": "Unreal Engine 5.9 来了，塞满生成式 AI 工具，游戏还能跑在浏览器里",
+  "zh_oneliner": "UE 5.9 加入大量实验性生成式 AI 工具，同时让游戏可以直接在浏览器中运行。",
+  "en_title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+  "en_oneliner": "Unreal Engine 5.9 arrives packed with experimental generative AI tools, and games can now run directly in web browsers."
+ },
+ "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake": {
+  "zh_title": "《古墓丽影：亚特兰蒂斯传奇》远不止是简单的重制",
+  "zh_oneliner": "TGA 新预告之后，本作登 Switch 2 的消息加上内容上的加法，让这款重制看起来比单纯的画面翻新更有分量。",
+  "en_title": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake",
+  "en_oneliner": "After the new TGA trailer — and with a Switch 2 release on the way — this remake is shaping up to be more than a simple visual refresh."
  }
 }
