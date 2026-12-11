@@ -51118,5 +51118,47 @@
   "zh_oneliner": "作者把自己日常用的 Blender 饼状菜单分享了出来，四个径向菜单挂在鼠标按键下，拖动或滚动就能调数值，全程不用离开视口。",
   "en_title": "Maltese Studios Pie Menu: four radial menus for everyday Blender work",
   "en_oneliner": "The author shares the pie menu he built for his own Blender workflow — four radial menus under the mouse buttons that adjust values while you drag or scroll, without leaving the viewport."
+ },
+ "https://80.lv/articles/injustice-3-is-coming-10-years-after-the-previous-installment": {
+  "zh_title": "《不义联盟 3》来了，距离上一作已有 10 年",
+  "zh_oneliner": "NetherRealm 在 The Game Awards 2026 上公布了这款超级英雄动作对战新作，时隔十年重启系列。",
+  "en_title": "Injustice 3 Is Coming 10 Years After the Previous Installment",
+  "en_oneliner": "NetherRealm announced the superhero action PvP sequel at The Game Awards 2026, reviving the series a decade after the previous entry."
+ },
+ "https://80.lv/articles/nvidia-cuts-jensen-huang-s-salary-to-usd1-after-his-reinstatement": {
+  "zh_title": "黄仁勋复职后，英伟达把他的年薪砍到 1 美元",
+  "zh_oneliner": "英伟达在公布季度财报的同时宣布，复职后的黄仁勋年薪降至 1 美元。",
+  "en_title": "NVIDIA Cuts Jensen Huang's Salary to $1 After His Reinstatement",
+  "en_oneliner": "NVIDIA announced alongside its quarterly results that Jensen Huang's salary has been cut to $1 following his reinstatement."
+ },
+ "https://dev.to/ilya_iluhinanisimov_75/one-ruleset-two-languages-how-my-hex-strategy-game-verifies-games-the-server-never-saw-3667": {
+  "zh_title": "一套规则、两种语言：我的六边形策略游戏如何校验服务器没见过的对局",
+  "zh_oneliner": "作者分享了免费回合制六边形策略游戏 Hexagon 的做法：用同一套规则在两种语言里实现，让服务器能验证它从未见过的对局。",
+  "en_title": "One ruleset, two languages: how my hex strategy game verifies games the server never saw",
+  "en_oneliner": "The author of free turn-based hex strategy game Hexagon explains how one ruleset implemented in two languages lets the server verify games it never saw."
+ },
+ "https://dev.to/seoulsmith/hiding-players-among-npcs-so-well-that-even-cheaters-cant-tell-oib": {
+  "zh_title": "把玩家藏进 NPC 堆里，连作弊者都分辨不出来",
+  "zh_oneliner": "作者拆解了 Roblox 隐藏身份游戏 Class Snitch 的设计：一名老师要在 32 名学生中找出混在 NPC 里的真人玩家。",
+  "en_title": "Hiding players among NPCs so well that even cheaters can't tell",
+  "en_oneliner": "The author breaks down Class Snitch, a Roblox hidden-role game where a teacher must spot real players hiding among NPC students in a class of 32."
+ },
+ "https://dev.to/lancer0076/local-24b-as-corrector-verifier-under-a-senior-cloud-supervisor-3-tier-game-ai-zero-restart-5gkj": {
+  "zh_title": "本地 24B 模型当校对员、云端大模型当主管：三层游戏 AI 与 Unity 零重启热重载",
+  "zh_oneliner": "作者用本地 24B 模型做校对与验证、云端模型做主管的三层架构驱动《RimWorld》的 AI，并实现 Unity/Mono C# 代码零重启热重载。",
+  "en_title": "Local 24B as Corrector & Verifier Under a Senior Cloud Supervisor: 3-Tier Game AI + Zero-Restart Unity/Mono C# Hot-Reload",
+  "en_oneliner": "The author drives RimWorld's AI with a three-tier setup — a local 24B model as corrector and verifier under a senior cloud supervisor — plus zero-restart Unity/Mono C# hot-reload."
+ },
+ "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals": {
+  "zh_title": "汇总：The Game Awards 2026 公布的全部内容与 Switch 2 新消息",
+  "zh_oneliner": "汇总 The Game Awards 2026 的所有公布与奖项，包括 Switch 2 相关的新作揭晓。",
+  "en_title": "Round Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
+  "en_oneliner": "A roundup of every announcement and award from The Game Awards 2026, including all the Switch 2 reveals."
+ },
+ "https://www.pocketgamer.biz/everything-you-need-to-know-about-pg-connects-london-2027": {
+  "zh_title": "PG Connects London 2027 参会指南：你需要知道的一切",
+  "zh_oneliner": "PG Connects London 将于 2027 年 1 月 18 日至 19 日举行，指南汇总了这场手游行业大会的日程与参会信息。",
+  "en_title": "Everything you need to know about PG Connects London 2027",
+  "en_oneliner": "PG Connects London returns on January 18–19, 2027, and this guide covers everything attendees need to know about the mobile games conference."
  }
 }
