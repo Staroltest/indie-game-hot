@@ -52156,5 +52156,59 @@
   "zh_oneliner": "本届 VR Start 大赛的获奖名单出炉，入选作品涵盖空中画符施法、从纸面捏出格斗家等手势交互玩法，值得 VR 开发者借鉴创意。",
   "en_title": "Meet the Winners of the Meta VR Start Developer Competition 2026",
   "en_oneliner": "The winners of this year's VR Start competition are out, with entries spanning air-drawn spellcasting, fighters pinched off a sketched page, and other hand-tracking ideas worth borrowing."
+ },
+ "https://dev.to/ggamehost/running-an-unturned-dedicated-server-7-things-to-set-up-before-your-friends-join-29m9": {
+  "zh_title": "开设 Unturned 专属服务器：好友加入前要做好的 7 件事",
+  "zh_oneliner": "从服务器代码、存档防回滚到 Mod 列表同步，手把手讲清自建 Unturned 服务器最容易踩的七个坑。",
+  "en_title": "Running an Unturned Dedicated Server: 7 Things to Set Up Before Your Friends Join",
+  "en_oneliner": "From server codes and save rollback protection to syncing mod lists, a hands-on rundown of the seven pitfalls to avoid when running your own Unturned dedicated server."
+ },
+ "https://dev.to/cocogts24/i-built-a-console-style-game-launcher-for-windows-that-reads-10-stores-without-any-api-31c1": {
+  "zh_title": "我做了一个主机风格的 Windows 游戏启动器，不用任何 API 就能读取 10 个商店",
+  "zh_oneliner": "作者自研的免费启动器 Nova 把散落在十个平台的游戏收进同一个主机式界面，并详解了它不用官方 API 是如何找到这些游戏的。",
+  "en_title": "I built a console-style game launcher for Windows that reads 10 stores without any API",
+  "en_oneliner": "The author built Nova, a free launcher that gathers games from ten stores into one console-style interface, and explains how it finds them without using any official API."
+ },
+ "https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026": {
+  "zh_title": "The Game Awards 2026 最佳新游揭晓汇总",
+  "zh_oneliner": "盘点本届 TGA 上最值得关注的新作揭晓，包括 BioShock 新作、Injustice 3 等重磅消息。",
+  "en_title": "Best New Game Reveals From The Game Awards 2026",
+  "en_oneliner": "A roundup of the most notable new game reveals from this year's show, including a new BioShock, Injustice 3, and more."
+ },
+ "https://dev.to/idlecultivation/cultivation-rpg-development-one-ask-at-a-time-jd8": {
+  "zh_title": "修仙 RPG 开发日志：一次只回应一个需求",
+  "zh_oneliner": "一天三十次提交全围绕玩家体验打磨：作者复盘修仙 RPG 是如何把商店入口、赛季内容摆放等细节逐一落到实处的。",
+  "en_title": "Cultivation rpg development, one ask at a time",
+  "en_oneliner": "Thirty commits in a day, all about the player experience: the author walks through how the cultivation RPG polished details like the shop entrance and season content placement."
+ },
+ "https://dev.to/seoyunstudio/building-a-deduction-game-where-every-clue-is-a-paper-record-one-html-file-no-server-31e4": {
+  "zh_title": "做一款推理游戏：所有线索都是纸质记录，一个 HTML 文件、不用服务器",
+  "zh_oneliner": "把全部事实做成桌面上的纸质文档、让难度来自交叉比对，作者详解如何用单个 HTML 文件实现两款这样的推理游戏。",
+  "en_title": "Building a deduction game where every clue is a paper record — one HTML file, no server",
+  "en_oneliner": "Every fact is a paper document on the desk and the challenge is cross-referencing them — the author explains how two such deduction games were built as single HTML files."
+ },
+ "https://dev.to/magickingdom33/gable-guardians-revisited-whats-next-for-gable-115g": {
+  "zh_title": "Gable Guardians 回顾：$GABLE 接下来会怎样？",
+  "zh_oneliner": "一篇关于 Solana 链上像素风 MMORPG Gable Guardians 的独立分析，梳理它自 10 月以来的进展与现状。",
+  "en_title": "Gable Guardians Revisited: What's Next for $GABLE?",
+  "en_oneliner": "An independent look at Gable Guardians, a pixel-art MMORPG on Solana, recapping its progress and current state since October."
+ },
+ "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift": {
+  "zh_title": "Silksong 里如何抵达 Gamorga",
+  "zh_oneliner": "指引玩家登上雷电环绕的岛屿，找到 Gamorga 所在之处。",
+  "en_title": "How to reach Gamorga in Silksong",
+  "en_oneliner": "A guide to landing on the lightning-wracked island and finding Gamorga."
+ },
+ "https://newsletter.gamediscover.co/p/surveying-which-steam-games-players": {
+  "zh_title": "调查：玩家会在 Steam 上送哪些游戏，又是为什么？",
+  "zh_oneliner": "一份关于 Steam 赠礼行为的调查：玩家送游戏的动机是什么，哪些游戏最常被当作礼物。",
+  "en_title": "Surveying which Steam games players gift, and why!",
+  "en_oneliner": "A survey of Steam gifting behavior: what motivates players to gift games, and which titles get gifted most."
+ },
+ "https://aftermath.site/podcasts/game-awards-2026-aftermath-hours": {
+  "zh_title": "我们刚编出来的超具体 Game Awards 奖项，获奖者全名单",
+  "zh_oneliner": "Aftermath 主播们自设了一批极其细分的虚构 Game Awards 奖项，并一本正经地颁给了获奖者。",
+  "en_title": "All The Winners Of The Hyper-Specific Game Awards Categories We Just Made Up",
+  "en_oneliner": "The Aftermath hosts invent a set of hyper-specific imaginary Game Awards categories and hand out the trophies in earnest."
  }
 }
