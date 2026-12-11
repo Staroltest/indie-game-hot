@@ -52108,5 +52108,35 @@
   "zh_oneliner": "在 Sharpshoal Reef 敲响四口钟，即可解开《丝之歌》“海洋之力”谜题。",
   "en_title": "How to complete Strength of the Sea in Silksong",
   "en_oneliner": "Ring all four bells across Sharpshoal Reef to solve Silksong’s “Strength of the Sea” riddle."
+ },
+ "https://www.indiedb.com/games/unmortal/news/unmortal-makes-the-indiedb-top-100-of-2026": {
+  "zh_title": "《Unmortal》入选 2026 年 IndieDB 百强",
+  "zh_oneliner": "以基督教地狱为背景的第三人称动作 Roguelike《Unmortal》凭借玩家投票入选 IndieDB 2026 年度独立游戏百强，最终轮投票开放至 12 月 20 日。",
+  "en_title": "Unmortal makes the IndieDB Top 100 of 2026",
+  "en_oneliner": "Unmortal, a third-person action roguelike set in the Christian Hell, made IndieDB's Indie of the Year 2026 Top 100 on community votes, with the final round open until December 20."
+ },
+ "https://dev.to/engkusgood/zenit9980-armor-my-battletraining-bot-won-in-simulation-and-finished-313th-of-401-1hc3": {
+  "zh_title": "zenit9980-armor：我的 battle.training 机器人在模拟中获胜，401 名中排名第 313",
+  "zh_oneliner": "作者复盘自己为 battle.training 写的对战机器人：模拟赛中获胜，正式排名 401 人中第 313 位，文中附有真实未经修饰的比赛数据。",
+  "en_title": "zenit9980-armor: My battle.training Bot Won in Simulation and Finished 313th of 401",
+  "en_oneliner": "A post-mortem on the author's battle.training bot: it won in simulation and finished 313th out of 401, with the real, unedited match numbers included."
+ },
+ "https://dev.to/shariar_saeikshopnil_77c/one-dialog-three-layouts-responsive-help-screens-in-a-single-file-card-game-601": {
+  "zh_title": "一个对话框，三种布局：单文件卡牌游戏里的响应式帮助界面",
+  "zh_oneliner": "作者分享如何在单文件 Klondike 纸牌游戏中，用一个对话框适配三种窗口尺寸，把规则、操作说明和发牌选项都装进帮助界面。",
+  "en_title": "One Dialog, Three Layouts: Responsive Help Screens in a Single-File Card Game",
+  "en_oneliner": "How to fit rules, controls and deal options into one help dialog that adapts to three layouts in a single-file Klondike solitaire game."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/zero-library-2d-screen-shake-hit-stop-code-game-juice-in-vanilla-js-with-ai-2dco": {
+  "zh_title": "零依赖 2D 屏幕震动与顿帧：用原生 JS 和 AI 写游戏打击感",
+  "zh_oneliner": "不用重型引擎也能做出扎实的打击感：把顿帧微冻结和衰减式镜头震动结合起来，用原生 JS 为 2D 战斗加上游戏感。",
+  "en_title": "Zero-Library 2D Screen Shake & Hit-Stop: Code Game Juice in Vanilla JS with AI",
+  "en_oneliner": "You don't need a heavy engine for satisfying combat: combining hit-stop micro-freezes with decaying camera shake adds real game feel to 2D fights in vanilla JS."
+ },
+ "https://dev.to/juegostudiosofficial/writing-an-analytics-event-plan-for-a-unity-game-before-a-us-soft-launch-1f8o": {
+  "zh_title": "美国软启动之前，先给 Unity 游戏写一份数据埋点方案",
+  "zh_oneliner": "软启动常败在埋点混乱上：作者分享如何提前规划事件命名与口径，让上线三周后打开看板时每个数字都能回答一个具体问题。",
+  "en_title": "Writing an Analytics Event Plan for a Unity Game Before a US Soft Launch",
+  "en_oneliner": "Most soft launches fail on messy analytics: plan your Unity game's event names and definitions before the US soft launch so every dashboard number answers a real question."
  }
 }
