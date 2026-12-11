@@ -51040,5 +51040,83 @@
   "zh_title": "求生之路玩家狂喜！《喋血复仇2》带着大地图和巨型游荡boss亮相TGA，龟岩这次真的开窍了！",
   "zh_oneliner": "Turtle Rock 在 TGA 2026 公布《喋血复仇2》，2027 年 5 月 27 日登陆多平台，UE5 打造动态大地图与巨型游荡 Boss，还支持自定义玩法与社区 Mod。",
   "en_oneliner": "Turtle Rock revealed Back 4 Blood 2 at TGA 2026, launching May 27, 2027 on multiple platforms with UE5-powered dynamic maps, giant roaming bosses, custom gameplay options, and community mod support."
+ },
+ "https://www.gcores.com/articles/223400": {
+  "zh_title": "实至名归！《影之刃零》获TGA 2026年度最佳动作游戏",
+  "zh_oneliner": "国产武侠动作游戏《影之刃零》拿下 TGA 2026 最佳动作游戏，高速凌厉的“见招拆招”式战斗让中式武侠在全球舞台上出了一回风头。",
+  "en_title": "Well deserved! Phantom Blade Zero wins Best Action Game at TGA 2026",
+  "en_oneliner": "Phantom Blade Zero took home Best Action Game at TGA 2026, its fast, read-and-react wuxia combat putting Chinese martial-arts action on the world stage."
+ },
+ "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty": {
+  "zh_title": "《GTA 6》横扫 TGA 2026：九项提名拿下八奖，包括年度最佳游戏",
+  "zh_oneliner": "《GTA 6》在 TGA 2026 上九提八中，包揽年度最佳游戏与最佳表演等大奖，几乎把能拿的都拿了。",
+  "en_title": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
+  "en_oneliner": "GTA 6 swept The Game Awards 2026 with eight wins from nine nominations, including Game of the Year and Best Performance — a near-total sweep."
+ },
+ "https://www.gcores.com/radios/223418": {
+  "zh_title": "月厨的拳头硬了【含本篇剧透】，录音笔VOL.845",
+  "zh_oneliner": "机核这期会员专享录音笔聊的是办公室里的日常碎碎念，顺带剧透了“月厨”的近况，适合当背景音随便听听。",
+  "en_title": "The Moon Chef's fists are clenched [spoilers inside] — Voice Memo Vol. 845",
+  "en_oneliner": "This members-only Voice Memo episode is a loose slice of office life at GCORES, with some spoilers for the Moon Chef saga — best enjoyed as background listening."
+ },
+ "https://www.indiedb.com/games/irsen/news/devblog-43-the-evolution-of-irsens-user-interface": {
+  "zh_title": "开发日志 #43：IRSEN 界面设计的演变之路",
+  "zh_oneliner": "这篇开发日志回顾了 IRSEN 界面经历的多轮重新设计，聊了每一次改版背后的取舍，值得做 UI 的独立开发者参考。",
+  "en_title": "Devblog #43. The Evolution of IRSEN's User Interface",
+  "en_oneliner": "This devblog traces the many redesigns behind IRSEN's user interface and the trade-offs in each round — a useful read for indie developers working on UI."
+ },
+ "https://www.indiedb.com/games/yohon-bound-souls/news/yohon-bound-souls-build-200-whats-in-it-how-it-was-made-with-ai-and-what-changed": {
+  "zh_title": "《Yohon：Bound Souls》200 号版本更新：AI 参与制作的免费武侠网游长什么样",
+  "zh_oneliner": "一款能在浏览器里跑的免费武侠网游迎来 200 号版本，作者聊了 AI 在开发中实际帮了哪些忙、这次又改了什么。",
+  "en_title": "Yohon: Bound Souls build 200: what's in it, how it was made with AI, and what changed",
+  "en_oneliner": "A free wuxia online RPG that runs in the browser just hit build 200, and its author explains where AI actually helped in development and what changed this time."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/six-tiny-game-sites-six-different-failure-modes-and-the-one-mechanic-that-saved-each-58ck": {
+  "zh_title": "六个迷你游戏站，六种失败模式（以及救了它们的那一个机制）",
+  "zh_oneliner": "作者复盘了自己六个周末做出来的小游戏站各自是怎么留不住人的，以及最终让访客多留 30 秒的那个关键机制。",
+  "en_title": "Six tiny game sites, six different failure modes (and the one mechanic that saved each)",
+  "en_oneliner": "The author breaks down why each of his six weekend-built game sites failed to keep visitors, and the one mechanic that finally got strangers to stay."
+ },
+ "https://dev.to/shootshootbang/building-bang-paws-a-5-v-5-animal-shooter-in-a-browser-tab-k8n": {
+  "zh_title": "打造 BANG PAWS：一款能在浏览器标签页里玩的 5v5 动物射击游戏",
+  "zh_oneliner": "罗马尼亚的一对父子用 three.js 和 AI 编程工具做了一款浏览器里的 5v5 动物射击游戏，十种动物的体型本身就是职业build。",
+  "en_title": "Building BANG PAWS: a 5 v 5 animal shooter in a browser tab",
+  "en_oneliner": "A father-and-son team in Romania built a 5v5 animal shooter that runs in a browser tab with three.js and AI coding tools, where each animal's size is effectively its character build."
+ },
+ "https://dev.to/vrbuildnotes/text-to-vr-game-with-ai-what-actually-exists-right-now-5e7p": {
+  "zh_title": "用 AI 把文字变成 VR 游戏：现在到底能做到什么程度",
+  "zh_oneliner": "这篇文章把“文字生成 VR”拆成两类——只生成场景和真正生成可玩游戏，并逐个盘点了市面上工具各自的实际能力。",
+  "en_title": "Text to VR game with AI: what actually exists right now",
+  "en_oneliner": "This piece splits 'text to VR' into two very different things — generating a scene to look at versus generating a game to play — and checks what today's tools can actually do."
+ },
+ "https://dev.to/_7ef3694a5261a5fee2fd9/why-counting-weaknesses-lies-modeling-18-type-defensive-blind-spots-in-typescript-1mg1": {
+  "zh_title": "为什么数弱点会骗人：用 TypeScript 建模 18 属性防御盲区",
+  "zh_oneliner": "作者在给宝可梦队伍分析器做 UI 时发现，简单累加弱点数量会误导玩家，真正该看的是弱点是否集中在同一种属性上。",
+  "en_title": "Why Counting Weaknesses Lies: Modeling 18-Type Defensive Blind Spots in TypeScript",
+  "en_oneliner": "While building a Pokémon team analyzer, the author found that simply adding up weaknesses misleads players — what matters is whether those weaknesses pile up on the same type."
+ },
+ "https://dev.to/genwaygenway/why-we-didnt-build-a-mass-takedown-emailer-designing-a-local-first-10-language-open-source-1mo7": {
+  "zh_title": "我们为什么没做“批量下架邮件群发器”：一款本地优先、支持 10 种语言的开源游戏 IP 维权工具的设计思路",
+  "zh_oneliner": "作者分享了为独立开发者做游戏 IP 下架工具时的思考：把维权通知当群发邮件行不通，得按业务线和流程来建模。",
+  "en_title": "Why We Didn't Build a \"Mass Takedown Emailer\": Designing a Local-First, 10-Language Open-Source Game IP Workbench",
+  "en_oneliner": "The author explains why a bulk takedown-email sender was the wrong tool for indie developers fighting unauthorized copies, and how a local-first workbench models the real workflow instead."
+ },
+ "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026": {
+  "zh_title": "快来投票：选出 Eurogamer 读者心中的 2026 年度 50 佳游戏",
+  "zh_oneliner": "Eurogamer 开放 2026 年度读者 50 佳投票，在 GTA 6 主导的一年里，看看玩家心中的年度榜单会是什么样子。",
+  "en_title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
+  "en_oneliner": "Eurogamer has opened voting for its readers' top 50 games of 2026 — a chance to see how players rank a year dominated by GTA 6."
+ },
+ "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype": {
+  "zh_title": "前 BioWare 开发者谈工作室关闭与《质量效应 5》取消：“令人难过”，但也给他们的游戏《Exodus》留下了空位",
+  "zh_oneliner": "曾在 BioWare 工作多年的《Exodus》主创坦言，工作室关闭让人难过，但这也确实给他们的科幻 RPG 留下了一个等待填补的空缺。",
+  "en_title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+  "en_oneliner": "Exodus's creators, many of them BioWare veterans, call the studio's closure sad — but admit it leaves a void their sci-fi RPG is positioned to fill."
+ },
+ "https://www.blendernation.com/2026/12/11/maltese-studios-pie-menu-four-radial-menus-for-everyday-blender-work": {
+  "zh_title": "Maltese Studios 饼状菜单：为日常 Blender 工作准备的四个径向菜单",
+  "zh_oneliner": "作者把自己日常用的 Blender 饼状菜单分享了出来，四个径向菜单挂在鼠标按键下，拖动或滚动就能调数值，全程不用离开视口。",
+  "en_title": "Maltese Studios Pie Menu: four radial menus for everyday Blender work",
+  "en_oneliner": "The author shares the pie menu he built for his own Blender workflow — four radial menus under the mouse buttons that adjust values while you drag or scroll, without leaving the viewport."
  }
 }
