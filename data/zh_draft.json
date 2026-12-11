@@ -51814,5 +51814,35 @@
   "zh_oneliner": "作者把纸上 3D 寄语板小游戏 Jongi 从 three.js 迁移到自研 WebGL2，分享了重写的经过与取舍。",
   "en_title": "紙の上を歩ける3D寄せ書きを、three.jsをやめて自前WebGL2で作り直した（個人開発）",
   "en_oneliner": "The author rebuilt Jongi, a 3D message-board game you walk across on a sheet of paper, dropping three.js for a hand-rolled WebGL2 renderer — and shares how the rewrite went."
+ },
+ "https://dev.to/rudolfblodstrupmoen/livebuilds-devlog-512-token-blackouts-echo-chambers-and-shipping-102-beta-302i": {
+  "zh_title": "LiveBuilds 开发日志：512 Token 黑屏、回音室效应与 1.0.2-beta 版发布",
+  "zh_oneliner": "独立开发者分享为《英雄联盟》打造实时出装助手 LiveBuilds 的过程：如何在 512 Token 上下文窗口里扛住断连、避开照抄全球胜率的同质化出装陷阱，并把 1.0.2-beta 推上线。",
+  "en_title": "LiveBuilds Devlog: 512-Token Blackouts, Echo Chambers, and Shipping 1.0.2-beta",
+  "en_oneliner": "An indie dev's log on building LiveBuilds, a real-time League of Legends build advisor: surviving on a 512-token context window, dodging copy-paste global winrate builds, and shipping 1.0.2-beta."
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind": {
+  "zh_title": "评测：Barbie Rewind（Switch 2）——怀旧滤镜修补不了粉饰过的过去",
+  "zh_oneliner": "17 款芭比老游戏合集瞄准了常被怀旧营销忽略的女性玩家，但评测认为情怀滤镜盖不住合集里根深蒂固的性别刻板印象，Digital Eclipse 的打磨也没能挽回。",
+  "en_title": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
+  "en_oneliner": "A 17-game Barbie collection aimed at women players often overlooked by nostalgia marketing, but the review finds the rose-tinted filter can't hide the collection's deep-seated sexism, even with Digital Eclipse's polish."
+ },
+ "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-how-to-start-access": {
+  "zh_title": "《丝之歌》“忧伤之海”怎么开启",
+  "zh_oneliner": "一篇简短的开荒指引，讲清如何在 Pharloom 扬帆出海、触发“忧伤之海”区域，适合刚摸到航海内容的玩家按图索骥。",
+  "en_title": "How to start Sea of Sorrow in Silksong",
+  "en_oneliner": "A short guide to setting sail across Pharloom and unlocking the Sea of Sorrow area in Silksong, for players just reaching the sailing content."
+ },
+ "https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft": {
+  "zh_title": "腾讯再向《刺客信条》开发商育碧注资 4.48 亿欧元",
+  "zh_oneliner": "腾讯追加 4.48 亿欧元投资育碧，育碧称这笔钱将用于增强流动性、应对即将到期的债务并支撑未来几年的内容管线，对关注大厂资本动向的独立开发者是个值得留意的信号。",
+  "en_title": "Tencent invests another €448 million into Assassin's Creed maker Ubisoft",
+  "en_oneliner": "Tencent is investing another €448 million into Ubisoft, which says the money will shore up liquidity, cover upcoming debt maturities and fund its content pipeline — a capital move worth noting for indies watching the big publishers."
+ },
+ "https://aftermath.site/gta-6-metal-radio-station": {
+  "zh_title": "Slayer 吉他手为《GTA VI》金属电台下了大功夫，可惜成品很无聊",
+  "zh_oneliner": "Aftermath 的吐槽：Slayer 吉他手亲手操刀的《GTA VI》金属电台投入不小，听感却乏善可陈，像是给老男人们做的电台，顺带提醒开发者——名人背书救不了平庸的选曲。",
+  "en_title": "Slayer’s Guitarist Put A Lot Of Work Into GTA VI’s Metal Radio Station, Which Is A Shame, Because It's Boring",
+  "en_oneliner": "Aftermath's take: the GTA VI metal radio station, curated with real effort by Slayer's guitarist, still sounds dull — a reminder for developers that a famous name can't rescue mediocre curation."
  }
 }
