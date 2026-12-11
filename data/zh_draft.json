@@ -52288,5 +52288,23 @@
   "zh_oneliner": "Timberwright 用同一套几何节点生成器，把半木结构房屋从完好做到废墟，四个破损阶段由损伤种子决定断裂位置。",
   "en_title": "From intact house to ruin with Geometry Nodes in Blender",
   "en_oneliner": "Timberwright turns a half-timbered house from intact to ruined with a single Geometry Nodes generator, with four wear stages and a damage seed deciding where it breaks."
+ },
+ "https://gamedev.net/blogs/entry/2298828-listening-for-the-floor-in-the-last-of-morveins-operating-theatre": {
+  "zh_title": "《The Last of Morvein》手术室里的地面陷阱：用声音引导玩家看脚下",
+  "zh_oneliner": "这篇开发日志讲 Boss 战里藏在脚下的电击陷阱如何靠电流声提醒玩家，把注意力从电锯外科医生身上拉回地面，值得做战斗场景提示的开发者参考。",
+  "en_title": "Listening for the floor in The Last of Morvein’s operating theatre",
+  "en_oneliner": "This devlog shows how an electric floor trap in a boss fight uses a crackling sound cue to pull the player's attention from the chainsaw surgeon down to the ground — a useful reference for anyone designing combat telegraphs."
+ },
+ "https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8": {
+  "zh_title": "170 行 JavaScript 调教三个黑白棋 AI：角位、搜索深度与公平每日开局",
+  "zh_oneliner": "作者用一个 170 行的纯函数模块实现三档黑白棋 AI，并拿实测数据讲清角位权重、搜索深度和每日固定开局是怎么调出来的，小体量 AI 调参的实战记录。",
+  "en_title": "Corners, depth and a fair daily: tuning three Reversi AIs in 170 lines of JavaScript",
+  "en_oneliner": "The author implements three Reversi AI levels in a single 170-line pure-function module and walks through how corner weights, search depth and a fixed daily opening were tuned with real measurements — a hands-on record of tuning a small game AI."
+ },
+ "https://dev.to/openbio/building-a-ranked-quiz-ladder-for-grades-1-12-on-cloudflares-free-tier-5g98": {
+  "zh_title": "在 Cloudflare 免费套餐上给 1–12 年级搭一个排位答题天梯",
+  "zh_oneliner": "作者分享如何只用 Cloudflare 免费层做出带持久排位的天梯答题应用，让学生第二天还愿意回来接着打，聊的是低成本联机排行榜的落地做法。",
+  "en_title": "Building a ranked quiz ladder for grades 1-12 on Cloudflare's free tier",
+  "en_oneliner": "The author shares how to build a ranked quiz app with a persistent ladder using only Cloudflare's free tier, so students keep coming back the next day — a practical take on low-cost online leaderboards."
  }
 }
