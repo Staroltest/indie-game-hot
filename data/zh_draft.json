@@ -51304,5 +51304,47 @@
   "zh_oneliner": "技嘉年末推出多款定位不同的 OLED 显示器，从高性价比全能款到旗舰电竞装备，覆盖游戏竞技与高品质视听需求。",
   "en_title": "Year-End Upgrade Season: Gigabyte OLED Monitor Picks for Competitive Gaming and Premium Viewing",
   "en_oneliner": "Gigabyte's year-end OLED monitor lineup ranges from value all-rounders to flagship esports displays, aimed at competitive gaming and premium viewing."
+ },
+ "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry": {
+  "zh_title": "ESA 呼吁美国政府将影视税收优惠法案扩展至游戏行业",
+  "zh_oneliner": "美国娱乐软件协会呼吁立法者把面向影视制作的税收优惠同样给到游戏开发，若成行将直接降低中小工作室的制作成本。",
+  "en_title": "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry",
+  "en_oneliner": "The ESA is urging US lawmakers to extend proposed film and TV production tax incentives to game development, a move that could directly lower production costs for smaller studios."
+ },
+ "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech": {
+  "zh_title": "《Big Walk》开发商在 TGA 领奖时呼吁抵制 Game Pass，微软回应称重视人权",
+  "zh_oneliner": "House House 在 The Game Awards 领奖时公开呼吁玩家取消 Game Pass 以抗议微软涉以军工合作，微软随后再次发表声明为自身人权记录辩护。",
+  "en_title": "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech",
+  "en_oneliner": "House House used its Game Awards acceptance speech to call for a Game Pass boycott over Microsoft's military ties, prompting Microsoft to restate its human-rights position."
+ },
+ "https://80.lv/articles/unreal-engine-5-9-is-here-with-ai-tools-browser-builds-new-license": {
+  "zh_title": "Unreal Engine 5.9 发布：AI 工具、浏览器构建与新授权",
+  "zh_oneliner": "Unreal Engine 6 之前最后一个大版本到来，带来 AI 工具链、浏览器端构建支持和新的授权方案，值得现有项目评估升级路径。",
+  "en_title": "Unreal Engine 5.9 Is Here With AI Tools, Browser Builds & New License",
+  "en_oneliner": "The last major release before Unreal Engine 6 arrives with AI tooling, browser builds, and a new licensing model — worth evaluating for existing projects."
+ },
+ "https://gamedev.net/blogs/entry/2298821-unity-localization-extract-every-hardcoded-string-to-csv-then-import-into-unity-localization-or-i2": {
+  "zh_title": "Unity 本地化实战：把散落的硬编码文本抽成 CSV，再导入本地化系统",
+  "zh_oneliner": "一篇手把手教程：不用重写玩法代码，也能把散落在 C#、UI 和预制体里的文本集中成 CSV，交给翻译走 Unity Localization 或 I2 流程。",
+  "en_title": "Unity localization: extract every hardcoded string to CSV, then import into Unity Localization or I2",
+  "en_oneliner": "A hands-on guide to gathering hardcoded strings scattered across C# code, UI, and prefabs into a CSV translators can use, without rewriting gameplay code."
+ },
+ "https://www.indiedb.com/games/angels-in-orbit/news/angels-in-orbit-updates": {
+  "zh_title": "《Angels In Orbit》开发进展：新武器、敌人、UI 与场景齐更新",
+  "zh_oneliner": "独立太空游戏《Angels In Orbit》的试玩版与正式版开发全速推进，本次更新加入新武器、敌人、界面与地点。",
+  "en_title": "Angels In Orbit: Updates!",
+  "en_oneliner": "The indie space game Angels In Orbit is pushing ahead on both demo and full release, with a new weapon, enemy, UI, and location in this update."
+ },
+ "https://dev.to/mechafrontier/making-a-turn-based-mech-duel-readable-in-19-seconds-1h0": {
+  "zh_title": "19 秒讲清一场回合制机甲对决：如何让战斗短片也有战术信息量",
+  "zh_oneliner": "《Mecha Frontier》团队分享剪辑经验：一段 19 秒的战斗集锦如何保留完整战术链条，让观众看懂危险、逃脱与反击，而不是只看到炫酷命中。",
+  "en_title": "Making a turn-based mech duel readable in 19 seconds",
+  "en_oneliner": "The Mecha Frontier team shares how a 19-second combat clip can preserve a full tactical exchange — danger, escape, and counter — instead of just showing a flashy hit."
+ },
+ "https://www.nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser": {
+  "zh_title": "《Persona 6》在 The Game Awards 短暂亮相，新主角首次曝光",
+  "zh_oneliner": "《Persona 6》意外现身 The Game Awards，预告片极短、主角首次露面，大部分时间留给了系列 30 周年音乐演出。",
+  "en_title": "Persona 6 Shows Off Its New Protagonist In A Brief Teaser",
+  "en_oneliner": "Persona 6 made a surprise appearance at The Game Awards with a very brief teaser revealing its new protagonist, framed by a 30th-anniversary musical performance."
  }
 }
