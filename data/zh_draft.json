@@ -53524,5 +53524,17 @@
   "zh_oneliner": "PC Gamer 回顾 Queen's Domain 开发者此前免费发布的塞尔达恶搞作 The Legend of Melda，指出其中藏着不少与 QD 相关的设定彩蛋。",
   "en_title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
   "en_oneliner": "PC Gamer looks back at The Legend of Melda, a free Zelda parody previously released by the Queen's Domain developers, noting its surprising amount of QD-related lore."
+ },
+ "https://dev.to/simulatedsphere/how-to-start-game-development-a-beginners-roadmap-71o": {
+  "zh_title": "如何开始做游戏开发：一份新手路线图",
+  "zh_oneliner": "文章给刚入门的人排了一条务实的学习顺序：先选定一个引擎边做边学编程，再用能真正做完的小项目逐步补齐美术、音效与设计等短板。",
+  "en_title": "How to Start Game Development: A Beginner’s Roadmap",
+  "en_oneliner": "A practical learning order for newcomers: pick one engine and learn programming by building in it, then fill in art, sound and design skills through small projects you can actually finish."
+ },
+ "https://dev.to/yaotao3000/generating-zero-seam-procedural-2k-pbr-game-materials-in-python-basecolor-normalgldx-roughness-14pg": {
+  "zh_title": "用 Python 生成零接缝的 2K 程序化 PBR 游戏材质（BaseColor、Normal_GL/DX、Roughness 与 AO）",
+  "zh_oneliner": "作者用 NumPy 和 Pillow 从单个种子程序化生成可平铺的石材 PBR 贴图，并给出在导出到 Godot、Unity 或 UE5 前检测法线贴图接缝的可复现方法。",
+  "en_title": "Generating Zero-Seam Procedural 2K PBR Game Materials in Python (BaseColor, Normal_GL/DX, Roughness & AO)",
+  "en_oneliner": "The author procedurally generates tileable stone PBR textures from a single seed with NumPy and Pillow, with a reproducible way to catch normal-map seams before exporting to Godot, Unity or UE5."
  }
 }
