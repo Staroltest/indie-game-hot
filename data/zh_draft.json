@@ -53170,5 +53170,11 @@
   "zh_oneliner": "PC Gamer 介绍乡村生活模拟新作《Mandrake》，其河流会对过度捕捞作出强烈反应，为种田玩法加入生态反馈。",
   "en_title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
   "en_oneliner": "PC Gamer looks at rural life sim Mandrake, where rivers push back loudly against overfishing and add ecological feedback to the farming loop."
+ },
+ "https://dev.to/antgamesai/a-free-spaceship-builder-game-in-your-browser-how-armour-engines-and-weapons-trade-off-on-the-2jll": {
+  "zh_title": "浏览器里的免费飞船建造游戏：装甲、引擎与武器在设计界面上如何取舍",
+  "zh_oneliner": "一款浏览器飞船建造游戏的开发分享，讲装甲增重拖慢速度、武器耗电、引擎占空间等取舍如何成为设计界面的核心乐趣。",
+  "en_title": "A free spaceship builder game in your browser: how armour, engines and weapons trade off on the design screen",
+  "en_oneliner": "A dev post on a browser-based spaceship builder where armour slows the ship, guns draw power and engines take up space, making trade-offs the core fun of the design screen."
  }
 }
