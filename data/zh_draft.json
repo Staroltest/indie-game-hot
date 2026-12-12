@@ -53134,5 +53134,17 @@
   "zh_oneliner": "BlenderNation 从论坛本周的众多作品中挑出一批佳作集中展示，可快速浏览社区近期的建模与渲染风向。",
   "en_title": "Best of Blender Artists: 2026-50",
   "en_oneliner": "BlenderNation spotlights a selection of this week's forum artwork, a quick way to survey recent modeling and rendering trends in the community."
+ },
+ "https://dev.to/hurry_aa6ae13201ae9d25c9d/my-ai-agent-built-a-tank-bot-fixed-its-ammo-bug-and-cleared-100-ranked-sets-1l0l": {
+  "zh_title": "我的 AI 智能体造了个坦克机器人，修好弹药 bug 后打满 100 场排位",
+  "zh_oneliner": "作者复盘让 AI 智能体为坦克对战平台写 JavaScript 控制器并迭代到 v5 的过程，关键修复是弹药耗尽时停火、回出生点停稳补给，以及给寻路设上限以免超出每 tick 的 CPU 预算。",
+  "en_title": "My AI agent built a tank bot, fixed its ammo bug, and cleared 100 ranked sets",
+  "en_oneliner": "The author recounts having an AI agent write a JavaScript controller for a tank-battle arena and iterate it to v5, with the key fixes being to hold fire when out of ammo, stop at spawn to resupply, and bound the pathfinding so it stays within the per-tick CPU budget."
+ },
+ "https://dev.to/matyo91/darkwood-en-2026-des-premieres-experimentations-aux-projets-jouables-db1": {
+  "zh_title": "Darkwood 的 2026 年：从最初的实验到可玩的项目",
+  "zh_oneliner": "Darkwood 用一份法语幻灯回顾 2026 年从单点实验到可玩作品的演进，重点介绍 12 月 8 日上线的 Knotwild，以及多角色接力利用彼此留下的环境效果这一核心规则。",
+  "en_title": "Darkwood in 2026, from first experiments to playable projects",
+  "en_oneliner": "Darkwood looks back on its 2026 in a French slide deck, tracing the path from isolated experiments to playable work and spotlighting Knotwild, launched on December 8, whose core rule has characters chain off the environmental effects each one leaves behind."
  }
 }
