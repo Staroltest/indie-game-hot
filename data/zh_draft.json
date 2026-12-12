@@ -53050,5 +53050,11 @@
   "zh_oneliner": "文章借 Stephen Wolfram 的 Ruliobiology 探讨引擎构建与规则空间搜索，主张抛开前后端胶水代码，回到字节缓冲区、转移核与搜索循环带来的涌现乐趣。",
   "en_title": "No Backend, No Frontend—Just Pure Algorithmic Joy: Engine Building & Rule-Space Search with Wolfram’s Ruliobiology",
   "en_oneliner": "The post uses Stephen Wolfram's Ruliobiology to explore engine building and rule-space search, arguing for dropping frontend-backend glue code in favour of byte buffers, transition kernels and search loops."
+ },
+ "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry": {
+  "zh_title": "《Exodus》开发者对 BioWare 关闭感到难过，但愿视之为机遇：“希望有朝一日成为行业巨头”",
+  "zh_oneliner": "《Exodus》是团队的首次尝试，开发者希望借此迈出第一步，未来成长为行业内有分量的工作室。",
+  "en_title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
+  "en_oneliner": "Exodus is the team's first attempt and first step, as its developers hope to grow into a major force in the industry one day."
  }
 }
