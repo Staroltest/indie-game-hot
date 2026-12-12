@@ -52414,5 +52414,11 @@
   "zh_oneliner": "讲如何用托管日志 API 记录可检索的应用日志，让小型游戏应用的回滚决策有据可依。",
   "en_title": "Hosted Logging API Setup: Stable App Evidence for Junior Developer Rollbacks",
   "en_oneliner": "A practical guide to setting up a hosted logging API so small game-app teams can make rollback decisions with stable, searchable evidence."
+ },
+ "https://dev.to/youngjae_lee_8f1bb0f8ded9/my-nieces-and-nephews-line-up-for-turns-to-play-a-game-that-runs-in-a-browser-1n52": {
+  "zh_title": "我的侄子侄女们排队轮流玩一款在浏览器里运行的游戏",
+  "zh_oneliner": "作者为省下体感游戏主机的开销自制了浏览器体感游戏 XK Cube，用摄像头捕捉动作、全家轮流上场，意外成了孩子们学排队等候的家庭活动。",
+  "en_title": "My nieces and nephews line up for turns to play a game that runs in a browser",
+  "en_oneliner": "To skip the cost of a motion-game console, the author built XK Cube, browser-based camera-tracked motion games the whole family takes turns playing, which unexpectedly taught the kids turn-taking."
  }
 }
