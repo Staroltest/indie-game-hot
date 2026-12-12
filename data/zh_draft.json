@@ -52672,5 +52672,41 @@
   "zh_oneliner": "NetherRealm Studios 正式公布《Injustice 3》将登陆 Switch 2 等平台，并公开了包含 DLC 与传闻角色在内的参战名单。",
   "en_title": "Injustice 3 Character Roster Revealed",
   "en_oneliner": "NetherRealm Studios has officially announced Injustice 3 for Switch 2 and other platforms, revealing a roster that includes DLC and rumoured characters."
+ },
+ "https://dev.to/tpecka180/can-ai-build-a-civilization-without-human-intervention-tpecka180-trieska180-10nh": {
+  "zh_title": "AI 能否在无人干预下建成一个文明？—— TPECKA180 的实验",
+  "zh_oneliner": "独立开发者 TPECKA180 分享实验项目 Living Planet AI Simulation，探索让 AI 自行运转文明演化、玩家不再直接操控的策略玩法。",
+  "en_title": "Can AI Build a Civilization Without Human Intervention? — TPECKA180 (ТРЕСКА180)",
+  "en_oneliner": "Indie developer TPECKA180 shares the experimental Living Planet AI Simulation, exploring strategy play where AI runs a civilization's evolution without direct player control."
+ },
+ "https://dev.to/antgamesai/a-free-battleship-building-game-in-your-browser-how-to-build-your-first-battleship-that-wins-5a1m": {
+  "zh_title": "浏览器里免费造战舰：如何拼出你的第一艘常胜战舰",
+  "zh_oneliner": "介绍浏览器游戏 WARSHIP WORKSHOP 的玩法，玩家在网格上逐件拼装战舰，再让它自动投入战斗验证设计。",
+  "en_title": "A free battleship building game in your browser: how to build your first battleship that wins",
+  "en_oneliner": "A guide to the browser game WARSHIP WORKSHOP, where players assemble a warship part by part on a grid and then send it into automated battle to test the design."
+ },
+ "https://dev.to/member_ecae9f8e/2d-game-vfx-sprite-sheets-4x4-explosions-slash-arcs-spells-additive-blending-alpha-503j": {
+  "zh_title": "2D 游戏特效精灵表（爆炸、斩击弧与法术）：叠加混合、Alpha 预乘与 Unity/Godot 设置",
+  "zh_oneliner": "讲解如何用 4×4 翻页式特效表制作斩击、火球等战斗反馈，并说明叠加混合与 Alpha 预乘在 Unity 和 Godot 中的正确设置。",
+  "en_title": "2D Game VFX Sprite Sheets (4 4 Explosions, Slash Arcs & Spells): Additive Blending, Alpha Premultiplication, and Unity/Godot Setup",
+  "en_oneliner": "Explains how to build combat feedback such as slash arcs and fireballs with 4x4 VFX flipbooks, covering additive blending and alpha premultiplication setup in Unity and Godot."
+ },
+ "https://dev.to/antgamesai/star-against-the-dark-boss-guide-how-to-beat-all-five-bosses-in-this-free-browser-roguelite-503i": {
+  "zh_title": "《Star Against the Dark》Boss 攻略：如何击败这款免费浏览器 Roguelite 的五位 Boss",
+  "zh_oneliner": "拆解免费浏览器 Roguelite《Star Against the Dark》的五场 Boss 战，玩家扮演新生恒星并以环绕的行星为武器逐关推进。",
+  "en_title": "Star Against the Dark boss guide: how to beat all five bosses in this free browser roguelite",
+  "en_oneliner": "Breaks down the five boss fights in the free browser roguelite Star Against the Dark, where players control a newborn star and use orbiting worlds as weapons."
+ },
+ "https://dev.to/member_ecae9f8e/consistent-ai-2d-sprite-sheets-without-character-drift-camera-locking-silhouette-anchors-and-4c7h": {
+  "zh_title": "让 AI 生成的 2D 精灵表保持一致、不再角色漂移：镜头锁定、剪影锚点与动作迁移",
+  "zh_oneliner": "针对 AI 生图做游戏精灵时逐帧变装、变形的难题，提出镜头锁定、剪影锚点和动作迁移等保持角色一致性的方法。",
+  "en_title": "Consistent AI 2D Sprite Sheets Without Character Drift: Camera Locking, Silhouette Anchors, and Motion Transfer",
+  "en_oneliner": "Tackles the frame-to-frame drift problem when generating game sprites with AI image models, proposing camera locking, silhouette anchors, and motion transfer to keep characters consistent."
+ },
+ "https://dev.to/member_ecae9f8e/2d-rpg-equipment-swapping-modular-character-sprites-paper-doll-layers-vs-pre-baked-sprite-1ddn": {
+  "zh_title": "2D RPG 装备更换与模块化角色精灵：纸娃娃分层 vs 预烘焙精灵表（Unity 与 Godot）",
+  "zh_oneliner": "对比 2D RPG 换装的两种实现——运行时纸娃娃分层与预烘焙精灵表，分析它们在装备数量、绘制调用和出货速度上的取舍。",
+  "en_title": "2D RPG Equipment Swapping & Modular Character Sprites: Paper-Doll Layers vs. Pre-Baked Sprite Sheets in Unity & Godot",
+  "en_oneliner": "Compares runtime paper-doll layers with pre-baked sprite sheets for 2D RPG equipment swapping, weighing item count, draw calls, and shipping speed in Unity and Godot."
  }
 }
