@@ -52930,5 +52930,35 @@
   "zh_oneliner": "Daedalic 在 Women-Led Games Showcase 上展示了生存冒险《德波尼亚求生》和立体拼图游戏《木木屋》，后者已在 Steam 推出免费禅意模式更新。",
   "en_title": "Daedalic Showcases Surviving Deponia and Woodo at Women-Led Games Showcase",
   "en_oneliner": "Daedalic showcased the survival adventure Surviving Deponia and the diorama puzzle game Woodo at the Women-Led Games Showcase, with Woodo receiving a free Zen mode update on Steam."
+ },
+ "https://dev.to/bobmercer/how-to-read-prerequisites-and-branch-totals-before-you-spend-skill-points-4had": {
+  "zh_title": "花技能点前先看懂前置条件与分支总投入",
+  "zh_oneliner": "文章提醒玩家与设计者，点技能前先算清解锁门槛和整条分支的总成本，避免后期被锁死或被迫花资源洗点。",
+  "en_title": "How to Read Prerequisites and Branch Totals Before You Spend Skill Points",
+  "en_oneliner": "The post urges players and designers to check unlock gates and total branch costs before spending skill points, avoiding late lockouts or costly respecs."
+ },
+ "https://dev.to/rocksnowball/16-piece-autotiles-drawn-by-code-in-godot-4-a-4-bit-mask-no-image-files-c20": {
+  "zh_title": "Godot 4 用代码绘制 16 块自动拼接地砖：4 位掩码，无需图片文件",
+  "zh_oneliner": "作者用程序化绘制替代贴图文件，以 4 位邻居掩码决定每块地砖的拼法，适合想轻量化处理地形边缘的 Godot 开发者参考。",
+  "en_title": "16-piece autotiles drawn by code in Godot 4: a 4-bit mask, no image files",
+  "en_oneliner": "The author replaces tile image files with procedural drawing, using a 4-bit neighbor mask to pick each tile, a lightweight approach to terrain edges in Godot."
+ },
+ "https://dev.to/mingyang_chen_0896a931a2c/how-i-built-a-18-kb-gzipped-roguelite-drop-merge-game-in-pure-html5-canvas-web-audio-zero-3ih9": {
+  "zh_title": "用纯 HTML5 Canvas 与 Web Audio 做一款 gzip 后仅 18 KB 的 Roguelite 合成游戏",
+  "zh_oneliner": "开发者复盘如何不用任何依赖、只靠原生 Canvas 和 Web Audio，把一款掉落合成 Roguelite 压到极小体积并保持可玩性。",
+  "en_title": "How I Built a 18 KB Gzipped Roguelite Drop-Merge Game in Pure HTML5 Canvas + Web Audio (Zero Dependencies)",
+  "en_oneliner": "A developer recounts building a drop-merge roguelite with no dependencies, using only native Canvas and Web Audio to keep it tiny yet playable."
+ },
+ "https://dev.to/sinan_44acb9f5bc862e66bf1/200-retro-games-in-the-browser-running-9-consoles-on-webassembly-4j8n": {
+  "zh_title": "在浏览器里玩 200 款复古游戏：用 WebAssembly 跑起 9 台主机",
+  "zh_oneliner": "项目把 GBA、PlayStation、N64 等九种主机的模拟器搬进浏览器标签页，展示 WebAssembly 做复古游戏合集的可行路径。",
+  "en_title": "200 Retro Games in the Browser: Running 9 Consoles on WebAssembly",
+  "en_oneliner": "The project brings emulators for nine consoles, including GBA, PlayStation and N64, into a browser tab, showing a viable WebAssembly route for retro collections."
+ },
+ "https://dev.to/no_momo/porting-console-graphics-to-modern-pc-rendering-pipelines-2pon": {
+  "zh_title": "把主机图形移植到现代 PC 渲染管线",
+  "zh_oneliner": "文章讨论经典主机游戏搬到现代 PC 时分辨率与渲染方式的差异，以及移植时需要重新适配的图形管线问题。",
+  "en_title": "Porting Console Graphics to Modern PC Rendering Pipelines",
+  "en_oneliner": "The article discusses how resolution and rendering differ when classic console games move to modern PCs, and what graphics pipeline work porting requires."
  }
 }
