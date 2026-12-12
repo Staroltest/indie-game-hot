@@ -52804,5 +52804,29 @@
   "zh_oneliner": "Mark Kingsnorth 的这款 Blender 插件让你直接在网格上绘制可编辑曲线，再用原生笔刷沿着曲线进行雕刻。",
   "en_title": "Curve Sculpt 3D: Sculpt Along 3D Curves in Blender",
   "en_oneliner": "Mark Kingsnorth's Blender add-on lets you draw editable curves directly on a mesh and sculpt along them with the native brushes."
+ },
+ "https://dev.to/pokopiaworld/pixel-circles-rings-and-spheres-a-row-by-row-method-for-block-games-310c": {
+  "zh_title": "方块游戏里的像素圆、圆环与球体：逐行搭建法",
+  "zh_oneliner": "讲解如何按行规划方块位置，在方格建造游戏中做出对称不歪的圆形、圆环与球体结构，并说明奇偶直径对中心对齐的影响。",
+  "en_title": "Pixel Circles, Rings and Spheres: A Row-by-Row Method for Block Games",
+  "en_oneliner": "Explains how to plan block placement row by row to build symmetric circles, rings, and spheres in grid-based building games, including how odd and even diameters affect center alignment."
+ },
+ "https://monogame.net/blog/2026-12-09-meeting": {
+  "zh_title": "MonoGame 董事会会议纪要（2026 年 12 月）",
+  "zh_oneliner": "MonoGame 基金会公布 12 月董事会纪要，议题涵盖官网改版、展示视频、迁移指南、Hub 开发进度及行业中 LLM 的使用情况。",
+  "en_title": "Board Meeting Minutes - December 2026",
+  "en_oneliner": "The MonoGame Foundation published its December board meeting minutes, covering a website revamp, showcase videos, migration guides, Hub development progress, and LLM use in the industry."
+ },
+ "https://dev.to/andystanly/reversed-compound-words-a-puzzle-family-that-hides-its-own-answer-4f45": {
+  "zh_title": "逆序复合词：把答案藏在自身里的谜题家族",
+  "zh_oneliner": "介绍一种文字谜题设计：两个复合词由相同组成部分以相反顺序拼成，解开其中一个即可推出另一个。",
+  "en_title": "Reversed Compound Words: A Puzzle Family That Hides Its Own Answer",
+  "en_oneliner": "Introduces a word-puzzle design where two compound words share the same parts in reverse order, so solving one reveals the other."
+ },
+ "https://dev.to/vmzavas/google-play-closed-testing-for-games-3-catches-and-a-14-day-test-plan-4gaj": {
+  "zh_title": "Google Play 游戏封闭测试：3 个坑与 14 天测试计划",
+  "zh_oneliner": "分享独立开发者通过 Google Play 封闭测试的经验，包括包体大小影响测试者招募、广告干扰计时追踪等问题及 14 天测试安排。",
+  "en_title": "Google Play closed testing for games: 3 catches and a 14-day test plan",
+  "en_oneliner": "Shares lessons for indie developers getting through Google Play closed testing, including how download size affects tester recruitment, ads breaking timer tracking, and planning the 14-day test."
  }
 }
