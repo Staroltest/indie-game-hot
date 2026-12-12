@@ -52612,5 +52612,17 @@
   "zh_oneliner": "BioWare 经典 RPG《星球大战：旧共和国武士》将推出 Switch 2 等平台的重制版，但其在星战正史中的定位仍是作为可信传说的 Legends 故事。",
   "en_title": "Star Wars: Knights Of The Old Republic Remake Is Still A Legends Story",
   "en_oneliner": "BioWare's classic RPG Star Wars: Knights of the Old Republic is getting a remake for Switch 2 and other platforms, but within Star Wars canon it remains a Legends story framed as a believable myth."
+ },
+ "https://dev.to/antgamesai/free-3d-tower-defense-in-your-browser-your-first-run-in-apogee-keep-wave-by-wave-15m8": {
+  "zh_title": "浏览器里的免费 3D 塔防：APOGEE KEEP 首局逐波上手指南",
+  "zh_oneliner": "Ant Games 介绍其浏览器 3D 塔防 APOGEE KEEP 的首局流程，玩家在地球轨道上用炮塔、护盾与反应堆拼建空间站，逐波抵御进攻。",
+  "en_title": "Free 3D tower defense in your browser: your first run in APOGEE KEEP, wave by wave",
+  "en_oneliner": "Ant Games walks through a first run of its browser 3D tower defense APOGEE KEEP, where players build an orbital station from guns, shields and reactors and hold off waves of attackers."
+ },
+ "https://dev.to/member_ecae9f8e/godot-4-tilemaplayer-tiled-tmx-seam-bleeding-fix-extrusion-padding-sub-pixel-snapping-and-5fob": {
+  "zh_title": "Godot 4 TileMapLayer 与 Tiled（.tmx）接缝渗色修复：挤出填充、亚像素吸附与图集边距",
+  "zh_oneliner": "教程讲解 Godot 4 TileMapLayer、Unity Tilemap 与 Phaser 3 中像素瓦片接缝渗色的成因，以及用挤出填充、亚像素吸附和图集边距消除闪烁细线的方法。",
+  "en_title": "Godot 4 TileMapLayer & Tiled (.tmx) Seam-Bleeding Fix: Extrusion Padding, Sub-Pixel Snapping, and Atlas Margins",
+  "en_oneliner": "A tutorial on why pixel-art tiles show seam bleeding in Godot 4 TileMapLayer, Unity Tilemap and Phaser 3, and how extrusion padding, sub-pixel snapping and atlas margins remove the flickering hairlines."
  }
 }
