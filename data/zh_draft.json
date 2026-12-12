@@ -52828,5 +52828,65 @@
   "zh_oneliner": "分享独立开发者通过 Google Play 封闭测试的经验，包括包体大小影响测试者招募、广告干扰计时追踪等问题及 14 天测试安排。",
   "en_title": "Google Play closed testing for games: 3 catches and a 14-day test plan",
   "en_oneliner": "Shares lessons for indie developers getting through Google Play closed testing, including how download size affects tester recruitment, ads breaking timer tracking, and planning the 14-day test."
+ },
+ "https://www.gcores.com/videos/223438": {
+  "zh_title": "《星际战甲》：天诺在中国",
+  "zh_oneliner": "一部纪录片走访开发商、国内运营方与中国玩家，梳理这款长线运营游戏在国内社区的成长与运营挑战。",
+  "en_title": "Warframe: The Tenno in China",
+  "en_oneliner": "A documentary interviews the developer, its China operations team and Chinese players to trace how this long-running game built its community and handled local operations challenges."
+ },
+ "https://dev.to/member_ecae9f8e/fixing-green-fringes-dark-halos-on-transparent-2d-sprite-sheets-chroma-key-despill-alpha-bleed-4idh": {
+  "zh_title": "修复透明 2D 精灵表上的绿边与暗晕：色键溢色去除、Alpha 扩散与预乘 Alpha",
+  "zh_oneliner": "针对透明 PNG 精灵放进深色场景时出现的单像素描边，文章讲解色键溢色去除、Alpha 扩散与预乘 Alpha 三类处理办法。",
+  "en_title": "Fixing Green Fringes & Dark Halos on Transparent 2D Sprite Sheets: Chroma-Key Despill, Alpha Bleed, and Premultiplied Alpha",
+  "en_oneliner": "A guide to the one-pixel outlines that appear when transparent PNG sprites land on dark scenes, covering chroma-key despill, alpha bleed and premultiplied alpha."
+ },
+ "https://dev.to/member_ecae9f8e/2d-game-animation-timing-frame-rate-curves-why-8-12-fps-sprite-cycles-feel-snappier-than-24-fps-h04": {
+  "zh_title": "2D 游戏动画时序与帧率曲线：为何 8–12 FPS 精灵循环比 24 FPS 更利落（Unity、Godot 与 Phaser）",
+  "zh_oneliner": "文章质疑帧数越高越顺滑的直觉，说明较低帧率配合时序曲线为何能让 2D 精灵动作显得更有劲、更省资源。",
+  "en_title": "2D Game Animation Timing & Frame Rate Curves: Why 8–12 FPS Sprite Cycles Feel Snappier Than 24 FPS in Unity, Godot & Phaser",
+  "en_oneliner": "Challenging the idea that more frames always means smoother motion, this piece explains why lower frame rates with well-shaped timing curves can make 2D sprites feel snappier and leaner."
+ },
+ "https://dev.to/dregmill/how-do-you-make-unity-look-like-a-ps1-game-three-shader-effects-from-scratch-with-code-3c58": {
+  "zh_title": "如何让 Unity 看起来像 PS1 游戏？从零实现三种着色器效果，附代码",
+  "zh_oneliner": "作者为一款 Unity 小型恐怖游戏拆解三种复古着色器效果，用约四十行着色器代码复刻 PS1 的画面质感。",
+  "en_title": "How do you make Unity look like a PS1 game? Three shader effects from scratch, with code",
+  "en_oneliner": "Built for a small Unity horror game, this pack recreates the PS1 look with three retro shader effects in roughly forty lines of shader code."
+ },
+ "https://dev.to/super_lewis/gpt-63-astra-first-23-real-demos-we-mogged-3d-blenderunreal-games-beethoven-sonata-6h-c-4om7": {
+  "zh_title": "GPT-6.3 Astra 首批 23 个真实演示（“We Mogged”）：3D Blender/Unreal 游戏、贝多芬奏鸣曲与 6 小时 C++ GPU 渲染器",
+  "zh_oneliner": "一篇汇总帖盘点新模型首批公开演示，涵盖 3D 游戏、音乐生成与 GPU 渲染器等案例，开发者可借此评估其实际能力边界。",
+  "en_title": "GPT-6.3 Astra First 23 Real Demos (\"We Mogged\"): 3D Blender/Unreal Games, Beethoven Sonata & 6h C++ GPU Renderer",
+  "en_oneliner": "A roundup of the new model's first public demos, spanning 3D games, music generation and a GPU renderer, offering developers a sense of what it can actually do."
+ },
+ "https://dev.to/atiksh_gupta_7/trailbound-would-you-find-the-exit-or-keep-exploring-4lak": {
+  "zh_title": "Trailbound——你会寻找出口，还是继续探索？",
+  "zh_oneliner": "一款可在电脑与手机浏览器免费游玩的网页游戏，玩家驾驶吉普车在探索与寻找出口之间做选择。",
+  "en_title": "Trailbound-Would you find the exit or keep exploring?",
+  "en_oneliner": "A free browser game for PC and mobile that puts you in a Jeep and asks whether to hunt for the exit or keep exploring."
+ },
+ "https://www.gcores.com/radios/223450": {
+  "zh_title": "外行歪批TGA 不靠谱推荐小游戏",
+  "zh_oneliner": "一期以普通玩家视角闲聊 TGA 的播客，顺带推荐几款值得一试的小游戏。",
+  "en_title": "A Layperson's Skewed Take on The Game Awards, with Unreliable Small-Game Picks",
+  "en_oneliner": "A podcast chatting about The Game Awards from an ordinary player's perspective, with a few small games recommended along the way."
+ },
+ "https://www.gcores.com/radios/223451": {
+  "zh_title": "Episode 25: “你根本不懂东北”：谁有资格解释一个地方？和清华历史学者宋念申聊聊人为什么要研究任何事",
+  "zh_oneliner": "本期与历史学者宋念申对谈，从东北谈到国家与亚洲的形成，探讨谁有资格解释一个地方、研究究竟为何而做。",
+  "en_title": "Episode 25: “You Don't Understand the Northeast at All”: Who Gets to Explain a Place? A Conversation with Tsinghua Historian Song Nianshen on Why People Study Anything",
+  "en_oneliner": "Historian Song Nianshen joins to talk from the Northeast to the making of nations and Asia, asking who gets to explain a place and why anyone studies anything at all."
+ },
+ "http://www.chuapp.com/article/291842.html": {
+  "zh_title": "触乐本周行业大事：《影之刃零》获TGA最佳动作游戏，腾讯拟向育碧体系追加投资4.48亿欧元，知名游戏人麻枝准去世",
+  "zh_oneliner": "触乐汇总本周行业要闻，涵盖 TGA 奖项结果、腾讯拟向育碧体系追加投资，以及游戏人麻枝准去世的消息。",
+  "en_title": "Chuapp's Industry Week: Phantom Blade Zero Wins Best Action at The Game Awards, Tencent to Invest Another €448 Million in Ubisoft's Ecosystem, and Renowned Game Creator Jun Maeda Passes Away",
+  "en_oneliner": "Chuapp rounds up the week's industry headlines, from The Game Awards results and Tencent's planned additional investment in Ubisoft's ecosystem to the passing of game creator Jun Maeda."
+ },
+ "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december": {
+  "zh_title": "话题：这个周末你在玩什么？（12月12日）",
+  "zh_oneliner": "Nintendo Life 的周末例行话题帖，邀请读者分享 TGA 之后这个周末正在玩的游戏。",
+  "en_title": "Talking Point: What Are You Playing This Weekend? (12th December)",
+  "en_oneliner": "Nintendo Life's regular weekend thread invites readers to share what they are playing after The Game Awards."
  }
 }
