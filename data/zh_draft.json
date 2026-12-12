@@ -53230,5 +53230,41 @@
   "zh_oneliner": "PC Gamer 作者期待这部选集式新作带玩家重返阿克雷洋馆，并猜测它将如何补完系列的背景故事。",
   "en_title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
   "en_oneliner": "A PC Gamer writer looks ahead to the anthology series returning to Arklay Mansion and speculates on how it might fill in the series' lore."
+ },
+ "https://dev.to/chukwu3meka/streaming-a-live-3d-football-match-to-exactly-two-people-notes-from-tactics11-3ea9": {
+  "zh_title": "把一场实时 3D 足球比赛只推流给两个人——Tactics11 开发笔记",
+  "zh_oneliner": "浏览器多人足球经理游戏 Tactics11 分享其实现方式：比赛按真实时间开赛，每场 3D 直播只送达对阵双方的两位经理。",
+  "en_title": "Streaming a live 3D football match to exactly two people - notes from Tactics11",
+  "en_oneliner": "Browser-based multiplayer football management game Tactics11 explains how matches kick off at fixed real times and each live 3D match is streamed only to the two managers involved."
+ },
+ "https://dev.to/antgamesai/jogo-de-construir-pontes-gratis-guia-para-iniciantes-de-ponte-sob-pressao-cores-materiais-e-tres-39nb": {
+  "zh_title": "免费造桥游戏新手指南：PONTE SOB PRESSÃO 的颜色、材料与三星打法",
+  "zh_oneliner": "一篇浏览器物理造桥游戏的新手指南，讲解材料与颜色的用法，以及如何搭出能拿三星评价的桥梁。",
+  "en_title": "Free bridge-building game beginner's guide: colors, materials and three stars in PONTE SOB PRESSÃO",
+  "en_oneliner": "A beginner's guide to the browser physics bridge-builder, covering how materials and colors work and how to build bridges that earn a three-star rating."
+ },
+ "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations": {
+  "zh_title": "《空洞骑士：丝之歌》如何完成 Reelers' Rite",
+  "zh_oneliner": "攻略介绍如何收集 reelbug，帮 Saltservant Scratch 完成 Reelers' Rite 任务。",
+  "en_title": "How to complete Reelers' Rite in Silksong",
+  "en_oneliner": "A guide to collecting reelbugs to complete the Reelers' Rite task for Saltservant Scratch."
+ },
+ "https://www.pcgamer.com/games/action/silksong-how-to-fish": {
+  "zh_title": "《空洞骑士：丝之歌》如何钓鱼",
+  "zh_oneliner": "攻略说明如何解锁钓鱼能力，在 Pharloom 的海域捕捉 reelbug。",
+  "en_title": "How to fish in Silksong",
+  "en_oneliner": "A guide to unlocking the fishing ability so you can catch reelbugs in Pharloom's seas."
+ },
+ "https://dev.to/antgamesai/juego-de-construir-barcos-de-guerra-gratis-como-montar-tu-primera-nave-en-warship-workshop-26k7": {
+  "zh_title": "免费造军舰游戏：如何在 WARSHIP WORKSHOP 组装你的第一艘船",
+  "zh_oneliner": "一篇浏览器造船游戏入门指南，讲解如何在网格上逐件拼装舰船并下水测试。",
+  "en_title": "Free warship-building game: how to assemble your first ship in WARSHIP WORKSHOP",
+  "en_oneliner": "A beginner's guide to the browser ship-building game, explaining how to assemble a vessel piece by piece on a grid and test it."
+ },
+ "https://dev.to/antgamesai/space-roguelite-browser-game-5-things-i-wish-i-knew-before-my-first-run-of-star-against-the-dark-1lh3": {
+  "zh_title": "太空 Roguelite 浏览器游戏：第一次玩 Star Against the Dark 前希望早知道的 5 件事",
+  "zh_oneliner": "一篇上手心得，分享在这款以新生恒星为主角、用轨道世界作武器的免费太空 Roguelite 里撑过五个纪元的经验。",
+  "en_title": "Space roguelite browser game: 5 things I wish I knew before my first run of Star Against the Dark",
+  "en_oneliner": "Tips for surviving five epochs in the free space roguelite where you play a newborn star and the worlds orbiting you are your weapons."
  }
 }
