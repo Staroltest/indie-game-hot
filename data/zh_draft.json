@@ -52474,5 +52474,35 @@
   "zh_oneliner": "PAW ACE 开发日志分享手机弹幕的调校经验，包括放慢并拉开弹幕节奏以便读弹、把判定框收紧到机体核心，以及用一比一单指拖动提升躲避手感。",
   "en_title": "Tuning Bullet Speed and Touch Hitboxes for Fair Mobile Bullet-Hell (PAW ACE - Part 2)",
   "en_oneliner": "A PAW ACE devlog on tuning mobile bullet-hell fairness, from pacing bullet patterns so gaps stay readable to tightening the hitbox to the ship's core and using 1:1 one-finger dragging for responsive dodging."
+ },
+ "https://dev.to/ryan_gammon_d3e002bd6eac3/running-a-poker-solver-in-a-browser-tab-52mo": {
+  "zh_title": "在浏览器标签页里跑一个扑克求解器",
+  "zh_oneliner": "免费扑克训练工具 GTO Tutor 把基于反事实遗憾最小化的求解器放进 Web Worker 在本地运行，让玩家对局后能即时复盘双方范围的策略。",
+  "en_title": "Running a poker solver in a browser tab",
+  "en_oneliner": "The free poker trainer GTO Tutor runs its counterfactual regret minimization solver locally in web workers, letting players review both ranges' strategies right after each decision."
+ },
+ "https://dev.to/seo_expert_bf79201b6b8b07/how-i-built-a-free-sensitivity-converter-for-127-games-1ile": {
+  "zh_title": "我如何做了一个支持 127 款游戏的免费灵敏度换算工具",
+  "zh_oneliner": "作者分享 Sens Converter 背后的换算数学与设计取舍，该工具可在浏览器里免费换算 127 款射击游戏的鼠标灵敏度，并附 eDPI 与 cm/360 计算器。",
+  "en_title": "How I built a free sensitivity converter for 127 games",
+  "en_oneliner": "The author shares the maths and design choices behind Sens Converter, a free in-browser tool that converts mouse sensitivity across 127 shooters, with eDPI and cm/360 calculators."
+ },
+ "https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-lag-browser-chess-game-with-vanilla-javascript-3901": {
+  "zh_title": "用原生 JavaScript 做一款零延迟的浏览器国际象棋游戏",
+  "zh_oneliner": "教程演示如何只用原生 JavaScript、HTML5 与简洁 CSS 打造响应即时的浏览器棋盘游戏，避开重型框架与构建步骤带来的臃肿。",
+  "en_title": "Building a Zero-Lag Browser Chess Game with Vanilla JavaScript",
+  "en_oneliner": "A tutorial on building an instantly responsive browser chess game with only vanilla JavaScript, HTML5, and clean CSS, avoiding heavy frameworks and build steps."
+ },
+ "https://www.yystv.cn/p/14743": {
+  "zh_title": "《原子之心》衍生多人在线新作：《原子之心：The CUBE》公开实机演示",
+  "zh_oneliner": "Mundfish 在 The Game Awards 2026 公布共享世界 RPG 射击新作《原子之心：The CUBE》的首支实机演示，舞台是一座不断旋转、每次转动都改变生态与威胁的巨大立方体，试玩测试已开放注册。",
+  "en_title": "Atomic Heart spin-off multiplayer title Atomic Heart: The CUBE reveals gameplay",
+  "en_oneliner": "Mundfish unveiled first gameplay for shared-world RPG shooter Atomic Heart: The CUBE at The Game Awards 2026, set on a giant rotating cube whose every turn reshapes its biomes and threats, with playtest sign-ups now open."
+ },
+ "https://dev.to/_21fd064819ff1707b8060/i-put-a-puzzle-on-instagram-to-promote-my-game-did-anyone-stop-to-solve-it-m2p": {
+  "zh_title": "我把一道谜题发到 Instagram 推广我的游戏，有人停下来解吗？",
+  "zh_oneliner": "韩国独立开发者复盘用一道单行数织谜题在 Instagram 推广新作 Whale Squares 的尝试，分享此前纠结社媒投入产出后实际下场发帖的体会。",
+  "en_title": "I put a puzzle on Instagram to promote my game. Did anyone stop to solve it?",
+  "en_oneliner": "A solo developer in South Korea recounts promoting the nonogram game Whale Squares with a one-row puzzle on Instagram, after earlier weighing whether social media posting is worth the time."
  }
 }
