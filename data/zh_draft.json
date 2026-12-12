@@ -53464,5 +53464,29 @@
   "zh_oneliner": "开发日志记录了新占点模式的测试、移动手感的持续调校，以及重型悬浮载具更专精的武器配置。",
   "en_title": "Domination Playtest and Vehicle Weapons",
   "en_oneliner": "The devlog covers testing of the new Domination mode, continued movement tuning, and a more specialized weapon loadout for the Heavy Hover."
+ },
+ "https://dev.to/antgamesai/jeu-roguelite-gratuit-dans-le-navigateur-guide-des-ennemis-et-premiere-partie-de-119d": {
+  "zh_title": "浏览器免费 Roguelite《CASSE-ÉPOUVANTAILS》：敌人指南与首局上手",
+  "zh_oneliner": "一篇法语上手指南，介绍这款只靠走位、在浏览器标签页里就能开打的波次生存 roguelite 的敌人与第一局打法。",
+  "en_title": "Free Browser Roguelite CASSE-ÉPOUVANTAILS: Enemy Guide and First Run",
+  "en_oneliner": "A French starter guide to the enemies and first run of this wave-survival roguelite that plays in a browser tab with movement as its only control."
+ },
+ "https://dev.to/gussform/building-cozy-survival-hud-kit-parametric-game-assets-for-godot-4-unity-urp-ue5-59oo": {
+  "zh_title": "为 Godot 4、Unity URP 与 UE5 打造 Cozy Survival HUD Kit 参数化游戏素材",
+  "zh_oneliner": "作者发布了 v1.0.0 版生存题材 HUD 素材包，内含 30 个无文字的参数化 UI 资产，采用暖色木纹与陶土风格。",
+  "en_title": "Building Cozy Survival HUD Kit — Parametric Game Assets for Godot 4, Unity URP & UE5",
+  "en_oneliner": "The author shipped v1.0.0 of a survival-themed HUD pack with 30 text-free parametric UI assets in warm wood and terracotta tones."
+ },
+ "https://dev.to/koztechie/i-counted-my-games-content-heres-what-the-numbers-actually-prove-d5h": {
+  "zh_title": "我数清了自己游戏的内容量，这些数字到底能证明什么",
+  "zh_oneliner": "作者写脚本核对游戏落地页上“40 天、33 个结局”等宣传数字是否与底层数据对得上，聊内容规模该如何自证。",
+  "en_title": "I Counted My Game's Content. Here's What the Numbers Actually Prove.",
+  "en_oneliner": "The author wrote a script to check whether landing-page claims like 40 days and 33 endings actually match the underlying game data."
+ },
+ "https://www.blendernation.com/2026/12/12/lithi-procedural-rocks-formations-and-cliffs-for-blender": {
+  "zh_title": "LITHI：为 Blender 程序化生成岩石、地层与悬崖",
+  "zh_oneliner": "一款面向 Blender 5.0 及以上版本的程序化地质插件，可生成岩石与悬崖，并提供把它们做成成品游戏资产的工具。",
+  "en_title": "LITHI: Procedural rocks, formations and cliffs for Blender",
+  "en_oneliner": "A procedural geology add-on for Blender 5.0 and up that generates rocks and cliffs, with tools to turn them into finished game assets."
  }
 }
