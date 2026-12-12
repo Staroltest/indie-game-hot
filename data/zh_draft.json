@@ -53056,5 +53056,17 @@
   "zh_oneliner": "《Exodus》是团队的首次尝试，开发者希望借此迈出第一步，未来成长为行业内有分量的工作室。",
   "en_title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
   "en_oneliner": "Exodus is the team's first attempt and first step, as its developers hope to grow into a major force in the industry one day."
+ },
+ "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic": {
+  "zh_title": "Ali-A 称其创作者代码可解锁 Fortnite 传闻道具 Infinite Token 的视频被下架，Epic 称其具有误导性",
+  "zh_oneliner": "Epic 出面澄清后，Ali-A 那支暗示输入创作者代码就能拿到传闻道具的视频已被撤下，也提醒做联动宣传时别把未证实内容说成确定福利。",
+  "en_title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+  "en_oneliner": "After Epic pushed back, Ali-A's video suggesting his creator code could unlock a rumoured item was taken down, a reminder not to present unconfirmed perks as certain in promotional tie-ins."
+ },
+ "https://dev.to/senthil_raja_r/mindsignal-the-last-signal-a-game-where-your-body-runs-the-radio-3p5a": {
+  "zh_title": "《MindSignal: The Last Signal》——一款由你的身体操控电台的游戏",
+  "zh_oneliner": "作者为 Presage SmartSpectra SDK 挑战赛打造了这款修复失效通信网络的游戏，玩家只能用身体作为输入设备去逐一恢复五座中继站。",
+  "en_title": "MindSignal: The Last Signal — a game where your body runs the radio",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, the game has players repair a dead communications network using only their body as the input device to restore five relay stations."
  }
 }
