@@ -52888,5 +52888,47 @@
   "zh_oneliner": "Nintendo Life 的周末例行话题帖，邀请读者分享 TGA 之后这个周末正在玩的游戏。",
   "en_title": "Talking Point: What Are You Playing This Weekend? (12th December)",
   "en_oneliner": "Nintendo Life's regular weekend thread invites readers to share what they are playing after The Game Awards."
+ },
+ "https://dev.to/member_ecae9f8e/isometric-top-down-2d-rpg-tilemaps-fixing-y-sort-popping-tall-prop-origins-and-seam-bleeding-2m05": {
+  "zh_title": "Godot 4 与 Unity 等距及俯视角 2D RPG 瓦片地图：修复 Y 排序跳变、高大物件原点与接缝漏光",
+  "zh_oneliner": "文章讲解等距与俯视角 RPG 中角色遮挡排序、高大场景物件的原点设置及瓦片接缝处理，帮助开发者消除穿帮跳变与细小裂缝。",
+  "en_title": "Isometric & Top-Down 2D RPG Tilemaps: Fixing Y-Sort Popping, Tall-Prop Origins, and Seam Bleeding in Godot 4 & Unity",
+  "en_oneliner": "The article explains character occlusion sorting, origin setup for tall props, and tile seam handling in isometric and top-down RPGs to eliminate popping and tiny cracks."
+ },
+ "https://dev.to/member_ecae9f8e/2d-boss-sprite-sheets-without-crashing-mobile-webgl-atlas-dimension-limits-multi-row-packing-and-3g0e": {
+  "zh_title": "不让移动端 WebGL 崩溃的 2D Boss 精灵表：图集尺寸上限、多行打包与 RGBA8 显存预算",
+  "zh_oneliner": "文章围绕大尺寸 2D Boss 动画帧，讲解图集尺寸限制、多行打包方法与 RGBA8 纹理显存预算，避免移动端 WebGL 因纹理过大而崩溃。",
+  "en_title": "2D Boss Sprite Sheets Without Crashing Mobile WebGL: Atlas Dimension Limits, Multi-Row Packing, and RGBA8 VRAM Budgets",
+  "en_oneliner": "Focused on large 2D boss animation frames, the article covers atlas dimension limits, multi-row packing, and RGBA8 texture VRAM budgets to keep mobile WebGL from crashing on oversized textures."
+ },
+ "https://dev.to/member_ecae9f8e/animated-2d-inventory-icons-loot-drops-packing-64x64-ui-sprite-sheets-for-zero-extra-draw-calls-1n69": {
+  "zh_title": "Unity 与 Godot 的动态 2D 背包图标与掉落物：打包 64×64 UI 精灵表实现零额外 Draw Call",
+  "zh_oneliner": "文章介绍如何把带闪光、气泡等循环动画的背包图标与掉落物打进 64×64 UI 精灵表，在提升界面质感的同时避免增加 Draw Call。",
+  "en_title": "Animated 2D Inventory Icons & Loot Drops: Packing 64 64 UI Sprite Sheets for Zero Extra Draw Calls in Unity & Godot",
+  "en_oneliner": "The article shows how to pack looping sparkle and bubble animations for inventory icons and loot drops into 64x64 UI sprite sheets, adding polish without extra draw calls."
+ },
+ "https://dev.to/alok_krishali/how-to-start-a-career-in-game-development-a-complete-guide-for-students-and-beginners-3eh5": {
+  "zh_title": "如何开启游戏开发职业生涯：面向学生与新手的完整指南",
+  "zh_oneliner": "一篇面向学生和初学者的入门指南，梳理从兴趣出发学习游戏开发、积累技能并走向职业道路的基本路径。",
+  "en_title": "How to Start a Career in Game Development: A Complete Guide for Students and Beginners",
+  "en_oneliner": "A beginner guide for students and newcomers that outlines how to turn an interest in games into game development skills and a career path."
+ },
+ "https://dev.to/clovercase_dev/zero-asset-game-audio-synthesizing-bead-rattles-and-clicks-in-47-lines-of-web-audio-hop": {
+  "zh_title": "零素材游戏音频：用 47 行 Web Audio 合成珠子摇晃与点击声",
+  "zh_oneliner": "文章演示在不引入音频文件的情况下，用少量 Web Audio 代码合成珠子摇晃和点击等界面音效，减轻小游戏在 iOS WebView 中的素材负担。",
+  "en_title": "Zero-Asset Game Audio: Synthesizing Bead Rattles and Clicks in 47 Lines of Web Audio",
+  "en_oneliner": "The article demonstrates synthesizing bead rattle and click interface sounds with a small amount of Web Audio code instead of audio files, reducing asset overhead for small games in iOS WebViews."
+ },
+ "https://www.gcores.com/articles/223442": {
+  "zh_title": "点击式冒险游戏《鬼灵精探》将于 2027 年 3 月 10 日发售",
+  "zh_oneliner": "Daedalic 与 Three Headed Monkey Studios 宣布致敬 90 年代经典的点击式冒险游戏《鬼灵精探》定档 2027 年 3 月 10 日，并公开了新预告与试玩版信息。",
+  "en_title": "Point-and-Click Adventure Ghost Haunting Launches March 10, 2027",
+  "en_oneliner": "Daedalic and Three Headed Monkey Studios have dated Ghost Haunting, a point-and-click adventure honoring 1990s classics, for March 10, 2027, alongside a new trailer and demo details."
+ },
+ "https://www.gcores.com/articles/223441": {
+  "zh_title": "Daedalic 在 Women-Led Games Showcase 展示《德波尼亚求生》与《木木屋》",
+  "zh_oneliner": "Daedalic 在 Women-Led Games Showcase 上展示了生存冒险《德波尼亚求生》和立体拼图游戏《木木屋》，后者已在 Steam 推出免费禅意模式更新。",
+  "en_title": "Daedalic Showcases Surviving Deponia and Woodo at Women-Led Games Showcase",
+  "en_oneliner": "Daedalic showcased the survival adventure Surviving Deponia and the diorama puzzle game Woodo at the Women-Led Games Showcase, with Woodo receiving a free Zen mode update on Steam."
  }
 }
