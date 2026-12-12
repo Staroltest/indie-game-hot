@@ -52438,5 +52438,29 @@
   "zh_oneliner": "Studio Ashbell 记录《Ashbell: The Endless Roll》在双平台上架数日后继续扩充游戏内容的开发进展。",
   "en_title": "Devlog #8: There's a second tower behind the first one",
   "en_oneliner": "Studio Ashbell shares how Ashbell: The Endless Roll kept growing in the days after launching on both stores."
+ },
+ "https://dev.to/globalmatchhub_b7ad9cba/four-unity-webgl-hitches-i-found-in-one-evening-and-none-of-them-were-the-frame-rate-36f7": {
+  "zh_title": "一晚上在 Unity WebGL 里揪出的四个卡顿元凶（都不是帧率问题）",
+  "zh_oneliner": "浏览器版 Unity 游戏战斗中突然冻结而平均帧率正常，作者复盘一晚排查到的四处隐藏卡点，给 WebGL 开发者一份避坑清单。",
+  "en_title": "Four Unity WebGL hitches I found in one evening (and none of them were the frame rate)",
+  "en_oneliner": "A browser Unity game froze mid-fight despite a healthy average frame rate, and the author retraces the four hidden hitches found in one evening of debugging as a checklist for WebGL developers."
+ },
+ "https://dev.to/jalor_shang_05378fd3b652d/how-i-built-an-18-season-football-career-simulator-in-pure-browser-javascript-no-backend-required-1mnc": {
+  "zh_title": "我如何用纯浏览器 JavaScript 做了一个 18 赛季足球生涯模拟器（无需后端）",
+  "zh_oneliner": "作者分享用纯前端 JavaScript 打造可玩满 18 个赛季的足球球员生涯模拟游戏的思路，避开漫长存档与手游式计时门槛。",
+  "en_title": "How I Built an 18-Season Football Career Simulator in Pure Browser JavaScript (No Backend Required)",
+  "en_oneliner": "The author shares how a football player career simulator spanning 18 seasons was built in pure front-end JavaScript, sidestepping marathon saves and mobile-style timer gates."
+ },
+ "https://dev.to/gamescrazy/keep-players-on-the-same-game-when-they-switch-languages-504a": {
+  "zh_title": "切换语言时，让玩家还留在同一款游戏里",
+  "zh_oneliner": "文章讨论游戏详情页切换语言时应只换界面文案、不应把玩家带离当前游戏，并给出保持页面上下文的做法。",
+  "en_title": "Keep players on the same game when they switch languages",
+  "en_oneliner": "Switching language on a game detail page should change the interface text without taking the player away from the current game, and the post outlines how to preserve that page context."
+ },
+ "https://dev.to/mechafrontier/four-tiles-89-hp-and-one-hook-cutting-a-gameplay-trailer-from-a-real-replay-4b29": {
+  "zh_title": "四格距离、89 点生命、一个钩子：用真实回放剪玩法预告片",
+  "zh_oneliner": "Mecha Frontier 团队从一段真实对局回放出发，拆解如何剪出让没玩过的人也能看懂钩子与张力的玩法预告片。",
+  "en_title": "Four tiles, 89 HP and one hook. Cutting a gameplay trailer from a real replay",
+  "en_oneliner": "Starting from a real match replay, the Mecha Frontier team breaks down how to cut a gameplay trailer whose hook and tension read clearly to people who have never played."
  }
 }
