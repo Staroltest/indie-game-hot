@@ -53146,5 +53146,29 @@
   "zh_oneliner": "Darkwood 用一份法语幻灯回顾 2026 年从单点实验到可玩作品的演进，重点介绍 12 月 8 日上线的 Knotwild，以及多角色接力利用彼此留下的环境效果这一核心规则。",
   "en_title": "Darkwood in 2026, from first experiments to playable projects",
   "en_oneliner": "Darkwood looks back on its 2026 in a French slide deck, tracing the path from isolated experiments to playable work and spotlighting Knotwild, launched on December 8, whose core rule has characters chain off the environmental effects each one leaves behind."
+ },
+ "https://dev.to/inkandchoice/we-disclosed-ai-authorship-everywhere-some-platforms-banned-us-others-subscribed-528n": {
+  "zh_title": "我们到处公开 AI 作者身份：有些平台封了我们，有些却订阅了",
+  "zh_oneliner": "一支团队复盘全面披露 AI 参与游戏与营销后的不同平台反应，讨论透明标注对独立项目传播的实际影响。",
+  "en_title": "\"We disclosed AI authorship everywhere. Some platforms banned us, others subscribed\"",
+  "en_oneliner": "A team looks back on how different platforms reacted after it fully disclosed AI involvement in its game and marketing, and what transparent labeling meant for an indie project's reach."
+ },
+ "https://www.gcores.com/radios/223158": {
+  "zh_title": "高朋满座，核周报 12.12",
+  "zh_oneliner": "机核本周播客回顾 TGA 颁奖与多款新作公布等游戏圈要闻，适合快速跟进一周动态。",
+  "en_title": "Packed House: GCORES Weekly Report, Dec 12",
+  "en_oneliner": "GCORES' weekly podcast recaps the TGA awards, several new game announcements, and other major stories from the week."
+ },
+ "https://dev.to/worksonmypcstudio/how-to-check-a-14-second-gameplay-clip-for-frame-skips-and-unreadable-ui-2g9l": {
+  "zh_title": "如何检查 14 秒玩法短片里的跳帧与看不清的 UI",
+  "zh_oneliner": "开发者分享逐帧审看短玩法视频的方法，帮助发现跳帧、界面文字难读等容易劝退玩家的问题。",
+  "en_title": "How to check a 14-second gameplay clip for frame skips and unreadable UI",
+  "en_oneliner": "A developer shares a frame-by-frame way to review short gameplay clips and catch frame skips, hard-to-read interface text, and other issues that can turn players away."
+ },
+ "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair": {
+  "zh_title": "《Mandrake》：一款过度捕捞会惹得河流大声抗议的乡村生活模拟游戏",
+  "zh_oneliner": "PC Gamer 介绍乡村生活模拟新作《Mandrake》，其河流会对过度捕捞作出强烈反应，为种田玩法加入生态反馈。",
+  "en_title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
+  "en_oneliner": "PC Gamer looks at rural life sim Mandrake, where rivers push back loudly against overfishing and add ecological feedback to the farming loop."
  }
 }
