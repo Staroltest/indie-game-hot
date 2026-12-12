@@ -52750,5 +52750,41 @@
   "zh_oneliner": "文章复盘一次剪影评分高达 0.9946 却漏掉灯笼道具的测试，提醒开发者自动化视觉检查也需要人工兜底。",
   "en_title": "A silhouette test can pass with the prop missing",
   "en_oneliner": "The article recounts a silhouette test scoring 0.9946 despite a missing lantern prop, a reminder that automated visual checks still need human review."
+ },
+ "https://dev.to/realgroup/14-things-i-check-on-a-blender-mesh-before-it-goes-into-a-game-engine-2ng0": {
+  "zh_title": "Blender 网格导入游戏引擎前的 14 项检查",
+  "zh_oneliner": "作者分享了一份导入前自查清单，指出多数网格问题在 Blender 里看不出来、要等进引擎才暴露，并介绍了配套的 Asset Gate 检查插件。",
+  "en_title": "14 things I check on a Blender mesh before it goes into a game engine",
+  "en_oneliner": "A pre-import checklist of 14 mesh checks, arguing most problems only surface after the asset reaches the engine, with a companion Asset Gate add-on."
+ },
+ "https://dev.to/cetables/why-a-cheat-engine-table-stops-working-after-a-game-patch-42c4": {
+  "zh_title": "为什么游戏一更新，Cheat Engine 表就失效",
+  "zh_oneliner": "文章解释了补丁如何改变内存布局导致作弊表失效，对想理解内存扫描与反作弊原理的开发者有参考价值。",
+  "en_title": "Why a Cheat Engine table stops working after a game patch",
+  "en_oneliner": "Explains how game patches shift memory layouts and break Cheat Engine tables, a useful primer on how memory scanning and anti-cheat interact."
+ },
+ "https://dev.to/doors24team/building-a-math-crossword-with-exactly-one-solution-4c7e": {
+  "zh_title": "做一个有且仅有一个解的数学填字游戏",
+  "zh_oneliner": "每日数学填字游戏 TallySprint 的作者分享了如何保证题目解唯一，让玩家能判断是自己错了还是题目本身有问题。",
+  "en_title": "Building a math crossword with exactly one solution",
+  "en_oneliner": "The maker of daily math crossword TallySprint shares how they guarantee exactly one solution so players can tell their own mistakes from a broken puzzle."
+ },
+ "https://dev.to/doors24team/a-daily-crossword-that-generates-a-new-puzzle-every-day-n24": {
+  "zh_title": "每天自动生成一道新填字题的日常解谜游戏",
+  "zh_oneliner": "ClueSprint 的作者认为每日一题本质是工具链问题，分享了自动出题、往期存档、打印版与逐题讲解的流水线做法。",
+  "en_title": "A daily crossword that generates a new puzzle every day",
+  "en_oneliner": "ClueSprint's maker frames a daily puzzle as a tooling problem and walks through their pipeline for generation, archives, printable versions, and per-puzzle explanations."
+ },
+ "https://dev.to/yqinahua/i-shipped-a-suika-style-merge-game-to-playgama-real-numbers-after-9-days-knn": {
+  "zh_title": "把西瓜合成游戏发到 Playgama 9 天后的真实数据",
+  "zh_oneliner": "一位开发者公开了合成类小游戏 Nova Merge 上架 Playgama 九天后的真实流量与收入数字，并谈了新游戏在该平台的冷启动处境。",
+  "en_title": "I shipped a Suika-style merge game to Playgama — real numbers after 9 days",
+  "en_oneliner": "A developer shares the real traffic and revenue numbers from nine days of their Suika-style merge game Nova Merge on Playgama, including the cold-start reality for new titles there."
+ },
+ "https://dev.to/joshua_isla_560439b549285/magicdream-unwritten-free-browser-mmorpg-gameplay-4-912": {
+  "zh_title": "MagicDream: Unwritten 免费浏览器 MMORPG 实机演示 #4",
+  "zh_oneliner": "一款可直接在浏览器免费游玩的 MMORPG 展示了建造家园、18 种生活技能与符文法术的玩法片段。",
+  "en_title": "MagicDream: Unwritten - Free Browser MMORPG Gameplay #4",
+  "en_oneliner": "A free browser MMORPG shows off home building, 18 life skills, and runic spellcasting in its fourth gameplay video."
  }
 }
