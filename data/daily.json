@@ -5,8 +5,8 @@
  "date": "2026年12月13日",
  "date_iso": "2026-12-13",
  "issue": 35,
- "generated_at": "2026-12-12T22:06:42.971804+00:00",
- "summary": "过去 24 小时共收录 201 条动态，精选 10 条（引擎与工具 5 条、行业与融资 1 条、开发日志 3 条、发行与宣发 1 条）。头条：LITHI：为 Blender 程序化生成岩石、地层与悬崖。",
+ "generated_at": "2026-12-12T23:53:52.135599+00:00",
+ "summary": "过去 24 小时共收录 203 条动态，精选 10 条（引擎与工具 5 条、行业与融资 1 条、开发日志 3 条、发行与宣发 1 条）。头条：LITHI：为 Blender 程序化生成岩石、地层与悬崖。",
  "items": [
   {
    "id": "54635c81c4ae76b1e6814253ef1d62239d27a412",
@@ -27,9 +27,9 @@
    "reason": "涉及工具 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 78.4,
+   "hot_score": 77.2,
    "prev_rank": 1,
-   "prev_hot_score": 78.5
+   "prev_hot_score": 77.2
   },
   {
    "id": "4112fe6b60fb76f9af00618445068d781494f29d",
@@ -50,9 +50,9 @@
    "reason": "涉及引擎 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.6,
+   "hot_score": 68.4,
    "prev_rank": 4,
-   "prev_hot_score": 69.6
+   "prev_hot_score": 68.4
   },
   {
    "id": "5c64b43ab9f29471ad2d5adfc23ff3cfabd3da88",
@@ -73,19 +73,19 @@
    "reason": "涉及数据 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 70.5,
+   "hot_score": 69.4,
    "prev_rank": 3,
-   "prev_hot_score": 70.6
+   "prev_hot_score": 69.4
   },
   {
-   "id": "dc1359efb83893c8b27d98badcafb1dd563bb70e",
-   "title": "Zelda ocarina of time browser port",
-   "link": "https://gamedev.net/blogs/entry/2298833-zelda-ocarina-of-time-browser-port",
+   "id": "c52e7a6becfd7bf8a992f0860ee4342b4c7968c1",
+   "title": "When the detective knows more than the player",
+   "link": "https://gamedev.net/blogs/entry/2298834-when-the-detective-knows-more-than-the-player",
    "source": "GameDev.net",
    "source_id": "gamedev-net",
-   "published": "2026-12-12T17:34:28+00:00",
-   "zh_title": "开发者在浏览器里移植重制《塞尔达传说：时之笛》",
-   "zh_oneliner": "一位开发者分享了自己仍在制作中的浏览器版《时之笛》重制移植，发布时间尚未确定。",
+   "published": "2026-12-12T21:42:37+00:00",
+   "zh_title": "当侦探知道的比玩家还多",
+   "zh_oneliner": "一篇叙事设计随笔，讨论侦探游戏里主角掌握的信息多于玩家时如何处理提问选项与线索呈现，避免角色显得未卜先知、破坏推理的代入感。",
    "category": "devlog",
    "category_label": "开发日志",
    "tier": "T2",
@@ -94,30 +94,9 @@
    "reason": "6 小时内发布 · 独立游戏开发相关",
    "is_new": true,
    "trend": "same",
-   "hot_score": 71.9,
+   "hot_score": 73.5,
    "prev_rank": 2,
-   "prev_hot_score": 72.0
-  },
-  {
-   "id": "8ea5d0fb59ed6be46bb8ece57f8e210f430ddcb4",
-   "title": "Adding Local Co-op to a PC and Console Game: Six Decisions to Settle Before You Build",
-   "link": "https://gamedev.net/blogs/entry/2298829-adding-local-co-op-to-a-pc-and-console-game-six-decisions-to-settle-before-you-build",
-   "source": "GameDev.net",
-   "source_id": "gamedev-net",
-   "published": "2026-12-11T22:47:37+00:00",
-   "zh_title": "给 PC 和主机游戏加本地双人：开工前要先定好的六个决策",
-   "zh_oneliner": "沙发合作正在回潮，但“加个二号玩家”会牵动输入、镜头、UI、存档、性能和认证，文章列出开工前必须先敲定的六个决策。",
-   "category": "devlog",
-   "category_label": "开发日志",
-   "tier": "T2",
-   "tags": [],
-   "score": 70,
-   "reason": "24 小时内发布 · 独立游戏开发相关",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 56.4,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "prev_hot_score": 73.5
   },
   {
    "id": "729252157a68a71f3d65c3bd8bd1226351567f26",
@@ -136,9 +115,9 @@
    "reason": "24 小时内发布 · 独立游戏开发相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 59.4,
-   "prev_rank": 20,
-   "prev_hot_score": 59.4
+   "hot_score": 58.4,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "ff823b0d38e019d5f6d29daa6a040071358f01f7",
@@ -157,9 +136,9 @@
    "reason": "24 小时内发布 · 独立游戏开发相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 60.3,
-   "prev_rank": 18,
-   "prev_hot_score": 60.3
+   "hot_score": 59.3,
+   "prev_rank": 19,
+   "prev_hot_score": 59.3
   },
   {
    "id": "48ffd353417c487555588b736ab38945a82017c7",
@@ -178,9 +157,9 @@
    "reason": "24 小时内发布 · 独立游戏开发相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 60.5,
+   "hot_score": 59.5,
    "prev_rank": 17,
-   "prev_hot_score": 60.6
+   "prev_hot_score": 59.5
   },
   {
    "id": "d983eae56989904e51b4b6e4719a398bed3a7fcc",
@@ -199,9 +178,9 @@
    "reason": "24 小时内发布 · 独立游戏开发相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.4,
-   "prev_rank": 16,
-   "prev_hot_score": 61.4
+   "hot_score": 60.4,
+   "prev_rank": 14,
+   "prev_hot_score": 60.4
   },
   {
    "id": "572029443e34034426cc85511b70bb6feea66cb4",
@@ -220,9 +199,30 @@
    "reason": "24 小时内发布 · 独立游戏开发相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 63.7,
+   "hot_score": 62.7,
    "prev_rank": 10,
-   "prev_hot_score": 63.8
+   "prev_hot_score": 62.7
+  },
+  {
+   "id": "3a00483439193b05ca662ca64dd4f19724d09813",
+   "title": "Phaser 4.3 brings a 3D world into a 2D scene",
+   "link": "https://gamedevjs.com/news/phaser-43-arrakis-world3d",
+   "source": "Gamedev.js Weekly",
+   "source_id": "gamedevjs-weekly",
+   "published": "2026-12-12T15:43:00+00:00",
+   "zh_title": "Phaser 4.3 把 3D 世界带进 2D 场景",
+   "zh_oneliner": "Phaser 4.3 新增 World3D 对象，让开发者能在 2D 场景中嵌入 3D 世界，并同步改进了图形锐度与文档结构。",
+   "category": "devlog",
+   "category_label": "开发日志",
+   "tier": "T2",
+   "tags": [],
+   "score": 70,
+   "reason": "24 小时内发布 · 独立游戏开发相关",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 64.9,
+   "prev_rank": 7,
+   "prev_hot_score": 64.9
   }
  ]
 }

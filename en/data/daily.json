@@ -5,8 +5,8 @@
  "date": "December 13, 2026",
  "date_iso": "2026-12-13",
  "issue": 35,
- "generated_at": "2026-12-12T22:06:42.971804+00:00",
- "summary": "201 items collected in the past 24 hours, 10 picks (Engine & Tools 5, Industry & Funding 1, Devlog 3, Publishing & Marketing 1). Headline: LITHI: Procedural rocks, formations and cliffs for Blender.",
+ "generated_at": "2026-12-12T23:53:52.135599+00:00",
+ "summary": "203 items collected in the past 24 hours, 10 picks (Engine & Tools 5, Industry & Funding 1, Devlog 3, Publishing & Marketing 1). Headline: LITHI: Procedural rocks, formations and cliffs for Blender.",
  "items": [
   {
    "id": "54635c81c4ae76b1e6814253ef1d62239d27a412",
@@ -27,9 +27,9 @@
    "reason": "Covers Tools · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 78.4,
+   "hot_score": 77.2,
    "prev_rank": 1,
-   "prev_hot_score": 78.5
+   "prev_hot_score": 77.2
   },
   {
    "id": "4112fe6b60fb76f9af00618445068d781494f29d",
@@ -50,9 +50,9 @@
    "reason": "Covers Engine · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.6,
+   "hot_score": 68.4,
    "prev_rank": 4,
-   "prev_hot_score": 69.6
+   "prev_hot_score": 68.4
   },
   {
    "id": "5c64b43ab9f29471ad2d5adfc23ff3cfabd3da88",
@@ -73,19 +73,19 @@
    "reason": "Covers Data · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 70.5,
+   "hot_score": 69.4,
    "prev_rank": 3,
-   "prev_hot_score": 70.6
+   "prev_hot_score": 69.4
   },
   {
-   "id": "dc1359efb83893c8b27d98badcafb1dd563bb70e",
-   "title": "Zelda ocarina of time browser port",
-   "link": "https://gamedev.net/blogs/entry/2298833-zelda-ocarina-of-time-browser-port",
+   "id": "c52e7a6becfd7bf8a992f0860ee4342b4c7968c1",
+   "title": "When the detective knows more than the player",
+   "link": "https://gamedev.net/blogs/entry/2298834-when-the-detective-knows-more-than-the-player",
    "source": "GameDev.net",
    "source_id": "gamedev-net",
-   "published": "2026-12-12T17:34:28+00:00",
-   "en_title": "Zelda ocarina of time browser port",
-   "en_oneliner": "A developer shares their in-progress browser port remaking Ocarina of Time, with no release timing decided yet.",
+   "published": "2026-12-12T21:42:37+00:00",
+   "en_title": "When the detective knows more than the player",
+   "en_oneliner": "A narrative design essay on handling dialogue options and clue presentation when the detective protagonist knows more than the player, so the character does not feel psychic and the deduction stays immersive.",
    "category": "devlog",
    "category_label": "Devlog",
    "tier": "T2",
@@ -94,30 +94,9 @@
    "reason": "Published within 6 hours · Relevant to indie game development",
    "is_new": true,
    "trend": "same",
-   "hot_score": 71.9,
+   "hot_score": 73.5,
    "prev_rank": 2,
-   "prev_hot_score": 72.0
-  },
-  {
-   "id": "8ea5d0fb59ed6be46bb8ece57f8e210f430ddcb4",
-   "title": "Adding Local Co-op to a PC and Console Game: Six Decisions to Settle Before You Build",
-   "link": "https://gamedev.net/blogs/entry/2298829-adding-local-co-op-to-a-pc-and-console-game-six-decisions-to-settle-before-you-build",
-   "source": "GameDev.net",
-   "source_id": "gamedev-net",
-   "published": "2026-12-11T22:47:37+00:00",
-   "en_title": "Adding Local Co-op to a PC and Console Game: Six Decisions to Settle Before You Build",
-   "en_oneliner": "Couch co-op is having a revival, but \"just add a second player\" touches input, cameras, UI, saves, performance and certification — six decisions to settle before you build.",
-   "category": "devlog",
-   "category_label": "Devlog",
-   "tier": "T2",
-   "tags": [],
-   "score": 70,
-   "reason": "Published within 24 hours · Relevant to indie game development",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 56.4,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "prev_hot_score": 73.5
   },
   {
    "id": "729252157a68a71f3d65c3bd8bd1226351567f26",
@@ -136,9 +115,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 59.4,
-   "prev_rank": 20,
-   "prev_hot_score": 59.4
+   "hot_score": 58.4,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "ff823b0d38e019d5f6d29daa6a040071358f01f7",
@@ -157,9 +136,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 60.3,
-   "prev_rank": 18,
-   "prev_hot_score": 60.3
+   "hot_score": 59.3,
+   "prev_rank": 19,
+   "prev_hot_score": 59.3
   },
   {
    "id": "48ffd353417c487555588b736ab38945a82017c7",
@@ -178,9 +157,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 60.5,
+   "hot_score": 59.5,
    "prev_rank": 17,
-   "prev_hot_score": 60.6
+   "prev_hot_score": 59.5
   },
   {
    "id": "d983eae56989904e51b4b6e4719a398bed3a7fcc",
@@ -199,9 +178,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.4,
-   "prev_rank": 16,
-   "prev_hot_score": 61.4
+   "hot_score": 60.4,
+   "prev_rank": 14,
+   "prev_hot_score": 60.4
   },
   {
    "id": "572029443e34034426cc85511b70bb6feea66cb4",
@@ -220,9 +199,30 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 63.7,
+   "hot_score": 62.7,
    "prev_rank": 10,
-   "prev_hot_score": 63.8
+   "prev_hot_score": 62.7
+  },
+  {
+   "id": "3a00483439193b05ca662ca64dd4f19724d09813",
+   "title": "Phaser 4.3 brings a 3D world into a 2D scene",
+   "link": "https://gamedevjs.com/news/phaser-43-arrakis-world3d",
+   "source": "Gamedev.js Weekly",
+   "source_id": "gamedevjs-weekly",
+   "published": "2026-12-12T15:43:00+00:00",
+   "en_title": "Phaser 4.3 brings a 3D world into a 2D scene",
+   "en_oneliner": "Phaser 4.3 adds a World3D object for embedding 3D worlds inside 2D scenes, alongside sharper shapes and redesigned documentation.",
+   "category": "devlog",
+   "category_label": "Devlog",
+   "tier": "T2",
+   "tags": [],
+   "score": 70,
+   "reason": "Published within 24 hours · Relevant to indie game development",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 64.9,
+   "prev_rank": 7,
+   "prev_hot_score": 64.9
   }
  ]
 }

@@ -213,7 +213,7 @@
   ],
   "history_days": 30,
   "hot_days": 7,
-  "hot_per_source_max": 5,
+  "hot_per_source_max": 4,
   "hot_top": 20,
   "noise_keyword_floor": -25,
   "noise_keyword_penalty": -10,
@@ -276,7 +276,12 @@
    "teen patti",
    "prescription medication",
    "pharmaceutical",
-   "兼职"
+   "兼职",
+   "gratuit",
+   "walkthrough",
+   "boss guide",
+   "enemy guide",
+   "how to beat"
   ],
   "recency": [
    {
@@ -294,7 +299,7 @@
   ],
   "selected_hours": 48,
   "selected_min": 65,
-  "selected_per_source_max": 4,
+  "selected_per_source_max": 3,
   "tier_bonus": {
    "T1": 10,
    "T2": 0,
@@ -304,6 +309,7 @@
   "timeline_max": 100
  },
  "site": {
+  "clarity_id": "zfulwedrb2",
   "crawler_name": "IndieHOTBot/1.0",
   "description": "IndieHOT 每天从一批独立游戏信源里收动态，按规则打分精选：引擎与工具、发行与宣发、开发日志、行业与融资、展会与活动、评测与复盘。只显示标题、一句自己写简介与原文链接，不转载全文。",
   "description_en": "IndieHOT collects indie game news from a set of public sources every day and scores it by rules: engines & tools, publishing & marketing, devlogs, industry & funding, events, reviews & postmortems. Only titles, one-line self-written summaries and outbound links are shown — no full text is republished.",
@@ -317,7 +323,6 @@
   "title": "IndieHOT 独立游戏热点",
   "title_en": "IndieHOT — Indie Game Hot Topics",
   "url": "https://indie-game-hot.pages.dev",
-  "web_analytics_token": "0f4951ef8dce4a4fb8fc15c0be803e23",
-  "clarity_id": "zfulwedrb2"
+  "web_analytics_token": "0f4951ef8dce4a4fb8fc15c0be803e23"
  }
 }
