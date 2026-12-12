@@ -52588,5 +52588,29 @@
   "zh_oneliner": "IO Interactive 公布了该作的免费 DLC 和首个“00 任务”，并宣布游戏销量已超过 500 万份，Switch 2 版将于明年 3 月推出。",
   "en_title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
   "en_oneliner": "IO Interactive has unveiled free DLC and the first '00 Mission' for the game and announced sales past five million, with the Switch 2 version due next March."
+ },
+ "https://indienova.com/indie-game-news/metacritic-recap-2026-11": {
+  "zh_title": "2026-11 媒体评分",
+  "zh_oneliner": "indienova 汇总了 2026 年 11 月发行且媒体评分充足的游戏，按平台列出其 Metacritic 总评分，方便开发者观察当月作品的市场反响。",
+  "en_title": "November 2026 Media Scores Roundup",
+  "en_oneliner": "indienova rounds up games released in November 2026 with enough media reviews, listing their Metacritic scores by platform so developers can gauge how the month's releases landed."
+ },
+ "https://dev.to/ivianil/godot-4-on-itchio-fix-an-indexpck-404-4ecj": {
+  "zh_title": "Godot 4 游戏发布到 itch.io：修复 index.pck 404",
+  "zh_oneliner": "Godot 网页版演示能打开页面却黑屏时，若 index.pck 请求返回 404，应先检查导出 ZIP 是否漏打包该文件，而不是逐项排查浏览器设置。",
+  "en_title": "Godot 4 on itch.io: fix an index.pck 404",
+  "en_oneliner": "When a Godot web demo loads its page but shows a black screen and the index.pck request returns 404, check the export ZIP for a missing file before digging through browser settings."
+ },
+ "https://forum.cocos.org/t/topic/178399": {
+  "zh_title": "让 AI 改已有界面，我加了一步“先出计划、你点头才写入”（Cocos MCP Pro v0.6）",
+  "zh_oneliner": "Cocos MCP Pro v0.6 让 AI 修改已有界面时先列出节点与属性的变更计划，经开发者确认后才写入场景，不满意可整批撤回并恢复原样。",
+  "en_title": "Letting AI Edit Existing UIs: Plan First, Write Only After Approval (Cocos MCP Pro v0.6)",
+  "en_oneliner": "Cocos MCP Pro v0.6 makes the AI first list which nodes and properties it plans to change in an existing UI, writes to the scene only after the developer approves, and can roll the whole batch back if the result is not wanted."
+ },
+ "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story": {
+  "zh_title": "《星球大战：旧共和国武士》重制版仍是 Legends 传说故事",
+  "zh_oneliner": "BioWare 经典 RPG《星球大战：旧共和国武士》将推出 Switch 2 等平台的重制版，但其在星战正史中的定位仍是作为可信传说的 Legends 故事。",
+  "en_title": "Star Wars: Knights Of The Old Republic Remake Is Still A Legends Story",
+  "en_oneliner": "BioWare's classic RPG Star Wars: Knights of the Old Republic is getting a remake for Switch 2 and other platforms, but within Star Wars canon it remains a Legends story framed as a believable myth."
  }
 }
