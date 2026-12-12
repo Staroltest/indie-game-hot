@@ -52708,5 +52708,47 @@
   "zh_oneliner": "对比 2D RPG 换装的两种实现——运行时纸娃娃分层与预烘焙精灵表，分析它们在装备数量、绘制调用和出货速度上的取舍。",
   "en_title": "2D RPG Equipment Swapping & Modular Character Sprites: Paper-Doll Layers vs. Pre-Baked Sprite Sheets in Unity & Godot",
   "en_oneliner": "Compares runtime paper-doll layers with pre-baked sprite sheets for 2D RPG equipment swapping, weighing item count, draw calls, and shipping speed in Unity and Godot."
+ },
+ "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412": {
+  "zh_title": "大家这个周末都在玩什么？",
+  "zh_oneliner": "Rock Paper Shotgun 的周末玩单闲聊栏目，临近圣诞聊聊编辑们最近在玩的游戏，属玩家向轻松内容。",
+  "en_title": "What are we all playing this weekend?",
+  "en_oneliner": "Rock Paper Shotgun's weekend playing column chats about what the editors have been playing as Christmas approaches, a light player-facing read."
+ },
+ "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch": {
+  "zh_title": "我们最近在玩什么——“如果发售后没有大更新，那会很让人失望”",
+  "zh_oneliner": "Eurogamer 编辑分享近期游玩体验，并聊到发售后持续大更新对玩家预期的重要性。",
+  "en_title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+  "en_oneliner": "Eurogamer editors share what they have been playing lately and discuss why substantial post-launch updates matter to player expectations."
+ },
+ "https://forum.cocos.org/t/topic/178400": {
+  "zh_title": "问一个有点违规的问题",
+  "zh_oneliner": "一位开发者在 Cocos 论坛询问能否借用海外小公司游戏的美术资源上线，讨论这类做法的版权与灰色地带风险。",
+  "en_title": "A somewhat rule-breaking question",
+  "en_oneliner": "A developer asks on the Cocos forum whether using art assets from small overseas games is viable, raising copyright and grey-area risks."
+ },
+ "https://dev.to/andystanly/why-a-daily-puzzle-repeats-its-puzzle-families-5ai3": {
+  "zh_title": "为什么一款每日益智游戏会重复使用它的谜题家族",
+  "zh_oneliner": "文章探讨每日益智游戏为何重复谜题类型，指出持续追求新颖玩法成本高昂，复用结构更可持续。",
+  "en_title": "Why a Daily Puzzle Repeats Its Puzzle Families",
+  "en_oneliner": "The article explores why a daily puzzle game repeats its puzzle families, arguing that constant novelty is costly and reusing structures is more sustainable."
+ },
+ "https://dev.to/member_ecae9f8e/pixel-art-vs-hand-drawn-2d-sprite-sheets-nearest-neighbor-filtering-mipmap-traps-and-resolution-3a14": {
+  "zh_title": "像素风与手绘 2D 精灵表：Godot 4 与 Unity 中的最近邻过滤、Mipmap 陷阱与分辨率缩放",
+  "zh_oneliner": "文章对比像素与高清手绘精灵在 Godot 4 和 Unity 中相反的 GPU 导入管线，帮开发者避开画面发糊与闪烁问题。",
+  "en_title": "Pixel Art vs. Hand-Drawn 2D Sprite Sheets: Nearest-Neighbor Filtering, Mipmap Traps, and Resolution Scaling in Godot 4 & Unity",
+  "en_oneliner": "The article contrasts the opposite GPU import pipelines for pixel-art and HD hand-drawn sprites in Godot 4 and Unity, helping developers avoid mushy or shimmering art."
+ },
+ "https://dev.to/esatturan/readline-a-daily-two-minute-game-about-one-classic-book-2alo": {
+  "zh_title": "Readline：一款围绕经典名著的每日两分钟小游戏",
+  "zh_oneliner": "开发者分享 Readline 的制作思路，用每天两分钟的轻量玩法让玩家真正读上《弗兰肯斯坦》《白鲸》等经典原著。",
+  "en_title": "Readline: A Daily Two-Minute Game About One Classic Book",
+  "en_oneliner": "The developer shares how Readline uses a two-minute daily format to get players actually reading classics like Frankenstein and Moby-Dick."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/a-silhouette-test-can-pass-with-the-prop-missing-57e": {
+  "zh_title": "道具缺失时，剪影测试照样能通过",
+  "zh_oneliner": "文章复盘一次剪影评分高达 0.9946 却漏掉灯笼道具的测试，提醒开发者自动化视觉检查也需要人工兜底。",
+  "en_title": "A silhouette test can pass with the prop missing",
+  "en_oneliner": "The article recounts a silhouette test scoring 0.9946 despite a missing lantern prop, a reminder that automated visual checks still need human review."
  }
 }
