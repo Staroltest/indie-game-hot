@@ -52462,5 +52462,17 @@
   "zh_oneliner": "Mecha Frontier 团队从一段真实对局回放出发，拆解如何剪出让没玩过的人也能看懂钩子与张力的玩法预告片。",
   "en_title": "Four tiles, 89 HP and one hook. Cutting a gameplay trailer from a real replay",
   "en_oneliner": "Starting from a real match replay, the Mecha Frontier team breaks down how to cut a gameplay trailer whose hook and tension read clearly to people who have never played."
+ },
+ "https://dev.to/uzairxdev/build-a-fruit-slice-game-in-flutter-p2m": {
+  "zh_title": "用 Flutter 做一款切水果游戏",
+  "zh_oneliner": "教程拆解切水果玩法的手感关键，讲解逐帧追踪滑动轨迹、让水果运动带重量感，以及刀刃划过时即时判定切割的实现思路。",
+  "en_title": "Build a Fruit Slice Game in Flutter",
+  "en_oneliner": "A tutorial breaking down what makes fruit-slicing feel right, covering per-frame swipe tracking, fruit movement with a sense of weight, and instant slice detection as the blade crosses the fruit."
+ },
+ "https://dev.to/smeegames/tuning-bullet-speed-and-touch-hitboxes-for-fair-mobile-bullet-hell-paw-ace-part-2-4gal": {
+  "zh_title": "为手机弹幕游戏调校子弹速度与触摸判定框，让躲避更公平（PAW ACE 第二篇）",
+  "zh_oneliner": "PAW ACE 开发日志分享手机弹幕的调校经验，包括放慢并拉开弹幕节奏以便读弹、把判定框收紧到机体核心，以及用一比一单指拖动提升躲避手感。",
+  "en_title": "Tuning Bullet Speed and Touch Hitboxes for Fair Mobile Bullet-Hell (PAW ACE - Part 2)",
+  "en_oneliner": "A PAW ACE devlog on tuning mobile bullet-hell fairness, from pacing bullet patterns so gaps stay readable to tightening the hitbox to the ship's core and using 1:1 one-finger dragging for responsive dodging."
  }
 }
