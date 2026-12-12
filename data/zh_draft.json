@@ -53578,5 +53578,23 @@
   "zh_oneliner": "这套免费资源包以宝箱按钮做集成测试，点击后标签变化、宝箱变金币并播放木质音效，方便 Godot 开发者快速拼出 RPG 界面。",
   "en_title": "Free Godot 4 RPG Asset Pipeline: MIT Code, UI Themes, 60 Icons, Fonts, Transitions & SFX",
   "en_oneliner": "This free pack uses a chest button as an integration test, changing its label, turning the chest into coins and playing a wooden click, helping Godot developers assemble an RPG interface quickly."
+ },
+ "https://dev.to/no_momo/why-reaching-an-in-game-scene-doesnt-mean-a-port-is-playable-2c74": {
+  "zh_title": "为什么能进游戏场景不等于移植版可玩",
+  "zh_oneliner": "文章提醒移植验收不能只看场景能否加载，还要实测输入、帧节奏与完整游玩流程是否真正顺畅。",
+  "en_title": "Why Reaching an In-Game Scene Doesn't Mean a Port Is Playable",
+  "en_oneliner": "The post warns that port acceptance should not stop at whether a scene loads, but must test input, frame pacing, and the full gameplay flow for real smoothness."
+ },
+ "https://dev.to/no_momo/frame-pacing-vs-average-fps-what-makes-a-pc-port-feel-smooth-51i4": {
+  "zh_title": "帧节奏 vs. 平均 FPS：什么让 PC 移植版感觉流畅？",
+  "zh_oneliner": "即便平均帧率达到 120 FPS，帧间隔不均仍会让画面顿挫，文章拆解帧节奏如何决定移植版的实际流畅感。",
+  "en_title": "Frame Pacing vs. Average FPS: What Makes a PC Port Feel Smooth?",
+  "en_oneliner": "Even at an average of 120 FPS, uneven frame intervals can make a game feel stuttery, and this post breaks down how frame pacing determines a port's perceived smoothness."
+ },
+ "https://dev.to/yaotao3000/zero-halo-isometric-sprites-y-sorted-building-placement-in-godot-4-python-gdscript-2e24": {
+  "zh_title": "Godot 4 零光晕等距精灵与 Y 轴排序建筑放置（Python + GDScript）",
+  "zh_oneliner": "教程用 Python 与 GDScript 处理等距建筑精灵的白边光晕问题，并实现按 Y 轴排序的建筑放置。",
+  "en_title": "Zero-Halo Isometric Sprites & Y-Sorted Building Placement in Godot 4 (Python + GDScript)",
+  "en_oneliner": "A tutorial using Python and GDScript to remove white halo edges from isometric building sprites and implement Y-sorted building placement."
  }
 }
