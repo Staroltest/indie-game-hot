@@ -52570,5 +52570,23 @@
   "zh_oneliner": "针对 Steam 游戏《10 Million Pixels》的隐藏像素、合成优先级与 16 个成就，作者做了一个轻量 Wiki 和本地进度追踪工具。",
   "en_title": "Building a Lightweight 10 Million Pixels Wiki & Local Completion Tracker",
   "en_oneliner": "A lightweight wiki and local progress tracker for the Steam game 10 Million Pixels, covering hidden pixels, merge priorities and all 16 achievements."
+ },
+ "https://www.yystv.cn/p/14744": {
+  "zh_title": "没了奖项悬念的TGA，为什么反而更好看",
+  "zh_oneliner": "作者亲历洛杉矶 TGA 现场，认为年度游戏归属几乎没有悬念之后，这场典礼反而少了功利感、更像一场好看的秀。",
+  "en_title": "Why The Game Awards were better without award suspense",
+  "en_oneliner": "Reporting from The Game Awards in Los Angeles, the author argues that with Game of the Year a foregone conclusion, the ceremony felt less transactional and more like an entertaining show."
+ },
+ "https://dev.to/jay_rerollmylife/designing-a-text-life-simulator-one-choice-a-year-stats-that-remember-and-endings-that-read-like-4dip": {
+  "zh_title": "设计文字人生模拟器：一年一次选择、会记住的属性与如故事般的结局",
+  "zh_oneliner": "文章拆解文字人生模拟器的设计思路，围绕每年一次关键选择、长期累积的属性变化，以及让结局读起来像完整故事的写法。",
+  "en_title": "Designing a Text Life Simulator: One Choice a Year, Stats That Remember, and Endings That Read Like a Story",
+  "en_oneliner": "A design breakdown of text life simulators, built around one key choice per year, stats that accumulate over a lifetime, and endings that read like complete stories."
+ },
+ "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales": {
+  "zh_title": "《007 First Light》公布免费 DLC 与首个“00 任务”，销量突破 500 万",
+  "zh_oneliner": "IO Interactive 公布了该作的免费 DLC 和首个“00 任务”，并宣布游戏销量已超过 500 万份，Switch 2 版将于明年 3 月推出。",
+  "en_title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
+  "en_oneliner": "IO Interactive has unveiled free DLC and the first '00 Mission' for the game and announced sales past five million, with the Switch 2 version due next March."
  }
 }
