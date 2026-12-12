@@ -53092,5 +53092,47 @@
   "zh_oneliner": "Bandai Namco公布该作将于2027年推出的大型DLC剧情预告，展示这一扩展包的故事方向。",
   "en_title": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
   "en_oneliner": "Bandai Namco has released a story trailer for the game's major DLC expansion arriving in 2027, outlining its narrative direction."
+ },
+ "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5": {
+  "zh_title": "用 Houdini 与 Unreal Engine 5 还原中国民居建筑",
+  "zh_oneliner": "Andrea Riccardi 分享他如何用程序化建模与实时渲染搭建中国民居场景，对建筑环境美术的流程拆解很有参考价值。",
+  "en_title": "Recreating Chinese Residential Architecture With Houdini & Unreal Engine 5",
+  "en_oneliner": "Andrea Riccardi shares how he built a Chinese residential scene with procedural modeling and real-time rendering, a useful breakdown for architectural environment art."
+ },
+ "https://www.indiedb.com/games/once-before-us/news/once-before-us-is-50-off-for-the-winter-sale-now-in-more-languages": {
+  "zh_title": "双人合作解谜游戏《Once Before Us》冬促五折，并新增多语言支持",
+  "zh_oneliner": "这款双人在线合作解谜游戏将在12月17日至1月4日半价促销，同时扩充了语言版本，可作为小型团队配合促销节奏的参考。",
+  "en_title": "Once Before Us is 50% off for the Winter Sale, now in more languages",
+  "en_oneliner": "The two-player online co-op puzzle game will be half price from December 17 to January 4 alongside expanded language support, a small-team example of timing a sale."
+ },
+ "https://www.indiedb.com/games/board-capitalism/news/board-capitalism-now-speaks-spanish": {
+  "zh_title": "《Board Capitalism》试玩版现已支持西班牙语",
+  "zh_oneliner": "其试玩版的菜单、卡牌、提示与投资者指南已完成西班牙语本地化，并优化了小窗口下的布局适配。",
+  "en_title": "Board Capitalism now speaks Spanish",
+  "en_oneliner": "Its demo now has Spanish localization across menus, cards, hints and the Investor's Guide, plus a layout that adapts to small windows."
+ },
+ "https://www.indiedb.com/games/reflect89/news/282769-points-reflect89-players-are-pushing-the-demo-beyond-anything-i-imagined": {
+  "zh_title": "《REFLECT89》试玩版玩家刷出 282,769 分，远超开发者预期",
+  "zh_oneliner": "开发者记录了试玩版上线后玩家冲榜的热度，在正式挑战开启前全球排行榜竞争已十分激烈。",
+  "en_title": "282,769 Points! REFLECT89 Players Are Pushing the Demo Beyond Anything I Imagined",
+  "en_oneliner": "The developer documents players chasing leaderboard scores in the demo, with fierce global competition even before the official challenge begins."
+ },
+ "https://dev.to/8gblab/jar2web-stage-7-reading-the-eternal-verse-battle-ui-from-bytecode-reached-a-10000-panel-band-35h7": {
+  "zh_title": "jar2web 第七阶段：从字节码还原《Eternal Verse》战斗界面，面板匹配度达 100.00%",
+  "zh_oneliner": "作者继续把一款失传的日本功能机 RPG 移植到网页，介绍了如何从字节码解析战斗 UI 并逐项校准还原效果。",
+  "en_title": "jar2web Stage 7: Reading the Eternal Verse Battle UI From Bytecode Reached a 100.00% Panel Band",
+  "en_oneliner": "The author continues porting a lost Japanese feature-phone RPG to the web, explaining how the battle UI was parsed from bytecode and calibrated panel by panel."
+ },
+ "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game": {
+  "zh_title": "《BioShock》重制版的起点之一：问 Ken Levine 原作有什么遗憾",
+  "zh_oneliner": "重制团队谈到他们向原作主创征询当年想改进之处，并把这些意见作为重制方向的出发点。",
+  "en_title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+  "en_oneliner": "The remake team describes asking the original creator what he wished he had done better, and using that input as a starting point for the remake."
+ },
+ "https://www.blendernation.com/2026/12/12/best-of-blender-artists-2026-50": {
+  "zh_title": "Blender Artists 每周精选：2026 年第 50 期",
+  "zh_oneliner": "BlenderNation 从论坛本周的众多作品中挑出一批佳作集中展示，可快速浏览社区近期的建模与渲染风向。",
+  "en_title": "Best of Blender Artists: 2026-50",
+  "en_oneliner": "BlenderNation spotlights a selection of this week's forum artwork, a quick way to survey recent modeling and rendering trends in the community."
  }
 }
