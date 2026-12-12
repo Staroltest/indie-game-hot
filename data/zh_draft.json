@@ -53344,5 +53344,35 @@
   "zh_oneliner": "沙盒 RPG《Skillforged》入围 IndieDB 2026 年度独立游戏 Top 100，更新回顾了角色成长、武器熟练度、垂直探索、制作与驯兽等系统，以及仍在进行的 Steam 封闭测试。",
   "en_title": "Skillforged – Development Update & Indie of the Year Top 100!",
   "en_oneliner": "Sandbox RPG Skillforged has made IndieDB's Indie of the Year 2026 Top 100, and its update recaps character progression, weapon mastery, vertical exploration, crafting and creature taming, plus the ongoing closed Steam Playtest."
+ },
+ "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item": {
+  "zh_title": "《流放之路2》骑士之剑怎么用",
+  "zh_oneliner": "PC Gamer 的玩家攻略，讲这把任务道具骑士之剑的用途，以及把它归还给真正主人的剧情走向。",
+  "en_title": "How to use the Knight Sword in Path of Exile 2",
+  "en_oneliner": "A PC Gamer player guide explaining what the Knight Sword quest item is for and how its story of returning to its rightful master plays out."
+ },
+ "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle": {
+  "zh_title": "《红色沙漠》最新更新可雇佣100名灰鬃成员，婚礼终于有宾客到场",
+  "zh_oneliner": "本次更新把可雇佣的荣誉灰鬃成员上限从30人提高到100人，并让NPC能在玩家的婚礼当天到场观礼。",
+  "en_title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+  "en_oneliner": "The latest update raises the cap on hireable Honorary Greymanes from 30 to 100 and finally lets NPCs attend the player's wedding day."
+ },
+ "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game": {
+  "zh_title": "CD Projekt Red把为《赛博朋克2077》模组生态打基础的模组作者写进了游戏职员表",
+  "zh_oneliner": "官方将为模组工具、基础框架与文档作出贡献的社区作者补进了游戏的制作人员名单，算是对模组社区的一次正式致谢。",
+  "en_title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+  "en_oneliner": "CD Projekt Red has added community modders who built the foundations, tooling and documentation for Cyberpunk 2077 modding to the game's official credits."
+ },
+ "https://dev.to/darrellbest/godot-4-cooking-game-tutorial-a-timer-that-cooks-a-progress-bar-tied-to-it-a-burn-state-and-a-4ioa": {
+  "zh_title": "Godot 4烹饪游戏教程：用Timer实现烹饪计时、进度条、烧焦状态与干净停止的滋滋声循环",
+  "zh_oneliner": "一篇动手教程，演示如何把烹饪Timer与进度条绑定、加入烧焦状态，并让煎炸音效循环在烹饪结束时利落停下。",
+  "en_title": "Godot 4 cooking game tutorial: a Timer that cooks, a progress bar tied to it, a burn state and a sizzle loop that stops cleanly",
+  "en_oneliner": "A hands-on tutorial wiring a cooking Timer to a progress bar, adding a burn state, and making the sizzle loop stop cleanly when cooking ends."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003": {
+  "zh_title": "《侠盗猎车手：罪恶都市》评测（2003年旧文重发）",
+  "zh_oneliner": "PC Gamer重发2003年的经典评测，称这部作品是该系列色彩最张扬、也最出色的一章。",
+  "en_title": "Grand Theft Auto: Vice City review (2003)",
+  "en_oneliner": "PC Gamer republishes its 2003 review, calling Vice City the series' finest and most Day-Glo hour."
  }
 }
