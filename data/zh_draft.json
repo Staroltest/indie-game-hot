@@ -52624,5 +52624,53 @@
   "zh_oneliner": "教程讲解 Godot 4 TileMapLayer、Unity Tilemap 与 Phaser 3 中像素瓦片接缝渗色的成因，以及用挤出填充、亚像素吸附和图集边距消除闪烁细线的方法。",
   "en_title": "Godot 4 TileMapLayer & Tiled (.tmx) Seam-Bleeding Fix: Extrusion Padding, Sub-Pixel Snapping, and Atlas Margins",
   "en_oneliner": "A tutorial on why pixel-art tiles show seam bleeding in Godot 4 TileMapLayer, Unity Tilemap and Phaser 3, and how extrusion padding, sub-pixel snapping and atlas margins remove the flickering hairlines."
+ },
+ "https://dev.to/antgamesai/bridge-stress-test-walkthrough-the-first-12-levels-of-the-garden-line-and-how-to-earn-three-stars-3p7l": {
+  "zh_title": "《Bridge Stress Test》攻略：Garden Line 前 12 关与三星拿法",
+  "zh_oneliner": "介绍这款免费浏览器物理造桥游戏前 12 关的过关思路，以及如何拿到三星评价。",
+  "en_title": "Bridge Stress Test walkthrough: the first 12 levels of the Garden Line, and how to earn three stars",
+  "en_oneliner": "A walkthrough of the first 12 levels of this free browser-based physics bridge-building game, and how to earn a three-star rating."
+ },
+ "http://www.chuapp.com/article/291840.html": {
+  "zh_title": "专访生软老兵James Ohlen：成为大公司的螺丝钉，就很难把项目当作自己的东西",
+  "zh_oneliner": "专访 BioWare 元老 James Ohlen，聊他从桌面跑团走进游戏业、参与多款经典 RPG 的经历，以及在大公司里难以把项目当作自己作品的感受。",
+  "en_title": "Interview with BioWare veteran James Ohlen: as a cog in a big company, it is hard to treat a project as your own",
+  "en_oneliner": "An interview with BioWare veteran James Ohlen on going from tabletop role-playing into games, working on several classic RPGs, and why big-company projects rarely feel like your own."
+ },
+ "https://dev.to/member_ecae9f8e/48-hour-game-jam-2d-asset-pipeline-turning-1-character-image-into-playable-walk-idle-attack-3ifp": {
+  "zh_title": "48 小时 Game Jam 的 2D 素材流水线：用一张角色图生成可玩的行走、待机与攻击精灵图",
+  "zh_oneliner": "针对 Game Jam 里角色动画最耗时间的痛点，介绍把单张角色图扩展成整套动作精灵图的做法。",
+  "en_title": "48-Hour Game Jam 2D Asset Pipeline: Turning 1 Character Image into Playable Walk, Idle & Attack Sprite Sheets",
+  "en_oneliner": "Tackling character animation as the biggest schedule killer in a game jam, this shows how to expand a single character image into a full set of action sprite sheets."
+ },
+ "https://dev.to/member_ecae9f8e/8-direction-top-down-rpg-sprite-sheets-pivot-anchoring-foot-alignment-and-frame-budgets-in-unity-2bgd": {
+  "zh_title": "八方向俯视角 RPG 精灵图：Unity 与 Godot 中的枢轴锚定、脚部对齐与帧数预算",
+  "zh_oneliner": "讲多方向角色移动时精灵图流水线常见的对齐问题，以及枢轴、脚部位置和帧数如何规划。",
+  "en_title": "8-Direction Top-Down RPG Sprite Sheets: Pivot Anchoring, Foot Alignment, and Frame Budgets in Unity & Godot",
+  "en_oneliner": "Covers the alignment problems sprite pipelines hit with multi-direction character movement, and how to plan pivots, foot placement and frame budgets."
+ },
+ "https://dev.to/antgamesai/scarecrow-smasher-enemy-guide-how-to-beat-all-six-scarecrow-types-and-the-scarecrow-king-4akj": {
+  "zh_title": "《Scarecrow Smasher》敌人指南：六种稻草人与稻草人之王的打法",
+  "zh_oneliner": "介绍这款免费浏览器竞技场乱斗里六种稻草人敌人和 Boss 的应对方法。",
+  "en_title": "Scarecrow Smasher enemy guide: how to beat all six scarecrow types and the Scarecrow King",
+  "en_oneliner": "How to handle all six scarecrow enemy types and the boss in this free browser arena brawler."
+ },
+ "https://gamedev.net/blogs/entry/2298832-your-unity-game-is-localized-so-why-is-the-settings-menu-still-in-english": {
+  "zh_title": "Unity 游戏已经本地化了，为什么设置菜单还是英文？",
+  "zh_oneliner": "从设置菜单漏译的常见场景出发，分析 Unity 项目本地化时容易被遗漏的文本来源。",
+  "en_title": "Your Unity Game Is Localized. So Why Is the Settings Menu Still in English?",
+  "en_oneliner": "Starting from the familiar untranslated settings menu, this looks at the text sources Unity localization commonly misses."
+ },
+ "https://dev.to/member_ecae9f8e/html5-canvas-pixijs-phaser-3-sprite-sheets-draw-call-batching-atlas-json-and-lossless-webp-dp1": {
+  "zh_title": "HTML5 Canvas、PixiJS 与 Phaser 3 精灵图：Draw Call 合批、图集 JSON 与无损 WebP",
+  "zh_oneliner": "讲 2D 网页游戏如何用精灵图集、合批和无损 WebP 减少纹理绑定、稳住 60 FPS。",
+  "en_title": "HTML5 Canvas, PixiJS & Phaser 3 Sprite Sheets: Draw-Call Batching, Atlas JSON, and Lossless WebP",
+  "en_oneliner": "How 2D web games use sprite atlases, draw-call batching and lossless WebP to cut texture binds and hold a smooth 60 FPS."
+ },
+ "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed": {
+  "zh_title": "《Injustice 3》角色名单公布",
+  "zh_oneliner": "NetherRealm Studios 正式公布《Injustice 3》将登陆 Switch 2 等平台，并公开了包含 DLC 与传闻角色在内的参战名单。",
+  "en_title": "Injustice 3 Character Roster Revealed",
+  "en_oneliner": "NetherRealm Studios has officially announced Injustice 3 for Switch 2 and other platforms, revealing a roster that includes DLC and rumoured characters."
  }
 }
