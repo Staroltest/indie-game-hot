@@ -53596,5 +53596,29 @@
   "zh_oneliner": "教程用 Python 与 GDScript 处理等距建筑精灵的白边光晕问题，并实现按 Y 轴排序的建筑放置。",
   "en_title": "Zero-Halo Isometric Sprites & Y-Sorted Building Placement in Godot 4 (Python + GDScript)",
   "en_oneliner": "A tutorial using Python and GDScript to remove white halo edges from isometric building sprites and implement Y-sorted building placement."
+ },
+ "https://dev.to/antgamesai/why-a-browser-bridge-game-cant-use-mathsin-deterministic-truss-physics-in-one-html-page-485o": {
+  "zh_title": "为什么浏览器造桥游戏不能用 Math.sin：单页 HTML 里的确定性桁架物理",
+  "zh_oneliner": "作者复盘一款单页造桥解谜游戏的两个关键取舍，讲清为何要绕开 Math.sin、用确定性算法算桁架受力，保证同一座桥在任何设备上结果一致。",
+  "en_title": "Why a browser bridge game can't use Math.sin: deterministic truss physics in one HTML page",
+  "en_oneliner": "The author breaks down two key trade-offs in a single-page bridge-building puzzler, explaining why it avoids Math.sin and uses deterministic math for truss stress so the same bridge behaves identically on every device."
+ },
+ "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack": {
+  "zh_title": "《Probably Stolen》首个大型更新上线，拾荒生活多了回收与深夜觅食",
+  "zh_oneliner": "这款拾荒题材游戏迎来首个大版本 Junker 更新，围绕捡垃圾、回收再利用和半夜找吃的扩充了玩法，是小体量生活模拟游戏做长线更新的一个参考样本。",
+  "en_title": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack",
+  "en_oneliner": "The junk-life game gets its first major update, the Junker update, expanding play around scavenging, recycling and hunting for a midnight snack — a useful reference for how small life-sim titles pace long-term updates."
+ },
+ "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast": {
+  "zh_title": "《光环：战役进化》免费更新带回 Firefight 模式，官方 Xbox 播客详解",
+  "zh_oneliner": "Xbox 官方播客请来 Halo 团队聊 Firefight 模式的回归，涵盖新地图、新玩法与新挑战，展示了经典模式如何靠免费更新延续长线运营。",
+  "en_title": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
+  "en_oneliner": "The Official Xbox Podcast sits down with the Halo team to discuss Firefight's return, covering new maps, experiences and challenges and how a classic mode can sustain live operations through a free update."
+ },
+ "https://gamedev.net/blogs/entry/2298834-when-the-detective-knows-more-than-the-player": {
+  "zh_title": "当侦探知道的比玩家还多",
+  "zh_oneliner": "一篇叙事设计随笔，讨论侦探游戏里主角掌握的信息多于玩家时如何处理提问选项与线索呈现，避免角色显得未卜先知、破坏推理的代入感。",
+  "en_title": "When the detective knows more than the player",
+  "en_oneliner": "A narrative design essay on handling dialogue options and clue presentation when the detective protagonist knows more than the player, so the character does not feel psychic and the deduction stays immersive."
  }
 }
