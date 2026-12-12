@@ -53308,5 +53308,41 @@
   "zh_oneliner": "CG Boost 面向新手的雪景主题 Blender 挑战开启，独立开发者可借这类社区活动练习 3D 场景与渲染。",
   "en_title": "Snowy Adventure: CG Boost’s new Blender 3D art challenge",
   "en_oneliner": "CG Boost's beginner-friendly snow-themed Blender challenge is open, a community activity indie developers can use to practise 3D scenes and rendering."
+ },
+ "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio": {
+  "zh_title": "《Exodus》开发商 Archetype 谈 BioWare 衰落：既惋惜，也想接过《质量效应》的火炬",
+  "zh_oneliner": "由前 BioWare 成员创立的 Archetype 正把《Exodus》打造成《质量效应》的精神续作，团队坦言对老东家的处境感到惋惜，也对自己的作品颇有信心。",
+  "en_title": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
+  "en_oneliner": "Archetype, founded by former BioWare staff, is building Exodus as a spiritual successor to Mass Effect, and the team says it mourns its old studio's fate while feeling confident in its own game."
+ },
+ "https://dev.to/mario_jgoestarosso_5c91/stick-world-noir-to-colour-47-second-trailer-c5g": {
+  "zh_title": "《Stick World》发布 47 秒预告：从黑白 noir 到彩色世界",
+  "zh_oneliner": "独立游戏《Stick World》放出一段 47 秒预告，展示画面从黑白 noir 风格过渡到彩色的视觉变化。",
+  "en_title": "Stick World: Noir to Colour — 47-Second Trailer",
+  "en_oneliner": "Indie game Stick World has released a 47-second trailer showing its visuals shift from a black-and-white noir look into colour."
+ },
+ "https://dev.to/antgamesai/jogo-roguelite-gratis-no-navegador-guia-de-inimigos-e-primeira-partida-de-quebra-espantalhos-4gio": {
+  "zh_title": "浏览器免费 roguelite《QUEBRA-ESPANTALHOS》：敌人指南与首局上手",
+  "zh_oneliner": "这款可在浏览器直接打开的波次生存 roguelite 只靠移动操作，链球会自动旋转击退逼近的稻草人，作者整理了敌人说明与第一局的打法要点。",
+  "en_title": "Free browser roguelite QUEBRA-ESPANTALHOS: enemy guide and your first run",
+  "en_oneliner": "This wave-survival roguelite runs right in the browser and is controlled by movement alone, with a chained iron ball swinging on its own to fend off approaching scarecrows, and the author breaks down the enemies and how to approach a first run."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/when-a-missing-eye-is-a-layout-bug-and-when-its-a-math-problem-30dh": {
+  "zh_title": "缺了一只眼，到底是布局 bug 还是数学问题",
+  "zh_oneliner": "作者用一张游戏卡牌立绘说明 16:9 裁切如何取舍双眼、喉间红宝石等关键点，并给出一个快速测试来判断调整裁切位置是否值得。",
+  "en_title": "When a missing eye is a layout bug, and when it’s a math problem",
+  "en_oneliner": "Using a game card portrait, the author shows how a 16:9 crop trades off landmarks like both eyes and the ruby at the throat, and offers a quick test for deciding whether moving the crop is worth it."
+ },
+ "https://gamedev.net/blogs/entry/2298833-zelda-ocarina-of-time-browser-port": {
+  "zh_title": "开发者在浏览器里移植重制《塞尔达传说：时之笛》",
+  "zh_oneliner": "一位开发者分享了自己仍在制作中的浏览器版《时之笛》重制移植，发布时间尚未确定。",
+  "en_title": "Zelda ocarina of time browser port",
+  "en_oneliner": "A developer shares their in-progress browser port remaking Ocarina of Time, with no release timing decided yet."
+ },
+ "https://www.indiedb.com/games/skillforged/news/skillforged-development-update-indie-of-the-year-top-100": {
+  "zh_title": "《Skillforged》开发更新：入围 IndieDB 年度独立游戏 Top 100",
+  "zh_oneliner": "沙盒 RPG《Skillforged》入围 IndieDB 2026 年度独立游戏 Top 100，更新回顾了角色成长、武器熟练度、垂直探索、制作与驯兽等系统，以及仍在进行的 Steam 封闭测试。",
+  "en_title": "Skillforged – Development Update & Indie of the Year Top 100!",
+  "en_oneliner": "Sandbox RPG Skillforged has made IndieDB's Indie of the Year 2026 Top 100, and its update recaps character progression, weapon mastery, vertical exploration, crafting and creature taming, plus the ongoing closed Steam Playtest."
  }
 }
