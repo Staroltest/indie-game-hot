@@ -52390,5 +52390,11 @@
   "zh_oneliner": "一张成品 3D 图背后是一条由多个工种串起来的管线，作者从空场景讲到最终渲染，帮新手看清每个环节如何衔接。",
   "en_title": "How 3D worlds are built: the pipeline from empty scene to final frame",
   "en_oneliner": "A finished 3D shot is the output of a pipeline of separate crafts — the author walks from an empty scene to the final frame so beginners can see how the parts connect."
+ },
+ "https://dev.to/vrbuildnotes/como-criar-um-jogo-de-vr-com-ia-sem-programar-2026-4b7h": {
+  "zh_title": "用 AI 不写代码做 VR 游戏（2026）：真正可行的工具盘点",
+  "zh_oneliner": "不写代码也能做 VR 游戏？这篇盘点梳理了现有 AI 工具的真实能力边界，区分“文字生成场景”和“文字生成游戏”，并按是否上架 Quest 商店、走 WebXR 还是快速做原型给出选型建议。",
+  "en_title": "How to Create a VR Game with AI Without Programming (2026)",
+  "en_oneliner": "A practical guide to the AI tools that can actually produce a playable VR game without code, separating text-to-world demos from real game builders and matching each option to your goal: Quest Store release, WebXR link, or weekend prototype."
  }
 }
