@@ -53176,5 +53176,59 @@
   "zh_oneliner": "一款浏览器飞船建造游戏的开发分享，讲装甲增重拖慢速度、武器耗电、引擎占空间等取舍如何成为设计界面的核心乐趣。",
   "en_title": "A free spaceship builder game in your browser: how armour, engines and weapons trade off on the design screen",
   "en_oneliner": "A dev post on a browser-based spaceship builder where armour slows the ship, guns draw power and engines take up space, making trade-offs the core fun of the design screen."
+ },
+ "https://dev.to/kelvariongames/idempotent-processreceipt-handling-in-roblox-luau-free-mit-code-and-lune-tests-22fl": {
+  "zh_title": "Roblox Luau 中幂等处理 ProcessReceipt（附免费 MIT 代码与 Lune 测试）",
+  "zh_oneliner": "针对同一笔购买被重复回调时容易漏发或重复发放奖励的问题，作者给出一套可直接复制的幂等处理模式，并附可在 Studio 外运行的测试。",
+  "en_title": "Idempotent ProcessReceipt handling in Roblox Luau (free MIT code and Lune tests)",
+  "en_oneliner": "A copy-ready pattern for handling repeated purchase callbacks without missing or duplicating rewards, with tests that can run outside Studio."
+ },
+ "https://www.indiedb.com/games/blood-paws-spears/news/blood-paws-spears-comes-to-steam-on-december-18": {
+  "zh_title": "《Blood, Paws & Spears》将于 12 月 18 日登陆 Steam",
+  "zh_oneliner": "奇幻自走棋式自动战斗游戏《Blood, Paws & Spears》宣布登陆 Steam，此前已在 iOS 上线，并在 itch.io 提供试玩版。",
+  "en_title": "Blood, Paws & Spears comes to Steam on December 18",
+  "en_oneliner": "Fantasy auto-battler Blood, Paws & Spears is heading to Steam after an iOS release, with a demo already available on itch.io."
+ },
+ "https://dev.to/emma019_kagra/i-built-a-solver-preflop-table-twice-and-it-lost-to-my-hand-tuned-bot-both-times-2fm3": {
+  "zh_title": "我两次用求解器构建翻前策略表，两次都输给了手工调校的机器人",
+  "zh_oneliner": "作者复盘用 CFR 求解器为扑克机器人生成近均衡翻前策略的两次尝试，说明为何实测 A/B 对比中仍不敌原有的手工调校版本。",
+  "en_title": "I Built a Solver Preflop Table Twice, and It Lost to My Hand-Tuned Bot Both Times",
+  "en_oneliner": "A post-mortem on two attempts to generate a near-equilibrium preflop strategy with a CFR solver, and why both lost A/B tests to the existing hand-tuned poker bot."
+ },
+ "https://dev.to/kelvariongames/how-to-pool-sound-effects-in-godot-4-without-losing-the-important-ones-28an": {
+  "zh_title": "如何在 Godot 4 中池化音效，又不丢掉重要的声音",
+  "zh_oneliner": "教程用固定大小的声音池替代为每个音效新建播放器，避免同帧大量敌人死亡时声音互相截断、削波，并让关键反馈音优先保留。",
+  "en_title": "How to Pool Sound Effects in Godot 4 Without Losing the Important Ones",
+  "en_oneliner": "A tutorial on using a fixed voice pool instead of spawning a player per sound, so bursts of effects do not clip or bury the feedback players most need to hear."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day": {
+  "zh_title": "Undead Labs 负责人：Xbox 撤出后熬过那个夏天，像每天徒手接下落的刀",
+  "zh_oneliner": "Undead Labs 负责人谈工作室在脱离 Xbox 后那段动荡时期的生存压力，称自己当时已在心理上做好了最坏打算。",
+  "en_title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+  "en_oneliner": "The head of Undead Labs reflects on the studio's turbulent period after parting with Xbox, saying they had mentally prepared for the worst."
+ },
+ "https://www.pocketgamer.biz/week-in-mobile-games-podcast-114": {
+  "zh_title": "游戏行业未能认真应对欧盟《数字公平法案》｜Week in Mobile Games 播客",
+  "zh_oneliner": "PocketGamer.biz 团队在本期播客中讨论游戏行业对欧盟数字公平立法的冷淡态度，并梳理近期移动游戏行业动态。",
+  "en_title": "The games industry's failure to engage with the EU's Digital Fairness Act | Week in Mobile Games podcast",
+  "en_oneliner": "The PocketGamer.biz team discusses the industry's weak engagement with EU digital fairness legislation alongside the week's mobile games news."
+ },
+ "https://gamedevjs.com/news/phaser-43-arrakis-world3d": {
+  "zh_title": "Phaser 4.3 把 3D 世界带进 2D 场景",
+  "zh_oneliner": "Phaser 4.3 新增 World3D 对象，让开发者能在 2D 场景中嵌入 3D 世界，并同步改进了图形锐度与文档结构。",
+  "en_title": "Phaser 4.3 brings a 3D world into a 2D scene",
+  "en_oneliner": "Phaser 4.3 adds a World3D object for embedding 3D worlds inside 2D scenes, alongside sharper shapes and redesigned documentation."
+ },
+ "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people": {
+  "zh_title": "Nintendo Life 评测：8BitDo Arcade Controller Pro（Switch 1 与 2）——对多数人近乎完美的选择",
+  "zh_oneliner": "评测认为 8BitDo 新款无摇杆街机控制器在前代基础上全面进化，是想尝试 leverless 操作的玩家值得考虑的入门升级之选。",
+  "en_title": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People",
+  "en_oneliner": "The review finds 8BitDo's new leverless arcade controller improves on its predecessor in almost every way, making it a strong entry point for curious players."
+ },
+ "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series": {
+  "zh_title": "《Resident Evil Fragments》正是作者一直渴望 Capcom 补上的设定拼图",
+  "zh_oneliner": "PC Gamer 作者期待这部选集式新作带玩家重返阿克雷洋馆，并猜测它将如何补完系列的背景故事。",
+  "en_title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
+  "en_oneliner": "A PC Gamer writer looks ahead to the anthology series returning to Arklay Mansion and speculates on how it might fill in the series' lore."
  }
 }
