@@ -52528,5 +52528,47 @@
   "zh_oneliner": "PlayStation 博客介绍了《直到黎明2》在 Alamo Drafthouse 现场活动上公布的作曲家与原声带信息，并回顾了秋岛场景的新实机演示。",
   "en_title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
   "en_oneliner": "The PlayStation Blog details the composer and soundtrack reveal for Until Dawn 2 from its Alamo Drafthouse showcase, alongside new Akishima Island gameplay."
+ },
+ "https://dev.to/saner_yan_8f4c566f7dced53/2026-modded-minecraft-server-ram-audit-atm10-cobblemon-rlcraft-why-8-gb-crashes-how-to-lock-4438": {
+  "zh_title": "2026 年模组 Minecraft 服务器内存审计：8GB 为何崩溃、如何稳住 20 TPS",
+  "zh_oneliner": "文章拆解 ATM10、Cobblemon 与 RLCraft 等大型整合包的内存占用，说明服务器卡顿与内存溢出的成因，以及稳住 20 TPS 的调优思路。",
+  "en_title": "2026 Modded Minecraft Server RAM Audit (ATM10, Cobblemon & RLCraft): Why 8 GB Crashes & How to Lock 20 TPS",
+  "en_oneliner": "An audit of memory use in large packs such as ATM10, Cobblemon and RLCraft, explaining server lag and out-of-memory crashes and how to tune for a steady 20 TPS."
+ },
+ "https://gamedev.net/blogs/entry/2298831-yohon-devlog-monsters-that-charge-in-16-styles-and-a-quest-tracker-that-pointed-at-a-boss-you-had-already-beaten": {
+  "zh_title": "Yohon 开发日志：16 种冲锋方式的怪物，与指向已击败 Boss 的任务追踪器",
+  "zh_oneliner": "韩国独立开发者分享浏览器武侠在线 RPG《Yohon: Bound Souls》的怪物冲锋设计，以及任务追踪指向已击败 Boss 的问题修复过程。",
+  "en_title": "Yohon devlog: monsters that charge in 16 styles, and a quest tracker that pointed at a boss you had already beaten",
+  "en_oneliner": "A solo developer in Korea shares the monster charge designs for the browser wuxia online RPG Yohon: Bound Souls and the fix for a quest tracker pointing at an already-defeated boss."
+ },
+ "https://www.indiedb.com/games/ashbell-the-endless-roll/news/devlog-8-another-tower-floors-31-to-50-in-the-works": {
+  "zh_title": "开发日志 #8：Another Tower——第 31 至 50 层制作中",
+  "zh_oneliner": "《Ashbell: The Endless Roll》的扩展 Another Tower 正在制作第 31 至 50 层，新增雪地、水淹与铸造区域，以及 21 个 Boss、精英与怪物。",
+  "en_title": "Devlog #8: Another Tower — floors 31 to 50 in the works",
+  "en_oneliner": "The Another Tower expansion for Ashbell: The Endless Roll is adding floors 31 to 50, with snow, flooded and foundry zones and 21 new bosses, elites and monsters."
+ },
+ "https://www.indiedb.com/games/broadside/news/welcome-to-broadside1": {
+  "zh_title": "欢迎来到 Broadside",
+  "zh_oneliner": "《Broadside》是一款受《Tribes》与《Quake》启发的竞技场第一人称射击游戏，目前正在开发中。",
+  "en_title": "Welcome to Broadside",
+  "en_oneliner": "Broadside is an upcoming arena first-person shooter inspired by Tribes and Quake."
+ },
+ "https://dev.to/gifable/a-sprite-sheet-is-nine-decisions-not-one-export-button-1ag8": {
+  "zh_title": "一张精灵图是九个决定，而不只是一个导出按钮",
+  "zh_oneliner": "文章强调精灵图的每一帧都必须保持完全相同的像素尺寸，并按所有帧的并集裁切，避免单独裁紧某一帧造成对齐问题。",
+  "en_title": "A sprite sheet is nine decisions, not one export button",
+  "en_oneliner": "Every frame in a sprite sheet must share exactly the same pixel dimensions, cropped to the union of all frames, so tighter cropping on one frame does not break alignment."
+ },
+ "https://dev.to/tomipnh/a-homemade-tamagotchi-part-1-the-pet-on-my-screen-4ahd": {
+  "zh_title": "自制拓麻歌子（上）：屏幕上的宠物",
+  "zh_oneliner": "作者复刻童年电子宠物，本篇先讲无需焊接的软件部分，实现一只会孵化、成长的屏幕宠物。",
+  "en_title": "A homemade Tamagotchi, part 1: the pet on my screen",
+  "en_oneliner": "The author recreates a childhood virtual pet, starting with the no-soldering software half: a pet that hatches and grows on screen."
+ },
+ "https://dev.to/youyou_zhou_a807932347761/building-a-lightweight-10-million-pixels-wiki-local-completion-tracker-3od3": {
+  "zh_title": "构建轻量级《10 Million Pixels》Wiki 与本地完成度追踪器",
+  "zh_oneliner": "针对 Steam 游戏《10 Million Pixels》的隐藏像素、合成优先级与 16 个成就，作者做了一个轻量 Wiki 和本地进度追踪工具。",
+  "en_title": "Building a Lightweight 10 Million Pixels Wiki & Local Completion Tracker",
+  "en_oneliner": "A lightweight wiki and local progress tracker for the Steam game 10 Million Pixels, covering hidden pixels, merge priorities and all 16 achievements."
  }
 }
