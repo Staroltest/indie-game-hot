@@ -52348,5 +52348,47 @@
   "zh_oneliner": "本次更新包含安全性与稳定性改进，重启游戏后自动应用。",
   "en_title": "Team Fortress 2 Update Released",
   "en_oneliner": "This update brings security and stability improvements and applies automatically when you restart the game."
+ },
+ "https://dev.to/zhen_liu_fb8e6b298e45efce/keep-conflicting-price-sources-separate-in-a-game-budget-calculator-1bg7": {
+  "zh_title": "游戏预算计算器里，把冲突的价格来源分开存",
+  "zh_oneliner": "预算计算器看着简单，数据源一打架就乱套，作者分享了把每个来源存成完整记录、切换来源时价格和积分一起更新的做法。",
+  "en_title": "Keep conflicting price sources separate in a game budget calculator",
+  "en_oneliner": "A budget calculator looks simple until its data sources disagree; the author shows how storing each source as a complete record lets a source switch update price and points together."
+ },
+ "https://www.gameanalytics.com/blog/gaming-industry-predictions-2027": {
+  "zh_title": "GameAnalytics 2027 年游戏行业预测",
+  "zh_oneliner": "做游戏变便宜了，运营游戏却更难了，GameAnalytics 三位不同岗位的同事聊了他们对 2027 年的判断。",
+  "en_title": "GameAnalytics' gaming industry predictions for 2027",
+  "en_oneliner": "Building a game got cheaper while running one got harder — three GameAnalytics colleagues from commercial, technical and legal share their reads on 2027."
+ },
+ "https://www.gameanalytics.com/blog/ad-arpdau-is-rising-2026": {
+  "zh_title": "广告 ARPDAU 在涨：头部产品涨了 54%",
+  "zh_oneliner": "2026 年各档手游的广告日活收入都在涨，头部涨得最快，文章拆解了背后的推动因素。",
+  "en_title": "Ad ARPDAU is rising: The top performers climbed 54%.",
+  "en_oneliner": "Ad revenue per DAU rose across every tier of the mobile market in 2026, with top performers climbing fastest — the article breaks down what's driving it."
+ },
+ "https://www.gameanalytics.com/blog/mobile-playtime-decline-session-length-not-frequency": {
+  "zh_title": "手游人均游玩时长在降：变的是单次时长，不是打开频率",
+  "zh_oneliner": "手游日均游玩时长比两年前少了，问题不在玩家打开次数，而在每次停留的时间变短了。",
+  "en_title": "Mobile playtime per DAU is down: Session length is what moved",
+  "en_oneliner": "Mobile daily playtime is down from two years ago — not because players open games less often, but because each session got shorter."
+ },
+ "https://www.gameanalytics.com/blog/holiday-seasons-and-monetization": {
+  "zh_title": "为什么节假日带不动手游消费：和你想的不一样",
+  "zh_oneliner": "黑五和圣诞能拉动零售，却拉不动手游流水，文章用数据说明手游变现走的是另一套节日节奏。",
+  "en_title": "Why holiday seasons don't drive mobile game spending the way you'd expect",
+  "en_oneliner": "Black Friday and Christmas lift retail every year but barely move mobile game spending — the data shows mobile monetization follows a different holiday calendar."
+ },
+ "https://gamedev.net/blogs/entry/2298829-adding-local-co-op-to-a-pc-and-console-game-six-decisions-to-settle-before-you-build": {
+  "zh_title": "给 PC 和主机游戏加本地双人：开工前要先定好的六个决策",
+  "zh_oneliner": "沙发合作正在回潮，但“加个二号玩家”会牵动输入、镜头、UI、存档、性能和认证，文章列出开工前必须先敲定的六个决策。",
+  "en_title": "Adding Local Co-op to a PC and Console Game: Six Decisions to Settle Before You Build",
+  "en_oneliner": "Couch co-op is having a revival, but \"just add a second player\" touches input, cameras, UI, saves, performance and certification — six decisions to settle before you build."
+ },
+ "https://dev.to/semenklenov/how-3d-worlds-are-built-the-pipeline-from-empty-scene-to-final-frame-ckk": {
+  "zh_title": "3D 世界是怎么建成的：从空场景到最终画面的全流程",
+  "zh_oneliner": "一张成品 3D 图背后是一条由多个工种串起来的管线，作者从空场景讲到最终渲染，帮新手看清每个环节如何衔接。",
+  "en_title": "How 3D worlds are built: the pipeline from empty scene to final frame",
+  "en_oneliner": "A finished 3D shot is the output of a pipeline of separate crafts — the author walks from an empty scene to the final frame so beginners can see how the parts connect."
  }
 }
