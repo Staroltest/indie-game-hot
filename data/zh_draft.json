@@ -52504,5 +52504,11 @@
   "zh_oneliner": "韩国独立开发者复盘用一道单行数织谜题在 Instagram 推广新作 Whale Squares 的尝试，分享此前纠结社媒投入产出后实际下场发帖的体会。",
   "en_title": "I put a puzzle on Instagram to promote my game. Did anyone stop to solve it?",
   "en_oneliner": "A solo developer in South Korea recounts promoting the nonogram game Whale Squares with a one-row puzzle on Instagram, after earlier weighing whether social media posting is worth the time."
+ },
+ "https://dev.to/yunari_publishing/test-a-pixel-font-inventory-at-9-10-and-100-items-5b96": {
+  "zh_title": "用 9、10、100 三种数量测试像素字体背包界面",
+  "zh_oneliner": "文章建议用 9、10、100 三行右对齐数量来暴露背包布局的对齐问题，并说明等宽像素字体下如何计算起始位置、检查列对齐与整数缩放。",
+  "en_title": "Test a pixel-font inventory at 9, 10, and 100 items",
+  "en_oneliner": "The post suggests right-aligning counts of 9, 10, and 100 to expose inventory layout bugs, and explains how to compute start positions with a monospace pixel font and check column alignment and integer scaling."
  }
 }
