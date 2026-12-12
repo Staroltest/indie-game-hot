@@ -52786,5 +52786,23 @@
   "zh_oneliner": "一款可直接在浏览器免费游玩的 MMORPG 展示了建造家园、18 种生活技能与符文法术的玩法片段。",
   "en_title": "MagicDream: Unwritten - Free Browser MMORPG Gameplay #4",
   "en_oneliner": "A free browser MMORPG shows off home building, 18 life skills, and runic spellcasting in its fourth gameplay video."
+ },
+ "https://dev.to/bryan_o_benson/unity-unreal-or-godot-choosing-your-first-game-engine-51j6": {
+  "zh_title": "Unity、Unreal 还是 Godot？如何选你的第一款游戏引擎",
+  "zh_oneliner": "一位长期玩游戏也做游戏的作者复盘新手最先要面对的引擎选型难题，帮初学者理清三款主流引擎各自的取舍。",
+  "en_title": "Unity, Unreal, or Godot? Choosing Your First Game Engine",
+  "en_oneliner": "A longtime player and maker revisits the first big decision every new developer faces, weighing the trade-offs of the three mainstream engines for beginners."
+ },
+ "https://dev.to/shitcups/i-built-a-zero-signup-comedy-courtroom-where-your-mug-stands-trial-for-ruining-christmas-dinner-26da": {
+  "zh_title": "我做了一个免注册的喜剧法庭小游戏，让你的马克杯为毁掉圣诞晚餐受审",
+  "zh_oneliner": "一位英国独立喜剧站站长上线了两个免注册的浏览器小玩具，想看看陌生人会不会真的点进来玩完一局。",
+  "en_title": "I built a zero-signup comedy courtroom where your mug stands trial for ruining Christmas dinner",
+  "en_oneliner": "The maker of a UK independent comedy site shipped two zero-signup browser toys to see whether strangers would actually click in and play a round."
+ },
+ "https://www.blendernation.com/2026/12/12/curve-sculpt-3d-sculpt-along-3d-curves-in-blender": {
+  "zh_title": "Curve Sculpt 3D：在 Blender 里沿三维曲线雕刻",
+  "zh_oneliner": "Mark Kingsnorth 的这款 Blender 插件让你直接在网格上绘制可编辑曲线，再用原生笔刷沿着曲线进行雕刻。",
+  "en_title": "Curve Sculpt 3D: Sculpt Along 3D Curves in Blender",
+  "en_oneliner": "Mark Kingsnorth's Blender add-on lets you draw editable curves directly on a mesh and sculpt along them with the native brushes."
  }
 }
