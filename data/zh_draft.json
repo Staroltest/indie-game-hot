@@ -52510,5 +52510,23 @@
   "zh_oneliner": "文章建议用 9、10、100 三行右对齐数量来暴露背包布局的对齐问题，并说明等宽像素字体下如何计算起始位置、检查列对齐与整数缩放。",
   "en_title": "Test a pixel-font inventory at 9, 10, and 100 items",
   "en_oneliner": "The post suggests right-aligning counts of 9, 10, and 100 to expose inventory layout bugs, and explains how to compute start positions with a monospace pixel font and check column alignment and integer scaling."
+ },
+ "https://dev.to/itsevilduck/i-made-a-free-windows-app-that-puts-pc-games-on-linux-handhelds-muos-knulli-rocknix-arkos-1g5l": {
+  "zh_title": "我做了个免费 Windows 应用，把 PC 游戏搬到 Linux 掌机上（muOS、Knulli、ROCKNIX、ArkOS）",
+  "zh_oneliner": "开发者 itsEvilDuck 分享了自制的免费工具 Pocket Porter，能把玩家自有的 PC 游戏转换到 Anbernic RG35XX H 等 Linux 掌机上运行。",
+  "en_title": "I made a free Windows app that puts PC games on Linux handhelds (muOS, Knulli, ROCKNIX, ArkOS)",
+  "en_oneliner": "Developer itsEvilDuck shares Pocket Porter, a free tool that converts PC games you own to run on Linux handhelds like the Anbernic RG35XX H."
+ },
+ "https://dev.to/ugiomin31/build-211-of-my-browser-wuxia-rpg-monsters-that-charge-in-16-styles-and-a-tracker-that-sent-1m80": {
+  "zh_title": "我的浏览器武侠 RPG 第 211 版：16 种蓄力怪与把玩家送回已击败 Boss 的追踪器",
+  "zh_oneliner": "韩国独立开发者记录了浏览器武侠网游《Yohon: Bound Souls》第 211 版的更新，包括 16 种蓄力攻击的怪物设计和一个追踪系统问题的修复。",
+  "en_title": "Build 211 of my browser wuxia RPG: monsters that charge in 16 styles, and a tracker that sent players back to a beaten boss",
+  "en_oneliner": "A Korean solo developer logs build 211 of browser wuxia RPG Yohon: Bound Souls, covering 16 charge-attack monster styles and a tracker bug fix."
+ },
+ "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed": {
+  "zh_title": "《直到黎明2》配乐揭秘：作曲家公布，原声带细节公开",
+  "zh_oneliner": "PlayStation 博客介绍了《直到黎明2》在 Alamo Drafthouse 现场活动上公布的作曲家与原声带信息，并回顾了秋岛场景的新实机演示。",
+  "en_title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+  "en_oneliner": "The PlayStation Blog details the composer and soundtrack reveal for Until Dawn 2 from its Alamo Drafthouse showcase, alongside new Akishima Island gameplay."
  }
 }
