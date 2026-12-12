@@ -53410,5 +53410,59 @@
   "zh_oneliner": "505 Games 今年 9 月取消了这款由原系列制作人参与的精神续作，但开发团队公开表示项目并未放弃，仍在寻求继续推进的途径。",
   "en_title": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made",
   "en_oneliner": "Publisher 505 Games cancelled the spiritual successor from former Wild Arms staff in September, but the developers say they have not given up and are looking for a way to keep the project alive."
+ },
+ "https://dev.to/idlecultivation/idle-game-balance-lives-in-the-quiet-moments-1njn": {
+  "zh_title": "放置游戏的平衡藏在安静的时刻里",
+  "zh_oneliner": "作者复盘三十次提交后发现，放置游戏真正要调的不是数值曲线，而是打扰玩家的时机与分寸，少说一句往往比多弹一次提示更管用。",
+  "en_title": "Idle game balance lives in the quiet moments",
+  "en_oneliner": "After reviewing thirty commits, the author found idle-game balance is less about economy curves than about when and how much to interrupt the player, and saying less often beats one more prompt."
+ },
+ "https://dev.to/yaotao3000/building-same-camera-daynight-transitions-multi-theme-visual-novel-ui-in-renpy-8-and-godot-4-58p4": {
+  "zh_title": "在 Ren'Py 8 与 Godot 4 里做同机位昼夜过渡与多主题视觉小说 UI（附免费入门素材）",
+  "zh_oneliner": "教程用一间书店的昼夜溶接画面演示如何避免背景错位与文字失读，并附上可直接运行的 MIT 代码与 CC BY 4.0 素材。",
+  "en_title": "Building Same-Camera Day/Night Transitions & Multi-Theme Visual Novel UI in Ren'Py 8 and Godot 4 (Free Starters)",
+  "en_oneliner": "The tutorial uses a bookshop day-to-night dissolve to show how to avoid background drift and unreadable text, with runnable MIT code and CC BY 4.0 assets included."
+ },
+ "https://dev.to/krillsprint/bait22-building-a-free-browser-quarterback-game-about-beating-safety-22-3h17": {
+  "zh_title": "Bait22：做一款免费浏览器四分卫游戏，目标是骗过 22 号安全卫",
+  "zh_oneliner": "这款免注册的浏览器小游戏让你在最后 24 秒用假动作调动防守再长传制胜，支持键盘与触屏，还带每日挑战和练习模式。",
+  "en_title": "Bait22: Building a Free Browser Quarterback Game About Beating Safety #22",
+  "en_oneliner": "This no-signup browser game has you fake out the defense and throw deep for the win in the final 24 seconds, with keyboard and touch controls plus daily challenges and practice modes."
+ },
+ "https://dev.to/antgamesai/jeu-de-construction-de-pont-gratuit-guide-du-debutant-de-ponts-a-lepreuve-couleurs-materiaux-52c7": {
+  "zh_title": "免费造桥游戏《PONTS À L’ÉPREUVE》新手指南：颜色、材料、预算与三星",
+  "zh_oneliner": "这篇法语指南带新手用木、绳、铁、钢在铁路峡谷上搭桥通车，在 60 个关卡里以最低成本拿到三星评价。",
+  "en_title": "Jeu de construction de pont gratuit : guide du débutant de PONTS À L’ÉPREUVE (couleurs, matériaux, budget et trois étoiles)",
+  "en_oneliner": "This French guide walks beginners through building timber, rope, iron and steel bridges over railway gaps, chasing three-star ratings at the lowest cost across 60 levels."
+ },
+ "https://dev.to/yaotao3000/shipping-crisp-multi-resolution-game-fonts-in-godot-4-ttf-woff2-and-pre-stroked-bmfont-atlases-1g7k": {
+  "zh_title": "在 Godot 4 里交付清晰的多分辨率游戏字体：TTF、WOFF2 与预描边 BMFont 图集",
+  "zh_oneliner": "文章用同一行状态栏文字测出三种渲染方式的宽度差异，并给出在 Godot 4.6 里逐项校验字体布局的方法。",
+  "en_title": "Shipping Crisp Multi-Resolution Game Fonts in Godot 4: TTF, WOFF2, and Pre-Stroked BMFont Atlases",
+  "en_oneliner": "The post measures how three rendering paths give different widths for the same status-bar string, and shows how to check font layout for each in Godot 4.6."
+ },
+ "https://dev.to/yaotao3000/building-a-sci-fi-cyberpunk-hud-icon-200-sfx-pipeline-in-godot-4-unity-free-mit-starter-m8e": {
+  "zh_title": "在 Godot 4 与 Unity 里搭建科幻赛博朋克 HUD、图标与 200 个音效流水线（附免费 MIT 入门包）",
+  "zh_oneliner": "作者分享一套可拉伸 HUD 面板、图标与音效的制作与验收流程，小型样例包可免费下载，完整库则扩到四套主题与 200 个音效。",
+  "en_title": "Building a Sci-Fi & Cyberpunk HUD, Icon & 200-SFX Pipeline in Godot 4 & Unity (Free MIT Starter)",
+  "en_oneliner": "The author shares a build-and-check workflow for stretchable HUD panels, icons and sound effects, with a free starter pack and a full library spanning four themes and 200 sounds."
+ },
+ "https://www.indiedb.com/games/beyond-the-walls-of-valdoria/news/beyond-the-walls-of-valdoria-demo-v024-available-on-linux-and-windows": {
+  "zh_title": "《Beyond the Walls of Valdoria》DEMO v0.2.4 登陆 Linux 与 Windows",
+  "zh_oneliner": "这款第一人称中世纪生存 RPG 的 Pre-Alpha 新版改进了火把光照与砍树判定，并修复了营火等问题，还新增了脱困选项。",
+  "en_title": "Beyond the Walls of Valdoria DEMO v0.2.4 Available on Linux and Windows",
+  "en_oneliner": "The new Pre-Alpha build of this first-person medieval survival RPG improves torch lighting and tree-chopping, fixes campfires, and adds an Unstuck option."
+ },
+ "https://www.indiedb.com/games/my-space-bar/news/updated-hud-and-gui-and-more": {
+  "zh_title": "更新了 HUD、GUI，还有更多！",
+  "zh_oneliner": "作者休息一段时间后回来继续开发《My Space Bar》，这次主要翻新了游戏的界面。",
+  "en_title": "Updated HUD and GUI and more!",
+  "en_oneliner": "After a break, the developer is back on My Space Bar and has mainly refreshed the game's interface this time."
+ },
+ "https://www.indiedb.com/games/broadside/news/domination-playtest-and-vehicle-weapons": {
+  "zh_title": "《Broadside》占点模式试玩与载具武器更新",
+  "zh_oneliner": "开发日志记录了新占点模式的测试、移动手感的持续调校，以及重型悬浮载具更专精的武器配置。",
+  "en_title": "Domination Playtest and Vehicle Weapons",
+  "en_oneliner": "The devlog covers testing of the new Domination mode, continued movement tuning, and a more specialized weapon loadout for the Heavy Hover."
  }
 }
