@@ -53374,5 +53374,35 @@
   "zh_oneliner": "PC Gamer重发2003年的经典评测，称这部作品是该系列色彩最张扬、也最出色的一章。",
   "en_title": "Grand Theft Auto: Vice City review (2003)",
   "en_oneliner": "PC Gamer republishes its 2003 review, calling Vice City the series' finest and most Day-Glo hour."
+ },
+ "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51": {
+  "zh_title": "《赛博朋克 2077》2.51 补丁把 18 位 mod 作者写进游戏制作名单",
+  "zh_oneliner": "CD Projekt Red 在新补丁中把为 mod 社区开发工具与文档的 18 名创作者列入官方致谢名单，算是对社区长期贡献的正式认可。",
+  "en_title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+  "en_oneliner": "CD Projekt Red's new patch adds 18 modding tool and documentation creators to the official credits, formally recognising the community's long-running contribution."
+ },
+ "https://dev.to/yaotao3000/36-procedural-screen-transition-masks-shaders-for-godot-4-unity-renpy-and-webgl-free-starter-4fn2": {
+  "zh_title": "36 款程序化屏幕转场遮罩与着色器，适配 Godot 4、Unity、Ren'Py 与 WebGL（免费入门包）",
+  "zh_oneliner": "一套免费的转场遮罩与着色器入门资源，讲解灰度擦除里像素时间值与柔边处理等容易踩坑的细节，可直接用于多个引擎。",
+  "en_title": "36 Procedural Screen Transition Masks & Shaders for Godot 4, Unity, Ren'Py and WebGL (Free Starter Pack)",
+  "en_oneliner": "A free starter set of transition masks and shaders covering pitfalls like per-pixel timing values and soft edges in grayscale wipes, usable across several engines."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/add-instant-game-feel-with-this-6-line-js-screen-shake-hit-stop-trick-40oe": {
+  "zh_title": "用 6 行 JS 实现屏幕震动与顿帧，立刻提升游戏打击感",
+  "zh_oneliner": "不用物理引擎，只在渲染循环里加几行画布平移震动，就能给 2D HTML5 游戏做出街机式的打击反馈。",
+  "en_title": "Add Instant 'Game Feel' With This 6-Line JS Screen Shake & Hit-Stop Trick",
+  "en_oneliner": "No physics engine needed: a few lines of canvas-translation shake in the render loop give a 2D HTML5 game arcade-style hit feedback."
+ },
+ "https://dev.to/yaotao3000/building-a-cohesive-oil-painted-fantasy-rpg-vtt-asset-pipeline-for-godot-unity-foundry-free-5622": {
+  "zh_title": "为 Godot、Unity 与 Foundry 搭建统一的油画风奇幻 RPG 与虚拟桌面素材流水线（免费入门资源）",
+  "zh_oneliner": "梳理油画风素材在图集、地图格与引擎精灵坐标之间的原点对齐问题，帮开发者避免道具放错格子的常见坑。",
+  "en_title": "Building a Cohesive Oil-Painted Fantasy RPG & VTT Asset Pipeline for Godot, Unity & Foundry (Free Starters)",
+  "en_oneliner": "A walkthrough of origin alignment between atlases, map tiles and engine sprite coordinates for oil-painted assets, helping developers avoid props landing in the wrong tile."
+ },
+ "https://dev.to/antgamesai/jogo-de-construir-navios-de-guerra-gratis-como-montar-seu-primeiro-navio-em-warship-workshop-4ae7": {
+  "zh_title": "免费战舰建造游戏：在 WARSHIP WORKSHOP 里拼出你的第一艘战舰",
+  "zh_oneliner": "一款可在浏览器直接打开的免费战舰拼装游戏，玩家在平面网格上逐件组装船体后即可进入战斗。",
+  "en_title": "Free warship-building game: assemble your first ship in WARSHIP WORKSHOP",
+  "en_oneliner": "A free warship assembly game that runs in the browser, where players build a hull piece by piece on a flat grid and then head into battle."
  }
 }
