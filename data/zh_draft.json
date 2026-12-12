@@ -53266,5 +53266,23 @@
   "zh_oneliner": "一篇上手心得，分享在这款以新生恒星为主角、用轨道世界作武器的免费太空 Roguelite 里撑过五个纪元的经验。",
   "en_title": "Space roguelite browser game: 5 things I wish I knew before my first run of Star Against the Dark",
   "en_oneliner": "Tips for surviving five epochs in the free space roguelite where you play a newborn star and the worlds orbiting you are your weapons."
+ },
+ "https://dev.to/freeche/keeping-terrain-mesh-physics-and-shot-previews-in-sync-in-a-browser-golf-game-1d4p": {
+  "zh_title": "在浏览器高尔夫游戏里让地形网格、物理与击球预览保持同步",
+  "zh_oneliner": "Bogey Bash 作者复盘如何让服务器物理、Three.js 地形网格、本地移动预测与瞄准轨迹预览对地面高度达成一致，且无需通过网络传输地形网格。",
+  "en_title": "Keeping Terrain Mesh, Physics, and Shot Previews in Sync in a Browser Golf Game",
+  "en_oneliner": "The Bogey Bash developer explains how to keep server physics, the Three.js terrain mesh, local movement prediction, and the aiming preview in agreement on ground height without sending a terrain mesh over the network."
+ },
+ "https://www.pcgamer.com/games/action/silksong-boatbug-location": {
+  "zh_title": "《空洞骑士：丝之歌》在哪里找到 Boatbug",
+  "zh_oneliner": "这篇攻略说明如何在《空洞骑士：丝之歌》中找到 Boatbug。",
+  "en_title": "Where to find Boatbug in Silksong",
+  "en_oneliner": "A PC Gamer guide explains where to find Boatbug in Silksong."
+ },
+ "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos": {
+  "zh_title": "MMO 里多少自定义才算过头？",
+  "zh_oneliner": "PC Gamer 探讨 MMO 自定义的边界，追问丰富的选项何时开始变成负担。",
+  "en_title": "How much customisation is too much customisation in MMOs?",
+  "en_oneliner": "PC Gamer asks where the line lies for customisation in MMOs and when more options start to become too much."
  }
 }
