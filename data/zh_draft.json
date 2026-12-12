@@ -52960,5 +52960,35 @@
   "zh_oneliner": "文章讨论经典主机游戏搬到现代 PC 时分辨率与渲染方式的差异，以及移植时需要重新适配的图形管线问题。",
   "en_title": "Porting Console Graphics to Modern PC Rendering Pipelines",
   "en_oneliner": "The article discusses how resolution and rendering differ when classic console games move to modern PCs, and what graphics pipeline work porting requires."
+ },
+ "https://dev.to/honeytoonreader/why-video-game-manhwa-feels-like-playing-a-great-rpg-13f2": {
+  "zh_title": "为什么游戏题材韩漫读起来像在玩一款出色的 RPG",
+  "zh_oneliner": "文章拆解游戏题材韩漫如何借用等级、任务与技能面板等玩家熟悉的语言，营造出近似角色扮演游戏的代入感。",
+  "en_title": "Why Video Game Manhwa Feels Like Playing a Great RPG",
+  "en_oneliner": "The piece explores how game-themed manhwa borrows familiar language such as levels, quests, and skill panels to create an RPG-like sense of immersion."
+ },
+ "https://dev.to/pokergamefun/i-solved-all-2598960-video-poker-hands-in-2-seconds-of-nodejs-and-found-a-16-point-rtp-gap-in-7hl": {
+  "zh_title": "我用 Node.js 在 2 秒内算完了 2,598,960 种视频扑克牌型（还发现文档里 RTP 差了 16 个百分点）",
+  "zh_oneliner": "作者为自己的浏览器扑克游戏做审计时穷举全部牌型计算真实回报率，发现策略文档引用的数字与实际结果相差明显。",
+  "en_title": "I Solved All 2,598,960 Video Poker Hands in 2 Seconds of Node.js (and Found a 16-Point RTP Gap in My Docs)",
+  "en_oneliner": "The author audited a browser poker game by enumerating every hand to compute its true return rate and found the strategy docs were off by a wide margin."
+ },
+ "https://dev.to/andystanly/reading-a-justification-card-why-the-reason-is-not-the-cause-3cgi": {
+  "zh_title": "解读“正当化卡牌”：为什么理由不等于原因",
+  "zh_oneliner": "一款以开战理由为核心的解谜卡牌设计，探讨玩家如何把冲突与其宣称的起因对应起来，并分辨借口与真正动因。",
+  "en_title": "Reading a Justification Card: Why the Reason Is Not the Cause",
+  "en_oneliner": "A puzzle-card design built around reasons for war asks players to match conflicts to their claimed triggers and separate pretexts from real causes."
+ },
+ "https://www.eurogamer.net/007-first-light-5-million-copies-sold": {
+  "zh_title": "《007 First Light》销量突破 500 万份",
+  "zh_oneliner": "这款 007 题材游戏的累计销量已超过 500 万份，为同类授权 IP 作品的市场表现提供了一个参考数据点。",
+  "en_title": "007 First Light tops 5 million sales",
+  "en_oneliner": "The 007 game has passed five million copies sold, offering a useful benchmark for licensed-IP titles."
+ },
+ "https://kenney.nl/assets/road-block-kit": {
+  "zh_title": "Kenney 发布 Road Block Kit 道路素材包",
+  "zh_oneliner": "Kenney 新增一套道路与路障主题的 3D 素材包，包含 310 个文件，可用于快速搭建城市场景。",
+  "en_title": "Road Block Kit",
+  "en_oneliner": "Kenney has released a road and roadblock themed 3D asset pack with 310 files for quickly building city scenes."
  }
 }
