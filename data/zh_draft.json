@@ -53068,5 +53068,29 @@
   "zh_oneliner": "作者为 Presage SmartSpectra SDK 挑战赛打造了这款修复失效通信网络的游戏，玩家只能用身体作为输入设备去逐一恢复五座中继站。",
   "en_title": "MindSignal: The Last Signal — a game where your body runs the radio",
   "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, the game has players repair a dead communications network using only their body as the input device to restore five relay stations."
+ },
+ "https://dev.to/krillsprint/krillsprint-a-free-30-second-browser-ocean-answer-race-58n2": {
+  "zh_title": "KrillSprint：免费的30秒浏览器海洋答题竞速",
+  "zh_oneliner": "一款无需注册的浏览器小游戏，玩家要在30秒内尽可能多地输入经核实的海洋相关答案并按稀有度计分，可参考轻量答题玩法的节奏设计。",
+  "en_title": "KrillSprint: A Free 30-Second Browser Ocean Answer Race",
+  "en_oneliner": "A no-sign-up browser game where players type as many verified ocean answers as they can in 30 seconds, scored by rarity, offering a reference for lightweight quiz pacing."
+ },
+ "https://dev.to/darrellbest/godot-4-2d-positional-audio-audiostreamplayer2d-fade-and-pan-animal-calls-that-stop-cutting-off-70f": {
+  "zh_title": "Godot 4 2D定位音频：AudioStreamPlayer2D的淡入淡出与声像，以及动物叫声为何会戛然而止",
+  "zh_oneliner": "讲解2D场景中定位音频的距离衰减与左右声像设置，并排查声音不播放或中途被截断的常见原因。",
+  "en_title": "Godot 4 2D positional audio: AudioStreamPlayer2D fade and pan, animal calls that stop cutting off, and why your sound is not playing",
+  "en_oneliner": "A guide to distance fade and stereo panning for 2D positional audio in Godot 4, plus troubleshooting for sounds that fail to play or cut off early."
+ },
+ "https://dev.to/atelier10e/godot-4-platformer-camera-look-ahead-and-pixel-perfect-screen-shake-407h": {
+  "zh_title": "Godot 4平台跳跃相机：前方预瞄与像素级完美的屏幕震动",
+  "zh_oneliner": "介绍把Camera2D挂在玩家节点下并开启位置平滑，再用脚本实现朝向预瞄和基于创伤值的屏幕震动效果。",
+  "en_title": "Godot 4 platformer camera: look-ahead and pixel-perfect screen shake",
+  "en_oneliner": "How to parent a Camera2D to the player with position smoothing, then add facing-based look-ahead and trauma-driven screen shake in script."
+ },
+ "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released": {
+  "zh_title": "《数码宝贝物语 时空异客》大型扩展包《英雄的永恒传承》发布剧情预告",
+  "zh_oneliner": "Bandai Namco公布该作将于2027年推出的大型DLC剧情预告，展示这一扩展包的故事方向。",
+  "en_title": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+  "en_oneliner": "Bandai Namco has released a story trailer for the game's major DLC expansion arriving in 2027, outlining its narrative direction."
  }
 }
