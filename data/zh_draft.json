@@ -53974,5 +53974,23 @@
   "zh_oneliner": "Blender 5.3.1 是针对 5.3 的修正版，修复了 67 个缺陷，包括 Vulkan 后端启动崩溃等问题，建议 5.3 用户升级。",
   "en_title": "Blender 5.3.1 released with 67 bug fixes",
   "en_oneliner": "Blender 5.3.1 is a corrective release for the 5.3 series fixing 67 bugs, including startup crashes with the Vulkan backend, and is a recommended update for everyone on 5.3."
+ },
+ "https://dev.to/hitfeel/what-does-92-ms-of-hitstop-actually-change-a-frame-by-frame-javascript-experiment-4m4": {
+  "zh_title": "92 毫秒顿帧到底改变了什么？一次逐帧 JavaScript 实验",
+  "zh_oneliner": "作者在 Hitfeel 中用双栏对照逐帧拆解打击停顿，指出接触后计时与动画恢复计时是两套不同的时钟，顿帧时长会直接改变打击感的读法。",
+  "en_title": "What does 92 ms of hitstop actually change? A frame-by-frame JavaScript experiment",
+  "en_oneliner": "In Hitfeel, a side-by-side frame-by-frame test shows that time since contact and time since animation resumes are two different clocks, so hitstop length directly changes how impact reads."
+ },
+ "https://dev.to/inkandchoice/we-taught-our-llm-to-punish-bad-decisions-it-made-the-game-fair-11ci": {
+  "zh_title": "我们教 LLM 惩罚坏决定，结果游戏反而更公平了",
+  "zh_oneliner": "互动小说里 LLM 总想让玩家赢、把任何选择都圆成成功，作者分享如何让模型对鲁莽决策给出真实代价，恢复叙事游戏的张力。",
+  "en_title": "We taught our LLM to punish bad decisions. It made the game fair",
+  "en_oneliner": "In interactive fiction an LLM tends to bend every choice toward success, so the author shows how giving reckless decisions real consequences restores narrative tension."
+ },
+ "https://dev.to/ycwei01200/heartbeat-stealth-the-guards-dont-hear-your-footsteps-they-hear-your-heart-27p5": {
+  "zh_title": "《Heartbeat Stealth》：守卫听不见你的脚步，听见的是你的心跳",
+  "zh_oneliner": "这款为 Presage SmartSpectra SDK 挑战赛制作的潜行小游戏把玩家真实心跳变成扩散的声波环，心跳越快越容易被罗马别墅里的守卫发现。",
+  "en_title": "Heartbeat Stealth: the guards don't hear your footsteps, they hear your heart",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this stealth game turns your real heartbeat into expanding rings that guards can detect, so a faster pulse makes you easier to spot in a Roman villa."
  }
 }
