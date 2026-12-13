@@ -54442,5 +54442,29 @@
   "zh_oneliner": "Qoderift Solutions 的开发者分享 WonderWeave: Rescue Puzzle 的开发日志，核心玩法围绕旋转炮台、发射与救援展开。",
   "en_title": "How I built a physics rescue puzzle for Android",
   "en_oneliner": "A Qoderift Solutions developer shares a devlog for WonderWeave: Rescue Puzzle, whose core loop revolves around rotating a cannon, launching, and rescuing."
+ },
+ "https://dev.to/ghosttheengineer/i-spent-two-years-building-a-c-game-engine-from-scratch-now-im-throwing-it-away-44e": {
+  "zh_title": "花了两年从零写 C++ 游戏引擎，如今决定推倒重来",
+  "zh_oneliner": "一位开发者复盘自研引擎两年历程：已有编辑器、脚本、物理与动画并发布过游戏，却决定更重架构、需求、文档与验证地从零重建，并公开记录全过程。",
+  "en_title": "I spent two years building a C++ game engine from scratch. Now I'm throwing it away.",
+  "en_oneliner": "A developer looks back on two years building a custom engine with an editor, scripting, physics and animation that shipped a game, and explains why they are rebuilding it from scratch with a stronger focus on architecture, requirements, documentation and verification, documenting the process publicly."
+ },
+ "https://dev.to/pulsar-k/rebuilding-japanese-ai-analog-horror-in-webgl2-using-only-6-static-nano-banana-3-images-3d-45n4": {
+  "zh_title": "只用 6 张 Nano Banana 3 静态图，在 WebGL2 里重建日式 AI 模拟恐怖",
+  "zh_oneliner": "作者拆解日式 AI 模拟恐怖视频为何逼真，并尝试仅用六张静态图在 WebGL2 中还原手电光照、空想性错视与蜂群等效果，把 AI 瑕疵变成年代质感。",
+  "en_title": "Rebuilding Japanese AI Analog-Horror in WebGL2 Using Only 6 Static Nano Banana 3 Images (3D Flashlight, Pareidolia & 256 /swarm Cyber-Bees)",
+  "en_oneliner": "The author breaks down why Japanese AI analog-horror videos feel uncannily real and tries to recreate the flashlight lighting, pareidolia and swarm effects in WebGL2 from just six static images, turning AI artifacts into period texture."
+ },
+ "https://dev.to/seo_expert_bf79201b6b8b07/the-yaw-math-behind-converting-mouse-sensitivity-between-games-pli": {
+  "zh_title": "不同游戏间换算鼠标灵敏度背后的 yaw 数学",
+  "zh_oneliner": "文章解释灵敏度数值只是乘数、关键在每款游戏的 yaw 值，给出 Valorant、CS2 与 Overwatch 2 之间按 yaw 比率换算灵敏度的方法。",
+  "en_title": "The yaw math behind converting mouse sensitivity between games",
+  "en_oneliner": "This piece explains that sensitivity numbers are only multipliers and the key is each game's yaw value, showing how to convert sensitivity between Valorant, CS2 and Overwatch 2 using the yaw ratio."
+ },
+ "https://dev.to/nicasio_schaar_82328ff54c/shipping-15-zero-ad-html5-canvas-browser-games-that-boot-instantly-with-no-frameworks-3g9e": {
+  "zh_title": "上线 15 款零广告 HTML5 Canvas 浏览器游戏：无框架、即开即玩",
+  "zh_oneliner": "团队用纯 HTML5 Canvas 与原生 JavaScript 做了 15 款无广告、无追踪、无登录的浏览器街机游戏，强调单文件快速启动与程序化音效。",
+  "en_title": "Shipping 15 zero-ad HTML5 Canvas browser games that boot instantly with no frameworks",
+  "en_oneliner": "A team built 15 browser arcade games in pure HTML5 Canvas and vanilla JavaScript with no ads, trackers or logins, focusing on single-file instant loading and procedural sound effects."
  }
 }
