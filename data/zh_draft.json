@@ -54658,5 +54658,17 @@
   "zh_oneliner": "一名独立开发者为满足 Google Play 封闭测试要求公开招募测试者，并提出可互测对方应用作为回报。",
   "en_title": "Looking for 12 Android testers for my game (Google Play closed test, 14 days)",
   "en_oneliner": "An indie developer is recruiting testers to meet Google Play's closed-testing requirement, offering to test other developers' apps in return."
+ },
+ "https://dev.to/cx858888prog/is-par-really-the-minimum-brute-forcing-a-christmas-tree-wire-puzzle-f3i": {
+  "zh_title": "标准步数真是最小值吗？用暴力求解验证圣诞树电线谜题",
+  "zh_oneliner": "作者为圣诞树造型的旋转电线谜题 Glowfir 写了暴力求解器，逐一验证游戏给出的标准步数是否真是最少点击次数，并找到了一棵例外的情况。",
+  "en_title": "Is par really the minimum? Brute-forcing a Christmas-tree wire puzzle",
+  "en_oneliner": "The developer of Glowfir, a Christmas-tree-shaped rotate-the-wires puzzle, wrote a brute-force solver to check whether the game's par is truly the minimum number of taps, and found one tree where it is not."
+ },
+ "https://dev.to/edycutjong/the-validators-compute-every-frame-fitting-a-chip-8-computer-inside-a-gno-realm-l29": {
+  "zh_title": "验证者逐帧计算：把一台 CHIP-8 电脑装进 Gno realm",
+  "zh_oneliner": "Crowdpad 把完整的 CHIP-8 电脑放进 Gno.land 的 realm 里运行，每次按键都是一笔交易、由验证者算出下一帧，任何人都能从当前局面分叉续玩。",
+  "en_title": "The validators compute every frame: fitting a CHIP-8 computer inside a Gno realm",
+  "en_oneliner": "Crowdpad runs a complete CHIP-8 computer inside a Gno.land realm, where every keypress is a transaction and validators compute the next frame, letting anyone fork a game from its current state."
  }
 }
