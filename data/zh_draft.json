@@ -54670,5 +54670,23 @@
   "zh_oneliner": "Crowdpad 把完整的 CHIP-8 电脑放进 Gno.land 的 realm 里运行，每次按键都是一笔交易、由验证者算出下一帧，任何人都能从当前局面分叉续玩。",
   "en_title": "The validators compute every frame: fitting a CHIP-8 computer inside a Gno realm",
   "en_oneliner": "Crowdpad runs a complete CHIP-8 computer inside a Gno.land realm, where every keypress is a transaction and validators compute the next frame, letting anyone fork a game from its current state."
+ },
+ "https://www.indiedb.com/games/3d-rpg-tycoon/news/3d-rpg-tycoon-build-a-town-where-heroes-live-their-own-lives": {
+  "zh_title": "3D RPG Tycoon：建一座让勇者自己过日子的城镇",
+  "zh_oneliner": "免费奇幻城镇模拟游戏《3D RPG Tycoon》推出 Windows 版，玩家负责建镇，勇者的日常冒险则由他们自己运转。",
+  "en_title": "3D RPG Tycoon: build a town where heroes live their own lives",
+  "en_oneliner": "The free fantasy town simulator 3D RPG Tycoon is out on Windows, with players building the town while the heroes run their own daily adventures."
+ },
+ "https://dev.to/woojinlim530/fixing-ai-sprite-sheet-jitter-in-the-browser-gemini-3-flood-fill-chroma-key-foot-alignment-on-clp": {
+  "zh_title": "在浏览器里修好 AI 精灵表的抖动：Gemini 3 + 洪泛填充抠图 + 脚部对齐，跑在 Cloudflare Workers 上",
+  "zh_oneliner": "作者分享了一条浏览器端流水线，用 Gemini 3 生成精灵表，再靠洪泛填充色键抠图和脚部对齐，解决 AI 直出 PNG 丢进 Godot、Unity 或 Phaser 后帧间抖动的问题。",
+  "en_title": "Fixing AI Sprite Sheet Jitter in the Browser: Gemini 3 + Flood-Fill Chroma Key + Foot Alignment on Cloudflare Workers",
+  "en_oneliner": "A browser-based pipeline uses Gemini 3 to generate sprite sheets, then flood-fill chroma keying and foot alignment to fix the frame jitter that raw AI PNGs show in Godot, Unity or Phaser."
+ },
+ "https://dev.to/member_ecae9f8e/cocos-creator-html5-mini-game-2d-sprite-atlases-staying-under-the-4mb-subpackage-cap-with-2fp9": {
+  "zh_title": "Cocos Creator 与 HTML5 小游戏的 2D 精灵图集：用无损 WebP 和 2 的幂显存计算守住 4MB 分包上限",
+  "zh_oneliner": "面向微信小游戏等 4MB 主包上限的平台，作者拆解了 Cocos Creator 里 2D 图集的打包取舍，包括无损 WebP 与按 2 的幂估算显存占用的方法。",
+  "en_title": "Cocos Creator & HTML5 Mini-Game 2D Sprite Atlases: Staying Under the 4MB Subpackage Cap with Lossless WebP and PoT VRAM Math",
+  "en_oneliner": "For platforms with a 4MB main-package ceiling such as WeChat Mini Games, this breaks down 2D atlas packing trade-offs in Cocos Creator, covering lossless WebP and power-of-two VRAM estimates."
  }
 }
