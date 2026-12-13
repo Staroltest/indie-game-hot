@@ -54310,5 +54310,59 @@
   "zh_oneliner": "《Landlubber》试玩版 Build 8 已推出，玩家可创建流落者角色、在使用中训练 25 种技能与 6 种语言，还能用新的模组工具制作模组。",
   "en_title": "Landlubber Build 8: Character, Skills, Modding and more!",
   "en_oneliner": "Landlubber's Playtest Build 8 is out, letting players create a marooner, train 25 skills and 6 languages through use, and make mods with the new Landlubber Modding Tool."
+ },
+ "https://dev.to/dp_phong_edb7dfb4e72a9ed4/building-a-retro-ps1-rendering-pipeline-procedural-audio-engine-webgl2-port-in-godot-4-26p2": {
+  "zh_title": "在 Godot 4 里做复古 PS1 渲染管线、程序化音频引擎与 WebGL2 移植",
+  "zh_oneliner": "作者分享如何以轻量、确定性、可由代码复现为约束，在 Godot 4 中实现 PS1 风格渲染、程序化音频并移植到 WebGL2。",
+  "en_title": "Building a Retro PS1 Rendering Pipeline, Procedural Audio Engine & WebGL2 Port in Godot 4",
+  "en_oneliner": "The author shares how to build PS1-style rendering and procedural audio in Godot 4 and port it to WebGL2 under lightweight, deterministic, code-reproducible constraints."
+ },
+ "https://www.gcores.com/radios/223161": {
+  "zh_title": "江湖不是打打杀杀，而是人情故事：《影之刃零》的隐秘情事",
+  "zh_oneliner": "机核本期节目为《影之刃零》系列故事收尾，从江湖骨架转向局中人物与情感这条灵魂线。",
+  "en_title": "The Jianghu Is Not About Fighting, but Human Stories: The Hidden Affairs of Phantom Blade Zero",
+  "en_oneliner": "This Gcores episode closes its Phantom Blade Zero story series by shifting from the framework of its jianghu to the people and emotions within it."
+ },
+ "https://dev.to/inkandchoice/cost-engineering-a-generative-game-what-a-year-of-llm-invoices-taught-us-1k5j": {
+  "zh_title": "生成式游戏的成本工程：一年 LLM 账单教会我们的事",
+  "zh_oneliner": "当游戏的每一步行动都是一次 LLM 调用时，作者复盘一年账单后如何重新算清单位经济账。",
+  "en_title": "\"Cost engineering a generative game: what a year of LLM invoices taught us\"",
+  "en_oneliner": "When every action in a game is an LLM call, the author revisits unit economics after a year of invoices."
+ },
+ "https://www.pcgamer.com/games/rts/dawn-of-war-4-has-made-me-embrace-evil-immortal-machines": {
+  "zh_title": "《战争黎明4》让我爱上了邪恶的不朽机器",
+  "zh_oneliner": "PC Gamer 作者谈《战争黎明4》中冷酷无情的自动机械如何意外赢得了自己的好感。",
+  "en_title": "Dawn of War 4 has made me embrace evil, immortal machines",
+  "en_oneliner": "A PC Gamer writer explains how the cold, uncaring automatons in Dawn of War 4 unexpectedly won them over."
+ },
+ "https://dev.to/darrellbest/godot-4-dress-up-game-tutorial-drag-and-drop-clothes-with-dropdata-swap-textures-in-code-and-4ooc": {
+  "zh_title": "Godot 4 换装游戏教程：用 _drop_data 拖放衣物、代码换贴图并保存穿搭",
+  "zh_oneliner": "一篇 Godot 4 实操教程，演示拖放换装、代码中切换贴图，以及把整套穿搭保存下来再读回。",
+  "en_title": "Godot 4 dress up game tutorial: drag and drop clothes with _drop_data, swap textures in code, and save the outfit",
+  "en_oneliner": "A hands-on Godot 4 tutorial covering drag-and-drop dressing, swapping textures in code, and saving and reloading a full outfit."
+ },
+ "https://dev.to/fox123616/building-a-60hz-suika-style-2d-circle-merge-physics-engine-in-vanilla-js-zero-libraries-59lc": {
+  "zh_title": "用原生 JS 打造 60Hz 西瓜游戏式 2D 圆形合并物理引擎（零库）",
+  "zh_oneliner": "作者不用 Matter.js 等刚体引擎，纯原生 JS 实现面向移动端与学校 Chromebook 浏览器的圆形合并物理。",
+  "en_title": "Building a 60Hz Suika-Style 2D Circle-Merge Physics Engine in Vanilla JS (Zero Libraries)",
+  "en_oneliner": "The author builds circle-merge physics in vanilla JS for mobile and school Chromebook browsers, without a rigid-body library like Matter.js."
+ },
+ "https://dev.to/seo_expert_bf79201b6b8b07/the-yaw-math-behind-converting-mouse-sensitivity-between-fps-games-2mh7": {
+  "zh_title": "FPS 游戏之间换算鼠标灵敏度背后的 yaw 数学",
+  "zh_oneliner": "文章拆解每款游戏的 yaw 常量，解释为什么把 Valorant 灵敏度照搬到 CS2 手感会完全不对。",
+  "en_title": "The yaw math behind converting mouse sensitivity between FPS games",
+  "en_oneliner": "The article breaks down each game's yaw constant to explain why copying Valorant sensitivity into CS2 feels completely wrong."
+ },
+ "https://dev.to/agoesjayanata/a-25-dps-upgrade-saves-15-seconds-when-does-it-pay-off-5h0d": {
+  "zh_title": "25% DPS 提升省下 15 秒：什么时候才回本？",
+  "zh_oneliner": "作者用 500 场战斗的账算清，一次 DPS 升级省下的时间要多久才能抵回它的购买成本。",
+  "en_title": "A 25% DPS Upgrade Saves 15 Seconds. When Does It Pay Off?",
+  "en_oneliner": "The author runs the math over 500 fights to see how long a DPS upgrade takes to repay its purchase cost in saved time."
+ },
+ "https://dev.to/member_ecae9f8e/2d-sprite-sheet-delivery-benchmark-png-vs-lossless-webp-transfer-bytes-browser-decode-time-and-2oge": {
+  "zh_title": "2D 精灵图交付基准：PNG 与无损 WebP 的传输字节、浏览器解码时间与 GPU 显存",
+  "zh_oneliner": "面向网页与移动端独立游戏的精灵图基准测试，对比 PNG 与无损 WebP 在传输、解码和显存三项预算上的表现。",
+  "en_title": "2D Sprite Sheet Delivery Benchmark: PNG vs. Lossless WebP Transfer Bytes, Browser Decode Time, and GPU RGBA8 VRAM",
+  "en_oneliner": "A sprite-sheet benchmark for web and mobile indie games comparing PNG and lossless WebP across transfer, decode, and VRAM budgets."
  }
 }
