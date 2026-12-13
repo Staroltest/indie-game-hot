@@ -53680,5 +53680,11 @@
   "zh_oneliner": "indienova 本期 itch 一周游戏汇的下半部分，人工整理 11 月 30 日至 12 月 6 日期间可在网页直接试玩的免费独立游戏，并附类型、开发者与引擎信息。",
   "en_title": "itch Weekly Roundup: November 30 – December 6 (Part 2)",
   "en_oneliner": "Part two of indienova's weekly itch roundup, hand-picking free indie games playable in the browser from November 30 to December 6, with genre, developer and engine details."
+ },
+ "https://dev.to/vidripapp/we-made-a-free-tool-that-puts-you-in-any-clip-from-one-photo-mf9": {
+  "zh_title": "我们做了一个免费工具，一张照片就能把你放进任意视频片段",
+  "zh_oneliner": "Vidrip Studio 可凭一张照片将用户合成进现有视频片段，提供三种生成模式，并提醒分享 AI 生成视频时需明确标注、且仅使用本人或已获授权者的照片。",
+  "en_title": "We made a free tool that puts you in any clip from one photo",
+  "en_oneliner": "Vidrip Studio uses a single photo to place you into existing video clips across three generation modes, with reminders to label AI-generated videos and only use your own or consented photos."
  }
 }
