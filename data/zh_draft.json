@@ -53818,5 +53818,11 @@
   "zh_oneliner": "UCDREAMS Games 分享《Word Search Explorer》的引擎做法：以确定性的八方向放置、触摸吸附和提示磁吸，让浏览器找词游戏在手机与桌面上都跑到 60 FPS 且无需下载。",
   "en_title": "Building a Zero-Latency HTML5 Word Search Engine in JavaScript (8-Way Grid Placement, Touch Snapping & Hint Magnets)",
   "en_oneliner": "UCDREAMS Games shares how Word Search Explorer uses deterministic eight-direction placement, touch snapping and hint magnets to run at 60 FPS in the browser on phones and desktops with no downloads."
+ },
+ "https://dev.to/saascity/calculating-gpu-vram-texture-budgets-bc7-vs-astc-vs-rgba8-and-mipmap-overhead-in-indie-games-47n6": {
+  "zh_title": "计算独立游戏的 GPU 显存纹理预算（BC7 对 ASTC 对 RGBA8）与 Mipmap 开销",
+  "zh_oneliner": "纹理内存最容易让独立游戏在 Steam Deck、Switch 和中端显卡上超显存预算，这篇教程用每像素位数与 Mipmap 多占约三分之一的算法，对比 BC7、ASTC 与未压缩 RGBA8 的实际占用，并附可在 CI 里跑的开源计算库。",
+  "en_title": "Calculating GPU VRAM Texture Budgets (BC7 vs ASTC vs RGBA8) and Mipmap Overhead in Indie Games",
+  "en_oneliner": "Texture memory is the quickest way for an indie game to blow its VRAM budget on Steam Deck, Switch and mid-range GPUs, so this tutorial uses bits-per-pixel math and the roughly one-third mipmap overhead to compare BC7, ASTC and uncompressed RGBA8, with open-source calculators you can run in CI."
  }
 }
