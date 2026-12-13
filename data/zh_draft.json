@@ -54370,5 +54370,29 @@
   "zh_oneliner": "PlayCanvas 与 Minit 联合 jam 要求做竖屏 HTML5 游戏，12 月 21 日截止，文中梳理了主题、投票时间与首次上传的实用清单。",
   "en_title": "Build a game around Twist and Change for the PlayCanvas × Minit jam",
   "en_oneliner": "The PlayCanvas × Minit jam asks for a portrait HTML5 game by December 21, and the post lays out the theme, voting dates, and a practical first-upload checklist."
+ },
+ "https://dev.to/mooradxo/shipping-nib-131-2d-shadows-gpu-compute-particles-webgpu-auto-recovery-and-4-ways-to-start-25fa": {
+  "zh_title": "NIB 1.3.1 发布：2D 阴影、GPU 计算粒子、WebGPU 自动恢复与四种上手方式",
+  "zh_oneliner": "独立开发者分享其面向浏览器与 Windows 的 2D/3D 引擎 NIB 新版，如何在保持 2D 运行时小巧的同时加入精灵动画、2D 阴影和 GPU 粒子等能力。",
+  "en_title": "Shipping NIB 1.3.1: 2D Shadows, GPU Compute Particles, WebGPU Auto-Recovery, and 4 Ways to Start",
+  "en_oneliner": "An indie developer shares how the new version of NIB, a 2D/3D engine for browser and Windows, adds sprite animation, 2D shadows, and GPU particles while keeping the 2D runtime small."
+ },
+ "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss": {
+  "zh_title": "主播连打同一《装甲核心6》Boss 799 天后终于解脱",
+  "zh_oneliner": "一位主播坚持每天挑战《装甲核心6》同一个 Boss，长达 799 天后终于收官，这种极端坚持引发社区热议。",
+  "en_title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
+  "en_oneliner": "A streamer who challenged the same Armored Core 6 boss every day for 799 consecutive days has finally wrapped up the streak, sparking community discussion about that extreme persistence."
+ },
+ "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird": {
+  "zh_title": "《Marathon》本月上线 PvE 模式 Cryo Archive，明年 3 月再添新地图",
+  "zh_oneliner": "Bungie 公布《Marathon》后续更新节奏，PvE 玩法与新地图将陆续登场，2027 年还会加入新的外壳升级系统，整体风格更偏向异星与怪诞。",
+  "en_title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+  "en_oneliner": "Bungie outlined Marathon's update roadmap, with a PvE mode and a new map arriving in stages and a new shell upgrade system planned for 2027, leaning further into an alien and weird style."
+ },
+ "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3": {
+  "zh_title": "《Injustice 3》新蝙蝠侠配音 Roger Craig Smith 据报也将出演 Rocksteady 新作《Arkham》",
+  "zh_oneliner": "刚确认担任《Injustice 3》蝙蝠侠配音的 Roger Craig Smith，据报道还将为 Rocksteady 下一款《Batman: Arkham》游戏献声，同一演员跨两部 DC 游戏饰演同一角色引发关注。",
+  "en_title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+  "en_oneliner": "Roger Craig Smith, just confirmed as Batman in Injustice 3, will reportedly also voice the Caped Crusader in Rocksteady's next Batman: Arkham game, drawing attention for playing the same role across two DC games."
  }
 }
