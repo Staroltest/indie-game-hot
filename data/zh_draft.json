@@ -53710,5 +53710,29 @@
   "zh_oneliner": "Activision 官方支持页面确认，这款游戏的 Switch 2 实体版采用 Game-Key Card 形式，而非完整装载游戏内容的实体卡带。",
   "en_title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
   "en_oneliner": "Activision's official support page confirms the game's Switch 2 physical edition uses a Game-Key Card rather than a cartridge carrying the full game."
+ },
+ "https://dev.to/antgamesai/one-ship-check-for-the-browser-and-the-server-how-a-free-ship-builder-validates-a-design-1fa4": {
+  "zh_title": "浏览器与服务器共用一套校验：免费造船游戏如何验证玩家设计",
+  "zh_oneliner": "免费浏览器游戏 WARSHIP WORKSHOP 让玩家逐格拼船再送上排位天梯，作者分享如何让前端与服务端共用同一套设计校验逻辑，挡住网络传来的任意 JSON 作弊。",
+  "en_title": "One ship check for the browser and the server: how a free ship builder validates a design",
+  "en_oneliner": "The free browser game WARSHIP WORKSHOP lets players build ships cell by cell for a ranked ladder, and its author explains how one shared validation check runs in both browser and server to stop tampered JSON submissions."
+ },
+ "https://dev.to/dagenoaigeotool/ask-ai-for-beginner-games-and-nintendo-leads-ask-for-free-games-and-hoyoverse-takes-first-4c9c": {
+  "zh_title": "问 AI 新手游戏任天堂居首，问免费游戏则轮到米哈游",
+  "zh_oneliner": "一项 2026 年 AI 搜索数据研究发现，向 AI 询问新手向游戏与免费游戏时榜首厂商并不相同，对独立开发者经营 AI 搜索可见度有参考价值。",
+  "en_title": "Ask AI for Beginner Games and Nintendo Leads. Ask for Free Games and HoYoverse Takes First",
+  "en_oneliner": "A 2026 AI search data study finds the top-recommended publisher differs between beginner-game and free-game questions, a useful signal for indie developers thinking about AI search visibility."
+ },
+ "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible": {
+  "zh_title": "《巫师4》叙事总监：原著小说就是我们的圣经",
+  "zh_oneliner": "《巫师4》叙事总监表示团队把原著小说奉为创作圭臬，改编大 IP 时如何把握原著忠诚度，值得叙事向开发者参考。",
+  "en_title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+  "en_oneliner": "The Witcher 4's narrative director says the team treats the original novels as its bible, a stance on source-material fidelity worth noting for narrative-driven developers."
+ },
+ "https://dev.to/afterclosesupply/your-coding-agent-writes-the-bot-the-arena-keeps-the-receipts-566g": {
+  "zh_title": "让编程 Agent 写机器人，竞技场负责留底",
+  "zh_oneliner": "一篇付费推广走查介绍 battle.training 平台：玩家用编程 Agent 生成对战机器人，平台保存每场对局记录供复盘核查。",
+  "en_title": "Your Coding Agent Writes the Bot. The Arena Keeps the Receipts.",
+  "en_oneliner": "A paid-placement walkthrough of battle.training, a platform where coding agents write battle bots and the arena keeps records of every match for review."
  }
 }
