@@ -54424,5 +54424,23 @@
   "zh_oneliner": "经过数月开发与打磨，COS-MOS 结束 Beta 并向所有玩家开放宇宙，玩家可建设自己的帝国并探索数千个星系。",
   "en_title": "COS-MOS: Official Opening",
   "en_oneliner": "After months of development and improvements, COS-MOS has ended its beta and opened its universe to everyone, letting players build an empire and explore thousands of star systems."
+ },
+ "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something": {
+  "zh_title": "《Subnautica 2》创意总监 Anthony Gallegos 在《彩虹六号：围攻》里打了 1200 小时",
+  "zh_oneliner": "这位水下生存游戏的负责人聊了聊自己的 Steam 库，以及同事为何总以为做 Subnautica 的人一定是个和平主义者。",
+  "en_title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
+  "en_oneliner": "The lead behind the underwater survival game walks through his Steam library and why colleagues assume a Subnautica developer must be a pacifist."
+ },
+ "https://dev.to/rashton1225/i-used-to-run-a-kitchen-now-im-trying-to-make-skyrim-dream-3l4h": {
+  "zh_title": "我以前经营厨房，现在想让 Skyrim 做梦",
+  "zh_oneliner": "一位从餐饮转行的开发者复盘自己如何从看懂晚餐高峰的单子，慢慢学着排查 Skyrim 角色为何走不出三步。",
+  "en_title": "I Used to Run a Kitchen. Now I’m Trying to Make Skyrim Dream.",
+  "en_oneliner": "A developer who moved from running a kitchen reflects on going from reading dinner-rush tickets to figuring out why a Skyrim character would not take three steps."
+ },
+ "https://dev.to/wonderweavegame/how-i-built-a-physics-rescue-puzzle-for-android-3chk": {
+  "zh_title": "我如何为 Android 做了一款物理救援解谜游戏",
+  "zh_oneliner": "Qoderift Solutions 的开发者分享 WonderWeave: Rescue Puzzle 的开发日志，核心玩法围绕旋转炮台、发射与救援展开。",
+  "en_title": "How I built a physics rescue puzzle for Android",
+  "en_oneliner": "A Qoderift Solutions developer shares a devlog for WonderWeave: Rescue Puzzle, whose core loop revolves around rotating a cannon, launching, and rescuing."
  }
 }
