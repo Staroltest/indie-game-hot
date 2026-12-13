@@ -54232,5 +54232,29 @@
   "zh_oneliner": "Sega 正在其 Sega Universe 项目下征集玩家投票，以决定明年优先让哪部经典系列重新受到关注。",
   "en_title": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
   "en_oneliner": "Through its Sega Universe project, Sega is polling fans on which classic franchise deserves a renewed push in 2027."
+ },
+ "https://dev.to/shitcups/i-built-a-zero-dependency-html5-courtroom-game-that-exports-1200x630-canvas-verdict-cards-on-the-fly-4n13": {
+  "zh_title": "我做了一款零依赖 HTML5 法庭游戏，能即时导出 1200×630 的 Canvas 判决卡片",
+  "zh_oneliner": "作者分享了一款围绕网络争议话题的零依赖 HTML5 法庭小游戏，玩家投票裁决后可即时生成 1200×630 的 Canvas 判决卡片用于分享。",
+  "en_title": "I built a zero-dependency HTML5 courtroom game that exports 1200 630 Canvas verdict cards on the fly",
+  "en_oneliner": "The author shares a zero-dependency HTML5 courtroom mini-game built around online controversies, where players vote on a verdict and instantly generate a 1200×630 Canvas verdict card to share."
+ },
+ "https://dev.to/chiweon_chung_10d2284e075/i-built-a-free-60fps-random-picker-in-20-languages-2d-pinball-drop-neon-horse-race-duck-derby--3iig": {
+  "zh_title": "我做了一个免费的 60fps 随机抽选工具，支持 20 种语言：2D 弹珠掉落、霓虹赛马、鸭子竞速与 Mega Wheel（2–100 个名字）",
+  "zh_oneliner": "作者介绍 SpinRace——一个把抽奖与随机排序做成 60fps 小游戏的免费工具，支持 20 种语言和 2 到 100 个名字，适合直播、课堂与团队场景。",
+  "en_title": "I Built a Free 60fps Random Picker in 20 Languages: 2D Pinball Drop, Neon Horse Race, Duck Derby & Mega Wheel (2–100 Names)",
+  "en_oneliner": "The author introduces SpinRace, a free tool that turns giveaways and random ordering into 60fps mini-games, supporting 20 languages and 2 to 100 names for streams, classrooms and teams."
+ },
+ "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names": {
+  "zh_title": "《EVE Online》数据泄露暴露玩家角色名，部分玩家真实姓名也被关联曝光",
+  "zh_oneliner": "开发商 Fenris Creations 确认《EVE Online》发生数据泄露，玩家账号信息外泄，部分情况下角色与其背后真人之间的关联也被暴露。",
+  "en_title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+  "en_oneliner": "Developer Fenris Creations has confirmed an EVE Online data breach that exposed player account information, in some cases linking characters to the real people behind them."
+ },
+ "https://www.blendernation.com/2026/12/13/blender-org-user-story-a-customised-blender-workflow-for-game-assets-at-arrowhead": {
+  "zh_title": "Blender.org 用户故事：Arrowhead 为游戏资产定制的 Blender 工作流",
+  "zh_oneliner": "Arrowhead Game Studios 概念美术师 Christian Forsgren 分享他如何按个人习惯定制 Blender，并走完一个游戏资产制作案例。",
+  "en_title": "Blender.org User Story: a customised Blender workflow for game assets at Arrowhead",
+  "en_oneliner": "Arrowhead Game Studios concept artist Christian Forsgren shares how he customises Blender to his own habits and walks through a game-asset case."
  }
 }
