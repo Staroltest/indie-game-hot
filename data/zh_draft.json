@@ -54364,5 +54364,11 @@
   "zh_oneliner": "面向网页与移动端独立游戏的精灵图基准测试，对比 PNG 与无损 WebP 在传输、解码和显存三项预算上的表现。",
   "en_title": "2D Sprite Sheet Delivery Benchmark: PNG vs. Lossless WebP Transfer Bytes, Browser Decode Time, and GPU RGBA8 VRAM",
   "en_oneliner": "A sprite-sheet benchmark for web and mobile indie games comparing PNG and lossless WebP across transfer, decode, and VRAM budgets."
+ },
+ "https://gamedevjs.com/competitions/playcanvas-minit-twist-and-change": {
+  "zh_title": "围绕“扭转与变化”为 PlayCanvas × Minit 游戏 jam 做一款游戏",
+  "zh_oneliner": "PlayCanvas 与 Minit 联合 jam 要求做竖屏 HTML5 游戏，12 月 21 日截止，文中梳理了主题、投票时间与首次上传的实用清单。",
+  "en_title": "Build a game around Twist and Change for the PlayCanvas × Minit jam",
+  "en_oneliner": "The PlayCanvas × Minit jam asks for a portrait HTML5 game by December 21, and the post lays out the theme, voting dates, and a practical first-upload checklist."
  }
 }
