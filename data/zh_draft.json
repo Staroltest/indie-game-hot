@@ -54184,5 +54184,53 @@
   "zh_oneliner": "作者用 499 颗宝石抽卡的边界案例说明，预算计算器测试要同时校验余额守恒与补齐金额最小化，避免只测整倍数时漏掉取整错误。",
   "en_title": "Testing a game budget calculator one Gem below the threshold",
   "en_oneliner": "With a 499-Gem gacha edge case, the author shows budget-calculator tests should check both balance conservation and top-up minimality, so rounding errors do not slip past exact-multiple cases."
+ },
+ "https://dev.to/pixelforgelabs/why-centering-every-sprite-frame-can-make-a-character-wobble-1afo": {
+  "zh_title": "为什么把每一帧精灵图都居中会让角色发抖",
+  "zh_oneliner": "文章指出按每帧不透明像素的中心对齐会因动作伸展改变包围盒而引入假位移，应改用脚底或眼睛等固定锚点在共同画布上配准各帧。",
+  "en_title": "Why centering every sprite frame can make a character wobble",
+  "en_oneliner": "Aligning sprite frames by the center of their opaque pixels can introduce false movement when limbs extend, so frames should instead be registered on a shared canvas around a fixed landmark such as a planted foot or an eye."
+ },
+ "https://dev.to/antgamesai/enemies-you-pay-for-a-spawn-budget-instead-of-a-wave-list-in-a-browser-roguelite-31kj": {
+  "zh_title": "要花钱买的敌人：浏览器 Roguelite 里用刷怪预算代替波次表",
+  "zh_oneliner": "作者拆解其浏览器 Roguelite 的刷怪导演系统如何按随时间增长的预算购买不同成本的敌人，并用平静、波次、预警与 Boss 阶段组织每个纪元的难度曲线。",
+  "en_title": "Enemies you pay for: a spawn budget instead of a wave list in a browser roguelite",
+  "en_oneliner": "The author explains how a spawn director buys enemies of different costs from a budget that grows over time, shaping each epoch through calm, wave, warning, and boss phases instead of a fixed wave list."
+ },
+ "https://dev.to/holtnews/350-commits-into-my-trading-game-i-admitted-i-dont-want-to-play-it-4n03": {
+  "zh_title": "做了 350 次提交后，我承认自己不想玩自己做的贸易游戏",
+  "zh_oneliner": "一位开发者复盘其移动贸易游戏为何玩起来像批报销单：前期迟迟拿不到船、订单只剩比大小的数字、变富后画面也几乎没有变化。",
+  "en_title": "350 commits into my trading game, I admitted I don't want to play it",
+  "en_oneliner": "A developer reflects on why a mobile trading game feels like approving expense reports, with a long wait for the first ship, orders reduced to picking the biggest number, and little visible change as wealth grows."
+ },
+ "https://dev.to/pixelforgelabs/how-to-test-three-endings-without-replaying-every-dialogue-branch-i54": {
+  "zh_title": "如何不重玩每条对话分支就测完三个结局",
+  "zh_oneliner": "文章给出一套叙事测试方法：先标出后续场景真正会读取的变量，再用少量单变量对照运行覆盖不同结局与分支汇合后的状态。",
+  "en_title": "How to test three endings without replaying every dialogue branch",
+  "en_oneliner": "This narrative testing method starts by identifying which variables later scenes actually read, then uses a small set of single-variable runs to cover different endings and merged-branch states."
+ },
+ "https://dev.to/richieprime/how-i-turned-an-android-phone-into-a-wireless-xbox-360-controller-for-windows-over-local-wi-fi-2o8g": {
+  "zh_title": "我如何把 Android 手机变成 Windows 的无线 Xbox 360 手柄（PrimePad）",
+  "zh_oneliner": "PrimePad 通过局域网 Wi-Fi 把手机触控输入以 WebSocket 发到 Windows 主机，再经 ViGEmBus 呈现为原生虚拟 Xbox 360 手柄，避免订阅墙与外部服务器延迟。",
+  "en_title": "How I turned an Android phone into a wireless Xbox 360 controller for Windows over local Wi-Fi (PrimePad)",
+  "en_oneliner": "PrimePad streams touch gamepad input from an Android phone over local Wi-Fi to a Windows host, where ViGEmBus presents it as a native virtual Xbox 360 controller without subscriptions or external-server latency."
+ },
+ "https://dev.to/relatss/plugin-performance-monitoring-on-paper-spigot-and-folia-without-hurting-tps-n89": {
+  "zh_title": "在 Paper、Spigot 与 Folia 上监控插件性能而不拖垮 TPS",
+  "zh_oneliner": "文章主张在生产服务器上以 MSPT 而非滞后的 TPS 为准，并用开销极低的字段记录与限速堆栈采样同时捕获被 Bukkit 吞掉的异常和吃掉 tick 的方法。",
+  "en_title": "Plugin performance monitoring on Paper, Spigot and Folia (without hurting TPS)",
+  "en_oneliner": "The article argues for watching MSPT rather than lagging TPS on production servers, using very cheap field writes and rate-limited stack sampling to catch exceptions Bukkit swallows and methods that consume the tick."
+ },
+ "https://dev.to/zenlesscodes/what-143-zenless-zone-zero-codes-say-about-how-long-a-promo-code-lives-446p": {
+  "zh_title": "143 个《绝区零》兑换码揭示了促销码能活多久",
+  "zh_oneliner": "作者统计 143 个《绝区零》兑换码后发现，有完整日期的 94 个中位存活期为 39 天，直播码通常约两天失效，而版本与创作者码多能撑到下个版本。",
+  "en_title": "What 143 Zenless Zone Zero codes say about how long a promo code lives",
+  "en_oneliner": "An analysis of 143 Zenless Zone Zero codes finds a median lifespan of 39 days among the 94 with complete dates, with livestream codes expiring in about two days and version or creator codes usually lasting until the next patch."
+ },
+ "https://www.eurogamer.net/sega-universe-2027-vote-classic-series": {
+  "zh_title": "Sega 请玩家投票决定 2027 年让哪部经典系列重回聚光灯下",
+  "zh_oneliner": "Sega 正在其 Sega Universe 项目下征集玩家投票，以决定明年优先让哪部经典系列重新受到关注。",
+  "en_title": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
+  "en_oneliner": "Through its Sega Universe project, Sega is polling fans on which classic franchise deserves a renewed push in 2027."
  }
 }
