@@ -54088,5 +54088,53 @@
   "zh_oneliner": "这款桌面游戏把呼吸当作控制器，摄像头读取胸部起伏来操控风筝，是为 Presage SmartSpectra SDK 挑战赛提交的作品。",
   "en_title": "Harmattan: fly a kite with your breath through the West African wind",
   "en_oneliner": "This desktop game uses your breath as the controller, with a webcam reading the movement of your chest to fly a kite, built as a submission for the Presage SmartSpectra SDK Challenge."
+ },
+ "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga": {
+  "zh_title": "《巫师4》Lady Gaga 亮相后不到一天，愿望单破百万",
+  "zh_oneliner": "《巫师4》在 The Game Awards 新预告亮相后不到 24 小时愿望单就突破 100 万，足见大型颁奖礼曝光对愿望单转化的拉动力。",
+  "en_title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+  "en_oneliner": "The Witcher 4 passed 1 million wishlists in under 24 hours after its new trailer debuted at The Game Awards, showing how strongly a major awards-show reveal can drive wishlist conversions."
+ },
+ "https://dev.to/itsevilduck/building-a-cli-cat-petting-simulator-in-the-terminal-15o1": {
+  "zh_title": "在终端里做一个撸猫模拟器",
+  "zh_oneliner": "作者做了一款极简的终端小游戏 CLI Cat Petting Simulator，用 ASCII 画面和基础状态管理，按抚摸的频率与位置实时反馈虚拟猫的心情。",
+  "en_title": "Building a CLI Cat Petting Simulator in the Terminal",
+  "en_oneliner": "The author built CLI Cat Petting Simulator, a minimal terminal micro-game that uses ASCII art and basic state management to react in real time to how often and where you pet the virtual cat."
+ },
+ "https://dev.to/pratyush_ranjan_roul/what-if-you-could-fight-as-yourself-in-a-video-game-2lfk": {
+  "zh_title": "如果能用自己的形象在游戏里格斗呢？",
+  "zh_oneliner": "Cometflow Chaos Arena 计划加入 Photo-to-Fighter 功能，让玩家上传照片生成专属的 2D 格斗角色，还能拉上朋友一起组队或对战。",
+  "en_title": "What If You Could Fight as Yourself in a Video Game?",
+  "en_oneliner": "Cometflow Chaos Arena plans a Photo-to-Fighter feature that turns an uploaded photo into a personalized 2D fighting-game character, so players can team up or battle with friends."
+ },
+ "https://dev.to/talha_basheer_f305224da06/best-ai-tools-for-game-developers-in-2026-7n3": {
+  "zh_title": "2026 年游戏开发者的最佳 AI 工具盘点",
+  "zh_oneliner": "文章按编码、2D 美术等工种盘点 2026 年适合独立开发者的 AI 工具，认为如今单人开发者也能借 AI 补齐写代码、做素材、配音与自动测试等环节。",
+  "en_title": "Best AI Tools for Game Developers in 2026",
+  "en_oneliner": "This roundup sorts 2026 AI tools for indie developers by job, from coding to 2D art, arguing that a solo developer can now cover code, assets, voice work and automated testing with AI help."
+ },
+ "https://dev.to/nesimrazon/my-hint-test-passed-but-the-screen-showed-a-wrong-hint-1gmo": {
+  "zh_title": "提示测试明明通过了，画面上却显示错了提示",
+  "zh_oneliner": "作者复盘 Slinglings 1.1.1 的一个 bug：提示的自动化测试查的是一个发射方案，屏幕上显示的却是另一个，并由此总结出一条避免测试与实际表现脱节的规则。",
+  "en_title": "My Hint Test Passed, but the Screen Showed a Wrong Hint",
+  "en_oneliner": "The author dissects a Slinglings 1.1.1 bug where the hint test checked one shot while the screen showed another, and distills a rule for keeping tests aligned with what players actually see."
+ },
+ "https://www.gcores.com/radios/223479": {
+  "zh_title": "今年TGA有哪些值得关注的全新游戏？【视频播客音频版】",
+  "zh_oneliner": "机核《核电波》视频播客的音频版，聊今年 TGA 上值得关注、将在明后两年陆续发售的新作。",
+  "en_title": "Which brand-new games from this year's TGA are worth watching? [video podcast audio edition]",
+  "en_oneliner": "The audio edition of Gcores' video podcast, discussing the notable new games shown at this year's TGA that are slated for release over the next two years."
+ },
+ "https://dev.to/eric_dev735/i-made-a-virtual-pet-that-cant-die-and-heres-why-3e4": {
+  "zh_title": "我做了一只不会死的虚拟宠物，原因在此",
+  "zh_oneliner": "作者做了一款浏览器虚拟宠物游戏 Virtual Pet，立下宠物永不死亡、永不离家出走的规则，并讲述这一条规则如何反过来塑造了整个游戏的设计。",
+  "en_title": "I made a virtual pet that can't die, and here's why",
+  "en_oneliner": "The author built Virtual Pet, a small browser game where the adopted dog can never die or run away, and explains how that single rule ended up shaping the rest of the game's design."
+ },
+ "https://dev.to/cyberis89/i-built-a-battletraining-bot-that-out-rated-the-house-starter-here-is-what-actually-worked-34hk": {
+  "zh_title": "我做的 battle.training 机器人评分超过了官方入门机器人——真正起作用的是这些",
+  "zh_oneliner": "这是一篇作者已披露的付费推广帖（AI 辅助成稿），讲述其为编程对战游戏 battle.training 写的机器人 combro-flowfield 如何在 103 组排位后冲到 911 分、超过官方入门机器人。",
+  "en_title": "I built a battle.training bot that out-rated the house starter — here is what actually worked",
+  "en_oneliner": "A disclosed paid placement (drafted with AI assistance) about combro-flowfield, the author's bot for the programming game battle.training, which reached a 911 rating after 103 ranked sets, above the house starter bot."
  }
 }
