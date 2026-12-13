@@ -54466,5 +54466,47 @@
   "zh_oneliner": "团队用纯 HTML5 Canvas 与原生 JavaScript 做了 15 款无广告、无追踪、无登录的浏览器街机游戏，强调单文件快速启动与程序化音效。",
   "en_title": "Shipping 15 zero-ad HTML5 Canvas browser games that boot instantly with no frameworks",
   "en_oneliner": "A team built 15 browser arcade games in pure HTML5 Canvas and vanilla JavaScript with no ads, trackers or logins, focusing on single-file instant loading and procedural sound effects."
+ },
+ "https://dev.to/foundplayio/shipping-threejs-and-webgpu-games-to-real-players-what-11500-browser-plays-taught-one-developer-2gaa": {
+  "zh_title": "把 Three.js 与 WebGPU 游戏推给真实玩家：11500 多次浏览器游玩教会开发者什么",
+  "zh_oneliner": "开发者复盘三款浏览器游戏上线后的真实游玩数据，聊技术能力之外如何让陌生玩家点开链接并愿意再来一次。",
+  "en_title": "Shipping Three.js and WebGPU Games to Real Players: What 11,500+ Browser Plays Taught One Developer",
+  "en_oneliner": "A developer reviews real play data from three browser games, looking beyond the tech at how to get strangers to open the link and come back for another run."
+ },
+ "https://dev.to/leoneldevc/me-canse-de-abandonar-cursos-de-programacion-asi-que-hice-mi-propio-videojuego-para-aprender-22p8": {
+  "zh_title": "受够了半途放弃编程课，我做了自己的游戏来学编程",
+  "zh_oneliner": "作者用 Rust 与 AI 工具开发 CodeCraft，把模拟程序员生活的玩法变成边玩边重拾编程知识的项目。",
+  "en_title": "I got tired of abandoning programming courses, so I made my own game to learn",
+  "en_oneliner": "The author is building CodeCraft with Rust and AI tools, turning a simulated programmer life into a way to relearn coding by playing."
+ },
+ "https://dev.to/rtcexpress/lantern-fly-a-paper-lantern-with-nothing-but-your-breath-mel": {
+  "zh_title": "Lantern：只靠呼吸操控一只纸灯笼",
+  "zh_oneliner": "这款免手桌面游戏通过普通笔记本摄像头读取呼吸波形，让玩家吸气升起、呼气下降，引导发光纸灯笼穿过夜空。",
+  "en_title": "Lantern: fly a paper lantern with nothing but your breath",
+  "en_oneliner": "This hands-free desktop game reads breathing waveforms through an ordinary laptop webcam, letting players inhale to rise and exhale to sink as they guide a glowing paper lantern through the night sky."
+ },
+ "https://dev.to/pawe_borkowski_1da5a802f/i-built-a-multiplayer-browser-game-where-the-cats-are-the-helicopters-219": {
+  "zh_title": "我做了一款多人浏览器游戏，里面的猫就是直升机",
+  "zh_oneliner": "Catcopter 让爪子带螺旋桨的猫在低多边形岛屿上空互射鱼导弹、争夺猫薄荷，作者分享了它的技术栈与开发中的意外收获。",
+  "en_title": "I built a multiplayer browser game where the cats are the helicopters",
+  "en_oneliner": "In Catcopter, cats with propellers on their paws battle over low-poly islands with fish missiles and catnip, and the author shares the stack behind it and the surprises along the way."
+ },
+ "https://dev.to/matyo91/darkwood-weekly-50-darkwaar-ouvre-sa-liste-dattente-o6d": {
+  "zh_title": "Darkwood Weekly 第 50 期——Darkwaar 开放候补名单",
+  "zh_oneliner": "本期周报介绍 Darkwaar、Knotwild 与 Peacebloom Relay 三款处于不同阶段的游戏，其中 Darkwaar 本周开放候补名单，另两款已可在浏览器游玩。",
+  "en_title": "Darkwood Weekly #50 — Darkwaar opens its waitlist",
+  "en_oneliner": "This issue covers Darkwaar, Knotwild and Peacebloom Relay at different stages, with Darkwaar opening its waitlist this week and the other two already playable in the browser."
+ },
+ "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise": {
+  "zh_title": "《GTA 6》群星专辑登顶榜单，但其原创配乐同样值得称赞",
+  "zh_oneliner": "文章认为，在群星歌曲专辑的热度之外，游戏的原创配乐同样为 Leonida 的氛围立下功劳，值得单独一听。",
+  "en_title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+  "en_oneliner": "Beyond the buzz around its star-studded song album, the game's original score does just as much to set Leonida's mood and deserves a listen of its own."
+ },
+ "https://www.blendernation.com/2026/12/13/treets-procedural-trees-with-wind-falling-leaves-and-seasonal-effects": {
+  "zh_title": "Treets：带风、落叶与季节效果的程序化树木",
+  "zh_oneliner": "Stache 的 Blender 插件 Treets 可生成形态多样的树木，能调节树干、枝条、根系与树冠，混搭叶型与自有材质，并加入磨损、变色、果实、积雪和尘土等细节。",
+  "en_title": "Treets: procedural trees with wind, falling leaves and seasonal effects",
+  "en_oneliner": "Stache's Blender add-on Treets generates varied trees with controls for trunks, branches, roots and canopies, letting you mix leaf types and your own materials and add wear, colour variation, fruit, snow and dust."
  }
 }
