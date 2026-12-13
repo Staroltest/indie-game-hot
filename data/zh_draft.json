@@ -53740,5 +53740,23 @@
   "zh_oneliner": "文章用 JavaScript 示例说明答题匹配应先做 Unicode 规范化、去首尾空格并统一大小写，查到多个候选时返回 ambiguous 而不是硬判对错，避免重音符号或同名作品让判分变成猜。",
   "en_title": "When two quiz answers share a name, return an ambiguity instead of a score",
   "en_oneliner": "A JavaScript example shows quiz answer matching should normalize Unicode, trim spaces and fold case first, and return ambiguous when multiple candidates match instead of forcing a score, so accents or same-named works do not turn grading into guesswork."
+ },
+ "https://dev.to/minjian_chen_ba711a7f6516/turning-binary-search-into-a-daily-word-puzzle-with-nextjs-40gc": {
+  "zh_title": "把二分查找做成每日单词谜题：用 Next.js 开发 Middle Word Game",
+  "zh_oneliner": "开发者分享浏览器单词谜题 Middle Word Game 的玩法设计，每次有效猜测都会缩小隐藏词所在的字母区间。",
+  "en_title": "Turning Binary Search into a Daily Word Puzzle with Next.js",
+  "en_oneliner": "A developer shares the design of Middle Word Game, a browser word puzzle where each valid guess narrows the alphabetical range containing the hidden word."
+ },
+ "https://dev.to/antgamesai/jeu-roguelite-spatial-gratuit-dans-le-navigateur-guide-de-votre-premiere-partie-de-letoile-1j2c": {
+  "zh_title": "浏览器免费太空 Roguelite《L’ÉTOILE CONTRE LES TÉNÈBRES》新手首局指南",
+  "zh_oneliner": "文章介绍这款浏览器太空 Roguelite 的开局玩法，玩家扮演一颗新生星辰，在垂死的宇宙中展开第一局冒险。",
+  "en_title": "Jeu roguelite spatial gratuit dans le navigateur : guide de votre première partie de L’ÉTOILE CONTRE LES TÉNÈBRES",
+  "en_oneliner": "A beginner's guide to this free browser space roguelite, where you play a newborn star setting out on your first run in a dying universe."
+ },
+ "https://dev.to/itudewatech/di-balik-layar-platform-hiburan-digital-bagaimana-game-interaktif-berjalan-mulus-di-browser--cg3": {
+  "zh_title": "数字娱乐平台幕后：互动游戏如何在浏览器与移动端流畅运行",
+  "zh_oneliner": "文章拆解现代数字娱乐平台如何让互动游戏在浏览器和移动设备上保持流畅体验，回应玩家对跨端一致表现的期待。",
+  "en_title": "Di Balik Layar Platform Hiburan Digital: Bagaimana Game Interaktif Berjalan Mulus di Browser & Mobile",
+  "en_oneliner": "A behind-the-scenes look at how modern digital entertainment platforms keep interactive games running smoothly across browsers and mobile devices."
  }
 }
