@@ -53734,5 +53734,11 @@
   "zh_oneliner": "一篇付费推广走查介绍 battle.training 平台：玩家用编程 Agent 生成对战机器人，平台保存每场对局记录供复盘核查。",
   "en_title": "Your Coding Agent Writes the Bot. The Arena Keeps the Receipts.",
   "en_oneliner": "A paid-placement walkthrough of battle.training, a platform where coding agents write battle bots and the arena keeps records of every match for review."
+ },
+ "https://dev.to/_ed179994b6c24a61b5e3db/when-two-quiz-answers-share-a-name-return-an-ambiguity-instead-of-a-score-1456": {
+  "zh_title": "两个答题答案同名时，返回歧义而不是判分",
+  "zh_oneliner": "文章用 JavaScript 示例说明答题匹配应先做 Unicode 规范化、去首尾空格并统一大小写，查到多个候选时返回 ambiguous 而不是硬判对错，避免重音符号或同名作品让判分变成猜。",
+  "en_title": "When two quiz answers share a name, return an ambiguity instead of a score",
+  "en_oneliner": "A JavaScript example shows quiz answer matching should normalize Unicode, trim spaces and fold case first, and return ambiguous when multiple candidates match instead of forcing a score, so accents or same-named works do not turn grading into guesswork."
  }
 }
