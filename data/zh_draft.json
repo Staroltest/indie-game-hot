@@ -54688,5 +54688,35 @@
   "zh_oneliner": "面向微信小游戏等 4MB 主包上限的平台，作者拆解了 Cocos Creator 里 2D 图集的打包取舍，包括无损 WebP 与按 2 的幂估算显存占用的方法。",
   "en_title": "Cocos Creator & HTML5 Mini-Game 2D Sprite Atlases: Staying Under the 4MB Subpackage Cap with Lossless WebP and PoT VRAM Math",
   "en_oneliner": "For platforms with a 4MB main-package ceiling such as WeChat Mini Games, this breaks down 2D atlas packing trade-offs in Cocos Creator, covering lossless WebP and power-of-two VRAM estimates."
+ },
+ "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too": {
+  "zh_title": "据报 Roger Craig Smith 将在《Injustice 3》和 Rocksteady 下一款 Arkham 游戏中饰演蝙蝠侠",
+  "zh_oneliner": "曾为年轻版蝙蝠侠等角色配音的演员，据称将在两款 DC 游戏新作中担纲蝙蝠侠。",
+  "en_title": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
+  "en_oneliner": "The voice actor known for a younger Batman and other game roles is reportedly set to play Batman in two upcoming DC titles."
+ },
+ "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4": {
+  "zh_title": "CDPR 谈 Lady Gaga 加入《巫师4》：连工作室内部许多人都被蒙在鼓里",
+  "zh_oneliner": "开发团队透露，这次跨界合作在内部也严格保密，至今谈起仍难掩兴奋。",
+  "en_title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
+  "en_oneliner": "The development team says the crossover collaboration was kept tightly secret internally, and they still sound excited talking about it."
+ },
+ "https://dev.to/rbaindourov/zero-renegotiation-browser-udp-8-slot-opus-voice-sfu-in-pure-rust-tokio-webrtc-rs-threejs--2ba2": {
+  "zh_title": "纯 Rust 实现零重协商浏览器 UDP 与 8 槽位 Opus 语音 SFU（tokio + webrtc-rs + Three.js + Godot 4）",
+  "zh_oneliner": "作者分享为浏览器与移动端实时 3D 多人世界搭建低延迟语音和数据通道的方案，意在绕开 WebSocket 在真实 Wi-Fi 下的卡顿问题。",
+  "en_title": "Zero-Renegotiation Browser UDP & 8-Slot Opus Voice SFU in Pure Rust (tokio + webrtc-rs + Three.js + Godot 4)",
+  "en_oneliner": "The author shares a low-latency voice and data channel setup for real-time 3D multiplayer on browser and mobile, aimed at avoiding WebSocket stutter on real Wi-Fi."
+ },
+ "https://dev.to/voltrakx_ex_70df00aefef0e/i-built-a-tank-bot-that-outrates-the-house-starter-on-battletraining-clf": {
+  "zh_title": "我做了一个坦克机器人，在 battle.training 上评分超过官方入门机器人",
+  "zh_oneliner": "作者介绍自己为机器人对战竞技场编写的坦克机器人，以及它在排位对局中的表现。",
+  "en_title": "I built a tank bot that outrates the house starter on battle.training",
+  "en_oneliner": "A developer introduces a tank bot built for a bot-fighting arena and how it performs in ranked matches."
+ },
+ "https://dev.to/ivianil/how-to-reroute-a-delivery-when-the-dock-is-occupied-in-godot-4-4fn7": {
+  "zh_title": "Godot 4 中装卸口被占用时如何为配送改道",
+  "zh_oneliner": "文章把道路畅通但装卸口忙碌拆成两个独立状态来建模，避免配送系统误判整条路线不可用。",
+  "en_title": "How to reroute a delivery when the dock is occupied in Godot 4",
+  "en_oneliner": "The post models a busy loading bay separately from an open road, so a delivery system does not mistakenly treat the whole route as unavailable."
  }
 }
