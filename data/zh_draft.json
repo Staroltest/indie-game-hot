@@ -54034,5 +54034,47 @@
   "zh_oneliner": "Nintendo Life 的封面对比专栏本期拿《Red Steel 2》的不同盒装美术做投票，对开发者是观察包装视觉取舍的一个小样本。",
   "en_title": "Poll: Which Red Steel 2 Box Art Is The Best?",
   "en_oneliner": "Nintendo Life's box-art comparison column puts the different Red Steel 2 covers to a vote, a small sample of packaging design trade-offs for developers."
+ },
+ "https://dev.to/yeogreenji/5-things-that-break-when-an-indie-game-ships-in-korean-i5c": {
+  "zh_title": "独立游戏上韩文版时最容易出问题的五件事",
+  "zh_oneliner": "作者梳理韩文本地化里小团队常踩的五类坑，提醒 Steam 商店页好加、游戏内文本才是真正容易翻车的地方。",
+  "en_title": "5 things that break when an indie game ships in Korean",
+  "en_oneliner": "The author walks through five common Korean localization pitfalls for small teams, noting the Steam store page is the easy part and in-game text is where things actually break."
+ },
+ "https://dev.to/rahul_s_f40cee43f54a2f60a/new-ui-update-for-the-bookrpglorebound-b9a": {
+  "zh_title": "《BookRPG:Lorebound》新 UI 更新",
+  "zh_oneliner": "开发者展示为这款游戏打造的复古原生界面思路，想用 2000 年代 Qt 应用的有机质感替代 Electron 套壳。",
+  "en_title": "New UI update for the BookRPG:Lorebound",
+  "en_oneliner": "The developer shows off a retro native-interface direction for the game, aiming for an old-2000s Qt-style organic feel instead of an Electron wrapper."
+ },
+ "https://forum.cocos.org/t/topic/178408": {
+  "zh_title": "使用API中途有报错，\"Function call is missing a thought_signature in functionCall parts.",
+  "zh_oneliner": "论坛用户反馈调用 API 时报缺少 thought_signature 的 400 错误，工具调用因此无法正常工作，正在求解。",
+  "en_title": "API error mid-call: \"Function call is missing a thought_signature in functionCall parts\"",
+  "en_oneliner": "A forum user reports a 400 error about a missing thought_signature during API calls that breaks tool use, and asks for a fix."
+ },
+ "https://forum.cocos.org/t/topic/178407": {
+  "zh_title": "【免费离线工具】小游戏构建包查重，41 组里先看哪 5 组？附两版对比",
+  "zh_oneliner": "作者用自制离线工具给微信小游戏构建包查重，对比按重复次数与按浪费体积两种排序，指出真正占空间的重复文件藏在哪里。",
+  "en_title": "[Free Offline Tool] Deduping a Mini-Game Build Package: Which 5 of 41 Groups to Check First, With Two Comparisons",
+  "en_oneliner": "The author dedupes a WeChat mini-game build with a homemade offline tool, comparing rankings by duplicate count versus wasted bytes to show where the real bloat hides."
+ },
+ "https://forum.cocos.org/t/topic/178406": {
+  "zh_title": "求大佬指点",
+  "zh_oneliner": "开发者核查 Cocos Creator 构建产物许可时发现 warmup 实现缺少完整版权声明，向论坛求证该如何合规处理。",
+  "en_title": "Seeking Advice From the Experts",
+  "en_oneliner": "A developer auditing a Cocos Creator build's open-source licenses found the warmup implementation lacks a complete copyright notice and asks the forum how to handle compliance."
+ },
+ "https://forum.cocos.org/t/topic/178405": {
+  "zh_title": "想问一下，为什么红色方块跳跃的距离不是一个白色方块的距离",
+  "zh_oneliner": "新手提问红色方块的跳跃距离为何不等于一个白色方块的宽度，并附上截图求排查。",
+  "en_title": "Why Isn't the Red Square's Jump Distance Equal to One White Square?",
+  "en_oneliner": "A beginner asks why the red square's jump distance doesn't match the width of one white square, posting a screenshot for help."
+ },
+ "https://forum.cocos.org/t/topic/178404": {
+  "zh_title": "为什么我的步骤和代码都是对的，但是运行的时候红色方块跳动的距离不是一个白色方块的距离",
+  "zh_oneliner": "同一位新手补充说步骤与代码都照做了、跳跃距离仍对不上，贴出截图与环境信息继续求助。",
+  "en_title": "My Steps and Code Are Correct, So Why Doesn't the Red Square Jump One White Square's Distance?",
+  "en_oneliner": "The same beginner follows up that the steps and code were followed exactly yet the jump distance is still off, sharing screenshots and environment details."
  }
 }
