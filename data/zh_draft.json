@@ -54256,5 +54256,23 @@
   "zh_oneliner": "Arrowhead Game Studios 概念美术师 Christian Forsgren 分享他如何按个人习惯定制 Blender，并走完一个游戏资产制作案例。",
   "en_title": "Blender.org User Story: a customised Blender workflow for game assets at Arrowhead",
   "en_oneliner": "Arrowhead Game Studios concept artist Christian Forsgren shares how he customises Blender to his own habits and walks through a game-asset case."
+ },
+ "https://dev.to/cometforge/how-to-print-and-play-your-first-solo-pnp-dungeon-in-15-minutes-and-5-mistakes-that-kill-your-run-pad": {
+  "zh_title": "如何在15分钟内打印并开玩你的第一款单人 PnP 地下城——以及毁掉一局的5个错误",
+  "zh_oneliner": "作者用普通打印机、骰子和铅笔演示单人打印即玩地下城的入门流程，并总结新手最容易踩的五个坑，适合想尝试纸质桌游原型的开发者参考。",
+  "en_title": "How to Print and Play Your First Solo PnP Dungeon in 15 Minutes — And 5 Mistakes That Kill Your Run",
+  "en_oneliner": "The author walks through getting started with a solo print-and-play dungeon using a regular printer, dice, and a pencil, and sums up five beginner mistakes to avoid — a handy reference for developers curious about paper tabletop prototypes."
+ },
+ "https://www.nintendolife.com/features/catching-jabu-jabus-saliva-shipping-link-and-malon-my-ocarina-of-time-photo-quest": {
+  "zh_title": "特辑：拍下贾布贾布的口水、嗑林克与玛伦——我的《时之笛》摄影之旅",
+  "zh_oneliner": "作者回顾自己在《时之笛》中追逐趣味摄影镜头的经历，分享在经典场景里寻找拍摄角度与摆拍角色的乐趣。",
+  "en_title": "Feature: Catching Jabu Jabu's Saliva, Shipping Link & Malon - My Ocarina Of Time Photo Quest",
+  "en_oneliner": "The author looks back on hunting for playful photo opportunities in Ocarina of Time, sharing the fun of finding angles and staging characters in classic scenes."
+ },
+ "https://dev.to/shoma_a8df423c41f247ce835/dont-render-the-closing-boundary-twice-in-a-loop-a3c": {
+  "zh_title": "不要在循环里把闭合边界渲染两次",
+  "zh_oneliner": "文章指出一秒25帧的循环只有25个输出样本而非26个，1.00秒处的姿态是边界而非新样本，提醒开发者避免闭合帧被重复渲染。",
+  "en_title": "Don’t Render the Closing Boundary Twice in a Loop",
+  "en_oneliner": "The article notes that a one-second loop at 25 frames per second has 25 output samples, not 26, since the pose at 1.00s is a boundary rather than a new sample — a reminder to avoid rendering the closing frame twice."
  }
 }
