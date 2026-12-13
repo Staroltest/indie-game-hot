@@ -54508,5 +54508,53 @@
   "zh_oneliner": "Stache 的 Blender 插件 Treets 可生成形态多样的树木，能调节树干、枝条、根系与树冠，混搭叶型与自有材质，并加入磨损、变色、果实、积雪和尘土等细节。",
   "en_title": "Treets: procedural trees with wind, falling leaves and seasonal effects",
   "en_oneliner": "Stache's Blender add-on Treets generates varied trees with controls for trunks, branches, roots and canopies, letting you mix leaf types and your own materials and add wear, colour variation, fruit, snow and dust."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/build-60-fps-particle-explosions-in-10-lines-of-vanilla-js-ai-prompts-1lbp": {
+  "zh_title": "用 10 行原生 JS 加 AI 提示词做出 60 FPS 粒子爆炸",
+  "zh_oneliner": "作者演示只用 Canvas 2D 和十行代码就做出流畅的粒子爆发效果，无需引入臃肿的物理库，适合给街机游戏加打击感。",
+  "en_title": "Build 60 FPS Particle Explosions in 10 Lines of Vanilla JS + AI Prompts",
+  "en_oneliner": "The author shows how Canvas 2D and just ten lines of code can produce smooth particle bursts without a heavy physics library, a handy trick for adding punch to arcade games."
+ },
+ "https://dev.to/hackathon_raptors/we-built-a-3d-racing-game-in-the-browser-and-it-has-to-run-on-a-300-euro-pc-23bo": {
+  "zh_title": "我们做了款浏览器 3D 赛车游戏，还得能在 300 欧元的电脑上跑",
+  "zh_oneliner": "这篇开发记录介绍一款在线黑客松赛车游戏的性能取向，目标是在低配机器上也能流畅运行浏览器里的 3D 赛车。",
+  "en_title": "We built a 3D racing game in the browser, and it has to run on a 300-euro PC",
+  "en_oneliner": "This devlog covers the performance-first approach behind an online hackathon racing game, aiming to run 3D racing smoothly in the browser even on low-end machines."
+ },
+ "https://dev.to/ryan2027/your-coding-agent-already-writes-code-opengame-points-it-at-a-playable-game-43hg": {
+  "zh_title": "你的编程智能体已经会写代码，OpenGame 让它直接做出可玩的游戏",
+  "zh_oneliner": "OpenDesign 团队开源的 OpenGame 把 Claude Code、Codex 等现有编程智能体指向游戏开发，目标是产出能直接游玩的成品。",
+  "en_title": "Your coding agent already writes code. OpenGame points it at a playable game",
+  "en_oneliner": "OpenGame, an open-source project from the OpenDesign team, points existing coding agents such as Claude Code and Codex at game development, aiming to produce something directly playable."
+ },
+ "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod": {
+  "zh_title": "《Thief Remastered》寻路难？已有模组作者做出好用的罗盘 QoL 模组",
+  "zh_oneliner": "一位模组作者为这款潜行游戏复刻版加入罗盘指引，改善原版容易迷路的导航体验，思路借鉴自 Deadly Shadows。",
+  "en_title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+  "en_oneliner": "A modder has added compass guidance to the stealth remaster to fix its easy-to-get-lost navigation, borrowing an idea from Deadly Shadows."
+ },
+ "https://dev.to/binks_567afb3642e686b687b/build-a-complete-browser-game-in-one-html-file-no-frameworks-1ihg": {
+  "zh_title": "不用框架，用单个 HTML 文件做一款完整的浏览器游戏",
+  "zh_oneliner": "作者拆解了单文件浏览器游戏的最小可用结构，适合想绕开框架、快速验证玩法想法的开发者。",
+  "en_title": "Build a complete browser game in one HTML file (no frameworks)",
+  "en_oneliner": "The author breaks down the smallest workable structure for a single-file browser game, useful for developers who want to skip frameworks and prototype ideas quickly."
+ },
+ "https://dev.to/zimlearn/javascript-collision-detection-for-circles-shapes-and-paths-on-html5-canvas-zim-2bjo": {
+  "zh_title": "HTML5 Canvas 上的 JavaScript 碰撞检测：圆形、形状与路径（ZIM）",
+  "zh_oneliner": "文章对比 DOM 包围盒与 Canvas 碰撞检测的差异，讲解如何处理圆形和不规则形状的相交判断。",
+  "en_title": "JavaScript Collision Detection for Circles, Shapes, and Paths on HTML5 Canvas (ZIM)",
+  "en_oneliner": "The article contrasts DOM bounding boxes with Canvas collision detection and explains how to test intersections for circles and irregular shapes."
+ },
+ "https://dev.to/tpecka180/living-planet-ai-simulation-is-back-the-road-toward-self-learning-ai-civilizations-tpecka180-n33": {
+  "zh_title": "Living Planet AI Simulation 回归：迈向自学习 AI 文明之路",
+  "zh_oneliner": "独立开发者宣布重启这款行星 AI 模拟项目，继续探索让虚拟文明自主学习的模拟系统。",
+  "en_title": "Living Planet AI Simulation Is Back: The Road Toward Self-Learning AI Civilizations — TPECKA180 (ТРЕСКА180)",
+  "en_oneliner": "An independent developer announces the return of this planetary AI simulation project, continuing work on virtual civilizations that learn on their own."
+ },
+ "https://dev.to/vibe_arcade_b3fb363970902/how-we-built-a-3d-glassblowing-game-that-runs-in-your-browser-gaffer-webgl-48l2": {
+  "zh_title": "我们如何用 WebGL 在浏览器里做出一款 3D 玻璃吹制游戏 Gaffer",
+  "zh_oneliner": "团队分享 Gaffer 的开发过程，这款游戏把经营泻湖玻璃工坊做成核心循环，刻意避开跳跃、射击等常见动作套路。",
+  "en_title": "How we built a 3D glassblowing game that runs in your browser (Gaffer, WebGL)",
+  "en_oneliner": "The team shares how Gaffer was built, turning running a lagoon glassworks into its core loop and deliberately avoiding familiar verbs like jumping and shooting."
  }
 }
