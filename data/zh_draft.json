@@ -53890,5 +53890,17 @@
   "zh_oneliner": "以 2048 为案例拆解极简浏览器游戏：单一滑动操作、清晰易读的棋盘状态，以及无需新增规则便自然攀升的难度压力。",
   "en_title": "What 2048 teaches about simple browser game design",
   "en_oneliner": "A 2048 case study in minimalist browser game design: one sliding move, a board state readable at a glance, and difficulty that escalates on its own without new rules."
+ },
+ "https://dev.to/azwang067260/building-a-zero-framework-daily-crowd-guessing-game-on-cloudflare-workers-d1-3fi": {
+  "zh_title": "用 Cloudflare Workers 与 D1 打造零框架每日猜人群游戏",
+  "zh_oneliner": "作者复盘 Herdict 如何只用原生 HTML、CSS 与 ES 模块加一个 Worker 和 D1 数据库，做出每天 7 题的滑杆猜测游戏，并处理实时人群分布统计。",
+  "en_title": "Building a Zero-Framework Daily Crowd-Guessing Game on Cloudflare Workers & D1",
+  "en_oneliner": "A postmortem on building Herdict, a daily seven-question slider guessing game, with plain HTML, CSS and ES modules plus a single Worker backed by D1 for live crowd histograms."
+ },
+ "https://dev.to/xibbax/profiling-a-unity-6-webgl-game-zero-heap-growth-screen-res-shadows-and-renderholds-2eg2": {
+  "zh_title": "Unity 6 WebGL 游戏性能剖析：零堆增长、屏幕分辨率阴影与 RenderHolds",
+  "zh_oneliner": "作者在两块真实 GPU 上实测已上线的 WebGL 包，分享如何消除托管堆增长、按屏幕分辨率处理阴影，并用带所有者键的 RenderHolds 取代直接开关 Renderer。",
+  "en_title": "Profiling a Unity 6 WebGL game: zero heap growth, screen-res shadows, and RenderHolds",
+  "en_oneliner": "Measurements from shipped WebGL builds on two real GPUs cover eliminating managed heap growth, screen-resolution shadows, and replacing direct Renderer toggles with owner-keyed RenderHolds."
  }
 }
