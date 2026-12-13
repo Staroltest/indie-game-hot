@@ -54160,5 +54160,29 @@
   "zh_oneliner": "这款爬塔游戏在移动端开放了新的楼层区间，延续此前打到顶层后重新开始的循环玩法。",
   "en_title": "Another Tower is out: floors 31 to 50 are open on iOS and Android",
   "en_oneliner": "The tower-climbing game has opened a new range of floors on mobile, extending its loop of reaching the top and starting the climb again."
+ },
+ "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours": {
+  "zh_title": "《EVE Online》遭数据泄露，玩家身份信息外泄引发间谍网络担忧",
+  "zh_oneliner": "开发商称密码与支付信息未受影响，但玩家担心身份关联被曝光后，游戏内潜伏的间谍角色会被逐一识破。",
+  "en_title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+  "en_oneliner": "The developer says passwords and payment information remain secure, but players worry that exposed identity links could unmask covert spy characters in the game."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/building-a-100-tracker-for-a-game-that-is-not-out-yet-2gl8": {
+  "zh_title": "为尚未发售的游戏做 100% 完成度追踪器",
+  "zh_oneliner": "作者分享为未发售游戏做完成度追踪的工程取舍：把进度存成带时间戳的原子事实，百分比则由权重推导，方便日后调整分类而不必迁移数据。",
+  "en_title": "Building a 100% tracker for a game that is not out yet",
+  "en_oneliner": "The author shares engineering trade-offs for tracking completion in an unreleased game: store progress as timestamped atomic facts and derive the percentage from weights, so categories can be rebalanced later without a data migration."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/a-daily-puzzle-game-needs-one-thing-above-all-everyone-gets-the-same-puzzle-2joe": {
+  "zh_title": "每日解谜游戏最重要的一点：所有人拿到同一道题",
+  "zh_oneliner": "以猫咪主题每日数独式谜题为例，作者讲解如何用日期种子确定性生成题目、省掉后端，并统一时区避免全球玩家题目错位。",
+  "en_title": "A daily puzzle game needs one thing above all: everyone gets the same puzzle",
+  "en_oneliner": "Using a cat-themed daily logic puzzle as an example, the author explains generating puzzles deterministically from a date seed to drop the backend, and fixing one time zone so players worldwide stay in sync."
+ },
+ "https://dev.to/laconicleon/testing-a-game-budget-calculator-one-gem-below-the-threshold-8ge": {
+  "zh_title": "在差一颗宝石的临界点测试游戏预算计算器",
+  "zh_oneliner": "作者用 499 颗宝石抽卡的边界案例说明，预算计算器测试要同时校验余额守恒与补齐金额最小化，避免只测整倍数时漏掉取整错误。",
+  "en_title": "Testing a game budget calculator one Gem below the threshold",
+  "en_oneliner": "With a 499-Gem gacha edge case, the author shows budget-calculator tests should check both balance conservation and top-up minimality, so rounding errors do not slip past exact-multiple cases."
  }
 }
