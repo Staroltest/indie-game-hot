@@ -54718,5 +54718,29 @@
   "zh_oneliner": "文章把道路畅通但装卸口忙碌拆成两个独立状态来建模，避免配送系统误判整条路线不可用。",
   "en_title": "How to reroute a delivery when the dock is occupied in Godot 4",
   "en_oneliner": "The post models a busy loading bay separately from an open road, so a delivery system does not mistakenly treat the whole route as unavailable."
+ },
+ "https://dev.to/saascity/why-we-built-a-16-bit-pixel-art-rpg-in-vanilla-canvas-to-teach-technical-seo-58bn": {
+  "zh_title": "为什么我们用原生 Canvas 做了一款 16 位像素 RPG 来教技术 SEO",
+  "zh_oneliner": "作者把枯燥的技术 SEO 清单做成可玩的 16 位像素 RPG 并用原生 Canvas 实现，适合想给开发者文档或教程加点游戏化互动的人参考。",
+  "en_title": "Why We Built a 16-Bit Pixel-Art RPG in Vanilla Canvas to Teach Technical SEO",
+  "en_oneliner": "The author turned a dry technical SEO checklist into a playable 16-bit pixel-art RPG built with vanilla Canvas, a useful reference for adding game-like interaction to developer docs or tutorials."
+ },
+ "https://dev.to/cybvi/building-mvi-a-server-authoritative-multiplayer-platform-for-a-single-player-console-game-on-pc-4b0b": {
+  "zh_title": "打造 MVI：给一款单人主机游戏在 PC 上做服务器权威多人平台",
+  "zh_oneliner": "CYB STUDIO 分享在没有官方 API 与服务器模拟器的情况下为单人主机游戏自建服务器权威多人架构的思路，对想给单人游戏加联机的独立开发者有参考价值。",
+  "en_title": "Building MVI: a server-authoritative multiplayer platform for a single-player console game on PC",
+  "en_oneliner": "CYB STUDIO shares how it built a server-authoritative multiplayer architecture for a single-player console game without an official API or server emulator, useful for indie developers adding online play to a single-player title."
+ },
+ "https://dev.to/ivianil/slow-godot-4-web-startup-is-it-the-download-or-the-game-5h57": {
+  "zh_title": "Godot 4 网页版启动慢：卡在下载还是游戏本身？",
+  "zh_oneliner": "文章教你区分 Godot 网页导出慢是卡在文件下载还是下载完成后的加载阶段，帮你定位该优化包体还是启动流程。",
+  "en_title": "Slow Godot 4 web startup: is it the download or the game?",
+  "en_oneliner": "This post shows how to tell whether a slow Godot web export is stuck downloading files or still loading after the download finishes, so you know whether to optimize package size or the startup flow."
+ },
+ "https://forum.cocos.org/t/topic/178409": {
+  "zh_title": "delete（主题已撤回）",
+  "zh_oneliner": "Cocos 论坛一则主题已被作者撤回，预计 24 小时后自动删除，无实质内容可参考。",
+  "en_title": "delete",
+  "en_oneliner": "A Cocos forum topic has been withdrawn by its author and is expected to be deleted automatically within 24 hours, with no substantive content to reference."
  }
 }
