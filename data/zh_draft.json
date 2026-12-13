@@ -54556,5 +54556,23 @@
   "zh_oneliner": "团队分享 Gaffer 的开发过程，这款游戏把经营泻湖玻璃工坊做成核心循环，刻意避开跳跃、射击等常见动作套路。",
   "en_title": "How we built a 3D glassblowing game that runs in your browser (Gaffer, WebGL)",
   "en_oneliner": "The team shares how Gaffer was built, turning running a lagoon glassworks into its core loop and deliberately avoiding familiar verbs like jumping and shooting."
+ },
+ "https://dev.to/didacsandra/how-to-turn-3d-models-into-8-direction-ps1-style-sprites-with-python-3l8g": {
+  "zh_title": "用 Python 把 3D 模型转成八方向 PS1 风格精灵图",
+  "zh_oneliner": "作者分享了一套不用游戏引擎、用 Python 把 GLB 模型渲染成八方向精灵图集的简单做法，让同一批素材既能用在 3D 游戏里，也能用在俯视角或等距 2D 游戏里。",
+  "en_title": "How to turn 3D models into 8-direction PS1-style sprites with Python",
+  "en_oneliner": "The author shares a simple Python recipe, no game engine needed, for rendering GLB models into eight-direction sprite sheets, so the same assets work in both 3D games and top-down or isometric 2D ones."
+ },
+ "https://dev.to/scaleandleafpress/free-2d-game-assets-that-actually-match-each-other-21-icons-tiles-and-9-slice-widgets-1aop": {
+  "zh_title": "风格统一的免费 2D 游戏素材：21 个图标、地块与九宫格控件，可商用",
+  "zh_oneliner": "一套按同一套规格绘制的免费农场咖啡馆主题素材，含图标、地块和九宫格 UI 控件，描边与配色彼此协调，可直接用于商业项目且无需注册。",
+  "en_title": "Free 2D game assets that actually match each other — 21 icons, tiles and 9-slice widgets, commercial use included",
+  "en_oneliner": "A free farm-and-café asset set drawn to one shared spec, with icons, tiles and nine-slice UI widgets whose outlines and palettes match, free for commercial use with no sign-up."
+ },
+ "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever": {
+  "zh_title": "《毁灭战士》是真 3D 还是“2.5D”？id Software 创始人回顾开发往事",
+  "zh_oneliner": "新书节选里，id Software 的创始人们聊起《毁灭战士》早期开发的经历，以及他们当年要做出“PC 上最大突破”的雄心。",
+  "en_title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+  "en_oneliner": "In an excerpt from a new book, id Software's founders look back on Doom's early development and their bold ambition to deliver the biggest breakthrough the PC had ever seen."
  }
 }
