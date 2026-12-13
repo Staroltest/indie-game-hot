@@ -54274,5 +54274,41 @@
   "zh_oneliner": "文章指出一秒25帧的循环只有25个输出样本而非26个，1.00秒处的姿态是边界而非新样本，提醒开发者避免闭合帧被重复渲染。",
   "en_title": "Don’t Render the Closing Boundary Twice in a Loop",
   "en_oneliner": "The article notes that a one-second loop at 25 frames per second has 25 output samples, not 26, since the pose at 1.00s is a boundary rather than a new sample — a reminder to avoid rendering the closing frame twice."
+ },
+ "https://dev.to/agoesjayanata/how-i-built-a-0month-real-time-osrs-market-account-analyzer-on-cloudflare-pages-1dfg": {
+  "zh_title": "我如何用 Cloudflare Pages 搭了一个每月 0 美元的 OSRS 实时市场与账号分析工具",
+  "zh_oneliner": "作者利用 OSRS Wiki 的实时价格接口等公开数据，在 Cloudflare Pages 上建成零月费的市场与账号分析工具，展示了用免费边缘托管做实时数据应用的做法。",
+  "en_title": "How I Built a $0/Month Real-Time OSRS Market & Account Analyzer on Cloudflare Pages",
+  "en_oneliner": "The author used public data sources such as the OSRS Wiki real-time prices API to build a zero-monthly-cost market and account analyzer on Cloudflare Pages, showing how free edge hosting can power a real-time data app."
+ },
+ "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split": {
+  "zh_title": "“GZDoom 正式死了”：这款热门 Doom 源端口的 GitHub 页面在社区分裂一年后被归档",
+  "zh_oneliner": "GZDoom 的 GitHub 页面已被归档，过去一年里其位置大体已被 UZDoom 取代，这为去年的社区分裂画上了句号。",
+  "en_title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
+  "en_oneliner": "GZDoom's GitHub page has been archived, with UZDoom having largely taken its place over the past year, bringing last year's community split to a close."
+ },
+ "https://dev.to/jonie_rangel_051969a0f3fe/architecting-dual-path-boss-encounters-tactical-combat-vs-real-time-ai-negotiation-in-a-custom-5e4f": {
+  "zh_title": "双路径 Boss 战架构：在自研 60fps HTML5 Canvas 引擎中实现战术战斗与实时 AI 谈判",
+  "zh_oneliner": "文章探讨如何让 Boss 战不再只是站位消耗战，而是为玩家提供战术交锋与实时 AI 谈判两条并行路径，并给出在自研 Canvas 引擎中的架构思路。",
+  "en_title": "Architecting Dual-Path Boss Encounters: Tactical Combat vs. Real-Time AI Negotiation in a Custom 60fps HTML5 Canvas Engine",
+  "en_oneliner": "The article explores how boss fights can move beyond positional wars of attrition by offering players two parallel paths — tactical combat and real-time AI negotiation — with an architecture for a custom Canvas engine."
+ },
+ "https://dev.to/jack_song_638b02c614b3d97/packaging-an-848-entity-minecraft-reverse-trivia-game-into-40-187-kb-zero-api-html5-bundles-257f": {
+  "zh_title": "把 848 个实体的 Minecraft 反向猜谜游戏打包成 40–187 KB 的零 API HTML5 包",
+  "zh_oneliner": "作者分享把每日浏览器猜谜游戏压缩成极小、零 API 的 HTML5 包的经验，兼顾边缘托管下的快速加载与排行榜等功能。",
+  "en_title": "Packaging an 848-Entity Minecraft Reverse-Trivia Game Into 40–187 KB Zero-API HTML5 Bundles",
+  "en_oneliner": "The author shares how a daily browser trivia game was packed into tiny zero-API HTML5 bundles, keeping edge-hosted loading fast while retaining features such as leaderboards."
+ },
+ "https://dev.to/pricedproper/godot-4-9-slice-ui-from-a-margins-file-crisp-at-2x-and-the-progress-bar-trap-4179": {
+  "zh_title": "Godot 4 九宫格 UI 与边距文件：2 倍导出依然清晰，以及进度条的坑",
+  "zh_oneliner": "文章提出用一个边距文件统一管理大量面板与按钮的九宫格边距，避免美术以 2 倍尺寸重新导出时逐个改数，并提醒进度条的常见陷阱。",
+  "en_title": "Godot 4 9-slice UI from a margins file: crisp at 2x, and the progress bar trap",
+  "en_oneliner": "The article proposes managing 9-slice margins for many panels and buttons from a single margins file, avoiding manual edits when art is re-exported at 2x, and flags a common progress bar pitfall."
+ },
+ "https://www.indiedb.com/games/landlubber/news/landlubber-build-8-character-skills-modding-and-more": {
+  "zh_title": "《Landlubber》Build 8：角色、技能、模组等内容更新",
+  "zh_oneliner": "《Landlubber》试玩版 Build 8 已推出，玩家可创建流落者角色、在使用中训练 25 种技能与 6 种语言，还能用新的模组工具制作模组。",
+  "en_title": "Landlubber Build 8: Character, Skills, Modding and more!",
+  "en_oneliner": "Landlubber's Playtest Build 8 is out, letting players create a marooner, train 25 skills and 6 languages through use, and make mods with the new Landlubber Modding Tool."
  }
 }
