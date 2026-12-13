@@ -54076,5 +54076,17 @@
   "zh_oneliner": "同一位新手补充说步骤与代码都照做了、跳跃距离仍对不上，贴出截图与环境信息继续求助。",
   "en_title": "My Steps and Code Are Correct, So Why Doesn't the Red Square Jump One White Square's Distance?",
   "en_oneliner": "The same beginner follows up that the steps and code were followed exactly yet the jump distance is still off, sharing screenshots and environment details."
+ },
+ "https://dev.to/no_momo/how-input-and-audio-compatibility-affect-native-pc-ports-22lh": {
+  "zh_title": "输入与音频兼容性如何影响原生 PC 移植",
+  "zh_oneliner": "文章讨论原生 PC 移植中手柄输入延迟与音频适配等问题，如何让画面流畅、帧率稳定的游戏依然玩起来别扭。",
+  "en_title": "How Input and Audio Compatibility Affect Native PC Ports",
+  "en_oneliner": "The article looks at how controller input lag and audio compatibility issues in native PC ports can make a game feel wrong even when it renders smoothly at a stable frame rate."
+ },
+ "https://dev.to/jmegnidro/harmattan-fly-a-kite-with-your-breath-through-the-west-african-wind-5g75": {
+  "zh_title": "Harmattan：用呼吸借西非之风放风筝",
+  "zh_oneliner": "这款桌面游戏把呼吸当作控制器，摄像头读取胸部起伏来操控风筝，是为 Presage SmartSpectra SDK 挑战赛提交的作品。",
+  "en_title": "Harmattan: fly a kite with your breath through the West African wind",
+  "en_oneliner": "This desktop game uses your breath as the controller, with a webcam reading the movement of your chest to fly a kite, built as a submission for the Presage SmartSpectra SDK Challenge."
  }
 }
