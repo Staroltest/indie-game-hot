@@ -53824,5 +53824,35 @@
   "zh_oneliner": "纹理内存最容易让独立游戏在 Steam Deck、Switch 和中端显卡上超显存预算，这篇教程用每像素位数与 Mipmap 多占约三分之一的算法，对比 BC7、ASTC 与未压缩 RGBA8 的实际占用，并附可在 CI 里跑的开源计算库。",
   "en_title": "Calculating GPU VRAM Texture Budgets (BC7 vs ASTC vs RGBA8) and Mipmap Overhead in Indie Games",
   "en_oneliner": "Texture memory is the quickest way for an indie game to blow its VRAM budget on Steam Deck, Switch and mid-range GPUs, so this tutorial uses bits-per-pixel math and the roughly one-third mipmap overhead to compare BC7, ASTC and uncompressed RGBA8, with open-source calculators you can run in CI."
+ },
+ "https://dev.to/xleonmoon/how-i-extract-every-string-from-a-unity-project-and-why-its-harder-than-it-looks-2hpa": {
+  "zh_title": "我如何提取 Unity 项目里的每一个字符串（以及为什么比看起来难）",
+  "zh_oneliner": "作者做了一个把 Unity 项目中面向玩家的文本导出为 CSV 的小工具，并分享判断哪些文本真正值得翻译时遇到的取舍。",
+  "en_title": "How I extract every string from a Unity project (and why it's harder than it looks)",
+  "en_oneliner": "The author built a small tool that exports player-facing text from a Unity project to CSV, and shares the trade-offs in deciding which strings are actually worth translating."
+ },
+ "https://dev.to/lumiogames/vibe-games-all-you-need-an-open-publishing-wiki-for-20-global-game-platforms-531c": {
+  "zh_title": "Vibe Games 全攻略：面向全球 20 个游戏平台的开放发行 Wiki",
+  "zh_oneliner": "一份免费开放的全球游戏发行手册，汇总 20 个平台的发行要点，并提供可让 AI 助手直接读取整份 Wiki 的提示词。",
+  "en_title": "Vibe Games: All You Need — An Open Publishing Wiki for 20 Global Game Platforms",
+  "en_oneliner": "A free, open global game publishing handbook covering 20 platforms, with a prompt that lets an AI assistant read the whole wiki for you."
+ },
+ "https://dev.to/lumiogames/testing-nano-banana-3-for-game-ui-clean-alpha-slices-layered-svgs-and-using-google-ultra-100-3amd": {
+  "zh_title": "用 Nano Banana 3 测试游戏 UI：干净的 Alpha 切片、分层 SVG 与 Google Ultra API 额度",
+  "zh_oneliner": "作者用一款奇幻 RPG 界面实测 Nano Banana 3，评估它生成带透明通道的切片和分层 SVG 时的实际效果。",
+  "en_title": "Testing Nano Banana 3 for Game UI: Clean Alpha Slices, Layered SVGs, and Using Google Ultra $100 API Credits",
+  "en_oneliner": "The author put Nano Banana 3 through a fantasy RPG interface test to see how well it produces transparent slices and layered SVGs for game UI."
+ },
+ "https://dev.to/yaotao3000/stop-hard-cutting-game-music-equal-power-crossfade-auto-ducking-in-godot-4-and-unity-3n7n": {
+  "zh_title": "别再硬切游戏音乐了：在 Godot 4 与 Unity 中实现等功率交叉淡化与自动闪避",
+  "zh_oneliner": "文章讲解如何用等功率交叉淡化和自动压低背景音乐，让战斗音乐、胜利音效与环境音乐之间衔接得更自然。",
+  "en_title": "Stop Hard-Cutting Game Music: Equal-Power Crossfade & Auto-Ducking in Godot 4 and Unity",
+  "en_oneliner": "A guide to equal-power crossfades and auto-ducking so combat music, victory stings and ambient tracks blend naturally instead of hard-cutting."
+ },
+ "https://dev.to/olivia_emma_6783dd247faa1/unreal-engine-is-free-shipping-a-game-in-it-isnt-ih8": {
+  "zh_title": "Unreal Engine 免费，但用它把游戏发出去并不免费",
+  "zh_oneliner": "文章拆解 Unreal 超过营收门槛后的版税规则，以及真正发行一款游戏时容易被低估的其他成本。",
+  "en_title": "Unreal Engine Is Free. Shipping a Game in It Isn't.",
+  "en_oneliner": "A breakdown of Unreal's royalty terms past the revenue threshold and the other costs of actually shipping a game that are easy to underestimate."
  }
 }
