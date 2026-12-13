@@ -54616,5 +54616,23 @@
   "zh_oneliner": "Speed Demon Part II 线上黑客松的葡语版介绍，讲清比赛规则与技术约束，以及团队如何让浏览器里的实时 3D 赛车在低配电脑上保持速度。",
   "en_title": "Fizemos um jogo de corrida 3D no navegador, e ele precisa rodar num PC de 300 euros",
   "en_oneliner": "The Portuguese edition of the Speed Demon Part II hackathon write-up, covering the rules and how the browser-based live 3D race stays fast on low-end PCs."
+ },
+ "https://www.indiedb.com/games/talagaris-thirteen-roads/news/talagaris-thirteen-roads-demo-v02-out-now-ui-overhaul-pt-br-support-and-combat-fixes": {
+  "zh_title": "《Talagaris: Thirteen Roads》Demo v0.2 上线：UI 大改、巴西葡语支持与战斗修复",
+  "zh_oneliner": "单人用 Godot 4 开发、源自一套运行了 20 年的桌面 RPG 世界观的确定性小队卡牌构筑游戏发布 Demo v0.2，支持 Windows 与浏览器游玩，本次更新主要由早期玩家反馈驱动。",
+  "en_title": "Talagaris: Thirteen Roads: Demo v0.2 Out Now (UI Overhaul, PT-BR Support, and Combat Fixes)",
+  "en_oneliner": "The solo-developed Godot 4 deterministic party deckbuilder, built on a 20-year tabletop RPG setting, has released Demo v0.2 for Windows and browser, driven mainly by early player feedback."
+ },
+ "https://www.indiedb.com/games/aim-war-protocol/news/whos-flying-the-other-hovers-a-question-from-igromir": {
+  "zh_title": "展会趣闻：那些悬浮载具是谁在开？来自 Igromir 的一个问题",
+  "zh_oneliner": "开发者在 Igromir 展台分享，多位参观者误以为屏幕上正在进行多人对战，实际上当时只有一名玩家在操作。",
+  "en_title": "Who’s flying the other hovers? A question from Igromir",
+  "en_oneliner": "The developer shares how several visitors at their Igromir booth thought they were watching a multiplayer match, when in fact only one person was playing."
+ },
+ "https://www.indiedb.com/engines/nib/news/nib-131-gpu-particle-forge-2d-shadows-shadergraph-webgpu-recovery-3d-sdk-starter": {
+  "zh_title": "NIB 1.3.1 发布：GPU 粒子锻造、2D 阴影、ShaderGraph、WebGPU 恢复与 3D SDK 入门包",
+  "zh_oneliner": "NIB 1.3.1 合并了 1.3.0 大版本升级与 Windows 桌面启动及自动更新热修复，带来重做的预设、GPU 粒子工具、2D 精灵动画编辑与实时 2D 阴影等改进。",
+  "en_title": "NIB 1.3.1 — GPU Particle Forge, 2D Shadows, ShaderGraph, WebGPU Recovery & 3D SDK Starter",
+  "en_oneliner": "NIB 1.3.1 combines the major 1.3.0 upgrade with a Windows desktop startup and auto-update hotfix, bringing rebuilt presets, a GPU particle tool, 2D sprite animation editing and real-time 2D shadows."
  }
 }
