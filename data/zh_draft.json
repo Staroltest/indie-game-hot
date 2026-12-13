@@ -53686,5 +53686,11 @@
   "zh_oneliner": "Vidrip Studio 可凭一张照片将用户合成进现有视频片段，提供三种生成模式，并提醒分享 AI 生成视频时需明确标注、且仅使用本人或已获授权者的照片。",
   "en_title": "We made a free tool that puts you in any clip from one photo",
   "en_oneliner": "Vidrip Studio uses a single photo to place you into existing video clips across three generation modes, with reminders to label AI-generated videos and only use your own or consented photos."
+ },
+ "https://dev.to/antgamesai/a-flail-with-one-rule-the-rope-only-pulls-how-a-swinging-ball-is-simulated-in-a-free-browser-game-32i8": {
+  "zh_title": "一条规则的链枷：绳子只拉不推（免费浏览器游戏里摆动铁球的模拟方法）",
+  "zh_oneliner": "作者拆解免费浏览器游戏 Scarecrow Smasher 中链枷铁球的物理模拟，核心是绳索只施加拉力、从不推挤，以此实现自然的摆动手感。",
+  "en_title": "A flail with one rule: the rope only pulls (how a swinging ball is simulated in a free browser game)",
+  "en_oneliner": "The author breaks down the physics behind the chained iron ball in the free browser game Scarecrow Smasher, where the rope only ever pulls and never pushes, producing a natural swinging feel."
  }
 }
