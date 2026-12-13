@@ -53758,5 +53758,65 @@
   "zh_oneliner": "文章拆解现代数字娱乐平台如何让互动游戏在浏览器和移动设备上保持流畅体验，回应玩家对跨端一致表现的期待。",
   "en_title": "Di Balik Layar Platform Hiburan Digital: Bagaimana Game Interaktif Berjalan Mulus di Browser & Mobile",
   "en_oneliner": "A behind-the-scenes look at how modern digital entertainment platforms keep interactive games running smoothly across browsers and mobile devices."
+ },
+ "https://dev.to/worksonmypcstudio/how-we-caught-a-failed-unity-gameplay-take-with-two-counters-3f4f": {
+  "zh_title": "我们如何用两个计数器抓出一段失败的 Unity 玩法录制",
+  "zh_oneliner": "Works On My PC Studio 分享录制《Fish on the Floor》宣传镜头时的做法：同时核对玩家持有数量与目标水箱的增量，避免时长合格但实际没抓到任何生物的废片混过检查。",
+  "en_title": "How we caught a failed Unity gameplay take with two counters",
+  "en_oneliner": "Works On My PC Studio explains how, while recording promo shots for Fish on the Floor, they checked both the player's held count and the target tank's increase to catch takes that ran the right length but captured nothing."
+ },
+ "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe": {
+  "zh_title": "Sega 请玩家投票决定哪些游戏将在「Sega Universe」中重回聚光灯",
+  "zh_oneliner": "Sega 开启投票，邀请玩家选出希望在 Sega Universe 计划中重新受到关注的经典游戏。",
+  "en_title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+  "en_oneliner": "Sega has opened a vote inviting players to pick which classic games they want brought back into the spotlight under the Sega Universe initiative."
+ },
+ "https://www.indiedb.com/news/release-date-unveiled": {
+  "zh_title": "发售日期公布",
+  "zh_oneliner": "独立游戏 Firestorm 公布发售日期，以指挥官通讯的形式向玩家发出预告。",
+  "en_title": "Release Date Unveiled",
+  "en_oneliner": "Indie game Firestorm has announced its release date, teased to players as an incoming transmission to the Commander."
+ },
+ "https://www.indiedb.com/games/gunswords/news/three-gunners-one-blizzard-where-would-you-put-them": {
+  "zh_title": "三名枪手、一场暴风雪：你会把他们放在哪里？",
+  "zh_oneliner": "《GunSwords》用相同阵容重演两场战斗，演示把两名枪手移到侧翼如何改变谁先吃到暴风雪，并开放 Windows 版测试申请。",
+  "en_title": "Three gunners, one Blizzard. Where would you put them?",
+  "en_oneliner": "GunSwords replays two battles with identical squads to show how moving two gunners to the flanks changes who takes the first Blizzard, and opens applications for its Windows beta."
+ },
+ "https://www.indiedb.com/games/urbimus/news/devlog-2-overhauling-roman-combat-from-flat-arrows-to-shieldwall-clashes": {
+  "zh_title": "开发日志 #2：重做罗马战斗——从扁平箭矢到盾墙交锋",
+  "zh_oneliner": "《Urbimus》介绍战斗视觉与单位动画的重做：从僵硬队列和扁平箭矢升级到盾墙贴身接触、带地面阴影的标枪齐射、战象与尘土，并保持 60 FPS 流畅运行。",
+  "en_title": "Devlog #2: Overhauling Roman Combat – From Flat Arrows to Shieldwall Clashes",
+  "en_oneliner": "Urbimus details its rework of combat visuals and unit animation, moving from stiff lines and flat arrows to shieldwall contact, pilum volleys with ground shadows, war elephants and dust at a smooth 60 FPS."
+ },
+ "https://www.indiedb.com/games/pioneers-of-civilization/news/a-days-work-on-thera": {
+  "zh_title": "塞拉岛上的一天劳作",
+  "zh_oneliner": "《Pioneers of Civilization》展示岛上居民的日常：垂钓者、采石场工人和两位邻居各自忙碌的一天。",
+  "en_title": "A Day’s Work on Thera",
+  "en_oneliner": "Pioneers of Civilization shows daily life on the island through an angler, a quarry worker and two neighbors going about their day."
+ },
+ "https://www.indiedb.com/games/dash-hale/news/dash-hale-v12-game-update-and-demo-re-release": {
+  "zh_title": "Dash Hale v1.2：游戏更新与试玩版重新发布",
+  "zh_oneliner": "《Dash Hale》发布 v1.2 更新并重新推出试玩版，作者回顾了时隔四年重看自己几乎没再动过的作品时的感受。",
+  "en_title": "Dash Hale v1.2: game update and demo re-release",
+  "en_oneliner": "Dash Hale ships its v1.2 update and re-releases the demo, as the developer reflects on revisiting a game barely touched since its release four years ago."
+ },
+ "https://www.indiedb.com/games/lurking-exploit/news/29-updates-since-the-trailer-and-an-open-beta-in-june": {
+  "zh_title": "预告片以来 29 次更新，6 月开启公开测试",
+  "zh_oneliner": "《Lurking Exploit》汇总预告片发布后 29 次封闭测试更新新增的无人机、训练、新飞船、新任务与新黑客玩法，并计划在 2027 年 6 月 Steam 新品节开启公开测试。",
+  "en_title": "29 updates since the trailer, and an open beta in June",
+  "en_oneliner": "Lurking Exploit recaps what 29 closed beta updates added since its trailer, including drones, training, new ships, missions and a new hacking approach, ahead of an open beta at Steam Next Fest in June 2027."
+ },
+ "https://www.indiedb.com/games/last-torch/news/last-torch-121-the-great-black-wolf-and-what-the-night-brings": {
+  "zh_title": "Last Torch 1.2.1：大黑狼与夜晚带来的东西",
+  "zh_oneliner": "第一人称黑暗奇幻 RPG《Last Torch》更新 1.2.1 版，在旧路上加入大黑狼、讲清夜晚的危险，并让开局更容易上手。",
+  "en_title": "Last Torch 1.2.1: the Great Black Wolf, and what the night brings",
+  "en_oneliner": "First-person dark fantasy RPG Last Torch updates to version 1.2.1, adding the Great Black Wolf on the Old Road, spelling out the dangers of the night and easing the opening."
+ },
+ "https://dev.to/uchitchakma/building-a-zero-latency-html5-word-search-engine-in-javascript-8-way-grid-placement-touch-2m6": {
+  "zh_title": "用 JavaScript 打造零延迟 HTML5 找词游戏引擎（八方向网格放置、触摸吸附与提示磁吸）",
+  "zh_oneliner": "UCDREAMS Games 分享《Word Search Explorer》的引擎做法：以确定性的八方向放置、触摸吸附和提示磁吸，让浏览器找词游戏在手机与桌面上都跑到 60 FPS 且无需下载。",
+  "en_title": "Building a Zero-Latency HTML5 Word Search Engine in JavaScript (8-Way Grid Placement, Touch Snapping & Hint Magnets)",
+  "en_oneliner": "UCDREAMS Games shares how Word Search Explorer uses deterministic eight-direction placement, touch snapping and hint magnets to run at 60 FPS in the browser on phones and desktops with no downloads."
  }
 }
