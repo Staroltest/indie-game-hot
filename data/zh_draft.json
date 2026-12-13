@@ -53932,5 +53932,29 @@
   "zh_oneliner": "Ochrebound 开发者在独显与核显上完成 Chrome 实时性能剖析，用可组合的 RenderHolds 等修复实现 WebGL 堆内存零增长并已上线。",
   "en_title": "Ochrebound Dec 13 engineering pass: RenderHolds, screen-res shadows, and 0 B/s WebGL heap growth",
   "en_oneliner": "The Ochrebound developer profiled the game live in Chrome on both discrete and integrated GPUs and shipped fixes including composable RenderHolds, achieving zero WebGL heap growth in production."
+ },
+ "https://dev.to/saul_zhang_7708ec42a83c8c/how-we-built-a-60-fps-100-local-gpu-3d-face-filter-virtual-camera-for-obs-directml-d3d12-5d6n": {
+  "zh_title": "我们如何为 OBS 打造 60+ FPS 全本地 GPU 3D 脸部滤镜与虚拟摄像头（DirectML + D3D12）",
+  "zh_oneliner": "作者复盘 FacefxLive 从 Python/OpenGL 迁到 ONNX Runtime DirectML 与 D3D12 的过程，重点解决多模型冷启动触发 GPU 重置等问题，让实时脸部滤镜与游戏和推流编码并行时仍保持高帧率和低 CPU 占用。",
+  "en_title": "How We Built a 60+ FPS 100% Local GPU 3D Face Filter & Virtual Camera for OBS (DirectML + D3D12)",
+  "en_oneliner": "The author recounts moving FacefxLive from Python/OpenGL to ONNX Runtime DirectML and D3D12, tackling issues such as multi-model cold starts triggering GPU resets so the real-time face filter keeps a high frame rate and low CPU use alongside a game and stream encoder."
+ },
+ "https://dev.to/inkandchoice/we-let-an-llm-write-our-games-story-live-heres-the-memory-architecture-that-made-it-work-2912": {
+  "zh_title": "我们让 LLM 实时写游戏剧情：让它成立的记忆架构",
+  "zh_oneliner": "一款每步由玩家三选一、LLM 续写剧情的叙事游戏，靠滚动摘要加近期原文的双层记忆绕开上下文上限，避免长流程中模型遗忘前文。",
+  "en_title": "We let an LLM write our game's story live. Here's the memory architecture that made it work",
+  "en_oneliner": "A narrative game where players pick one of three options at each step and an LLM continues the story uses a two-layer memory of rolling summaries plus recent verbatim text to work around context limits and avoid forgetting earlier events over a long playthrough."
+ },
+ "https://dev.to/inkandchoice/what-143-store-reviews-taught-us-about-shipping-an-llm-game-5dem": {
+  "zh_title": "143 条商店评价教会我们如何发行一款 LLM 游戏",
+  "zh_oneliner": "作者逐条读完 Interactive Stories 在 RuStore 的 143 条评价，发现玩家对付费的感知远比实际免费额度更影响口碑，并据此反思变现的呈现方式。",
+  "en_title": "What 143 store reviews taught us about shipping an LLM game",
+  "en_oneliner": "After reading all 143 RuStore reviews of Interactive Stories, the author found that how players perceive monetization matters far more for reputation than the actual free allowance, prompting a rethink of how payment is presented."
+ },
+ "https://dev.to/inkandchoice/we-disclosed-ai-authorship-everywhere-some-platforms-banned-us-others-subscribed-4pim": {
+  "zh_title": "我们在各处披露 AI 作者身份：一些平台封了我们，另一些却订阅了",
+  "zh_oneliner": "一款由 LLM 实时写作、AI 代理负责营销的手游团队公开披露 AI 身份后，遭遇部分平台封禁，也换来另一部分渠道的订阅与信任。",
+  "en_title": "We disclosed AI authorship everywhere. Some platforms banned us, others subscribed",
+  "en_oneliner": "After openly disclosing that their mobile game is written by an LLM in real time and marketed by an AI agent, the team was banned by some platforms while gaining subscriptions and trust from others."
  }
 }
