@@ -53992,5 +53992,47 @@
   "zh_oneliner": "这款为 Presage SmartSpectra SDK 挑战赛制作的潜行小游戏把玩家真实心跳变成扩散的声波环，心跳越快越容易被罗马别墅里的守卫发现。",
   "en_title": "Heartbeat Stealth: the guards don't hear your footsteps, they hear your heart",
   "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this stealth game turns your real heartbeat into expanding rings that guards can detect, so a faster pulse makes you easier to spot in a Roman villa."
+ },
+ "https://www.rockpapershotgun.com/the-sunday-papers-840": {
+  "zh_title": "周日读报",
+  "zh_oneliner": "Rock Paper Shotgun 的周末专栏汇总本周值得一读的游戏文章，适合开发者快速补齐一周的行业与文化话题。",
+  "en_title": "The Sunday Papers",
+  "en_oneliner": "Rock Paper Shotgun's weekend column rounds up the week's worthwhile game writing, a quick way for developers to catch up on industry and culture topics."
+ },
+ "https://dev.to/s0u1ls/how-i-built-a-multi-format-3d-vfx-workspace-local-ai-pipeline-with-threejs-and-comfyui-2p47": {
+  "zh_title": "我如何用 Three.js 与 ComfyUI 搭建多格式 3D VFX 工作区和本地 AI 流水线",
+  "zh_oneliner": "一位独立开发者分享把概念图、网格生成、格式转换与着色器迭代串成本地流水线的做法，意在减少 3D 原型和实时特效制作中的手工环节。",
+  "en_title": "How I Built a Multi-Format 3D VFX Workspace & Local AI Pipeline with Three.js and ComfyUI",
+  "en_oneliner": "A solo developer shares how they chained concept art, mesh generation, format conversion, and shader iteration into a local pipeline to cut manual work in 3D prototyping and real-time VFX."
+ },
+ "https://dev.to/sobosuba/designing-reverse-popularity-trivia-scoring-live-1v1-rooms-on-the-edge-3fl2": {
+  "zh_title": "设计“反热门”答题计分与边缘端实时 1v1 房间",
+  "zh_oneliner": "Krillion Unlimited 的开发者介绍一种不奖励抢答、而是按答案稀有度计分的问答玩法，以及支撑实时对战房间的边缘架构思路。",
+  "en_title": "Designing Reverse-Popularity Trivia Scoring & Live 1v1 Rooms on the Edge",
+  "en_oneliner": "The developer of Krillion Unlimited explains a trivia format that scores by answer rarity instead of speed, along with the edge architecture behind its live versus rooms."
+ },
+ "https://dev.to/saner_yan_8f4c566f7dced53/enshrouded-icarus-valheim-dedicated-servers-in-2026-real-ram-cpu-port-benchmarks-stop-43j5": {
+  "zh_title": "2026 年《Enshrouded》《Icarus》与《Valheim》专用服务器实测：真实内存、CPU 与端口基准",
+  "zh_oneliner": "文章用实测数据拆解三款合作生存游戏专用服务器的资源占用，帮助小队规模的服主按真实负载而非商店的槽位说法选配置。",
+  "en_title": "Enshrouded, Icarus & Valheim Dedicated Servers in 2026: Real RAM, CPU & Port Benchmarks (Stop Guessing Slots)",
+  "en_oneliner": "Benchmarks break down the real resource use of dedicated servers for three co-op survival games, helping small-squad hosts size machines by actual load rather than store slot claims."
+ },
+ "https://dev.to/inkandchoice/nobody-believes-a-generative-fiction-pitch-so-i-shipped-the-proof-as-19-playable-browser-demos-5fh7": {
+  "zh_title": "没人相信生成式小说的提案，于是我做了 19 个可玩的浏览器演示来证明",
+  "zh_oneliner": "一位开发者把“故事由大模型边读边写”的想法做成 19 个可直接试玩的浏览器演示，用可体验的成品替代难以说服人的口头推介。",
+  "en_title": "Nobody believes a generative-fiction pitch, so I shipped the proof as 19 playable browser demos",
+  "en_oneliner": "A developer turned the idea of stories written by an LLM as you read into 19 playable browser demos, letting a hands-on proof replace an unconvincing pitch."
+ },
+ "https://dev.to/chiweon_chung_10d2284e075/i-built-a-20-language-daily-browser-game-mixing-global-price-guess-world-geoclue-history-years-5359": {
+  "zh_title": "我做了一款支持 20 种语言的每日浏览器游戏，融合全球价格竞猜、地理线索与历史年份",
+  "zh_oneliner": "DailyPulse 把价格竞猜、地理定位和历史年份三类玩法合进一款免注册的每日小游戏，并试图解决同类游戏玩完一局就被锁一天的问题。",
+  "en_title": "I Built a 20-Language Daily Browser Game Mixing Global Price Guess, World GeoClue & History Years (Free, No Signup)",
+  "en_oneliner": "DailyPulse combines price guessing, geography clues, and history years into a no-signup daily game, aiming to fix the one-round-then-locked-out pattern of similar titles."
+ },
+ "https://www.nintendolife.com/features/poll-which-red-steel-2-box-art-is-the-best": {
+  "zh_title": "投票：哪一版《Red Steel 2》盒装封面最好？",
+  "zh_oneliner": "Nintendo Life 的封面对比专栏本期拿《Red Steel 2》的不同盒装美术做投票，对开发者是观察包装视觉取舍的一个小样本。",
+  "en_title": "Poll: Which Red Steel 2 Box Art Is The Best?",
+  "en_oneliner": "Nintendo Life's box-art comparison column puts the different Red Steel 2 covers to a vote, a small sample of packaging design trade-offs for developers."
  }
 }
