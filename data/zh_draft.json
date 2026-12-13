@@ -53692,5 +53692,23 @@
   "zh_oneliner": "作者拆解免费浏览器游戏 Scarecrow Smasher 中链枷铁球的物理模拟，核心是绳索只施加拉力、从不推挤，以此实现自然的摆动手感。",
   "en_title": "A flail with one rule: the rope only pulls (how a swinging ball is simulated in a free browser game)",
   "en_oneliner": "The author breaks down the physics behind the chained iron ball in the free browser game Scarecrow Smasher, where the rope only ever pulls and never pushes, producing a natural swinging feel."
+ },
+ "https://dev.to/kelvariongames/pooled-sound-effects-in-godot-4-without-cutting-off-the-important-ones-o30": {
+  "zh_title": "Godot 4 里做音效池，又不截断重要的声音",
+  "zh_oneliner": "作者分享在 Godot 4 中用播放器池复用音效的做法，避免同帧大量音效互相抢占、把玩家真正需要听到的关键提示切掉。",
+  "en_title": "Pooled sound effects in Godot 4 without cutting off the important ones",
+  "en_oneliner": "The author shares how to pool audio players in Godot 4 so a burst of simultaneous sound effects does not steal channels from the key cues the player actually needs to hear."
+ },
+ "https://dev.to/kelvariongames/datastore-request-budget-retry-loops-in-roblox-luau-free-mit-helper-and-lune-tests-2p0o": {
+  "zh_title": "Roblox Luau 的 DataStore 请求预算重试循环（免费 MIT 助手与 Lune 测试）",
+  "zh_oneliner": "一个小型开源助手为 Roblox 的 DataStore 调用加上带预算意识的退避重试，避免请求额度被无谓耗尽、多台服务器同时失败时又一窝蜂重试，并附 Lune 测试。",
+  "en_title": "DataStore request-budget retry loops in Roblox Luau (free MIT helper and Lune tests)",
+  "en_oneliner": "A small open-source helper adds budget-aware backoff retries to Roblox DataStore calls, avoiding wasted request quota and synchronized retry storms when many servers fail at once, with Lune tests included."
+ },
+ "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision": {
+  "zh_title": "据 Activision，《Spyro: A Realm Beyond》在 Switch 2 上是 Game-Key Card 版",
+  "zh_oneliner": "Activision 官方支持页面确认，这款游戏的 Switch 2 实体版采用 Game-Key Card 形式，而非完整装载游戏内容的实体卡带。",
+  "en_title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
+  "en_oneliner": "Activision's official support page confirms the game's Switch 2 physical edition uses a Game-Key Card rather than a cartridge carrying the full game."
  }
 }
