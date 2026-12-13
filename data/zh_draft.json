@@ -54136,5 +54136,29 @@
   "zh_oneliner": "这是一篇作者已披露的付费推广帖（AI 辅助成稿），讲述其为编程对战游戏 battle.training 写的机器人 combro-flowfield 如何在 103 组排位后冲到 911 分、超过官方入门机器人。",
   "en_title": "I built a battle.training bot that out-rated the house starter — here is what actually worked",
   "en_oneliner": "A disclosed paid placement (drafted with AI assistance) about combro-flowfield, the author's bot for the programming game battle.training, which reached a 911 rating after 103 ranked sets, above the house starter bot."
+ },
+ "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026": {
+  "zh_title": "《Phasmophobia》2026 年收官更新重做 42 Edgefield Road，Krampus 节日活动回归",
+  "zh_oneliner": "这款合作恐怖游戏的年终更新翻新了经典地图与角色外观，并带回冬季节日活动，可作为长线运营节奏的参考。",
+  "en_title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+  "en_oneliner": "The co-op horror game's year-end update refreshes a classic map and character looks while bringing back its winter event, offering a reference point for long-term live-service pacing."
+ },
+ "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards": {
+  "zh_title": "火车外有触手猎手，我却更想用卡牌和《Dreadline Express》的角色聊天",
+  "zh_oneliner": "这篇体验谈到该作把列车冒险与卡牌对话结合，角色互动的吸引力甚至盖过了车外怪物的威胁。",
+  "en_title": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards",
+  "en_oneliner": "This hands-on piece describes how the game pairs a train journey with card-based conversations, with character interaction proving more compelling than the monsters outside."
+ },
+ "https://dev.to/chiweon_chung_10d2284e075/i-built-a-free-6-in-1-human-benchmark-arena-in-20-languages-reaction-time-ms-memory-color-1bg8": {
+  "zh_title": "我做了个免费的六合一人类能力测试场，支持 20 种语言",
+  "zh_oneliner": "作者把反应速度、记忆、色觉、瞄准、点击速度与听觉反应整合进同一站点，分享了多语言小工具的搭建思路。",
+  "en_title": "I Built a Free 6-in-1 Human Benchmark Arena in 20 Languages: Reaction Time (ms), Memory, Color Vision, Aim, CPS & Audio Reflex",
+  "en_oneliner": "The author combined reaction time, memory, color vision, aim, click speed, and audio reflex tests into one site, sharing an approach to building a multilingual mini-tool."
+ },
+ "https://dev.to/studioashbell/another-tower-is-out-floors-31-to-50-are-open-on-ios-and-android-520n": {
+  "zh_title": "《Another Tower》新版本上线，31 至 50 层登陆 iOS 与 Android",
+  "zh_oneliner": "这款爬塔游戏在移动端开放了新的楼层区间，延续此前打到顶层后重新开始的循环玩法。",
+  "en_title": "Another Tower is out: floors 31 to 50 are open on iOS and Android",
+  "en_oneliner": "The tower-climbing game has opened a new range of floors on mobile, extending its loop of reaching the top and starting the climb again."
  }
 }
