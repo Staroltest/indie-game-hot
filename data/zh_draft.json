@@ -53902,5 +53902,35 @@
   "zh_oneliner": "作者在两块真实 GPU 上实测已上线的 WebGL 包，分享如何消除托管堆增长、按屏幕分辨率处理阴影，并用带所有者键的 RenderHolds 取代直接开关 Renderer。",
   "en_title": "Profiling a Unity 6 WebGL game: zero heap growth, screen-res shadows, and RenderHolds",
   "en_oneliner": "Measurements from shipped WebGL builds on two real GPUs cover eliminating managed heap growth, screen-resolution shadows, and replacing direct Renderer toggles with owner-keyed RenderHolds."
+ },
+ "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv": {
+  "zh_title": "光荣特库摩公布《三国志 XV》",
+  "zh_oneliner": "为庆祝系列 40 周年，光荣特库摩与 Kou Shibusawa 正式公布《三国志 XV》正在开发，平台与发售日期尚未公布。",
+  "en_title": "Koei Tecmo Announces Romance Of The Three Kingdoms XV",
+  "en_oneliner": "To mark the series' 40th anniversary, Koei Tecmo and Kou Shibusawa have officially revealed that Romance of the Three Kingdoms XV is in development, with platforms and a release date yet to be announced."
+ },
+ "https://dev.to/ranedorizaldi/5-rules-that-made-an-ai-agent-ship-finished-browser-games-not-demos-ig2": {
+  "zh_title": "让 AI 智能体交付完整浏览器游戏而非演示的 5 条规则",
+  "zh_oneliner": "作者用两周以 AI 编程智能体做出四款完整浏览器游戏，总结出把机制写成可验证数字等五条经验，帮助智能体交付能真正玩完的成品。",
+  "en_title": "5 rules that made an AI agent ship finished browser games (not demos)",
+  "en_oneliner": "After building four complete browser games with an AI coding agent in two weeks, the author shares five lessons, including specifying mechanics as verifiable numbers, that help agents ship finished games rather than demos."
+ },
+ "https://dev.to/xibbax/ibrahim-sultan-building-ochrebound-clayvoyant-and-somewhere-for-you-solo-in-mumbai-4epc": {
+  "zh_title": "Ibrahim Sultan：在孟买一人开发 Ochrebound、Clayvoyant 与 Somewhere For You",
+  "zh_oneliner": "孟买的 AI/ML 系统工程师 Ibrahim Sultan 介绍他在一台笔记本上独立完成的三个开源项目，涵盖浏览器游戏、程序化电影工具及其工程取舍。",
+  "en_title": "Ibrahim Sultan: Building Ochrebound, Clayvoyant, and Somewhere For You solo in Mumbai",
+  "en_oneliner": "Mumbai AI/ML systems engineer Ibrahim Sultan introduces three open-source solo projects built on a single laptop, spanning browser games and procedural film tools, along with the engineering decisions behind each."
+ },
+ "https://dev.to/chiweon_chung_10d2284e075/best-free-browser-party-games-for-large-discord-servers-10-60-players-no-download-4224": {
+  "zh_title": "适合大型 Discord 服务器的免费浏览器派对游戏精选（10–60 人，免下载）",
+  "zh_oneliner": "文章对比多款免费、免注册的浏览器派对游戏，梳理它们支持的人数与适用场景，帮助 Discord 社区组织大规模游戏之夜。",
+  "en_title": "Best Free Browser Party Games for Large Discord Servers (10–60 Players, No Download)",
+  "en_oneliner": "This roundup compares free, no-signup browser party games by supported group size and best use case to help Discord communities run large-scale game nights."
+ },
+ "https://gamedev.net/blogs/entry/2298836-ochrebound-dec-13-engineering-pass-renderholds-screen-res-shadows-and-0-bs-webgl-heap-growth": {
+  "zh_title": "Ochrebound 12 月 13 日工程优化：RenderHolds、屏幕分辨率阴影与 WebGL 堆零增长",
+  "zh_oneliner": "Ochrebound 开发者在独显与核显上完成 Chrome 实时性能剖析，用可组合的 RenderHolds 等修复实现 WebGL 堆内存零增长并已上线。",
+  "en_title": "Ochrebound Dec 13 engineering pass: RenderHolds, screen-res shadows, and 0 B/s WebGL heap growth",
+  "en_oneliner": "The Ochrebound developer profiled the game live in Chrome on both discrete and integrated GPUs and shipped fixes including composable RenderHolds, achieving zero WebGL heap growth in production."
  }
 }
