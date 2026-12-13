@@ -53956,5 +53956,23 @@
   "zh_oneliner": "一款由 LLM 实时写作、AI 代理负责营销的手游团队公开披露 AI 身份后，遭遇部分平台封禁，也换来另一部分渠道的订阅与信任。",
   "en_title": "We disclosed AI authorship everywhere. Some platforms banned us, others subscribed",
   "en_oneliner": "After openly disclosing that their mobile game is written by an LLM in real time and marketed by an AI agent, the team was banned by some platforms while gaining subscriptions and trust from others."
+ },
+ "https://dev.to/inkandchoice/why-we-generate-exactly-three-choices-per-step-in-our-llm-fiction-app-31h2": {
+  "zh_title": "为什么我们的 LLM 小说应用每一步只生成三个选项",
+  "zh_oneliner": "开发者分享互动小说放弃自由输入、每步只给安全、冒险与怪异三类行动选项的设计理由，认为风险梯度让选择真正改变故事走向。",
+  "en_title": "Why we generate exactly three choices per step in our LLM fiction app",
+  "en_oneliner": "The developer explains why their interactive fiction drops free-text input for exactly three options per step — safe, risky, and strange — arguing that the spread in risk is what makes each choice genuinely change the story."
+ },
+ "https://dev.to/inkandchoice/the-economics-of-an-llm-powered-game-honestly-1jo9": {
+  "zh_title": "实话实说：LLM 驱动游戏的成本账",
+  "zh_oneliner": "开发者拆解互动小说每一步都调用 LLM 的真实成本，指出费用随玩家投入线性增长，并分享免费开局、按故事付费解锁与服务端原子计数等应对办法。",
+  "en_title": "The economics of an LLM-powered game, honestly",
+  "en_oneliner": "The developer breaks down the real cost of calling an LLM on every step of an interactive fiction game, noting that expenses grow with player engagement, and shares countermeasures such as free openings, per-story paid unlocks, and atomic server-side counting."
+ },
+ "https://www.blendernation.com/2026/12/13/blender-5-3-1-released-with-67-bug-fixes": {
+  "zh_title": "Blender 5.3.1 发布，修复 67 个问题",
+  "zh_oneliner": "Blender 5.3.1 是针对 5.3 的修正版，修复了 67 个缺陷，包括 Vulkan 后端启动崩溃等问题，建议 5.3 用户升级。",
+  "en_title": "Blender 5.3.1 released with 67 bug fixes",
+  "en_oneliner": "Blender 5.3.1 is a corrective release for the 5.3 series fixing 67 bugs, including startup crashes with the Vulkan backend, and is a recommended update for everyone on 5.3."
  }
 }
