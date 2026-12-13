@@ -54634,5 +54634,29 @@
   "zh_oneliner": "NIB 1.3.1 合并了 1.3.0 大版本升级与 Windows 桌面启动及自动更新热修复，带来重做的预设、GPU 粒子工具、2D 精灵动画编辑与实时 2D 阴影等改进。",
   "en_title": "NIB 1.3.1 — GPU Particle Forge, 2D Shadows, ShaderGraph, WebGPU Recovery & 3D SDK Starter",
   "en_oneliner": "NIB 1.3.1 combines the major 1.3.0 upgrade with a Windows desktop startup and auto-update hotfix, bringing rebuilt presets, a GPU particle tool, 2D sprite animation editing and real-time 2D shadows."
+ },
+ "https://dev.to/chadtdyar/why-my-ai-game-coach-kept-contradicting-the-scoreboard-and-the-5-line-fix-26nb": {
+  "zh_title": "我的 AI 游戏教练为何总与记分牌唱反调（以及 5 行代码的修复）",
+  "zh_oneliner": "作者复盘浏览器游戏 Bottleneck 中 LLM 点评与模拟数据对不上的问题，并分享用少量代码让 AI 反馈与游戏状态保持一致的做法。",
+  "en_title": "Why my AI game coach kept contradicting the scoreboard (and the 5-line fix)",
+  "en_oneliner": "The author looks back at why the LLM feedback in the browser game Bottleneck kept clashing with its simulated data, and shares a small code fix that keeps AI commentary aligned with game state."
+ },
+ "https://dev.to/gussform/free-multi-engine-ps1-dither-crt-shader-pack-for-godot-4-unity-urp-ue5-webgl-2k76": {
+  "zh_title": "免费多引擎 PS1 抖动与 CRT 着色器包，支持 Godot 4、Unity URP、UE5 与 WebGL",
+  "zh_oneliner": "一套可免费试用的复古画面着色器资源，覆盖主流引擎与网页端，适合想给独立游戏加上 PS1 质感的开发者快速上手。",
+  "en_title": "Free + Multi-Engine PS1 Dither & CRT Shader Pack for Godot 4, Unity URP, UE5 & WebGL",
+  "en_oneliner": "A free-to-try retro shader pack spanning major engines and the web, handy for indie developers who want a PS1 look without building the effect from scratch."
+ },
+ "https://dev.to/ronildosouza/monogame-testando-o-suporte-a-web-com-snake-survival-game-4g7i": {
+  "zh_title": "MonoGame：用 Snake Survival Game 测试 Web 平台支持",
+  "zh_oneliner": "作者借一个贪吃蛇生存小游戏实测 MonoGame 新增的 Web 支持，看看旧项目搬到浏览器里运行是否顺畅。",
+  "en_title": "MonoGame — Testando o suporte à Web com Snake Survival Game",
+  "en_oneliner": "The author puts MonoGame's new Web support to the test with a small snake survival game to see how smoothly older projects run in the browser."
+ },
+ "https://dev.to/arteu_pysarevskyi_ec2f835/looking-for-12-android-testers-for-my-game-google-play-closed-test-14-days-529g": {
+  "zh_title": "为我的游戏招募 12 名 Android 测试者（Google Play 封闭测试，14 天）",
+  "zh_oneliner": "一名独立开发者为满足 Google Play 封闭测试要求公开招募测试者，并提出可互测对方应用作为回报。",
+  "en_title": "Looking for 12 Android testers for my game (Google Play closed test, 14 days)",
+  "en_oneliner": "An indie developer is recruiting testers to meet Google Play's closed-testing requirement, offering to test other developers' apps in return."
  }
 }
