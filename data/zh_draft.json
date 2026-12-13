@@ -53854,5 +53854,11 @@
   "zh_oneliner": "文章拆解 Unreal 超过营收门槛后的版税规则，以及真正发行一款游戏时容易被低估的其他成本。",
   "en_title": "Unreal Engine Is Free. Shipping a Game in It Isn't.",
   "en_oneliner": "A breakdown of Unreal's royalty terms past the revenue threshold and the other costs of actually shipping a game that are easy to underestimate."
+ },
+ "https://dev.to/vadim_albarov/through-the-storm-three-minutes-from-tense-breathing-to-calm-guided-by-the-sea-51ha": {
+  "zh_title": "《Through the Storm》：三分钟从紧绷呼吸到平静，由大海引导",
+  "zh_oneliner": "开发者为 Presage SmartSpectra SDK 挑战赛做了一款呼吸游戏：用呼吸控制小船穿过风暴，游戏先测出你当前的呼吸节奏再逐步放慢，三分钟内把紧绷的呼吸带回平静。",
+  "en_title": "Through the Storm: three minutes from tense breathing to calm, guided by the sea",
+  "en_oneliner": "For the Presage SmartSpectra SDK Challenge, a developer built a breathing game where your breath steers a small ship through a storm, first learning your current pace and then slowing it down to bring tense breathing back to calm in about three minutes."
  }
 }
