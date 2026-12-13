@@ -53626,5 +53626,59 @@
   "zh_oneliner": "CD Projekt Red 谈《巫师4》如何参考《赛博朋克2077》的角色养成与互动过场设计，让希里的玩法更具差异化。",
   "en_title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
   "en_oneliner": "CD Projekt Red discusses how The Witcher 4 draws on Cyberpunk 2077's character progression and interactive cutscene design to make playing as Ciri feel more varied."
+ },
+ "https://dev.to/antgamesai/600-enemies-no-allocations-a-counting-sort-spatial-hash-rebuilt-every-tick-in-a-browser-roguelite-n92": {
+  "zh_title": "600 个敌人零分配：浏览器 Roguelite 中每 tick 重建的计数排序空间哈希",
+  "zh_oneliner": "作者拆解其网页太空 Roguelite 如何用每帧重建的计数排序空间哈希，在不产生内存分配的前提下高效处理多达 600 个敌人的碰撞查询。",
+  "en_title": "600 enemies, no allocations: a counting-sort spatial hash rebuilt every tick in a browser roguelite",
+  "en_oneliner": "The author breaks down how their browser space roguelite uses a counting-sort spatial hash rebuilt every tick to handle collision queries for up to 600 enemies with zero allocations."
+ },
+ "https://dev.to/assojr/i-built-a-battle-bot-with-my-ai-assistant-100-ranked-sets-later-heres-what-actually-worked-3gkj": {
+  "zh_title": "我和 AI 助手做了一个对战机器人——打了 100 场排位后，真正管用的是这些",
+  "zh_oneliner": "作者复盘与 AI 助手迭代 JavaScript 对战机器人的过程，强调每场后看数据找短板、本地验证明显变强再上传的循环比单点技巧更重要。",
+  "en_title": "I built a battle bot with my AI assistant — 100 ranked sets later, here's what actually worked",
+  "en_oneliner": "A retrospective on iterating a JavaScript battle bot with an AI assistant, where reviewing stats after every match and only uploading locally verified improvements mattered more than any single trick."
+ },
+ "https://www.indiedb.com/games/glimmlinge/news/glimmlinge-is-now-playable-in-english-and-installs-as-an-app": {
+  "zh_title": "Glimmlinge 现已支持英文游玩，还能安装为应用",
+  "zh_oneliner": "治愈系浏览器卡牌游戏 Glimmlinge 推出完整英文版，可收集 120 只发光生物组卡对战，并能免费安装到手机上游玩。",
+  "en_title": "Glimmlinge is now playable in English – and installs as an app",
+  "en_oneliner": "The cozy browser card game Glimmlinge now has a full English version, letting players collect 120 glowing creatures, build decks and battle, with free installation on phones."
+ },
+ "https://www.indiedb.com/games/soaring-gaia/news/devlog-4-modding-packs-data-lua-servers": {
+  "zh_title": "开发日志 4# 模组支持：资源包、数据、Lua 与服务器",
+  "zh_oneliner": "本期开发日志介绍游戏的完整模组支持方案，涵盖资源包与数据结构、Lua 脚本、服务器托管以及新引擎的进展。",
+  "en_title": "DevLog 4# Modding: packs, data, Lua, servers",
+  "en_oneliner": "This devlog covers the game's full modding support, including content packs and data structures, Lua scripting, server hosting and progress on a new engine."
+ },
+ "https://www.fellowtraveller.games/blog/jingle-all-the-way": {
+  "zh_title": "一路铃儿响叮当",
+  "zh_oneliner": "Fellow Traveller 发布节日主题短文，聊聊圣诞假期带来的那段忙乱又停滞的时光。",
+  "en_title": "Jingle All the Way",
+  "en_oneliner": "Fellow Traveller shares a holiday post about the busy yet stalled stretch of time that Christmas brings."
+ },
+ "https://www.fellowtraveller.games/blog/unburning-again-and-a-creative-tech-solution": {
+  "zh_title": "再次「不燃烧」，以及一个创意技术方案",
+  "zh_oneliner": "团队分享如何把一个原本用于 2D 的技术小技巧改造升级，成功应用到 3D 场景中。",
+  "en_title": "Unburning, Again, and A Creative Tech Solution",
+  "en_oneliner": "The team shares how they reworked a technical trick originally built for 2D so it works in a 3D scene."
+ },
+ "https://www.fellowtraveller.games/blog/dust-off-your-adventuring-gear-for-roadless": {
+  "zh_title": "擦亮冒险装备，迎接 Roadless",
+  "zh_oneliner": "《Roadwarden》作者的新作 Roadless 在 PC Gaming Show: Most Wanted 首曝，是一款由玩家选择塑造故事的插画风奇幻 RPG。",
+  "en_title": "Dust off your adventuring gear for Roadless",
+  "en_oneliner": "Roadless, the new illustrated fantasy RPG from the creator of Roadwarden where player choices shape the story, premiered at the PC Gaming Show: Most Wanted."
+ },
+ "https://www.fellowtraveller.games/blog/dodo-a-flightless-bird": {
+  "zh_title": "Dodo——一只不会飞的鸟！",
+  "zh_oneliner": "官方介绍 Burn-9 旗下特工 Dodo，这位不会飞的鸟类角色将成为玩家在游戏中并肩作战的伙伴。",
+  "en_title": "Dodo - A Flightless Bird!",
+  "en_oneliner": "An introduction to Dodo, a flightless bird operative from Burn-9 who will fight alongside the player in the game."
+ },
+ "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1130-1206-part2": {
+  "zh_title": "itch 一周游戏汇：11月30日-12月6日（下）",
+  "zh_oneliner": "indienova 本期 itch 一周游戏汇的下半部分，人工整理 11 月 30 日至 12 月 6 日期间可在网页直接试玩的免费独立游戏，并附类型、开发者与引擎信息。",
+  "en_title": "itch Weekly Roundup: November 30 – December 6 (Part 2)",
+  "en_oneliner": "Part two of indienova's weekly itch roundup, hand-picking free indie games playable in the browser from November 30 to December 6, with genre, developer and engine details."
  }
 }
