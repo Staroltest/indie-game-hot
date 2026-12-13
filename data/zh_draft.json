@@ -53884,5 +53884,11 @@
   "zh_oneliner": "网页造桥解谜游戏 Bridge Stress Test 让编辑器提示与发车许可共用同一套设计校验逻辑，作者拆解了这个纯函数的职责划分。",
   "en_title": "Why the whistle stays dark: validating a bridge design with one pure function",
   "en_oneliner": "In the web bridge-building puzzle Bridge Stress Test, editor feedback and permission to send the train share one design-validation logic, and the author breaks down how that pure function is structured."
+ },
+ "https://dev.to/pizzaeditions/what-2048-teaches-about-simple-browser-game-design-44kh": {
+  "zh_title": "2048 教会我们的简单浏览器游戏设计",
+  "zh_oneliner": "以 2048 为案例拆解极简浏览器游戏：单一滑动操作、清晰易读的棋盘状态，以及无需新增规则便自然攀升的难度压力。",
+  "en_title": "What 2048 teaches about simple browser game design",
+  "en_oneliner": "A 2048 case study in minimalist browser game design: one sliding move, a board state readable at a glance, and difficulty that escalates on its own without new rules."
  }
 }
