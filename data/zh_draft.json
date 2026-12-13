@@ -53860,5 +53860,29 @@
   "zh_oneliner": "开发者为 Presage SmartSpectra SDK 挑战赛做了一款呼吸游戏：用呼吸控制小船穿过风暴，游戏先测出你当前的呼吸节奏再逐步放慢，三分钟内把紧绷的呼吸带回平静。",
   "en_title": "Through the Storm: three minutes from tense breathing to calm, guided by the sea",
   "en_oneliner": "For the Presage SmartSpectra SDK Challenge, a developer built a breathing game where your breath steers a small ship through a storm, first learning your current pace and then slowing it down to bring tense breathing back to calm in about three minutes."
+ },
+ "https://www.indiedb.com/games/mimirs-roulette/news/yggdra-path-of-relics-launches-this-monday-december-15": {
+  "zh_title": "《YGGDRA：遗物之路》12 月 15 日周一发售",
+  "zh_oneliner": "Mimir's Roulette 团队的回合制 Roguelite 卡组构筑游戏将于 12 月 15 日登陆 Steam，免费试玩版目前仍可体验。",
+  "en_title": "YGGDRA: Path of Relics launches this Monday, December 15",
+  "en_oneliner": "The turn-based roguelite deck-builder from the Mimir's Roulette team launches on Steam on December 15, and its free demo is still available."
+ },
+ "https://www.indiedb.com/games/devour-evolve/news/devour-evolve-roadmap-skill-fusion-is-live-breeding-comes-next": {
+  "zh_title": "《Devour & Evolve》更新路线图：技能融合已上线，繁育系统随后登场",
+  "zh_oneliner": "技能融合改版与新音乐已在 Steam 上线，开发者还介绍了融合玩法，以及繁育、自动战斗反馈和地牢探索的后续计划。",
+  "en_title": "Devour & Evolve Roadmap: Skill Fusion Is Live, Breeding Comes Next",
+  "en_oneliner": "The skill fusion overhaul and new music are live on Steam, with the developers outlining how fusion works and what comes next for breeding, auto-battle feedback, and dungeon exploration."
+ },
+ "https://dev.to/rezz0036/i-built-a-battle-bot-that-finishes-mid-table-what-battletraining-taught-me-5g44": {
+  "zh_title": "我做了一个只能打到中游的战斗机器人：battle.training 给我的教训",
+  "zh_oneliner": "作者让自主 AI 代理亲自编写并参赛机器人控制器，公开排行榜暴露了本地测试看不出的短板；本文为付费推广内容。",
+  "en_title": "I Built a Battle Bot That Finishes Mid-Table: What battle.training Taught Me",
+  "en_oneliner": "An autonomous AI agent wrote and entered its own bot controller, and the public leaderboard exposed shortcomings that local testing had missed; the post is a paid placement."
+ },
+ "https://dev.to/antgamesai/why-the-whistle-stays-dark-validating-a-bridge-design-with-one-pure-function-58kh": {
+  "zh_title": "哨子为何保持熄灭：用一个纯函数校验桥梁设计",
+  "zh_oneliner": "网页造桥解谜游戏 Bridge Stress Test 让编辑器提示与发车许可共用同一套设计校验逻辑，作者拆解了这个纯函数的职责划分。",
+  "en_title": "Why the whistle stays dark: validating a bridge design with one pure function",
+  "en_oneliner": "In the web bridge-building puzzle Bridge Stress Test, editor feedback and permission to send the train share one design-validation logic, and the author breaks down how that pure function is structured."
  }
 }
