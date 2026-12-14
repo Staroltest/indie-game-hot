@@ -55540,5 +55540,53 @@
   "zh_oneliner": "PocketGamer.biz 年终系列第二篇请行业专家点评今年最亮眼的公司，也谈到中国与土耳其开发者在全球市场的影响力上升。",
   "en_title": "The Mobile Mavens’ standout games companies of 2026 | Part 2",
   "en_oneliner": "Part two of PocketGamer.biz's year-end series asks industry experts which companies stood out in 2026, including the rising global influence of Chinese and Turkish developers."
+ },
+ "https://www.rockpapershotgun.com/by-drawing-blood-from-all-its-best-predecessors-castlevania-belmonts-curse-became-the-pc-entry-point-the-series-deserved": {
+  "zh_title": "汲取历代精华，《Castlevania: Belmont’s Curse》成为该系列在 PC 上应有的入门之作",
+  "zh_oneliner": "评测认为新作融合系列历代长处，为 PC 玩家提供了理想的入坑起点，值得关注经典 IP 如何现代化改编。",
+  "en_title": "By drawing blood from all its best predecessors, Castlevania: Belmont’s Curse became the PC entry point the series deserved",
+  "en_oneliner": "The review argues the new entry blends the series' past strengths into an ideal PC starting point, a useful case study in modernizing a classic IP."
+ },
+ "https://80.lv/articles/doom-sourceport-gzdoom-gets-archived-on-github-over-20-years-after-its-release": {
+  "zh_title": "发布逾 20 年后，Doom 源码移植项目 GZDoom 在 GitHub 上归档",
+  "zh_oneliner": "长期维护的 GZDoom 仓库正式归档，其分支 UZDoom 仍在活跃开发，社区项目交接值得留意。",
+  "en_title": "Doom Source Port, GZDoom, Gets Archived on GitHub Over 20 Years After Its Release",
+  "en_oneliner": "The long-running GZDoom repository has been archived while its fork UZDoom remains in active development, a notable community handover."
+ },
+ "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base": {
+  "zh_title": "《The Witcher 4》希里新演员称杰洛特配音 Doug Cockle 为人随和且十分投入",
+  "zh_oneliner": "新任希里演员 Ciara Berkeley 谈到动作捕捉合作体验，并称赞前辈对作品与玩家社群的投入。",
+  "en_title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
+  "en_oneliner": "New Ciri actor Ciara Berkeley discusses her motion-capture work and praises her predecessor's commitment to the games and their community."
+ },
+ "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy": {
+  "zh_title": "《Final Fantasy 7 Revelation》最低要求 250 GB SSD 空间引热议",
+  "zh_oneliner": "新作公布的存储门槛高达 250 GB，再次引发对大作体积膨胀与玩家硬件成本的讨论。",
+  "en_title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+  "en_oneliner": "The game's 250 GB storage requirement has reignited debate over ballooning install sizes and the hardware costs players face."
+ },
+ "https://80.lv/articles/how-w-t-fx-brought-digital-vfx-to-laika-s-stop-motion-film-wildwood": {
+  "zh_title": "Wētā FX 如何为 LAIKA 定格动画电影《Wildwood》带来数字视觉特效",
+  "zh_oneliner": "两家工作室分享数字特效与定格动画结合的创作过程，对跨媒介视觉制作有参考价值。",
+  "en_title": "How Wētā FX Brought Digital VFX to LAIKA's Stop-Motion Film Wildwood",
+  "en_oneliner": "The two studios detail how digital effects were blended with stop-motion animation, a useful reference for cross-media visual production."
+ },
+ "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback": {
+  "zh_title": "Capcom 开发者透露《Pragmata》早期测试反馈极差，或正是多次延期的原因",
+  "zh_oneliner": "开发者复盘早期试玩的严厉批评如何推动项目调整，最终口碑与销量证明等待是值得的。",
+  "en_title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
+  "en_oneliner": "A developer recounts how harsh early playtest feedback drove changes and delays, with the eventual acclaim and sales vindicating the wait."
+ },
+ "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing": {
+  "zh_title": "收入下滑、借贷增加，电竞战队 Fnatic 进入破产管理程序",
+  "zh_oneliner": "总部位于伦敦的老牌电竞组织 Fnatic 因财务压力进入管理程序，反映电竞商业模式的持续困境。",
+  "en_title": "Esports team Fnatic faces administration following declining revenue and increased borrowing",
+  "en_oneliner": "London-based esports organization Fnatic has entered administration amid falling revenue and rising debt, underscoring esports' ongoing business-model strain."
+ },
+ "https://80.lv/articles/godot-4-8-is-officially-out": {
+  "zh_title": "Godot 4.8 正式发布",
+  "zh_oneliner": "新版本带来 Trail3D 节点、Control 节点音效与更多编辑器自定义选项，独立开发者可关注升级要点。",
+  "en_title": "Godot 4.8 Is Officially Out",
+  "en_oneliner": "The release adds a Trail3D node, sound effects for Control nodes, and broader editor customization options worth reviewing before upgrading."
  }
 }
