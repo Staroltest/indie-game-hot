@@ -55678,5 +55678,65 @@
   "zh_oneliner": "其日本 X 账号的表态被解读为显卡价格将进一步承压，也可能只是营销造势。",
   "en_title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
   "en_oneliner": "Its Japanese X account may be signalling further GPU price pressure, or simply drumming up marketing attention."
+ },
+ "https://dev.to/sergheipogor/why-wordles-one-puzzle-a-day-limit-was-its-best-feature-3ich": {
+  "zh_title": "《Wordle》每天只给一题，为什么反而是它最妙的设计",
+  "zh_oneliner": "文章拆解每日一题的稀缺感如何制造仪式感与社交分享，提醒开发者克制供给有时比堆内容更能留住玩家。",
+  "en_title": "Why Wordle's One Puzzle a Day Limit Was Its Best Feature",
+  "en_oneliner": "A breakdown of how the scarcity of one puzzle a day created ritual and social sharing, reminding developers that holding back supply can retain players better than piling on content."
+ },
+ "https://indiegamesplus.com/bye-bye-bonnie-preview": {
+  "zh_title": "《Bye Bye Bonnie》：一堆兄弟姐妹叠在一起找妈妈的剧情解谜",
+  "zh_oneliner": "这款剧情向解谜游戏让你操控叠成一摞的兄弟姐妹寻找母亲，多人协作的设定颇为抓人。",
+  "en_title": "‘Bye Bye Bonnie’ is an captivating multiplayer",
+  "en_oneliner": "This story-driven puzzle game has you controlling a pile of siblings searching for their mother, with an eye-catching multiplayer setup."
+ },
+ "https://www.gcores.com/radios/221871": {
+  "zh_title": "《永生》·下篇：那等待主人归来的狗，在永恒的臂弯中死了 | 博尔赫斯 迷宫与顿悟 Vol.2.5",
+  "zh_oneliner": "机核电台品读博尔赫斯《永生》下篇，借永生者与濒死老狗的故事探讨永恒与死亡。",
+  "en_title": "The Immortal, Part Two: The Dog That Waited for Its Master Died in the Arms of Eternity | Borges: Labyrinth and Epiphany Vol. 2.5",
+  "en_oneliner": "Gcores' podcast reads the second half of Borges' The Immortal, using the immortal and a dying old dog to explore eternity and death."
+ },
+ "https://www.gcores.com/articles/223513": {
+  "zh_title": "在《白银之城》里，除了当侦探，我竟然还能当个“日子人”？",
+  "zh_oneliner": "乐元素大世界动作冒险《白银之城》开启全球公测，作者在侦探主线之外体验了打工、赛马、打牌等城市日常玩法。",
+  "en_title": "In Silver City, Besides Playing Detective, I Can Also Just Live an Everyday Life?",
+  "en_oneliner": "Element Games' open-world action adventure Silver City has launched its global open beta, and beyond the detective storyline the author tried city-life activities like working part-time, horse racing and card games."
+ },
+ "https://dev.to/relatss/error-tracking-for-minecraft-plugins-find-the-bug-before-the-1-star-review-n1f": {
+  "zh_title": "为 Minecraft 插件做错误追踪：在一星差评到来之前先发现 bug",
+  "zh_oneliner": "指南讲解插件异常在服务器端的去向，以及如何主动收集各服务器的报错，而不是被动等待用户反馈。",
+  "en_title": "Error tracking for Minecraft plugins: find the bug before the 1-star review",
+  "en_oneliner": "A guide to where plugin exceptions end up on servers and how to proactively collect errors from every server instead of passively waiting for user reports."
+ },
+ "https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development": {
+  "zh_title": "ESA 呼吁美国为游戏开发设立联邦税收抵免",
+  "zh_oneliner": "ESA 向美国众议院筹款委员会提交声明，呼吁将游戏纳入影视税收激励的讨论，以提升美国与其他主要开发市场竞争的能力。",
+  "en_title": "ESA calls for federal tax credit for US game development",
+  "en_oneliner": "The ESA submitted a statement to the US House Ways and Means Committee urging that games be included in film and TV tax incentive discussions so the US can compete with other major development markets."
+ },
+ "https://dev.to/lucasvancenotes/why-most-indie-combat-games-feel-weightless-and-how-three-audio-tricks-fix-it-md9": {
+  "zh_title": "为什么多数独立战斗游戏打起来没分量感（以及三个音频技巧如何补救）",
+  "zh_oneliner": "作者从一次原型测试出发，指出打击音效千篇一律、缺乏低频是战斗发飘的主因，并给出三招音频改进办法。",
+  "en_title": "Why Most Indie Combat Games Feel Weightless (And How Three Audio Tricks Fix It)",
+  "en_oneliner": "Starting from a prototype playtest, the author argues that identical hit sounds with no low end are the main reason combat feels floaty, and offers three audio fixes."
+ },
+ "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17": {
+  "zh_title": "《PBA Pro Bowling 2027》12 月 17 日登陆 PS5",
+  "zh_oneliner": "该系列首次连续两年推出新作，开发团队介绍了新作而非更新的理由、新内容与首发 DLC 的独家预览。",
+  "en_title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
+  "en_oneliner": "The series' first back-to-back yearly release, with the team explaining why a new game instead of an update, what is new, and an exclusive first look at the launch DLC."
+ },
+ "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja": {
+  "zh_title": "会有《仁王 4》吗？Team Ninja 表示尚未决定，但希望以全新视角打造一款《仁王》",
+  "zh_oneliner": "制作人柴田刚平在谈《仁王 3》最终 DLC 时表示续作尚未拍板，工作室希望将来能换个新鲜角度重塑该系列。",
+  "en_title": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
+  "en_oneliner": "Producer Kohei Shibata, discussing Nioh 3's final DLC, says a sequel is not yet decided and the studio would like to reinvent the series from a fresh angle someday."
+ },
+ "https://www.blendernation.com/2026/12/14/prorender-cloud-gpu-rendering-for-blender-cycles-artists-and-studios": {
+  "zh_title": "ProRender Cloud：面向 Blender Cycles 艺术家与工作室的 GPU 云渲染",
+  "zh_oneliner": "Daniel Hoss 创办的 GPU 渲染农场专攻 Blender Cycles，配套插件可在 Blender 内直接提交与监控渲染任务。",
+  "en_title": "ProRender Cloud: GPU rendering for Blender Cycles artists and studios",
+  "en_oneliner": "A GPU render farm focused on Blender Cycles, founded by Daniel Hoss, with an add-on to submit and monitor renders without leaving Blender."
  }
 }
