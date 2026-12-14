@@ -54742,5 +54742,35 @@
   "zh_oneliner": "Cocos 论坛一则主题已被作者撤回，预计 24 小时后自动删除，无实质内容可参考。",
   "en_title": "delete",
   "en_oneliner": "A Cocos forum topic has been withdrawn by its author and is expected to be deleted automatically within 24 hours, with no substantive content to reference."
+ },
+ "https://dev.to/mahjongsio/chinese-official-mcr-mahjong-how-the-8-point-minimum-changes-your-play-2206": {
+  "zh_title": "国标麻将（MCR）：8 分起胡如何改变打法",
+  "zh_oneliner": "文章拆解国标麻将 8 分起胡门槛如何迫使玩家从起手就规划番型组合，对想把传统棋牌规则做成电子游戏的开发者有参考价值。",
+  "en_title": "Chinese Official (MCR) mahjong: how the 8-point minimum changes your play",
+  "en_oneliner": "This post breaks down how the 8-point minimum in Chinese Official mahjong forces players to plan scoring patterns from the first draw, useful for developers adapting traditional tile-game rules."
+ },
+ "https://phaser.io/news/2026/12/phaser-v4-3-0-arrakis-released": {
+  "zh_title": "Phaser v4.3.0 “Arrakis” 发布：World3D、SDF 形状、渐变与 175 项修复",
+  "zh_oneliner": "Phaser 发布 v4.3.0 版本，带来 World3D、SDF 形状与渐变等新功能并修复 175 个问题，使用该 HTML5 引擎的开发者值得评估升级。",
+  "en_title": "Phaser v4.3.0 \"Arrakis\": World3D, SDF Shapes, Gradients and 175 Fixes",
+  "en_oneliner": "Phaser has released version 4.3.0 with World3D, SDF shapes, gradients and 175 fixes, an upgrade worth evaluating for developers using the HTML5 engine."
+ },
+ "https://www.designer-notes.com/designer-notes-99-xalavier-nelson-part-2": {
+  "zh_title": "Designer Notes 第 99 期：Xalavier Nelson 专访（下）",
+  "zh_oneliner": "Soren 继续对话 Strange Scaffold 创始人 Xalavier Nelson，聊这家独立工作室开发 El Paso Elsewhere 等作品的经历。",
+  "en_title": "Designer Notes #99: Xalavier Nelson – Part 2",
+  "en_oneliner": "Soren continues his conversation with Strange Scaffold founder Xalavier Nelson about making games such as El Paso Elsewhere at his indie studio."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1214-1220-part-1": {
+  "zh_title": "本周 Steam 值得关注的游戏 12.14 - 12.20（一）",
+  "zh_oneliner": "indienova 盘点 Steam 冬季特卖前一周（12 月 14 日至 20 日）值得关注的新发售独立游戏，可作同期竞品与档期参考。",
+  "en_title": "Steam games to watch this week: Dec 14-20 (Part 1)",
+  "en_oneliner": "indienova rounds up indie releases worth watching in the week before the Steam Winter Sale, from December 14 to 20, useful as a reference for competing launches and release timing."
+ },
+ "https://dev.to/ehmad_fromqluedental_a1/60fps-air-brake-cockpit-and-2d-rk4-trailer-sim-in-nextjs-3gi0": {
+  "zh_title": "用 Next.js 做 60fps 气刹驾驶舱与 2D RK4 拖车模拟",
+  "zh_oneliner": "作者分享用 Next.js 与 HTML5 Canvas 实现气刹检查模拟和拖车铰接运动学的固定步长积分做法，对做浏览器端物理模拟的开发者有参考价值。",
+  "en_title": "60fps Air-Brake Cockpit and 2D RK4 Trailer Sim in Next.js",
+  "en_oneliner": "The author shares a fixed-timestep integration approach for an air-brake inspection simulator and trailer articulation kinematics built with Next.js and HTML5 Canvas, useful for developers doing physics simulation in the browser."
  }
 }
