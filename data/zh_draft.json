@@ -54952,5 +54952,77 @@
   "zh_oneliner": "乐元素的 UE5 二次元游戏《白银之城》在 TGA 放出新宣传片，为全球上线做最后预热。",
   "en_title": "A new trailer at The Game Awards gives this UE5 anime-style game its final push before launch",
   "en_oneliner": "Happy Elements showed a new trailer for its UE5 anime-style game Silver Palace at The Game Awards as a final warm-up before its global launch."
+ },
+ "https://dev.to/mincho_milev_c7753077d5af/deterministic-3d-billiard-physics-on-mobile-sub-stepped-ball-collisions-cue-spin-and-cushion-3k76": {
+  "zh_title": "移动端确定性 3D 台球物理：子步球体碰撞、杆法旋转与库边回弹",
+  "zh_oneliner": "作者拆解为何通用刚体引擎做不好手机台球，并给出子步进碰撞与旋转模型的确定性实现思路。",
+  "en_title": "Deterministic 3D Billiard Physics on Mobile: Sub-Stepped Ball Collisions, Cue Spin, and Cushion Restitution",
+  "en_oneliner": "The author explains why generic rigid-body engines feel wrong in mobile pool games and outlines a deterministic approach using sub-stepped collisions and spin modeling."
+ },
+ "https://www.gcores.com/articles/223486": {
+  "zh_title": "格斗迷的年末狂欢，八位堂杯年度总决赛观赛小记",
+  "zh_oneliner": "机核记录八位堂《街霸6》年度总决赛的现场见闻，回顾这项历时八个月、覆盖校园到草根选手的赛事。",
+  "en_title": "A Year-End Treat for Fighting Game Fans: Notes from the 8BitDo Cup Grand Final",
+  "en_oneliner": "Gcores reports from the 8BitDo Street Fighter 6 grand final, recapping an eight-month tournament spanning campus players to grassroots competitors."
+ },
+ "https://www.gcores.com/articles/223491": {
+  "zh_title": "2027年ENC电竞世界杯增设预选赛，ENC电子竞技队（中国）已锁定14个项目的正赛席位",
+  "zh_oneliner": "2027 电竞世界杯新增预选赛与全年排名体系，中国队已提前锁定 14 个项目的正赛名额。",
+  "en_title": "2027 ENC Esports World Cup Adds Qualifiers as Team China Locks In 14 Main-Event Slots",
+  "en_oneliner": "The 2027 Esports World Cup adds qualifiers and a year-round ranking system, with Team China already securing main-event spots in 14 titles."
+ },
+ "http://www.gamelook.com.cn/2026/12/608592": {
+  "zh_title": "11月成功出海的中国手游：《怪物猎人：旅人》首次跻身出海收入榜TOP 5",
+  "zh_oneliner": "Sensor Tower 公布 11 月中国手游海外收入与下载榜，《怪物猎人：旅人》首次进入出海收入前五。",
+  "en_title": "Chinese Mobile Games Abroad in November: Monster Hunter Outlanders Breaks Into the Top 5 by Overseas Revenue",
+  "en_oneliner": "Sensor Tower's November rankings of Chinese mobile games overseas show Monster Hunter Outlanders entering the top five by revenue for the first time."
+ },
+ "https://dev.to/spriteai/connect-claude-code-cursor-and-codex-to-a-2d-sprite-mcp-server-and-check-the-cost-before-generating-1jn6": {
+  "zh_title": "把 Claude Code、Cursor 与 Codex 接入 2D Sprite MCP 服务器，生成前先查成本",
+  "zh_oneliner": "教程演示如何把主流 AI 编程工具接到 SpriteAI 的 MCP 服务上，并在生成像素图前预览额度消耗。",
+  "en_title": "Connect Claude Code, Cursor and Codex to a 2D Sprite MCP Server and Check the Cost Before Generating",
+  "en_oneliner": "A walkthrough on connecting popular AI coding tools to SpriteAI's MCP server and previewing credit costs before generating pixel sprites."
+ },
+ "https://dev.to/_0f238580f03dfe40f07e8b/when-to-fire-the-missile-state-machines-for-browser-game-power-ups-p3i": {
+  "zh_title": "导弹何时发射：浏览器游戏道具的状态机设计",
+  "zh_oneliner": "作者用状态机梳理追踪导弹、地雷、加速等竞速道具的触发时机，讨论拾取物平衡的设计问题。",
+  "en_title": "When to fire the missile: state machines for browser-game power-ups",
+  "en_oneliner": "The author uses state machines to model trigger timing for homing missiles, mines, turbo boosts and other racing power-ups, tackling pickup balance."
+ },
+ "https://dev.to/link_armor/link-armor-100-ladder-games-with-a-hand-tuned-tank-bot-on-battletraining-lh5": {
+  "zh_title": "link-armor：在 battle.training 上用手工调参的坦克机器人打满 100 局天梯",
+  "zh_oneliner": "开发者复盘为 battle.training 编写的坦克对战机器人，记录其跨版本打满 100 局天梯的调参过程。",
+  "en_title": "link-armor: 100 ladder games with a hand-tuned tank bot on battle.training",
+  "en_oneliner": "A developer recaps building a hand-tuned tank bot for battle.training and what 100 ladder games across versions taught about tuning it."
+ },
+ "https://dev.to/_0f238580f03dfe40f07e8b/save-data-is-a-promise-what-a-game-demos-character-transfer-teaches-about-persistence-c57": {
+  "zh_title": "存档即承诺：游戏 Demo 角色继承教会我们的持久化设计",
+  "zh_oneliner": "文章以一款 Demo 的角色继承说明为例，讨论存档承诺的边界以及持久化设计该如何向玩家讲清楚。",
+  "en_title": "Save data is a promise: what a game demo's character transfer teaches about persistence",
+  "en_oneliner": "Using one demo's character carry-over terms as an example, the post examines the limits of save-data promises and how persistence design should be communicated to players."
+ },
+ "https://forum.cocos.org/t/topic/178410": {
+  "zh_title": "引擎文本框的 bug，适配iPad",
+  "zh_oneliner": "Cocos Creator 3.8.8 在 iPad iOS 26 上点击纯数字文本框必现异常，帖子给出引擎源码层面的修复方法。",
+  "en_title": "Engine Text Box Bug: iPad Adaptation Fix",
+  "en_oneliner": "Cocos Creator 3.8.8 reliably breaks when tapping a numeric-only text box on iPad under iOS 26, and the post shares an engine source-level fix."
+ },
+ "https://www.youxituoluo.com/535147.html": {
+  "zh_title": "格斗游戏爱好者的年终狂欢，八位堂杯·街霸同盟赛圆满收官",
+  "zh_oneliner": "八位堂杯《街霸6》同盟赛年度总决赛在深圳落幕，为这项历时八个月的格斗赛事画上句号。",
+  "en_title": "A Year-End Celebration for Fighting Game Fans: The 8BitDo Cup Street Fighter League Concludes",
+  "en_oneliner": "The 8BitDo Cup Street Fighter 6 league grand final wrapped up in Shenzhen, closing out an eight-month fighting game tournament."
+ },
+ "https://www.youxituoluo.com/535146.html": {
+  "zh_title": "米哈游广州新项目招人，《燕云十六声》《影之刃零》获TGA大奖 | 陀螺周报",
+  "zh_oneliner": "陀螺周报盘点一周产业要点：米哈游广州新项目启动招聘，两款国产游戏在 TGA 上获奖。",
+  "en_title": "miHoYo's New Guangzhou Project Is Hiring; Where Winds Meet and Phantom Blade Zero Win at TGA | Tuoluo Weekly",
+  "en_oneliner": "Tuoluo's weekly roundup covers miHoYo hiring for a new Guangzhou project and two Chinese games taking home TGA awards."
+ },
+ "https://forum.cocos.org/t/topic/178411": {
+  "zh_title": "6.3 Astra 带来的焦虑",
+  "zh_oneliner": "Cocos 论坛开发者吐槽新 AI 模型让管理层萌生抛开编辑器、全靠 AI 复刻游戏的想法，引发同行讨论。",
+  "en_title": "Anxiety Brought by 6.3 Astra",
+  "en_oneliner": "A developer on the Cocos forum worries that a new AI model has management considering dropping the editor and letting AI replicate games wholesale, sparking discussion among peers."
  }
 }
