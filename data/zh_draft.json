@@ -55402,5 +55402,35 @@
   "zh_oneliner": "京东方与腾竞体育达成合作，其 ADS Pro 原生千帧显示技术成为 2027 VCT CN 赛事唯一认证显示方案。",
   "en_title": "BOE partners with TJ Sports as official partner for 2027 VCT CN, with ADS Pro native kilohertz display certified as the event's sole choice",
   "en_oneliner": "BOE has partnered with TJ Sports for the 2027 VCT CN, with its ADS Pro native kilohertz display technology certified as the tournament's sole display solution."
+ },
+ "https://80.lv/articles/creating-an-80s-inspired-lost-boys-vampire-character-in-unreal-engine-5": {
+  "zh_title": "在 Unreal Engine 5 中打造 80 年代《Lost Boys》风格吸血鬼角色",
+  "zh_oneliner": "Corinne Boman 拆解了该角色的制作流程，涵盖 Marvelous Designer 服装模拟、MetaHuman 工作流、Substance 3D Painter 贴图与自定义动作捕捉。",
+  "en_title": "Creating an 80s-Inspired Lost Boys Vampire Character in Unreal Engine 5",
+  "en_oneliner": "Corinne Boman breaks down how the character was built, covering Marvelous Designer clothing simulation, the MetaHuman workflow, Substance 3D Painter texturing, and custom motion capture."
+ },
+ "https://dev.to/malik_hafeez_1c75f8f2f5e2/what-i-learned-testing-android-games-on-a-low-end-phone-in-2026-200e": {
+  "zh_title": "2026 年在低端手机上测试 Android 游戏的心得",
+  "zh_oneliner": "作者在 4GB 内存、存储空间吃紧的低端机上实测，总结出清理存储、优先下调阴影与反射、警惕发热降频等更贴近真实玩家设备的测试经验。",
+  "en_title": "What I Learned Testing Android Games on a Low-End Phone in 2026",
+  "en_oneliner": "Testing on a 4 GB phone with nearly full storage, the author shares lessons on freeing space, lowering shadows and reflections first, and watching for heat throttling on real player devices."
+ },
+ "https://dev.to/dante_becker_4f38ac4bef68/how-i-built-joinmybingo-a-zero-login-3x3-real-photo-2027-bingo-game-with-secret-3-anti-cheat-ai-1ci2": {
+  "zh_title": "我如何打造 JoinMyBingo：免登录 3x3 真实照片 2027 Bingo 游戏，带 Secret-3 防作弊与 AI 吐槽",
+  "zh_oneliner": "开发者复盘了这款免注册浏览器 Bingo 游戏的设计，重点在即开即玩的棋盘体验、服务端防作弊校验，以及可分享到社交应用的多人玩法。",
+  "en_title": "How I Built JoinMyBingo: A Zero-Login 3x3 Real-Photo 2027 Bingo Game With Secret-3 Anti-Cheat & AI Roasts",
+  "en_oneliner": "The developer recounts building this signup-free browser Bingo game, focusing on an instantly playable board, server-side anti-cheat checks, and multiplayer sharing through social apps."
+ },
+ "https://www.nintendolife.com/news/2026/12/uk-charts-stage-tour-brings-the-rhythm-genre-back-into-the-top-ten": {
+  "zh_title": "英国销量榜：Stage Tour 让节奏游戏重回前十",
+  "zh_oneliner": "最新英国榜单前三名保持不变，Stage Tour 首登第 5 名，PS5 是主要销售平台，但 Switch 2 鼓组供应延迟拖了后腿。",
+  "en_title": "UK Charts: Stage Tour Brings The Rhythm Genre Back Into The Top Ten",
+  "en_oneliner": "The UK top three held steady while Stage Tour debuted at number five, with PS5 leading sales and Switch 2 drum-kit supply delays holding it back."
+ },
+ "https://www.eurogamer.net/halo-campaign-firefight-update-release-date": {
+  "zh_title": "《Halo: Campaign Evolved》明日新增 Firefight 模式，却被 Halo Studios 近期的阴霾笼罩",
+  "zh_oneliner": "该作 12 月 15 日将在 Xbox、PlayStation 与 PC 推出大型更新，而它销量平平、缺乏多人模式的背景让这次更新更受关注。",
+  "en_title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
+  "en_oneliner": "A major update arrives on December 15 for Xbox, PlayStation, and PC, drawing extra attention given the game's modest sales and lack of multiplayer."
  }
 }
