@@ -55108,5 +55108,119 @@
   "zh_oneliner": "赛车游戏加速设计拆解：通过干净漂移过弯积攒氮气、再在直道释放，让充能与消耗发生在不同路段形成资源循环。",
   "en_title": "Nitro is a resource, not a button",
   "en_oneliner": "A racing-game boost design breakdown: charge nitro with clean drifts through corners and spend it on straights, turning boost into a resource loop."
+ },
+ "https://www.gcores.com/articles/223499": {
+  "zh_title": "《异于天堂 STRANGER THAN HEAVEN》特别节目将于12月17日直播",
+  "zh_oneliner": "世嘉将于12月17日晚直播公布这款2027年1月发售新作的重磅消息，独立开发者可关注其发售前的宣发节奏。",
+  "en_title": "STRANGER THAN HEAVEN Special Show to Stream on December 17",
+  "en_oneliner": "Sega will stream major news on December 17 for its January 2027 release, a pre-launch marketing beat worth watching for indie developers."
+ },
+ "https://www.gcores.com/articles/223498": {
+  "zh_title": "谢锋发文祝贺《影之刃零》TGA 获奖，向世界传递中国功夫内核",
+  "zh_oneliner": "国产武侠动作游戏再夺 TGA 最佳动作奖并获大使公开祝贺，显示中国题材游戏的文化输出影响力正在扩大。",
+  "en_title": "Xie Feng Congratulates Phantom Blade Zero on Its TGA Win, Highlighting Chinese Kung Fu",
+  "en_oneliner": "Another Chinese martial-arts action game winning Best Action at The Game Awards, with public praise from an ambassador, shows the growing cultural reach of Chinese-themed games."
+ },
+ "https://www.gcores.com/radios/223496": {
+  "zh_title": "漫谈塞尔达传说丨重制永恒经典·一剑穿越七年 Vol.6",
+  "zh_oneliner": "节目复盘《时之笛》重制版如何平衡忠于原作箱庭设计与降低新玩家门槛，对重制类项目的取舍很有参考。",
+  "en_title": "Talking Zelda: Remaking a Timeless Classic, Vol. 6",
+  "en_oneliner": "A discussion of how the Ocarina of Time remake balances faithful dungeon design with accessibility for new players, useful reference for remake trade-offs."
+ },
+ "https://www.gcores.com/radios/223497": {
+  "zh_title": "[298]游戏回_TGA春晚看爽了吗",
+  "zh_oneliner": "本期节目复盘 TGA 2026 各奖项争议与独立游戏评选逻辑，并聊到腾讯追加投资育碧等行业动态。",
+  "en_title": "[298] Game Talk: How Was the TGA Show?",
+  "en_oneliner": "This episode recaps controversies around The Game Awards 2026, how indie categories are judged, and industry moves such as Tencent increasing its Ubisoft stake."
+ },
+ "https://www.yystv.cn/p/14747": {
+  "zh_title": "一起玩，一起造！2026星图游戏嘉年华亮点抢先看",
+  "zh_oneliner": "12月18日至20日在上海举办的星图游戏嘉年华将展出300余款作品，IndieFun 带来大批独立游戏参展阵容。",
+  "en_title": "Play Together, Build Together: Highlights of the 2026 Star Map Game Carnival",
+  "en_oneliner": "The December 18-20 Shanghai carnival will showcase over 300 games, with IndieFun bringing a large lineup of indie titles."
+ },
+ "https://dev.to/yang_rocky_2ac2041abd9a8c/rendering-30-equal-area-city-footprints-laea-with-holes-true-300-dpi-phys-pngs-in-vanilla-js-3pip": {
+  "zh_title": "用原生 JS 渲染30个等面积城市轮廓与真300 DPI PNG",
+  "zh_oneliner": "作者分享在网页上做等面积地图投影和打印级 PNG 导出的两项零依赖技巧，适合做地理类小游戏或工具。",
+  "en_title": "Rendering 30 Equal-Area City Footprints and True 300 DPI PNGs in Vanilla JS",
+  "en_oneliner": "Two zero-dependency techniques for equal-area map projection and print-grade PNG export on the web, handy for geography games and tools."
+ },
+ "https://dev.to/worksonmypcstudio/a-mute-test-for-gameplay-clips-can-you-spot-the-wrong-tank-49dg": {
+  "zh_title": "给玩法短片做静音测试：你能看出哪口缸不对吗？",
+  "zh_oneliner": "开发者用18秒片段演示逐帧检查玩法视频可读性的方法，静音也能看懂才算合格的宣发素材。",
+  "en_title": "A Mute Test for Gameplay Clips: Can You Spot the Wrong Tank?",
+  "en_oneliner": "A developer shows a frame-by-frame readability check for gameplay clips, arguing promo footage should make sense with the sound off."
+ },
+ "https://dev.to/subratsahu3/chrono-pulse-a-biometric-adaptive-boss-rush-arena-breath-sync-sanctuary-with-smartspectra-sdk-59bg": {
+  "zh_title": "CHRONO-PULSE：用 SmartSpectra SDK 做生物信号自适应 Boss 战",
+  "zh_oneliner": "这款实验作品用摄像头读取脉搏与呼吸来动态调整难度和技能充能，探索生理信号驱动的玩法。",
+  "en_title": "CHRONO-PULSE: A Biometric-Adaptive Boss-Rush Arena with the SmartSpectra SDK",
+  "en_oneliner": "An experimental game that reads pulse and breathing via camera to adjust difficulty and charge abilities, exploring physiology-driven gameplay."
+ },
+ "https://dev.to/hoangtuvungcao/host-a-minecraft-264-server-at-home-without-port-forwarding-1ho3": {
+  "zh_title": "在家开 Minecraft 26.4 服务器，无需端口转发",
+  "zh_oneliner": "教程讲解用 TCP/UDP 隧道把家用 Minecraft 服务器暴露到公网，省去路由器端口转发设置。",
+  "en_title": "Host a Minecraft 26.4 Server at Home Without Port Forwarding",
+  "en_oneliner": "A tutorial on exposing a home Minecraft server to the internet with TCP and UDP tunnels instead of router port forwarding."
+ },
+ "https://dev.to/myninegames/how-to-make-a-9-games-that-define-me-grid-without-opening-an-image-editor-1lbd": {
+  "zh_title": "不用修图软件，做一张“定义我的9款游戏”九宫格",
+  "zh_oneliner": "作者做了个浏览器工具，搜游戏名点选即可生成九宫格图，是低成本蹭社交传播梗的例子。",
+  "en_title": "How to Make a '9 Games That Define Me' Grid Without an Image Editor",
+  "en_oneliner": "A browser tool that builds the viral nine-game grid from simple search and tap, a low-cost example of riding a social meme."
+ },
+ "https://dev.to/scottbuilds/testing-a-canvas-game-from-the-terminal-deterministic-frames-real-input-no-test-framework-2ilb": {
+  "zh_title": "在终端测试 Canvas 游戏：确定性帧与真实输入，不用测试框架",
+  "zh_oneliner": "作者用旧版无头浏览器加虚拟时间实现可复现的 Canvas 游戏自动化测试，适合小体量网页游戏。",
+  "en_title": "Testing a Canvas Game from the Terminal: Deterministic Frames, Real Input, No Test Framework",
+  "en_oneliner": "Using old headless mode with virtual time for reproducible automated testing of a small canvas game without a test framework."
+ },
+ "https://dev.to/saner_yan_8f4c566f7dced53/flat-ram-vs-per-slot-game-server-hosting-benchmarks-2026-minecraft-palworld-rust-7-days-to-m14": {
+  "zh_title": "固定内存 vs 按槽位计费：2026 游戏服务器托管基准测试",
+  "zh_oneliner": "实测四款高内存联机游戏的容器内存占用，指出按玩家槽位收费与实际资源消耗并不成正比。",
+  "en_title": "Flat-RAM vs Per-Slot Game Server Hosting Benchmarks (2026)",
+  "en_oneliner": "Measured container memory use across four heavy co-op games shows per-player-slot pricing does not scale with actual resource use."
+ },
+ "https://dev.to/mechafrontier/mecha-frontier-095-is-live-one-kit-two-mechs-one-tricky-test-24jk": {
+  "zh_title": "Mecha Frontier 0.9.5 上线：一包补给、两台机甲、一个棘手测试",
+  "zh_oneliner": "开发日志复盘双人联机 Boss 战中治疗数值看似异常的两种成因，是联机状态同步的实战案例。",
+  "en_title": "Mecha Frontier 0.9.5 Is Live: One Kit, Two Mechs, One Tricky Test",
+  "en_oneliner": "A devlog dissecting two causes behind seemingly wrong healing numbers in co-op boss fights, a practical case study in netcode state sync."
+ },
+ "https://dev.to/meshyai/meshy-t3-preview-native-quad-meshes-at-a-target-polycount-and-when-to-pick-triangles-540d": {
+  "zh_title": "Meshy T3 预览：按目标面数生成原生四边面，何时该选三角面",
+  "zh_oneliner": "Meshy 的智能拓扑工具新增可控面数的四边面生成，方便后续展 UV、绑骨与细分。",
+  "en_title": "Meshy T3 Preview: Native Quad Meshes at a Target Polycount, and When to Pick Triangles",
+  "en_oneliner": "Meshy's smart topology tool now generates quad meshes at a chosen polycount, easing UV work, rigging and subdivision downstream."
+ },
+ "https://dev.to/synthplaygames/pet-the-cat-3d-volumetric-fur-free-simulator-browser-game-built-with-threejs-3d-30-layer-glsl-2795": {
+  "zh_title": "PET THE CAT 3D：用 Three.js 与30层 GLSL 做体积毛发撸猫模拟器",
+  "zh_oneliner": "免费浏览器小游戏用30层壳层毛发和 SDF 建模实现可交互的蓬松猫毛，是着色器练手的参考。",
+  "en_title": "PET THE CAT 3D: Volumetric Fur Browser Game Built with Three.js and 30-Layer GLSL Shell Fur",
+  "en_oneliner": "A free browser toy using 30 shell-fur layers and SDF modeling for interactive fluffy cat fur, a neat shader reference."
+ },
+ "https://dev.to/daggupati_leelanaren_ec7/i-gave-my-bingo-game-a-kid-friendly-makeover-and-now-you-can-play-it-against-a-robot-mmg": {
+  "zh_title": "给 Bingo 游戏换上儿童友好皮肤，现在能和机器人对战",
+  "zh_oneliner": "作者用 React 给宾果小游戏做了视觉改造并加入机器人对手，代码与试玩都已公开。",
+  "en_title": "I Gave My Bingo Game a Kid-Friendly Makeover, and Now You Can Play It Against a Robot",
+  "en_oneliner": "A React bingo game gets a playful visual overhaul and a robot opponent, with code and a playable build shared openly."
+ },
+ "https://dev.to/shabdo_d38489f89e78ede15c/shabdo-a-free-daily-word-game-for-android-in-english-and-five-indian-languages-16n9": {
+  "zh_title": "Shabdo：支持英语与五种印度语言的免费每日单词游戏",
+  "zh_oneliner": "这款安卓每日猜词游戏支持六种语言并带排行榜与好友圈，展示了小语种本地化的打法。",
+  "en_title": "Shabdo: A Free Daily Word Game for Android in English and Five Indian Languages",
+  "en_oneliner": "A daily word game supporting six languages with leaderboards and friend circles, showing a localization play for smaller language markets."
+ },
+ "https://www.gameres.com/901203888.html": {
+  "zh_title": "《原子之心：立方体》宣布支持 DLSS 5，Reflex 2 在 THE FINALS 首发",
+  "zh_oneliner": "TGA 期间英伟达公布多款游戏适配 RTX 50 系列新技术，DLSS 5 与 Reflex 2 开始落地。",
+  "en_title": "Atomic Heart: The CUBE to Support DLSS 5, Reflex 2 Debuts in THE FINALS",
+  "en_oneliner": "Nvidia used The Game Awards to announce RTX 50-series tech adoption across several games, with DLSS 5 and Reflex 2 starting to land."
+ },
+ "https://dev.to/felipebeltraning/why-twisted-joints-pinch-in-skinning-and-how-blending-motors-fixes-it-1opp": {
+  "zh_title": "为什么扭转关节在蒙皮时会塌陷，以及混合 motor 如何修复",
+  "zh_oneliner": "文章解释线性混合蒙皮平均矩阵导致关节处网格塌陷的原理，并给出用 motor 混合替代的修法，适合做角色绑定的开发者。",
+  "en_title": "Why Twisted Joints Pinch in Skinning, and How Blending Motors Fixes It",
+  "en_oneliner": "An explanation of why linear blend skinning collapses meshes at twisted joints and how blending motors instead fixes it, useful for character rigging."
  }
 }
