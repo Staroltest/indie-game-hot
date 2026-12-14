@@ -56422,5 +56422,29 @@
   "zh_oneliner": "Eurogamer 报道 Lady Gaga 将在《巫师4》中饰演疑似核心反派，且她本人已是该系列玩家，是否献唱尚未揭晓。",
   "en_title": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
   "en_oneliner": "Eurogamer reports that Lady Gaga will play an apparent central villain in The Witcher 4 and has already played the series, though whether she sings in it remains unknown."
+ },
+ "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game": {
+  "zh_title": "《Judas》新一瞥：Ken Levine 新作将于 2027 年登陆 Xbox",
+  "zh_oneliner": "Xbox Wire 介绍 Ken Levine 新作《Judas》在 The Game Awards 公布的新画面，并确认该作将于 2027 年登陆 Xbox Series X|S。",
+  "en_title": "Judas – A Fresh Look at Ken Levine’s Next Game Coming to XBOX in 2027",
+  "en_oneliner": "Xbox Wire shares a fresh look at Ken Levine's Judas shown at The Game Awards and confirms it will launch on Xbox Series X|S in 2027."
+ },
+ "https://dev.to/cx858888prog/taps-cost-more-than-pixels-route-testing-a-24-second-lawn-mowing-game-with-a-headless-bot-2dl8": {
+  "zh_title": "点按比像素更贵：用无头机器人对一款 24 秒割草游戏做路线测试",
+  "zh_oneliner": "作者复盘一款 24 秒限时割草小游戏的路线设计，说明如何用无头机器人自动跑图来验证点按移动的成本与关卡可达性。",
+  "en_title": "Taps cost more than pixels: route-testing a 24-second lawn mowing game with a headless bot",
+  "en_oneliner": "The author breaks down route design in a 24-second lawn mowing game and shows how a headless bot can validate tap-movement costs and level reachability."
+ },
+ "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals": {
+  "zh_title": "用 1v1 对决加冕史上最伟大的 FPS 模式——《THE FINALS》！",
+  "zh_oneliner": "PC Gamer 以 1v1 对决的形式盘点经典 FPS 模式，讨论团队死斗与夺旗等模式谁更配得上史上最佳。",
+  "en_title": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
+  "en_oneliner": "PC Gamer pits classic FPS modes against each other in 1v1 matchups, weighing Team Deathmatch, Capture the Flag and others for the title of greatest ever."
+ },
+ "https://dev.to/foundplayio/where-to-publish-get-players-for-an-indie-or-vibe-coded-browser-game-in-2027-ldl": {
+  "zh_title": "2027 年独立或 vibe-coded 浏览器游戏该去哪发布、如何获取玩家",
+  "zh_oneliner": "文章把浏览器游戏的获客拆成托管可玩版本与选择分发入口两步，为 HTML5、WebGL 与 Three.js 独立开发者梳理 2027 年的发布渠道选择。",
+  "en_title": "Where to Publish & Get Players for an Indie or Vibe-Coded Browser Game in 2027",
+  "en_oneliner": "The post splits browser-game distribution into hosting the playable build and choosing where to list it, mapping 2027 channel options for HTML5, WebGL and Three.js indie developers."
  }
 }
