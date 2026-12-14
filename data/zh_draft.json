@@ -54886,5 +54886,17 @@
   "zh_oneliner": "文章梳理 2026 年中国、日本与欧美独立游戏各自的发展特征、代表作品与市场表现，对比三地不同的产业逻辑与全球趋势。",
   "en_title": "China, Japan, and the West each have new moves: global indie game trends in 2026",
   "en_oneliner": "A survey of how indie games developed across China, Japan, and the West in 2026 — their defining traits, standout titles, and market performance, and the different industry logics behind each region."
+ },
+ "http://www.gamelook.com.cn/2026/12/608533": {
+  "zh_title": "把生化模式做成3A潜行？《穿越火线：潜伏》主创揭秘“异种Xeno”与CF起源故事",
+  "zh_oneliner": "《穿越火线：潜伏》主创分享把生化模式做成3A潜行体验的设计思路，并揭秘“异种Xeno”敌人与CF起源故事的构思。",
+  "en_title": "Turning Bio Mode into AAA Stealth? The Creators of CrossFire: Stealth Reveal the Xeno and CF's Origin Story",
+  "en_oneliner": "The creators of CrossFire: Stealth share how they turned Bio Mode into an AAA stealth experience, revealing the Xeno enemies and the thinking behind CF's origin story."
+ },
+ "https://gamedev.net/blogs/entry/2298837-testing-a-blocked-loading-dock-without-closing-the-road-in-godot-4": {
+  "zh_title": "在 Godot 4 中测试装卸区被占用时不封路的通行逻辑",
+  "zh_oneliner": "Model Town: Delivery & Dispatch 开发日志分享如何把卡车能否通行与能否卸货分开判定，测试装卸区被占用时车辆仍可绕行通过的场景。",
+  "en_title": "Testing a blocked loading dock without closing the road in Godot 4",
+  "en_oneliner": "A Model Town: Delivery & Dispatch devlog shows how separating where a truck can drive from where it can unload lets vehicles pass a blocked loading dock without closing the road."
  }
 }
