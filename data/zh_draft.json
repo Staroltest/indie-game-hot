@@ -56446,5 +56446,53 @@
   "zh_oneliner": "文章把浏览器游戏的获客拆成托管可玩版本与选择分发入口两步，为 HTML5、WebGL 与 Three.js 独立开发者梳理 2027 年的发布渠道选择。",
   "en_title": "Where to Publish & Get Players for an Indie or Vibe-Coded Browser Game in 2027",
   "en_oneliner": "The post splits browser-game distribution into hosting the playable build and choosing where to list it, mapping 2027 channel options for HTML5, WebGL and Three.js indie developers."
+ },
+ "https://dev.to/canad1an/saving-a-running-rts-match-in-indexeddb-and-upgrading-old-saves-deh": {
+  "zh_title": "把进行中的 RTS 对局存进 IndexedDB，并升级旧存档",
+  "zh_oneliner": "浏览器 RTS 没有账号可存进度，作者分享如何用 IndexedDB 保存长达 90 分钟的对局，并让旧版本存档平滑升级。",
+  "en_title": "Saving a running RTS match in IndexedDB, and upgrading old saves",
+  "en_oneliner": "With no account to hold progress for a browser RTS, the author shows how IndexedDB saves matches lasting up to 90 minutes and how old saves are upgraded smoothly."
+ },
+ "https://dev.to/loaitayem/island-sprite-slicing-without-jitter-connectivity-trim-offsets-and-maxrects-29l5": {
+  "zh_title": "无抖动的岛屿式精灵切片：连通域、裁剪偏移与 MaxRects",
+  "zh_oneliner": "当一张图集里混着大小不一的精灵时，网格切片不再适用，本文用连通域分组、裁剪偏移和 MaxRects 打包实现稳定的岛屿式切片。",
+  "en_title": "Island sprite slicing without jitter: connectivity, trim offsets, and MaxRects",
+  "en_oneliner": "When one sheet mixes sprites of very different sizes, grid slicing breaks down, so this post uses connectivity grouping, trim offsets, and MaxRects packing for stable island-style slicing."
+ },
+ "https://dev.to/loaitayem/seamless-pbr-normal-maps-from-one-texture-offset-cosine-blend-and-a-toroidal-sobel-pcp": {
+  "zh_title": "用一张纹理生成无缝 PBR 法线贴图：偏移、余弦混合与环面 Sobel",
+  "zh_oneliner": "镜像拼接会留下明显的对称图案，本文改用偏移加余弦混合再配合环面 Sobel，从单张纹理生成可无缝平铺的 PBR 法线贴图。",
+  "en_title": "Seamless PBR normal maps from one texture: offset, cosine blend, and a toroidal Sobel",
+  "en_oneliner": "Mirroring leaves an obvious symmetric pattern, so this post combines offsetting, cosine blending, and a toroidal Sobel to build seamlessly tiling PBR normal maps from a single texture."
+ },
+ "https://www.indiedb.com/games/galvanize-simulator/news/gameplay-tip-move-your-workers-fire-the-supervisor": {
+  "zh_title": "玩法小贴士：调动工人，炒掉主管",
+  "zh_oneliner": "《Galvanize Simulator》试玩版给出两个提利润的窍门：把工人调到钢材堆积的环节，现金吃紧时先砍主管的工资。",
+  "en_title": "Gameplay Tip: Move Your Workers, Fire the Supervisor",
+  "en_oneliner": "The Galvanize Simulator demo shares two ways to lift profits: move workers to where steel piles up, and cut the supervisor's wages when cash runs tight."
+ },
+ "https://gamedev.net/blogs/entry/2298843-glimworld-more-than-a-gaming-platform-a-place-to-play-create-learn-and-explore": {
+  "zh_title": "GlimWorld：不止是游戏平台，更是游玩、创作、学习与探索之地",
+  "zh_oneliner": "GlimWorld 团队讲述为何要做一个与众不同的平台，把游玩、创作、学习和探索装进同一个空间。",
+  "en_title": "GlimWorld - More than a gaming platform. A place to play, create, learn and explore.",
+  "en_oneliner": "The GlimWorld team explains why they set out to build a different kind of platform that brings playing, creating, learning, and exploring into one place."
+ },
+ "https://www.indiedb.com/games/excidium-moon-of-the-dead/news/devlog-4-meet-the-atombombenwerfer-plus-overhauled-fists-new-weapon-reloads": {
+  "zh_title": "开发日志 #4：Atombombenwerfer 登场，拳头重做与武器换弹更新",
+  "zh_oneliner": "《Excidium: Moon of the Dead》新日志介绍便携式重型核发射器 Atombombenwerfer，并展示重做的拳套近战与新的武器换弹方式。",
+  "en_title": "Devlog #4: Meet the Atombombenwerfer — Plus Overhauled Fists & New Weapon Reloads",
+  "en_oneliner": "Excidium: Moon of the Dead introduces the portable heavy nuclear launcher Atombombenwerfer, alongside reworked gloved-fist melee and new weapon reloads."
+ },
+ "https://www.indiedb.com/games/idle-throne-mmo/news/you-log-off-your-hero-does-not-the-free-demo-of-our-dark-fantasy-idle-mmorpg-is-open": {
+  "zh_title": "你下线，英雄不下线：黑暗奇幻放置 MMORPG 免费试玩开启",
+  "zh_oneliner": "沉寂数月重做后的《Idle Throne》开放浏览器免费试玩：从零战斗技能起步，靠击败怪物习得技能，还能在铁砧上赌装备。",
+  "en_title": "You log off. Your hero does not: the free demo of our dark fantasy idle MMORPG is open",
+  "en_oneliner": "After months of silence and a rebuild, Idle Throne opens its free browser demo, where you start with no combat skills, learn them from defeated monsters, and can gamble gear on the anvil."
+ },
+ "https://unity.com/blog/game-physics-for-beginners": {
+  "zh_title": "做第一款游戏？是时候上手游戏物理了",
+  "zh_oneliner": "Unity 面向新手讲解重力、摩擦、弹跳、质量与碰撞如何塑造游戏手感，强调这些是设计选择而非数学题。",
+  "en_title": "Starting your first game? It’s time to jump into game physics",
+  "en_oneliner": "Unity walks beginners through how gravity, friction, bounce, mass, and collisions shape game feel, framing them as design choices rather than math problems."
  }
 }
