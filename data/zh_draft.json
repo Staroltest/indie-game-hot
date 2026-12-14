@@ -55876,5 +55876,95 @@
   "zh_oneliner": "一篇游戏设计随笔以侦探擦拭旧照片为例，探讨任务完成度判定与玩家自由探索之间的取舍。",
   "en_title": "How much of a photograph should a player have to clean?",
   "en_oneliner": "A game design essay uses a detective dusting off an old photograph to explore the trade-off between completion checks and player freedom."
+ },
+ "https://www.gameanalytics.com/blog/marketiq": {
+  "zh_title": "MarketIQ：为买量获客打造的素材与市场情报工具——GameAnalytics",
+  "zh_oneliner": "GameAnalytics 推出 IQ Suite 新成员 MarketIQ，把多年数据经验做成帮助各规模工作室理解玩家、优化投放策略的工具集。",
+  "en_title": "MarketIQ: Creative and market intelligence for winning User Acquisition — GameAnalytics",
+  "en_oneliner": "GameAnalytics introduces MarketIQ as part of its IQ Suite, turning years of data expertise into tools that help studios of every size understand players and sharpen acquisition strategy."
+ },
+ "https://dev.to/inkandchoice/players-forgive-llm-mistakes-but-never-unfairness-45lm": {
+  "zh_title": "玩家能原谅 LLM 犯错，却绝不原谅不公平",
+  "zh_oneliner": "一位 AI 互动小说开发者观察到，玩家对模型记错细节很宽容，但对无来由的失败和后果零容忍，关键在于守住因果与预期契约。",
+  "en_title": "Players forgive LLM mistakes but never unfairness",
+  "en_oneliner": "An AI interactive fiction developer observes that players forgive a model forgetting details but never tolerate unearned defeats, so causality and expectation contracts matter most."
+ },
+ "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer": {
+  "zh_title": "AI 驱动游戏引擎 Immens 宣布获得首轮投资并放出首支预告片",
+  "zh_oneliner": "AI 3D 游戏引擎 Immens 拿到游戏与科技伙伴一笔未披露金额的投资，并在首支预告片中亮相。",
+  "en_title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
+  "en_oneliner": "AI-powered 3D game engine Immens has secured an undisclosed investment from game and tech partners as it debuted its first trailer."
+ },
+ "https://dev.to/ifustudios/what-decides-frame-rate-on-budget-android-phones-and-the-unity-checkbox-most-teams-miss-46k9": {
+  "zh_title": "廉价安卓机上什么决定帧率，以及多数 Unity 团队漏掉的那个勾选项",
+  "zh_oneliner": "文章指出绑骨角色上的一个勾选项在低端安卓机上足以决定拥挤场景能否稳住帧率，提醒团队别只在旗舰机上测性能。",
+  "en_title": "What decides frame rate on budget Android phones, and the Unity checkbox most teams miss",
+  "en_oneliner": "The article argues one checkbox on rigged characters can decide whether crowded scenes hold frame rate on budget Android phones, warning teams not to test only on flagships."
+ },
+ "https://dev.to/bruce_xia_a241ccc0725c7ee/how-i-built-62-static-browser-games-with-threejs-zero-login-webrtc-rooms-and-aes-256-gcm-local-35eb": {
+  "zh_title": "我如何用 Three.js 打造 62 款静态浏览器游戏：免登录 WebRTC 房间与 AES-256-GCM 本地存档迁移",
+  "zh_oneliner": "一位独立开发者复盘 XEROSH 的四项架构决策，如何以纯静态站点承载 62 款免下载免账号的浏览器游戏并保持低成本易维护。",
+  "en_title": "How I built 62 static browser games with Three.js, zero-login WebRTC rooms, and AES-256-GCM local save transfer",
+  "en_oneliner": "A solo developer breaks down the four architectural decisions behind XEROSH, a purely static collection of 62 no-download, no-account browser games kept fast and cheap to run."
+ },
+ "https://80.lv/articles/this-weird-god-game-lets-you-play-as-giant-hand": {
+  "zh_title": "这款怪诞上帝游戏让你扮演一只巨手",
+  "zh_oneliner": "80 Level 介绍 Osuika 原型的概念与技术细节，玩家在其中化身巨手干预世界。",
+  "en_title": "This Weird God Game Lets You Play As Giant Hand",
+  "en_oneliner": "80 Level looks at the concept and technical details behind Osuika's prototype, where players act as a giant hand intervening in the world."
+ },
+ "https://dev.to/randoplay/33-cartoon-mascot-lip-sync-benchmarks-kling-avatar-v2-vs-veed-fabric-fast-render-times-g49": {
+  "zh_title": "33 组卡通与吉祥物口型同步基准测试（Kling Avatar v2 对比 VEED Fabric Fast）：渲染时长、每秒 GPU 成本与三种失败模式",
+  "zh_oneliner": "作者用 33 段跨动漫、吉祥物与像素风的片段实测两款数字人工具，指出写实基准掩盖了风格化美术的翻车点。",
+  "en_title": "33 Cartoon & Mascot Lip-Sync Benchmarks (Kling Avatar v2 vs VEED Fabric Fast): Render Times, Per-Second GPU Costs, and 3 Failure Modes",
+  "en_oneliner": "Using 33 clips across anime, mascots and pixel art, the author benchmarks two avatar tools and shows where photorealistic tests hide stylized-art failures."
+ },
+ "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027": {
+  "zh_title": "《博德之门3》大获成功后，拉瑞安《Divinity》实机演示要等到 2027 年 4 月",
+  "zh_oneliner": "拉瑞安宣布将在 2027 年 4 月 PAX East 上首次公开一小时以上的《Divinity》实机游玩演示。",
+  "en_title": "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
+  "en_oneliner": "Larian plans to debut over an hour of Divinity gameplay at PAX East in April 2027, its first public look at the follow-up to Baldur's Gate 3."
+ },
+ "https://dev.to/komm64/i-made-a-flash-filter-because-i-like-big-explosions-5d3p": {
+  "zh_title": "因为喜欢大爆炸，我做了一个闪光滤镜",
+  "zh_oneliner": "2D 游戏 REECHO 的作者为避免连续受击特效叠成频闪，做了一个能实时监测最终画面亮度的闪光滤镜。",
+  "en_title": "I made a flash filter because I like big explosions",
+  "en_oneliner": "The maker of 2D game REECHO built a flash filter that watches the final image in real time so overlapping hit effects never strobe the screen."
+ },
+ "https://dev.to/adolphchengdrgb/building-a-zero-backend-25-second-rarity-quiz-engine-in-vanilla-js-304-prompts-18793-graded-3e2l": {
+  "zh_title": "用原生 JS 打造零后端 25 秒稀有度答题引擎（304 道题、18,793 个分级答案）",
+  "zh_oneliner": "作者拆解如何把上万条答案映射压进静态资源并做确定性归一化，让浏览器端答题无需后端也能即时判分。",
+  "en_title": "Building a Zero-Backend 25-Second Rarity Quiz Engine in Vanilla JS (304 Prompts, 18,793 Graded Answers)",
+  "en_oneliner": "The author explains compacting over 18,000 answer mappings into static assets with deterministic normalization so a browser quiz grades instantly without a backend."
+ },
+ "https://www.pocketgamer.biz/cygames-to-migrate-five-games-to-aws-after-server-security-breaches": {
+  "zh_title": "服务器安全事件后，Cygames 将把五款游戏迁往 AWS，《赛马娘》等进入紧急维护",
+  "zh_oneliner": "第三方服务器商 NHN Techorus 两度遭入侵后，Cygames 计划将包括《赛马娘》在内的五款日本长线运营游戏迁移到 AWS。",
+  "en_title": "Cygames to migrate five games to AWS after Umamusume: Pretty Derby and others enter emergency maintenance",
+  "en_oneliner": "After two security breaches at provider NHN Techorus, Cygames plans to move five major Japanese live-service games, including Umamusume: Pretty Derby, to AWS."
+ },
+ "https://dev.to/cira_graham_1adeab423a75e/building-zero-dependency-card-game-scoring-engines-in-javascript-call-break-tenths-13-card-rummy-17b6": {
+  "zh_title": "用 JavaScript 打造零依赖纸牌游戏计分引擎：Call Break 十分位与 13 张拉米上限",
+  "zh_oneliner": "作者分享浏览器端纸牌计分器的实现，避开浮点数处理小数超墩与 Ace 顺子校验两类经典工程坑。",
+  "en_title": "Building Zero-Dependency Card-Game Scoring Engines in JavaScript: Call Break Tenths & 13-Card Rummy Caps",
+  "en_oneliner": "The author shares a zero-dependency browser card-scoring implementation that avoids floating-point and Ace-sequence validation pitfalls."
+ },
+ "https://gamedevjs.com/tutorials/build-browser-game-ai-part-5-test-ship": {
+  "zh_title": "用 AI 做浏览器游戏（五）：测试与发布",
+  "zh_oneliner": "系列收尾篇讲如何给 Spark Run 加本地最佳成绩校验与有效测试，打包 HTML5 发布包并准备上架 itch.io。",
+  "en_title": "Build a browser game with AI, part 5: test and ship",
+  "en_oneliner": "The series finale covers validating a local best time, writing meaningful tests, and packaging an HTML5 release ZIP for itch.io."
+ },
+ "https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5": {
+  "zh_title": "《Outbound》Meet the Locals 更新幕后，今日登陆 PS5",
+  "zh_oneliner": "开发团队分享如何根据玩家反馈打磨这款公路旅行游戏的新更新，并宣布其今日在 PS5 上线。",
+  "en_title": "Behind the scenes of Outbound’s Meet the Locals update, out today on PS5",
+  "en_oneliner": "The developers share how player feedback shaped the road-trip game's new update, out today on PS5."
+ },
+ "https://www.nintendolife.com/news/2026/12/video-heres-how-yooka-laylee-and-the-impossible-lair-performs-on-switch-2": {
+  "zh_title": "视频：《Yooka-Laylee and the Impossible Lair》在 Switch 2 上表现如何",
+  "zh_oneliner": "Nintendo Life 实测 Playtonic 为 Switch 2 准备的终极版升级，称其在性能模式下提升明显。",
+  "en_title": "Video: Here's How Yooka-Laylee And The Impossible Lair Performs On Switch 2",
+  "en_oneliner": "Nintendo Life tests Playtonic's Definitive Edition upgrade for Switch 2 and finds a clear step up in performance modes."
  }
 }
