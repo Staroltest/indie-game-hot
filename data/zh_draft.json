@@ -54898,5 +54898,59 @@
   "zh_oneliner": "Model Town: Delivery & Dispatch 开发日志分享如何把卡车能否通行与能否卸货分开判定，测试装卸区被占用时车辆仍可绕行通过的场景。",
   "en_title": "Testing a blocked loading dock without closing the road in Godot 4",
   "en_oneliner": "A Model Town: Delivery & Dispatch devlog shows how separating where a truck can drive from where it can unload lets vehicles pass a blocked loading dock without closing the road."
+ },
+ "https://www.youxituoluo.com/535145.html": {
+  "zh_title": "从文字RPG到1MB“3A大作”，AI能让网页游戏再火一次吗？",
+  "zh_oneliner": "AI 编程把网页游戏的制作门槛大幅拉低，文章借一批低成本走红的作品探讨这一老形态能否重新成为主流。",
+  "en_title": "From text RPGs to 1MB 'AAA' games: can AI make web games hot again?",
+  "en_oneliner": "AI coding has sharply lowered the bar for making web games, and this piece uses a wave of low-cost viral titles to ask whether the old format can become mainstream again."
+ },
+ "https://www.gcores.com/articles/223489": {
+  "zh_title": "庆祝《影之刃零》TGA获奖，咪咕游戏60元抵扣券、66小时云时长免费送",
+  "zh_oneliner": "《影之刃零》拿下 TGA 最佳动作游戏后，其云游戏平台推出限时购游补贴与免费云时长活动。",
+  "en_title": "Migu Games gives away coupons and cloud hours to celebrate Phantom Blade Zero's TGA win",
+  "en_oneliner": "After Phantom Blade Zero won Best Action Game at The Game Awards, its cloud gaming platform launched a limited-time purchase subsidy and free cloud-play hours."
+ },
+ "https://dev.to/zap_causal_0e5396871bc93f/a-unique-solution-isnt-enough-testing-logic-puzzles-without-guesswork-45ae": {
+  "zh_title": "只有唯一解还不够：如何测试逻辑谜题是否无需猜测",
+  "zh_oneliner": "以侦探谜题游戏 Cluefolio 为例，文章说明生成器验证应区分“解唯一”与“每一步都能由玩家已知信息推出”。",
+  "en_title": "A Unique Solution Isn't Enough: Testing Logic Puzzles Without Guesswork",
+  "en_oneliner": "Using the detective puzzle game Cluefolio as a case study, this piece argues generator validation should separate having one solution from making every step deducible from what the player knows."
+ },
+ "http://www.gamelook.com.cn/2026/12/608566": {
+  "zh_title": "《蔚蓝档案》制作人金用河回应Dynamis One争议：“深感失望和被背叛”",
+  "zh_oneliner": "《蔚蓝档案》制作人公开回应前主创团队新公司 Dynamis One 与 Nexon 的纠纷，表达了强烈的不满。",
+  "en_title": "Blue Archive producer Kim Yong-ha responds to the Dynamis One dispute, saying he feels deeply disappointed and betrayed",
+  "en_oneliner": "The Blue Archive producer has publicly responded to the dispute between former lead developers' new studio Dynamis One and Nexon, expressing strong dissatisfaction."
+ },
+ "http://www.gamelook.com.cn/2026/12/608545": {
+  "zh_title": "《英雄联盟》《云顶之弈》定制版进驻Roblox：拳头自降身价、还是大机会？",
+  "zh_oneliner": "拳头把两大 IP 的定制版本带进 Roblox，文章分析这一步对平台生态与品牌价值的利弊。",
+  "en_title": "Custom League of Legends and Teamfight Tactics versions arrive on Roblox: is Riot devaluing itself or seizing an opportunity?",
+  "en_oneliner": "Riot is bringing custom versions of its two big IPs to Roblox, and this piece weighs what the move means for platform ecosystems and brand value."
+ },
+ "https://dev.to/eon8games/my-facebook-group-posts-without-video-got-more-clicks-than-the-ones-with-video-4hae": {
+  "zh_title": "我在 Facebook 群组发的不带视频的帖子，点击反而比带视频的更多",
+  "zh_oneliner": "一位韩国独立开发者用带来源标记的链接做对照测试，发现群组推广中纯文字帖的点击表现优于附带玩法视频的帖子。",
+  "en_title": "My Facebook group posts without video got more clicks than the ones with video",
+  "en_oneliner": "A solo Korean developer ran a tagged-link comparison and found text-only group posts drew more clicks than posts with gameplay video attached."
+ },
+ "http://www.gamelook.com.cn/2026/12/608557": {
+  "zh_title": "米哈游广州开启招聘，UE5预研新项目，广州将成为米家第二中心？",
+  "zh_oneliner": "米哈游在广州为 UE5 预研项目招人，文章结合其多项目布局讨论广州团队的定位。",
+  "en_title": "miHoYo starts hiring in Guangzhou for a UE5 pre-production project: will the city become its second hub?",
+  "en_oneliner": "miHoYo is hiring in Guangzhou for a UE5 pre-production project, and this piece discusses the team's role within the company's multi-project layout."
+ },
+ "https://dev.to/rizqihamid41/straight-face-a-webcam-game-where-your-blinks-laughs-and-pulse-can-lose-you-the-round-3165": {
+  "zh_title": "Straight Face：一款眨眼、笑出声或心跳加速都会输的摄像头游戏",
+  "zh_oneliner": "这款派对游戏用摄像头监测眨眼、笑容与脉搏，把保持镇定本身变成了核心玩法。",
+  "en_title": "Straight Face: a webcam game where your blinks, laughs and pulse can lose you the round",
+  "en_oneliner": "This party game uses the webcam to track blinks, laughter and pulse, turning staying composed into the core mechanic."
+ },
+ "http://www.gamelook.com.cn/2026/12/608575": {
+  "zh_title": "TGA上放出新播片，这款UE5二游踢出了公测前的临门一脚",
+  "zh_oneliner": "乐元素的 UE5 二次元游戏《白银之城》在 TGA 放出新宣传片，为全球上线做最后预热。",
+  "en_title": "A new trailer at The Game Awards gives this UE5 anime-style game its final push before launch",
+  "en_oneliner": "Happy Elements showed a new trailer for its UE5 anime-style game Silver Palace at The Game Awards as a final warm-up before its global launch."
  }
 }
