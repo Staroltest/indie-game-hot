@@ -56260,5 +56260,17 @@
   "zh_oneliner": "任天堂为 Nintendo eShop 推出新内容规范，1 月起打击低质量、误导性与山寨游戏，独立开发者上架需留意。",
   "en_title": "Nintendo to crack down on misleading and low-quality eShop games from January",
   "en_oneliner": "Nintendo has introduced new Nintendo eShop content guidelines targeting low-quality, misleading and copycat games from January."
+ },
+ "https://dev.to/md_almamunmamun_857ec/data-driven-tower-composition-and-decoupled-chain-reaction-cascades-in-defold-and-lua-5fcb": {
+  "zh_title": "Defold 与 Lua 中数据驱动的塔组合与解耦连锁反应",
+  "zh_oneliner": "一位开发者分享在 Defold 塔防项目中把塔做成可组合的扁平数据、并将连锁反应放到独立模拟队列处理，以避免分支脚本越缠越乱的做法。",
+  "en_title": "Data-Driven Tower Composition and Decoupled Chain-Reaction Cascades in Defold and Lua",
+  "en_oneliner": "A developer shares how, in a Defold tower-defense project, treating towers as flat composable data and resolving chain reactions in an isolated simulation queue keeps branching scripts from tangling."
+ },
+ "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware": {
+  "zh_title": "任天堂更新指南，似要整治 Switch 与 Switch 2 eShop 上的低质山寨游戏",
+  "zh_oneliner": "任天堂似乎正通过更新后的指南出手拦截长期困扰 Switch 与 Switch 2 eShop 的低投入、低质量与抄袭类游戏，独立开发者上架时需留意审核口径变化。",
+  "en_title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+  "en_oneliner": "Nintendo appears to be using updated guidelines to block the low-effort, low-quality and copycat games that have long plagued the Switch and Switch 2 eShop, a shift indie developers should watch when submitting."
  }
 }
