@@ -56368,5 +56368,35 @@
   "zh_oneliner": "作者复盘了一个 AI 坦克机器人的编队、寻路、集火与补给逻辑，并用上百场排位成绩说明它如何超过平台自带的入门机器人。",
   "en_title": "I built a tank bot that outrates the house starter: coquicommander on battle.training",
   "en_oneliner": "The author breaks down an AI tank bot's squad composition, pathfinding, focus fire and resupply logic, using over a hundred ranked sets to show how it overtook the platform's starter bot."
+ },
+ "https://www.indiedb.com/games/scriptblade/news/two-weeks-of-scriptblade-updates": {
+  "zh_title": "ScriptBlade 两周更新汇总",
+  "zh_oneliner": "独立游戏 ScriptBlade 发布两周更新日志，新增 17 张力量卡、每局天气系统、新大厅与每周宝箱等内容。",
+  "en_title": "Two weeks of ScriptBlade updates",
+  "en_oneliner": "Indie game ScriptBlade recaps two weeks of updates, adding 17 new Power Cards, weather in every match, a new lobby, and a weekly chest."
+ },
+ "https://www.indiedb.com/games/atavi-1/news/atavi-100-ai-free": {
+  "zh_title": "Atavi 宣布 100% 无 AI",
+  "zh_oneliner": "开发者宣布已清除 Atavi 中最后的 AI 残留，这款游戏现已完全不含 AI 内容。",
+  "en_title": "Atavi 100% Ai-Free",
+  "en_oneliner": "The developer says the last remnants of AI have been removed from Atavi, making the game now completely AI-free."
+ },
+ "https://www.indiedb.com/games/go-there-build-that/news/hello-world-one-drone-seven-lines-and-a-factory-that-is-all-your-fault": {
+  "zh_title": "你好世界：一架无人机、七行代码，和一座全怪你的工厂",
+  "zh_oneliner": "这款工厂建造游戏的首篇开发日志介绍其核心机制：所有物资靠无人机搬运，而无人机只按玩家编写的代码行动，并解析玩家运行的第一个程序为何故意设计得糟糕。",
+  "en_title": "Hello, world: one drone, seven lines, and a factory that is all your fault",
+  "en_oneliner": "The first devlog for this factory-building game explains its core loop: drones carry everything, drones only follow code the player wrote, and the first program every player runs is bad on purpose."
+ },
+ "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update": {
+  "zh_title": "我体验《鸣潮》4.0 大更新的一小时",
+  "zh_oneliner": "PC Gamer 上手体验抽卡 RPG《鸣潮》迄今规模最大的 4.0 更新 Embers of the Everbright。",
+  "en_title": "My hour with Wuthering Waves' big 4.0 update",
+  "en_oneliner": "PC Gamer spends an hour with Embers of the Everbright, the biggest update yet for the gacha RPG Wuthering Waves."
+ },
+ "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell": {
+  "zh_title": "《半条命 2》历史书《Raising the Bar》将于 2027 年再版，Gabe Newell 撰写新序言",
+  "zh_oneliner": "讲述《半条命 2》开发史的《Raising the Bar》将于 2027 年推出更新版，新增 Gabe Newell 的序言以及关于第一、二章的新内容。",
+  "en_title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
+  "en_oneliner": "Raising the Bar, the book chronicling Half-Life 2's development, returns in 2027 in an updated edition with a new foreword by Gabe Newell and new material on Episodes One and Two."
  }
 }
