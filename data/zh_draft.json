@@ -54820,5 +54820,41 @@
   "zh_oneliner": "My Factory, My Army 开发日志拆解相邻合成、斜向核心与新增的传导阶段如何协同运转，并复盘一场打出 15,661 点伤害的排位对局。",
   "en_title": "How the grid factory feeds a 125-unit auto-battler (without conveyor belts)",
   "en_oneliner": "A My Factory, My Army devlog breaks down adjacency crafting, diagonal cores and the new Conduction Stage, using a 15,661-damage ranked round as the example."
+ },
+ "https://www.gcores.com/articles/223475": {
+  "zh_title": "《控制：共振》现已推出试玩Demo",
+  "zh_oneliner": "Remedy 的动作角色扮演游戏《控制：共振》开放开篇章节试玩，提供剧情与普通两种难度，完成首个主线任务后还可解锁额外任务。",
+  "en_title": "Control: Resonance demo now available",
+  "en_oneliner": "Remedy's action RPG Control: Resonance has released a demo of its opening chapter with Story and Normal difficulties, plus extra missions unlocked after the first main quest."
+ },
+ "https://dev.to/canad1an/four-ai-mistakes-a-simulated-match-caught-and-the-tests-that-pin-them-586p": {
+  "zh_title": "一场模拟对局抓出的四个 AI 错误，以及锁定它们的测试",
+  "zh_oneliner": "免费浏览器策略游戏《Last Thaw》开发者复盘模拟对局暴露的四个 AI 问题，并介绍用测试防止这些问题回归的做法。",
+  "en_title": "Four AI mistakes a simulated match caught, and the tests that pin them",
+  "en_oneliner": "The developer of the free browser strategy game Last Thaw reviews four AI issues exposed by a simulated match and the tests added to prevent regressions."
+ },
+ "https://www.gcores.com/articles/223480": {
+  "zh_title": "在线派对游戏《你画我猜》现已推出“漫画模式”更新",
+  "zh_oneliner": "在线派对游戏《你画我猜》新增支持 2 至 16 人的“漫画模式”，玩家轮流作画共创漫画，最后在漫画展会上售卖。",
+  "en_title": "Online party game You Draw, I Guess adds a Comic Mode update",
+  "en_oneliner": "The online party game You Draw, I Guess adds a Comic Mode for 2 to 16 players, who take turns drawing a shared comic and then sell it at a comic exhibition."
+ },
+ "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future": {
+  "zh_title": "《神偷》轻描淡写的蒸汽朋克为何成立：工业化与技术被写成了威胁",
+  "zh_oneliner": "文章拆解《神偷》如何克制地使用蒸汽朋克元素，让工业化与新技术像来自未来的入侵一样压迫旧世界。",
+  "en_title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
+  "en_oneliner": "A look at how Thief uses steampunk sparingly, making industrialization and new technology feel like an invasion from the future pressing on the old world."
+ },
+ "https://www.gcores.com/articles/223477": {
+  "zh_title": "《酒鬼女神的酒诡》销量突破两百万",
+  "zh_oneliner": "Alliance Arts 宣布《酒鬼女神的酒诡》销量突破两百万份，这款以俄罗斯轮盘式豪饮生存战为核心的作品发售仅一周左右便达成里程碑。",
+  "en_title": "The Drunken Goddess game passes two million copies sold",
+  "en_oneliner": "Alliance Arts says its Russian-roulette drinking survival game has passed two million copies sold about a week after launch."
+ },
+ "https://www.gameres.com/901203876.html": {
+  "zh_title": "数值策划挂在嘴边的15个词，到底在说什么？",
+  "zh_oneliner": "文章梳理数值策划常用的 15 个专业术语，涵盖数值规划、期望、锚点与鲁棒性等概念的定义和应用，适合从业者入门。",
+  "en_title": "What do the 15 terms numerical designers keep using actually mean?",
+  "en_oneliner": "A primer on 15 common terms in game numerical design, covering concepts such as numerical planning, expectation, anchors and robustness."
  }
 }
