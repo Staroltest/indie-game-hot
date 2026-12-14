@@ -54772,5 +54772,53 @@
   "zh_oneliner": "作者分享用 Next.js 与 HTML5 Canvas 实现气刹检查模拟和拖车铰接运动学的固定步长积分做法，对做浏览器端物理模拟的开发者有参考价值。",
   "en_title": "60fps Air-Brake Cockpit and 2D RK4 Trailer Sim in Next.js",
   "en_oneliner": "The author shares a fixed-timestep integration approach for an air-brake inspection simulator and trailer articulation kinematics built with Next.js and HTML5 Canvas, useful for developers doing physics simulation in the browser."
+ },
+ "https://dev.to/zhi_19/i-built-mbu-a-battletraining-tank-bot-that-cleared-100-ranked-sets-lob": {
+  "zh_title": "我做了个 battle.training 坦克机器人 mbu，打通了 100 组排位赛",
+  "zh_oneliner": "作者为 battle.training 的机器人赏金活动开发了坦克机器人 mbu，并分享它在排位对局中连过百组的实战记录。",
+  "en_title": "I built mbu, a battle.training tank bot that cleared 100 ranked sets",
+  "en_oneliner": "The author built mbu, a tank bot for a battle.training bounty, and shares how it cleared 100 ranked sets in live matches."
+ },
+ "https://dev.to/no_momo/z64-vs-v64-vs-n64-understanding-rom-byte-order-5cn1": {
+  "zh_title": "Z64、V64 与 N64 对比：搞懂 ROM 的字节序",
+  "zh_oneliner": "同一款 Nintendo 64 游戏的 .z64 与 .v64 文件大小相同却校验和不同，文章拆解两种格式背后的字节序差异。",
+  "en_title": "Z64 vs. V64 vs. N64: Understanding ROM Byte Order",
+  "en_oneliner": "Two copies of the same Nintendo 64 game in .z64 and .v64 formats match in size but not checksum, and this post unpacks the byte-order difference behind them."
+ },
+ "https://www.indiedb.com/games/aerodynasty/news/aerodynasty-is-now-available-build-your-own-airline-from-scratch": {
+  "zh_title": "AeroDynasty 现已推出：从零打造你自己的航空公司",
+  "zh_oneliner": "独立开发者一人做的免费航空经营游戏 AeroDynasty 已发布，玩家从小飞机起步，在真实机场之间开航线并逐步扩张。",
+  "en_title": "AeroDynasty Is Now Available – Build Your Own Airline From Scratch",
+  "en_oneliner": "AeroDynasty, a free airline management game by a solo indie developer, is out now, letting players start with a small aircraft and grow routes between real-world airports."
+ },
+ "https://www.indiedb.com/games/dust-circuit/news/holiday-update-santa-hats-gift-boxes-and-a-horn": {
+  "zh_title": "节日更新：圣诞帽、礼物盒与喇叭上线",
+  "zh_oneliner": "Dust Circuit 推出限时节日内容，圣诞帽、礼物包装的能量盒与车库积雪持续到 1 月 6 日，还新增喇叭、MIRROR 与超级跳跃能力、赛道奖牌和两条新赛道。",
+  "en_title": "Holiday update: Santa hats, gift boxes and a horn",
+  "en_oneliner": "Dust Circuit's holiday update adds Santa hats, gift-wrapped power boxes and garage snow through January 6, plus a horn, MIRROR and super jump powers, track medals and two new tracks."
+ },
+ "https://www.indiedb.com/engines/evonx-ai-game-maker/news/evonx-ai-game-maker-is-now-on-the-app-store-and-google-play": {
+  "zh_title": "EvonX AI Game Maker 现已登陆 App Store 与 Google Play",
+  "zh_oneliner": "EvonX AI Game Maker 推出 iOS 与 Android 应用，一句话描述就能生成游戏，边在手机上试玩边用聊天修改，还能用链接分享。",
+  "en_title": "EvonX AI Game Maker is now on the App Store and Google Play",
+  "en_oneliner": "EvonX AI Game Maker is now on iOS and Android, turning a one-sentence description into a playable game you can tweak by chatting and share via link."
+ },
+ "https://www.indiedb.com/games/my-space-bar/news/customer-expectations-and-heatmaps": {
+  "zh_title": "顾客期望与热力图",
+  "zh_oneliner": "My Space Bar 开发日志介绍顾客期望如何与酒吧品质对比，并据此决定每天能拿到的额外信用点。",
+  "en_title": "Customer Expectations and Heatmaps",
+  "en_oneliner": "A My Space Bar devlog explains how customer expectations are weighed against bar quality to decide each day's bonus credits."
+ },
+ "https://www.indiedb.com/games/iron-command/news/free-demo-coming-january-5": {
+  "zh_title": "免费试玩版将于 1 月 5 日推出",
+  "zh_oneliner": "Iron Command 宣布免费试玩版定于 2027 年 1 月 5 日上线，并预告了试玩版包含的内容。",
+  "en_title": "Free demo coming January 5",
+  "en_oneliner": "Iron Command's free demo arrives on January 5, 2027, and the post previews what will be included in it."
+ },
+ "https://www.indiedb.com/games/my-factory-my-army/news/how-the-grid-factory-feeds-a-125-unit-auto-battler-without-conveyor-belts": {
+  "zh_title": "网格工厂如何供养 125 单位自走棋阵容（不用传送带）",
+  "zh_oneliner": "My Factory, My Army 开发日志拆解相邻合成、斜向核心与新增的传导阶段如何协同运转，并复盘一场打出 15,661 点伤害的排位对局。",
+  "en_title": "How the grid factory feeds a 125-unit auto-battler (without conveyor belts)",
+  "en_oneliner": "A My Factory, My Army devlog breaks down adjacency crafting, diagonal cores and the new Conduction Stage, using a 15,661-damage ranked round as the example."
  }
 }
