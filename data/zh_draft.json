@@ -55318,5 +55318,89 @@
   "zh_oneliner": "文章梳理自建或租用4至10人合作生存服务器时常见的三类Linux与网络问题，并给出对应的修复办法。",
   "en_title": "Fixing Co-op Server Crashes & Disconnects (2026): Abiotic Factor, Project Zomboid, Terraria & DST",
   "en_oneliner": "A rundown of three common Linux and networking pitfalls when self-hosting or renting a co-op survival server for 4 to 10 players, with fixes for each."
+ },
+ "https://www.pocketgamer.biz/pg-connects-london-last-chance-to-save-up-to-150": {
+  "zh_title": "PG Connects London 早鸟优惠最后机会，最高可省 150 英镑",
+  "zh_oneliner": "PocketGamer.biz 提醒 PG Connects London 门票优惠即将截止，该会议将于 1 月 18 日至 19 日举行，上届吸引约 3000 名来自 60 个国家的参会者。",
+  "en_title": "PG Connects London - last chance to save up to £150!",
+  "en_oneliner": "PocketGamer.biz warns that discounted tickets for PG Connects London, set for January 18-19 after drawing about 3,000 attendees from 60 countries last time, are about to expire."
+ },
+ "https://www.thegamebusiness.com/p/my-admittedly-biased-opinion-on-the": {
+  "zh_title": "我对 2026 年 The Game Awards 的一点偏见之见",
+  "zh_oneliner": "The Game Business 专栏点评 2026 年 The Game Awards，认为大品牌、明星面孔与几笔冒险押注，为游戏业动荡的一年画上自信句号。",
+  "en_title": "My admittedly biased opinion on The Game Awards 2026",
+  "en_oneliner": "A The Game Business column argues that big brands, famous faces and a few risky bets gave The Game Awards 2026 a confident end to a troubled year for games."
+ },
+ "https://forum.cocos.org/t/topic/178418": {
+  "zh_title": "初学 Cocos Creator 时整理资源目录与场景预制体的几点心得",
+  "zh_oneliner": "一位 Cocos 新手分享中型项目资源整理经验，建议按功能模块而非文件后缀归类，并把跨场景复用的弹窗与按钮提前做成 Prefab。",
+  "en_title": "Lessons on organizing resource folders and scene prefabs when starting with Cocos Creator",
+  "en_oneliner": "A Cocos newcomer shares tips for organizing a mid-sized project by feature module rather than file type, and turning reusable popups and buttons into Prefabs early."
+ },
+ "https://forum.cocos.org/t/topic/178417": {
+  "zh_title": "在游戏原型中保持风格化角色提示词一致的方法",
+  "zh_oneliner": "文章探讨用生成式概念图做 2D 或 2.5D 独立游戏原型时，如何让光照方向、线条粗细与比例在多次生成间保持统一。",
+  "en_title": "Keeping Stylized Character Prompts Consistent Across Game Prototypes",
+  "en_oneliner": "The post explores how to keep lighting direction, line weight and proportions consistent across generated concept art for 2D or 2.5D indie prototypes."
+ },
+ "https://forum.cocos.org/t/topic/178416": {
+  "zh_title": "Cocos Creator 3.8.7 中 Label 字体不清晰怎么办",
+  "zh_oneliner": "一名开发者在 Cocos 论坛求助，询问 3.8.7 版 Label 文字显示模糊的解决办法，并质疑官方是否尚未对此优化。",
+  "en_title": "Blurry Label fonts in Cocos Creator 3.8.7",
+  "en_oneliner": "A developer asks on the Cocos forum how to fix blurry Label text in version 3.8.7, and whether the engine team has yet to optimize it."
+ },
+ "https://forum.cocos.org/t/topic/178415": {
+  "zh_title": "从全程手搓到只负责喂需求，记录一下我“逐渐被 AI 化”的全过程（欢迎聊聊你们现在的 AI 依赖度）",
+  "zh_oneliner": "一位 Cocos 开发者复盘自己从全程手写代码到只提需求的转变，邀请同行聊聊各自对 AI 的依赖程度。",
+  "en_title": "From hand-coding everything to just feeding requirements: how I gradually became AI-dependent",
+  "en_oneliner": "A Cocos developer looks back on shifting from writing all code by hand to only supplying requirements, and invites peers to share their own AI dependence."
+ },
+ "https://dev.to/rahul_s_f40cee43f54a2f60a/main-menu-landing-screen-for-lorebound-ui-1b98": {
+  "zh_title": "Lorebound 的主菜单落地页 UI 展示",
+  "zh_oneliner": "开发者展示其文字 MMORPG 应用 Lorebound 的主菜单轮播界面，征求把 UI 从终端界面迁移到完整应用的意见。",
+  "en_title": "Main Menu Landing Screen for Lorebound UI",
+  "en_oneliner": "A developer shows the main-menu carousel for the text-based MMORPG Lorebound and asks for opinions on moving its UI from a terminal interface to a full app."
+ },
+ "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely": {
+  "zh_title": "《逃离塔科夫》服务器维护无限期延长，游戏仍无法游玩",
+  "zh_oneliner": "Eurogamer 报道《逃离塔科夫》突发服务器维护被无限期延长，这款开创撤离射击子类型的游戏目前仍处于不可玩状态。",
+  "en_title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
+  "en_oneliner": "Eurogamer reports that Escape from Tarkov remains unplayable after sudden server maintenance was extended indefinitely."
+ },
+ "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed": {
+  "zh_title": "《EVE Online》遭数据泄露，用户邮箱、用户名与角色名被曝光",
+  "zh_oneliner": "Fenris Creations 报告《EVE Online》与《EVE Vanguard》发生数据泄露，玩家邮箱、用户名和角色名遭到暴露。",
+  "en_title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
+  "en_oneliner": "Fenris Creations has reported a data breach affecting EVE Online and EVE Vanguard players, exposing email addresses, usernames and character names."
+ },
+ "https://dev.to/atelier10e/godot-4-drop-shadow-shader-for-2d-pixel-sprites-no-extra-node-450a": {
+  "zh_title": "Godot 4 为 2D 像素精灵添加投影的着色器，无需额外节点",
+  "zh_oneliner": "教程用 canvas_item 着色器采样左上方纹素的透明度，为 2D 像素精灵绘制投影，无需添加额外节点。",
+  "en_title": "Godot 4 drop shadow shader for 2D pixel sprites (no extra node)",
+  "en_oneliner": "The tutorial uses a canvas_item shader that samples texels up and to the left to draw drop shadows for 2D pixel sprites without an extra node."
+ },
+ "https://80.lv/articles/the-witcher-4-borrows-ideas-from-cyberpunk-2077": {
+  "zh_title": "《巫师 4》借鉴了《赛博朋克 2077》的一些想法",
+  "zh_oneliner": "《巫师 4》叙事总监 Philipp Weber 介绍，团队如何把《赛博朋克 2077》在角色塑造与互动场景上的经验用到这部奇幻新作中。",
+  "en_title": "The Witcher 4 Borrows Ideas From Cyberpunk 2077",
+  "en_oneliner": "The Witcher 4 narrative director Philipp Weber explains how Cyberpunk 2077's approach to character building and interactive scenes is influencing the new fantasy installment."
+ },
+ "https://80.lv/articles/creating-intricate-lifelike-texturing-on-a-sad-ogre-using-zbrush-substance-3d-painter": {
+  "zh_title": "用 ZBrush 与 Substance 3D Painter 为悲伤食人魔做细腻逼真的贴图",
+  "zh_oneliner": "Gino Kolling 分享悲伤食人魔的创意来源，讲解如何用 PolyPaint 与 Smart Materials 做贴图，以及他为何偏好避开三点布光。",
+  "en_title": "Creating Intricate & Lifelike Texturing on a Sad Ogre Using ZBrush & Substance 3D Painter",
+  "en_oneliner": "Gino Kolling discusses the idea behind his sad ogre, how he used PolyPaint and Smart Materials for texturing, and why he prefers to avoid three-point lighting."
+ },
+ "https://dev.to/zuldeidra/i-built-zuldeidra-tank-a-battletraining-bot-that-survived-100-ranked-sets-1glg": {
+  "zh_title": "我做了一个 battle.training 机器人 zuldeidra-tank，撑过了 100 场排位对局",
+  "zh_oneliner": "作者记录为 battle.training 竞技场开发机器人 zuldeidra-tank 并完成 100 场排位对局的过程，并披露该文属于付费悬赏推广活动。",
+  "en_title": "I built zuldeidra-tank, a battle.training bot that survived 100 ranked sets",
+  "en_oneliner": "The author documents building the zuldeidra-tank bot for the battle.training arena through 100 ranked sets, disclosing that the post is part of a paid bounty campaign."
+ },
+ "https://www.gameres.com/901203895.html": {
+  "zh_title": "BOE（京东方）携手腾竞体育成为 2027 VCT CN 官方合作伙伴，ADS Pro 原生千帧技术获赛事唯一认证首选",
+  "zh_oneliner": "京东方与腾竞体育达成合作，其 ADS Pro 原生千帧显示技术成为 2027 VCT CN 赛事唯一认证显示方案。",
+  "en_title": "BOE partners with TJ Sports as official partner for 2027 VCT CN, with ADS Pro native kilohertz display certified as the event's sole choice",
+  "en_oneliner": "BOE has partnered with TJ Sports for the 2027 VCT CN, with its ADS Pro native kilohertz display technology certified as the tournament's sole display solution."
  }
 }
