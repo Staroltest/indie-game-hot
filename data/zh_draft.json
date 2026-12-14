@@ -55966,5 +55966,71 @@
   "zh_oneliner": "Nintendo Life 实测 Playtonic 为 Switch 2 准备的终极版升级，称其在性能模式下提升明显。",
   "en_title": "Video: Here's How Yooka-Laylee And The Impossible Lair Performs On Switch 2",
   "en_oneliner": "Nintendo Life tests Playtonic's Definitive Edition upgrade for Switch 2 and finds a clear step up in performance modes."
+ },
+ "https://mobilegamer.biz/scopely-has-quietly-bought-a-stake-in-godforge-maker-fateless": {
+  "zh_title": "Scopely 悄然入股《Godforge》开发商 Fateless",
+  "zh_oneliner": "公司文件显示，《Monopoly Go》厂商 Scopely 以约 1400 万美元拿下 Fateless 约 22% 股份并附带优先收购权，对想引入战略投资的独立团队是个可参考的条款样本。",
+  "en_title": "Scopely has quietly bought a stake in Godforge maker Fateless",
+  "en_oneliner": "Company filings suggest Monopoly Go maker Scopely paid about $14 million for roughly 22% of Fateless plus a first-refusal option, a useful term-sheet reference for indie teams considering strategic investment."
+ },
+ "https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review": {
+  "zh_title": "游戏行业能从《GTA 6》学到什么？｜年度回顾",
+  "zh_oneliner": "这篇年度回顾复盘《GTA 6》今年对整个行业的冲击，讨论其发行规模与营销打法给其他团队排期和宣发带来的启示。",
+  "en_title": "What lessons should the games industry take from GTA 6? | Year in Review",
+  "en_oneliner": "This year-in-review piece looks back at GTA 6's impact on the wider industry and what its launch scale and marketing approach mean for other teams' scheduling and promotion."
+ },
+ "https://dev.to/yang_rocky_2ac2041abd9a8c/eliminating-mobile-cls-022-to-00000-and-query-parameter-crawl-traps-across-26-offline-browser-3d9": {
+  "zh_title": "把 26 款离线浏览器逻辑谜题的移动端 CLS 从 0.22 降到 0，并堵住查询参数抓取陷阱",
+  "zh_oneliner": "作者复盘多款浏览器谜题站扩张后，迟加载的棋盘如何拉高移动端布局偏移，以及如何一并处理带参数页面被重复抓取的问题。",
+  "en_title": "Eliminating Mobile CLS (0.22 to 0.0000) and Query-Parameter Crawl Traps Across 26 Offline Browser Logic Puzzles",
+  "en_oneliner": "A post-mortem on how late-loading boards pushed mobile layout shift up as a browser puzzle site grew, and how the author also tackled duplicate crawling of parameterised pages."
+ },
+ "https://dev.to/sierrat2011/html-element-252p": {
+  "zh_title": "HTML 元素",
+  "zh_oneliner": "作者受 Chrome 断网小恐龙游戏启发，记录自己摸索做一款离线浏览器游戏的入门过程。",
+  "en_title": "HTML element",
+  "en_oneliner": "Inspired by Chrome's offline Dino game, the author documents their first steps toward building an offline browser game."
+ },
+ "https://dev.to/yang_rocky_2ac2041abd9a8c/shipping-a-365-species-wildlife-deduction-game-with-163-field-recordings-instant-mobile-427h": {
+  "zh_title": "上线一款含 365 个物种、163 段野外录音的野生动物推理游戏：移动端首猜即达且不用 :has() CSS",
+  "zh_oneliner": "这篇开发复盘讲每日推理游戏如何在手机首屏三秒内让玩家做出第一次猜测，并兼顾物种与录音素材的加载体验。",
+  "en_title": "Shipping a 365-Species Wildlife Deduction Game With 163 Field Recordings, Instant Mobile First-Guess UX & Zero :has() CSS",
+  "en_oneliner": "A development post-mortem on getting mobile players to their first guess within three seconds while keeping species data and field recordings loading smoothly."
+ },
+ "https://www.gameanalytics.com/blog/liveops-strategies-for-f2p-games": {
+  "zh_title": "游戏 LiveOps 是什么？免费游戏的运营策略 — GameAnalytics",
+  "zh_oneliner": "GameAnalytics 系统梳理 LiveOps 的日常运作、该盯的关键指标，以及免费游戏里活动如何规划、测试和调优。",
+  "en_title": "What is LiveOps in games? Strategies for F2P games — GameAnalytics",
+  "en_oneliner": "GameAnalytics walks through how LiveOps runs day to day, which KPIs to watch, and how to plan, test and tune live events in free-to-play games."
+ },
+ "https://dev.to/z50234/opengl-vs-directx-normal-maps-fixing-inverted-green-channels-and-banding-in-pbr-pipelines-2k83": {
+  "zh_title": "OpenGL 与 DirectX 法线贴图差异：修复 PBR 流程中绿通道反转与色带问题",
+  "zh_oneliner": "文章解释法线贴图换到 Unreal Engine 或 Blender 后凹凸方向反转的原因，并给出在 PBR 管线里修正绿通道与色带的做法。",
+  "en_title": "OpenGL vs DirectX Normal Maps: Fixing Inverted Green Channels and Banding in PBR Pipelines",
+  "en_oneliner": "The article explains why normal maps can flip their relief when moved into Unreal Engine or Blender, and how to fix green-channel inversion and banding in a PBR pipeline."
+ },
+ "https://dev.to/oscarinusz/i-built-15-free-browser-tools-60-no-ai-cc0-game-assets-for-indie-devs-zero-sign-up-1238": {
+  "zh_title": "我为独立开发者做了 15 个免费浏览器工具和 60 多份无 AI 的 CC0 游戏素材（免注册）",
+  "zh_oneliner": "作者把切精灵图、预览地牢瓦片地图、测音频循环接缝等常用小工具做成免注册的免费网页版，并附一批可自由使用的 CC0 素材。",
+  "en_title": "I Built 15 Free Browser Tools & 60+ No-AI CC0 Game Assets for Indie Devs (Zero Sign-Up)",
+  "en_oneliner": "The author turned everyday utilities like spritesheet slicing, dungeon tilemap previews and audio-loop seam checks into free no-sign-up web tools, alongside a batch of freely usable CC0 assets."
+ },
+ "https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios": {
+  "zh_title": "Women-Led Games 推出面向女性主导工作室的资助，最高 2 万美元",
+  "zh_oneliner": "该新资助计划向女性主导的开发团队提供 5000 到 2 万美元支持，意在提升女性在游戏行业中的占比。",
+  "en_title": "Women-Led Games launches grants of up to $20,000 for women-led studios",
+  "en_oneliner": "The new grant programme offers women-led development teams between $5,000 and $20,000, aiming to increase women's representation in the games industry."
+ },
+ "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games": {
+  "zh_title": "任天堂疑似更新 eShop 指南，封禁低投入的山寨游戏",
+  "zh_oneliner": "任天堂正收紧 eShop 审核，瞄准那些明显缺乏充分审查与品控的低质量游戏，准备上架的团队需留意新的质量门槛。",
+  "en_title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
+  "en_oneliner": "Nintendo is tightening eShop review against low-quality games that show an apparent lack of review and quality control, a quality bar teams planning a release should note."
+ },
+ "https://dev.to/inkandchoice/memory-for-generative-fiction-rolling-summaries-vs-everything-else-we-tried-2dn2": {
+  "zh_title": "生成式小说的记忆：滚动摘要与我们试过的其他方案对比",
+  "zh_oneliner": "作者复盘 AI 互动小说里比生成质量更棘手的记忆问题，对比滚动摘要等几种让故事记住玩家此前选择的做法。",
+  "en_title": "\"Memory for generative fiction: rolling summaries vs. everything else we tried\"",
+  "en_oneliner": "The author revisits memory as the hard problem in AI interactive fiction, comparing rolling summaries with other ways of keeping a story aware of earlier player choices."
  }
 }
