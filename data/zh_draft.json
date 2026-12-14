@@ -56350,5 +56350,23 @@
   "zh_oneliner": "Fortnite 新赛季里玩家到处怀疑内容是 AI 生成的，Epic 高层的回应又火上浇油，这场信任危机值得使用生成式 AI 的开发者警惕。",
   "en_title": "Paranoia Over AI Is Eating Fortnite Alive",
   "en_oneliner": "Fortnite players now see AI everywhere in the new season, and Epic's leadership response is making the trust crisis worse, a cautionary tale for developers using generative AI."
+ },
+ "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years": {
+  "zh_title": "《Spyro: A Realm Beyond》开发者称未用 AI，靠多年默契两年做完",
+  "zh_oneliner": "Toys For Bob 把新作开发周期压到约两年，团队把速度归功于长期共事形成的配合，并强调没有借助 AI，对想提速的独立团队是个组织层面的参照。",
+  "en_title": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
+  "en_oneliner": "Toys For Bob kept the new game's development cycle to about two years, crediting long-standing team chemistry rather than AI, an organizational reference point for indie teams hoping to move faster."
+ },
+ "https://unity.com/blog/stefanie-family-game-unity-spark": {
+  "zh_title": "Stefanie 用 Unity Spark 把自己的意大利裔美国家庭做进了游戏",
+  "zh_oneliner": "她把热闹的家庭日常和周日酱汁等细节做成一款表亲们能一起玩、还能继续添内容的游戏，展示了 Unity Spark 做个人题材小游戏的玩法。",
+  "en_title": "Stefanie put her Italian-American family in a video game with Unity Spark",
+  "en_oneliner": "She turned lively family routines, Sunday sauce included, into a game her cousins can play and keep adding to, showing how Unity Spark can support a small, personal game."
+ },
+ "https://dev.to/museboricua/i-built-a-tank-bot-that-outrates-the-house-starter-coquicommander-on-battletraining-1jh7": {
+  "zh_title": "我做了一个坦克机器人，评分超过了官方入门机器人：battle.training 上的 coquicommander",
+  "zh_oneliner": "作者复盘了一个 AI 坦克机器人的编队、寻路、集火与补给逻辑，并用上百场排位成绩说明它如何超过平台自带的入门机器人。",
+  "en_title": "I built a tank bot that outrates the house starter: coquicommander on battle.training",
+  "en_oneliner": "The author breaks down an AI tank bot's squad composition, pathfinding, focus fire and resupply logic, using over a hundred ranked sets to show how it overtook the platform's starter bot."
  }
 }
