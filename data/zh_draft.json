@@ -55024,5 +55024,53 @@
   "zh_oneliner": "Cocos 论坛开发者吐槽新 AI 模型让管理层萌生抛开编辑器、全靠 AI 复刻游戏的想法，引发同行讨论。",
   "en_title": "Anxiety Brought by 6.3 Astra",
   "en_oneliner": "A developer on the Cocos forum worries that a new AI model has management considering dropping the editor and letting AI replicate games wholesale, sparking discussion among peers."
+ },
+ "http://www.gamelook.com.cn/2026/12/608602": {
+  "zh_title": "“有六投六”GTA6横扫TGA颁奖礼，《影之刃零》《燕云》武侠双喜临门",
+  "zh_oneliner": "GameLook 复盘 TGA 2026 的颁奖结果：GTA6 提名的奖项全部拿下，《影之刃零》与《燕云》两款国产武侠游戏也各有斩获。",
+  "en_title": "Six for Six: GTA 6 Sweeps the TGA Awards, With Wins Also for Chinese Wuxia Titles Phantom Blade Zero and Where Winds Meet",
+  "en_oneliner": "GameLook recaps the TGA 2026 results: GTA 6 won every award it was nominated for, and the Chinese wuxia games Phantom Blade Zero and Where Winds Meet also took home honours."
+ },
+ "https://dev.to/_0f238580f03dfe40f07e8b/ghost-inputs-and-the-two-player-keyboard-4i1n": {
+  "zh_title": "幽灵输入与双人同键盘",
+  "zh_oneliner": "本地双人同键盘游戏常因切换标签页丢失 keyup 事件而让按键卡死，文章给出用 Set 记录按住的键、并在窗口失焦或页面隐藏时清空状态的修复方法。",
+  "en_title": "Ghost inputs and the two-player keyboard",
+  "en_oneliner": "Local two-player keyboard games often get stuck keys when a tab switch swallows the keyup event; this post fixes it by tracking held keys in a Set and clearing that state whenever the window loses focus or the page is hidden."
+ },
+ "https://dev.to/woojinlim530/generating-30-pbr-3d-props-glb-obj-in-33-mins-on-colab-l4-gemini-31-hunyuan3d-2-33hb": {
+  "zh_title": "在 Colab L4 上 33 分钟生成 30 个 PBR 3D 道具（.GLB + .OBJ）：Gemini 3.1 + Hunyuan3D-2 造型/上色与 Trimesh",
+  "zh_oneliner": "作者拆解了一条在单张 Colab L4 上跑通的自动化管线：先用 Gemini 生成干净的四分之三视角概念图，再经 Hunyuan3D-2 重建与上色，约 33 分钟产出 30 个风格统一的赛博朋克 PBR 道具，并记录了两次依赖与 API 故障的修复过程。",
+  "en_title": "Generating 30 PBR 3D Props (.GLB + .OBJ) in 33 Mins on Colab L4: Gemini 3.1 + Hunyuan3D-2 Shape/Paint & Trimesh",
+  "en_oneliner": "A breakdown of an automated pipeline run on a single Colab L4: Gemini first produces clean three-quarter-view concept images, then Hunyuan3D-2 handles reconstruction and painting, yielding 30 stylistically consistent cyberpunk PBR props in about 33 minutes, including fixes for two dependency and API breakages along the way."
+ },
+ "https://dev.to/noseblackheadgame/asmr-pop-sounds-with-zero-audio-files-synthesizing-squeaks-pops-and-peels-with-the-web-audio-api-3kcp": {
+  "zh_title": "零音频文件的 ASMR 挤压声：用 Web Audio API 合成吱吱声、爆裂声与撕拉声",
+  "zh_oneliner": "一款浏览器小游戏不打包任何音频文件，全部音效用 Web Audio API 的振荡器、噪声与滤波器实时合成，既省体积又能让每次触发的音高与时长随机变化，文中附有可直接粘贴试玩的代码片段。",
+  "en_title": "ASMR pop sounds with zero audio files: synthesizing squeaks, pops and peels with the Web Audio API",
+  "en_oneliner": "A browser game ships no audio files at all, synthesizing every sound live with Web Audio API oscillators, noise and filters, which saves download weight and lets pitch and duration vary on each trigger, with paste-and-try code snippets included."
+ },
+ "https://dev.to/_0f238580f03dfe40f07e8b/the-five-questions-a-browser-game-page-must-answer-2kkn": {
+  "zh_title": "浏览器游戏页面必须回答的五个问题",
+  "zh_oneliner": "玩家点开浏览器游戏页面前想先确认五件事：是否免费、要不要账号、用什么按键、能否双人玩、页面空白怎么办，文章主张把这些答案连同核查日期与故障排查一起放在首屏说清。",
+  "en_title": "The five questions a browser-game page must answer",
+  "en_oneliner": "Before clicking play, browser-game visitors want five answers — whether it is free, whether an account is needed, which keys to use, whether two people can play, and what to do if the page stays blank — and this post argues for putting those answers, a check date and a failure path above the fold."
+ },
+ "https://www.gameres.com/901203886.html": {
+  "zh_title": "免费高品质PC游戏的新标杆，《Warframe》Tau星系登顶Steam全球畅销榜TOP1",
+  "zh_oneliner": "《星际战甲》陶星系年度版本全平台免费上线后登顶 Steam 全球热销榜，并拿到 TGA 最佳社区支持提名，长线运营加免费大版本更新的打法值得独立团队参考。",
+  "en_title": "A New Benchmark for Free, High-Quality PC Games: Warframe's Tau System Tops Steam's Global Best-Sellers",
+  "en_oneliner": "Warframe's Tau annual update launched free on all platforms, topped Steam's global best-sellers chart and earned a TGA Best Community Support nomination — a long-term live-service playbook indie teams can learn from."
+ },
+ "https://www.gameres.com/901203885.html": {
+  "zh_title": "八位堂杯·街霸同盟赛圆满收官，格斗游戏的光芒属于每一份热爱",
+  "zh_oneliner": "历时八个月的八位堂杯街霸同盟赛在深圳收官，用多元赛制和线下嘉年华把门槛降到普通玩家也能参与，是外设品牌与格斗游戏社区共办赛事的一个样本。",
+  "en_title": "8BitDo Cup Street Fighter Alliance Tournament Wraps Up: Fighting Games Belong to Everyone Who Loves Them",
+  "en_oneliner": "The eight-month 8BitDo Cup Street Fighter alliance tournament closed in Shenzhen, using varied formats and an offline carnival to welcome casual players — a sample of how a peripherals brand can co-run events with a fighting-game community."
+ },
+ "https://www.gameres.com/901203884.html": {
+  "zh_title": "当一家网咖全场换上雷鸟25Q6A Pro，开业赛成了最好的产品提亚",
+  "zh_oneliner": "一家电竞网咖开业时全场换上雷鸟 25Q6A Pro 显示器并举办无畏契约精英赛，用真实比赛场景让选手和观众体验 360Hz 高刷与 QD-MiniLED 的暗部表现，成了硬件种草的现场案例。",
+  "en_title": "When an Internet Café Fitted Every Seat With the Thunderbird 25Q6A Pro, Its Opening Tournament Became the Best Product Pitch",
+  "en_oneliner": "An esports café fitted every seat with Thunderbird 25Q6A Pro monitors for its opening Valorant tournament, letting players and spectators feel the 360Hz refresh rate and QD-MiniLED shadow detail in real matches — a live hardware-marketing case study."
  }
 }
