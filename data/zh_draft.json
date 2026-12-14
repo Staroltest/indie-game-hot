@@ -55498,5 +55498,29 @@
   "zh_oneliner": "开发商 Fenris Creations 确认第三方入侵暴露了玩家邮箱等账号信息，并提醒玩家开启双重验证、警惕钓鱼攻击。",
   "en_title": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing",
   "en_oneliner": "Developer Fenris Creations confirmed that a third party accessed player account information including email addresses, and urged players to enable two-factor authentication and watch for phishing."
+ },
+ "https://dev.to/sergiuszbuilds/i-built-a-murder-mystery-logic-puzzle-the-hard-part-was-proving-every-case-has-exactly-one-answer-n31": {
+  "zh_title": "我做了一款谋杀谜案逻辑解谜游戏，难点是证明每个案件只有一个答案",
+  "zh_oneliner": "独立开发者 Sergei 分享 Whoozy 的案件生成思路：生成后由引擎枚举全部解法，只有恰好唯一解的案件才会被采用，避免玩家找到另一组合理解法却被判错。",
+  "en_title": "I built a murder mystery logic puzzle. The hard part was proving every case has exactly one answer",
+  "en_oneliner": "Solo developer Sergei explains how Whoozy generates its cases: after generation, the engine enumerates every solution and only accepts a case with exactly one, so players are never marked wrong for finding another valid answer."
+ },
+ "https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-scopely-nexon-roblox-apple-sciplay-applovin-and-more": {
+  "zh_title": "人事速递：Scopely、Nexon、Roblox、Apple、SciPlay、AppLovin 等公司的人员变动与晋升",
+  "zh_oneliner": "MobileGamer.biz 的年末人事汇总，梳理多家手游公司以及 Twin Harbour、Hutch、King 等团队的招聘与任命动态。",
+  "en_title": "Jobs digest: moves and promotions at Scopely, Nexon, Roblox, Apple, SciPlay, AppLovin, more",
+  "en_oneliner": "MobileGamer.biz's final jobs round-up of the year covers hiring and appointment moves at several mobile game companies, including Twin Harbour, Hutch and King."
+ },
+ "https://dev.to/__e04c15/igra-46oe": {
+  "zh_title": "游戏：一份废弃商场夜班恐怖游戏的设定稿",
+  "zh_oneliner": "一份俄语游戏设定稿，描绘玩家在 2011 年关闭的商场里值夜班，靠监控、卷帘门和有限电力躲避五种夜间生物。",
+  "en_title": "GAME: a design draft for an abandoned-mall night-shift horror game",
+  "en_oneliner": "A Russian-language game design draft in which the player works the night shift in a mall closed since 2011, using cameras, shutters and limited power to avoid five nocturnal creatures."
+ },
+ "https://dev.to/studioashbell/the-ultimate-cutscenes-move-now-and-every-area-boss-in-another-tower-gets-its-own-ending-5f80": {
+  "zh_title": "Ashbell 终极技能过场动起来了，Another Tower 每个区域 Boss 都有专属结局",
+  "zh_oneliner": "开发日志介绍把静态终极技能插画拆成图层做成三秒动态过场的做法，并为 Another Tower 的四个区域 Boss 与通关结局新增各三张的击败演出插画。",
+  "en_title": "The ultimate cutscenes move now, and every area boss in Another Tower gets its own ending",
+  "en_oneliner": "A devlog on turning static ultimate illustrations into three-second layered moving cutscenes, alongside new three-illustration defeat scenes for Another Tower's four area bosses and its clear ending."
  }
 }
