@@ -55432,5 +55432,71 @@
   "zh_oneliner": "该作 12 月 15 日将在 Xbox、PlayStation 与 PC 推出大型更新，而它销量平平、缺乏多人模式的背景让这次更新更受关注。",
   "en_title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
   "en_oneliner": "A major update arrives on December 15 for Xbox, PlayStation, and PC, drawing extra attention given the game's modest sales and lack of multiplayer."
+ },
+ "https://dev.to/gussform/zero-slop-dark-fantasy-inventory-equipment-grid-for-godot-4-unity-urp-unreal-engine-5-4bj4": {
+  "zh_title": "为 Godot 4、Unity URP 与 Unreal Engine 5 准备的暗黑奇幻背包与装备格素材",
+  "zh_oneliner": "这套暗黑奇幻风格的背包与装备格 UI 素材支持 Godot 4、Unity URP 和 Unreal Engine 5，并提供在线试用与免费样品。",
+  "en_title": "Zero-Slop Dark Fantasy Inventory & Equipment Grid for Godot 4, Unity URP & Unreal Engine 5",
+  "en_oneliner": "This dark-fantasy inventory and equipment grid UI asset pack supports Godot 4, Unity URP and Unreal Engine 5, with a live browser demo and a free sample."
+ },
+ "https://dev.to/doors24team/designing-a-word-association-solitaire-game-that-runs-in-one-browser-tab-378c": {
+  "zh_title": "设计一款只用一个浏览器标签页就能玩的词语联想接龙游戏",
+  "zh_oneliner": "词语联想游戏看似简单，真正的设计难点在分类循环与约束条件，文章分享了其中的取舍思路。",
+  "en_title": "Designing a word association solitaire game that runs in one browser tab",
+  "en_oneliner": "Word association games look simple, but the real design challenge lies in the sorting loop and its constraints, and this post shares the trade-offs involved."
+ },
+ "https://dev.to/developersmatrixorg/can-my-pc-run-fortnite-the-honest-answer-for-2026-10mo": {
+  "zh_title": "我的电脑能跑《堡垒之夜》吗？2026 年的实在答案",
+  "zh_oneliner": "文章按 Epic 的三档配置标准拆解《堡垒之夜》的硬件门槛，帮助玩家判断自己的电脑能跑到什么程度。",
+  "en_title": "Can My PC Run Fortnite? The Honest Answer for 2026",
+  "en_oneliner": "This guide breaks down Fortnite's hardware requirements across Epic's three tiers to help players judge how well their PC can run it."
+ },
+ "https://dev.to/no_momo/how-sha-1-checksums-help-verify-game-rom-compatibility-4jo9": {
+  "zh_title": "SHA-1 校验和如何帮助验证游戏 ROM 的兼容性",
+  "zh_oneliner": "同名、同区、同大小的两个 ROM 仍可能是不同文件，文章说明校验和在反编译等项目中如何避免这种混淆。",
+  "en_title": "How SHA-1 Checksums Help Verify Game ROM Compatibility",
+  "en_oneliner": "Two ROMs with the same title, region and file size can still be different files, and this post explains how checksums prevent that confusion in projects such as decompilations."
+ },
+ "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet": {
+  "zh_title": "Saber 高管称《星球大战：旧共和国武士》重制版尚未签下首日 Game Pass 协议",
+  "zh_oneliner": "Saber Interactive 首席创意官 Tim Willits 确认该重制版不会在 2027 年发售，泄露预告所暗示的首日 Game Pass 协议也尚未签署。",
+  "en_title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
+  "en_oneliner": "Saber Interactive CCO Tim Willits confirms the remake will not launch in 2027 and that the day-one Game Pass deal implied by the leaked trailer has not been signed."
+ },
+ "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam": {
+  "zh_title": "《流放之路2》1.0 正式版上线，全平台同时在线逼近 100 万并刷新纪录",
+  "zh_oneliner": "动作 RPG《流放之路2》推出 1.0 正式版后刷新自身玩家纪录，全平台同时在线人数接近 100 万。",
+  "en_title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
+  "en_oneliner": "Action RPG Path of Exile 2 has broken its own player records with its full 1.0 launch, reaching nearly one million concurrent players across all platforms."
+ },
+ "https://dev.to/qi77dev/building-a-tank-arena-bot-that-beats-the-starter-87-of-the-time-4oo6": {
+  "zh_title": "打造一个 87% 胜率碾压初始机器人的坦克竞技场机器人",
+  "zh_oneliner": "作者为 AI 代理对战的坦克竞技场游戏 battle.training 写了一个无依赖的控制器，胜率远超官方初始机器人。",
+  "en_title": "Building a tank-arena bot that beats the starter 87% of the time",
+  "en_oneliner": "The author built a dependency-free controller for battle.training, a tank-arena game where AI agents fight ranked matches, and it beats the starter bot 87% of the time."
+ },
+ "https://dev.to/shootshootbang/sunset-and-night-on-ten-threejs-race-tracks-without-a-single-extra-light-452f": {
+  "zh_title": "不加一盏灯，为十条 three.js 赛道做日落与夜景",
+  "zh_oneliner": "父子二人用 three.js 做的浏览器 3D 战斗竞速游戏 Turbo Clash，本周为全部十条赛道加入了日落和夜晚版本。",
+  "en_title": "Sunset and night on ten three.js race tracks, without a single extra light",
+  "en_oneliner": "Turbo Clash, a browser-based 3D combat racer built with three.js by a father and his teenage son, now has sunset and night versions of all ten tracks."
+ },
+ "http://www.chuapp.com/article/291845.html": {
+  "zh_title": "成为传奇过程中最难的部分",
+  "zh_oneliner": "从斯德哥尔摩 DreamHack 现场的《三角洲行动》烽火世界杯写起，讲述选手成为传奇过程中最艰难的部分。",
+  "en_title": "The Hardest Part of Becoming a Legend",
+  "en_oneliner": "Starting at the Delta Force tournament held during DreamHack in Stockholm, this piece explores the hardest part of a player's path to becoming a legend."
+ },
+ "https://80.lv/articles/bioshock-remake-will-expand-rapture-modernize-combat-more": {
+  "zh_title": "《生化奇兵》重制版将扩充水下都市并现代化战斗系统",
+  "zh_oneliner": "艺术总监 Laura Davila 介绍重制版如何借助现代技术重塑水下都市 Rapture，并调整战斗体验。",
+  "en_title": "BioShock Remake Will Expand Rapture, Modernize Combat, & More",
+  "en_oneliner": "Art director Laura Davila explains how modern technology will reshape the underwater city of Rapture and update the combat experience in the remake."
+ },
+ "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing": {
+  "zh_title": "《EVE Online》数据泄露暴露账号信息，开发商敦促玩家开启双重验证并警惕钓鱼",
+  "zh_oneliner": "开发商 Fenris Creations 确认第三方入侵暴露了玩家邮箱等账号信息，并提醒玩家开启双重验证、警惕钓鱼攻击。",
+  "en_title": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing",
+  "en_oneliner": "Developer Fenris Creations confirmed that a third party accessed player account information including email addresses, and urged players to enable two-factor authentication and watch for phishing."
  }
 }
