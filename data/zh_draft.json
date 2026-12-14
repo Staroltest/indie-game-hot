@@ -55846,5 +55846,35 @@
   "zh_oneliner": "Rice Games 这款把学日语融入机制的 JRPG 将在 eShop 推出免费试玩，被称作内容扎实的入门体验。",
   "en_title": "Language-Learning Dungeon Crawler 'Shujinkou' Gets A Switch Demo Today",
   "en_oneliner": "Rice Games' dungeon-crawling JRPG that teaches Japanese through its mechanics gets a free eShop demo, described as a substantial introduction."
+ },
+ "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant": {
+  "zh_title": "Remedy 每款游戏为何都如此不同，《Control》与续作之间其实暗藏一条主线",
+  "zh_oneliner": "文章梳理 Remedy 作品风格多变背后的创作逻辑，并指出《Control》与《Control Resonant》之间的联系比表面看起来更深。",
+  "en_title": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
+  "en_oneliner": "The piece unpacks the creative logic behind Remedy's ever-changing style and argues that Control and Control Resonant are more closely connected than they first appear."
+ },
+ "https://dev.to/sandeep-16-sf/racentra-open-call-for-developers-2al7": {
+  "zh_title": "RACENTRA 独立竞速项目公开招募开发者参与共创",
+  "zh_oneliner": "一款浏览器竞速游戏项目正通过社区协作扩充团队，探索车辆机制、赛道环境与互动玩法。",
+  "en_title": "🏁 RACENTRA — OPEN CALL FOR DEVELOPERS",
+  "en_oneliner": "A browser-based racing game project is growing its team through community collaboration, exploring vehicle mechanics, racing environments and interactive gameplay."
+ },
+ "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher": {
+  "zh_title": "《巫师4》希里演员谈冒名顶替综合征，称这与希里成为猎魔人的成长之路颇为契合",
+  "zh_oneliner": "希里的演员分享了自己面对角色时的自我怀疑，并认为这种感受正好呼应希里走向猎魔人身份的过程。",
+  "en_title": "Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'",
+  "en_oneliner": "Ciri's actor opens up about her self-doubt in the role and says it mirrors Ciri's own journey toward becoming a Witcher."
+ },
+ "https://dev.to/adolphchengdrgb/how-i-built-a-zero-backend-interactive-mission-checklist-for-gta-6-chapter-1-using-vanilla-js--j": {
+  "zh_title": "用原生 JS 与 localStorage 打造零后端 GTA 6 第一章互动任务清单",
+  "zh_oneliner": "作者复盘了如何不用后端、仅靠原生 JavaScript 与本地存储，做一个可追踪主线任务与永久错过要素的互动清单工具。",
+  "en_title": "How I Built a Zero-Backend Interactive Mission Checklist for GTA 6 Chapter 1 Using Vanilla JS & localStorage",
+  "en_oneliner": "The author walks through building a backend-free interactive checklist with vanilla JavaScript and local storage to track main missions and permanently missable items."
+ },
+ "https://gamedev.net/blogs/entry/2298842-how-much-of-a-photograph-should-a-player-have-to-clean": {
+  "zh_title": "应该让玩家把一张照片擦到多干净才算完成？",
+  "zh_oneliner": "一篇游戏设计随笔以侦探擦拭旧照片为例，探讨任务完成度判定与玩家自由探索之间的取舍。",
+  "en_title": "How much of a photograph should a player have to clean?",
+  "en_oneliner": "A game design essay uses a detective dusting off an old photograph to explore the trade-off between completion checks and player freedom."
  }
 }
