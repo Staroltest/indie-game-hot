@@ -56398,5 +56398,29 @@
   "zh_oneliner": "讲述《半条命 2》开发史的《Raising the Bar》将于 2027 年推出更新版，新增 Gabe Newell 的序言以及关于第一、二章的新内容。",
   "en_title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
   "en_oneliner": "Raising the Bar, the book chronicling Half-Life 2's development, returns in 2027 in an updated edition with a new foreword by Gabe Newell and new material on Episodes One and Two."
+ },
+ "https://dev.to/inkandchoice/we-measured-what-compressed-memory-loses-and-the-casualties-are-exactly-what-the-plot-stands-on-56ah": {
+  "zh_title": "我们实测了压缩记忆会丢什么——丢掉的恰恰是撑起剧情的东西",
+  "zh_oneliner": "一篇带数据的实测，量化滚动摘要等记忆压缩方案在叙事游戏中会遗失哪些关键信息，对做 AI 叙事系统的开发者有参考价值。",
+  "en_title": "We measured what compressed memory loses — and the casualties are exactly what the plot stands on",
+  "en_oneliner": "A data-backed test quantifying what rolling summaries and other memory-compression schemes lose in narrative games, useful for developers building AI storytelling systems."
+ },
+ "https://dev.to/arvinsoltanimotlagh/what-i-learned-building-a-daily-sports-trivia-game-on-my-own-2l22": {
+  "zh_title": "我一个人做每日体育问答游戏学到的事",
+  "zh_oneliner": "独立开发者复盘自研 iPhone 每日体育问答游戏 Rally 的过程，谈如何用每日一局和好友比分留住玩家。",
+  "en_title": "What I learned building a daily sports trivia game on my own",
+  "en_oneliner": "An indie developer looks back on building Rally, a daily sports trivia game for iPhone, and how a once-a-day round plus friend score comparisons keep players coming back."
+ },
+ "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players": {
+  "zh_title": "Lady Gaga 回应《巫师4》相关提问：我们真的很爱玩家",
+  "zh_oneliner": "PC Gamer 采访了将在《巫师4》中出演的 Lady Gaga，聊到她与游戏玩家的渊源。",
+  "en_title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
+  "en_oneliner": "PC Gamer interviews Lady Gaga, who will appear in The Witcher 4, about her connection with game players."
+ },
+ "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series": {
+  "zh_title": "《巫师4》的 Lady Gaga 已经玩过该系列，但她会不会在 CD Projekt Red 的 RPG 里唱歌还得再等等",
+  "zh_oneliner": "Eurogamer 报道 Lady Gaga 将在《巫师4》中饰演疑似核心反派，且她本人已是该系列玩家，是否献唱尚未揭晓。",
+  "en_title": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+  "en_oneliner": "Eurogamer reports that Lady Gaga will play an apparent central villain in The Witcher 4 and has already played the series, though whether she sings in it remains unknown."
  }
 }
