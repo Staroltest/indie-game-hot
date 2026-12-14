@@ -56152,5 +56152,23 @@
   "zh_oneliner": "作者记录了把 AI 生成的高面数模型减面到可进引擎的量级时，网格与贴图上踩到的坑。",
   "en_title": "An AI knight had 40,590 triangles. Here's what broke when I cut it to 2,500 published: false",
   "en_oneliner": "The author documents what broke in the mesh and textures when decimating an AI-generated high-poly model down to an engine-ready triangle count."
+ },
+ "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027": {
+  "zh_title": "新游戏展示活动 Discovery Games Week 将于 2027 年 2 月举行",
+  "zh_oneliner": "2027 年 2 月 Steam 新品节取消后，新设立的 Discovery Games Week 为开发者提供了一个展示未发售游戏的替代舞台。",
+  "en_title": "New games showcase Discovery Games Week to take place in February 2027",
+  "en_oneliner": "With February 2027's Steam Next Fest cancelled, the newly established Discovery Games Week gives developers an alternative stage to showcase upcoming games."
+ },
+ "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down": {
+  "zh_title": "转向 Web3 与 NFT 后，《Power Rangers: Battle for the Grid》开发商 nWay 宣布关停",
+  "zh_oneliner": "nWay 首席执行官在 LinkedIn 上宣布公司关停，这家格斗游戏开发商此前曾转向 Web3 游戏与 NFT 方向。",
+  "en_title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
+  "en_oneliner": "nWay's CEO announced the shutdown on LinkedIn, closing the fighting-game developer after its earlier pivot to Web3 gaming and NFTs."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop": {
+  "zh_title": "任天堂发布新规，打击低质量的“eSlop”游戏",
+  "zh_oneliner": "任天堂更新了 Switch eShop 的平台规则，旨在遏制大量依赖生成式 AI 的低质量劣质游戏涌入商店。",
+  "en_title": "Nintendo Publishes New Guidelines To Crack Down On Low-Effort 'eSlop'",
+  "en_oneliner": "Nintendo has updated its Switch eShop platform rules to curb the flood of low-effort shovelware that often leans heavily on generative AI."
  }
 }
