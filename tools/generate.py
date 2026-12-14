@@ -2560,27 +2560,39 @@ def _norm_title(title):
     return t
 
 
+def _title_variants(it):
+    """条目的标题变体（中文译题 + 原题）归一化列表，去重保序。
+    2026-12-15 把关：同源同题重复发（GameDev.net GlimWorld 两帖原题完全
+    相同）因两次翻译译题略异绕过去重、占热点榜两席，故原题也要参与比较。"""
+    out = []
+    for t in (it.get("zh_title"), it.get("title")):
+        n = _norm_title(t)
+        if n and n not in out:
+            out.append(n)
+    return out
+
+
 def group_similar(items):
     """保守版同事件归组（B13）：只合并同一来源、同一天、标题归一化后相同
     或仅差后缀（短的是长的的前缀，且长度比 ≥0.8；归一化后至少 10 字）。
-    返回 [{main, extra:[...]}]，顺序不变；跨来源不合并。"""
+    中文译题与原题任一对命中即合并。返回 [{main, extra:[...]}]，
+    顺序不变；跨来源不合并。"""
     groups = []
     for it in items:
         pub = it["_pub"].astimezone(CST).date()
         key = (it.get("source_id", ""), pub)
-        norm = _norm_title(it.get("zh_title") or it["title"])
+        norms = [n for n in _title_variants(it) if len(n) >= 10]
         merged = False
-        if len(norm) >= 10:
+        if norms:
             for g in groups:
                 m = g["main"]
                 if (m.get("source_id", ""), m["_pub"].astimezone(CST).date()) != key:
                     continue
-                mnorm = _norm_title(m.get("zh_title") or m["title"])
-                if len(mnorm) < 10:
-                    continue
-                if norm == mnorm or (
+                mnorms = [n for n in _title_variants(m) if len(n) >= 10]
+                if any(norm == mnorm or (
                         (norm.startswith(mnorm) or mnorm.startswith(norm))
-                        and min(len(norm), len(mnorm)) / max(len(norm), len(mnorm)) >= 0.8):
+                        and min(len(norm), len(mnorm)) / max(len(norm), len(mnorm)) >= 0.8)
+                        for norm in norms for mnorm in mnorms):
                     g["extra"].append(it)
                     merged = True
                     break
@@ -2592,12 +2604,15 @@ def group_similar(items):
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增）：归一化标题一短一长、
     短者是长者的前缀且至少 10 字 -> 同一事件（如两家媒体同报 UE 5.9 预览）。
+    中文译题与原题任一对命中即算同题（2026-12-15 把关补原题比较）。
     只用于精选/热点/日报的取前 N 去重，时间线不受影响。"""
-    na = _norm_title(a.get("zh_title") or a["title"])
-    nb = _norm_title(b.get("zh_title") or b["title"])
-    if len(na) < 10 or len(nb) < 10:
-        return False
-    return na.startswith(nb) or nb.startswith(na)
+    for na in _title_variants(a):
+        if len(na) < 10:
+            continue
+        for nb in _title_variants(b):
+            if len(nb) >= 10 and (na.startswith(nb) or nb.startswith(na)):
+                return True
+    return False
 
 
 def dedup_topics(items):
