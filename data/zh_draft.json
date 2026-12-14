@@ -55222,5 +55222,23 @@
   "zh_oneliner": "文章解释线性混合蒙皮平均矩阵导致关节处网格塌陷的原理，并给出用 motor 混合替代的修法，适合做角色绑定的开发者。",
   "en_title": "Why Twisted Joints Pinch in Skinning, and How Blending Motors Fixes It",
   "en_oneliner": "An explanation of why linear blend skinning collapses meshes at twisted joints and how blending motors instead fixes it, useful for character rigging."
+ },
+ "https://www.gcores.com/articles/223476": {
+  "zh_title": "欢迎来到新联邦：《鸣潮》4.0版本前瞻小记",
+  "zh_oneliner": "机核受邀试玩《鸣潮》4.0版本新篇章，记录新联邦区域的西部荒野风貌与前瞻通讯公布的新内容。",
+  "en_title": "Welcome to the New Federation: A Preview of Wuthering Waves Version 4.0",
+  "en_oneliner": "Gcores previews the 4.0 update of Wuthering Waves, covering the western-frontier look of the New Federation region and what the version broadcast revealed."
+ },
+ "https://dev.to/saner_yan_8f4c566f7dced53/how-to-bind-a-custom-domain-playyourguildgg-cut-cross-region-game-server-ping-by-40-2026-4cbb": {
+  "zh_title": "如何绑定自定义域名（play.yourguild.gg）并将跨区游戏服务器延迟降低40%（2026）",
+  "zh_oneliner": "一篇联机服务器运维教程，讲解用自定义域名与SRV记录替代IP加端口，并给出降低跨区玩家延迟与UDP丢包的做法。",
+  "en_title": "How to Bind a Custom Domain (play.yourguild.gg) & Cut Cross-Region Game Server Ping by 40% (2026)",
+  "en_oneliner": "A multiplayer server operations guide covering custom domains with SRV records instead of raw IP and port, plus ways to cut cross-region ping and UDP packet loss."
+ },
+ "https://dev.to/seed_map_0edb4c28effd76e5/modelling-minecraft-structure-spacing-as-a-grid-a-small-python-exercise-12ei": {
+  "zh_title": "用网格模型理解 Minecraft 建筑间距：一个 Python 小练习",
+  "zh_oneliner": "用 Python 复现 Minecraft 按区域网格加随机偏移生成建筑的规则，解释种子地图为何能快速预测建筑位置。",
+  "en_title": "Modelling Minecraft Structure Spacing as a Grid: A Small Python Exercise",
+  "en_oneliner": "A Python exercise modelling how Minecraft places structures on a region grid with a random offset, explaining why seed maps can predict structure positions so quickly."
  }
 }
