@@ -55738,5 +55738,35 @@
   "zh_oneliner": "Daniel Hoss 创办的 GPU 渲染农场专攻 Blender Cycles，配套插件可在 Blender 内直接提交与监控渲染任务。",
   "en_title": "ProRender Cloud: GPU rendering for Blender Cycles artists and studios",
   "en_oneliner": "A GPU render farm focused on Blender Cycles, founded by Daniel Hoss, with an add-on to submit and monitor renders without leaving Blender."
+ },
+ "https://www.pocketgamer.biz/hot-five-playrix-reportedly-cutting-staff-infinity-nikkis-second-anniversary-and-uk-social-media-ban-excludes-games": {
+  "zh_title": "本周五大热点：Playrix 传出裁员、《无限暖暖》两周年、英国社交媒体禁令不含游戏",
+  "zh_oneliner": "PocketGamer.biz 汇总过去一周手游行业要闻，涵盖 Playrix 裁员传闻、《无限暖暖》两周年与英国社交媒体监管的适用范围。",
+  "en_title": "Hot Five: Playrix reportedly cutting staff, Infinity Nikki’s second anniversary, and UK social media ban excludes games",
+  "en_oneliner": "PocketGamer.biz rounds up the past week's mobile gaming stories, covering reported Playrix layoffs, Infinity Nikki's second anniversary, and the scope of the UK social media ban."
+ },
+ "https://dev.to/sandreigngame/building-a-persistent-real-time-strategy-world-that-runs-in-the-browser-42j2": {
+  "zh_title": "在浏览器里打造一个持久运行的即时战略世界",
+  "zh_oneliner": "开发者介绍免费 3D 即时战略 SANDREIGN 如何在浏览器与手机上共用一个持续存在的世界，玩家下线后基地与军队仍留在其中。",
+  "en_title": "Building a persistent real-time strategy world that runs in the browser",
+  "en_oneliner": "The developer explains how the free 3D RTS SANDREIGN runs one shared, persistent world across browsers and phones, where bases and armies remain after players log off."
+ },
+ "https://dev.to/skinsflipper/how-cs2-decides-where-a-skins-pattern-sits-porting-valves-random-stream-to-the-browser-5ain": {
+  "zh_title": "CS2 如何决定皮肤图案的位置：把 Valve 的随机流移植到浏览器",
+  "zh_oneliner": "SkinsFlipper 团队拆解单个 paint seed 整数如何决定 CS2 皮肤的外观，并分享把这套随机生成逻辑搬进浏览器 3D 预览的做法。",
+  "en_title": "How CS2 decides where a skin's pattern sits: porting Valve's random stream to the browser",
+  "en_oneliner": "The SkinsFlipper team breaks down how a single paint seed integer determines a CS2 skin's look, and how they ported that random generation into an in-browser 3D inspector."
+ },
+ "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train": {
+  "zh_title": "本周 PC 游戏：背着弹药工厂的机甲打外星群、在黑白人群中找双胞胎、坐复古火车穿越低多边形日本",
+  "zh_oneliner": "Rock Paper Shotgun 本周新游盘点推荐了三款风格迥异的独立作品，从机甲塔防到寻人解谜再到慢节奏火车之旅。",
+  "en_title": "This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train",
+  "en_oneliner": "Rock Paper Shotgun's weekly PC roundup highlights three very different indie releases, from mech tower defence to a find-your-twin puzzler and a slow retro train journey."
+ },
+ "https://dev.to/doodlegames_fb87f8b660b95/one-tiny-canvas-engine-for-a-whole-site-of-browser-games-5gk5": {
+  "zh_title": "用一个小巧的 Canvas 引擎撑起整个浏览器游戏站",
+  "zh_oneliner": "DoodleGames 作者分享如何用一套轻量 Canvas 引擎驱动站内多款免下载、免账号的网页小游戏。",
+  "en_title": "One tiny canvas engine for a whole site of browser games",
+  "en_oneliner": "The DoodleGames author shares how one lightweight canvas engine powers a whole site of in-page mini games that need no downloads or accounts."
  }
 }
