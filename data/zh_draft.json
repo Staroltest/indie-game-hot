@@ -55522,5 +55522,23 @@
   "zh_oneliner": "开发日志介绍把静态终极技能插画拆成图层做成三秒动态过场的做法，并为 Another Tower 的四个区域 Boss 与通关结局新增各三张的击败演出插画。",
   "en_title": "The ultimate cutscenes move now, and every area boss in Another Tower gets its own ending",
   "en_oneliner": "A devlog on turning static ultimate illustrations into three-second layered moving cutscenes, alongside new three-illustration defeat scenes for Another Tower's four area bosses and its clear ending."
+ },
+ "https://gamedev.net/blogs/entry/2298839-peel-devlog-4-hands-are-the-hardest-thing-in-this-game": {
+  "zh_title": "PEEL 开发日志 #4：手是这款游戏里最难做的东西",
+  "zh_oneliner": "第一人称游戏里双手全程入镜，作者复盘了握持工具、待机抖动等一连串手部动画穿帮问题。",
+  "en_title": "PEEL devlog #4: Hands are the hardest thing in this game",
+  "en_oneliner": "In a first-person game your hands are always on screen, and the developer recounts a string of hand-animation glitches, from tool grips to idle jitter."
+ },
+ "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours": {
+  "zh_title": "《逃离塔科夫》服务器无限期停机，计划外维护已持续逾 12 小时",
+  "zh_oneliner": "这款撤离射击游戏后端出现意外技术问题，服务器维护时间一再延长且未给出恢复时间。",
+  "en_title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
+  "en_oneliner": "The extraction shooter hit unexpected backend technical issues, with server maintenance dragging on and no recovery time announced."
+ },
+ "https://www.pocketgamer.biz/the-mobile-mavens-standout-games-companies-of-2026-part-2": {
+  "zh_title": "Mobile Mavens 评选 2026 年最出色的游戏公司（下篇）",
+  "zh_oneliner": "PocketGamer.biz 年终系列第二篇请行业专家点评今年最亮眼的公司，也谈到中国与土耳其开发者在全球市场的影响力上升。",
+  "en_title": "The Mobile Mavens’ standout games companies of 2026 | Part 2",
+  "en_oneliner": "Part two of PocketGamer.biz's year-end series asks industry experts which companies stood out in 2026, including the rising global influence of Chinese and Turkish developers."
  }
 }
