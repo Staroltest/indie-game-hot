@@ -56296,5 +56296,59 @@
   "zh_oneliner": "文章从闭眼后仍浮现工作画面的体验出发，解释这种夜间重播现象的成因，并给出换个更舒服重播内容的方法。",
   "en_title": "The Tetris Effect: Why Your Brain Replays Your Day at Night",
   "en_oneliner": "The piece explains why work keeps replaying behind closed eyes at night and how to choose a better rerun."
+ },
+ "https://unity.com/blog/game-idea-generator": {
+  "zh_title": "用 10 个问题找到你的游戏创意",
+  "zh_oneliner": "Unity 官方推出一套十问式创意生成工具，帮卡在选题阶段的开发者把空白页变成一句能在 Unity Spark 里动手做出来的游戏概念。",
+  "en_title": "Find your video game idea in 10 questions",
+  "en_oneliner": "Unity's ten-question idea generator helps developers stuck on what to make turn a blank page into a one-sentence concept they can start building in Unity Spark."
+ },
+ "https://80.lv/articles/zibragds-1-0-tackles-the-handoff-between-houdini-and-unreal-engine": {
+  "zh_title": "ZibraGDS 1.0 打通 Houdini 与 Unreal Engine 的资产交接",
+  "zh_oneliner": "Zibra AI 首个长期支持版把几何压缩带进 Houdini，并改进刚体破坏数据的存储方式，为工作室提供可长期依赖的资产格式。",
+  "en_title": "ZibraGDS 1.0 Tackles the Handoff Between Houdini and Unreal Engine",
+  "en_oneliner": "Zibra AI's first long-term support release brings geometry compression into Houdini and improves how rigid-body destruction data is stored, giving studios a format they can build around."
+ },
+ "https://80.lv/articles/consistency-beats-the-big-splash-7-years-of-charity-fundraising-in-games": {
+  "zh_title": "细水长流胜过大张旗鼓：游戏慈善募捐的七年经验",
+  "zh_oneliner": "Stand Up To Cancer 创作者项目负责人 Andy Steig 复盘七年募捐经验，认为持续稳定的小额行动比一次性大活动更管用。",
+  "en_title": "Consistency Beats the Big Splash: 7 Years of Charity Fundraising in Games",
+  "en_oneliner": "Andy Steig, who built Stand Up To Cancer's creator program over seven years, argues that steady, consistent fundraising beats one-off big splashes."
+ },
+ "https://gamefromscratch.com/unity-7-beta-preview-is-here": {
+  "zh_title": "Unity 7 Beta/Preview 版来了",
+  "zh_oneliner": "Unity 7 预览版已在 Unity Hub 上线，作为重大版本更新，值得开发者提前试用并评估对现有项目的迁移影响。",
+  "en_title": "Unity 7 Beta/Preview is Here",
+  "en_oneliner": "Unity 7's preview release is now available in Unity Hub, and as a major generational update it is worth testing early to gauge migration impact."
+ },
+ "https://dev.to/yining_lin_5ee8680314309e/5-ai-character-sheet-generators-compared-2026-free-tiers-prices-and-png-exports-4i2m": {
+  "zh_title": "5 款 AI 角色设定图生成器横评（2026）：免费额度、价格与 PNG 导出",
+  "zh_oneliner": "横向对比五款 AI 角色设定图工具的免费额度、定价和 PNG 导出能力，帮独立开发者快速产出多角度、多表情的角色参考图。",
+  "en_title": "5 AI character sheet generators compared (2026): free tiers, prices and PNG exports",
+  "en_oneliner": "A comparison of five AI character sheet generators covering free tiers, pricing, and PNG export, aimed at indie developers who need multi-angle character references fast."
+ },
+ "https://dev.to/samuelsluiter-cyber/cross-compiling-11-skyrim-seae-17104-skse-plugins-on-apple-silicon-clang-cl-xwin-1799-fce": {
+  "zh_title": "在 Apple Silicon 上交叉编译 11 个 Skyrim SE/AE 1.7.104 SKSE 插件（clang-cl、xwin 与 1.7.99+ 虚表偏移）",
+  "zh_oneliner": "Skyrim 更新导致大批 SKSE 插件失效后，作者记录了在 Apple Silicon 上用 clang-cl 与 xwin 交叉编译修复插件的完整过程。",
+  "en_title": "Cross-Compiling 11 Skyrim SE/AE 1.7.104 SKSE Plugins on Apple Silicon (clang-cl, xwin & 1.7.99+ VTable Shifts)",
+  "en_oneliner": "After a Skyrim update broke many SKSE plugins, this walkthrough shows how to cross-compile and fix them on Apple Silicon with clang-cl and xwin."
+ },
+ "https://dev.to/kundan_singh_84ab065113a6/breathbeat-a-hands-free-rhythm-game-you-play-with-your-breathing-1f3o": {
+  "zh_title": "Breathbeat：一款用呼吸玩的免手节奏游戏",
+  "zh_oneliner": "开发者用 Presage SmartSpectra SDK 做了一款靠呼吸控制的免手节奏游戏，探索不用手柄也能玩的交互方式。",
+  "en_title": "Breathbeat, a hands-free rhythm game you play with your breathing",
+  "en_oneliner": "Breathbeat is a hands-free rhythm game controlled by breathing, built with the Presage SmartSpectra SDK to explore controller-free interaction."
+ },
+ "https://dev.to/navula_llc_cf798752300cfa/how-i-fit-a-3d-pbr-float-hdr-android-space-4x-game-into-142-mb-raw-java-opengl-es-30-395c": {
+  "zh_title": "我如何把一款 3D PBR + Float HDR 的 Android 太空 4X 游戏塞进 14.2 MB（原生 Java + OpenGL ES 3.0）",
+  "zh_oneliner": "作者不用 Unity 或 Unreal，仅用原生 Java 与 OpenGL ES 3.0 从零写了一款太空 4X 游戏，安装包只有 14.2 MB。",
+  "en_title": "How I Fit a 3D PBR + Float HDR Android Space 4X Game into 14.2 MB (Raw Java + OpenGL ES 3.0)",
+  "en_oneliner": "Built from scratch in raw Java and OpenGL ES 3.0 without Unity or Unreal, this space 4X game fits into just 14.2 MB."
+ },
+ "https://aftermath.site/fortnite-ai-paranoia": {
+  "zh_title": "对 AI 的偏执正在吞噬 Fortnite",
+  "zh_oneliner": "Fortnite 新赛季里玩家到处怀疑内容是 AI 生成的，Epic 高层的回应又火上浇油，这场信任危机值得使用生成式 AI 的开发者警惕。",
+  "en_title": "Paranoia Over AI Is Eating Fortnite Alive",
+  "en_oneliner": "Fortnite players now see AI everywhere in the new season, and Epic's leadership response is making the trust crisis worse, a cautionary tale for developers using generative AI."
  }
 }
