@@ -56188,5 +56188,77 @@
   "zh_oneliner": "一位独立开发者分享新 MacBook 上手清单，在打开 Godot 4.8 前先装好 Aseprite、TokenBar 等 9 款工具，适合搭建或迁移开发环境时参考。",
   "en_title": "New MacBook for Indie Game Dev in 2026: 9 Apps I'd Install Before Opening Godot 4.8 (Aseprite to TokenBar)",
   "en_oneliner": "An indie developer shares a new MacBook setup checklist, installing nine tools from Aseprite to TokenBar before opening Godot 4.8, a handy reference for building or migrating a development environment."
+ },
+ "https://developers.meta.com/vr/blog/designing-for-the-meta-vr-glasses-field-of-view": {
+  "zh_title": "为 Meta VR Glasses 的视场角做设计",
+  "zh_oneliner": "Meta 提醒开发者，把现有 VR 应用搬到 VR Glasses 时要重新审视关键内容的摆放位置，适配更窄的视场。",
+  "en_title": "Designing for the Meta VR Glasses field of view",
+  "en_oneliner": "Meta reminds developers that bringing an existing VR app to VR Glasses means rethinking where key content sits to fit the narrower field of view."
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour": {
+  "zh_title": "评测：Stage Tour（Switch 2）——抓住了 Guitar Hero 的玩法，却没抓住它的灵魂",
+  "zh_oneliner": "Nintendo Life 评测音乐游戏 Stage Tour，认为它复刻了 Guitar Hero 的核心玩法，却少了原作的魅力。",
+  "en_title": "Review: Stage Tour (Switch 2) - Captures Guitar Hero's Gameplay, But Not Its Soul",
+  "en_oneliner": "Nintendo Life reviews the music game Stage Tour, finding it recreates Guitar Hero's core gameplay but lacks the original's charm."
+ },
+ "https://dev.to/relatss/how-to-make-your-minecraft-plugin-folia-compatible-e3m": {
+  "zh_title": "如何让你的 Minecraft 插件兼容 Folia",
+  "zh_oneliner": "教程讲解 Folia 的区域化多线程 tick 机制如何打破插件的单线程假设，以及插件该如何适配。",
+  "en_title": "How to make your Minecraft plugin Folia-compatible",
+  "en_oneliner": "A tutorial explaining how Folia's regionised multithreaded ticking breaks single-thread plugin assumptions and how to adapt."
+ },
+ "https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice": {
+  "zh_title": "“我们没说自己的游戏是好莱坞游戏”：《巫师 4》开发商 CD Projekt 谈名人选角",
+  "zh_oneliner": "CD Projekt 表示为《巫师 4》请名人配音是为演活夸张鲜明的角色，而非把游戏做成好莱坞式作品。",
+  "en_title": "\"We're not saying our games are Hollywood games\": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing \"larger-than-life\" characters justice",
+  "en_oneliner": "CD Projekt says casting celebrities in The Witcher 4 is about doing larger-than-life characters justice, not making Hollywood-style games."
+ },
+ "https://www.blendernation.com/2026/12/14/behind-the-scenes-the-world-behind-the-gpu": {
+  "zh_title": "幕后：The World Behind the GPU",
+  "zh_oneliner": "艺术家 Sysina 分享如何围绕自己的显卡搭建一座微型森林村庄场景，并讲述这件 Blender 作品的制作过程。",
+  "en_title": "Behind the Scenes: The World Behind the GPU",
+  "en_oneliner": "Artist Sysina shares how they built a miniature forest village around their graphics card and walks through making the Blender piece."
+ },
+ "https://www.pcgamer.com/hardware/vr-hardware/steam-frame-owner-uses-gemini-to-fix-6-ghz-wireless-connection-issues-hardware-writer-forced-to-admit-ai-can-be-useful-sometimes-once-again": {
+  "zh_title": "Steam Frame 用户用 Gemini 修好了 6 GHz 无线连接问题",
+  "zh_oneliner": "一名 Steam Frame 用户借助 Gemini 排查并解决了 6 GHz 无线连接故障，PC Gamer 借此谈 AI 排障的实际用处。",
+  "en_title": "Steam Frame owner uses Gemini to fix 6 GHz wireless connection issues, hardware writer forced to admit AI can be useful sometimes once again",
+  "en_oneliner": "A Steam Frame owner used Gemini to troubleshoot and fix a 6 GHz wireless connection problem, prompting PC Gamer to concede AI can help with diagnostics."
+ },
+ "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years": {
+  "zh_title": "复古射击游戏鼻祖 Dusk 近十年后将加入合作模式",
+  "zh_oneliner": "经典复古 FPS《Dusk》在发售近十年后将新增合作模式，扩展其多人玩法。",
+  "en_title": "Foundational boomer shooter Dusk is about to get a co-op mode after almost 10 years",
+  "en_oneliner": "Classic retro FPS Dusk is getting a co-op mode almost ten years after release, expanding its multiplayer options."
+ },
+ "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare": {
+  "zh_title": "《质量效应》配音演员 Mark Meer 至今没通关，因为存档落在了 BioWare",
+  "zh_oneliner": "为薛帕德配音的 Mark Meer 表示自己的存档留在了 BioWare，等有 300 小时空闲时再完整重玩三部曲。",
+  "en_title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
+  "en_oneliner": "Shepard voice actor Mark Meer says his saves stayed at BioWare and he will replay the full trilogy when he has 300 hours to spare."
+ },
+ "https://www.indiedb.com/games/shop-crush/news/winter-update-sign-up-for-a-playtest-in-january": {
+  "zh_title": "Shop Crush 冬季更新：报名参加 1 月试玩测试",
+  "zh_oneliner": "独立游戏 Shop Crush 发布冬季更新，开发者修复了首轮试玩反馈的问题，并开放 1 月新一轮试玩报名。",
+  "en_title": "Winter Update. Sign up for a playtest in January!",
+  "en_oneliner": "Indie game Shop Crush shares a winter update fixing issues from its first playtest and opens sign-ups for a January playtest round."
+ },
+ "https://www.indiedb.com/games/nexushacker/news/nexushacker-28-a-server-api-for-your-own-tools-a-network-map-and-real-linux-programs-as-mods": {
+  "zh_title": "NexusHacker 2.8：自有工具服务器 API、网络地图与真实 Linux 程序模组",
+  "zh_oneliner": "NexusHacker 2.8 开放 Nexus Server API，玩家可用 JavaScript 和 Python 脚本直接操作游戏内的模拟服务器。",
+  "en_title": "NexusHacker 2.8 — A Server API for Your Own Tools, a Network Map, and Real Linux Programs as Mods",
+  "en_oneliner": "NexusHacker 2.8 opens its simulated servers through the Nexus Server API so players can script them with JavaScript and Python."
+ },
+ "https://www.indiedb.com/games/escape-immersion/news/escape-immersion-is-officially-available-on-9-platforms": {
+  "zh_title": "Escape: Immersion 正式登陆 9 个平台",
+  "zh_oneliner": "水下军事基地题材游戏 Escape: Immersion 已在 PC、主机与移动端共 9 个平台正式发售。",
+  "en_title": "Escape: Immersion Is Officially Available on 9 Platforms",
+  "en_oneliner": "Underwater military-base game Escape: Immersion is now officially out across nine PC, console and mobile platforms."
+ },
+ "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january": {
+  "zh_title": "任天堂将从 1 月起整治 eShop 上误导性与低质量游戏",
+  "zh_oneliner": "任天堂为 Nintendo eShop 推出新内容规范，1 月起打击低质量、误导性与山寨游戏，独立开发者上架需留意。",
+  "en_title": "Nintendo to crack down on misleading and low-quality eShop games from January",
+  "en_oneliner": "Nintendo has introduced new Nintendo eShop content guidelines targeting low-quality, misleading and copycat games from January."
  }
 }
