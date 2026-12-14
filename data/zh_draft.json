@@ -55240,5 +55240,65 @@
   "zh_oneliner": "用 Python 复现 Minecraft 按区域网格加随机偏移生成建筑的规则，解释种子地图为何能快速预测建筑位置。",
   "en_title": "Modelling Minecraft Structure Spacing as a Grid: A Small Python Exercise",
   "en_oneliner": "A Python exercise modelling how Minecraft places structures on a region grid with a random offset, explaining why seed maps can predict structure positions so quickly."
+ },
+ "https://www.indiedb.com/games/project-sirius/news/sirius-engine-what-the-project-sirius-pre-demo-taught-us": {
+  "zh_title": "Sirius Engine：Project Sirius 预演示带给我们的教训",
+  "zh_oneliner": "团队复盘预演示在高端显卡上流畅、却让不少玩家玩不上的原因，并说明为何要基于 Unreal Engine 5.9 自建分支并调整飞行操控。",
+  "en_title": "Sirius Engine: what the Project Sirius Pre-Demo taught us",
+  "en_oneliner": "The team looks back on why the pre-demo ran well on high-end GPUs yet left many players unable to play, and why they are building their own Unreal Engine 5.9 branch and reworking flight controls."
+ },
+ "https://www.indiedb.com/games/turbo-hop/news/four-new-tracks-and-a-factory-with-the-lights-off": {
+  "zh_title": "四条新赛道，还有一座熄了灯的工厂",
+  "zh_oneliner": "Turbo Hop 本周暂无新版本，这篇周一开发日志介绍了四条新赛道和一座熄灯的工厂场景。",
+  "en_title": "Four new tracks, and a factory with the lights off",
+  "en_oneliner": "With no new Turbo Hop build this week, this Monday devlog introduces four new tracks and a factory scene with the lights off."
+ },
+ "https://dev.to/noterbrew/40-game-ui-components-4-genre-skins-one-stylesheet-90n": {
+  "zh_title": "40 个游戏 UI 组件、4 套类型皮肤，一份样式表",
+  "zh_oneliner": "作者做了一套可直接试玩的 Game UI Parts 组件库，涵盖血条、背包格、抽卡揭晓、伤害数字与 Boss 血条等常用界面元素。",
+  "en_title": "40 game UI components, 4 genre skins, one stylesheet",
+  "en_oneliner": "The author built Game UI Parts, a playable component library covering HP bars, inventory grids, gacha reveals, damage numbers, boss gauges and other common interface elements."
+ },
+ "https://dev.to/hasibulmawla/what-i-learned-running-a-free-html5-games-site-for-cheap-phones-2571": {
+  "zh_title": "运营面向廉价手机的免费 HTML5 游戏站，我学到了什么",
+  "zh_oneliner": "Tongport 的运营者分享经验：免安装、免注册的网页游戏全靠开局几秒留住玩家，页面一慢人就走。",
+  "en_title": "What I learned running a free HTML5 games site for cheap phones",
+  "en_oneliner": "The operator of Tongport shares a lesson: with no installs or sign-ups, a web game lives or dies in its first few seconds, and a slow page sends players away."
+ },
+ "https://www.blendernation.com/2026/12/14/add-your-own-startup-setups-to-blenders-splash-screen": {
+  "zh_title": "把自己的启动设置加到 Blender 启动画面上",
+  "zh_oneliner": "Blender Made Easy 演示如何把常用的灯光或场景设置做成启动画面里的自定义选项，与 General、Sculpting 并列一键打开。",
+  "en_title": "Add your own startup setups to Blender’s splash screen",
+  "en_oneliner": "Blender Made Easy shows how to turn a frequently used lighting rig or scene setup into your own splash-screen startup option, right next to General and Sculpting."
+ },
+ "https://forum.cocos.org/t/topic/178414": {
+  "zh_title": "3.8.8 里 Label 的阴影问题",
+  "zh_oneliner": "有开发者反馈 Cocos 3.8.8 中 Label 阴影偏移会把文字压扁，调高行高也解决不了，正在论坛求解。",
+  "en_title": "Label shadow issue in 3.8.8",
+  "en_oneliner": "A developer reports that adjusting the Label shadow offset in Cocos 3.8.8 squashes the text, and raising the line height does not fix it either."
+ },
+ "https://80.lv/articles/artists-showed-how-they-made-part-2-of-the-adorable-animation-about-a-kind-wolf-unloved-2": {
+  "zh_title": "艺术家揭秘：善良小狼治愈动画第二部《Unloved 2》是怎么做出来的",
+  "zh_oneliner": "法国超市连锁 Intermarché 在圣诞假期前推出小狼冒险的新篇章，参与的艺术家分享了这支治愈动画的幕后制作。",
+  "en_title": "Artists Showed How They Made Part 2 of the Adorable Animation About a Kind Wolf – Unloved 2",
+  "en_oneliner": "French supermarket chain Intermarché released a new chapter of the wolf's adventures just before the Christmas holidays, and the artists behind it share how the heartwarming animation was made."
+ },
+ "https://www.gameres.com/901203893.html": {
+  "zh_title": "时间循环开放世界 RPG《归环》二测招募进行中，全新冒险继续进行！",
+  "zh_oneliner": "时间循环开放世界 RPG《归环》开启国服第二次测试招募，介绍大世界探索、番剧式演出，以及本次新增的主线、角色与玩法。",
+  "en_title": "Time-loop open-world RPG Guihuan opens second beta recruitment",
+  "en_oneliner": "The time-loop open-world RPG Guihuan has opened recruitment for its second Chinese-server beta, showcasing open-world exploration, anime-style presentation, and new story, characters and gameplay."
+ },
+ "https://www.gameres.com/901203892.html": {
+  "zh_title": "Unity Ads 线上分享：告别盲目试错，拆解游戏出海素材创意与规模化增长方法论",
+  "zh_oneliner": "Unity U:LIVE 第二期线上直播围绕出海买量的创意策略、测试机制与 AI 提效，分享从素材创意到规模化增长的方法论。",
+  "en_title": "Unity Ads online session: from blind trial-and-error to a methodology for global ad creative and scaled growth",
+  "en_oneliner": "The second Unity U:LIVE session covers creative strategy, testing mechanisms and AI efficiency for overseas user acquisition, sharing a methodology from ad creative to scaled growth."
+ },
+ "https://dev.to/motionclerk/jolene-got-a-face-4hb6": {
+  "zh_title": "Jolene 有了一张脸",
+  "zh_oneliner": "Motion Clerk 在浏览器里为角色 Jolene 搭建了面部绑定系统，用 87 个面部形态撑起她的各种表情。",
+  "en_title": "Jolene got a face",
+  "en_oneliner": "Motion Clerk built a face rig for Jolene right in the browser, with 87 face shapes driving every look on her face."
  }
 }
