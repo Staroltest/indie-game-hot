@@ -55072,5 +55072,41 @@
   "zh_oneliner": "一家电竞网咖开业时全场换上雷鸟 25Q6A Pro 显示器并举办无畏契约精英赛，用真实比赛场景让选手和观众体验 360Hz 高刷与 QD-MiniLED 的暗部表现，成了硬件种草的现场案例。",
   "en_title": "When an Internet Café Fitted Every Seat With the Thunderbird 25Q6A Pro, Its Opening Tournament Became the Best Product Pitch",
   "en_oneliner": "An esports café fitted every seat with Thunderbird 25Q6A Pro monitors for its opening Valorant tournament, letting players and spectators feel the 360Hz refresh rate and QD-MiniLED shadow detail in real matches — a live hardware-marketing case study."
+ },
+ "https://forum.cocos.org/t/topic/178412": {
+  "zh_title": "公司只有免费的 DS Flash 基本无限用，但不想花钱用 GPT 该怎么办？",
+  "zh_oneliner": "Cocos 论坛帖子求助：在公司只有免费且近乎无限的 DS Flash 可用时，如何不花钱使用 GPT 类模型辅助开发。",
+  "en_title": "My company only offers free, near-unlimited DS Flash — how can I use GPT without paying?",
+  "en_oneliner": "A Cocos forum post asks how to get GPT-style AI help for development without paying when the company only provides free, near-unlimited DS Flash."
+ },
+ "https://dev.to/loach2009/pc-engine-cd-bios-devlog-26-of-81-dev-routines-bank4bank5-migration-and-the-4a-boot-blocker-dbl": {
+  "zh_title": "PC Engine CD BIOS 开发日志：81 个 DEV 例程完成 26 个，Bank4/Bank5 迁移与 $4A 启动阻塞",
+  "zh_oneliner": "开源 PC Engine CD BIOS 兼容项目更新进展，DEV 例程清单推进到 26/81，并把更多 API 移出拥挤的 Bank0 以处理启动阻塞。",
+  "en_title": "PC Engine CD BIOS Devlog: 26 of 81 DEV Routines, Bank4/Bank5 Migration, and the $4A Boot Blocker",
+  "en_oneliner": "An open-source PC Engine CD BIOS compatibility project reaches 26 of 81 DEV routines and moves more API code out of cramped Bank0 to tackle a boot blocker."
+ },
+ "https://www.gcores.com/articles/223494": {
+  "zh_title": "《逃离塔科夫》开启无限期停服维护",
+  "zh_oneliner": "Battlestate Games 把《逃离塔科夫》原定 6 小时的停服维护改为无限期，称需额外措施保障重新上线稳定并将给玩家补偿。",
+  "en_title": "Escape from Tarkov goes into indefinite server maintenance",
+  "en_oneliner": "Battlestate Games extended Escape from Tarkov's planned six-hour maintenance indefinitely, saying extra work is needed for a stable relaunch and promising player compensation."
+ },
+ "https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-lag-browser-sequence-memory-game-with-vanilla-javascript-1gbh": {
+  "zh_title": "用原生 JavaScript 打造零延迟浏览器序列记忆游戏",
+  "zh_oneliner": "一篇轻量浏览器小游戏开发分享，介绍用原生 JavaScript 实现闪烁方块序列记忆玩法，免安装即可快速练短期记忆。",
+  "en_title": "Building a Zero-Lag Browser Sequence Memory Game with Vanilla JavaScript",
+  "en_oneliner": "A lightweight browser game build using vanilla JavaScript for a flashing-tile sequence memory game that tests short-term recall with no install."
+ },
+ "https://dev.to/_0f238580f03dfe40f07e8b/teaching-the-second-player-without-a-tutorial-g3e": {
+  "zh_title": "不靠教程教会第二位玩家",
+  "zh_oneliner": "本地分屏游戏的引导经验：开局前把两位玩家的键位表放在页面首屏，并在游戏内重复关键按键，避免二号玩家边玩边问。",
+  "en_title": "Teaching the second player without a tutorial",
+  "en_oneliner": "Local split-screen onboarding advice: put both players' control maps above the fold before play and repeat essential keys in-game so player two never has to ask."
+ },
+ "https://dev.to/_0f238580f03dfe40f07e8b/nitro-is-a-resource-not-a-button-1kc4": {
+  "zh_title": "氮气是一种资源，不只是一个按钮",
+  "zh_oneliner": "赛车游戏加速设计拆解：通过干净漂移过弯积攒氮气、再在直道释放，让充能与消耗发生在不同路段形成资源循环。",
+  "en_title": "Nitro is a resource, not a button",
+  "en_oneliner": "A racing-game boost design breakdown: charge nitro with clean drifts through corners and spend it on straights, turning boost into a resource loop."
  }
 }
