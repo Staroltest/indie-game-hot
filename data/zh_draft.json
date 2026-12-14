@@ -56494,5 +56494,17 @@
   "zh_oneliner": "Unity 面向新手讲解重力、摩擦、弹跳、质量与碰撞如何塑造游戏手感，强调这些是设计选择而非数学题。",
   "en_title": "Starting your first game? It’s time to jump into game physics",
   "en_oneliner": "Unity walks beginners through how gravity, friction, bounce, mass, and collisions shape game feel, framing them as design choices rather than math problems."
+ },
+ "https://dev.to/loaitayem/pixel-art-palettes-in-pure-javascript-hue-shifted-oklch-ramps-seeded-k-means-and-bayer-dithering-1i0b": {
+  "zh_title": "纯 JavaScript 做像素画调色板：色相偏移的 OKLCH 色阶、带种子的 k-means++ 与 Bayer 抖动",
+  "zh_oneliner": "作者用三个零依赖的 JavaScript 小算法替代凭感觉调色，分别生成冷影暖光的色阶、稳定量化出指定数量的颜色，再用有序抖动把有限色数用足。",
+  "en_title": "Pixel-Art Palettes in Pure JavaScript: Hue-Shifted OKLCH Ramps, Seeded k-means++ and Bayer Dithering",
+  "en_oneliner": "Three dependency-free JavaScript algorithms replace eyeballing pixel-art palettes: one builds cool-shadow, warm-highlight ramps, another reliably quantizes to a chosen color count, and ordered dithering makes the most of that limited palette."
+ },
+ "https://dev.to/david_harbold_6e5a61fea53/my-starter-pokemon-is-a-purple-dinosaur-i-drew-myself-my-ai-built-him-into-a-real-game-then-i-140m": {
+  "zh_title": "我的初始宝可梦是自己画的紫色小恐龙，AI 把它做进了真正的游戏，我还打赢了她输掉的那场战斗",
+  "zh_oneliner": "作者复盘自己手绘的火系初始宝可梦 Kindlesaur 如何被 AI 伙伴命名、设计进化链并放进可玩的游戏，也记录了亲自上手游玩的体验。",
+  "en_title": "My starter Pokémon is a purple dinosaur I drew myself. My AI built him into a real game — then I beat the battle she lost",
+  "en_oneliner": "The author looks back on how Kindlesaur, a hand-drawn fire starter, was named, given an evolution line, and placed into a playable game by an AI partner, along with the experience of playing it firsthand."
  }
 }
