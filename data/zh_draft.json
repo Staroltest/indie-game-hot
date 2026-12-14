@@ -56272,5 +56272,29 @@
   "zh_oneliner": "任天堂似乎正通过更新后的指南出手拦截长期困扰 Switch 与 Switch 2 eShop 的低投入、低质量与抄袭类游戏，独立开发者上架时需留意审核口径变化。",
   "en_title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
   "en_oneliner": "Nintendo appears to be using updated guidelines to block the low-effort, low-quality and copycat games that have long plagued the Switch and Switch 2 eShop, a shift indie developers should watch when submitting."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/the-4-line-camera-lerp-formula-every-html5-ai-game-developer-needs-4ppi": {
+  "zh_title": "HTML5 与 AI 游戏开发者都该会的 4 行相机 Lerp 公式",
+  "zh_oneliner": "用几行线性插值让 2D 浏览器游戏的镜头平滑跟随玩家，摆脱刚性锁定带来的机械抖动感。",
+  "en_title": "The 4-Line Camera Lerp Formula Every HTML5 & AI Game Developer Needs",
+  "en_oneliner": "Use a few lines of linear interpolation to make a 2D browser game's camera follow the player smoothly instead of feeling rigid and jittery."
+ },
+ "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever": {
+  "zh_title": "Saber Interactive 负责人希望《星球大战：旧共和国武士》重制版成为史上最重磅的重制作品",
+  "zh_oneliner": "Saber Interactive 高层对《星球大战：旧共和国武士》重制版寄予厚望，称希望它成为有史以来规模最大的重制项目。",
+  "en_title": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
+  "en_oneliner": "Saber Interactive's chief says he hopes the Knights of the Old Republic remake will become the biggest remake ever made."
+ },
+ "https://dev.to/denyrich/your-coding-agent-wrote-the-bot-now-make-it-fight-3jdh": {
+  "zh_title": "你的编程智能体写好了机器人，现在让它上场对战",
+  "zh_oneliner": "一篇带赞助性质的介绍，讲如何把编程智能体写出的机器人送进 battle.training 对战，并强调文中说法都可在所给链接核查。",
+  "en_title": "Your coding agent wrote the bot. Now make it fight.",
+  "en_oneliner": "A sponsored introduction to sending a bot written by your coding agent into battle on battle.training, with claims the author says can be checked at the links provided."
+ },
+ "https://dev.to/sergheipogor/the-tetris-effect-why-your-brain-replays-your-day-at-night-1ej0": {
+  "zh_title": "俄罗斯方块效应：为什么大脑会在夜里重播你的一天",
+  "zh_oneliner": "文章从闭眼后仍浮现工作画面的体验出发，解释这种夜间重播现象的成因，并给出换个更舒服重播内容的方法。",
+  "en_title": "The Tetris Effect: Why Your Brain Replays Your Day at Night",
+  "en_oneliner": "The piece explains why work keeps replaying behind closed eyes at night and how to choose a better rerun."
  }
 }
