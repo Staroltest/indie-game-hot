@@ -56506,5 +56506,35 @@
   "zh_oneliner": "作者复盘自己手绘的火系初始宝可梦 Kindlesaur 如何被 AI 伙伴命名、设计进化链并放进可玩的游戏，也记录了亲自上手游玩的体验。",
   "en_title": "My starter Pokémon is a purple dinosaur I drew myself. My AI built him into a real game — then I beat the battle she lost",
   "en_oneliner": "The author looks back on how Kindlesaur, a hand-drawn fire starter, was named, given an evolution line, and placed into a playable game by an AI partner, along with the experience of playing it firsthand."
+ },
+ "https://gamedev.net/blogs/entry/2298845-glimworld-more-than-a-gaming-platform-a-place-to-play-create-learn-and-explore": {
+  "zh_title": "GlimWorld：不只是游戏平台，更是一个游玩、创作、学习与探索的地方",
+  "zh_oneliner": "GlimWorld 团队讲述为何要打造一个把游戏、创作、学习和社区融合在一起的在线平台，而不只是又一个玩游戏的站点。",
+  "en_title": "GlimWorld - More than a gaming platform. A place to play, create, learn and explore.",
+  "en_oneliner": "The GlimWorld team explains why they set out to build an online platform that brings gaming, creativity, learning and community together instead of just another place to play games."
+ },
+ "https://dev.to/kinkusan/how-long-should-day-one-last-a-playtest-plan-for-my-grocery-store-58h3": {
+  "zh_title": "第一天应该多长？《My Grocery Store》的试玩测试计划",
+  "zh_oneliner": "独立开发者复盘自己太熟悉操作、无法判断新手节奏的问题，并为 Unity 模拟经营游戏设计试玩测试，量测玩家第一天真正花在经营决策上的时间。",
+  "en_title": "How long should day one last? A playtest plan for My Grocery Store",
+  "en_oneliner": "An indie developer who knows his own game's controls too well to judge new-player pacing designs a playtest to measure how much of day one players actually spend making shop decisions in his Unity management game."
+ },
+ "https://dev.to/_cat_c158ee486aed8caf20/unity-slicing-a-sprite-sheet-without-dragging-96-handles-32np": {
+  "zh_title": "Unity：切分精灵图集，不用再拖 96 个手柄",
+  "zh_oneliner": "以一张 4×2 的行走动画图集为例，对比 Unity 三种切分路线的实际成本与翻车点，帮开发者快速得到轴心正确、可循环播放的八帧精灵。",
+  "en_title": "Unity: slicing a sprite sheet without dragging 96 handles",
+  "en_oneliner": "Using a 4x2 walk-cycle sheet as the example, this compares what Unity's three slicing routes actually cost and where each breaks, so you end up with eight correctly pivoted frames that loop cleanly."
+ },
+ "https://dev.to/_cat_c158ee486aed8caf20/godot-4-from-a-flat-sprite-sheet-to-a-working-walk-cycle-1n48": {
+  "zh_title": "Godot 4：从一张平面精灵图集到能跑的行走动画",
+  "zh_oneliner": "面对没有切分元数据的八帧行走图集，作者走完整条 Godot 4 原生处理路径，并点出导入设置等四个最容易卡住的地方。",
+  "en_title": "Godot 4: from a flat sprite sheet to a working walk cycle",
+  "en_oneliner": "Starting from an eight-frame walk sheet with no slicing metadata, this walks the full native Godot 4 path and flags the four spots where people usually get stuck, import settings included."
+ },
+ "https://aftermath.site/aftermath-sale-holiday-2026": {
+  "zh_title": "我们正在搞节日促销！高级订阅立减 30%！",
+  "zh_oneliner": "Aftermath 宣布节日促销，高级订阅与会员礼品订阅均享七折优惠。",
+  "en_title": "We're Having A Holiday Sale! Get 30% Off Our Premium Subscription!",
+  "en_oneliner": "Aftermath announces a holiday sale with 30% off both premium subscriptions and member gift subscriptions."
  }
 }
