@@ -56032,5 +56032,41 @@
   "zh_oneliner": "作者复盘 AI 互动小说里比生成质量更棘手的记忆问题，对比滚动摘要等几种让故事记住玩家此前选择的做法。",
   "en_title": "\"Memory for generative fiction: rolling summaries vs. everything else we tried\"",
   "en_oneliner": "The author revisits memory as the hard problem in AI interactive fiction, comparing rolling summaries with other ways of keeping a story aware of earlier player choices."
+ },
+ "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns": {
+  "zh_title": "《星球大战：旧共和国武士》重制版确认 Jennifer Hale 回归，为 Bastila Shan 配音",
+  "zh_oneliner": "Xbox 官方确认原版 Bastila Shan 的配音演员 Jennifer Hale 将在重制版中再度献声，经典角色的回归成为这款 RPG 重制项目的一大卖点。",
+  "en_title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
+  "en_oneliner": "Xbox has confirmed that Jennifer Hale, the original voice of Bastila Shan, will return for the remake, making the beloved character's comeback a headline feature of the RPG revival."
+ },
+ "https://aftermath.site/gta-vi-6-coffee": {
+  "zh_title": "GTA VI 里对咖啡的刻画，是一种我很欣赏的 indulgence",
+  "zh_oneliner": "Aftermath 从摩卡壶到馥芮白细数 Vice City 的咖啡细节，认为这种对日常小物的铺张刻画正是 GTA VI 世界质感的一部分。",
+  "en_title": "GTA VI's Depiction Of Coffee Is An Indulgence I Appreciate",
+  "en_oneliner": "Aftermath surveys Vice City's coffee details from moka pots to flat whites, arguing that this indulgent attention to everyday objects is part of what gives GTA VI's world its texture."
+ },
+ "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east": {
+  "zh_title": "Swen Vincke 用一出荒诞闹剧宣布：Larian 将在 PAX East 展示《Divinity》实机玩法",
+  "zh_oneliner": "Larian 负责人 Swen Vincke 以标志性的搞怪方式宣布，新作《Divinity》将在 PAX East 带来一个多小时的实机玩法展示。",
+  "en_title": "Swen Vinke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
+  "en_oneliner": "Larian chief Swen Vincke used his trademark absurd showmanship to announce that Divinity will get over an hour of gameplay shown at PAX East."
+ },
+ "https://dev.to/darrellbest/godot-4-weather-system-tutorial-gpuparticles2d-snow-to-blizzard-crossfading-ambience-loops-and-a-4j31": {
+  "zh_title": "Godot 4 天气系统教程：用 GPUParticles2D 做从小雪到暴风雪，环境音交叉淡入淡出，小屋还能闷住风暴声",
+  "zh_oneliner": "这篇教程用一个 set_weather 函数统一驱动雪量、风声与环境音过渡，演示如何在 Godot 4 里做出室内外听感不同的完整天气系统。",
+  "en_title": "Godot 4 weather system tutorial: GPUParticles2D snow to blizzard, crossfading ambience loops and a cabin that muffles the storm",
+  "en_oneliner": "This tutorial drives snowfall, wind and ambience from a single set_weather function, showing how to build a complete Godot 4 weather system that sounds different indoors and out."
+ },
+ "https://dev.to/zixlabgames/in-my-godot-horror-game-a-new-monster-is-just-one-tres-file-4h8d": {
+  "zh_title": "在我的 Godot 恐怖游戏里，新增一只怪物只需要一个 .tres 文件",
+  "zh_oneliner": "独立开发者分享用 Godot 资源文件驱动怪物数据的设计：新怪物只加一个 .tres 配置，不用改代码，适合小团队快速扩充敌人阵容。",
+  "en_title": "In my Godot horror game, a new monster is just one .tres file",
+  "en_oneliner": "An indie dev shares a data-driven design where each new monster in their Godot horror game is just one .tres resource file, no code changes needed to expand the enemy roster."
+ },
+ "https://www.rockpapershotgun.com/sea-of-sorrow-is-an-excitingly-unorthodox-side-voyage-for-hollow-knight-silksong-despite-serving-the-tyranny-of-fishing-minigames": {
+  "zh_title": "《空洞骑士：丝之歌》DLC「Sea of Sorrow」是一次令人兴奋的非常规支线航程，哪怕它屈从于钓鱼小游戏的暴政",
+  "zh_oneliner": "RPS 试玩 Team Cherry 宣称「前所未有」的丝之歌 DLC，认为这趟海上支线确实跳出了本体的套路，只是钓鱼小游戏依然躲不开。",
+  "en_title": "Sea of Sorrow is an excitingly unorthodox side-voyage for Hollow Knight: Silksong, despite serving the tyranny of fishing minigames",
+  "en_oneliner": "RPS played Team Cherry's 'unlike anything we've done before' Silksong DLC and found a genuinely unorthodox sea voyage, fishing minigames notwithstanding."
  }
 }
