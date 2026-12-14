@@ -56170,5 +56170,23 @@
   "zh_oneliner": "任天堂更新了 Switch eShop 的平台规则，旨在遏制大量依赖生成式 AI 的低质量劣质游戏涌入商店。",
   "en_title": "Nintendo Publishes New Guidelines To Crack Down On Low-Effort 'eSlop'",
   "en_oneliner": "Nintendo has updated its Switch eShop platform rules to curb the flood of low-effort shovelware that often leans heavily on generative AI."
+ },
+ "https://80.lv/articles/use-your-camera-to-reveal-hidden-secrets-in-this-visage-like-psychological-horror": {
+  "zh_title": "用相机揭开隐藏秘密的《Visage》式心理恐怖游戏",
+  "zh_oneliner": "心理恐怖游戏《Two Sisters》让玩家扮演接下神秘摄影工作的 Barbara，靠相机窥见场景中藏着的秘密，独立开发者可参考其镜头玩法与氛围营造。",
+  "en_title": "Use Your Camera to Reveal Hidden Secrets in This Visage-Like Psychological Horror",
+  "en_oneliner": "Psychological horror game Two Sisters casts players as Barbara, who takes on a mysterious photography job and uses her camera to uncover secrets hidden in each scene, a useful reference for camera-driven mechanics and atmosphere."
+ },
+ "https://gamefromscratch.com/phaser-4-3-arrakis-released": {
+  "zh_title": "Phaser 4.3 “Arrakis” 发布",
+  "zh_oneliner": "JavaScript 游戏框架 Phaser 推出 4.3.0 版“Arrakis”，为网页游戏开发者带来新一轮功能更新，适合跟进其版本变化与升级影响。",
+  "en_title": "Phaser 4.3 “Arrakis” Released",
+  "en_oneliner": "JavaScript game framework Phaser has released version 4.3.0 “Arrakis”, bringing another round of updates for web game developers to review before upgrading."
+ },
+ "https://dev.to/jeff_feldman_7ab3898/new-macbook-for-indie-game-dev-in-2026-9-apps-id-install-before-opening-godot-48-aseprite-to-1d12": {
+  "zh_title": "2026 年独立开发新 MacBook：打开 Godot 4.8 前我会先装的 9 款应用（从 Aseprite 到 TokenBar）",
+  "zh_oneliner": "一位独立开发者分享新 MacBook 上手清单，在打开 Godot 4.8 前先装好 Aseprite、TokenBar 等 9 款工具，适合搭建或迁移开发环境时参考。",
+  "en_title": "New MacBook for Indie Game Dev in 2026: 9 Apps I'd Install Before Opening Godot 4.8 (Aseprite to TokenBar)",
+  "en_oneliner": "An indie developer shares a new MacBook setup checklist, installing nine tools from Aseprite to TokenBar before opening Godot 4.8, a handy reference for building or migrating a development environment."
  }
 }
