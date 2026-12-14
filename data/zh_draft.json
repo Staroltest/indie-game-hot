@@ -54856,5 +54856,35 @@
   "zh_oneliner": "文章梳理数值策划常用的 15 个专业术语，涵盖数值规划、期望、锚点与鲁棒性等概念的定义和应用，适合从业者入门。",
   "en_title": "What do the 15 terms numerical designers keep using actually mean?",
   "en_oneliner": "A primer on 15 common terms in game numerical design, covering concepts such as numerical planning, expectation, anchors and robustness."
+ },
+ "https://www.gcores.com/articles/223478": {
+  "zh_title": "《九段坂怪奇丛书》正式公布Steam页面",
+  "zh_oneliner": "nekonotes 发行的日式怪奇视觉小说《九段坂怪奇丛书》上线 Steam 页面，单线剧情推进，文本支持日语、英语与简繁中文，可参考其多语言上架安排。",
+  "en_title": "Japanese horror visual novel Kudanzaka Kaiki Sousho gets its Steam page",
+  "en_oneliner": "nekonotes' Japanese horror visual novel Kudanzaka Kaiki Sousho now has a Steam page, with a single linear storyline and text in Japanese, English, and Simplified and Traditional Chinese — a useful reference for multilingual launch planning."
+ },
+ "http://www.gamelook.com.cn/2026/12/608521": {
+  "zh_title": "数据分析：女性向手游数量骤减，《Dressmaker》给了同行一线希望",
+  "zh_oneliner": "GameLook 用数据复盘女性向手游新品骤减的现状，并以《Dressmaker》为例，说明这个供给收缩的赛道仍留有突围机会。",
+  "en_title": "Data analysis: female-oriented mobile games are shrinking fast, and Dressmaker offers peers a glimmer of hope",
+  "en_oneliner": "GameLook uses data to review the sharp drop in new female-oriented mobile games, pointing to Dressmaker as evidence that the contracting niche still leaves room to break through."
+ },
+ "https://dev.to/vibearcade/how-we-built-a-3d-glassblowing-game-that-runs-in-your-browser-gaffer-webgl-340h": {
+  "zh_title": "我们如何做了一款在浏览器里运行的 3D 吹玻璃游戏（Gaffer，WebGL）",
+  "zh_oneliner": "开发者复盘 Gaffer 的设计与实现：用 3D WebGL 在浏览器里模拟潟湖玻璃工坊的吹制流程，刻意跳出跳跃、射击、消除等常见玩法动词。",
+  "en_title": "How we built a 3D glassblowing game that runs in your browser (Gaffer, WebGL)",
+  "en_oneliner": "The developers break down how Gaffer was designed and built: a 3D WebGL glassworks on a lagoon, deliberately avoiding familiar verbs like jumping, shooting, and match-three."
+ },
+ "https://www.gameres.com/901203878.html": {
+  "zh_title": "12月14日—12月20日共有35款游戏开测｜GameRes",
+  "zh_oneliner": "GameRes 统计本周（12月14日至20日）共 35 款游戏开启测试，涵盖动作冒险、格斗竞技与生活模拟等品类，排期时可避开大厂扎堆的窗口。",
+  "en_title": "35 games start testing Dec 14–20 | GameRes",
+  "en_oneliner": "GameRes counts 35 games entering testing this week (Dec 14–20) across action-adventure, fighting, and life-sim genres — worth checking before scheduling around big-publisher windows."
+ },
+ "https://www.gameres.com/901203877.html": {
+  "zh_title": "中国、日本、欧美各有新招：2026年全球独立游戏发展趋势",
+  "zh_oneliner": "文章梳理 2026 年中国、日本与欧美独立游戏各自的发展特征、代表作品与市场表现，对比三地不同的产业逻辑与全球趋势。",
+  "en_title": "China, Japan, and the West each have new moves: global indie game trends in 2026",
+  "en_oneliner": "A survey of how indie games developed across China, Japan, and the West in 2026 — their defining traits, standout titles, and market performance, and the different industry logics behind each region."
  }
 }
