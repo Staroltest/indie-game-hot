@@ -55300,5 +55300,23 @@
   "zh_oneliner": "Motion Clerk 在浏览器里为角色 Jolene 搭建了面部绑定系统，用 87 个面部形态撑起她的各种表情。",
   "en_title": "Jolene got a face",
   "en_oneliner": "Motion Clerk built a face rig for Jolene right in the browser, with 87 face shapes driving every look on her face."
+ },
+ "https://www.gcores.com/radios/223507": {
+  "zh_title": "卸载QQ之后，录音笔VOL.846",
+  "zh_oneliner": "机核会员节目《录音笔》新一期，围绕卸载QQ后的办公室日常闲聊展开，是一段十几分钟的轻松记录。",
+  "en_title": "After Uninstalling QQ — Voice Recorder VOL.846",
+  "en_oneliner": "A new episode of Gcores' members-only Voice Recorder, a relaxed dozen-minute chat about office life after uninstalling QQ."
+ },
+ "https://dev.to/wenwu_chen_3df26488d93a29/a-reproducible-12-second-playtest-for-ai-generated-browser-games-236d": {
+  "zh_title": "给AI生成的浏览器游戏做可复现的12秒试玩测试",
+  "zh_oneliner": "作者用固定时长的可复现试玩流程，检查竞速原型中检查点指引等容易被画面表现掩盖的细节问题。",
+  "en_title": "A Reproducible 12-Second Playtest for AI-Generated Browser Games",
+  "en_oneliner": "The author uses a fixed-length, reproducible playtest routine to catch details a racing prototype's visuals can hide, such as checkpoint guidance."
+ },
+ "https://dev.to/saner_yan_8f4c566f7dced53/fixing-co-op-server-crashes-disconnects-2026-abiotic-factor-project-zomboid-terraria-dst-3hc2": {
+  "zh_title": "修复合作游戏服务器崩溃与断连（2026）：《Abiotic Factor》《Project Zomboid》《Terraria》与《饥荒联机版》",
+  "zh_oneliner": "文章梳理自建或租用4至10人合作生存服务器时常见的三类Linux与网络问题，并给出对应的修复办法。",
+  "en_title": "Fixing Co-op Server Crashes & Disconnects (2026): Abiotic Factor, Project Zomboid, Terraria & DST",
+  "en_oneliner": "A rundown of three common Linux and networking pitfalls when self-hosting or renting a co-op survival server for 4 to 10 players, with fixes for each."
  }
 }
