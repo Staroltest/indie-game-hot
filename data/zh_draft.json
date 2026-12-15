@@ -56758,5 +56758,59 @@
   "zh_oneliner": "这篇测评拆解二次元女子篮球养成游戏《篮球少女：飞跃巅峰》的宣发打法、产品结构与商业化设计，分析二次元加体育这个细分赛道的机会。",
   "en_title": "Basketball Girls: Leaping to the Peak Review: Does Anime Plus Sports Work?",
   "en_oneliner": "This review breaks down the marketing, product structure and monetization of the anime girls' basketball raising game Basketball Girls: Leaping to the Peak, assessing the anime-plus-sports niche."
+ },
+ "http://www.gamelook.com.cn/2026/12/608662": {
+  "zh_title": "《酒鬼女神的酒诡》一周Steam爆卖200万套！主题曲播放量3000万次",
+  "zh_oneliner": "一款主打防 AI 抄袭的独立游戏上线不到一周便在 Steam 卖出 200 万套，主题曲播放量达 3000 万次，峰值在线人数达 12 万。",
+  "en_title": "Drunken Goddess game sells two million copies on Steam in a week as its theme song hits 30 million plays",
+  "en_oneliner": "An indie game built to resist AI copying sold two million copies on Steam in under a week, with its theme song reaching 30 million plays and peak concurrent players hitting 120,000."
+ },
+ "https://www.youxituoluo.com/535148.html": {
+  "zh_title": "第十一届金陀螺奖专家评审团重磅亮相，权威阵容护航行业评选",
+  "zh_oneliner": "第十一届金陀螺奖公布专家评审团阵容，本届设 11 项游戏类与 14 项 XR 类奖项，参评项目已超过 300 个。",
+  "en_title": "The 11th Golden Gyro Awards unveils its expert jury panel",
+  "en_oneliner": "The 11th Golden Gyro Awards has unveiled its expert jury, with 11 game categories, 14 XR categories and more than 300 entries so far."
+ },
+ "https://dev.to/dutran_ai/batch-generating-500-indie-game-npc-voice-lines-with-python-ai-voice-design-om": {
+  "zh_title": "用 Python 与 AI 语音设计批量生成 500 多条独立游戏 NPC 台词",
+  "zh_oneliner": "面向 Unity 或 Godot 独立 RPG 的本地化场景，介绍如何为 45 名 NPC 的 500 多条对话批量生成风格一致的 AI 配音。",
+  "en_title": "Batch-Generating 500+ Indie Game NPC Voice Lines with Python & AI Voice Design",
+  "en_oneliner": "A workflow for batch-generating consistent AI voice acting for more than 500 dialogue lines across 45 NPCs in a Unity or Godot indie RPG."
+ },
+ "https://www.gcores.com/articles/223490": {
+  "zh_title": "重返夜之城！「吉考斯工业×赛博朋克：边缘行者2」联名系列正式发售",
+  "zh_oneliner": "吉考斯工业与《赛博朋克：边缘行者2》推出联名服饰系列，设计取材于剧中角色造型，并配有角色光栅魔术贴。",
+  "en_title": "Return to Night City: the Gcores Industries x Cyberpunk: Edgerunners 2 collection is now on sale",
+  "en_oneliner": "Gcores Industries has launched a Cyberpunk: Edgerunners 2 clothing collection drawing on the show's character designs, complete with lenticular character patches."
+ },
+ "https://www.gcores.com/articles/223328": {
+  "zh_title": "【会员抽奖】做出心中的好游戏 · 你能考几分？《单机游戏开发宝典》今日上线Steam，本体免费",
+  "zh_oneliner": "IndieLoop 开发的免费答题游戏《单机游戏开发宝典》登陆 Steam，用 3113 道题覆盖程序、策划、美术、发行与制作人等开发知识。",
+  "en_title": "IndieLoop's free quiz game about single-player game development launches on Steam",
+  "en_oneliner": "IndieLoop's free quiz game on single-player development has launched on Steam, covering programming, design, art, publishing and production across 3,113 questions."
+ },
+ "http://www.gamelook.com.cn/2026/12/608687": {
+  "zh_title": "游戏引擎GameMaker发公告对AI说不！坚持人类开发方式",
+  "zh_oneliner": "游戏引擎 GameMaker 发布公告明确拒绝 AI，强调坚持由人类主导的开发方式。",
+  "en_title": "GameMaker engine says no to AI in a new announcement, insisting on human-led development",
+  "en_oneliner": "The GameMaker engine has announced a firm rejection of AI, insisting on human-led game development."
+ },
+ "https://www.indiedb.com/games/barely-civilized/news/barely-civilized-alpha-21-and-the-missing-90-milliseconds": {
+  "zh_title": "《Barely Civilized》Alpha 2.1 与消失的 90 毫秒",
+  "zh_oneliner": "《Barely Civilized》Alpha 2.1 开发日志复盘了一次沿主街追踪游戏卡顿来源的性能排查过程。",
+  "en_title": "Barely Civilized Alpha 2.1 and the missing 90 milliseconds",
+  "en_oneliner": "A Barely Civilized Alpha 2.1 devlog tracing where the game was losing performance along its main street."
+ },
+ "https://www.indiedb.com/games/broadside/news/broadside-development-showcase-intelligent-bots": {
+  "zh_title": "《Broadside》开发展示：智能机器人",
+  "zh_oneliner": "《Broadside》正在开发一套高级机器人系统，目标是模拟真人玩家的决策、移动与团队配合。",
+  "en_title": "Broadside Development Showcase: Intelligent Bots",
+  "en_oneliner": "Broadside is building an advanced bot system designed to replicate human players' decision-making, movement and team coordination."
+ },
+ "https://dev.to/lyric_li_3ece3678d9e199cb/fixing-crooked-eyes-and-warped-faces-in-an-anime-girl-generator-3i2c": {
+  "zh_title": "修复动漫少女生成器中歪斜的眼睛与变形的脸",
+  "zh_oneliner": "分析动漫少女生成器出现眼睛不对称、嘴型歪斜与比例失真时，常见的三个具体成因与修复思路。",
+  "en_title": "Fixing Crooked Eyes and Warped Faces in an Anime Girl Generator",
+  "en_oneliner": "An analysis of three common causes behind uneven eyes, crooked mouths and off-model proportions in an anime girl generator, and how to fix them."
  }
 }
