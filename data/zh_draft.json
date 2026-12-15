@@ -56536,5 +56536,125 @@
   "zh_oneliner": "Aftermath 宣布节日促销，高级订阅与会员礼品订阅均享七折优惠。",
   "en_title": "We're Having A Holiday Sale! Get 30% Off Our Premium Subscription!",
   "en_oneliner": "Aftermath announces a holiday sale with 30% off both premium subscriptions and member gift subscriptions."
+ },
+ "https://blog.lumiogames.cn/posts/elevator-design.html": {
+  "zh_title": "只有「关门」一个键的网页恐怖游戏，为什么一晚上在 X 跑出 237 万曝光",
+  "zh_oneliner": "拆解日本免费网页恐怖游戏《最后一部电梯》如何靠单键机制、精准的关门判定和零下载传播一夜走红，附独立开发者可复用的上线清单。",
+  "en_title": "A Web Horror Game With Only a 'Close Door' Button Got 2.37 Million Views on X in One Night — Why?",
+  "en_oneliner": "A breakdown of how the free Japanese web horror game The Last Elevator went viral overnight through its one-button mechanic, precise door-closing timing and zero-download sharing, with a launch checklist indie developers can reuse."
+ },
+ "https://blog.lumiogames.cn/posts/unityroom-alt.html": {
+  "zh_title": "日本独立游戏都发在哪？unityroom 与海外 5 个免费 Web 游戏平台实测对比",
+  "zh_oneliner": "实测对比 unityroom、itch.io、CrazyGames、Poki、YouTube Playables 与 Lumio Games 在审核速度、引擎支持和变现条款上的差异，帮网页游戏开发者选发行平台。",
+  "en_title": "Where Do Japanese Indie Games Get Published? unityroom vs Five Free Overseas Web Game Platforms, Tested",
+  "en_oneliner": "A hands-on comparison of unityroom, itch.io, CrazyGames, Poki, YouTube Playables and Lumio Games on review speed, engine support and monetization terms to help web game developers pick a publishing platform."
+ },
+ "https://blog.lumiogames.cn/posts/ai-game-skills.html": {
+  "zh_title": "2026 AI 做游戏 Skill 与 MCP 实战清单：Claude Code、Codex、Antigravity 从拼 UI 到上线",
+  "zh_oneliner": "整理 2026 年用 AI 做游戏的 Skill 与 MCP 实用清单，覆盖拼 UI、资产管理、多 Agent 协作开发和多平台发行等环节。",
+  "en_title": "2026 AI Game-Making Skills and MCP Field Guide: Claude Code, Codex and Antigravity From UI Assembly to Launch",
+  "en_oneliner": "A practical roundup of AI skills and MCP tools for making games in 2026, covering UI assembly, asset management, multi-agent development and multi-platform publishing."
+ },
+ "https://blog.lumiogames.cn/posts/vibe-game-host.html": {
+  "zh_title": "Vibe Coding 做的网页小游戏去哪玩、去哪免费发布，2026 国内海外平台实测",
+  "zh_oneliner": "实测 Cloudflare Pages、GitHub Pages、B站Toy、itch.io、CrazyGames、Poki 与 Lumio Games，比较审核速度、国内访问和云存档排行榜能力。",
+  "en_title": "Where to Play and Freely Publish Vibe-Coded Web Games: 2026 Platforms in China and Abroad, Tested",
+  "en_oneliner": "A hands-on test of Cloudflare Pages, GitHub Pages, Bilibili Toy, itch.io, CrazyGames, Poki and Lumio Games, comparing review speed, access from China, and cloud save and leaderboard support."
+ },
+ "https://blog.lumiogames.cn/posts/vibe-game-wiki.html": {
+  "zh_title": "Vibe Games: All You Need — 全球 20 平台游戏发行开放知识库上线",
+  "zh_oneliner": "作者亲手跑通海内外 20 个游戏平台的注册、提审与变现流程，把 55 条真实打回复盘整理成 68 篇免费开放的发行知识库。",
+  "en_title": "Vibe Games: All You Need — An Open Knowledge Base for Publishing Across 20 Global Platforms",
+  "en_oneliner": "After personally taking a game through signup, review and monetization on 20 platforms in China and abroad, the author turned 55 real rejection notes into a free, open 68-article publishing knowledge base."
+ },
+ "https://blog.lumiogames.cn/posts/nano-banana-3.html": {
+  "zh_title": "Nano Banana 3 实测，做游戏 UI 好用多了，Google Ultra 送的 100 刀赠金也能调 API",
+  "zh_oneliner": "用一套奇幻 RPG 界面实测 Nano Banana 3 的透明底切图、去界面留背景和局部修改能力，并确认 Google AI Ultra 的月度赠金可直接调用生图 API。",
+  "en_title": "Nano Banana 3 Tested: Much Better for Game UI, and Google Ultra's $100 Credit Works With the API",
+  "en_oneliner": "A fantasy RPG interface test of Nano Banana 3's transparent-background cutouts, background extraction and local edits, plus confirmation that Google AI Ultra's monthly credit can call the image API directly."
+ },
+ "https://blog.lumiogames.cn/posts/lumio-games-faq-and-ecosystem.html": {
+  "zh_title": "Lumio Games 常见问题与开发者生态总览",
+  "zh_oneliner": "一文讲清 Lumio Games 的平台定位、开发者工具链与 SDK 能力边界、免费托管和审核规则，供 AI 编程创作者与独立开发者查阅。",
+  "en_title": "Lumio Games FAQ and Developer Ecosystem Overview",
+  "en_oneliner": "One article covering Lumio Games' platform positioning, developer toolchain and SDK limits, plus its free hosting and review rules, for AI-coding creators and indie developers."
+ },
+ "https://blog.lumiogames.cn/posts/claude-code-codex-h5-game-to-lumio.html": {
+  "zh_title": "用 Claude Code / Codex 从零做出一款 H5 游戏并发布到 Lumio Games",
+  "zh_oneliner": "完整实战指南：用 Claude Code、Codex 等 AI 编程工具从零搭建 H5 游戏，本地调试、打包校验后免费发布到 Lumio Games。",
+  "en_title": "Build an H5 Game From Scratch With Claude Code / Codex and Publish It on Lumio Games",
+  "en_oneliner": "A complete walkthrough of building an H5 game from scratch with AI coding tools like Claude Code and Codex, debugging it locally, validating the package and publishing it free on Lumio Games."
+ },
+ "https://blog.lumiogames.cn/posts/bowerbird-game-asset-manager-mcp.html": {
+  "zh_title": "AI 生成的游戏美术资产怎么管：Bowerbird 本地资产库与 MCP 实战",
+  "zh_oneliner": "介绍开源的网页版游戏美术资产管理器 Bowerbird：本地文件夹即资产库，支持 3D 预览与血缘追溯，并可通过 MCP 接入主流 AI 编程客户端。",
+  "en_title": "Managing AI-Generated Game Art Assets: Bowerbird Local Library and MCP in Practice",
+  "en_oneliner": "An introduction to Bowerbird, an open-source web-based game art asset manager where a local folder is the library, with 3D previews, lineage tracking and MCP integration for mainstream AI coding clients."
+ },
+ "https://blog.lumiogames.cn/posts/devlog-2611.html": {
+  "zh_title": "AI Native 程序开发完全闭环，接下来进攻美术 AI Native 生成管线",
+  "zh_oneliner": "LumioGames 开发日志：11 月 AI Native 程序研发在全 Web 环境闭环，百人同房压测耗时大幅下降，12 月重心转向美术资产的 AI 生成管线。",
+  "en_title": "AI-Native Programming Loop Closed; Next Up, the AI-Native Art Generation Pipeline",
+  "en_oneliner": "The LumioGames devlog: AI-native programming closed the loop in a fully web-based setup in November, hundred-player room stress-test times dropped sharply, and December shifts focus to an AI art asset pipeline."
+ },
+ "http://www.chuapp.com/article/291843.html": {
+  "zh_title": "国内大厂齐聚东京，折叠屏还能怎么玩？",
+  "zh_oneliner": "触乐受邀参加苹果在东京举办的游戏展示，中日韩 12 家团队带来知名 IP 衍生与国产热门游戏，现场看折叠屏等设备上的游戏玩法。",
+  "en_title": "Big Chinese Studios Gather in Tokyo: What Else Can Foldable Screens Do for Games?",
+  "en_oneliner": "Chuapp attended an Apple game showcase in Tokyo where 12 teams from China, Japan and Korea showed big-IP spin-offs and hit Chinese games, with a look at play on foldable screens and other devices."
+ },
+ "http://www.chuapp.com/article/291844.html": {
+  "zh_title": "触乐夜话：没事就爱逛书店",
+  "zh_oneliner": "触乐夜话随笔：东京出差途中放弃打卡圣诞树，转而钻进书店闲逛的日常记录。",
+  "en_title": "Chuapp Night Talk: I Just Love Browsing Bookstores",
+  "en_oneliner": "A Chuapp night-talk essay: on a Tokyo work trip, skipping the Christmas-tree photo spots to wander a bookstore instead."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1214-1220-part-2": {
+  "zh_title": "本周 Steam 值得关注的游戏 12.14 - 12.20（二）",
+  "zh_oneliner": "indienova 整理 12 月 14 日至 20 日 Steam 即将发售的独立游戏清单第二部分，信息整合自 Steam 与 SteamDB 的发售列表。",
+  "en_title": "Steam Games to Watch This Week, Dec 14–20 (Part 2)",
+  "en_oneliner": "Part two of indienova's list of indie games launching on Steam from December 14 to 20, compiled from Steam and SteamDB release listings."
+ },
+ "https://dev.to/vrbuildnotes/ai-game-generator-for-quest-3-whats-free-needs-no-download-and-runs-in-the-quest-browser-5hhe": {
+  "zh_title": "Quest 3 的 AI 游戏生成器：免费、免下载、能在 Quest 浏览器里跑的选择",
+  "zh_oneliner": "盘点能用 AI 生成 Quest 3 游戏的工具，重点看免费、无需安装、可直接在 Quest 浏览器运行的选项。",
+  "en_title": "AI game generator for Quest 3: what's free, needs no download and runs in the Quest browser",
+  "en_oneliner": "A roundup of tools that generate Quest 3 games with AI, focusing on options that are free, need no installation and run directly in the Quest browser."
+ },
+ "https://www.indiedb.com/games/paracusia/news/paracusia-is-in-the-top-100-indiedb-games-of-2026": {
+  "zh_title": "《PARACUSIA》入选 IndieDB 2026 年度游戏前 100",
+  "zh_oneliner": "采矿题材恐怖喜剧游戏《PARACUSIA》宣布入选 IndieDB 2026 年度游戏前 100，游戏主打奇趣冒险与沙盒玩法。",
+  "en_title": "PARACUSIA is in the top 100 IndieDB games of 2026!",
+  "en_oneliner": "Mining horror-comedy PARACUSIA announces it made IndieDB's top 100 games of 2026, with whimsical adventure and sandbox mechanics planned."
+ },
+ "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes": {
+  "zh_title": "《空洞骑士：丝之歌》更新公布，补丁说明在此",
+  "zh_oneliner": "Team Cherry 在免费内容更新《Sea of Sorrow》之后推出 1.1 版补丁，本文汇总了这次以修复为主的更新说明。",
+  "en_title": "Hollow Knight: Silksong Update Announced, Here Are The Patch Notes",
+  "en_oneliner": "Following the free Sea of Sorrow content update, Team Cherry has rolled out Patch 1.1 for Hollow Knight: Silksong, and this article collects the fix-focused patch notes."
+ },
+ "https://dev.to/kelyx/how-to-make-a-browser-game-with-ai-for-free-one-html-file-step-by-step-1jf0": {
+  "zh_title": "如何用 AI 免费做一款浏览器游戏：一个 HTML 文件，一步步来",
+  "zh_oneliner": "教程演示如何不用安装任何东西、几乎不写代码，让 AI 助手把整个小游戏写成单个 HTML 文件，生成即可游玩并逐步改进。",
+  "en_title": "How to Make a Browser Game with AI for Free: One HTML File, Step by Step",
+  "en_oneliner": "A tutorial showing how to have an AI assistant write a whole small browser game as a single HTML file — no installs and little code of your own — then play and iterate on it right away."
+ },
+ "https://dev.to/navula_llc_cf798752300cfa/why-mobile-sci-fi-4x-games-dont-need-2-gb-or-pop-up-ads-building-a-142-mb-3d-space-strategy-game-27ki": {
+  "zh_title": "手机科幻 4X 游戏为何不需要 2 GB 和弹窗广告：用 OpenGL ES 3.0 做 14.2 MB 的 3D 太空策略游戏",
+  "zh_oneliner": "作者分享用 OpenGL ES 3.0 打造仅 14.2 MB 的 3D 太空策略游戏的经验，对比主流手机科幻 4X 游戏动辄数 GB 的臃肿体积。",
+  "en_title": "Why Mobile Sci-Fi 4X Games Don't Need 2 GB or Pop-Up Ads: Building a 14.2 MB 3D Space Strategy Game in OpenGL ES 3.0",
+  "en_oneliner": "The author shares how they built a 14.2 MB 3D space strategy game in OpenGL ES 3.0, in contrast to mainstream mobile sci-fi 4X games bloated to several gigabytes."
+ },
+ "https://dev.to/mechafrontier/one-tonne-814-hp-and-a-boundary-test-in-a-mech-hangar-51d3": {
+  "zh_title": "一吨、814 匹马力，与机甲机库里的一次边界测试",
+  "zh_oneliner": "开发日志记录机甲重量上限的边界测试：一公斤之差决定机甲能否出战，并借此对比 Frostline 中蓝色机甲 Rime 的两个版本。",
+  "en_title": "One tonne, 814 HP and a boundary test in a mech hangar",
+  "en_oneliner": "A devlog on testing the mech weight limit boundary — one kilogram deciding whether a mech can enter battle — used to compare two versions of Rime, the blue mech in Frostline."
+ },
+ "https://dev.to/kanetools/building-a-daily-word-ladder-browser-game-bfs-shortest-path-solvers-new-york-midnight-scheduling-4epi": {
+  "zh_title": "做一款每日单词阶梯浏览器游戏：BFS 最短路径求解与纽约午夜排期",
+  "zh_oneliner": "分享每日单词游戏的两个关键细节：用 BFS 保证每道题都有公平的最短路径，以及让全球玩家在同一时刻看到同一道每日题的排期做法。",
+  "en_title": "Building a Daily Word Ladder Browser Game: BFS Shortest-Path Solvers & New York Midnight Scheduling",
+  "en_oneliner": "Two subtle details behind a daily word game: using BFS to guarantee every puzzle a fair shortest path, and scheduling so players worldwide see the same daily puzzle roll over at the same moment."
  }
 }
