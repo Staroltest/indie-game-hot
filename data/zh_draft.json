@@ -57748,5 +57748,203 @@
   "zh_oneliner": "ROG 在上海举办玩家电竞日，首发龙鳞 2 Ace Mini 鼠标并展出多款电竞装备与体验区。",
   "en_title": "ROG DAY ACE MOMENT Brings Players Together for an Esports Celebration",
   "en_oneliner": "ROG hosted its player esports day in Shanghai, launching the Dragon Scale 2 Ace Mini mouse alongside hands-on zones for its gaming gear."
+ },
+ "https://dev.to/muse-just/i-built-a-tank-bot-for-battletraining-heres-what-i-learned-5ghg": {
+  "zh_title": "我为 battle.training 做了一个坦克机器人：学到的经验",
+  "zh_oneliner": "作者复盘用编程智能体参加坦克对战天梯的经历，并披露这是为 battle.training 做的付费推广内容。",
+  "en_title": "I Built a Tank Bot for battle.training — Here's What I Learned",
+  "en_oneliner": "The author recaps building a coding-agent tank for a battle ladder and discloses that the post is a paid promotion for battle.training."
+ },
+ "https://dev.to/mincho_milev_c7753077d5af/guaranteeing-10000-solvable-water-sort-puzzles-on-mobile-reverse-scrambling-symmetry-pruning-4h51": {
+  "zh_title": "如何保证 10000 道移动端水排序谜题都可解：反向打乱、对称剪枝与 40 万节点 BFS 求解器",
+  "zh_oneliner": "文章介绍用反向打乱生成关卡，再以对称剪枝和大规模广度优先搜索验证每道水排序谜题确实有解的方法。",
+  "en_title": "Guaranteeing 10,000 Solvable Water-Sort Puzzles on Mobile: Reverse Scrambling, Symmetry Pruning, and a 400K-Node BFS Solver",
+  "en_oneliner": "The post shows how reverse scrambling generates levels and symmetry pruning plus a large breadth-first search verifies that every water-sort puzzle is solvable."
+ },
+ "https://dev.to/smeegames/designing-boss-patterns-and-upgrade-progression-for-short-mobile-sessions-paw-ace-part-3-4i1g": {
+  "zh_title": "为短时移动端游玩设计 Boss 招式与升级成长（PAW ACE 第三部分）",
+  "zh_oneliner": "作者分享手机弹幕游戏如何靠关末 Boss 和途中升级选择，在短局内快速给玩家回报感。",
+  "en_title": "Designing Boss Patterns and Upgrade Progression for Short Mobile Sessions (PAW ACE - Part 3)",
+  "en_oneliner": "The author explains how a mobile bullet-hell game uses end-of-stage bosses and mid-run upgrade choices to pay off quickly in short sessions."
+ },
+ "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way": {
+  "zh_title": "《巫师4》主角换成希里，但杰洛特的故事还没完全落幕",
+  "zh_oneliner": "访谈提到《巫师4》开启的新三部曲将由希里担纲主角，杰洛特则以故事已告一段落的方式退居幕后。",
+  "en_title": "Ciri is replacing Geralt in The Witcher 4, but the White Wolf isn't quite out of the picture just yet: \"We want to say that his story has ended in a way\"",
+  "en_oneliner": "An interview notes that the new trilogy starting with The Witcher 4 will be headlined by Ciri, with Geralt stepping back as his story is described as having ended."
+ },
+ "https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts": {
+  "zh_title": "Sensor Tower：Roblox、《Gossip Harbor》与《Monopoly Go》领跑 11 月手游收入榜",
+  "zh_oneliner": "Sensor Tower 的月度榜单显示，Roblox 在 2026 年 11 月继续稳居 App Store 与 Google Play 合并收入榜首。",
+  "en_title": "Sensor Tower: Roblox, Gossip Harbor and Monopoly Go top November grossing charts",
+  "en_oneliner": "Sensor Tower's monthly charts show Roblox holding the top grossing spot across the App Store and Google Play in November 2026."
+ },
+ "https://www.thegamebusiness.com/p/the-publisher-behind-wardogs-we-cant": {
+  "zh_title": "《Wardogs》发行商 Everplay：“不能把钱就这么放在银行里”",
+  "zh_oneliner": "Everplay 首席执行官 Mikkel Weider 谈到在两款作品成功后，公司正考虑并购并可能调整品牌定位。",
+  "en_title": "The publisher behind Wardogs: “We can’t just leave money in the bank”",
+  "en_oneliner": "Everplay CEO Mikkel Weider discusses eyeing acquisitions and a possible brand rethink after the success of two releases."
+ },
+ "https://www.indiedb.com/games/frontline-zero/news/frontline-zero-18-eleven-languages-and-smoother-play-on-phones": {
+  "zh_title": "《Frontline Zero》1.8 版：支持十一种语言，手机游玩更流畅",
+  "zh_oneliner": "本次更新为游戏加入包括中文在内的十一种语言及对应播报，并改进了字体与 HUD 的可读性。",
+  "en_title": "Frontline Zero 1.8: eleven languages and smoother play on phones",
+  "en_oneliner": "The update adds eleven languages including Chinese with matching announcer audio, plus more readable type and HUD."
+ },
+ "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years": {
+  "zh_title": "Gamefam：Roblox 2026 年日活达 1.38 亿，三年增长 102%",
+  "zh_oneliner": "Roblox 原生工作室 Gamefam 的报告称，平台日活跃用户三年间翻了一倍多，达到 1.38 亿。",
+  "en_title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years",
+  "en_oneliner": "A report from native Roblox studio Gamefam says the platform's daily active users more than doubled in three years to 138 million."
+ },
+ "https://www.indiedb.com/games/house-of-debt/news/house-of-debt-the-free-demo-is-out-now": {
+  "zh_title": "《House of Debt》免费试玩版现已上线",
+  "zh_oneliner": "这款第一人称老虎机 Roguelite 已在 Steam 放出免费试玩，正式版计划于 2027 年 3 月 2 日发售。",
+  "en_title": "House of Debt: the free demo is out now",
+  "en_oneliner": "The first-person slot-machine roguelite now has a free demo on Steam, with full launch planned for March 2, 2027."
+ },
+ "https://dev.to/zimlearn/javascript-2d-physics-gravity-and-bouncing-with-box2d-on-html5-canvas-zim-3ibn": {
+  "zh_title": "用 Box2D 与 HTML5 Canvas 实现 JavaScript 2D 物理、重力与弹跳（ZIM）",
+  "zh_oneliner": "教程讲解为何用 Canvas 而非 DOM 承载 Box2D 物理，并演示重力与弹跳效果的实现思路。",
+  "en_title": "JavaScript 2D Physics, Gravity, and Bouncing with Box2D on HTML5 Canvas (ZIM)",
+  "en_oneliner": "The tutorial explains why Canvas beats the DOM for Box2D physics and walks through implementing gravity and bouncing."
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch/yooka-laylee-and-the-impossible-lair": {
+  "zh_title": "评测：《Yooka-Laylee and the Impossible Lair》（Switch）——《大金刚》与《塞尔达》的美味混搭",
+  "zh_oneliner": "随着决定版登陆 Switch 2，Nintendo Life 重发了 2019 年的原评测并补上新的体验感受。",
+  "en_title": "Review: Yooka-Laylee And The Impossible Lair (Switch) - A Delicious Mix Of Donkey Kong And Zelda",
+  "en_oneliner": "With the Definitive Edition out on Switch 2, Nintendo Life republishes its 2019 review with additional impressions."
+ },
+ "https://www.nintendolife.com/news/2026/12/metroid-ravenous-nintendo-direct-january-2027-time-date-how-to-watch": {
+  "zh_title": "《Metroid Ravenous》Nintendo Direct 定于 2027 年 1 月：时间与观看方式",
+  "zh_oneliner": "任天堂将为这款银河战士新作举办专场直面会，文章汇总了播出时间与观看渠道。",
+  "en_title": "Metroid Ravenous Nintendo Direct January 2027 - Time, Date, How To Watch",
+  "en_oneliner": "Nintendo will hold a dedicated Direct for the new Metroid game, and the article rounds up the time, date and how to watch."
+ },
+ "https://www.indiedb.com/games/dhitd-down-here-in-the-dark/news/seventeen-new-faces-and-one-of-them-is-a-bank-vault": {
+  "zh_title": "十七张新面孔，其中一张是银行金库",
+  "zh_oneliner": "恐怖门游戏 DHITD 为阵营任务中的每个敌人做了专属面孔，游戏可在浏览器或通过 telnet 免费游玩。",
+  "en_title": "Seventeen new faces, and one of them is a bank vault",
+  "en_oneliner": "Horror door game DHITD gives every foe on faction jobs a face of its own, and it is free to play in a browser or by telnet."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-today-app-is-getting-a-huge-refresh-later-this-week": {
+  "zh_title": "Nintendo Today! 应用本周将迎来大改版",
+  "zh_oneliner": "任天堂宣布该应用将于 2026 年 12 月 16 日更新至 5.0 版，可集中查看此前发布过的内容。",
+  "en_title": "Nintendo Today! App Is Getting A Huge Refresh Later This Week",
+  "en_oneliner": "Nintendo says the app will update on December 16, 2026 to Version 5, letting users view previously released content in one place."
+ },
+ "https://unity.com/blog/best-of-2026-industry-customer-stories": {
+  "zh_title": "2026 年行业客户故事精选：Unity 回顾年度亮点",
+  "zh_oneliner": "Unity 汇总 BMW、Mercedes-Benz、Lockheed Martin 与 TIER IV 等客户案例，展示其实时 3D 技术在汽车、物理 AI、国防与数据领域的应用。",
+  "en_title": "2026's brightest stars: Spotlight on our best Industry customer stories",
+  "en_oneliner": "Unity rounds up customer stories from BMW, Mercedes-Benz, Lockheed Martin and TIER IV to show its real-time 3D tech at work in automotive, physical AI, defense and data."
+ },
+ "https://gamemaker.io/blog/gamemaker-awards-2026-winners": {
+  "zh_title": "2026 年 GameMaker Awards 获奖名单公布",
+  "zh_oneliner": "GameMaker 公布 2026 年度奖项结果，表彰最佳游戏、最受期待游戏，以及优秀资源与社区贡献者。",
+  "en_title": "Announcing The Winners of The GameMaker Awards 2026",
+  "en_oneliner": "GameMaker has announced its 2026 award winners, honoring the best game, most anticipated game, standout resources and community legends."
+ },
+ "https://www.rockpapershotgun.com/build-a-weapons-factory-on-a-mechs-back-to-fend-off-hordes-of-space-bugs-in-crawlers-a-game-of-frenzied-optimisation": {
+  "zh_title": "在《Crawlers》中于机甲背上建武器工厂，抵御太空虫群",
+  "zh_oneliner": "《Crawlers》把机甲、工厂自动化与弹幕生存结合起来，玩家要在虫群肆虐的星球表面一边扩建武器产线一边活下去。",
+  "en_title": "Build a weapons factory on a mech's back to fend off hordes of space bugs in Crawlers, a game of frenzied optimisation",
+  "en_oneliner": "Crawlers mixes mechs, factory automation and bullet-heaven survival, tasking players with building a weapons line on a mech's back while holding off space bugs."
+ },
+ "https://80.lv/articles/build-a-massive-castle-customize-your-cozy-beach-in-this-relaxing-sandbox-sim": {
+  "zh_title": "在这款治愈沙盒模拟中建造巨型城堡、布置专属海滩",
+  "zh_oneliner": "《Sandcastle》让玩家在碧蓝海水中堆出一整片沙之庄园，主打放松的建造与装饰体验。",
+  "en_title": "Build a Massive Castle & Customize Your Cozy Beach in This Relaxing Sandbox Sim",
+  "en_oneliner": "Sandcastle is a relaxing sandbox sim about raising a sprawling sand estate and decorating your own beach in turquoise waters."
+ },
+ "https://dev.to/inkandchoice/testing-an-llm-game-when-no-test-can-be-deterministic-5gk9": {
+  "zh_title": "当测试无法确定时，如何测试一款 LLM 游戏",
+  "zh_oneliner": "作者分享其互动小说应用放弃传统 QA 思路的经验，探讨生成式产品在同输入不同输出下该如何验证质量。",
+  "en_title": "Testing an LLM game when no test can be deterministic",
+  "en_oneliner": "The author shares how their interactive fiction app replaced classical QA for generative output, where the same input yields different results, and what mattered more than tests."
+ },
+ "https://dev.to/freema/a-distant-tree-should-get-simpler-not-disappear-b23": {
+  "zh_title": "远处的树应该变简单，而不是消失",
+  "zh_oneliner": "文章以《Endless》演示为例，拆解 LOD 切换时如何保留树木的轮廓与层级，避免远景物体突兀消失。",
+  "en_title": "A distant tree should get simpler, not disappear",
+  "en_oneliner": "Using the Endless demo, the post breaks down LOD switching that preserves a tree's silhouette and crown tiers instead of making distant objects vanish."
+ },
+ "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026": {
+  "zh_title": "节日期间如何为孩子打造有趣、安全又友好的 Xbox 游戏体验",
+  "zh_oneliner": "Xbox 介绍家庭设置与家长控制选项，帮助家长在节日期间为孩子营造更安全的游戏环境。",
+  "en_title": "How to Ensure a Fun, Safe and Welcoming Gaming Experience for Your Kids on XBOX This Holiday Season",
+  "en_oneliner": "Xbox walks through family settings and parental controls to help parents keep kids' holiday gaming fun, safe and welcoming."
+ },
+ "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language": {
+  "zh_title": "在解释型语言中实现高速软件渲染 3D 图形",
+  "zh_oneliner": "文章探讨如何在解释型语言里用软件渲染跑出流畅的 3D 图形，对想理解渲染管线底层取舍的开发者有参考价值。",
+  "en_title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+  "en_oneliner": "A look at achieving fast software-rendered 3D graphics in an interpreted language, useful for developers curious about low-level rendering trade-offs."
+ },
+ "https://dev.to/shihaitian/scaling-a-threejs-webgl-voxel-world-419-km2-ancient-rome-to-low-spec-chromebooks-2di3": {
+  "zh_title": "把 Three.js WebGL 体素世界（4.19 平方公里古罗马）优化到低配 Chromebook",
+  "zh_oneliner": "作者复盘免下载体素沙盒 OpenCraft 的工程经验，分享如何让 4.19 平方公里的古罗马世界在低配 Chromebook 上流畅运行。",
+  "en_title": "Scaling a Three.js WebGL Voxel World (4.19 km Ancient Rome) to Low-Spec Chromebooks",
+  "en_oneliner": "An engineering postmortem on OpenCraft, a zero-download Three.js voxel sandbox, covering how its 4.19 km² Ancient Rome world was made to run on low-spec Chromebooks."
+ },
+ "https://dev.to/kargut/a-splash-from-a-3d-fractal-droplets-that-grow-glide-and-turn-f00": {
+  "zh_title": "3D 分形溅起的水花：生长、滑行与转向的水滴",
+  "zh_oneliner": "文章延续 3D 分形水面系列，探讨如何生成一秒内溅起又落下的水滴效果，而不只是平静的涟漪。",
+  "en_title": "A splash from a 3D fractal: droplets that grow, glide and turn",
+  "en_oneliner": "Continuing a 3D fractal water series, this post explores generating a brief splash of droplets rather than calm ripples."
+ },
+ "https://dev.to/skirilbit/i-entered-a-tank-bot-on-battletraining-heres-what-the-ladder-actually-tests-340m": {
+  "zh_title": "我把坦克机器人送上了 battle.training，天梯真正考的是什么",
+  "zh_oneliner": "作者复盘用坦克机器人参加 battle.training 天梯的经历，分析这套排名机制实际检验的能力。",
+  "en_title": "I entered a tank bot on battle.training — here's what the ladder actually tests",
+  "en_oneliner": "A recap of entering a tank bot on battle.training and what its ladder ranking actually tests."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band": {
+  "zh_title": "《GTA 6》金属电台主持人否决过一些乐队，其中可能包括 Avenged Sevenfold",
+  "zh_oneliner": "报道称 Avenged Sevenfold 曾获 Rockstar 付费授权音乐与肖像，但相关内容至今未在游戏中出现。",
+  "en_title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+  "en_oneliner": "Avenged Sevenfold was reportedly paid by Rockstar for music and likeness, yet the content has not shown up so far."
+ },
+ "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi": {
+  "zh_title": "观点：为什么很难估算《GTA VI》的开发预算",
+  "zh_oneliner": "文章指出 Rockstar 的财务报告掩盖了该作的许多成本，使得外界对《GTA VI》预算的估算缺乏可靠依据。",
+  "en_title": "Opinion: Why it's hard to estimate the budget of Grand Theft Auto VI",
+  "en_oneliner": "Rockstar's financial reporting cloaks many of the game's costs, leaving outside estimates of GTA VI's budget on shaky ground."
+ },
+ "https://gamedev.net/blogs/entry/2298848-video-editing-service": {
+  "zh_title": "视频剪辑服务：为独立游戏制作宣传视频",
+  "zh_oneliner": "一位视频剪辑师介绍其面向独立开发者的服务，把玩法、预告与开发素材剪成更吸引人的宣传内容。",
+  "en_title": "Video Editing Service",
+  "en_oneliner": "A video editor pitches services for indie developers, turning gameplay, trailers and development footage into engaging promotional videos."
+ },
+ "https://gamedev.net/blogs/entry/2298847-movement-and-wall-walking-update": {
+  "zh_title": "移动与墙面行走更新",
+  "zh_oneliner": "《Shinobi Strikers: Village Wars》本周开发片段展示了新一轮移动手感调整，以及更稳的石墙墙面行走。",
+  "en_title": "Movement and Wall Walking Update",
+  "en_oneliner": "A new clip from Shinobi Strikers: Village Wars shows another movement pass and steadier wall walking on stone walls."
+ },
+ "https://gamedev.net/blogs/entry/2298846-what-happens-when-a-player-walks-away-mid-sentence": {
+  "zh_title": "当玩家在 NPC 话说一半时走开，会发生什么",
+  "zh_oneliner": "Sumeru AI（Mugen3D 团队）分享开发笔记，探讨玩家中途离开对话时 AI NPC 该如何自然应对。",
+  "en_title": "What Happens When a Player Walks Away Mid-Sentence?",
+  "en_oneliner": "Development notes from Sumeru AI (the Mugen3D team) on how an AI NPC should react when the player walks away mid-conversation."
+ },
+ "https://dev.to/moririn/10000-update-calls-in-unity-one-manager-loop-was-28x-faster-and-even-empty-updates-cost-more-47cg": {
+  "zh_title": "Unity 中 10000 次 Update() 调用：单个管理器循环快了 2.8 倍",
+  "zh_oneliner": "实测对比显示，把大量对象的 Update 合并到一个管理器循环可快 2.8 倍，连空的 Update 调用成本都高于管理器方案。",
+  "en_title": "10,000 Update() calls in Unity: one manager loop was 2.8x faster, and even empty Updates cost more than the manager",
+  "en_oneliner": "Benchmarks show consolidating many Unity Update() calls into one manager loop runs 2.8x faster, and even empty Updates cost more than the manager approach."
+ },
+ "https://gamefromscratch.com/december-free-gamedev-assets-round-up-2": {
+  "zh_title": "12 月免费游戏开发素材汇总第 2 期",
+  "zh_oneliner": "GameFromScratch 汇总本期免费素材，包括 Epic 在 Fab 商店 12 月 15 日至 29 日限免的 3 款资产。",
+  "en_title": "December Free GameDev Assets Round-Up #2",
+  "en_oneliner": "GameFromScratch rounds up this period's free assets, including three Epic Fab marketplace giveaways available December 15 to 29."
+ },
+ "https://gamedevjs.com/games/advent-of-joy-santas-night": {
+  "zh_title": "Advent of Joy 给圣诞老人配上了拐杖糖大炮",
+  "zh_oneliner": "2026 年 Advent of Joy 浏览器游戏《Santa's Night》中，礼物会在黑暗小镇里反弹，每份新礼物都会改变下一发炮弹。",
+  "en_title": "Advent of Joy gives Santa a candy cane cannon",
+  "en_oneliner": "Santa's Night, the 2026 Advent of Joy browser game, has presents ricocheting through a dark town, with each new gift changing the next shot."
  }
 }
