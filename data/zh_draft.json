@@ -56656,5 +56656,29 @@
   "zh_oneliner": "分享每日单词游戏的两个关键细节：用 BFS 保证每道题都有公平的最短路径，以及让全球玩家在同一时刻看到同一道每日题的排期做法。",
   "en_title": "Building a Daily Word Ladder Browser Game: BFS Shortest-Path Solvers & New York Midnight Scheduling",
   "en_oneliner": "Two subtle details behind a daily word game: using BFS to guarantee every puzzle a fair shortest path, and scheduling so players worldwide see the same daily puzzle roll over at the same moment."
+ },
+ "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down": {
+  "zh_title": "《Power Rangers: Battle for the Grid》开发商 nWay 关闭",
+  "zh_oneliner": "格斗游戏《Power Rangers: Battle for the Grid》上周已从数字商店下架，其开发商 nWay 现已关闭，提醒独立团队提前规划游戏停运与下架安排。",
+  "en_title": "Power Rangers: Battle For The Grid Developer nWay Shuts Down",
+  "en_oneliner": "Fighting game Power Rangers: Battle for the Grid was delisted from digital stores last week and developer nWay has now shut down, a reminder for indie teams to plan ahead for end-of-life and delisting."
+ },
+ "https://www.gcores.com/articles/223519": {
+  "zh_title": "微软承认因成就名误封《GTA6》玩家",
+  "zh_oneliner": "微软承认 Xbox 自动化审核因《GTA6》某成就名含粗俗词而误封正常玩家，已发布修复并开始解封，平台审核误伤值得开发者留意。",
+  "en_title": "Microsoft admits GTA6 players were wrongly banned over an achievement name",
+  "en_oneliner": "Microsoft says Xbox automated moderation wrongly banned GTA6 players because an achievement name contained profanity, and a fix plus unbans are now rolling out — a cautionary tale on platform moderation false positives."
+ },
+ "https://dev.to/timahpolov/how-i-stopped-llm-narrative-hallucinations-in-games-using-a-neuro-symbolic-state-engine-4df0": {
+  "zh_title": "我如何用神经符号状态引擎止住游戏里 LLM 的叙事幻觉",
+  "zh_oneliner": "作者分享用神经符号状态引擎约束 LLM 生成对话与剧情的做法，试图让 AI 叙事既丰富又不脱离游戏状态与设定。",
+  "en_title": "How I Stopped LLM Narrative Hallucinations in Games Using a Neuro-Symbolic State Engine",
+  "en_oneliner": "A developer shares how a neuro-symbolic state engine constrains LLM-generated dialogue and story, keeping AI narrative rich without drifting away from game state and lore."
+ },
+ "https://dev.to/fox123616/how-splitting-3-html5-mini-games-out-of-our-global-bundle-cut-site-js-by-877-2n6c": {
+  "zh_title": "把 3 款 HTML5 小游戏拆出全局包后，站点 JS 体积降了 87.7%",
+  "zh_oneliner": "一家浏览器游戏站把三款 HTML5 小游戏从全局打包中拆分出去，大幅削减首屏 JS 体积，改善低配设备与移动端的加载速度。",
+  "en_title": "How Splitting 3 HTML5 Mini-Games Out of Our Global Bundle Cut Site JS by 87.7%",
+  "en_oneliner": "A browser-game hub split three HTML5 mini-games out of its global bundle, sharply cutting initial JS size and speeding up loads on low-end devices and mobile."
  }
 }
