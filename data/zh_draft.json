@@ -56824,5 +56824,29 @@
   "zh_oneliner": "愿望单破 200 万的合作游戏《Dear Passengers》尚未发售，一款名称、玩法与美术高度相似的 AI 制作游戏已抢先登陆 Steam，凸显爆款预热期被仿冒抢跑的风险。",
   "en_title": "With over 2 million wishlists, a likely Steam hit is beaten to launch by a near-identically named game",
   "en_oneliner": "Before the co-op game Dear Passengers — already past 2 million Steam wishlists — has even launched, a similarly named AI-made title with lookalike gameplay and art has hit Steam first, highlighting the copycat risk during a hit's pre-launch hype window."
+ },
+ "http://www.gamelook.com.cn/2026/12/608705": {
+  "zh_title": "二游大佬Cygames史诗级灾难：遭黑产猛攻，马娘等游戏急换云服务",
+  "zh_oneliner": "Cygames 多款手游正值销售高峰时遭遇黑产攻击，被迫紧急迁移云服务，凸显大型在线游戏的基础设施与安全风险。",
+  "en_title": "Cygames Hit by Black-Market Attack, Rushes Umamusume and Other Games to New Cloud Services",
+  "en_oneliner": "Cygames was forced to urgently migrate cloud services after a black-market attack hit several of its mobile games at a sales peak, highlighting infrastructure and security risks for large online titles."
+ },
+ "https://dev.to/toanlb_dev/health-bars-for-hundreds-of-enemies-in-unity-ugui-canvas-partitioning-vs-shader-and-gpu-instancing-57no": {
+  "zh_title": "Unity 中数百个敌人血条的实现：uGUI Canvas 分区 vs Shader 与 GPU Instancing",
+  "zh_oneliner": "文章对比 uGUI Canvas 分区、Shader 与 GPU Instancing 三种方案，讨论动作与塔防游戏中大量浮动血条的性能取舍。",
+  "en_title": "Health Bars for Hundreds of Enemies in Unity: uGUI Canvas Partitioning vs. Shader and GPU Instancing",
+  "en_oneliner": "A comparison of uGUI Canvas partitioning, shaders, and GPU instancing for rendering hundreds of floating enemy health bars efficiently in action and tower-defense games."
+ },
+ "https://dev.to/doraking/gachorama-a-free-daily-capsule-toy-game-inside-a-reddit-post-reddit-game-of-the-day-hackathon-4h3g": {
+  "zh_title": "Gachorama：一款藏在 Reddit 帖子里的免费每日扭蛋游戏",
+  "zh_oneliner": "开发者把日本扭蛋机的日常仪式做进 Reddit 帖子，玩家每天可免费扭一次胶囊玩具。",
+  "en_title": "Gachorama: a free daily capsule-toy game inside a Reddit post (Reddit Game of the Day Hackathon)",
+  "en_oneliner": "A developer recreated Japan's capsule-toy ritual inside a Reddit post, letting players open one free capsule every day."
+ },
+ "https://www.nintendolife.com/news/2026/12/psa-you-can-now-turn-off-the-border-graphic-in-switch-onlines-snes-app": {
+  "zh_title": "Switch Online 的 SNES 应用现在可以关闭边框图案了",
+  "zh_oneliner": "任天堂为 Switch Online 的 SNES 应用新增关闭边框图案的设置选项，延续此前 GameCube 应用的同类更新。",
+  "en_title": "PSA: You Can Now Turn Off The Border Graphic In Switch Online's SNES App",
+  "en_oneliner": "Nintendo has added an option to hide the border graphic in the Switch Online SNES app, following a similar update to the GameCube app."
  }
 }
