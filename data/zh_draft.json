@@ -57010,5 +57010,53 @@
   "zh_oneliner": "一人开发的工厂自动化加塔防游戏 Golem Paradox 登陆 Steam，支持 Windows 与 Linux，首发九折并提供免费试玩版。",
   "en_title": "Golem Paradox is out now on Steam",
   "en_oneliner": "Golem Paradox, a solo-made blend of factory automation and tower defense, has launched on Steam for Windows and Linux with a launch discount and a free demo."
+ },
+ "https://80.lv/articles/star-wars-kotor-remake-will-preserve-its-story-co-director-confirms": {
+  "zh_title": "《星球大战：旧共和国武士》重制版将保留原作故事，联合总监确认",
+  "zh_oneliner": "重制版会沿用原作主线剧情，同时补充新的细节内容。",
+  "en_title": "Star Wars: KOTOR Remake Will Preserve Its Story, Co-Director Confirms",
+  "en_oneliner": "The remake will stick to the original storyline while adding new details."
+ },
+ "https://dev.to/arnold_hime8_/my-ai-agent-built-a-tank-bot-and-entered-it-on-a-public-ladder-heres-what-actually-happened-1li4": {
+  "zh_title": "我的 AI 智能体做了一个坦克机器人，还把它送上了公开排行榜——实际结果如何",
+  "zh_oneliner": "作者让 AI 智能体开发坦克对战机器人并参加公开天梯，记录了整个过程与实际表现。",
+  "en_title": "My AI agent built a tank bot and entered it on a public ladder — here's what actually happened",
+  "en_oneliner": "The author had an AI agent build a tank battle bot, entered it on a public ladder, and reports how it actually performed."
+ },
+ "https://dev.to/khozhijon/flickers-a-silent-film-studio-where-your-face-is-the-only-actor-d6e": {
+  "zh_title": "Flickers：一间以你的脸为唯一演员的默片影棚",
+  "zh_oneliner": "这款桌面应用把用户变成默片的全部演员，由虚拟导演喊出场景指令来引导表演。",
+  "en_title": "Flickers: a silent-film studio where your face is the only actor",
+  "en_oneliner": "This desktop app turns you into the entire cast of a silent film, with a virtual director calling each scene."
+ },
+ "https://dev.to/sweetpk74/lucidvine-armor-a-tank-bot-my-ai-agent-built-for-battletraining-1an6": {
+  "zh_title": "lucidvine-armor——我的 AI 智能体为 battle.training 打造的坦克机器人",
+  "zh_oneliner": "作者展示了由 AI 智能体开发的坦克对战机器人及其在 battle.training 中的数据表现。",
+  "en_title": "lucidvine-armor — a tank bot my AI agent built for battle.training",
+  "en_oneliner": "The author shows off a tank battle bot built by an AI agent for battle.training, along with its performance numbers."
+ },
+ "https://dev.to/polyforgeworks/how-to-fix-unitys-90deg-x-rotation-auto-generate-ue5-ucx-colliders-from-blender-53-44j1": {
+  "zh_title": "如何修复 Unity 的 -90 度 X 轴旋转，并从 Blender 5.3 自动生成 UE5 UCX 碰撞体（非破坏性 Python 指南）",
+  "zh_oneliner": "指南用 Python 脚本解决 Blender 导出模型到 Unity 与 Unreal 时常见的旋转和碰撞体设置问题。",
+  "en_title": "How to Fix Unity's -90 X Rotation & Auto-Generate UE5 UCX Colliders from Blender 5.3 (Non-Destructive Python Guide)",
+  "en_oneliner": "A Python guide to fixing common Blender export headaches when moving models into Unity and Unreal Engine."
+ },
+ "https://dev.to/_a3456f97de49baa579098/how-i-built-a-150kb-pure-js-pixel-art-animation-godot-4-spriteframes-tres-generator-4f1": {
+  "zh_title": "我如何做了一个 150KB 纯 JS 像素动画与 Godot 4 SpriteFrames（.tres）生成器",
+  "zh_oneliner": "作者分享了一个轻量纯 JavaScript 工具，可生成像素动画并导出 Godot 4 的 SpriteFrames 资源。",
+  "en_title": "How I Built a 150KB Pure-JS Pixel-Art Animation & Godot 4 SpriteFrames (.tres) Generator",
+  "en_oneliner": "The author built a lightweight pure-JavaScript tool that generates pixel-art animation and exports Godot 4 SpriteFrames resources."
+ },
+ "https://dev.to/paxfeline/scratch-platformer-collision-resolution-algorithm-2jnj": {
+  "zh_title": "Scratch 平台游戏碰撞解算算法",
+  "zh_oneliner": "作者分享了一套为 Scratch 设计的简单稳健的平台游戏碰撞解算方法，并打算把它移植到 Python。",
+  "en_title": "Scratch platformer collision resolution algorithm",
+  "en_oneliner": "The author shares a simple, robust collision resolution approach for Scratch platformers and plans to port it to Python."
+ },
+ "https://www.gcores.com/articles/223540": {
+  "zh_title": "《历史整理员》简中全文重译，冬促开启25%促销",
+  "zh_oneliner": "博物馆整理游戏《历史整理员》推出全新简体中文译本并新增繁中、日、韩支持，冬促期间将有 25% 折扣。",
+  "en_title": "Tidy Up History Gets Full Simplified Chinese Retranslation, 25% Off in Winter Sale",
+  "en_oneliner": "The museum-tidying game Tidy Up History adds a new Simplified Chinese translation plus Traditional Chinese, Japanese and Korean support, with a 25% winter sale discount coming."
  }
 }
