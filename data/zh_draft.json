@@ -56854,5 +56854,59 @@
   "zh_oneliner": "作者分享如何用纯原生 JavaScript 在浏览器端实现成长计算器、变异收集清单和升级规划，并用本地存储保存状态，无需后端或前端框架。",
   "en_title": "Modeling Roblox Progression Economics: Zero-Backend Mutation Trackers and Axe ROI Curves in Vanilla JS",
   "en_oneliner": "The author shares how to build progression calculators, mutation checklists and upgrade planners entirely in vanilla JavaScript in the browser, persisting state locally with no backend or frontend framework."
+ },
+ "https://forum.cocos.org/t/topic/178426": {
+  "zh_title": "为即开即玩的浏览器体验设计轻量 2D 表情小游戏",
+  "zh_oneliner": "讨论如何在不牺牲界面清晰度和留存的前提下，把休闲 2D 浏览器小游戏的加载压到一秒以内，并去掉注册环节带来的流失。",
+  "en_title": "Designing Lightweight 2D Emoji Mini-Games for Instant Browser Play",
+  "en_oneliner": "A look at keeping casual 2D browser mini-games loading in under a second while preserving crisp UI assets and avoiding sign-up friction that hurts retention."
+ },
+ "https://forum.cocos.org/t/topic/178425": {
+  "zh_title": "【作品分享】做了一个只需要做减法的小游戏，想请大家帮忙试试难度",
+  "zh_oneliner": "作者的微信小游戏《数字归零挑战》更新到 100 关，靠相邻数字相减或抵消来清空棋盘，现请玩家反馈前几关的引导和难度曲线。",
+  "en_title": "[Showcase] I made a subtraction-only puzzle game — please help test its difficulty",
+  "en_oneliner": "The WeChat mini-game Number Zero Challenge now has 100 levels built on subtracting or cancelling adjacent numbers, and its maker is asking players to judge the onboarding and difficulty curve."
+ },
+ "https://forum.cocos.org/t/topic/178424": {
+  "zh_title": "设计快速的客户端树形求值器与可分享计算器",
+  "zh_oneliner": "探讨现代浏览器模拟工具如何在客户端处理复杂的依赖树计算，避免频繁往返服务器带来的延迟。",
+  "en_title": "Designing Fast Client-Side Tree Evaluators and Shareable Calculators",
+  "en_oneliner": "How modern browser-based simulation tools evaluate complex dependency trees entirely on the client, avoiding heavy server round-trips."
+ },
+ "https://forum.cocos.org/t/topic/178423": {
+  "zh_title": "被吐槽「太简单」后，给我的方块小游戏加了个立体拼豆玩法",
+  "zh_oneliner": "小游戏「萌宠爆方块」新增立体拼豆模式，作者分享了用普通小方块替代圆角虚影、并隐藏贴合面来解决上千颗拼豆卡顿的优化经验。",
+  "en_title": "After players called it too easy, I added a 3D bead-puzzle mode to my block game",
+  "en_oneliner": "The mini-game Mengchong Bao Fangkuai gains a 3D bead-building mode, with notes on fixing stutter from thousands of ghost beads by simplifying geometry and skipping hidden faces."
+ },
+ "https://forum.cocos.org/t/topic/178422": {
+  "zh_title": "微信小游戏备案中，已经发布了一个版本，可以更新版本吗",
+  "zh_oneliner": "一位开发者询问微信小游戏在备案进行中、且已发布一个版本的情况下，是否还能提交版本更新。",
+  "en_title": "Can I update my WeChat mini-game while its filing is still in progress?",
+  "en_oneliner": "A developer asks whether a WeChat mini-game that already has a released version can still submit updates while its regulatory filing is pending."
+ },
+ "https://forum.cocos.org/t/topic/178421": {
+  "zh_title": "在多镜头 AI 视频工作室中测试提示词工作流",
+  "zh_oneliner": "从单片段实验走向连贯的多镜头 AI 视频，关键在于统一各镜头的光线与镜头描述，避免拼接时画面风格漂移。",
+  "en_title": "Testing Prompt Workflows in Multi-Shot AI Video Studios",
+  "en_oneliner": "Moving from single AI clips to cohesive multi-shot video means keeping lighting and lens language consistent across shots so the stitched result does not drift in style."
+ },
+ "https://dev.to/loach2009/pc-engine-cd-bios-devlog-2881-dev-routines-and-more-trustworthy-geargrafx-evidence-3g9n": {
+  "zh_title": "PC Engine CD BIOS 开发日志：28/81 条 DEV 例程与更可信的 Geargrafx 验证",
+  "zh_oneliner": "开源项目 oss-pce-cd-bios 旨在做一套兼容 PC Engine / TurboGrafx-CD System Card 的固件，本期进展是已实现 81 条 DEV 例程中的 28 条。",
+  "en_title": "PC Engine CD BIOS Devlog: 28/81 DEV Routines and More Trustworthy Geargrafx Evidence",
+  "en_oneliner": "The open-source oss-pce-cd-bios project, building firmware compatible with the PC Engine / TurboGrafx-CD System Card, reports 28 of 81 DEV routines implemented."
+ },
+ "https://dev.to/kargut/water-colors-and-paddle-ripples-from-a-3d-fractal-1m7g": {
+  "zh_title": "用 3D 分形做出水面色彩与船桨涟漪",
+  "zh_oneliner": "作者用 3D 分形在空间任意位置生成深蓝、绿色与白色泡沫的水面色彩，避免平面纹理重复带来的廉价感。",
+  "en_title": "Water colors and paddle ripples from a 3D fractal",
+  "en_oneliner": "Using a 3D fractal to generate deep blue, green, and white foam water colors at every point in space, instead of relying on one repeating flat texture."
+ },
+ "https://www.gameres.com/901203901.html": {
+  "zh_title": "游戏开发专业必修课《单机游戏开发宝典》今日正式发售",
+  "zh_oneliner": "IndieLoop 的《单机游戏开发宝典》在 Steam 免费上线，含 7 大科目 3113 道考题，支持自定义题库与模拟考试，可用于游戏团队岗位培训。",
+  "en_title": "Game development course 'Single-Player Game Development Handbook' launches today",
+  "en_oneliner": "IndieLoop's Single-Player Game Development Handbook is free on Steam, with 3,113 questions across seven subjects plus custom question banks and mock exams for team training."
  }
 }
