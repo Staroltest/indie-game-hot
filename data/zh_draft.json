@@ -56968,5 +56968,17 @@
   "zh_oneliner": "作者把核裂变临界、中子慢化、硼控制棒与氙-135 中毒的物理方程直接做成胜负机制，用纯 TypeScript 与 HTML5 Canvas 在约 51 kB 的浏览器包里跑满 60 FPS，不依赖任何游戏引擎。",
   "en_title": "Simulating Nuclear Reactor Criticality (k_eff), Moderators, and Xenon-135 Poisoning at 60 FPS in HTML5 Canvas",
   "en_oneliner": "The author turns fission criticality, neutron moderation, boron control rods and Xenon-135 poisoning equations into the win/loss mechanic itself, running at 60 FPS in a roughly 51 kB browser bundle built with plain TypeScript and HTML5 Canvas and no game engine."
+ },
+ "https://indienova.com/indie-game-news/where-is-my-wife-fit-m65": {
+  "zh_title": "绿衣苦命人：一件外套如何成为恐怖游戏主角的“寻妻制服”",
+  "zh_oneliner": "从一张流传多年的梗图出发，梳理恐怖游戏主角为何总穿着相似的绿色外套去寻找失踪的妻子。",
+  "en_title": "Men in Green: How One Jacket Became the Horror Protagonist's Wife-Searching Uniform",
+  "en_oneliner": "Starting from a long-circulating meme, this piece traces why horror game protagonists so often wear similar green jackets while searching for a missing wife."
+ },
+ "https://dev.to/discordiumdev/discordiumshop-a-free-open-source-web-shop-bridge-for-paper-folia-servers-5a4i": {
+  "zh_title": "DiscordiumShop：为 Paper 与 Folia 服务器打造的免费开源网店桥接工具",
+  "zh_oneliner": "一款 MIT 许可的免费开源方案，让 Minecraft 服务器运营者无需依赖闭源或付费平台也能开设网店。",
+  "en_title": "DiscordiumShop: a free, open-source web shop bridge for Paper & Folia servers",
+  "en_oneliner": "A free, MIT-licensed open-source option that lets Minecraft server operators run a web shop without relying on closed-source or paid platforms."
  }
 }
