@@ -56680,5 +56680,83 @@
   "zh_oneliner": "一家浏览器游戏站把三款 HTML5 小游戏从全局打包中拆分出去，大幅削减首屏 JS 体积，改善低配设备与移动端的加载速度。",
   "en_title": "How Splitting 3 HTML5 Mini-Games Out of Our Global Bundle Cut Site JS by 87.7%",
   "en_oneliner": "A browser-game hub split three HTML5 mini-games out of its global bundle, sharply cutting initial JS size and speeding up loads on low-end devices and mobile."
+ },
+ "https://www.gcores.com/articles/223522": {
+  "zh_title": "Sweet Baby确认开发游戏《Project Roadside》，获加拿大基金资助",
+  "zh_oneliner": "叙事咨询公司 Sweet Baby Inc. 获加拿大媒体基金 13.35 万加元早期开发资助，正在制作一款尚未公开细节的新作《Project Roadside》，是咨询团队下场做原创游戏的一个信号。",
+  "en_title": "Sweet Baby Confirms It Is Developing Project Roadside With Canadian Funding",
+  "en_oneliner": "Narrative consultancy Sweet Baby Inc. received CAD 133,500 in early-stage funding from the Canada Media Fund to develop a still-unrevealed game called Project Roadside, a sign of consultancies moving into original development."
+ },
+ "https://www.gcores.com/articles/223521": {
+  "zh_title": "拉瑞安将在PAX East公布《神界》首个实机演示",
+  "zh_oneliner": "拉瑞安计划在 PAX East 2027 现场直播一小时以上的《神界》新作实机演示且不剪辑，观众还能参与决定角色行动，展示方式本身值得独立团队借鉴。",
+  "en_title": "Larian to Show First Divinity Gameplay Demo at PAX East",
+  "en_oneliner": "Larian plans an unedited, hour-plus live gameplay demo of its new Divinity at PAX East 2027 where the audience can influence character choices, a reveal format worth studying for smaller teams too."
+ },
+ "https://www.gcores.com/articles/223520": {
+  "zh_title": "《红楼梦：林黛玉与北静王》重制版将于本周四发售",
+  "zh_oneliner": "国风视觉小说《红楼梦：林黛玉与北静王》重制版本周四发售，玩家以失忆的贾宝玉身份重返荣国府，在古典园林与人物立绘中展开带悬念的互动叙事。",
+  "en_title": "Dream of the Red Chamber: Lin Daiyu and the Prince of Beijing Remake Launches This Thursday",
+  "en_oneliner": "The remake of the Chinese-style visual novel Dream of the Red Chamber: Lin Daiyu and the Prince of Beijing launches this Thursday, casting players as an amnesiac Jia Baoyu returning to the Rongguo Mansion for a suspense-tinged interactive story."
+ },
+ "https://dev.to/kanetools/building-verified-vs-rumor-intel-trackers-localstorage-checklists-for-independent-game-wikis-3jje": {
+  "zh_title": "为独立游戏 Wiki 搭建「已证实 vs 传闻」情报追踪器与 LocalStorage 清单",
+  "zh_oneliner": "这篇教程拆解如何为更新频繁的独立游戏 Wiki 把官方消息与泄漏传闻分开呈现，并用 LocalStorage 做可勾选的追踪清单，避免玩家把传闻当实锤。",
+  "en_title": "Building Verified-vs-Rumor Intel Trackers & LocalStorage Checklists for Independent Game Wikis",
+  "en_oneliner": "This tutorial shows how to separate verified announcements from leaks on a fast-moving indie game wiki and add LocalStorage-backed checklists so players do not mistake rumors for facts."
+ },
+ "https://dev.to/wilxondosm/using-blender-for-game-development-assets-rigging-and-exporting-to-unity-bhg": {
+  "zh_title": "用 Blender 做游戏开发：资产、绑定与导出到 Unity",
+  "zh_oneliner": "面向新手的 Blender 入门指南，梳理建模、骨骼绑定到导出 Unity 的完整流水线，帮第一次做游戏的人理清每个环节该学什么。",
+  "en_title": "Using Blender for Game Development: Assets, Rigging, and Exporting to Unity",
+  "en_oneliner": "A beginner-friendly guide to the Blender pipeline for game development, covering modelling, rigging and exporting assets into Unity so first-time developers know what to learn at each step."
+ },
+ "https://dev.to/zhengchuangpeng/fullscreen-for-html5-games-is-three-different-problems-1hoa": {
+  "zh_title": "HTML5 游戏的全屏其实是三个不同的问题",
+  "zh_oneliner": "运营着 638 款浏览器游戏站点的作者复盘 iframe 内全屏的坑，指出全屏按钮背后其实是三类不同问题，网页游戏开发者可直接对照排查。",
+  "en_title": "Fullscreen for HTML5 games is three different problems",
+  "en_oneliner": "The operator of a browser-games site with 638 titles breaks down why the fullscreen button inside an iframe is really three separate problems, a handy checklist for web game developers."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles": {
+  "zh_title": "任天堂为 Switch Online 的 SNES 游戏库再添三款作品",
+  "zh_oneliner": "任天堂本周更新 Switch Online 的 Nintendo Classics 服务，为超级任天堂游戏库新增三款经典作品，复古阵容继续扩充。",
+  "en_title": "Nintendo Expands Switch Online's SNES Library With Three More Titles",
+  "en_oneliner": "Nintendo has updated the Switch Online Nintendo Classics service this week, adding three more Super Nintendo titles as its retro library keeps growing."
+ },
+ "http://www.gamelook.com.cn/2026/12/608625": {
+  "zh_title": "AI攻破休闲游戏，多家休闲大厂大裁员！收入没崩强行“降本增效”",
+  "zh_oneliner": "多家月入数亿、收入仍创新高的休闲游戏大厂排队裁员，GameLook 将其归因于 AI 冲击下主动的降本增效，值得关注 AI 对休闲游戏岗位结构的实际影响。",
+  "en_title": "AI Breaks Into Casual Games as Major Casual Publishers Lay Off Staff Despite Strong Revenue",
+  "en_oneliner": "Several casual game giants earning hundreds of millions a month are laying off staff despite record revenue, which GameLook attributes to AI-driven cost cutting, a signal worth watching for how AI reshapes casual game jobs."
+ },
+ "http://www.gamelook.com.cn/2026/12/608626": {
+  "zh_title": "95.8万人同时在线，腾讯游戏海外兵团创下“史诗级记录”！",
+  "zh_oneliner": "《流放之路2》1.0 正式版免费开放后同时在线冲到 95.8 万，GameLook 称其为腾讯海外布局的里程碑，免费转正的节点运营打法值得出海团队参考。",
+  "en_title": "958,000 Concurrent Players: Tencent's Overseas Game Push Sets an Epic Record",
+  "en_oneliner": "Path of Exile 2 hit 958,000 concurrent players after its 1.0 launch went free for everyone, which GameLook calls a milestone for Tencent's overseas push and a useful case study in launch-window operations."
+ },
+ "http://www.gamelook.com.cn/2026/12/608620": {
+  "zh_title": "《GTA6》狂揽八项大奖，但今年TGA不止一个主角",
+  "zh_oneliner": "今年 TGA 上《GTA6》一口气拿下八项大奖包括年度游戏，GameLook 复盘了这场颁奖礼的其他主角，独立开发者可从获奖名单看行业风向。",
+  "en_title": "GTA 6 Sweeps Eight Awards, but This Year's TGA Had More Than One Star",
+  "en_oneliner": "GTA 6 took eight awards including Game of the Year at this year's TGA, and GameLook recaps the ceremony's other standouts, a useful read on where industry attention is heading."
+ },
+ "https://dev.to/lumiogames/zero-frameworks-17-custom-game-worlds-building-a-4-language-static-site-with-procedural-web-audio-1f2c": {
+  "zh_title": "零框架、17 个自制游戏世界：用程序化 Web Audio 和第一方统计搭建四语言静态站",
+  "zh_oneliner": "作者零框架手搓了一个英、中、日、韩四语言浏览器游戏指南站，100 个静态页面覆盖 17 款游戏，还自带程序化 Web Audio 与第一方数据统计，适合想轻量建站的独立开发者参考。",
+  "en_title": "Zero Frameworks, 17 Custom Game Worlds: Building a 4-Language Static Site with Procedural Web Audio and First-Party Analytics",
+  "en_oneliner": "The author hand-built a four-language browser game guide site with no frameworks, shipping 100 static pages across 17 games plus procedural Web Audio and first-party analytics, a useful reference for lightweight indie sites."
+ },
+ "https://www.gameres.com/901203897.html": {
+  "zh_title": "今年最后一场狂欢，手瓦把微风岛屿搬进了厦门？",
+  "zh_oneliner": "手游《无畏契约》2026 巡回活动收官站落地厦门，以海滨场景还原游戏地图做线下派对，是电竞 IP 线下运营的一次样本。",
+  "en_title": "The Year's Last Carnival: Valorant Mobile Brought Breeze Island to Xiamen",
+  "en_oneliner": "Valorant Mobile's 2026 tour finale landed in Xiamen, recreating a game map as a seaside offline party, a sample of how esports IPs run real-world events."
+ },
+ "https://www.gameres.com/901203896.html": {
+  "zh_title": "《篮球少女：飞跃巅峰》测评：二次元+体育有搞头？",
+  "zh_oneliner": "这篇测评拆解二次元女子篮球养成游戏《篮球少女：飞跃巅峰》的宣发打法、产品结构与商业化设计，分析二次元加体育这个细分赛道的机会。",
+  "en_title": "Basketball Girls: Leaping to the Peak Review: Does Anime Plus Sports Work?",
+  "en_oneliner": "This review breaks down the marketing, product structure and monetization of the anime girls' basketball raising game Basketball Girls: Leaping to the Peak, assessing the anime-plus-sports niche."
  }
 }
