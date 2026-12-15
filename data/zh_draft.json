@@ -56980,5 +56980,35 @@
   "zh_oneliner": "一款 MIT 许可的免费开源方案，让 Minecraft 服务器运营者无需依赖闭源或付费平台也能开设网店。",
   "en_title": "DiscordiumShop: a free, open-source web shop bridge for Paper & Folia servers",
   "en_oneliner": "A free, MIT-licensed open-source option that lets Minecraft server operators run a web shop without relying on closed-source or paid platforms."
+ },
+ "https://www.youxituoluo.com/535151.html": {
+  "zh_title": "腾讯互娱发行线调整：多位游戏负责人换岗",
+  "zh_oneliner": "腾讯互动娱乐公布国内发行线组织架构优化与干部任免，涉及多个产品部、合作部负责人轮换，聚焦细分赛道整合、IP 长线运营与高潜赛道布局。",
+  "en_title": "Tencent Interactive Entertainment reshuffles its publishing line, rotating several game leads",
+  "en_oneliner": "Tencent Interactive Entertainment announced a reorganization and leadership rotations across its domestic publishing line, focusing on segment consolidation, long-term IP operations, and high-potential categories."
+ },
+ "https://dev.to/jwrkh0943ctrl/i-removed-every-company-name-from-ten-years-of-real-stock-returns-3mo3": {
+  "zh_title": "我把十年真实股票收益里的公司名全部抹掉了",
+  "zh_oneliner": "作者把股票竞猜游戏里的公司标识去掉、只留走势图，探讨玩家究竟是在读图判断，还是靠记住新闻作弊。",
+  "en_title": "I removed every company name from ten years of real stock returns",
+  "en_oneliner": "The author stripped company names from a decade of real stock returns to test whether players read charts or simply remember the news."
+ },
+ "https://dev.to/doraking/q11-emergency-quantum-error-correction-as-a-fire-dispatch-game-qollab-x-ionq-hackathon-54p6": {
+  "zh_title": "Q11 Emergency：把量子纠错做成消防调度游戏（Qollab x IonQ 黑客松）",
+  "zh_oneliner": "这款黑客松作品把量子纠错的校验与解码概念转译成消防调度玩法，让玩家通过间接信号定位并处理看不见的错误。",
+  "en_title": "Q11 Emergency: quantum error correction as a fire-dispatch game (Qollab x IonQ Hackathon)",
+  "en_oneliner": "This hackathon game turns quantum error correction's checks and decoding into fire-dispatch play, where you locate invisible errors through indirect signals."
+ },
+ "https://dev.to/z50234/monte-carlo-simulation-of-optimal-stopping-and-cliff-risk-in-top-10-list-trivia-4k31": {
+  "zh_title": "用蒙特卡洛模拟分析 Top-10 榜单问答的最优停止与悬崖风险",
+  "zh_oneliner": "文章用蒙特卡洛模拟拆解榜单问答中逼近第 10 名冲高分、越线到第 11 名归零的非对称收益，分析何时该停手。",
+  "en_title": "Monte Carlo Simulation of Optimal Stopping and Cliff Risk in Top-10 List Trivia",
+  "en_oneliner": "A Monte Carlo study of Top-10 list trivia, modelling the asymmetric payoff of edging toward #10 versus falling off the cliff at #11 and when to stop."
+ },
+ "https://www.indiedb.com/games/golem-paradox/news/golem-paradox-is-out-now-on-steam": {
+  "zh_title": "Golem Paradox 已在 Steam 上线",
+  "zh_oneliner": "一人开发的工厂自动化加塔防游戏 Golem Paradox 登陆 Steam，支持 Windows 与 Linux，首发九折并提供免费试玩版。",
+  "en_title": "Golem Paradox is out now on Steam",
+  "en_oneliner": "Golem Paradox, a solo-made blend of factory automation and tower defense, has launched on Steam for Windows and Linux with a launch discount and a free demo."
  }
 }
