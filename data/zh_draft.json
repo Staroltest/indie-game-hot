@@ -57670,5 +57670,83 @@
   "zh_oneliner": "任天堂将更新 eShop 发行指南，GameDiscoverCo 创始人 Simon Carless 分享了相关文档截图，独立开发者上架时需留意更严格的审核要求。",
   "en_title": "Nintendo is tightening the rules of the eShop — the company has taken on the fight against clones and low-quality games",
   "en_oneliner": "Nintendo is set to update its eShop publishing guidelines, with GameDiscoverCo founder Simon Carless sharing a screenshot of the documentation, so indie developers should watch for stricter review requirements."
+ },
+ "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile": {
+  "zh_title": "Roblox 开始在移动端推出贴片视频广告",
+  "zh_oneliner": "Roblox 已向一小部分移动端免费游戏玩家推出加载时播放、五秒后可跳过的品牌贴片视频广告，为创作者新增一条变现渠道。",
+  "en_title": "Roblox begins rolling out pre-roll video ads on mobile",
+  "en_oneliner": "Roblox is rolling out skippable brand pre-roll video ads that play during loading to a small share of mobile free-to-play players, giving creators another way to monetize their games."
+ },
+ "https://dev.to/tfcgames/how-squishypops-cascades-combos-and-hidden-bonuses-work-roblox-luau-5lf": {
+  "zh_title": "SquishyPop 的连锁消除、连击与隐藏奖励机制（Roblox + Luau）",
+  "zh_oneliner": "开发者拆解这款 Roblox 三消游戏如何用方块下落、补位与同色连线，叠出连锁、连击和隐藏加分。",
+  "en_title": "How SquishyPop's cascades, combos and hidden bonuses work (Roblox + Luau)",
+  "en_oneliner": "The developer breaks down how this Roblox match-3 game uses falling blocks, refills and color matches to build cascades, combos and hidden bonuses."
+ },
+ "https://dev.to/aipredictions_dev/building-a-fully-offline-ai-game-master-in-the-browser-with-webgpu-2h0b": {
+  "zh_title": "用 WebGPU 在浏览器里打造完全离线的 AI 游戏主持人",
+  "zh_oneliner": "文章探讨如何把文本角色扮演的 AI 主持人搬进浏览器本地运行，摆脱服务器往返带来的等待与卡顿。",
+  "en_title": "Building a Fully Offline AI Game Master in the Browser with WebGPU",
+  "en_oneliner": "The article explores running a text roleplaying AI game master locally in the browser to avoid the waiting and stutter of server round-trips."
+ },
+ "https://www.gcores.com/articles/223543": {
+  "zh_title": "《飞空艇时代2：王国烽火》正式公布",
+  "zh_oneliner": "Revolution Industry 公布天空朋克舰队指挥冒险续作，玩家将在濒临内战的群岛重建舰队并经营商业势力。",
+  "en_title": "Airship Era 2: Kingdom in Flames Officially Announced",
+  "en_oneliner": "Revolution Industry has announced a sky-punk fleet-command adventure sequel where players rebuild a fleet and a trading empire amid islands on the brink of civil war."
+ },
+ "https://dev.to/fancy39_9841cbc02f99f729c/i-turned-sdls-controller-database-into-a-96-kb-lookup-table-for-the-browser-2kbc": {
+  "zh_title": "把 SDL 手柄数据库压缩成 96 KB 的浏览器查询表",
+  "zh_oneliner": "作者针对 Gamepad API 无法识别的非标准手柄，分享如何将 SDL 的映射数据瘦身后塞进网页端查询。",
+  "en_title": "I turned SDL's controller database into a 96 KB lookup table for the browser",
+  "en_oneliner": "The author shares how to slim down SDL mapping data for web lookup, targeting non-standard controllers the Gamepad API cannot recognize."
+ },
+ "https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia": {
+  "zh_title": "Coda 与 Roblox 合作，在东南亚拓展本地化 Robux 购买渠道",
+  "zh_oneliner": "双方合作让东南亚玩家能通过 Coda 的本地支付方式购买 Robux，为 Roblox 创作者生态打开区域变现入口。",
+  "en_title": "Coda partners with Roblox to expand localised Robux purchases across Southeast Asia",
+  "en_oneliner": "The partnership lets Southeast Asian players buy Robux through Coda's local payment methods, opening a regional monetization channel for the Roblox creator ecosystem."
+ },
+ "https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community": {
+  "zh_title": "《Saros》演员 Rahul Kohli 因毒性粉丝暂不想再接游戏角色",
+  "zh_oneliner": "Rahul Kohli 谈到粉丝敌意如何消磨他对游戏行业的热情，并表示短期内不打算再出演游戏作品。",
+  "en_title": "Saros actor Rahul Kohli isn't looking for another videogame role after toxic fans have put him off the industry: 'I don't like the community'",
+  "en_oneliner": "Rahul Kohli discusses how fan hostility has worn down his enthusiasm for games and says he does not plan to take another game role for now."
+ },
+ "https://dev.to/no_momo/how-to-read-a-game-port-repository-without-mistaking-activity-for-progress-47f0": {
+  "zh_title": "如何读懂游戏移植仓库，别把活跃度误当成进展",
+  "zh_oneliner": "文章提醒评估移植项目时不能只看提交数量，要分辨仓库里的真实完成度与表面热闹。",
+  "en_title": "How to Read a Game Port Repository Without Mistaking Activity for Progress",
+  "en_oneliner": "The article warns against judging a porting project by commit counts alone, urging readers to separate real completion from surface activity."
+ },
+ "https://www.nintendolife.com/news/2026/12/metroid-ravenous-direct-announced-for-7th-january-2027": {
+  "zh_title": "《Metroid Ravenous》直面会定档 2027 年 1 月 7 日",
+  "zh_oneliner": "Nintendo 宣布将为这款 Metroid 新作举办专场 Direct，提前数周预告引发玩家对公布内容的猜测。",
+  "en_title": "Metroid Ravenous Direct Announced For 7th January 2027",
+  "en_oneliner": "Nintendo will host a dedicated Direct for this new Metroid title, with the weeks-early announcement fueling speculation about what will be shown."
+ },
+ "https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week": {
+  "zh_title": "Roblox 的 AI 代理每周审查超过 3 万次代码变更",
+  "zh_oneliner": "Roblox 透露其 AI 代码审查系统已能自主批准逾 15% 的合并请求，成为工程流程中的常驻把关者。",
+  "en_title": "Roblox's AI agent now reviews over 30,000 code changes a week",
+  "en_oneliner": "Roblox says its AI code review system now autonomously approves over 15% of merged pull requests, acting as a standing gatekeeper in its engineering workflow."
+ },
+ "https://80.lv/articles/how-to-implement-basic-shallow-water-simulation-in-unity": {
+  "zh_title": "如何在 Unity 中实现基础浅水模拟",
+  "zh_oneliner": "Jan Mróz 分享一套分步教程，演示如何搭建简单且性能友好的浅水效果。",
+  "en_title": "How To Implement Basic Shallow Water Simulation In Unity",
+  "en_oneliner": "Jan Mróz shares a step-by-step tutorial for building a simple, performance-friendly shallow water effect."
+ },
+ "https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support": {
+  "zh_title": "法国下调游戏税收抵免门槛并新增运营支持，待欧盟批准",
+  "zh_oneliner": "法国新政将让更多小型工作室够格申请税收抵免，并把已上线游戏的持续运营纳入支持范围。",
+  "en_title": "France lowers video game tax credit threshold and adds live ops support, subject to EU approval",
+  "en_oneliner": "The new French policy lets more small studios qualify for the tax credit and extends support to ongoing live operations for released games."
+ },
+ "https://www.gameres.com/901203905.html": {
+  "zh_title": "ROG DAY ACE MOMENT精彩纷呈，玩家共赴电竞之约",
+  "zh_oneliner": "ROG 在上海举办玩家电竞日，首发龙鳞 2 Ace Mini 鼠标并展出多款电竞装备与体验区。",
+  "en_title": "ROG DAY ACE MOMENT Brings Players Together for an Esports Celebration",
+  "en_oneliner": "ROG hosted its player esports day in Shanghai, launching the Dragon Scale 2 Ace Mini mouse alongside hands-on zones for its gaming gear."
  }
 }
