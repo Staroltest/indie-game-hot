@@ -58474,5 +58474,47 @@
   "zh_oneliner": "快节奏 Roguelite 策略游戏《尼罗河勇士 2》今日登陆 Xbox Series X|S 与 Xbox PC 版，主打小规模部队与埃及题材战术。",
   "en_title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
   "en_oneliner": "The fast-paced roguelite strategy game Warriors of the Nile 2 is out today on Xbox Series X|S and Xbox on PC, built around small squads and Egyptian-themed tactics."
+ },
+ "https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om": {
+  "zh_title": "我的坦克机器人为什么在城市地图上得 0 分：Float32 精度惹的祸",
+  "zh_oneliner": "一篇坦克机器人调试复盘，指出 Float32 浮点精度让城市地图上的计算失效、得分归零，文中也披露了其付费推广背景。",
+  "en_title": "My tank bot scored exactly 0 on city maps. The culprit was Float32.",
+  "en_oneliner": "A tank-bot debugging postmortem blaming Float32 floating-point precision for zero scores on city maps, with a paid-promotion disclosure up front."
+ },
+ "https://aftermath.site/lady-gaga-witcher-4-controversy": {
+  "zh_title": "何必呢：为还没发售的《巫师4》里 Lady Gaga 的传闻吵成这样",
+  "zh_oneliner": "Aftermath 的观点文，吐槽玩家社区围绕 Lady Gaga 可能参演《巫师4》的传闻大做文章，而游戏本身还远未发售。",
+  "en_title": "Yeah, Sure, Let’s Be Weird About Lady Gaga In The Witcher 4, A Game That’s Not Out Yet From The Studio That Gave Us The Ultimate Keanu Reeves Hangout Simulator",
+  "en_oneliner": "An Aftermath opinion piece mocking the uproar over rumors of Lady Gaga appearing in The Witcher 4, a game that is still far from release."
+ },
+ "https://dev.to/no_momo/file-integrity-vs-file-authenticity-what-a-checksum-can-actually-prove-ic5": {
+  "zh_title": "文件完整性与文件真实性：校验和到底能证明什么",
+  "zh_oneliner": "讲清 SHA-256 校验和只能证明文件与公布值一致，并不能单独保证文件来源可信或未被动过手脚，对分发游戏包的开发者有参考价值。",
+  "en_title": "File Integrity vs. File Authenticity: What a Checksum Can Actually Prove",
+  "en_oneliner": "Explains why a matching SHA-256 checksum only proves a file matches the published value, not that its source is trustworthy, a useful distinction when distributing game builds."
+ },
+ "https://dev.to/newsubgames/shipping-godot-4-puzzle-games-to-mobile-browsers-what-actually-mattered-4mi9": {
+  "zh_title": "把 Godot 4 益智游戏发到手机浏览器：真正起作用的那些事",
+  "zh_oneliner": "一位开发者分享先在手机浏览器上发布 Godot 4 益智游戏试玩版的经验，总结在移动网络不稳定时哪些优化最关键。",
+  "en_title": "Shipping Godot 4 puzzle games to mobile browsers: what actually mattered",
+  "en_oneliner": "A developer shares lessons from publishing Godot 4 puzzle games as mobile browser demos first, focusing on what mattered most on patchy phone connections."
+ },
+ "https://dev.to/gittrending/horizon-a-rust-rewrite-of-minecraft-263-m": {
+  "zh_title": "Horizon：用 Rust 重写 Minecraft 26.3",
+  "zh_oneliner": "介绍一个用 Rust 全面重写 Minecraft Java 版的项目，主打更快的启动速度和更高的帧率。",
+  "en_title": "Horizon: A Rust Rewrite of Minecraft 26.3",
+  "en_oneliner": "Introduces Horizon, a full Rust rewrite of Minecraft Java Edition aimed at faster startup times and higher frame rates."
+ },
+ "https://dev.to/tatsumakibounty/tatsumaki-armor-on-battletraining-214-public-sets-at-snapshot-3i3b": {
+  "zh_title": "battle.training 上的 tatsumaki-armor：快照时已有 214 套公开配置",
+  "zh_oneliner": "一篇披露为付费投放的帖子，介绍 battle.training 平台上一个机器人配置在快照时已有 214 套公开套装。",
+  "en_title": "tatsumaki-armor on battle.training, 214 public sets at snapshot",
+  "en_oneliner": "A disclosed paid-placement post noting that a bot setup on battle.training had 214 public sets at snapshot time."
+ },
+ "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games": {
+  "zh_title": "Steam 年度回顾又来了，这次要揭晓我们在放置类游戏上耗了多少小时",
+  "zh_oneliner": "Steam 年度回顾功能回归，玩家可以查看自己一年里在放置与增量类游戏上投入的时长，对独立开发者观察玩家习惯也有参考。",
+  "en_title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
+  "en_oneliner": "Steam Replay is back, letting players see how many hours they sank into idle and incremental games this year, a handy window into player habits for indie developers."
  }
 }
