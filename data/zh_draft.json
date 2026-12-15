@@ -58450,5 +58450,29 @@
   "zh_oneliner": "1047 Games 创始人坦承曾考虑关门，复盘《Splitgate 2》的失误，并谈匹配系统回归与多个新项目原型。",
   "en_title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
   "en_oneliner": "1047 Games' founders admit they considered shutting down, unpack what went wrong with Splitgate 2, and discuss returning matchmaking and new prototypes across genres."
+ },
+ "https://dev.to/333444156aasvg/i-built-a-free-in-browser-game-save-viewer-json-base64-no-upload-40a9": {
+  "zh_title": "我做了一个免费的浏览器内游戏存档查看器（支持 JSON 与 Base64，无需上传）",
+  "zh_oneliner": "一款单文件工具完全在浏览器本地运行，让开发者调试玩家存档时不必安装软件，也不必把存档上传到陌生网站。",
+  "en_title": "I built a free in-browser game save viewer (JSON + Base64, no upload)",
+  "en_oneliner": "A single-file tool that runs entirely in the browser, so developers can debug player save files without installing software or uploading saves to an unknown website."
+ },
+ "https://www.rockpapershotgun.com/craft-the-visage-of-your-victims-friend-by-stealing-bits-of-bystanders-faces-in-skinface-a-horror-thriller-hitman-game-thats-due-out-next-month": {
+  "zh_title": "在恐怖惊悚杀手游戏《SKINFACE》中偷取路人的脸，拼出目标朋友的面孔，该作下月发售",
+  "zh_oneliner": "《SKINFACE》让玩家扮演没有面孔的杀手，靠窃取旁观者的面部特征拼凑伪装，是一款定于下月推出的恐怖惊悚游戏。",
+  "en_title": "Craft the visage of your victim's friend by stealing bits of bystanders' faces in SKINFACE, a horror-thriller hitman game that's due out next month",
+  "en_oneliner": "SKINFACE casts you as a faceless hitman who steals facial features from bystanders to assemble a disguise, in a horror-thriller due out next month."
+ },
+ "https://dev.to/kontextnetwork/i-built-a-pirate-game-in-kontext-come-sail-and-build-with-me-3jce": {
+  "zh_title": "我在 Kontext 里做了一款海盗游戏——来和我一起扬帆（并参与建造）",
+  "zh_oneliner": "作者在 Kontext 中做出了小型航海游戏 ICPirates，分享了把描述与建造放在同一处完成一款可玩小游戏的体验。",
+  "en_title": "I built a pirate game in Kontext — come sail (and build) with me",
+  "en_oneliner": "The author built ICPirates, a small sailing game in Kontext, and shares what it was like to describe and build a playable game in the same place."
+ },
+ "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics": {
+  "zh_title": "《尼罗河勇士 2》——埃及战术速成课",
+  "zh_oneliner": "快节奏 Roguelite 策略游戏《尼罗河勇士 2》今日登陆 Xbox Series X|S 与 Xbox PC 版，主打小规模部队与埃及题材战术。",
+  "en_title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+  "en_oneliner": "The fast-paced roguelite strategy game Warriors of the Nile 2 is out today on Xbox Series X|S and Xbox on PC, built around small squads and Egyptian-themed tactics."
  }
 }
