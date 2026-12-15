@@ -58156,5 +58156,35 @@
   "zh_oneliner": "《全面战争：战锤》计划在明年 2 月的 9.1 更新中重做攻城战，加入会反击的城门、可攀爬城墙的鼠人，以及能无视城墙的幽灵单位。",
   "en_title": "Total War: Warhammer's new siege rework includes gates that fight back, rats climbing walls, and ghost units ignoring them entirely",
   "en_oneliner": "Total War: Warhammer's siege rework, planned for February's 9.1 update, adds gates that fight back, wall-climbing rats and ghost units that ignore walls."
+ },
+ "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia": {
+  "zh_title": "育碧请来《全面战争》系列前副总裁，统筹《雷曼》《波斯王子》《超越善恶》等 IP",
+  "zh_oneliner": "育碧请来曾任《全面战争》系列副总裁的 Roger Collum 负责其 Creative House 4，统筹《雷曼》《波斯王子》《超越善恶》等经典 IP，对关注大厂 IP 运营与组织重组的开发者值得一看。",
+  "en_title": "Ubisoft have brought aboard a former head of Total War to oversee the likes of Rayman, Beyond Good & Evil, and Prince of Persia",
+  "en_oneliner": "Ubisoft has brought in Roger Collum, former vice president of the Total War series, to lead its Creative House 4 overseeing Rayman, Prince of Persia and Beyond Good & Evil, a move worth watching for developers tracking how big publishers manage classic IP and reorganize teams."
+ },
+ "https://dev.to/relatss/memory-leaks-in-minecraft-plugins-how-to-find-and-fix-them-gi7": {
+  "zh_title": "Minecraft 插件内存泄漏：如何定位与修复",
+  "zh_oneliner": "文章拆解 Minecraft 插件在测试服上看似正常、却在长时间运行的真实服务器上逐渐泄漏内存的常见成因，并给出定位与修复方法，适合做插件或联机服务端开发的独立开发者参考。",
+  "en_title": "Memory leaks in Minecraft plugins: how to find and fix them",
+  "en_oneliner": "This post breaks down why Minecraft plugins that look fine on a test server slowly leak memory on long-running live servers, and how to find and fix those leaks, useful reading for indie developers building plugins or multiplayer server code."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do": {
+  "zh_title": "《Subnautica 2》创意总监透露：抢先体验若不顺，剧情早备好应急方案",
+  "zh_oneliner": "《Subnautica 2》创意总监分享他为抢先体验准备的 A、B、C 多套剧情应急预案，包括被迫在六个月内收尾时的做法，对规划抢先体验节奏与叙事结构的独立开发者很有参考价值。",
+  "en_title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
+  "en_oneliner": "Subnautica 2's creative director shares the A, B and C contingency plans he prepared for the game's story during early access, including how he would wrap it up in six months if forced, a useful reference for indie developers planning early access pacing and narrative structure."
+ },
+ "https://www.indiedb.com/games/jolly-match-3-mr/news/jolly-match-3-mr-winter-event-elves-boss-daily-gifts": {
+  "zh_title": "《Jolly Match 3 MR》冬季活动开启：精灵、Boss 战与每日礼物",
+  "zh_oneliner": "混合现实三消游戏《Jolly Match 3 MR》上线冬季限时活动，玩家用弹弓抵御一波波精灵并挑战 Boss，还配有每日发放奖励的降临历，是观察 MR 休闲游戏做季节活动运营的一个样本。",
+  "en_title": "Jolly Match 3 MR Winter Event: Elves, Boss & Daily Gifts",
+  "en_oneliner": "Mixed-reality match-3 game Jolly Match 3 MR has launched a limited winter event where players slingshot waves of elves and face a boss, with an Advent calendar handing out daily rewards, a handy sample of seasonal live-ops for MR casual games."
+ },
+ "https://www.indiedb.com/games/crumple-toss/news/crumple-toss-one-paper-ball-one-throw-one-bin-out-now-on-steam": {
+  "zh_title": "《Crumple Toss》已登陆 Steam：一团纸、一次投掷、一个垃圾桶",
+  "zh_oneliner": "物理小游戏《Crumple Toss》已在 Steam 发售，玩法就是把纸团投进垃圾桶并和全球玩家比速度，包含五个手工关卡、贴纸图鉴、关卡编辑器与世界纪录，是极简玩法做成完整产品的例子。",
+  "en_title": "Crumple Toss - one paper ball, one throw, one bin - out now on Steam",
+  "en_oneliner": "Physics game Crumple Toss is out now on Steam, built around throwing a crumpled paper ball into a bin faster than anyone else, with five handmade levels, sticker albums, a level editor and world records, an example of turning a minimal mechanic into a complete product."
  }
 }
