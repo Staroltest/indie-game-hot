@@ -57658,5 +57658,17 @@
   "zh_oneliner": "节奏舒缓的钓鱼游戏 Cast n Chill 宣布 12 月 21 日登陆 PS5，主打抛竿之后静静等待的放松体验。",
   "en_title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
   "en_oneliner": "The laid-back fishing game Cast n Chill is coming to PS5 on December 21, built around the quiet wait after casting a line."
+ },
+ "https://dev.to/outstandingtinydesk/the-math-behind-classic-maplestorys-1-meso-tax-cliffs-and-building-a-zero-cost-ed25519-discord-3eb5": {
+  "zh_title": "《经典冒险岛》1 金币税率断崖背后的数学——以及在 Cloudflare Workers 上搭建零成本 Ed25519 Discord 机器人",
+  "zh_oneliner": "作者拆解了经典冒险岛自由市场税制为何会出现 1 金币的价格断崖，并分享了用 Cloudflare Workers 零成本运行 Ed25519 Discord 机器人的做法。",
+  "en_title": "The Math Behind Classic MapleStory's 1-Meso Tax Cliffs — and Building a Zero-Cost Ed25519 Discord Bot on Cloudflare Workers",
+  "en_oneliner": "The author breaks down why Classic MapleStory's Free Market tax creates 1-meso price cliffs, and shares how to run an Ed25519 Discord bot on Cloudflare Workers at zero cost."
+ },
+ "https://gameworldobserver.com/2026/12/15/nintendo-is-tightening-the-rules-of-the-eshop-the-company-has-taken-on-the-fight-against-clones-and-low-quality-games": {
+  "zh_title": "任天堂收紧 eShop 上架规则，打击克隆与低质游戏",
+  "zh_oneliner": "任天堂将更新 eShop 发行指南，GameDiscoverCo 创始人 Simon Carless 分享了相关文档截图，独立开发者上架时需留意更严格的审核要求。",
+  "en_title": "Nintendo is tightening the rules of the eShop — the company has taken on the fight against clones and low-quality games",
+  "en_oneliner": "Nintendo is set to update its eShop publishing guidelines, with GameDiscoverCo founder Simon Carless sharing a screenshot of the documentation, so indie developers should watch for stricter review requirements."
  }
 }
