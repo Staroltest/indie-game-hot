@@ -56932,5 +56932,35 @@
   "zh_oneliner": "一篇评测介绍这款以探索驱动叙事的治愈小品，讲述一个女孩与她的奶牛的温馨旅程。",
   "en_title": "Milki Delivery Review – A Girl and Her Cow",
   "en_oneliner": "A review of this charming, exploration-driven story game about a girl and her cow."
+ },
+ "https://dev.to/divyesh_makawana/unity-67-lts-what-xr-developers-should-know-before-upgrading-51p": {
+  "zh_title": "Unity 6.7 LTS：XR 开发者升级前要知道的事",
+  "zh_oneliner": "梳理 Unity 6.7 LTS 对 XR 项目的影响，包括 Project Auditor、Unity CLI 自动化、图形改进与各 XR 平台的支持情况，帮现有项目评估是否值得升级。",
+  "en_title": "Unity 6.7 LTS: What XR Developers Should Know Before Upgrading",
+  "en_oneliner": "A rundown of what Unity 6.7 LTS means for XR projects, covering Project Auditor, Unity CLI automation, graphics improvements and platform support to help teams judge whether upgrading is worthwhile."
+ },
+ "https://dev.to/hiennguyentth/one-rules-engine-three-places-how-i-built-a-no-signup-site-for-xiangqi-chess-go-and-gomoku-58kl": {
+  "zh_title": "一套规则引擎跑三处：我做了个免注册的象棋、国际象棋、围棋、五子棋网站",
+  "zh_oneliner": "作者分享如何用同一套规则引擎在浏览器里实现六种棋类游戏，支持人机对弈和通过邀请链接与好友对战，且无需注册账号。",
+  "en_title": "One rules engine, three places: how I built a no-signup site for xiangqi, chess, Go and gomoku",
+  "en_oneliner": "A developer explains how one shared rules engine powers six browser board games, with play against the computer or a friend via invite link and no sign-up required."
+ },
+ "https://dev.to/vishal_vigilante/your-streak-counter-has-a-cliff-heres-how-to-design-one-without-it-509f": {
+  "zh_title": "你的连续打卡计数器有个悬崖，教你怎么避开",
+  "zh_oneliner": "文章指出常见的连续打卡清零逻辑会让用户在断签一天后直接流失，并给出更温和的打卡机制设计思路。",
+  "en_title": "Your streak counter has a cliff. Here's how to design one without it",
+  "en_oneliner": "The piece argues that the usual reset-to-zero streak logic quietly drives users away after one missed day, and sketches a gentler way to design streaks."
+ },
+ "https://dev.to/olivia_emma_6783dd247faa1/what-it-really-costs-to-build-a-casino-game-in-2026-5a7l": {
+  "zh_title": "2026 年做一款赌场游戏到底要花多少钱",
+  "zh_oneliner": "一篇外包工作室发布的成本指南，拆解在线赌场游戏开发的投入构成，对独立开发者的参考价值有限。",
+  "en_title": "What It Really Costs to Build a Casino Game in 2026",
+  "en_oneliner": "A studio-published cost guide breaking down what it takes to build an online casino game in 2026."
+ },
+ "https://www.nintendolife.com/news/2026/12/capcom-gifts-onimusha-way-of-the-sword-players-free-outfit-and-items": {
+  "zh_title": "Capcom 给《鬼武者：剑之道》玩家送免费服装和道具",
+  "zh_oneliner": "为庆祝《鬼武者：剑之道》全球销量突破两百万，Capcom 向玩家发放免费的游戏内服装与道具。",
+  "en_title": "Capcom Gifts Onimusha: Way Of The Sword Players Free Outfit And Items",
+  "en_oneliner": "Capcom is giving Onimusha: Way of the Sword players a free outfit and in-game items to mark the game passing two million copies sold worldwide."
  }
 }
