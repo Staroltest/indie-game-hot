@@ -58384,5 +58384,35 @@
   "zh_oneliner": "针对同时面向 Godot 4/glTF 2.0 与 Unity 6 URP 的风格化 3D 套件，介绍如何批量处理通道打包的 ORM 纹理等管线不一致问题。",
   "en_title": "Converting Blender 4.5 ORM/glTF Textures to Color-Exact Unity 6 URP Prefabs in Batchmode",
   "en_oneliner": "For stylized 3D kits targeting both Godot 4/glTF 2.0 and Unity 6 URP, this covers batch-handling pipeline mismatches such as channel-packed ORM textures."
+ },
+ "https://dev.to/papajams/four-providers-died-in-one-afternoon-only-the-dashboard-noticed-2f8k": {
+  "zh_title": "四家服务商一个下午全挂了，只有仪表盘察觉到了",
+  "zh_oneliner": "一款靠多个 AI 智能体撑起的咖啡游戏在外部模型服务接连失效时悄无声息地降级，作者靠自写的 Sentry 追踪才看清故障全貌，也提醒独立开发者为 AI 功能准备监控与兜底。",
+  "en_title": "Four providers died in one afternoon. Only the dashboard noticed.",
+  "en_oneliner": "A coffee game powered by several AI agents silently fell back when its external model providers failed one after another, and only hand-rolled Sentry tracing revealed the full picture — a reminder for indie developers to add monitoring and fallbacks for AI features."
+ },
+ "https://www.rockpapershotgun.com/half-grip-is-a-roguelike-racer-shooter-hybrid-that-only-lets-you-use-one-hand-to-drive-shoot-and-flip-off-your-competitors": {
+  "zh_title": "《Half Grip》是一款肉鸽赛车射击游戏，只能用一只手开车、射击并向对手竖中指",
+  "zh_oneliner": "这款竞速新作把方向盘、换挡和射击全压到一只手上操作，用极端的操作限制给容易陷入套路的赛车玩法找了个新切口。",
+  "en_title": "Half Grip is a roguelike racer shooter hybrid that only lets you use one hand to drive, shoot and flip off your competitors",
+  "en_oneliner": "This racing game squeezes steering, gear shifting and shooting onto a single hand, using an extreme control constraint to find a fresh angle on a genre that easily falls into routine."
+ },
+ "https://www.blendernation.com/2026/12/15/blender-after-an-after-effects-style-motion-graphics-add-on-for-blender": {
+  "zh_title": "Blender After：给 Blender 带来 After Effects 式动态图形工作流的插件",
+  "zh_oneliner": "插件作者此前做过 Houdini 与 Substance Painter 的仿制工具，这次把图层、形状、遮罩和特效组成的动态图形工作区搬进 Blender，图层还能直接放进三维场景与物体互动。",
+  "en_title": "Blender After: an After Effects-style motion graphics add-on for Blender",
+  "en_oneliner": "After earlier Houdini and Substance Painter clones, this add-on brings a motion graphics workspace of layers, shapes, mattes and effects into Blender, with layers that can be placed directly into the 3D scene."
+ },
+ "https://dev.to/cx858888prog/giving-an-endless-sand-puzzle-a-finish-line-a-3-minute-sprint-mode-in-26-lines-4fbi": {
+  "zh_title": "给无尽沙粒解谜加一条终点线：26 行代码做出 3 分钟冲刺模式",
+  "zh_oneliner": "落沙解谜 Sift Stack 原本只有输掉才算结束一局，作者用 26 行代码加了固定三分钟的冲刺模式和独立最高分，让玩家有明确目标和可比较的成绩。",
+  "en_title": "Giving an endless sand puzzle a finish line: a 3-minute sprint mode in 26 lines",
+  "en_oneliner": "Falling-sand puzzler Sift Stack previously only ended a round when the player lost, so its maker added a fixed three-minute sprint mode with its own best score in 26 lines, giving players a clear goal and a comparable result."
+ },
+ "https://dev.to/dheid/micropolis-25-a-city-building-simulation-in-java-21-gpl-30-52ob": {
+  "zh_title": "Micropolis 2.5：用 Java 21 写的城市建造模拟（GPL-3.0）",
+  "zh_oneliner": "开源城市建造模拟 Micropolis 发布 2.5 版，基于 Java 21 并带模块化与自动化测试，新版加入建造工具的撤销重做、纯键盘操作以及原作的经典剧本和示例城市。",
+  "en_title": "Micropolis 2.5: a city-building simulation in Java 21 (GPL-3.0)",
+  "en_oneliner": "Open-source city builder Micropolis reaches version 2.5 on Java 21 with modularization and automated tests, adding undo and redo for building tools, full keyboard play, and the original game's classic scenarios and sample cities."
  }
 }
