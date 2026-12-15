@@ -56908,5 +56908,29 @@
   "zh_oneliner": "IndieLoop 的《单机游戏开发宝典》在 Steam 免费上线，含 7 大科目 3113 道考题，支持自定义题库与模拟考试，可用于游戏团队岗位培训。",
   "en_title": "Game development course 'Single-Player Game Development Handbook' launches today",
   "en_oneliner": "IndieLoop's Single-Player Game Development Handbook is free on Steam, with 3,113 questions across seven subjects plus custom question banks and mock exams for team training."
+ },
+ "https://www.gcores.com/articles/223531": {
+  "zh_title": "微恐冒险解谜游戏《黑漆漆》12月15日正式上线",
+  "zh_oneliner": "维它喵 Vitameow 的微恐冒险解谜游戏《黑漆漆》已登陆 Steam、iOS 与 TapTap，它源自 2024 年 TapTap 聚光灯 GameJam 的获奖作品。",
+  "en_title": "Mild-Horror Adventure Puzzle Game Heiqiqi Launches on December 15",
+  "en_oneliner": "Vitameow's mild-horror adventure puzzle game Heiqiqi has launched on Steam, iOS and TapTap, growing out of an award-winning entry from the 2024 TapTap Spotlight GameJam."
+ },
+ "https://dev.to/polyforgeworks/why-metallic-10-bakes-black-in-blender-53-and-how-to-fix-it-non-destructively-with-python-3el5": {
+  "zh_title": "为什么 Metallic = 1.0 在 Blender 5.3 中烘焙成黑色（以及如何用 Python 非破坏性修复）",
+  "zh_oneliner": "讲解在 Blender 中把程序化 PBR 材质烘焙到低模游戏资产时纯金属表面变黑的原因，并给出用 Python 非破坏性修复的方法。",
+  "en_title": "Why Metallic = 1.0 Bakes Black in Blender 5.3 (And How to Fix It Non-Destructively with Python)",
+  "en_oneliner": "Explains why pure metallic surfaces bake pitch black when baking procedural PBR materials onto low-poly game assets in Blender, and how to fix it non-destructively with Python."
+ },
+ "https://www.gcores.com/radios/223529": {
+  "zh_title": "S.P.172.2026大事件：笑看活久见",
+  "zh_oneliner": "机核年末大事件节目回顾 2026 年的大小事件，在聊完 BLG 夺冠与索尼相关话题后进入年度盘点正题。",
+  "en_title": "S.P.172.2026 Big Events: Laughing at Things You Live Long Enough to See",
+  "en_oneliner": "Gcores' year-end special looks back at the big and small events of 2026, after covering BLG's championship win and Sony topics in a warm-up segment."
+ },
+ "https://indiegamereviewer.com/milki-delivery-a-girl-and-her-cow": {
+  "zh_title": "《Milki Delivery》评测——一个女孩和她的奶牛",
+  "zh_oneliner": "一篇评测介绍这款以探索驱动叙事的治愈小品，讲述一个女孩与她的奶牛的温馨旅程。",
+  "en_title": "Milki Delivery Review – A Girl and Her Cow",
+  "en_oneliner": "A review of this charming, exploration-driven story game about a girl and her cow."
  }
 }
