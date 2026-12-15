@@ -57580,5 +57580,83 @@
   "zh_oneliner": "文章解释了游戏重编译项目为何会拒绝看似正确的 ROM，关键在于不同修订版本之间的细微差异。",
   "en_title": "Why ROM Revisions Matter in Game Recompilation Projects",
   "en_oneliner": "An article explains why game recompilation projects reject seemingly correct ROMs, hinging on subtle differences between revisions."
+ },
+ "https://www.rockpapershotgun.com/were-making-a-game-that-people-remember-saber-directors-say-knights-of-the-old-republic-remake-will-be-faithful-but-not-just-a-retread-of-the-original-rpg": {
+  "zh_title": "“我们在做一款让人记住的游戏”：Saber 总监称《星球大战：旧共和国武士》重制版将忠于原作，但不只是照搬原版 RPG",
+  "zh_oneliner": "Saber 两位总监在访谈中谈到重制版的取向：保留原作精神的同时改动战斗等系统，并确认开发中未使用生成式 AI。",
+  "en_title": "\"We're making a game that people remember\": Saber directors say Knights of the Old Republic Remake will be faithful, but not just a retread of the original RPG",
+  "en_oneliner": "Saber’s two directors discuss the remake’s direction in an interview: keeping the spirit of the original while changing systems such as combat, and confirming that generative AI was not used in development."
+ },
+ "https://dev.to/valeriia_rudenko_d68ccdac/building-an-offline-pass-the-phone-party-card-game-for-android-1000-cards-custom-csv-studio-583b": {
+  "zh_title": "为 Android 打造一款离线传手机派对卡牌游戏（1000+ 张卡牌与自定义 CSV 工作室）",
+  "zh_oneliner": "开发者复盘了离线传手机派对游戏 Calamity 的做法，包括单机轮流游玩的状态机、1000 多张内置卡牌，以及支持 CSV 导入导出的自定义卡组工具。",
+  "en_title": "Building an Offline Pass-the-Phone Party Card Game for Android (1,000+ Cards & Custom CSV Studio)",
+  "en_oneliner": "The developer walks through building Calamity, an offline pass-the-phone party game, covering its single-device turn state machine, more than 1,000 built-in cards, and a custom deck tool with CSV import and export."
+ },
+ "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room": {
+  "zh_title": "报道称联想 Legion Go Gen 2 将搭载 Intel 顶级移动芯片，但价格仍是绕不开的问题",
+  "zh_oneliner": "有报道称联想新一代掌机 Legion Go Gen 2 会用上 Intel 顶级移动芯片，性能之外，售价会定到多少仍是最大的悬念。",
+  "en_title": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
+  "en_oneliner": "A report says Lenovo’s next handheld, the Legion Go Gen 2, will use Intel’s top mobile chip, leaving its eventual price as the biggest open question."
+ },
+ "https://80.lv/articles/explore-this-beautiful-the-witcher-inspired-fantasy-market-town-in-ue5": {
+  "zh_title": "来看看这个受《巫师》启发、用 UE5 打造的精美奇幻集市小镇",
+  "zh_oneliner": "3D 环境美术 Julian Cutrone 展示了他在 UE5 中制作的奇幻集市小镇，并附上详细的制作拆解。",
+  "en_title": "Explore This Beautiful The Witcher-Inspired Fantasy Market Town In UE5",
+  "en_oneliner": "3D environment artist Julian Cutrone shows off a fantasy market town built in UE5, along with a detailed breakdown of how it was made."
+ },
+ "https://dev.to/zohaib_saleem/running-cubiomes-in-the-browser-a-devlog-of-my-minecraft-seed-map-9h7": {
+  "zh_title": "在浏览器里运行 cubiomes：我的 Minecraft 种子地图开发日志",
+  "zh_oneliner": "作者记录了把 cubiomes 库编译成 WebAssembly、在浏览器里做 Minecraft 种子地图查看器的过程，以及这套方案的局限。",
+  "en_title": "Running cubiomes in the browser: a devlog of my Minecraft seed map",
+  "en_oneliner": "The author documents compiling the cubiomes library to WebAssembly to build a Minecraft seed map viewer in the browser, and where that approach hits its limits."
+ },
+ "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence": {
+  "zh_title": "《魔兽世界》迎来新执行制作人，他上任后的首个大改动是取消备受诟病的八周补丁节奏",
+  "zh_oneliner": "《魔兽世界》新任执行制作人 Ion Hazzikostas 宣布结束八周一更的节奏，此前连续几次更新都饱受玩法与画面 bug 困扰。",
+  "en_title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
+  "en_oneliner": "World of Warcraft’s new executive producer Ion Hazzikostas has announced an end to the eight-week update cadence, after consecutive updates plagued by gameplay and graphical bugs."
+ },
+ "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat": {
+  "zh_title": "《Spyro: A Realm Beyond》两年做完且没用生成式 AI：“我们行动起来像快艇”",
+  "zh_oneliner": "开发团队谈到这款 Spyro 新作用两年时间完成、未使用生成式 AI，并以小团队的快速决策形容自己的工作方式。",
+  "en_title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
+  "en_oneliner": "The team behind the new Spyro game says it was made in two years without generative AI, likening its fast, small-team decision-making to moving like a speedboat."
+ },
+ "http://www.chuapp.com/article/291851.html": {
+  "zh_title": "预下载登顶免费榜，四年之后，异人之下游戏“卷土重来”",
+  "zh_oneliner": "触乐走访《异人之下》游戏团队，聊这款打磨四年的 IP 改编作如何在预下载登顶免费榜后迎接正式上线。",
+  "en_title": "Pre-downloads topped the free chart: four years on, the Under One Person game makes its comeback",
+  "en_oneliner": "Chuapp visits the team behind the Under One Person game to discuss how the four-year IP adaptation is heading into launch after its pre-downloads topped the free chart."
+ },
+ "https://dev.to/feng_gu_496fe7698f1f0a1ea/pelagic-pilot-a-deep-sea-bathyscaphe-with-only-your-breath-heartbeat-and-blink-41i0": {
+  "zh_title": "PELAGIC：只用呼吸、心跳和眨眼驾驶深海潜水器",
+  "zh_oneliner": "开发者做了一款免手操作的深海游戏，把呼吸、心率等生理信号变成潜水器的浮力与声学控制，穿行三个发光的海洋区域。",
+  "en_title": "PELAGIC: Pilot a Deep-Sea Bathyscaphe With Only Your Breath, Heartbeat, and Blink",
+  "en_oneliner": "A developer built a hands-free deep-sea game that turns breathing, heart rate and other body signals into a bathyscaphe’s buoyancy and acoustic controls across three glowing ocean zones."
+ },
+ "https://dev.to/maksim_romanov/i-wanted-to-understand-frame-generation-so-i-built-one-for-my-steam-deck-4lcg": {
+  "zh_title": "帧生成是怎么工作的：从为 Steam Deck 自己写一个说起",
+  "zh_oneliner": "作者为 Steam Deck 写了自己的帧生成工具 Deckito，并借此拆解帧生成为何会把画面糊成一团、又该如何避免。",
+  "en_title": "How frame generation works, from building one for my Steam Deck",
+  "en_oneliner": "The author built their own frame-generation tool, Deckito, for the Steam Deck and uses it to explain why frame generation can smear the image and how to avoid it."
+ },
+ "https://dev.to/jumigames/san-kuan-mian-fei-shi-wan-tou-piao-na-kuan-zui-feng-na-kuan-zui-wu-liao-qing-du-she-dian-17c9": {
+  "zh_title": "三款免费试玩投票：哪款最疯？哪款最无聊？请毒舌一点",
+  "zh_oneliner": "开发者放出三款免安装小游戏请玩家投票，选出最疯和最无聊的一款，最无聊的会被优先砍掉或大改。",
+  "en_title": "Vote on three free demos: which is the wildest, which is the most boring? Be blunt",
+  "en_oneliner": "A developer put out three no-install mini games and asked players to vote on the wildest and the most boring, with the most boring to be cut or heavily reworked first."
+ },
+ "https://dev.to/relatss/how-to-see-how-many-servers-use-your-minecraft-plugin-1bp5": {
+  "zh_title": "如何查看有多少服务器在用你的 Minecraft 插件",
+  "zh_oneliner": "文章介绍两种给 Minecraft 插件加统计的方法，让开发者能看到真实在运行的服务器数，而不只是下载量。",
+  "en_title": "How to see how many servers use your Minecraft plugin",
+  "en_oneliner": "The post covers two ways to add usage stats to a Minecraft plugin so developers can see how many servers actually run it, not just download counts."
+ },
+ "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21": {
+  "zh_title": "休闲钓鱼游戏 Cast n Chill 将于 12 月 21 日登陆 PS5",
+  "zh_oneliner": "节奏舒缓的钓鱼游戏 Cast n Chill 宣布 12 月 21 日登陆 PS5，主打抛竿之后静静等待的放松体验。",
+  "en_title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
+  "en_oneliner": "The laid-back fishing game Cast n Chill is coming to PS5 on December 21, built around the quiet wait after casting a line."
  }
 }
