@@ -56848,5 +56848,11 @@
   "zh_oneliner": "任天堂为 Switch Online 的 SNES 应用新增关闭边框图案的设置选项，延续此前 GameCube 应用的同类更新。",
   "en_title": "PSA: You Can Now Turn Off The Border Graphic In Switch Online's SNES App",
   "en_oneliner": "Nintendo has added an option to hide the border graphic in the Switch Online SNES app, following a similar update to the GameCube app."
+ },
+ "https://dev.to/z50234/modeling-roblox-progression-economics-zero-backend-mutation-trackers-and-axe-roi-curves-in-vanilla-5682": {
+  "zh_title": "用原生 JS 建模 Roblox 成长经济：零后端变异追踪与斧头 ROI 曲线",
+  "zh_oneliner": "作者分享如何用纯原生 JavaScript 在浏览器端实现成长计算器、变异收集清单和升级规划，并用本地存储保存状态，无需后端或前端框架。",
+  "en_title": "Modeling Roblox Progression Economics: Zero-Backend Mutation Trackers and Axe ROI Curves in Vanilla JS",
+  "en_oneliner": "The author shares how to build progression calculators, mutation checklists and upgrade planners entirely in vanilla JavaScript in the browser, persisting state locally with no backend or frontend framework."
  }
 }
