@@ -58186,5 +58186,23 @@
   "zh_oneliner": "物理小游戏《Crumple Toss》已在 Steam 发售，玩法就是把纸团投进垃圾桶并和全球玩家比速度，包含五个手工关卡、贴纸图鉴、关卡编辑器与世界纪录，是极简玩法做成完整产品的例子。",
   "en_title": "Crumple Toss - one paper ball, one throw, one bin - out now on Steam",
   "en_oneliner": "Physics game Crumple Toss is out now on Steam, built around throwing a crumpled paper ball into a bin faster than anyone else, with five handmade levels, sticker albums, a level editor and world records, an example of turning a minimal mechanic into a complete product."
+ },
+ "https://dev.to/oscarinusz/6-copy-paste-2d-shaders-for-godot-4-hit-flash-pixel-outline-dissolve-water-crt-3i9d": {
+  "zh_title": "6 个可直接复制的 Godot 4 2D 着色器（受击闪白、像素描边、溶解、水面与 CRT）",
+  "zh_oneliner": "一组 MIT 许可的 canvas_item 着色器，无需复杂渲染管线或外部噪声纹理，贴上即可为 Godot 4.3+ 的 2D 游戏加上利落的打击与画面效果。",
+  "en_title": "6 Copy-Paste 2D Shaders for Godot 4 (Hit-Flash, Pixel Outline, Dissolve, Water & CRT)",
+  "en_oneliner": "A set of MIT-licensed canvas_item shaders that need no complex render pipeline or external noise textures, ready to drop into Godot 4.3+ for crisp 2D game feel and visual effects."
+ },
+ "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away": {
+  "zh_title": "讣告：游戏无障碍倡导者 Thomas Westin 逝世",
+  "zh_oneliner": "他是 IGDA 游戏无障碍特别兴趣小组的联合创始人，多年来一直是业内推动无障碍设计的重要声音。",
+  "en_title": "Obituary: Game accessibility advocate Thomas Westin passes away",
+  "en_oneliner": "He co-founded the IGDA's Game Accessibility Special Interest Group and was a prominent voice for accessible design in the industry for many years."
+ },
+ "https://dev.to/mueleezy/solo-dev-from-providence-the-games-and-apps-ive-shipped-so-far-41i6": {
+  "zh_title": "来自 Providence 的独立开发者——我迄今发布的游戏与应用",
+  "zh_oneliner": "独立开发者 Cruz 汇总了自己从街机游戏到本地私密保险箱应用等已发布的作品，分享单人开发与发行的历程。",
+  "en_title": "Solo dev from Providence — the games and apps I've shipped so far",
+  "en_oneliner": "Solo developer Cruz rounds up the arcade games, apps and on-device vault he has shipped, and what building and publishing alone has looked like."
  }
 }
