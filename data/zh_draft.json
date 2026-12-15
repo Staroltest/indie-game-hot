@@ -58204,5 +58204,155 @@
   "zh_oneliner": "独立开发者 Cruz 汇总了自己从街机游戏到本地私密保险箱应用等已发布的作品，分享单人开发与发行的历程。",
   "en_title": "Solo dev from Providence — the games and apps I've shipped so far",
   "en_oneliner": "Solo developer Cruz rounds up the arcade games, apps and on-device vault he has shipped, and what building and publishing alone has looked like."
+ },
+ "https://dev.to/quanxs/how-to-generate-orthographic-3-view-character-turnaround-sheets-without-local-gpus-or-prompt-4lnj": {
+  "zh_title": "不用本地 GPU、也不靠抽提示词运气，生成角色正交三视图设定图",
+  "zh_oneliner": "面向独立游戏、Live2D 与视觉小说作者，介绍如何在文生图约束变多时仍稳定产出角色三视图参考图。",
+  "en_title": "How to Generate Orthographic 3-View Character Turnaround Sheets Without Local GPUs or Prompt Lotteries",
+  "en_oneliner": "Aimed at indie game, Live2D and visual novel creators, this shows how to reliably produce character turnaround reference sheets even as text-to-image constraints pile up."
+ },
+ "https://dev.to/alkisyuv/all-roads-lead-to-the-plot-hole-5da3": {
+  "zh_title": "条条大路通向剧情漏洞",
+  "zh_oneliner": "作者复盘一款以他人旧手机聊天推进叙事的恐怖游戏，谈任意阅读顺序与回复分支如何把剧情写出漏洞。",
+  "en_title": "All roads lead to the plot hole",
+  "en_oneliner": "A postmortem on a horror game told through someone else's old phone, where reading chats in any order and branching replies opened up plot holes."
+ },
+ "https://dev.to/stfgdev/i-checked-10-finished-blender-scenes-for-bad-placement-our-own-shop-picture-had-a-plant-growing-4b47": {
+  "zh_title": "我检查了 10 个已完成的 Blender 场景摆放问题，自家商店图里竟有植物从柜台里长出来",
+  "zh_oneliner": "作者写脚本逐个检查场景物体是否有支撑、是否埋进别的东西里，在看似完工的渲染中揪出摆放错误。",
+  "en_title": "I checked 10 finished Blender scenes for bad placement. Our own shop picture had a plant growing out of the counter",
+  "en_oneliner": "A script checks every object in a scene for support and interpenetration, catching placement mistakes hiding in renders that looked finished."
+ },
+ "https://dev.to/watersortpuzzle3d/i-built-a-3d-water-sort-puzzle-game-in-the-browser-would-love-your-feedback-and-suggestions-17pp": {
+  "zh_title": "我做了一款浏览器里的 3D 倒水排序解谜游戏，想听听大家的反馈和建议",
+  "zh_oneliner": "开发者上线了网页版 3D 倒水排序游戏的试玩版，向同行征集玩法与体验方面的意见。",
+  "en_title": "I built a 3D Water Sort puzzle game in the browser — would love your feedback and suggestions",
+  "en_oneliner": "A developer has put a playable browser version of a 3D water-sort puzzle online and is asking fellow builders for feedback."
+ },
+ "https://dev.to/erikch/i-no-longer-manually-review-code-software-factory-explained-2j8": {
+  "zh_title": "我不再手动审查代码了（软件工厂模式详解）",
+  "zh_oneliner": "一位曾以代码审查为傲的开发者谈智能体参与构建与审查后，自己的工作方式发生了什么变化。",
+  "en_title": "I No Longer Manually Review Code (Software Factory Explained)",
+  "en_oneliner": "A developer who once prided himself on code reviews explains how his workflow changed once agents took over building and reviewing."
+ },
+ "https://dev.to/youngjae_lee_8f1bb0f8ded9/10-days-to-christmas-i-built-the-gift-that-ships-by-email-5052": {
+  "zh_title": "距圣诞还有 10 天：我做了一份能用邮件寄出的礼物",
+  "zh_oneliner": "作者从家庭里为体感游戏机硬件与年费算账的场景出发，动手做了一份可通过邮件送达的圣诞礼物。",
+  "en_title": "10 days to Christmas: I built the gift that ships by email",
+  "en_oneliner": "Starting from the familiar family debate over motion-game hardware and subscription costs, the author built a Christmas gift that ships by email."
+ },
+ "https://newsletter.gamediscover.co/p/which-new-games-ruled-the-game-awards": {
+  "zh_title": "哪些新游戏在 2026 年 The Game Awards 上大放异彩？",
+  "zh_oneliner": "GameDiscoverCo 用数据复盘本届颁奖季哪些新作真正抢走了风头，并附最新行业动态。",
+  "en_title": "Which new games ‘ruled’ The Game Awards in 2026?",
+  "en_oneliner": "GameDiscoverCo uses data to see which new releases really stole the show at this year's awards, alongside the latest industry news."
+ },
+ "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-": {
+  "zh_title": "《Saros》主演称骚扰可能让他退出游戏演出：“如果你是少数族裔或女性，他们就磨刀霍霍”",
+  "zh_oneliner": "演员 Rahul Kohli 表示，出演 Housemarque 新作后社区的反应让他重新考虑是否还要为电子游戏表演。",
+  "en_title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
+  "en_oneliner": "Actor Rahul Kohli says the community response to his casting in Housemarque's latest title has made him reconsider acting in video games."
+ },
+ "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play": {
+  "zh_title": "“我们大概在人类历史上最糟的时机做出了易用又好玩的引擎”：《Garry's Mod》继任者 s&box 改为免费游玩",
+  "zh_oneliner": "Facepunch 创始人 Garry Newman 谈游戏开发环境在短短半年内的剧变，并宣布 s&box 转为免费。",
+  "en_title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+  "en_oneliner": "Facepunch founder Garry Newman discusses how game development has changed in just six months as s&box goes free to play."
+ },
+ "https://dev.to/ilhannegis/project-web-an-amiga-inspired-shooter-in-your-browser-2noc": {
+  "zh_title": "Project Web：一款致敬 Amiga 的浏览器射击游戏",
+  "zh_oneliner": "这款向 Amiga 经典 Project-X 致敬的横版射击游戏可在浏览器直接游玩，含六个关卡、键盘与触控操作及双人在线合作。",
+  "en_title": "Project Web: An Amiga-Inspired Shooter in Your Browser",
+  "en_oneliner": "A side-scrolling shooter nodding to the Amiga classic Project-X, playable in the browser with six stages, keyboard and touch controls, and two-player online co-op."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/the-4-line-camera-lerp-formula-every-html5-ai-game-developer-needs-15kd": {
+  "zh_title": "每个 HTML5 与 AI 游戏开发者都该会的 4 行相机 Lerp 公式",
+  "zh_oneliner": "用简单的线性插值替代相机与玩家坐标的刚性绑定，让 2D 网页游戏的镜头运动摆脱机械与抖动感。",
+  "en_title": "The 4-Line Camera Lerp Formula Every HTML5 & AI Game Developer Needs",
+  "en_oneliner": "A simple linear interpolation formula replaces rigidly locking the camera to the player, giving 2D browser games smoother, more cinematic movement."
+ },
+ "https://www.blendernation.com/2026/12/15/blender-survey-2026-the-results-are-in": {
+  "zh_title": "Blender Survey 2026 结果公布",
+  "zh_oneliner": "超过 6400 人参与了今年的 Blender 调查，结果页面可交互浏览大家对改进 Blender 的经验与想法。",
+  "en_title": "Blender Survey 2026: the results are in",
+  "en_oneliner": "More than 6,400 people took this year's Blender survey, and the results page lets you explore their experiences and ideas for improving Blender."
+ },
+ "https://80.lv/articles/six-months-under-japan-s-smartphone-act-what-developers-actually-did": {
+  "zh_title": "日本《智能手机法》实施六个月：开发者实际做了什么",
+  "zh_oneliner": "调查显示该法实施半年后，九成应用公司仍未启用新的支付通道，文章分析背后的原因。",
+  "en_title": "Six Months Under Japan's Smartphone Act: What Developers Actually Did",
+  "en_oneliner": "Six months after Japan's Smartphone Act, a survey shows nine in ten app companies still are not using the new payment routes, and examines why."
+ },
+ "https://dev.to/fernandesemes/introducing-lang-simple-an-open-source-programming-language-for-game-development-built-in-c-b4": {
+  "zh_title": "介绍 lang Simple：一门用 C 构建、面向游戏开发的开源编程语言",
+  "zh_oneliner": "作者为降低游戏开发陡峭的学习曲线与复杂工具链门槛，动手打造了这门开源语言，让简单想法更快落地。",
+  "en_title": "Introducing lang Simple: An Open-Source Programming Language for Game Development Built in C",
+  "en_oneliner": "The author built this open-source language to lower the steep learning curves and complex toolchains that stand between a simple game idea and a working prototype."
+ },
+ "https://www.indiedb.com/games/project-zero-g/news/zero-g-christmas-event-a-light-that-is-not-a-star": {
+  "zh_title": "Zero-G 圣诞活动：一道不是星星的光",
+  "zh_oneliner": "免费浏览器太空 MMO《Zero-G》将于 12 月 16 日开启五章剧情活动，地球上空出现的神秘光源会回应地面信号，每章都会永久改变游戏世界。",
+  "en_title": "Zero-G Christmas event: a light that is not a star",
+  "en_oneliner": "The free browser space MMO Zero-G starts a five-chapter story event on 16 December, where a mysterious light over Earth answers signals from the ground and each chapter permanently changes the game world."
+ },
+ "https://www.indiedb.com/games/short-kings/news/short-kings-steam-page-now-live": {
+  "zh_title": "⛏️《Short Kings》Steam 页面现已上线！👑",
+  "zh_oneliner": "这款以矮人合成为核心的回合制战术 Roguelite 已开放 Steam 页面，Alpha 版可在 Windows、Mac 与浏览器免费游玩。",
+  "en_title": "⛏️ Short Kings – Steam Page Now Live! 👑",
+  "en_oneliner": "This dwarf-merging, turn-based tactics roguelite now has a Steam page, with a free alpha playable on Windows, Mac and in the browser."
+ },
+ "https://gamedev.net/blogs/entry/2298849-sneak-peek-footprints-in-the-snow": {
+  "zh_title": "抢先看：雪地里的脚印",
+  "zh_oneliner": "开发者日志展示刚加入的小细节——角色走过雪地会留下一串脚印。",
+  "en_title": "Sneak Peek: Footprints in the Snow",
+  "en_oneliner": "A devlog peek at a small new detail: walking through snow now leaves a trail of footprints behind the character."
+ },
+ "https://www.indiedb.com/games/onsen-pawns-cat-chess/news/onsen-pawns-cat-chess-is-out-now-the-pawns-are-taking-a-dip": {
+  "zh_title": "《Onsen Pawns: Cat Chess》现已发售，棋子们去泡温泉了",
+  "zh_oneliner": "这款猫咪国际象棋已登陆 Windows、Xbox 与 Android，两支猫军在六处日本温泉对弈，每次吃子都在棋盘上演出来。",
+  "en_title": "Onsen Pawns: Cat Chess is out now. The pawns are taking a dip",
+  "en_oneliner": "This cat chess game is out on Windows, Xbox and Android, with two armies of cats playing classic chess at six Japanese hot springs and every capture acted out on the board."
+ },
+ "https://www.indiedb.com/games/pirates-empire/news/pirates-empire-a-free-to-play-pirate-mmorpg-where-legends-rule-the-seas": {
+  "zh_title": "《Pirates Empire》——一款由传奇统治海洋的免费海盗 MMORPG",
+  "zh_oneliner": "这款免费海盗题材 MMORPG 主打海战、PvP 与 PvE 竞技、舰船定制、公会与策略多人玩法。",
+  "en_title": "Pirates Empire – A Free-to-Play Pirate MMORPG Where Legends Rule the Seas",
+  "en_oneliner": "A free-to-play pirate MMORPG built around naval warfare, competitive PvP and PvE, ship customization, guilds and strategic multiplayer play."
+ },
+ "https://www.indiedb.com/games/radya/news/radya-a-rhythm-racing-radiance-genre-hybrid-announcement-trailer": {
+  "zh_title": "《RADYA》——节奏 × 竞速 × 光芒的类型融合之作公布预告",
+  "zh_oneliner": "这款街机刷分游戏已开放 Steam 愿望单，曾获 2026 年 SGDA 瑞士游戏奖最佳学生游戏。",
+  "en_title": "RADYA | a rhythm * racing * radiance genre-hybrid | Announcement Trailer",
+  "en_oneliner": "Now available to wishlist on Steam, this arcade score-attack game won Best Student Game 2026 at the SGDA Swiss Game Awards."
+ },
+ "https://80.lv/articles/how-melon-sandbox-went-from-ragdoll-physics-to-a-usd1-37-million-creator-economy": {
+  "zh_title": "Melon Sandbox 如何从布娃娃物理游戏成长为 137 万美元的创作者经济",
+  "zh_oneliner": "PlayDucky 联合创始人 Alisher Yakubov 复盘这款 2D 布娃娃游戏如何长成带 Lua 脚本、多人物理与创作者商店的移动创作平台。",
+  "en_title": "How Melon Sandbox Went From Ragdoll Physics to a $1.37 Million Creator Economy",
+  "en_oneliner": "PlayDucky co-founder Alisher Yakubov explains how the 2D ragdoll game grew into a mobile creation platform with Lua scripting, multiplayer physics and a creator storefront."
+ },
+ "https://gpuopen.com/learn/unity-fsr": {
+  "zh_title": "面向 Unity 的 AMD FSR 超分辨率插件",
+  "zh_oneliner": "AMD 开源插件可把基于机器学习的 FSR 超分辨率 4.1.2 接入使用 HDRP 或 URP 的 Unity 2022 LTS 项目，附源码、集成步骤与硬件要求。",
+  "en_title": "AMD FSR Upscaling plugin for Unity",
+  "en_oneliner": "AMD's open-source plugin brings ML-based FSR Upscaling 4.1.2 to Unity 2022 LTS projects using HDRP or URP, with source code, integration steps and hardware requirements."
+ },
+ "https://www.rockpapershotgun.com/as-sbox-goes-free-to-play-its-creator-garry-newman-is-yet-to-figure-out-how-to-properly-monetise-it-but-hes-okay-with-that-im-happy-to-just-break-even": {
+  "zh_title": "s&box 改为免费游玩，作者 Garry Newman 还没想好怎么变现，但他不在意：“能收支平衡就很开心了”",
+  "zh_oneliner": "《Garry's Mod》继任者 s&box 今年早些时候开局坎坷，如今转免费，创始人坦言变现方式尚未摸清。",
+  "en_title": "As s&box goes free-to-play, its creator Garry Newman is yet to figure out how to properly monetise it, but he's okay with that: \"I'm happy to just break even\"",
+  "en_oneliner": "The Garry's Mod successor s&box had a rough start earlier this year and is now going free to play, with its creator admitting monetisation is still unresolved."
+ },
+ "https://dev.to/harry_jal_bef401d0f074c6c/futbol-libre-exploring-the-world-of-football-and-online-match-coverage-4cc9": {
+  "zh_title": "Futbol-Libre：探索足球世界与在线赛事报道",
+  "zh_oneliner": "文章介绍数字媒体时代足球赛事的在线报道与球迷观赛方式的变化。",
+  "en_title": "Futbol-Libre: Exploring the World of Football and Online Match Coverage",
+  "en_oneliner": "A look at how online match coverage and digital media are changing the way football fans follow the sport."
+ },
+ "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months": {
+  "zh_title": "Epic Games 高管称《GTA 6》式游戏“并非 AI 够不着”，人类只需“验证好不好玩”，而且大概只要几个月",
+  "zh_oneliner": "Epic 首席运营官 Daniel Vogel 认为 OpenAI 新模型 GPT-6.3 Astra 的发布代表着艺术表达的根本转变。",
+  "en_title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+  "en_oneliner": "Epic COO Daniel Vogel believes OpenAI's GPT-6.3 Astra model represents a fundamental shift in artistic expression."
  }
 }
