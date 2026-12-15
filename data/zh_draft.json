@@ -57232,5 +57232,53 @@
   "zh_oneliner": "Eurogamer 指出《巫师4》是希里主导的新三部曲开篇，杰洛特虽会回归，但玩家将无法操控这位前作主角。",
   "en_title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
   "en_oneliner": "Eurogamer notes The Witcher 4 opens a new Ciri-led trilogy, and while Geralt returns, players will not be able to control the former protagonist."
+ },
+ "https://dev.to/riccellichananie/best-free-killer-sudoku-online-in-2026-joj": {
+  "zh_title": "2026 年最佳免费在线杀手数独",
+  "zh_oneliner": "文章介绍杀手数独将经典数独约束与笼内求和结合的规则，并探讨生成这类谜题背后的工程问题。",
+  "en_title": "Best Free Killer Sudoku Online in 2026",
+  "en_oneliner": "The post explains how Killer Sudoku combines classic Sudoku constraints with cage sums and explores the engineering problem behind generating such puzzles."
+ },
+ "https://www.nintendolife.com/news/2026/12/stage-tour-updated-on-all-platforms-except-nintendo-switch-2": {
+  "zh_title": "《Stage Tour》已在除 Nintendo Switch 2 外的所有平台更新",
+  "zh_oneliner": "RedOctane Games 为发售表现不佳的《Stage Tour》发布了热修复，但 Nintendo Switch 2 版暂未包含在内。",
+  "en_title": "Stage Tour Updated On \"All Platforms Except Nintendo Switch 2\"",
+  "en_oneliner": "RedOctane Games has released a hotfix for the rocky launch of Stage Tour, but the Nintendo Switch 2 version is not included for now."
+ },
+ "https://80.lv/articles/check-out-this-unreal-engine-plug-in-that-adds-real-time-eye-reflections-to-metahumans": {
+  "zh_title": "这款 Unreal Engine 插件为 MetaHuman 添加实时眼部反射",
+  "zh_oneliner": "Ezio EyeCast 可为 MetaHuman 角色添加实时角膜反射，并让美术人员控制眼睛所反射的内容。",
+  "en_title": "Check Out This Unreal Engine Plug-In That Adds Real-Time Eye Reflections to MetaHumans",
+  "en_oneliner": "Ezio EyeCast adds live corneal reflections to MetaHuman characters and lets artists control what their eyes reflect."
+ },
+ "https://80.lv/articles/unity-7-beta-is-here": {
+  "zh_title": "Unity 7 Beta 已发布",
+  "zh_oneliner": "本次发布以 CoreCLR 支持为主要亮点，同时还包含许多其他更新。",
+  "en_title": "Unity 7 Beta Is Here",
+  "en_oneliner": "CoreCLR support is the main highlight of this release, which also packs in plenty of other updates."
+ },
+ "https://dev.to/devasya_bhagat_2e92d9b44a/i-made-a-free-2d-endless-highway-racer-speed-racer-pro-23jn": {
+  "zh_title": "我做了一款免费 2D 无尽高速公路竞速游戏《Speed Racer Pro》",
+  "zh_oneliner": "一位来自印度的新手开发者分享了自己的首款游戏，玩家需在高速公路上疾驰、躲避车流并收集金币。",
+  "en_title": "I Made a Free 2D Endless Highway Racer - Speed Racer Pro",
+  "en_oneliner": "A new developer from India shares their first game, a free 2D endless highway racer about dodging traffic and collecting coins."
+ },
+ "https://dev.to/ricco020/no-repeats-in-a-random-word-game-shuffle-once-then-pop-4llk": {
+  "zh_title": "随机抽词游戏不重复：先洗牌，再逐个弹出",
+  "zh_oneliner": "文章指出随机抽词派对游戏容易重复抽到同一个词，并提出先整体洗牌再依次取词的解决办法。",
+  "en_title": "No repeats in a random word game: shuffle once, then pop",
+  "en_oneliner": "Random word party games often draw the same word twice; shuffling the whole list once and then popping words avoids repeats."
+ },
+ "https://dev.to/riccellichananie/best-classic-card-game-rules-site-in-2026-i96": {
+  "zh_title": "2026 年最佳经典纸牌游戏规则网站",
+  "zh_oneliner": "文章讨论经典纸牌游戏规则简洁却决策深刻，并指出在线规则说明分散、地方规则很少被明确标注的问题。",
+  "en_title": "Best Classic Card Game Rules Site in 2026",
+  "en_oneliner": "Classic card games endure with compact rules and deep decisions, but online explanations are fragmented and house rules are rarely labeled."
+ },
+ "https://www.pocketgamer.biz/the-rise-of-merge-2-and-whats-driving-competition-in-the-27bn-market": {
+  "zh_title": "Merge-2 的崛起与 27 亿美元市场的竞争驱动因素",
+  "zh_oneliner": "Gradient Universe 创始人 Oxana Fomina 分析 merge-2 品类增长背后的市场竞争格局。",
+  "en_title": "The rise of merge-2 and what's driving competition in the $2.7bn market",
+  "en_oneliner": "Gradient Universe founder Oxana Fomina examines what is driving competition in the growing merge-2 market."
  }
 }
