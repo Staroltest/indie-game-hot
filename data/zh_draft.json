@@ -58030,5 +58030,131 @@
   "zh_oneliner": "独立游戏《Llama Legends》迎来上线一周年，4.0.0 更新带来 150 层高塔、周年礼包、社区目标和首张游戏内秘密卡牌。",
   "en_title": "🎂 Llama Legends Turns One: Update 4.0.0 & 1st Anniversary Event!",
   "en_oneliner": "Indie game Llama Legends celebrates its first anniversary with update 4.0.0, adding a 150-floor tower, an anniversary pack, a community goal and the first in-game secret card."
+ },
+ "https://www.pcgamer.com/hardware/wikipedias-hardware-costs-tripled-this-year-with-no-sign-of-easing-in-the-near-future-as-costly-bot-and-scraper-traffic-hit": {
+  "zh_title": "Wikipedia 今年硬件成本涨到三倍，机器人与爬虫流量是主因，短期看不到缓解",
+  "zh_oneliner": "内存危机波及面继续扩大，连 Wikipedia 都因机器人和爬虫带来的高额流量把硬件开支推高到去年的三倍，做线上服务的团队也该重新算算基础设施账。",
+  "en_title": "Wikipedia's hardware costs tripled this year 'with no sign of easing in the near future' as 'costly bot and scraper traffic' hit",
+  "en_oneliner": "The memory crisis keeps spreading, and even Wikipedia has seen bot and scraper traffic push its hardware spending to triple last year's, a reminder for online teams to recheck their infrastructure budgets."
+ },
+ "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold": {
+  "zh_title": "《007 First Light》销量突破 500 万份",
+  "zh_oneliner": "IO Interactive 的詹姆斯·邦德新作在年底前跨过 500 万份销量门槛，为授权 IP 改编游戏的市场上限又添一个参考样本。",
+  "en_title": "007 First Light reaches over 5 million copies sold",
+  "en_oneliner": "IO Interactive's James Bond title has passed five million copies before year's end, adding another data point for how far a licensed-IP game can go."
+ },
+ "https://dev.to/arukun_lab/fixing-jittery-ai-character-sprites-to-0px-in-pure-jscanvas-zero-upload-sobel-edge-sad--24ki": {
+  "zh_title": "纯 JS/Canvas 把 AI 角色精灵抖动修到 0px：Sobel 边缘 SAD 加上半部头部锁定",
+  "zh_oneliner": "作者分享一套零上传的浏览器端对齐方案，专治 AI 生成角色在眨眼、张嘴时整颗头乱跳几像素的问题，适合 PNGTuber 和视觉小说的自动化流水线。",
+  "en_title": "Fixing Jittery AI Character Sprites to 0px in Pure JS/Canvas (Zero Upload): Sobel Edge SAD + Upper-55% Head Lock",
+  "en_oneliner": "A zero-upload, browser-only alignment approach tackles AI-generated characters whose heads jump several pixels when blinking or talking, aimed at PNGTuber and visual novel automation pipelines."
+ },
+ "https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop": {
+  "zh_title": "用 Face Rig Workshop 在 Unreal Engine 里学面部绑定",
+  "zh_oneliner": "Epic 把为期五天的面部绑定培训连同工程文件一起免费放出，想给角色做表情系统的开发者可以直接跟着动手搭一套自己的面部 rig。",
+  "en_title": "Learn face rigging in Unreal Engine with the Face Rig Workshop",
+  "en_oneliner": "Epic has released its five-day face rigging training and project files for free, letting developers building character expression systems follow along and build their own facial rig."
+ },
+ "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it": {
+  "zh_title": "多代 AMD Radeon 显卡存在棘手的 vBIOS 漏洞，但只有少数型号能拿到修复",
+  "zh_oneliner": "漏洞波及多代 Radeon 显卡，真正能通过固件更新修好的却只有 RX 7000 系列等少数型号，老卡用户基本只能自求多福。",
+  "en_title": "Generations of AMD Radeon GPUs have a potentially nasty vBIOS vulnerability but only a handful of cards will actually get a fix for it",
+  "en_oneliner": "The flaw spans several Radeon generations, yet only a few models such as the RX 7000 series can be patched via firmware, leaving older cards largely on their own."
+ },
+ "https://dev.to/argoness-prime/why-editor-pie-and-scenecapture2d-break-ue-59-dlss-5-cinema-capture-and-how-standalone-game--2e4h": {
+  "zh_title": "为什么编辑器 PIE 和 SceneCapture2D 会搞砸 UE 5.9 的 DLSS 5 电影级捕获，以及独立运行加响度母带如何救场",
+  "zh_oneliner": "作者在 16GB 显存工作站上踩了两个静默失效的坑，并给出改用独立游戏模式捕获、再做响度母带的完整绕行方案，适合用 UE 录高规格过场的人参考。",
+  "en_title": "Why Editor PIE and SceneCapture2D Break UE 5.9 DLSS 5 Cinema Capture (and How Standalone -game + -15.5 LUFS Mastering Fixes It)",
+  "en_oneliner": "Two silent failure modes on a 16 GB VRAM workstation can ruin high-resolution Unreal cinematics, and the author lays out a standalone-mode capture plus loudness mastering workaround."
+ },
+ "https://www.nintendolife.com/news/2026/12/vampire-survivors-biggus-discus-update-is-now-live-here-are-the-full-patch-notes": {
+  "zh_title": "《吸血鬼幸存者》Biggus Discus 更新上线，完整补丁说明公布",
+  "zh_oneliner": "Poncle 在年末送上名字极具喜感的新更新，同时宣布这将是本作的最终更新，给这款现象级独立游戏的长线运营画上句号。",
+  "en_title": "Vampire Survivors 'Biggus Discus' Update Is Now Live, Here Are The Full Patch Notes",
+  "en_oneliner": "Poncle closes out the year with a cheekily named update and word that it will be the game's final one, wrapping up the long live run of the indie phenomenon."
+ },
+ "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding": {
+  "zh_title": "《星球大战：旧共和国武士》重制版开发者称完全不用 AI，连写代码也不用",
+  "zh_oneliner": "游戏总监一句「我们爱机器人，但不用 AI」把立场说得很直白，在 AI 渗透开发流程的当下，这种公开表态本身就成了话题。",
+  "en_title": "KOTOR Remake devs say they aren't using AI, even for coding",
+  "en_oneliner": "One game director sums up the stance as loving droids but not using AI, a pointed public position as AI tools spread through development pipelines."
+ },
+ "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure": {
+  "zh_title": "育碧任命 Roger Collum 为 Creative House 4 总经理，补齐新架构领导班子",
+  "zh_oneliner": "育碧宣布 Roger Collum 出任负责《纪元》《超越善恶》《魔法门》与《雷曼》等 IP 的 Creative House 4 总经理，公司新组织架构的管理层至此全部到位。",
+  "en_title": "Ubisoft appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
+  "en_oneliner": "Ubisoft has named Roger Collum general manager of Creative House 4, the unit overseeing Anno, Beyond Good & Evil, Might & Magic and Rayman, completing the leadership team for its new structure."
+ },
+ "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive": {
+  "zh_title": "《最终幻想 VII：Revelation》需要高达 250GB SSD 空间，在存储涨价的当下令人头疼",
+  "zh_oneliner": "《最终幻想 VII》重制系列新作公布的配置要求预留约 250GB 固态硬盘空间，在存储价格高企的背景下引发玩家对安装体积的抱怨。",
+  "en_title": "Final Fantasy VII: Revelation wants a whopping 250GB of SSD space, which sucks when these Shinra-esque corps are making memory so expensive",
+  "en_oneliner": "The new Final Fantasy VII remake entry asks players to set aside roughly 250GB of SSD space, drawing complaints about install size while storage prices remain high."
+ },
+ "https://news.xbox.com/en-us/2026/12/15/trivia-for-you-daily-game-pc": {
+  "zh_title": "Xbox 推出 Trivia For You：每日更新的问答游戏，话题无穷无尽",
+  "zh_oneliner": "Xbox 发布每日问答游戏 Trivia For You，题目覆盖影视、音乐、历史、科学和体育等领域，主打每天都有新题可答。",
+  "en_title": "Introducing Trivia For You: New Trivia Every Day, Endless Topics to Explore",
+  "en_oneliner": "Xbox has launched Trivia For You, a daily quiz game with questions spanning movies, music, history, science and sports."
+ },
+ "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka": {
+  "zh_title": "《全面战争：战锤 40K》首度展示灵族与兽人交锋，Ghazghkull Thraka 登场",
+  "zh_oneliner": "《全面战争：战锤 40K》放出灵族与兽人正面对决的首批画面，兽人领袖 Ghazghkull Thraka 也首次亮相。",
+  "en_title": "Total War: Warhammer 40k gives us our first look at the Aeldari and Orks going toe-to-toe, including Ghazghkull Thraka",
+  "en_oneliner": "Total War: Warhammer 40k has shown the Aeldari and Orks clashing for the first time, with Ork leader Ghazghkull Thraka making his debut appearance."
+ },
+ "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me": {
+  "zh_title": "《吸血鬼幸存者》将于 2027 年 2 月推出名为“最终更新”的 Terraria 联动 DLC",
+  "zh_oneliner": "临近抢先体验五周年之际，《吸血鬼幸存者》宣布 2027 年 2 月推出与 Terraria 联动的 DLC，并以“最终更新”之名继续为这款类幸存者开山之作添内容。",
+  "en_title": "Vampire Survivors is getting its Final Update in February, 2027, a cheekily named Terraria collab DLC that I'm angry at for lying to me",
+  "en_oneliner": "Near its fifth early-access anniversary, Vampire Survivors has announced a Terraria crossover DLC for February 2027, cheekily billed as its final update."
+ },
+ "https://www.nintendolife.com/news/2026/12/cd-projekt-red-says-its-too-early-to-talk-about-the-witcher-4-on-switch-2": {
+  "zh_title": "CD Projekt Red 称谈《巫师 4》登陆 Switch 2 还为时过早",
+  "zh_oneliner": "CD Projekt Red 在投资者问答中表示，现在讨论《巫师 4》是否登陆 Switch 2 还太早，但并未完全排除这一可能。",
+  "en_title": "CD Projekt Red Says It's \"Too Early\" To Talk About The Witcher 4 On Switch 2",
+  "en_oneliner": "CD Projekt Red told investors it is too early to discuss The Witcher 4 coming to Switch 2, without ruling the platform out entirely."
+ },
+ "https://store.steampowered.com/news/group/4145017/view/689771494788566605": {
+  "zh_title": "Steam 发布 2027 年开发者大会参会意向调查",
+  "zh_oneliner": "Steam 商务团队发布调查，征集开发者 2027 年计划参加的行业大会意向，以便安排讲座、聚会与圆桌讨论的行程。",
+  "en_title": "2027 Developer Conferences Intended Attendance Survey",
+  "en_oneliner": "The Steam Business Team is surveying developers on which 2027 industry conferences they plan to attend, to plan its talks, meetups and roundtables."
+ },
+ "https://blog.playstation.com/2026/12/15/seasons-greetings-2026-from-playstation-blog-and-friends": {
+  "zh_title": "PlayStation Blog 送上 2026 年节日祝福并回顾全年游戏",
+  "zh_oneliner": "PlayStation Blog 在年末发布节日祝福，回顾 2026 年的游戏历程并向全年陪伴的读者致谢。",
+  "en_title": "Seasons greetings 2026 from PlayStation Blog and friends",
+  "en_oneliner": "PlayStation Blog has shared its 2026 holiday greetings, looking back on the year in games and thanking readers for following along."
+ },
+ "https://forum.cocos.org/t/topic/178428": {
+  "zh_title": "Pink 里给 glb 文件的纹理做修改保存后，文件就不见了",
+  "zh_oneliner": "Cocos 论坛用户反馈，在 Pink 中修改 glb 文件纹理并保存后文件在工具里消失，尽管硬盘上仍能找到，疑似保存功能存在问题。",
+  "en_title": "Editing textures in a glb file in Pink and saving makes the glb disappear",
+  "en_oneliner": "A Cocos forum user reports that after editing textures in a glb file in Pink and saving, the file vanishes from the tool even though it still exists on disk, pointing to a possible save bug."
+ },
+ "https://dev.to/eric_dev735/sorting-gamers-into-8-eras-by-one-rule-the-year-you-turned-ten-1cj5": {
+  "zh_title": "用一条规则把玩家分成 8 个世代：你满十岁的那一年",
+  "zh_oneliner": "作者分享其游戏测验背后的世代划分法：以玩家十岁时的年份为界，把玩家分成八个世代并配上诸如“记忆卡囤积者”之类的称号。",
+  "en_title": "Sorting gamers into 8 eras by one rule: the year you turned ten",
+  "en_oneliner": "The author explains how a quiz sorts gamers into eight eras based on the year they turned ten, with titles like Memory Card Hoarder."
+ },
+ "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking": {
+  "zh_title": "《漫威争锋》摆烂送分成风，网易迅速封禁多名故意掉分账号",
+  "zh_oneliner": "针对《漫威争锋》对局中故意输掉比赛的摆烂行为，网易已封禁多名被认定故意掉分的账号。",
+  "en_title": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
+  "en_oneliner": "NetEase has banned several Marvel Rivals accounts found guilty of intentionally throwing matches to derank."
+ },
+ "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent": {
+  "zh_title": "Xbox Labs 首个项目是更快的 PC 应用，号称初始加载时间最高缩短 60%",
+  "zh_oneliner": "Xbox Labs 推出首个项目——提速版 Xbox PC 应用，微软称其初始加载时间最高可缩短 60%，也有人猜测该应用借助了 AI 氛围编程。",
+  "en_title": "Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%",
+  "en_oneliner": "Xbox Labs' first project is a faster Xbox PC app that Microsoft says cuts initial load times by up to 60 percent."
+ },
+ "https://www.pcgamer.com/games/strategy/total-war-warhammers-new-siege-rework-includes-gates-that-fight-back-rats-climbing-walls-and-ghost-units-ignoring-them-entirely": {
+  "zh_title": "《全面战争：战锤》攻城战重做：城门会反击、鼠人能爬墙、幽灵单位直接穿墙",
+  "zh_oneliner": "《全面战争：战锤》计划在明年 2 月的 9.1 更新中重做攻城战，加入会反击的城门、可攀爬城墙的鼠人，以及能无视城墙的幽灵单位。",
+  "en_title": "Total War: Warhammer's new siege rework includes gates that fight back, rats climbing walls, and ghost units ignoring them entirely",
+  "en_oneliner": "Total War: Warhammer's siege rework, planned for February's 9.1 update, adds gates that fight back, wall-climbing rats and ghost units that ignore walls."
  }
 }
