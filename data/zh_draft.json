@@ -56962,5 +56962,11 @@
   "zh_oneliner": "为庆祝《鬼武者：剑之道》全球销量突破两百万，Capcom 向玩家发放免费的游戏内服装与道具。",
   "en_title": "Capcom Gifts Onimusha: Way Of The Sword Players Free Outfit And Items",
   "en_oneliner": "Capcom is giving Onimusha: Way of the Sword players a free outfit and in-game items to mark the game passing two million copies sold worldwide."
+ },
+ "https://dev.to/atanico_t/simulating-nuclear-reactor-criticality-keff-moderators-and-xenon-135-poisoning-at-60-fps-in-8od": {
+  "zh_title": "在 HTML5 Canvas 中以 60 FPS 模拟核反应堆临界（k_eff）、慢化剂与氙-135 中毒",
+  "zh_oneliner": "作者把核裂变临界、中子慢化、硼控制棒与氙-135 中毒的物理方程直接做成胜负机制，用纯 TypeScript 与 HTML5 Canvas 在约 51 kB 的浏览器包里跑满 60 FPS，不依赖任何游戏引擎。",
+  "en_title": "Simulating Nuclear Reactor Criticality (k_eff), Moderators, and Xenon-135 Poisoning at 60 FPS in HTML5 Canvas",
+  "en_oneliner": "The author turns fission criticality, neutron moderation, boron control rods and Xenon-135 poisoning equations into the win/loss mechanic itself, running at 60 FPS in a roughly 51 kB browser bundle built with plain TypeScript and HTML5 Canvas and no game engine."
  }
 }
