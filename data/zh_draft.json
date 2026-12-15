@@ -57946,5 +57946,89 @@
   "zh_oneliner": "2026 年 Advent of Joy 浏览器游戏《Santa's Night》中，礼物会在黑暗小镇里反弹，每份新礼物都会改变下一发炮弹。",
   "en_title": "Advent of Joy gives Santa a candy cane cannon",
   "en_oneliner": "Santa's Night, the 2026 Advent of Joy browser game, has presents ricocheting through a dark town, with each new gift changing the next shot."
+ },
+ "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes": {
+  "zh_title": "“这不会是事情的终点”——Rockstar 标志性劳动仲裁裁决在即，可能结果几何",
+  "zh_oneliner": "一年前 Rockstar 突然解雇 34 名员工引发工会诉讼，如今仲裁裁决临近，其结果可能为游戏行业的工会组织与解雇程序立下先例。",
+  "en_title": "\"It won't be the last we hear of this\" - As we await a verdict in Rockstar's landmark employment tribunal, we ask what happens next",
+  "en_oneliner": "A year after Rockstar abruptly fired 34 employees, a landmark employment tribunal verdict is near, and its outcome could set a precedent for union organising and dismissal procedures across the games industry."
+ },
+ "https://mobilegamer.biz/ai-decompiler-makes-fresh-claims-about-clash-royale-bots-and-matchington-mansion-monetisation": {
+  "zh_title": "AI 反编译者再爆料：《皇室战争》的机器人与《Matchington Mansion》的变现设计",
+  "zh_oneliner": "创作者 Ayoships 用 AI 反编译手游后宣称，《皇室战争》把机器人伪装成真人玩家，而《Matchington Mansion》的变现围绕“差一点就赢”的心理设计。",
+  "en_title": "AI decompiler makes fresh claims about Clash Royale bots and Matchington Mansion monetisation",
+  "en_oneliner": "Creator Ayoships used AI decompilation on mobile games and claims Clash Royale disguises bots as real players while Matchington Mansion builds its monetisation around near-miss psychology."
+ },
+ "https://www.rockpapershotgun.com/street-fighter-v-is-back-online-after-a-month-of-its-online-functionality-being-knocked-out-with-the-game-available-for-purchase-and-online-matchmaking-once-more": {
+  "zh_title": "《街头霸王 V》在联机功能瘫痪一个月后恢复上线",
+  "zh_oneliner": "自 10 月 27 日起停摆一个多月后，《街头霸王 V》联机功能已完全恢复，并重新上架 Steam 与 PlayStation 商店。",
+  "en_title": "Street Fighter V is back online after a month of its online functionality being knocked out, with the game available for purchase and online matchmaking once more",
+  "en_oneliner": "After more than a month of downtime since 27 October, Street Fighter V's online features are fully restored and the game is relisted on Steam and the PlayStation Store."
+ },
+ "https://dev.to/inkandchoice/content-safety-without-a-moderation-team-designing-the-input-surface-of-a-generative-game-43lj": {
+  "zh_title": "没有审核团队如何做内容安全：生成式游戏的输入面设计",
+  "zh_oneliner": "一款生成式小说游戏既没有审核员也没有审核流水线，作者复盘了如何通过收窄玩家输入面，从源头降低内容安全风险。",
+  "en_title": "\"Content safety without a moderation team: designing the input surface of a generative game\"",
+  "en_oneliner": "A generative-fiction game with neither moderators nor a moderation pipeline shows how narrowing the player's input surface can reduce content-safety risk at the source."
+ },
+ "https://dev.to/gogashare/bring-your-own-3d-models-into-google-playground-host-the-glb-fetch-it-at-runtime-5blk": {
+  "zh_title": "把自己的 3D 模型带进 Google Playground：托管 GLB 并在运行时加载",
+  "zh_oneliner": "作者实测了在 Google 的 AI 做游戏平台 Playground 里绕过 AI 重绘、直接托管并在运行时加载自己 Blender 模型的方法。",
+  "en_title": "Bring Your Own 3D Models into Google Playground: Host the GLB, Fetch It at Runtime",
+  "en_oneliner": "A hands-on test of bringing your own Blender models into Google's AI game platform Playground by hosting the GLB and fetching it at runtime instead of letting the AI redraw them."
+ },
+ "https://dev.to/jasleen/how-browser-based-puzzle-games-are-built-a-look-at-html5-and-javascript-game-development-28gc": {
+  "zh_title": "浏览器益智游戏是怎么做的：HTML5 与 JavaScript 游戏开发入门",
+  "zh_oneliner": "文章以消消乐类益智游戏为例，说明只靠浏览器自带的渲染、输入与游戏循环，就能做出适合新手的第一个游戏项目。",
+  "en_title": "How Browser-Based Puzzle Games Are Built: A Look at HTML5 and JavaScript Game Development",
+  "en_oneliner": "Using a tile-matching puzzle as the example, this piece shows how the browser's built-in rendering, input and game loop are enough for a beginner's first game project."
+ },
+ "https://dev.to/mdnexa/a-3d-horror-game-in-one-html-file-sonar-noise-and-14-seconds-of-courage-48ah": {
+  "zh_title": "一个 HTML 文件里的 3D 恐怖游戏：声呐、噪音与 1.4 秒的勇气",
+  "zh_oneliner": "第一人称恐怖游戏 ECHO 把看不见的迷宫、声呐探路与 Three.js 全部打包进一个约 1.5MB 的 index.html，可直接在浏览器免费游玩。",
+  "en_title": "A 3D horror game in one HTML file: sonar, noise and 1.4 seconds of courage",
+  "en_oneliner": "First-person horror game ECHO packs an invisible maze, sonar navigation and Three.js into a single roughly 1.5 MB index.html that plays free in the browser."
+ },
+ "https://www.nintendolife.com/news/2026/12/there-are-no-nintendo-goty-nominations-at-this-years-new-york-game-awards": {
+  "zh_title": "今年纽约游戏大奖，任天堂无一款游戏入围年度游戏",
+  "zh_oneliner": "纽约游戏大奖公布完整提名名单并新增最佳恐怖、最佳多人等三个奖项，任天堂作品只在其他类别拿到提名，年度游戏席位全部旁落。",
+  "en_title": "There Are No Nintendo GOTY Nominations At This Year's New York Game Awards",
+  "en_oneliner": "The New York Game Awards revealed its full nominee list and added three new categories including Best Horror and Best Multiplayer, with Nintendo titles landing nominations elsewhere but none in Game of the Year."
+ },
+ "https://aftermath.site/cairn-climbing-life": {
+  "zh_title": "作为现实中的攀岩者，我偏要把《Cairn》玩到精通",
+  "zh_oneliner": "一位现实攀岩爱好者谈自己玩攀岩游戏《Cairn》时的执念：真实经验带来的好胜心，让每一次坠落都像人生课。",
+  "en_title": "As A Real-Life Climber, I Simply Demand To Be Great At Cairn",
+  "en_oneliner": "A real-life climber writes about the stubborn pride they bring to the climbing game Cairn, where real experience turns every fall into a life lesson."
+ },
+ "https://dev.to/usoftglobal/post-fee-game-top-up-digital-gift-card-pricing-2026-modeling-checkout-surcharges-payment-4pfh": {
+  "zh_title": "费后游戏充值与数字礼品卡定价（2026）：用 TypeScript 建模结账附加费、支付通道与纯 UID 套利",
+  "zh_oneliner": "文章拆解数字礼品卡的定价陷阱：标价只是引流价，真正的利润藏在结账时才出现的支付通道附加费里，并给出用 TypeScript 建模真实到手价的方法。",
+  "en_title": "Post-Fee Game Top-Up & Digital Gift Card Pricing (2026): Modeling Checkout Surcharges, Payment Rails, and UID-Only Arbitrage in TypeScript",
+  "en_oneliner": "The post breaks down digital gift card pricing traps, where the sticker price is a loss leader and the real margin hides in checkout payment-rail surcharges, with a TypeScript model for the true final price."
+ },
+ "https://dev.to/indiecoredev/headless-chrome-cdp-ui-test-3-traps-that-lie-2l5a": {
+  "zh_title": "无头 Chrome CDP 界面测试：3 个会骗人的陷阱",
+  "zh_oneliner": "作者用 Chrome DevTools 协议驱动无头浏览器测试自家的积木编辑器，总结了三个让自动化点击、拖拽和断言结果失真的常见陷阱。",
+  "en_title": "Headless Chrome CDP UI test: 3 traps that lie",
+  "en_oneliner": "The author drives a browser-based block editor in headless Chrome over the DevTools protocol and shares three traps that make automated clicks, drags and assertions lie."
+ },
+ "https://dev.to/indiecoredev/flaky-godot-headless-test-wait-for-state-2h9": {
+  "zh_title": "Godot 无头测试总是不稳定？等状态，别等时间",
+  "zh_oneliner": "一套跑真实多回合对局的 Godot 无头测试有 23 项检查，其中两项时好时坏，作者分享把固定等待改成等待状态后如何消除抖动。",
+  "en_title": "Flaky Godot headless test? Wait for state",
+  "en_oneliner": "A headless Godot test playing a real multi-round run has 23 checks, two of them flaky, and the author shows how waiting for state instead of fixed delays fixes the flakiness."
+ },
+ "https://gamedev.net/blogs/entry/2298850-prestige-layers-in-incremental-games-a-one-mote-devlog": {
+  "zh_title": "放置游戏的转生层级设计：《One Mote》开发日志",
+  "zh_oneliner": "《One Mote》开发者拆解放置游戏几乎标配的转生按钮：重置进度换取永久加成的层级该如何设计，才不会让玩家觉得白玩。",
+  "en_title": "Prestige layers in incremental games: a One Mote devlog",
+  "en_oneliner": "The One Mote developer breaks down the prestige button found in almost every incremental game, and how to design reset-for-permanent-bonus layers without making players feel their progress was wasted."
+ },
+ "https://www.indiedb.com/games/llama-legends/news/llama-legends-turns-one-update-400-1st-anniversary-event": {
+  "zh_title": "🎂《Llama Legends》一周年：4.0.0 更新与周年活动上线",
+  "zh_oneliner": "独立游戏《Llama Legends》迎来上线一周年，4.0.0 更新带来 150 层高塔、周年礼包、社区目标和首张游戏内秘密卡牌。",
+  "en_title": "🎂 Llama Legends Turns One: Update 4.0.0 & 1st Anniversary Event!",
+  "en_oneliner": "Indie game Llama Legends celebrates its first anniversary with update 4.0.0, adding a 150-floor tower, an anniversary pack, a community goal and the first in-game secret card."
  }
 }
