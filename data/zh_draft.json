@@ -58354,5 +58354,23 @@
   "zh_oneliner": "Epic 首席运营官 Daniel Vogel 认为 OpenAI 新模型 GPT-6.3 Astra 的发布代表着艺术表达的根本转变。",
   "en_title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
   "en_oneliner": "Epic COO Daniel Vogel believes OpenAI's GPT-6.3 Astra model represents a fundamental shift in artistic expression."
+ },
+ "https://unity.com/blog/our-new-xr-e-book-is-here-build-xr-with-unity:-android-xr-xreal-aura": {
+  "zh_title": "Unity 新 XR 电子书发布：用 Unity 构建 Android XR 与 XREAL AURA 体验",
+  "zh_oneliner": "Unity 推出免费电子书，讲解 Android XR 眼镜上的眼动与手部追踪、注视点渲染及 AI 辅助开发工作流。",
+  "en_title": "Our new XR e-book is here: Build XR with Unity: Android XR XREAL AURA",
+  "en_oneliner": "Unity's free e-book covers eye and hand tracking, foveated rendering, and AI-assisted workflows for Android XR glasses."
+ },
+ "https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0": {
+  "zh_title": "打造 Open Realm：浏览器里零下载的 3D 多人联机体素沙盒",
+  "zh_oneliner": "开发者分享 Open Realm 的构建过程，这款第一人称体素沙盒基于 WebGL 直接在浏览器运行，并用共享昼夜时钟同步多人世界。",
+  "en_title": "Building Open Realm: A Zero-Download 3D Multiplayer Voxel Sandbox in the Browser (WebGL + Shared Day/Night Clock)",
+  "en_oneliner": "A developer shares how Open Realm was built, a first-person voxel sandbox running in the browser via WebGL with a shared day/night clock syncing its multiplayer world."
+ },
+ "https://aftermath.site/casualties-unknown-review": {
+  "zh_title": "《Casualties: Unknown》：一款把痛苦做成杰作的游戏",
+  "zh_oneliner": "Aftermath 评测认为这款游戏的残酷生存体验不只会让你死去，更让整个濒死过程都充满折磨。",
+  "en_title": "Casualties: Unknown Is A Masterpiece Of Pain",
+  "en_oneliner": "Aftermath's review argues the game's brutal survival loop makes not just dying, but the whole process of it, hurt."
  }
 }
