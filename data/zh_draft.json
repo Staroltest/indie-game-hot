@@ -58372,5 +58372,17 @@
   "zh_oneliner": "Aftermath 评测认为这款游戏的残酷生存体验不只会让你死去，更让整个濒死过程都充满折磨。",
   "en_title": "Casualties: Unknown Is A Masterpiece Of Pain",
   "en_oneliner": "Aftermath's review argues the game's brutal survival loop makes not just dying, but the whole process of it, hurt."
+ },
+ "https://unity.com/blog/unity-spark-internal-game-jam-2026": {
+  "zh_title": "Unity Spark 内部游戏 Jam 内幕：5 位获奖者，5 款风格迥异的游戏",
+  "zh_oneliner": "Unity 分享五名员工用其 AI 游戏创作工具 Unity Spark 在内部 Jam 中做出的获奖作品，以及每个想法的由来。",
+  "en_title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
+  "en_oneliner": "Unity shares the award-winning games five employees made with its AI game creation tool Unity Spark during an internal jam, and where each idea came from."
+ },
+ "https://dev.to/yaotao3000/converting-blender-45-ormgltf-textures-to-color-exact-unity-6-urp-prefabs-in-batchmode-186d": {
+  "zh_title": "在批处理模式下将 Blender 4.5 的 ORM/glTF 纹理转换为色彩精确的 Unity 6 URP 预制体",
+  "zh_oneliner": "针对同时面向 Godot 4/glTF 2.0 与 Unity 6 URP 的风格化 3D 套件，介绍如何批量处理通道打包的 ORM 纹理等管线不一致问题。",
+  "en_title": "Converting Blender 4.5 ORM/glTF Textures to Color-Exact Unity 6 URP Prefabs in Batchmode",
+  "en_oneliner": "For stylized 3D kits targeting both Godot 4/glTF 2.0 and Unity 6 URP, this covers batch-handling pipeline mismatches such as channel-packed ORM textures."
  }
 }
