@@ -57346,5 +57346,167 @@
   "zh_oneliner": "Spike Chunsoft 公布了《弹丸论破2x2》的新情报，确认原作的岛屿模式会回归，该作定于2027年1月14日发售。",
   "en_title": "Danganronpa 2's Cosy 'Island Mode' Returns In Upcoming Remake",
   "en_oneliner": "Spike Chunsoft has shared new details on Danganronpa 2x2 ahead of its January 14, 2027 release, confirming the original's Island Mode will return."
+ },
+ "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay": {
+  "zh_title": "《装甲核心 Prisoner's Vigil》虽非编号续作，FromSoftware 强调它是 AC6 的真正续篇，不止新增合作跨平台",
+  "zh_oneliner": "FromSoftware 在访谈中说明新作是在 AC6 基础上扩展的正统续篇，定位类似历代的资料片式续作，并加入合作与跨平台玩法。",
+  "en_title": "Armored Core Prisoner's Vigil might not be a numbered sequel, but FromSoft want you to know it's a true followup to AC6 with more to it than just its new co-op crossplay",
+  "en_oneliner": "FromSoftware says the new entry is a true follow-up expanding on AC6, in the vein of past expansion-style sequels, with co-op and crossplay added."
+ },
+ "https://forum.cocos.org/t/topic/178427": {
+  "zh_title": "分享一个 Cocos Creator 编辑器动画预览插件",
+  "zh_oneliner": "开发者分享自制插件，可在 Cocos Creator 编辑器内直接预览 AnimationClip、Spine、DragonBones 等动画，无需反复运行项目。",
+  "en_title": "Sharing a Cocos Creator editor animation preview plugin",
+  "en_oneliner": "A developer shares a plugin that previews AnimationClip, Spine, DragonBones and other animations directly in the Cocos Creator editor without repeatedly running the project."
+ },
+ "https://www.yystv.cn/p/14754": {
+  "zh_title": "二次元大厂 Cygames，为什么要做一款「是男人就下一百层」？",
+  "zh_oneliner": "游研社探访 Cygames 旗下中小规模子品牌 CygamesEdge，解析其首作《崩落之国》如何从内部竞赛原型做成约三小时流程的小体量游戏。",
+  "en_title": "Why did anime giant Cygames make a 'fall 100 floors' game?",
+  "en_oneliner": "Yystv visits CygamesEdge, Cygames' small-scale sub-brand, to see how its debut falling game grew from an internal contest prototype into a roughly three-hour title."
+ },
+ "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure": {
+  "zh_title": "《Power Rangers: Battle for the Grid》与《ChronoBlade》开发商 nWay 宣布关闭",
+  "zh_oneliner": "运营十五年的 nWay 宣布关停，这家工作室以格斗游戏《Power Rangers: Battle for the Grid》和《ChronoBlade》为人所知。",
+  "en_title": "Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure",
+  "en_oneliner": "nWay is closing after fifteen years, ending the run of the studio behind Power Rangers: Battle for the Grid and ChronoBlade."
+ },
+ "https://www.pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan": {
+  "zh_title": "「它给了我错误数据，我还据此做了决定」：Istikan Studio 如何把枯燥工作交给 AI，又在哪里翻了车",
+  "zh_oneliner": "Istikan Studio 负责人 Danar Kayfi 分享用 AI 跑策略游戏重复测试的经验，以及 AI 给出错误数据导致误判的教训。",
+  "en_title": "\"It gave me wrong data that I made decisions on\": How Istikan Studio's Danar Kayfi hands the boring work to AI, and where it failed",
+  "en_oneliner": "Istikan Studio's Danar Kayfi explains using AI for repetitive strategy-game testing, and the lesson from acting on wrong data it produced."
+ },
+ "https://dev.to/yaotao3000/automating-stylized-3d-modular-imports-2k-pbr-setup-in-unity-urp-c-assetpostprocessor-58fh": {
+  "zh_title": "在 Unity URP 中自动化风格化 3D 模块导入与 2K PBR 设置（C# AssetPostprocessor）",
+  "zh_oneliner": "教程用 C# AssetPostprocessor 自动处理 Unity URP 下模块化场景资产的导入与 2K PBR 材质配置，减少手工设置出错。",
+  "en_title": "Automating Stylized 3D Modular Imports & 2K PBR Setup in Unity URP (C# AssetPostprocessor)",
+  "en_oneliner": "A tutorial uses a C# AssetPostprocessor to automate modular asset imports and 2K PBR setup in Unity URP, cutting manual configuration errors."
+ },
+ "https://dev.to/kandomc/building-arcane-anime-magic-morph-for-minecraft-121x-across-fabric-forge-and-neoforge-575m": {
+  "zh_title": "开发 Arcane：为 Minecraft 1.21.x 打造跨 Fabric、Forge 与 NeoForge 的动漫魔法与变形模组",
+  "zh_oneliner": "作者分享跨三个模组加载器开发 Minecraft 动漫魔法模组的思路，涵盖快速施法、3D 变形与方块伪装等玩法设计。",
+  "en_title": "Building Arcane: Anime Magic & Morph for Minecraft 1.21.x Across Fabric, Forge, and NeoForge",
+  "en_oneliner": "The author shares building a Minecraft anime magic mod across three loaders, covering fast spellcasting, 3D morphing and block camouflage."
+ },
+ "https://dev.to/lunct/debugging-lip-sync-that-slips-only-after-a-camera-cut": {
+  "zh_title": "排查只在镜头切换后才错位的口型同步问题",
+  "zh_oneliner": "文章复盘口型同步在镜头切换瞬间出现滑移的排查过程，提醒先检查时间轴对齐而非急于改面部动画。",
+  "en_title": "Debugging lip sync that slips only after a camera cut",
+  "en_oneliner": "A debugging walkthrough of lip sync slipping at camera cuts, advising checking timeline alignment before reworking facial animation."
+ },
+ "https://dev.to/gogashare/where-to-publish-an-ai-made-game-11-places-compared-by-format-limits-and-feedback-29b1": {
+  "zh_title": "AI 做的游戏发到哪：11 个平台按格式、限制与反馈横评",
+  "zh_oneliner": "作者对比了 11 个可发布 AI 生成游戏的平台，帮开发者按文件格式、限制条件和玩家反馈质量选合适的落点。",
+  "en_title": "Where to Publish an AI-Made Game: 11 Places Compared by Format, Limits, and Feedback",
+  "en_oneliner": "The author compares 11 places to publish an AI-made game, helping developers choose by file format, platform limits and the quality of player feedback."
+ },
+ "https://80.lv/articles/warner-released-the-lord-of-the-rings-the-hunt-for-gollum-trailer": {
+  "zh_title": "华纳发布《指环王：咕噜猎手》预告片",
+  "zh_oneliner": "华纳放出了这部指环王新作的预告，杰米·多南饰演的阿拉贡成为报道关注的焦点。",
+  "en_title": "Warner Released The Lord of the Rings: The Hunt for Gollum Trailer",
+  "en_oneliner": "Warner has released the trailer for this new Lord of the Rings title, with Jamie Dornan's Aragorn drawing much of the attention."
+ },
+ "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing": {
+  "zh_title": "英伟达确认读法是“en-vid-ee-uh”，此前政客在黄仁勋国会听证会上频频读错",
+  "zh_oneliner": "一则轻松的行业花絮：英伟达亲自示范公司名的正确发音，此前听证会上不少人把它读错。",
+  "en_title": "Nvidia confirms how to pronounce ‘en-vid-ee-uh’ after politicians kept getting it wrong at Jensen Huang’s congress hearing",
+  "en_oneliner": "A light industry aside: Nvidia demonstrates how its name is actually pronounced after repeated mispronunciations at the hearing."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for": {
+  "zh_title": "《幻兽帕鲁》1.1 优化基地管理，所有塔主 BOSS 都能招募为伙伴",
+  "zh_oneliner": "开发商称这次更新主打玩家呼声最高的内容，既改善当下体验，也为后续更新打基础。",
+  "en_title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
+  "en_oneliner": "The developer says this update focuses on the most-requested features, improving the game now while laying a stronger foundation for what comes next."
+ },
+ "https://dev.to/gameoptim/how-can-reverse-call-analysis-find-mono-heap-allocation-bottlenecks-faster-1h9f": {
+  "zh_title": "逆向调用分析如何更快定位 Mono 堆分配瓶颈",
+  "zh_oneliner": "文章介绍把调用栈倒过来追踪的方法，先找出真正分配 Mono 堆内存的深层子函数，再回溯调用它们的父函数。",
+  "en_title": "How Can Reverse Call Analysis Find Mono Heap Allocation Bottlenecks Faster?",
+  "en_oneliner": "The article shows how reversing the call stack surfaces the deep child functions that actually allocate Mono heap memory, then traces back to their callers."
+ },
+ "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6": {
+  "zh_title": "《Final Fantasy 7 Revelation》配置公布：需要 250GB 以上 SSD 空间，比 GTA 6 还多 40GB",
+  "zh_oneliner": "这款重制三部曲的收官作定于 2027 年 4 月 8 日登陆主机与 PC，夸张的硬盘占用成了发行前的话题。",
+  "en_title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+  "en_oneliner": "The closing chapter of the remake trilogy is due on console and PC on 8 April 2027, and its huge storage footprint is already drawing attention."
+ },
+ "https://dev.to/tacofortuna/como-construi-un-generador-gratis-de-loteria-mexicana-en-pdf-tamano-carta-css-media-print-y-un-41op": {
+  "zh_title": "我如何做了一个免费的墨西哥 Lotería 棋盘 PDF 生成器（CSS @media print）和免下载 HTML5 网页游戏",
+  "zh_oneliner": "作者分享用打印样式表生成信纸尺寸 Lotería 卡牌 PDF、并顺手做成免下载网页游戏的实作过程。",
+  "en_title": "Cómo construí un generador gratis de Lotería Mexicana en PDF tamaño carta (CSS @media print) y un juego web HTML5 sin descargas",
+  "en_oneliner": "The author walks through building a letter-size Lotería card PDF generator with print CSS, plus a no-download HTML5 web game version."
+ },
+ "https://dev.to/inkandchoice/the-fix-worked-but-only-where-instructions-survive-compression-audit-run-four-40nk": {
+  "zh_title": "修复只在指令留存处生效：压缩审计第四轮",
+  "zh_oneliner": "作者继续审计文本压缩对叙事细节的损耗，发现承重式的安静细节比装饰性细节更容易在压缩中丢失。",
+  "en_title": "The fix worked — but only where instructions survive: compression audit, run four",
+  "en_oneliner": "The author continues auditing what text compression destroys, finding that load-bearing quiet details vanish more readily than decorative ones."
+ },
+ "https://mcvuk.com/business-news/industry-news-g2a-announces-exclusive-partnership-with-pingplayers": {
+  "zh_title": "【行业新闻】G2A 宣布与 PingPlayers 独家合作",
+  "zh_oneliner": "G2A 与游戏服务器托管商 PingPlayers 合作，玩家结账时可一并购买游戏和联机服务器。",
+  "en_title": "[Industry news] G2A announces exclusive partnership with PingPlayers",
+  "en_oneliner": "G2A has partnered with game server host PingPlayers so players can buy games and multiplayer servers together at checkout."
+ },
+ "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you": {
+  "zh_title": "OpenAI 称 ChatGPT 新功能用电脑比你还利索",
+  "zh_oneliner": "OpenAI 推出名为 Skydive 的自主操作功能，宣称能以远快于人工的速度完成复杂的电脑任务。",
+  "en_title": "OpenAI claims its new ChatGPT feature is better at using your computer than you",
+  "en_oneliner": "OpenAI has introduced an autonomous feature called Skydive, claiming it can complete complex computer tasks far faster than a human."
+ },
+ "https://dev.to/lunct/debugging-lip-sync-that-slips-only-after-a-camera-cut-543a": {
+  "zh_title": "排查只在镜头切换后才错位的口型同步",
+  "zh_oneliner": "文章复盘一种隐蔽的口型问题：单个镜头都正常，一在词中间切镜头说话者就像结巴，并给出排查顺序。",
+  "en_title": "Debugging lip sync that slips only after a camera cut",
+  "en_oneliner": "The article dissects a subtle lip-sync bug where each shot looks fine alone but a mid-word cut makes the speaker stutter, and lays out a debugging order."
+ },
+ "https://www.yystv.cn/p/14755": {
+  "zh_title": "如何把CF的生化模式做成3A？我们找主创聊了聊",
+  "zh_oneliner": "游研社专访 That's No Moon 与 Smilegate 的主创，聊他们如何把《穿越火线》生化模式扩成一款叙事驱动的 3A 第三人称潜行射击游戏。",
+  "en_title": "How do you turn CrossFire's bio mode into a AAA game? We asked the creators",
+  "en_oneliner": "Yystv interviews the creators at That's No Moon and Smilegate on expanding CrossFire's bio mode into a narrative-driven AAA third-person stealth shooter."
+ },
+ "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai": {
+  "zh_title": "开发商：《星球大战：旧共和国武士》重制版不用 AI，“全靠人类”",
+  "zh_oneliner": "开发商明确表示这款重制版不使用生成式 AI，美术、资产乃至代码都由人完成。",
+  "en_title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+  "en_oneliner": "The developer says the remake uses no generative AI at all, with art, assets and even code made by humans."
+ },
+ "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms": {
+  "zh_title": "微软：任务管理器上个月起可能一直在报错 CPU 频率",
+  "zh_oneliner": "微软承认任务管理器显示的 CPU 速度可能不准，不过这个 bug 不影响实际性能。",
+  "en_title": "Task Manager might have been telling you the wrong CPU speeds since last month, according to MS",
+  "en_oneliner": "Microsoft says Task Manager may have been showing incorrect CPU speeds since last month, though actual performance is unaffected."
+ },
+ "https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements": {
+  "zh_title": "Futura Digital 推出法律平台，帮游戏工作室应对侵权",
+  "zh_oneliner": "新平台 Futura Beat 采用模块化设计，帮工作室发现和管理知识产权侵权及其他法律问题。",
+  "en_title": "Futura Digital launches legal platform to help game studios tackle infringements",
+  "en_oneliner": "The new modular platform Futura Beat helps studios identify and manage IP infringements and other legal issues."
+ },
+ "https://www.yystv.cn/p/14756": {
+  "zh_title": "《雷曼》新作暗藏反AI彩蛋",
+  "zh_oneliner": "玩家在《雷曼：传奇再叙》中发现一串按键触发的隐藏彩蛋，游研社借此聊开发者如何用彩蛋表达立场。",
+  "en_title": "The new Rayman game hides an anti-AI easter egg",
+  "en_oneliner": "A player found a button-sequence easter egg in the new Rayman game, prompting a look at how developers use easter eggs to make a point."
+ },
+ "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai": {
+  "zh_title": "Epic Games 首席创意官称《GTA 6》式功能并非 AI 够不着，Fortnite 社区反弹生成式 AI",
+  "zh_oneliner": "Epic 高管公开看好生成式 AI 逼近大作级功能，引发 Fortnite 社区强烈反弹，开发者可留意大厂 AI 路线与社区接受度之间的张力。",
+  "en_title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+  "en_oneliner": "An Epic executive publicly backed generative AI approaching blockbuster-level features, drawing strong pushback from the Fortnite community and highlighting the tension between big-studio AI ambitions and player acceptance."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers": {
+  "zh_title": "多个问题补丁后《魔兽世界》将放慢更新节奏：数量和频率不如质量重要",
+  "zh_oneliner": "暴雪将推迟 12.2 补丁并可能拉长后续更新间隔，在连续出现漏洞后优先保障补丁质量而非发布速度。",
+  "en_title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
+  "en_oneliner": "Blizzard is delaying patch 12.2 and may stretch later update intervals, prioritizing patch quality over release speed after a run of buggy updates."
+ },
+ "https://dev.to/aliaygor/mahalle-esnafi-ankarada-gecen-android-oyunum-icin-testci-ariyorum-lk2": {
+  "zh_title": "《Mahalle Esnafı》：为安卡拉题材 Android 游戏寻找测试者",
+  "zh_oneliner": "一名独立开发者正在为安卡拉街区经营题材的 Android 游戏招募封闭测试者，重点验证开局几分钟的引导以及定价与升级系统的可读性。",
+  "en_title": "Mahalle Esnafı: Ankara’da geçen Android oyunum için testçi arıyorum",
+  "en_oneliner": "An indie developer is recruiting closed-test players for an Android shopkeeping game set in Ankara, focusing on whether the opening minutes, pricing choices and upgrade systems read clearly."
  }
 }
