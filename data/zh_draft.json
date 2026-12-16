@@ -59914,5 +59914,41 @@
   "zh_oneliner": "UVPackmaster 4 可同时调用 CPU 与全部 GPU 加速 UV 打包，适合处理岛屿数量庞大的模型。",
   "en_title": "Pack Thousands of UV Islands in Seconds with This Engine-Accelerated Blender Add-on",
   "en_oneliner": "UVPackmaster 4 packs UVs using your CPU and all your GPUs at once, aimed at models with thousands of islands."
+ },
+ "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford": {
+  "zh_title": "Matthew Mercer 谈他在《Warframe》的首个角色：与创意总监 Rebecca Ford 一场漫长的“社交拉锯”后促成",
+  "zh_oneliner": "配音演员 Matthew Mercer 回顾自己如何一步步与《Warframe》团队走近，最终拿下在该作中的首个角色。",
+  "en_title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
+  "en_oneliner": "Voice actor Matthew Mercer looks back on how he gradually got closer to the Warframe team and eventually landed his first role in the game."
+ },
+ "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment": {
+  "zh_title": "EA 与沙特 Savvy Games Group 合并，组建 Savvy Entertainment",
+  "zh_oneliner": "EA 首席执行官 Andrew Wilson 将执掌合并后的新公司 Savvy Entertainment。",
+  "en_title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
+  "en_oneliner": "EA CEO Andrew Wilson will lead the merged company, Savvy Entertainment."
+ },
+ "https://dev.to/koh676767/how-a-6-neuron-brain-learns-to-hunt-and-dodge-zero-dependency-artificial-life-in-js-1bh": {
+  "zh_title": "6 个神经元的大脑如何学会捕猎与躲避：零依赖的 JS 人工生命实验",
+  "zh_oneliner": "作者用纯 JavaScript 做了一个零依赖的人工生命模拟，展示捕食者与食草动物如何在小规模神经网络下涌现出伏击与躲避行为。",
+  "en_title": "How a 6-Neuron Brain Learns to Hunt and Dodge: Zero-Dependency Artificial Life in JS",
+  "en_oneliner": "The author builds a zero-dependency artificial life simulation in plain JavaScript, showing how predators and herbivores develop ambush and dodging behaviour with tiny neural networks."
+ },
+ "https://gamedevjs.com/tools/google-pillowfort-game-creation": {
+  "zh_title": "Google 的 Pillowfort 让你直接在可玩的游戏上画出修改",
+  "zh_oneliner": "Google Labs 的 Pillowfort 允许暂停游戏后在画面上涂鸦标注改动，文章介绍了它的试玩、项目导出与 remix 权限机制。",
+  "en_title": "Google’s Pillowfort lets you draw changes onto a playable game",
+  "en_oneliner": "Google Labs' Pillowfort lets you pause a game and sketch changes on screen; the article covers its playtesting, project export and remix permissions."
+ },
+ "https://dev.to/daandevries/the-boring-fields-behind-a-browser-games-catalogue-370b": {
+  "zh_title": "浏览器游戏目录背后那些“无聊”的字段",
+  "zh_oneliner": "作者分享维护浏览器游戏目录一周后的体会：真正费工夫的不是封面网格，而是每张卡片背后的数据记录设计。",
+  "en_title": "The boring fields behind a browser games catalogue",
+  "en_oneliner": "After a week of adding entries to a browser games catalogue, the author argues the real work is not the thumbnail grid but the data record behind each card."
+ },
+ "https://dev.to/kelyx/debugging-an-ai-made-browser-game-bug-reports-your-ai-can-actually-fix-2lae": {
+  "zh_title": "调试 AI 做的浏览器游戏：写出 AI 真能修的 bug 报告",
+  "zh_oneliner": "文章主张给 AI 助手精确复现细节的 bug 报告，远比一句“它坏了”更能让它定位并修复自己写出的游戏问题。",
+  "en_title": "Debugging an AI-Made Browser Game: Bug Reports Your AI Can Actually Fix",
+  "en_oneliner": "The article argues that giving an AI assistant precise reproduction details in a bug report beats a vague 'it's broken' when it needs to fix a game it wrote."
  }
 }
