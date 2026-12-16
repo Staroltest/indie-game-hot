@@ -58540,5 +58540,59 @@
   "zh_oneliner": "一篇长博客汇总 Phantom Words 的开发复盘、几款游戏的 Android 更新，以及最新作品 Switchlings 的消息。",
   "en_title": "Phantom Words postmortem, Android updates and a new game!",
   "en_oneliner": "A long blog post covering a Phantom Words postmortem, Android updates for several games, and news on the latest title, Switchlings."
+ },
+ "https://www.indiedb.com/games/altera/news/december-2026-update1": {
+  "zh_title": "《Altera》2026 年 12 月更新：2 月 9 日开启试玩",
+  "zh_oneliner": "独立游戏《Altera》公布 12 月进展，试玩定于 2 月 9 日开放，报名仍在进行且报名者都将获得试玩资格。",
+  "en_title": "December 2026 Update",
+  "en_oneliner": "Indie game Altera shares its December progress, with a playtest set for February 9 and sign-ups still open to everyone who registers."
+ },
+ "https://www.indiedb.com/games/nowhere1/news/nowhere-nordic-detective-horror-game-out-now-on-steam": {
+  "zh_title": "北欧侦探恐怖游戏《NOWHERE》已在 Steam 发售",
+  "zh_oneliner": "一人开发的侦探恐怖游戏《NOWHERE》已登陆 Steam 并限时八折，玩家将调查四名游客失踪案并揭开尘封数百年的历史。",
+  "en_title": "NOWHERE – Nordic Detective Horror Game Out Now on Steam",
+  "en_oneliner": "Solo-developed detective horror game NOWHERE is out on Steam at 20% off for two weeks, tasking players with investigating four missing tourists and uncovering centuries of forgotten history."
+ },
+ "https://www.indiedb.com/games/garenda/news/garenda-visual-rendering-improvements": {
+  "zh_title": "《Garenda》画面渲染改进：新增角色肖像与地牢贴图",
+  "zh_oneliner": "开发者为《Garenda》加入了多款人类角色肖像可选，并提升了地牢元素的贴图与整体视觉表现。",
+  "en_title": "Garenda visual rendering improvements",
+  "en_oneliner": "Garenda adds a range of selectable human character portraits alongside improved dungeon textures and overall visuals."
+ },
+ "https://www.indiedb.com/games/soulstonia/news/soulstonia-launches-in-steam-early-access-january-21-free-demo-a": {
+  "zh_title": "《Soulstonia》将于 1 月 21 日登陆 Steam 抢先体验，免费试玩版已推出",
+  "zh_oneliner": "《Soulstonia》抢先体验版将把队伍扩充至五名召唤师、延续 30 多个任务的战役并开放腐化领域，试玩版存档可继承。",
+  "en_title": "Soulstonia Launches in Steam Early Access January 21, Free Demo A",
+  "en_oneliner": "Soulstonia's Early Access release expands the party to five Summoners, continues a 30-plus-quest campaign into the Corrupted Realm, and carries demo saves over."
+ },
+ "https://dev.to/cybermax/best-godot-4-shader-packs-shadewren-vs-single-effect-shaders-on-itchio-2okd": {
+  "zh_title": "Godot 4 着色器包横评：Shadewren 与 itch.io 单效果着色器怎么选",
+  "zh_oneliner": "文章对比单效果着色器与打包方案的性价比，指出只需一种画面风格时单买更划算、需要多种常用效果时成套购买更省心。",
+  "en_title": "Best Godot 4 shader packs: Shadewren vs single-effect shaders on itch.io",
+  "en_oneliner": "A comparison of single-effect Godot 4 shaders versus packs, arguing single purchases suit one specific look while a tested bundle pays off when you need many common effects."
+ },
+ "https://dev.to/vrbuildnotes/how-to-make-a-gorilla-tag-fan-game-without-coding-what-works-what-doesnt-41kd": {
+  "zh_title": "不写代码怎么做 Gorilla Tag 同人游戏：可行路线与局限",
+  "zh_oneliner": "文章梳理了无需先学 Unity 就能实现手臂移动、爬树与追逐玩法的几种路线，并说明每条路线能做到和做不到的地方。",
+  "en_title": "How to make a Gorilla Tag fan game without coding (what works, what doesn't)",
+  "en_oneliner": "A rundown of no-code routes to building a Gorilla Tag-style fan game with arm movement, tree climbing and tag gameplay, and what each approach can and cannot deliver."
+ },
+ "https://indienova.com/indie-game-news/nova-post-2026-50": {
+  "zh_title": "诺娃独立游戏通讯 2026-#50",
+  "zh_oneliner": "indienova 站内通讯第 50 期，精选近期会员新游戏、开发日志等值得独立开发者关注的内容。",
+  "en_title": "Nova Indie Game Newsletter 2026 #50",
+  "en_oneliner": "Issue 50 of indienova's newsletter curates recent member games, devlogs and other site content worth indie developers' attention."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/a-76-byte-gap-that-shifts-an-entire-rgba-sprite-4c3p": {
+  "zh_title": "76 字节的间隙如何让整张 RGBA 精灵图错位",
+  "zh_oneliner": "文章用 941×1672 竖版测试图演示行对齐填充如何改变每行起始偏移，提醒开发者处理 RGBA8 解码缓冲时留意步幅计算。",
+  "en_title": "A 76-byte gap that shifts an entire RGBA sprite",
+  "en_oneliner": "A worked example with a 941×1672 test image showing how row-alignment padding shifts each row's start offset in an RGBA8 decode buffer, and why stride math matters."
+ },
+ "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support": {
+  "zh_title": "《Warframe》Switch 2 更新新增 40Hz 模式与底座模式 VRR 支持",
+  "zh_oneliner": "Digital Extremes 为《Warframe》Switch 2 版推出更新，加入 40Hz 显示模式和底座模式下的可变刷新率支持。",
+  "en_title": "Warframe Switch 2 Update Adds 40Hz Mode And Docked VRR Support",
+  "en_oneliner": "Digital Extremes updates Warframe on Switch 2 with a 40Hz display mode and variable refresh rate support while docked."
  }
 }
