@@ -59950,5 +59950,77 @@
   "zh_oneliner": "文章主张给 AI 助手精确复现细节的 bug 报告，远比一句“它坏了”更能让它定位并修复自己写出的游戏问题。",
   "en_title": "Debugging an AI-Made Browser Game: Bug Reports Your AI Can Actually Fix",
   "en_oneliner": "The article argues that giving an AI assistant precise reproduction details in a bug report beats a vague 'it's broken' when it needs to fix a game it wrote."
+ },
+ "https://dev.to/iq-25/building-2048-in-javascript-getting-the-merge-algorithm-right-42ge": {
+  "zh_title": "用 JavaScript 做 2048：把合并算法写对",
+  "zh_oneliner": "一篇拆解 2048 移动与合并逻辑实现的教程，讲清如何用原生 JavaScript 处理这套看似简单、实则容易出错的核心机制。",
+  "en_title": "Building 2048 in JavaScript: Getting the Merge Algorithm Right",
+  "en_oneliner": "A tutorial breaking down how to implement 2048's movement and merging logic correctly in plain JavaScript, a core mechanic that looks simple but is easy to get wrong."
+ },
+ "https://gamemaker.io/blog/gamemaker-team-update": {
+  "zh_title": "GameMaker 团队的最新动态",
+  "zh_oneliner": "GameMaker 团队发布年末说明，谈及团队未来的艰难调整，使用该引擎的开发者值得留意后续安排。",
+  "en_title": "An Update From The GameMaker Team",
+  "en_oneliner": "The GameMaker team shares a difficult end-of-year update about the team's future, worth watching for developers who build with the engine."
+ },
+ "https://dev.to/nesimrazon/swipe-or-pull-back-my-mobile-bowling-throw-control-failed-1ef2": {
+  "zh_title": "上滑还是下拉？我的手游保龄球投掷操作翻车了",
+  "zh_oneliner": "一位独立开发者复盘保龄球手游投掷操作的设计失误：纸面上理所当然的方案，到了真机上却完全行不通。",
+  "en_title": "Swipe or Pull Back? My Mobile Bowling Throw Control Failed",
+  "en_oneliner": "A solo developer looks back on a bowling game's throw control that seemed obvious on paper but fell apart on a real phone."
+ },
+ "https://dev.to/nesimrazon/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it-2pd2": {
+  "zh_title": "为什么我的合成益智游戏玩起来无聊，以及我如何重新设计它",
+  "zh_oneliner": "开发者复盘合成益智游戏首个手机版本为何乏味——玩家的操作几乎不产生可见反馈，并分享随后的重新设计思路。",
+  "en_title": "Why My Merge Puzzle Felt Boring and How I Redesigned It",
+  "en_oneliner": "A developer explains why the first phone build of a merge puzzle felt boring, with player actions producing almost no visible feedback, and how it was redesigned."
+ },
+ "https://dev.to/nesimrazon/how-a-bot-proves-the-par-of-126-mini-golf-holes-a69": {
+  "zh_title": "如何用机器人验证 126 个迷你高尔夫球洞的标准杆",
+  "zh_oneliner": "作者用机器人在真实物理模拟中搜索最少杆数打法，来逐洞验证迷你高尔夫关卡的标准杆设定是否合理。",
+  "en_title": "How a Bot Proves the Par of 126 Mini Golf Holes",
+  "en_oneliner": "The author uses a bot to search for the fewest-shot solutions under real game physics, verifying the par set for each mini golf hole."
+ },
+ "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment": {
+  "zh_title": "Electronic Arts 将并入 Savvy Entertainment",
+  "zh_oneliner": "沙特公共投资基金宣布 Electronic Arts 将加入 Savvy Entertainment 旗下，与 Scopely 等公司并列，大型发行商的资本版图再起变化。",
+  "en_title": "Electronic Arts to become part of Savvy Entertainment",
+  "en_oneliner": "Saudi Arabia's Public Investment Fund says Electronic Arts will join Savvy Entertainment's portfolio alongside companies such as Scopely, another shift in big-publisher ownership."
+ },
+ "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising": {
+  "zh_title": "《Demi and the Fractured Dream》融合 Zelda 与 Jak and Daxter，2 月发售更令人期待",
+  "zh_oneliner": "这款借鉴 3D Zelda 与 Jak and Daxter 的动作冒险游戏展现出紧凑的玩法融合，让其 2 月发售日更受关注。",
+  "en_title": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
+  "en_oneliner": "This action-adventure blending 3D Zelda and Jak and Daxter influences looks tightly woven, making its February release date more tantalising."
+ },
+ "https://80.lv/articles/a-closer-look-at-jinx-s-hallucinations-in-arcane-season-2": {
+  "zh_title": "细看《Arcane》第二季中 Jinx 的幻觉特效",
+  "zh_oneliner": "三位特效美术分享了《Arcane》第二季 Jinx 幻觉段落的 2D 特效制作，展示手绘风格动画如何服务叙事。",
+  "en_title": "A Closer Look At Jinx's Hallucinations In Arcane Season 2",
+  "en_oneliner": "Three FX artists break down the 2DFX work behind Jinx's hallucination sequences in Arcane season 2 and how the hand-drawn style serves the story."
+ },
+ "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards": {
+  "zh_title": "报道称 Geoff Keighley 差点撤下 TGA 上的《星球大战：旧共和国武士》重制版预告",
+  "zh_oneliner": "据 Bloomberg 报道，因预告提前泄露，Geoff Keighley 曾险些把《星球大战：旧共和国武士》重制版从 The Game Awards 节目单中撤下。",
+  "en_title": "Report Claims Geoff Keighley Almost Pulled Star Wars: KOTOR Remake From The Game Awards",
+  "en_oneliner": "A Bloomberg report claims Geoff Keighley nearly pulled the Star Wars: Knights of the Old Republic Remake trailer from The Game Awards after it leaked early."
+ },
+ "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced": {
+  "zh_title": "《星际公民》单人战役 Squadron 42 定档 2027 年 6 月，距公布已 15 年",
+  "zh_oneliner": "Squadron 42 终于给出明确发售窗口，定于 2027 年 6 月推出，这款公布十五年的单人战役能否如期兑现仍待观察。",
+  "en_title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
+  "en_oneliner": "Squadron 42 finally has a firm launch window in June 2027, fifteen years after it was announced, though whether it holds remains to be seen."
+ },
+ "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect": {
+  "zh_title": "为何《巫师 4》仍要深挖猎魔人学派，尽管原著作者并不认可",
+  "zh_oneliner": "尽管 Andrzej Sapkowski 对猎魔人学派设定颇有微词，《巫师 4》导演仍看重其世界构建价值并决定继续深化。",
+  "en_title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
+  "en_oneliner": "Despite Andrzej Sapkowski's criticism of the witcher schools concept, The Witcher 4's director values its world-building potential and is expanding on it."
+ },
+ "https://mcvuk.com/esports/industry-news-esports-foundation-and-roblox-partner-to-open-the-global-esports-stage-to-millions-of-players": {
+  "zh_title": "电竞基金会与 Roblox 合作，向数百万玩家打开全球电竞舞台",
+  "zh_oneliner": "电竞世界杯主办方 Esports Foundation 与 Roblox 达成战略合作，试图把全球电竞赛事的参与门槛降到平台的海量玩家面前。",
+  "en_title": "[Industry news] Esports Foundation and Roblox Partner to Open the Global Esports Stage to Millions of Players",
+  "en_oneliner": "The Esports Foundation, organizer of the Esports World Cup, partners with Roblox to bring global esports competition to the platform's millions of players."
  }
 }
