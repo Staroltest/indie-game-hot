@@ -60220,5 +60220,59 @@
   "zh_oneliner": "作者把分形渲染从离线 GIF 搬进浏览器实时游戏，分享在每帧 16.7 毫秒预算内、无引擎实现 3D 分形飞行的经验。",
   "en_title": "From Python GIFs to a browser game: fly a drone through a 3D fractal by touch typing",
   "en_oneliner": "Moving fractal rendering from offline GIFs into a real-time browser game, with notes on fitting 3D fractal flight into a 16.7 millisecond frame budget without an engine."
+ },
+ "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked": {
+  "zh_title": "《星球大战：旧共和国武士》重制版预告提前泄露后，Saber 据报被要求付费才能保留其在游戏大奖上的播出位置",
+  "zh_oneliner": "一则关于大型颁奖礼预告位收费的报道，提醒开发者提前泄露会如何改变宣发谈判的筹码。",
+  "en_title": "Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked",
+  "en_oneliner": "A report on paid trailer slots at a major awards show, and how an early leak can shift the leverage in marketing negotiations."
+ },
+ "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks": {
+  "zh_title": "评测：8BitDo GC 蓝牙手柄（Switch 1 与 2）——还原度高，但有几个恼人的小毛病",
+  "zh_oneliner": "一款复刻 GameCube 手柄的第三方蓝牙控制器评测，可作为怀旧外设市场与手柄适配取舍的参考。",
+  "en_title": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
+  "en_oneliner": "A review of a third-party GameCube-style Bluetooth controller, useful as a reference for the retro peripheral market and controller support trade-offs."
+ },
+ "https://dev.to/catherine_bruce_83488614c/how-does-uzdoom-continue-gzdoom-for-zscript-mod-developers-16bd": {
+  "zh_title": "UZDoom 如何为 ZScript 模组开发者延续 GZDoom 的生态",
+  "zh_oneliner": "解析开源引擎分叉后如何保证既有模组继续运行，对依赖社区工具链的开发者有借鉴意义。",
+  "en_title": "How Does UZDoom Continue GZDoom for ZScript Mod Developers?",
+  "en_oneliner": "How an open-source engine fork keeps existing mods running, a useful reference for developers who depend on community toolchains."
+ },
+ "https://developers.meta.com/vr/blog/muse-code-meta-vr-cli-unity": {
+  "zh_title": "在 Unity 中用 Muse Code 与 Meta VR CLI：从提示词到试玩测试",
+  "zh_oneliner": "Meta 开发者布道师演示如何把 AI 编码助手与 VR 命令行工具接入 Unity 的开发与试玩流程。",
+  "en_title": "Muse Code and Meta VR CLI in Unity: From Prompt to Playtest with Dilmer Valecillos",
+  "en_oneliner": "A Meta developer advocate shows how to wire an AI coding assistant and the VR command-line tools into a Unity development and playtest workflow."
+ },
+ "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback": {
+  "zh_title": "《Marathon》出色的 Symbiosis 更新，为 Bungie 的真正回归铺平了道路",
+  "zh_oneliner": "Bungie 的射击新作在动荡首年后靠一次大更新扭转口碑，是长线运营与版本节奏的现成案例。",
+  "en_title": "Marathon's fantastic Symbiosis update sets the stage for a true Bungie comeback",
+  "en_oneliner": "Bungie's shooter turned its reception around with a major update after a turbulent first year, a ready-made case study in live-service pacing."
+ },
+ "https://dev.to/krillsprint/chromaknife-a-free-color-mixing-and-paint-matching-game-in-your-browser-1nbg": {
+  "zh_title": "ChromaKnife：一款在浏览器里免费玩的调色与配色小游戏",
+  "zh_oneliner": "不用拉 RGB 滑杆、靠投放颜料来混色的浏览器小游戏，展示了把色彩理论做成玩法的一种轻量做法。",
+  "en_title": "ChromaKnife: a free color mixing and paint matching game in your browser",
+  "en_oneliner": "A browser game about mixing paint instead of dragging RGB sliders, a lightweight take on turning color theory into gameplay."
+ },
+ "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment": {
+  "zh_title": "1047 Games 坦率复盘《Splitgate》与《Empulse》的困境，并透露工作室仍在运营",
+  "zh_oneliner": "一度被以为在裁员与新作失利后已关闭的工作室公开复盘其挣扎，是射击品类长线运营风险的真实样本。",
+  "en_title": "1047 Games shares candid postmortem of Splitgate, Empulse struggles",
+  "en_oneliner": "A studio thought closed after layoffs and a failed launch shares a candid postmortem, a real-world sample of live-service shooter risk."
+ },
+ "https://gamedev.net/blogs/entry/2298855-can-you-stop-it-at-the-perfect-moment-perfect-pause-timing-master-turns-the-viral-pause-challenge-into-1000-levels": {
+  "zh_title": "你能在完美时刻停下吗？《Perfect Pause: Timing Master》把走红的暂停挑战做成了 1000 多个关卡",
+  "zh_oneliner": "一款把社交平台上的暂停时机挑战扩展成上千关卡的手游，是把病毒式玩法快速产品化的例子。",
+  "en_title": "Can You Stop It at the Perfect Moment? Perfect Pause: Timing Master Turns the Viral Pause Challenge Into 1000+ Levels",
+  "en_oneliner": "A mobile game that expands a viral pause-timing challenge into over a thousand levels, an example of quickly productizing a viral mechanic."
+ },
+ "https://www.indiedb.com/games/underforged/news/underforged-demo-update-and-new-trailer": {
+  "zh_title": "《UnderForged》试玩版更新与新预告发布",
+  "zh_oneliner": "这款本地合作派对游戏的试玩版加入了新手教程与多显示器分屏，最多支持 9 名玩家同屏。",
+  "en_title": "UnderForged Demo Update and New Trailer",
+  "en_oneliner": "The couch co-op party game demo adds a tutorial system and multi-monitor split screen for up to nine players."
  }
 }
