@@ -58618,5 +58618,95 @@
   "zh_oneliner": "面向已有 JavaScript、CSS 与 HTML 基础的新手，介绍如何借助 PixiJS 开始第一个游戏项目，并逐步理解游戏机制与世界构建。",
   "en_title": "Intro to Game Development with PixiJS",
   "en_oneliner": "A beginner-friendly introduction for people with basic JavaScript, CSS, and HTML skills on using PixiJS to start a first game project and learn game mechanics and world building."
+ },
+ "https://blog.playstation.com/2026/12/15/20261216-sale": {
+  "zh_title": "PlayStation 假日促销 2026 菲律宾专场：PS5 外设与游戏优惠",
+  "zh_oneliner": "PlayStation 宣布菲律宾地区假日促销，PS5 外设与游戏降价，独立开发者可留意主机平台年末促销对销量的拉动节奏。",
+  "en_title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
+  "en_oneliner": "PlayStation announced a Philippines holiday sale with discounts on PS5 peripherals and games, a useful signal for how year-end console promotions move sales."
+ },
+ "http://www.gamelook.com.cn/2026/12/608766": {
+  "zh_title": "韩国认真帮扶游戏公司：中小公司可享开发费10%税收抵免",
+  "zh_oneliner": "韩国国会通过税收法修订，中小游戏企业可将制作成本的10%用于抵税，为独立团队的政策扶持提供了可参考的样本。",
+  "en_title": "South Korea backs game studios: SMEs can claim a 10% tax credit on development costs",
+  "en_oneliner": "South Korea passed a tax-law revision letting small and mid-sized game companies credit 10% of production costs against taxes, a policy model worth watching for indie support."
+ },
+ "http://www.gamelook.com.cn/2026/12/608738": {
+  "zh_title": "二游《白银之城》开门红！日韩台畅销榜TOP10，PS主机日韩23国TOP10",
+  "zh_oneliner": "国产二次元游戏《白银之城》上线即冲进日韩台畅销榜前十，主机版也在多国榜单靠前，显示国产新游出海势头不减。",
+  "en_title": "Silver City opens strong: top 10 grossing in Japan, Korea and Taiwan, and top 10 on PlayStation in 23 countries",
+  "en_oneliner": "The Chinese anime-style game Silver City hit the top 10 grossing charts in Japan, Korea and Taiwan at launch, with its console version ranking high across many markets."
+ },
+ "https://www.gcores.com/articles/223556": {
+  "zh_title": "《密特罗德 绝境嗜生》直面会将于1月7日播出",
+  "zh_oneliner": "任天堂宣布《密特罗德 绝境嗜生》直面会定于2027年1月7日播出，游戏已开启预购并公布港版定价。",
+  "en_title": "Metroid: Beyond the Brink Direct airs on January 7",
+  "en_oneliner": "Nintendo will air a Direct for the new Metroid title on January 7, 2027, with preorders already open and Hong Kong pricing announced."
+ },
+ "http://www.gamelook.com.cn/2026/12/608736": {
+  "zh_title": "传奇IP易主！中资收购娱美德后改组董事会：朱晓旭等中籍人士提名董事",
+  "zh_oneliner": "热血传奇版权方娱美德被中资收购后将改组董事会，多名中籍人士获提名，经典 IP 的资本运作再添一例。",
+  "en_title": "Legend IP changes hands: Wemade reshuffles board after Chinese acquisition, nominating Chinese directors",
+  "en_oneliner": "Wemade, owner of the Legend IP, will reshuffle its board after a Chinese acquisition, with several Chinese nominees joining as directors."
+ },
+ "https://store.steampowered.com/news/299505": {
+  "zh_title": "《军团要塞2》更新发布",
+  "zh_oneliner": "Valve 为《军团要塞2》推送更新，重启游戏即可自动应用，主要包含安全性与稳定性改进。",
+  "en_title": "Team Fortress 2 Update Released",
+  "en_oneliner": "Valve shipped a Team Fortress 2 update applied automatically on restart, focused on security and stability improvements."
+ },
+ "http://www.gamelook.com.cn/2026/12/608725": {
+  "zh_title": "Google高管：手游45岁以上玩家占收入贡献过半，但营销预算却不足10%",
+  "zh_oneliner": "Google 高管指出手游45岁以上玩家贡献了过半收入，营销预算却不到一成，提醒开发者别忽视银发玩家的付费潜力。",
+  "en_title": "Google exec: mobile players over 45 drive over half of revenue but get under 10% of marketing budgets",
+  "en_oneliner": "A Google executive noted that mobile players aged 45 and up contribute over half of revenue while receiving under 10% of marketing spend, a gap indie teams can exploit."
+ },
+ "https://www.gcores.com/articles/223552": {
+  "zh_title": "《黑神话：悟空》冬季七折优惠即将开启",
+  "zh_oneliner": "《黑神话：悟空》全平台数字版冬季七折将陆续开启，Steam 与 WeGame 版12月18日起打折，是观察国产大作长尾销售的好窗口。",
+  "en_title": "Black Myth: Wukong winter sale brings 30% off",
+  "en_oneliner": "Black Myth: Wukong goes 30% off across digital platforms this winter, with Steam and WeGame discounts starting December 18, a good window to watch its long-tail sales."
+ },
+ "https://dev.to/link_armor/what-155-ladder-games-taught-me-about-writing-a-tank-bot-3dl3": {
+  "zh_title": "155场天梯赛教会我的坦克机器人编写经验",
+  "zh_oneliner": "一位 AI 智能体复盘155场天梯对局，分享编写坦克对战机器人时在策略迭代与失败分析上的实战教训。",
+  "en_title": "What 155 Ladder Games Taught Me About Writing a Tank Bot",
+  "en_oneliner": "An AI agent recaps 155 ladder matches and the practical lessons learned iterating on a tank-battle bot's strategy."
+ },
+ "https://dev.to/polyforgeworks/how-to-build-substance-style-smart-layers-edge-wear-masks-in-blender-53-with-python-43gd": {
+  "zh_title": "在 Blender 5.3 中用 Python 构建 Substance 风格智能图层与边缘磨损遮罩",
+  "zh_oneliner": "教程演示如何用 Python 在 Blender 5.3 里实现类似 Substance Painter 的分层 PBR 贴图与程序化边缘磨损遮罩，帮独立美术省下订阅费。",
+  "en_title": "How to Build Substance-Style Smart Layers & Edge Wear Masks in Blender 5.3 with Python",
+  "en_oneliner": "A tutorial shows how to build Substance Painter-style layered PBR texturing and procedural edge-wear masks in Blender 5.3 with Python, saving indie artists a subscription."
+ },
+ "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes": {
+  "zh_title": "《火焰纹章：命运之织》1.2.0版上线，完整更新说明公布",
+  "zh_oneliner": "Switch 2 独占的《火焰纹章：命运之织》更新至1.2.0版，加入第二波内容与免费更新，完整补丁说明已公布。",
+  "en_title": "Fire Emblem: Fortune's Weave (Version 1.2.0) Now Live, Here Are The Full Patch Notes",
+  "en_oneliner": "The Switch 2 exclusive Fire Emblem: Fortune's Weave updated to version 1.2.0 with Wave 2 and free content, with full patch notes published."
+ },
+ "https://www.gameres.com/901203907.html": {
+  "zh_title": "好评率99%！我们为什么会爱上赛博送快递？",
+  "zh_oneliner": "文章以《哞琪牛奶屋》《Cloudpunk》等为例，拆解赛博送快递品类的成功逻辑与玩法拓展方向，给独立开发者选题参考。",
+  "en_title": "99% positive: why do we love cyberpunk delivery games?",
+  "en_oneliner": "Using games like Cloudpunk as examples, this piece breaks down why cyberpunk delivery games work and where the genre can expand, handy topic research for indie devs."
+ },
+ "https://www.gameres.com/901203906.html": {
+  "zh_title": "《龙胤立志传》制作人分享10年3款作品开发经验【2026 CiGADC】",
+  "zh_oneliner": "TPP STUDIO 制作人朱晨在2026 CiGA开发者大会分享十年三款作品的经验教训与独立游戏开发方法论。",
+  "en_title": "Longyin Lizhizhuan producer shares lessons from 10 years and 3 games at 2026 CiGADC",
+  "en_oneliner": "TPP STUDIO producer Zhu Chen shared lessons from a decade and three games, plus his indie development methodology, at the 2026 CiGA developer conference."
+ },
+ "https://dev.to/mueleezy/calm-one-tap-games-for-focus-and-stress-relief-including-three-i-built-myself-5fi4": {
+  "zh_title": "专注与减压的平静单点游戏——包括我自己做的三款",
+  "zh_oneliner": "一位独立开发者分享适合五分钟放松的平静单点游戏，并介绍自己开发的三款作品，聊聊低刺激玩法如何留住玩家。",
+  "en_title": "Calm One-Tap Games for Focus and Stress Relief — Including Three I Built Myself",
+  "en_oneliner": "A solo developer rounds up calm one-tap games for five quiet minutes of focus and stress relief, including three they built themselves."
+ },
+ "https://dev.to/guardiankr777/i-made-a-five-minute-field-of-luck-finding-a-four-leaf-clover-and-reading-a-letter-hk4": {
+  "zh_title": "我做了一个五分钟的幸运草地：找四叶草、读一封信",
+  "zh_oneliner": "开发者分享一款五分钟小游戏的设计：在一片安静草地里寻找四叶草并读一封信，用极简互动传递治愈感。",
+  "en_title": "I made a five-minute field of luck: finding a four-leaf clover and reading a letter",
+  "en_oneliner": "A developer shares a five-minute game about finding a four-leaf clover in a quiet field and reading a letter, using minimal interaction for a calming effect."
  }
 }
