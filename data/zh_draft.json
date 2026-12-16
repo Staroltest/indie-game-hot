@@ -58516,5 +58516,29 @@
   "zh_oneliner": "Steam 年度回顾功能回归，玩家可以查看自己一年里在放置与增量类游戏上投入的时长，对独立开发者观察玩家习惯也有参考。",
   "en_title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
   "en_oneliner": "Steam Replay is back, letting players see how many hours they sank into idle and incremental games this year, a handy window into player habits for indie developers."
+ },
+ "https://fleon.com/blog/sokoban-games-that-inspired-switchlings": {
+  "zh_title": "启发了 Switchlings 的 5 款推箱子游戏",
+  "zh_oneliner": "开发者盘点 Club Soko、Baba Is You 等五款推箱子式作品，拆解各自哪些设计想法被借进了自己的 Switchlings。",
+  "en_title": "5 Sokoban games that inspired Switchlings",
+  "en_oneliner": "The developer looks at five Sokoban-style games including Club Soko and Baba Is You, and which design ideas from each found their way into Switchlings."
+ },
+ "https://fleon.com/blog/onboarding-in-puzzle-games": {
+  "zh_title": "引导教学：也许是解谜游戏里最难的一道谜题",
+  "zh_oneliner": "一篇请来 Ivan Soyer 客座的游戏设计文，讨论解谜游戏如何让新玩家上手而不被规则劝退。",
+  "en_title": "Onboarding: arguably the hardest puzzle in a puzzle game",
+  "en_oneliner": "A game design post with guest author Ivan Soyer on how puzzle games can teach new players without scaring them off with the rules."
+ },
+ "https://fleon.com/blog/adapting-games-for-iphone-duo": {
+  "zh_title": "把我的游戏适配到 iPhone Duo",
+  "zh_oneliner": "开发者分享如何让 Phantom Words、Zyl、Hue Rings 和 Switchlings 同时在 iPhone Duo 的两块屏幕上正常运行。",
+  "en_title": "Adapting my games for iPhone Duo",
+  "en_oneliner": "The developer shares how Phantom Words, Zyl, Hue Rings and Switchlings were made to work across both of iPhone Duo's screens."
+ },
+ "https://fleon.com/blog/phantom-words-postmortem": {
+  "zh_title": "Phantom Words 复盘、Android 更新与一款新游戏",
+  "zh_oneliner": "一篇长博客汇总 Phantom Words 的开发复盘、几款游戏的 Android 更新，以及最新作品 Switchlings 的消息。",
+  "en_title": "Phantom Words postmortem, Android updates and a new game!",
+  "en_oneliner": "A long blog post covering a Phantom Words postmortem, Android updates for several games, and news on the latest title, Switchlings."
  }
 }
