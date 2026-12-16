@@ -58918,5 +58918,23 @@
   "zh_oneliner": "文章对比 45 款游戏充值与数字礼品卡的标价折扣和实际结账金额，拆解支付通道附加费如何吃掉优惠。",
   "en_title": "Sticker Discount vs. True Checkout Cost Across 45 Games & Digital Gift Cards: Modeling Payment Rail Surcharges & UID-Only Safety",
   "en_oneliner": "The post compares advertised discounts with actual checkout totals across 45 game top-ups and digital gift cards, modeling how payment-rail surcharges eat into the savings."
+ },
+ "https://dev.to/lumiogames/one-scene-ten-moods-a-threejs-lighting-study-1cej": {
+  "zh_title": "一个场景、十种氛围：Three.js 灯光研究",
+  "zh_oneliner": "作者把同一条程序化生成的 Three.js 街道场景完全锁定，只切换十套灯光预设做对照，并把可交互演示与源码以 MIT 协议开源，方便开发者直观看到灯光对画面氛围的影响。",
+  "en_title": "One Scene, Ten Moods: A Three.js Lighting Study",
+  "en_oneliner": "The author locks one procedurally generated Three.js street scene in place and swaps ten lighting presets over it for comparison, releasing the interactive demo and source under the MIT license so developers can see directly how lighting shapes a scene's mood."
+ },
+ "https://dev.to/tristan942/it-hears-you-a-horror-game-that-learns-what-scares-you-from-your-real-heartbeat-15a0": {
+  "zh_title": "《It Hears You》：一款从你的真实心跳里学习什么最吓你的恐怖游戏",
+  "zh_oneliner": "这款潜艇恐怖游戏会监测玩家真实脉搏，比较不同惊吓桥段引起的心率变化，再针对最有效的那一种加大力度，心跳越快也越容易被怪物发现。",
+  "en_title": "It Hears You: a horror game that learns what scares you from your real heartbeat",
+  "en_oneliner": "This submarine horror game monitors the player's real pulse, compares how different scares move the heart rate, then leans harder on whichever worked best, while a faster heartbeat also makes the creature find you sooner."
+ },
+ "https://dev.to/jerry01jerry/exhale-archer-aim-with-your-breath-release-with-a-blink-smartspectra-sdk-458m": {
+  "zh_title": "《Exhale Archer》：用呼吸瞄准、用眨眼放箭（SmartSpectra SDK）",
+  "zh_oneliner": "这款免手射箭游戏把真实呼吸变成瞄准机制，吸气与呼气会推动准星上下移动，呼气后的短暂停顿让准星稳定下来，玩家眨眼即可放箭，心跳还会给瞄准带来细微抖动。",
+  "en_title": "Exhale Archer: aim with your breath, release with a blink (SmartSpectra SDK)",
+  "en_oneliner": "This hands-free archery game turns real breathing into the aiming mechanic, with inhaling and exhaling pushing the crosshair up and down, the pause after an exhale steadying it, a blink releasing the arrow, and the heartbeat adding a slight tremor."
  }
 }
