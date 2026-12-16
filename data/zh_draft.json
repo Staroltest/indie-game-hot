@@ -60106,5 +60106,59 @@
   "zh_oneliner": "WHIK Studio 是一款免费的节点式合成工具，可通过 BlenderLive 与 BlenderPasses 两个节点把正在运行的 Blender 会话直接接入合成流程，省去导出步骤。",
   "en_title": "WHIK Studio: a free node-based compositor with a live Blender link and 3D Gaussian Splatting",
   "en_oneliner": "WHIK Studio is a free node-based compositor whose BlenderLive and BlenderPasses nodes pull a running Blender session straight into the comp, removing the export step."
+ },
+ "https://www.gamesindustry.biz/saros-star-rahul-kohli-says-harassment-of-minorities-and-women-may-stop-him-taking-more-game-roles": {
+  "zh_title": "《Saros》主演 Rahul Kohli 称针对少数群体与女性的骚扰可能让他不再接游戏角色",
+  "zh_oneliner": "演员 Rahul Kohli 表示，玩家社区中针对少数群体和女性的骚扰，可能会让他今后拒绝再出演电子游戏角色。",
+  "en_title": "Saros star Rahul Kohli says harassment of minorities and women may stop him taking more game roles",
+  "en_oneliner": "Actor Rahul Kohli says harassment of minorities and women in parts of the gaming community may lead him to turn down future video game roles."
+ },
+ "https://dev.to/oker_j_6e75e2f13f4a93228e/building-a-50-player-async-friend-room-0-99-algorithmic-palette-difficulty-system-on-cloudflare-4jn5": {
+  "zh_title": "在 Cloudflare Workers KV 上搭建 50 人异步好友房间与 0–99 算法调色难度系统",
+  "zh_oneliner": "一篇开发记录分享如何为浏览器调色游戏 Color Matching 实现 50 人异步好友房间，并用算法生成 0 到 99 的调色难度梯度。",
+  "en_title": "Building a 50-Player Async Friend Room & 0–99 Algorithmic Palette Difficulty System on Cloudflare Workers KV",
+  "en_oneliner": "A devlog on building a 50-player async friend room for the browser paint-mixing game Color Matching, with an algorithmic 0-to-99 palette difficulty scale."
+ },
+ "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts": {
+  "zh_title": "Savvy Games Group 与 Electronic Arts 正式合并，Andrew Wilson 出任 CEO",
+  "zh_oneliner": "沙特公共投资基金旗下 Savvy Games Group 与 EA 完成合并，新公司更名为 Savvy Entertainment，由 Andrew Wilson 掌舵。",
+  "en_title": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
+  "en_oneliner": "Saudi Arabia's Public Investment Fund has merged Savvy Games Group with EA into a new company, Savvy Entertainment, led by Andrew Wilson."
+ },
+ "https://dev.to/unlockff/open-guesser-a-free-open-source-geography-guessing-game-1i1p": {
+  "zh_title": "Open Guesser：一款免费开源的地理猜测游戏",
+  "zh_oneliner": "Open Guesser 把玩家随机投放到世界某处，需要靠路牌、地貌和语言等线索推断自己身在何方，项目免费且开源。",
+  "en_title": "Open Guesser: a free open-source geography guessing game",
+  "en_oneliner": "Open Guesser drops players somewhere in the world and asks them to work out where they are from clues like road signs, landscape and language, and it is free and open source."
+ },
+ "https://80.lv/articles/best-investigation-indie-games-to-play-if-you-like-golden-idol": {
+  "zh_title": "喜欢《Golden Idol》的话，可以试试这些最佳调查类独立游戏",
+  "zh_oneliner": "80 Level 盘点了一批以填空推理和侦查为核心的调查类独立游戏，适合喜欢《Golden Idol》的玩家延伸游玩。",
+  "en_title": "Best Investigation Indie Games to Play If You Like Golden Idol",
+  "en_oneliner": "80 Level rounds up investigation indie games built around fill-in-the-blank deduction and detective work for fans of Golden Idol."
+ },
+ "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade": {
+  "zh_title": "《RollerCoaster Tycoon 3: Complete Edition》意外推出 Switch 2 升级版",
+  "zh_oneliner": "Atari 为这款主题公园模拟游戏推出了 Switch 2 升级，新增鼠标模式并支持 4K 显示。",
+  "en_title": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade",
+  "en_oneliner": "Atari has released a surprise Switch 2 upgrade for the theme park sim, adding Mouse Mode and 4K support."
+ },
+ "https://www.pcgamer.com/software/security/patching-closes-the-door-warns-bitdefender-about-ms-server-vulnerability-but-it-does-not-kick-out-attackers-who-already-opened-a-window-from-inside-the-house": {
+  "zh_title": "Bitdefender 警告微软服务器漏洞：“打补丁关上了门，却赶不走已从屋内开窗的攻击者”",
+  "zh_oneliner": "网络安全公司 Bitdefender 提醒，修补微软服务器漏洞只是第一步，已经潜入系统的攻击者并不会因此被清除。",
+  "en_title": "'Patching closes the door,' warns Bitdefender about MS server vulnerability: 'But it does not kick out attackers who already opened a window from inside the house'",
+  "en_oneliner": "Cybersecurity firm Bitdefender warns that patching a Microsoft server vulnerability is only phase one and does not remove attackers already inside the system."
+ },
+ "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors": {
+  "zh_title": "11 年后，《Star Citizen》衍生作《Squadron 42》定档，却难掩岁月痕迹",
+  "zh_oneliner": "这款汇集众多好莱坞演员的单人衍生作等待十余年后终于公布发售日期，但其年代感也愈发明显。",
+  "en_title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+  "en_oneliner": "The star-studded single-player Star Citizen spin-off finally has a release date after more than a decade, though its age is showing."
+ },
+ "https://dev.to/realtechno_lab/can-you-stop-it-at-the-perfect-moment-perfect-pause-timing-master-turns-the-viral-pause-challenge-3gae": {
+  "zh_title": "能在完美时刻停下吗？《Perfect Pause: Timing Master》把走红的暂停挑战做成 1000 多个关卡",
+  "zh_oneliner": "这款手机游戏主打在恰到好处的瞬间点击暂停，收录了一千多个关卡，已在 Google Play 免费上架。",
+  "en_title": "Can You Stop It at the Perfect Moment? Perfect Pause: Timing Master Turns the Viral Pause Challenge Into 1000+ Levels",
+  "en_oneliner": "This mobile game is built around tapping pause at exactly the right moment across more than 1,000 levels, free on Google Play."
  }
 }
