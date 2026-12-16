@@ -59398,5 +59398,47 @@
   "zh_oneliner": "Hamster 的 Arcade Archives 系列将于 2026 年 12 月 17 日在 Switch 与 Switch 2 上推出《Ridge Racer 2》，复古街机移植仍是值得留意的发行赛道。",
   "en_title": "Arcade Archives Adds A Namco Classic With Ridge Racer 2",
   "en_oneliner": "Hamster's Arcade Archives line will bring Ridge Racer 2 to Switch and Switch 2 on 17 December 2026, showing that retro arcade ports remain a publishing niche worth watching."
+ },
+ "https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small": {
+  "zh_title": "“不再做服务型游戏”：多年自负决策后，Splitgate 开发商下一款游戏决定做小",
+  "zh_oneliner": "Splitgate 开发商反思多年扩张与服务型运营的代价，称下一款作品将刻意保持小规模、放弃长期服务模式。",
+  "en_title": "\"No live service\": After years of hubristic decisions, Splitgate's devs will be keeping their next game small",
+  "en_oneliner": "Splitgate's developers reflect on the cost of years of expansion and live-service operation, saying their next game will deliberately stay small and drop the long-term service model."
+ },
+ "https://dev.to/manny_raven/zero-backend-25-salary-cap-nba-lineup-builder-url-hash-handoff-between-static-tools-87p": {
+  "zh_title": "零后端 25 美元工资帽 NBA 阵容构建器与静态工具间的 URL Hash 交接",
+  "zh_oneliner": "文章介绍如何在静态托管的多页浏览器工具之间，用 URL Hash 传递用户自组阵容并直接进入模拟，无需后端服务。",
+  "en_title": "Zero-Backend $25 Salary-Cap NBA Lineup Builder & URL-Hash Handoff Between Static Tools",
+  "en_oneliner": "The post shows how to pass a user-built roster between static-hosted browser tool pages via URL hash and jump straight into simulation, with no backend service needed."
+ },
+ "https://mobilegamer.biz/data-digest-gta-vi-vs-mobile-novembers-top-games-vita-mahjong-tops-ad-charts-turkiye-funding-stats-more": {
+  "zh_title": "数据汇总：GTA VI 与手游对比、11 月热门游戏、Vita Mahjong 登顶广告榜、土耳其融资数据等",
+  "zh_oneliner": "本期数据汇总涵盖 GTA VI 与手游市场对比、11 月热门游戏、广告榜变化及土耳其游戏融资等行业数据。",
+  "en_title": "Data digest: GTA VI vs mobile, November’s top games, Vita Mahjong tops ad charts, Türkiye funding stats, more",
+  "en_oneliner": "This data digest covers GTA VI versus mobile, November's top games, ad chart shifts, and Turkish games funding figures."
+ },
+ "https://dev.to/toanlb_dev/a-practical-decision-matrix-for-unity-6-architecture-plus-free-63-page-pdf-ie7": {
+  "zh_title": "Unity 6 架构实用决策矩阵（附免费 63 页 PDF）",
+  "zh_oneliner": "文章给出一套 Unity 6 架构选型决策矩阵，帮助团队在静态引用禁令与赶工式单例捷径之间找到可落地的平衡。",
+  "en_title": "A Practical Decision Matrix for Unity 6 Architecture (Plus Free 63-Page PDF)",
+  "en_oneliner": "The post offers a Unity 6 architecture decision matrix to help teams find a practical balance between banning static references and deadline-driven singleton shortcuts."
+ },
+ "http://www.chuapp.com/article/291853.html": {
+  "zh_title": "“少女前线”的下半场攻势，羽中谈危机、玩家与心中的追放",
+  "zh_oneliner": "散爆网络 CEO 羽中回顾《少女前线2：追放》开服信任危机与收入下滑，谈制作组如何面对玩家质疑并试图扭转局面。",
+  "en_title": "The Second-Half Offensive of Girls' Frontline: Yuzhong on Crisis, Players and the Exile in His Heart",
+  "en_oneliner": "MICA Team CEO Yuzhong looks back on the launch trust crisis and revenue decline of Girls' Frontline 2: Exilium, and how the team faced player backlash and tried to turn things around."
+ },
+ "http://www.chuapp.com/article/291852.html": {
+  "zh_title": "触乐夜话：硬盘争夺战",
+  "zh_oneliner": "触乐夜话吐槽二游安装体积不断膨胀，玩家不得不在多款游戏之间反复卸载安装来腾出硬盘空间。",
+  "en_title": "Chuapp Night Talk: The Battle for Hard Drive Space",
+  "en_oneliner": "Chuapp's night talk laments the ballooning install sizes of anime-style live-service games, forcing players to repeatedly uninstall and reinstall titles to free up disk space."
+ },
+ "https://www.pocketgamer.biz/mobile-mavens-biggest-games-industry-trends-of-2026-part-1": {
+  "zh_title": "Mobile Mavens 谈 2026 年游戏行业最大趋势 | 第一部分",
+  "zh_oneliner": "PocketGamer.biz 年终系列邀请手游行业领袖回顾 2026 年关键趋势，并展望 2027 年的发展方向。",
+  "en_title": "Mobile Mavens' biggest games industry trends of 2026 | Part 1",
+  "en_oneliner": "PocketGamer.biz's year-end series asks mobile industry leaders to reflect on the key trends of 2026 and look ahead to 2027."
  }
 }
