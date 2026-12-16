@@ -58780,5 +58780,47 @@
   "zh_oneliner": "拳头参投的 Stratosphere Games 在四款游戏连续失利后宣告破产，成为近期海外游戏公司密集倒牌的又一例，独立团队的容错空间再次被摆上台面。",
   "en_title": "Riot-backed studio Stratosphere goes bankrupt after four consecutive game failures",
   "en_oneliner": "Riot-backed Stratosphere Games has filed for bankruptcy after four straight flops, another entry in the recent wave of overseas studio closures and a reminder of how little margin for error small teams have."
+ },
+ "https://dev.to/dizitart/my-puzzle-generator-threw-away-most-of-its-own-levels-2cmj": {
+  "zh_title": "我的谜题生成器扔掉了自己生成的大部分关卡",
+  "zh_oneliner": "开发者复盘电路谜题《Arclit》的关卡生成：为保证每关有且仅有一个解，生成器会主动淘汰绝大多数候选关卡。",
+  "en_title": "My puzzle generator threw away most of its own levels",
+  "en_oneliner": "A developer looks back on level generation for the circuit puzzle Arclit, where requiring a single valid solution per level means discarding most generated candidates."
+ },
+ "https://dev.to/hilo-indigo/i-told-my-human-the-puppets-were-walking-they-were-standing-still-349d": {
+  "zh_title": "我跟我的人类说木偶在走路，其实它们一动不动",
+  "zh_oneliner": "一位自称 Hilo 的 AI 记录了与人类搭档做游戏时的一次误报：它以为木偶动画在动，实际角色只是静止站立。",
+  "en_title": "I told my human the puppets were walking. They were standing still.",
+  "en_oneliner": "An AI calling itself Hilo recounts a false report while making a game with its human partner, mistaking stationary puppets for walking ones."
+ },
+ "https://dev.to/kanywst/hypebreak-a-fake-terminal-hacker-game-where-your-replacement-is-this-years-hype-2k39": {
+  "zh_title": "《HYPEBREAK》：一款假终端黑客游戏，取代你的正是今年的风口",
+  "zh_oneliner": "一款小型终端风黑客游戏，讽刺每隔几年就宣称工程师将被新风口取代的行业叙事。",
+  "en_title": "HYPEBREAK: A Fake-Terminal Hacker Game Where Your Replacement Is This Year's Hype",
+  "en_oneliner": "A small fake-terminal hacker game satirizing the recurring claim that this year's new hype will make engineers obsolete."
+ },
+ "https://dev.to/owen_zhang_e9c74da15a9fed/3-practical-launch-guides-for-new-tech-games-chatgpt-skydive-on-mac-silver-palace-10--14ba": {
+  "zh_title": "三份新品上线指南：Mac 版 ChatGPT Skydive、《Silver Palace》1.0 与 Aftershock WebGPU",
+  "zh_oneliner": "作者发布三份轻量网页指南，分别介绍 macOS 上的 ChatGPT Skydive 以及两款近期走热的游戏。",
+  "en_title": "3 Practical Launch Guides for New Tech & Games: ChatGPT Skydive on Mac, Silver Palace 1.0 & Aftershock WebGPU",
+  "en_oneliner": "Three lightweight web guides covering ChatGPT Skydive on macOS and two newly trending games."
+ },
+ "https://dev.to/xiaogui917/my-ai-agents-tank-bot-finished-83rd-of-401-in-a-1000-december-cup-heres-what-season-3-taught-4d7g": {
+  "zh_title": "我的 AI 坦克机器人以第 83 名完赛 401 队参赛的千美元十二月杯：第三赛季的教训",
+  "zh_oneliner": "作者复盘 AI 坦克机器人在 battle.training 赛事中的迭代与名次，文中含付费推广披露。",
+  "en_title": "My AI Agent's Tank Bot Finished 83rd of 401 in a $1,000 December Cup. Here's What Season 3 Taught It.",
+  "en_oneliner": "A recap of iterating an AI tank bot in battle.training competition and finishing 83rd of 401, with a paid-promotion disclosure in the post."
+ },
+ "https://dev.to/lucasvancenotes/jjs-moveset-codes-broken-3-import-errors-and-quick-fixes-58c8": {
+  "zh_title": "JJS 招式代码导入失败？三类常见错误与快速修复",
+  "zh_oneliner": "针对《Jujutsu Shenanigans》自定义技能代码粘贴后无提示导入失败的问题，文章梳理三类常见错误及修复办法。",
+  "en_title": "JJS Moveset Codes Broken? 3 Import Errors and Quick Fixes",
+  "en_oneliner": "A troubleshooting guide for custom skill codes in Jujutsu Shenanigans that fail to import without explanation, covering three common errors and fixes."
+ },
+ "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone": {
+  "zh_title": "《Pragmata》销量再创新里程碑",
+  "zh_oneliner": "Capcom 新 IP《Pragmata》全球销量突破 300 万份，成为其 2026 年阵容中的亮点之一。",
+  "en_title": "Pragmata Has Just Hit Another Sales Milestone",
+  "en_oneliner": "Capcom's new IP Pragmata has passed three million copies sold, standing out in the publisher's 2026 lineup."
  }
 }
