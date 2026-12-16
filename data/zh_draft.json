@@ -58822,5 +58822,35 @@
   "zh_oneliner": "Capcom 新 IP《Pragmata》全球销量突破 300 万份，成为其 2026 年阵容中的亮点之一。",
   "en_title": "Pragmata Has Just Hit Another Sales Milestone",
   "en_oneliner": "Capcom's new IP Pragmata has passed three million copies sold, standing out in the publisher's 2026 lineup."
+ },
+ "https://dev.to/ancoachstudio/i-set-down-my-dental-practice-to-make-one-game-properly-56pf": {
+  "zh_title": "我放下牙科诊所，认真做一款游戏",
+  "zh_oneliner": "一位韩国开发者回顾少年时做游戏的经历，讲述为何放弃牙医职业、全职投入一款游戏的开发。",
+  "en_title": "I set down my dental practice to make one game properly",
+  "en_oneliner": "A Korean developer looks back on making games as a teenager and explains why he left dentistry to devote himself fully to developing one game."
+ },
+ "https://blog.lumiogames.cn/posts/lighting.html": {
+  "zh_title": "同一条街，换了 10 种光照，游戏画面能差多少？",
+  "zh_oneliner": "作者在同一条 Three.js 程序化海滨老街上固定模型与机位，对比 10 组光照配方，拆解太阳角度、环境色、雾效、曝光与 Bloom 的搭配，并公开参数。",
+  "en_title": "Same Street, 10 Lighting Setups: How Much Can Game Visuals Change?",
+  "en_oneliner": "On a single procedurally generated Three.js seaside street with fixed models and camera, the author compares 10 lighting recipes and breaks down sun angle, ambient color, fog, exposure, and Bloom, with parameters shared openly."
+ },
+ "https://dev.to/yaotao3000/building-a-reusable-9-slice-rpg-hud-multi-palette-theme-in-godot-4-free-mit-starter-34p7": {
+  "zh_title": "在 Godot 4 中打造可复用的 9-slice RPG HUD 与多调色板主题（免费 MIT 起步包）",
+  "zh_oneliner": "一套面向 Godot 4 的 RPG HUD 与背包界面方案，解决面板在不同分辨率下缩放和多套配色切换的问题，并以 MIT 协议免费提供。",
+  "en_title": "Building a Reusable 9-Slice RPG HUD & Multi-Palette Theme in Godot 4 (Free MIT Starter)",
+  "en_oneliner": "A Godot 4 RPG HUD and inventory interface solution that handles panel scaling across resolutions and switching between multiple color palettes, offered free under the MIT license."
+ },
+ "https://dev.to/_a3456f97de49baa579098/how-i-built-a-77kb-pure-js-cyberpunk-gta-6-vice-city-glitchmockup-engine-no-dependencies-1kbj": {
+  "zh_title": "我如何用 77KB 纯 JS 打造赛博朋克与 GTA-6 风格的故障特效样机引擎（零依赖）",
+  "zh_oneliner": "作者分享一个零依赖的纯 JavaScript 工具，用故障与霓虹效果为独立游戏截图制作更吸睛的宣传样机图。",
+  "en_title": "How I Built a 77KB Pure-JS Cyberpunk & GTA-6 Vice City Glitch/Mockup Engine (No Dependencies)",
+  "en_oneliner": "The author shares a dependency-free pure JavaScript tool that uses glitch and neon effects to turn indie game screenshots into more eye-catching promotional mockups."
+ },
+ "https://www.gcores.com/radios/223572": {
+  "zh_title": "Vol.149 全网唯一在复联5上映当天聊《泥面人》的节目",
+  "zh_oneliner": "机核播客本期暂放《复联5》，转而讨论 DC 电影《泥面人》，从反派起源与身体恐怖的角度聊这部作品。",
+  "en_title": "Vol.149 Talking About Clayface on the Day Avengers 5 Opens",
+  "en_oneliner": "This Gcores podcast episode sets Avengers 5 aside to discuss DC's Clayface, exploring the film through its villain origin and body horror."
  }
 }
