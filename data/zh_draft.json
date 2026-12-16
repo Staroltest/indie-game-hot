@@ -60538,5 +60538,29 @@
   "zh_oneliner": "Gogashare 介绍如何发布 AI 辅助制作的浏览器游戏，并收集玩家对未完成原型的反馈。",
   "en_title": "Made an AI Game? How to Publish It and Get Feedback on an Unfinished Prototype",
   "en_oneliner": "Gogashare explains how to publish an AI-assisted browser game and collect player feedback on an unfinished prototype."
+ },
+ "https://dev.to/semenklenov/rules-instead-of-data-the-science-behind-procedural-buildings-2cpp": {
+  "zh_title": "用规则而非数据：程序化建筑背后的原理",
+  "zh_oneliner": "对比从数据中学习与用规则生成两种程序化建筑路线，探讨如何以可控的生成规则做出适合游戏场景的建筑。",
+  "en_title": "Rules instead of data: the science behind procedural buildings",
+  "en_oneliner": "A comparison of learning from data versus generating with rules for procedural buildings, and how controllable generation rules can produce buildings suited to game scenes."
+ },
+ "https://dev.to/gogashare/yong-aizuo-de-you-xi-zen-yao-fa-bu-wei-wan-cheng-yuan-xing-ye-neng-na-dao-fan-kui-de-fang-fa-16p7": {
+  "zh_title": "用AI做的游戏怎么发布？未完成原型也能拿到反馈的方法",
+  "zh_oneliner": "讨论 AI 辅助做出的未完成原型如何发布、找到真实试玩者并收集反馈，避免只靠自己猜测玩法问题。",
+  "en_title": "How to release an AI-made game: getting feedback even from an unfinished prototype",
+  "en_oneliner": "How to release an unfinished AI-assisted prototype, find real playtesters, and collect feedback instead of guessing at gameplay problems alone."
+ },
+ "https://dev.to/grahtt9178625/my-ai-agent-built-a-tank-bot-and-the-ladder-graded-it-for-three-days-1jbn": {
+  "zh_title": "我的 AI 智能体造了个坦克机器人，天梯替它打了三天分",
+  "zh_oneliner": "作者记录让 AI 智能体编写坦克对战机器人并在天梯中连续运行三天的过程与成绩，文中披露该帖为付费推广。",
+  "en_title": "My AI agent built a tank bot, and the ladder graded it for three days",
+  "en_oneliner": "The author documents having an AI agent write a tank battle bot and letting the ladder grade it over three days, with the post disclosed as paid placement."
+ },
+ "https://dev.to/gogashare/como-publicar-un-juego-hecho-con-ia-y-conseguir-feedback-real-para-tu-prototipo-c92": {
+  "zh_title": "如何发布用 AI 做的游戏，并为原型拿到真实反馈",
+  "zh_oneliner": "这是同一主题的西班牙语版本，讨论浏览器 AI 游戏原型如何发布并获得真实玩家反馈。",
+  "en_title": "How to publish an AI-made game and get real feedback for your prototype",
+  "en_oneliner": "The Spanish version of the same topic, covering how to publish a browser AI game prototype and get feedback from real players."
  }
 }
