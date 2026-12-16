@@ -58852,5 +58852,41 @@
   "zh_oneliner": "机核播客本期暂放《复联5》，转而讨论 DC 电影《泥面人》，从反派起源与身体恐怖的角度聊这部作品。",
   "en_title": "Vol.149 Talking About Clayface on the Day Avengers 5 Opens",
   "en_oneliner": "This Gcores podcast episode sets Avengers 5 aside to discuss DC's Clayface, exploring the film through its villain origin and body horror."
+ },
+ "https://www.gcores.com/articles/223575": {
+  "zh_title": "《复仇者联盟5》影评人评测解禁，MC及烂番茄创系列最低",
+  "zh_oneliner": "《复仇者联盟5》口碑解禁后创系列新低，Metacritic 41 分、烂番茄 50%，影评普遍批评粉丝服务过重、剧情与信息过于臃肿。",
+  "en_title": "Avengers 5 reviews drop, with Metacritic and Rotten Tomatoes scores hitting series lows",
+  "en_oneliner": "Avengers 5 has opened to series-low review scores, at 41 on Metacritic and 50% on Rotten Tomatoes, with critics faulting heavy fan service and an overstuffed plot."
+ },
+ "https://dev.to/mueleezy/my-full-catalog-11-games-and-apps-i-built-and-shipped-solo-185d": {
+  "zh_title": "我独立开发上线的全部作品：11 款游戏与应用",
+  "zh_oneliner": "独立开发者 Cruz 盘点自己一人设计、开发并发布的 11 款游戏与应用，每款附图标、一句话卖点与商店链接，可作个人作品集与发行参考。",
+  "en_title": "My full catalog: 11 games and apps I built and shipped solo",
+  "en_oneliner": "Solo indie developer Cruz catalogs the 11 games and apps he designed, built and published himself, each with its icon, one-line pitch and store link, as a portfolio and shipping reference."
+ },
+ "https://dev.to/svilgelm/cross-platform-rust-allocators-why-i-chose-mimalloc-over-jemalloc-space-sim-k8s-benchmarks-ea9": {
+  "zh_title": "跨平台 Rust 内存分配器：为何选 mimalloc 而非 jemalloc（附太空模拟与 K8s 基准）",
+  "zh_oneliner": "作者对比 Rust 跨平台内存分配器，说明多线程场景下选用 mimalloc 的理由，并给出太空模拟与 Kubernetes 环境下的基准测试结果。",
+  "en_title": "Cross-Platform Rust Allocators: Why I Chose mimalloc Over jemalloc (+ Space Sim & K8s Benchmarks)",
+  "en_oneliner": "The author compares cross-platform Rust memory allocators, explains choosing mimalloc for multithreaded workloads, and shares benchmarks from a space simulation and Kubernetes."
+ },
+ "https://www.gcores.com/articles/223573": {
+  "zh_title": "日本漫画家近藤和久离世，终年67岁",
+  "zh_oneliner": "《机动战士高达 MS战记》作者近藤和久于 12 月 11 日离世，终年 67 岁，其高细节的军事风格机设曾深刻影响高达系列漫画。",
+  "en_title": "Japanese manga artist 近藤和久 dies at 67",
+  "en_oneliner": "近藤和久, author of Mobile Suit Gundam MS Senki, died on December 11 at 67; his highly detailed military-style mecha designs left a deep mark on Gundam manga."
+ },
+ "https://dev.to/billie_pharris_1ec659506d/from-one-photo-to-a-3d-printable-stl-without-a-gpu-a-practical-image-to-3d-pipeline-5c9g": {
+  "zh_title": "一张照片生成可 3D 打印的 STL，无需 GPU：实用的图片转 3D 流水线",
+  "zh_oneliner": "作者给出一条无需多机位摄影测量设备、也无需 NVIDIA GPU 的图片转 3D 流水线，让独立开发者和创客能从单张照片得到可打印的 STL 模型。",
+  "en_title": "From One Photo to a 3D-Printable STL Without a GPU: A Practical Image-to-3D Pipeline",
+  "en_oneliner": "A practical image-to-3D pipeline that turns a single photo into a printable STL model without a multi-camera photogrammetry rig or an NVIDIA GPU, aimed at indie devs and makers."
+ },
+ "https://dev.to/whitecubestudios/how-i-stopped-a-unity-webgl-game-crashing-on-ios-safari-20l2": {
+  "zh_title": "我如何解决 Unity WebGL 游戏在 iOS Safari 上崩溃的问题",
+  "zh_oneliner": "Dragon City 的 Unity 2022.3 WebGL 版在桌面与安卓运行正常、却在 iOS Safari 频繁内存溢出崩溃，作者分享定位与修复过程。",
+  "en_title": "How I stopped a Unity WebGL game crashing on iOS Safari",
+  "en_oneliner": "Dragon City's Unity 2022.3 WebGL build ran well on desktop and Android but kept crashing out of memory on iOS Safari; the author walks through diagnosing and fixing it."
  }
 }
