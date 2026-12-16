@@ -60334,5 +60334,41 @@
   "zh_oneliner": "Nordic Game 邀请玩家从 Trailer Park 前六期共 30 款游戏中投票选出最爱，活动带上了圣诞主题。",
   "en_title": "Vo-hohoho-te! It’s Christmas at the Nordic Game Trailer Park!",
   "en_oneliner": "Nordic Game invites players to vote for a favourite among the 30 games from the first six editions of its Trailer Park, in a Christmas-themed round."
+ },
+ "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai": {
+  "zh_title": "Epic Games 首席创意官称《GTA 6》的功能并非 AI 够不着",
+  "zh_oneliner": "Epic Games 首席创意官 Daniel Vogel 表示，《GTA 6》里的各项功能没有哪一项是 AI 无法实现的。",
+  "en_title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
+  "en_oneliner": "Epic Games chief creative officer Daniel Vogel says none of the features in Grand Theft Auto 6 are beyond what AI can achieve."
+ },
+ "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs": {
+  "zh_title": "BlendAnything 如何在不同角色骨骼之间迁移动作",
+  "zh_oneliner": "研究人员介绍扩散模型系统 BlendAnything 如何把动作与骨骼结构分离，在形态迥异的角色之间混合和重定向动画。",
+  "en_title": "How BlendAnything Transfers Motion Between Different Character Rigs",
+  "en_oneliner": "BlendAnything's creators walk through how their diffusion-based approach decouples movement from rig structure, letting animation transfer between characters with very different builds."
+ },
+ "https://dev.to/marketing_in_mars/we-built-our-marketing-agency-office-as-a-browser-game-34m5": {
+  "zh_title": "我们把营销机构的办公室做成了一款浏览器游戏",
+  "zh_oneliner": "一家营销机构没有做传统的团队介绍页，而是把办公室重建成可走进去逛的浏览器游戏 The Mars Lobby。",
+  "en_title": "We Built Our Marketing Agency Office as a Browser Game",
+  "en_oneliner": "Instead of a conventional team page, a marketing agency rebuilt its office as The Mars Lobby, a browser game visitors can walk around."
+ },
+ "https://dev.to/brianna__555_9a69b0af3cbe/android-only-us-only-im-a-stay-at-home-mom-building-my-first-game-and-looking-for-beta-testers-241n": {
+  "zh_title": "仅限美国安卓用户：全职妈妈做首款游戏，招募 Beta 测试者",
+  "zh_oneliner": "独立开发者 Brianna 正在为她的首款安卓游戏、温馨翻牌配对游戏 Memory Match 招募封闭 Beta 测试志愿者。",
+  "en_title": "Android only, US only: I'm a stay-at-home mom building my first game and looking for beta testers",
+  "en_oneliner": "Indie developer Brianna is recruiting closed beta testers for Memory Match, her first Android game, a cozy card-matching title."
+ },
+ "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22": {
+  "zh_title": "《盗贼之海》第 22 赛季开启节日掠夺季",
+  "zh_oneliner": "Xbox Wire 介绍《盗贼之海》第 22 赛季与年度赠礼节活动，提醒玩家在假期安排中留出出海时间。",
+  "en_title": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
+  "en_oneliner": "Xbox Wire rounds up Sea of Thieves Season 22 and its annual Festival of Giving, suggesting players slot in some sailing over the holidays."
+ },
+ "https://nordicgame.com/from-red-dead-to-007-animation-director-rohit-jindal-keynotes-ng27": {
+  "zh_title": "从《荒野大镖客》到 007：动画总监 Rohit Jindal 将在 NG27 做主题演讲",
+  "zh_oneliner": "Nordic Game 宣布 Massive Entertainment 动画总监 Rohit Jindal 将担任 2027 年 5 月 25 日至 28 日 NG27 大会的主旨演讲嘉宾。",
+  "en_title": "From Red Dead to 007: Animation Director Rohit Jindal Keynotes NG27",
+  "en_oneliner": "Nordic Game has announced Massive Entertainment animation director Rohit Jindal as a keynote speaker for NG27, running 25–28 May 2027."
  }
 }
