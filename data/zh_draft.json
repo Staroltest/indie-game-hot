@@ -59884,5 +59884,35 @@
   "zh_oneliner": "沙特公共投资基金计划组建 Savvy Entertainment，整合 Savvy Games Group 与 EA，交易仍待监管批准，行业整合再进一步。",
   "en_title": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group",
   "en_oneliner": "Saudi Arabia's Public Investment Fund plans to form Savvy Entertainment by combining Savvy Games Group with EA, a deal still subject to regulatory approval as industry consolidation deepens."
+ },
+ "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger": {
+  "zh_title": "沙特公共投资基金确认 EA 与 Savvy Games Group 合并",
+  "zh_oneliner": "沙特主权基金 PIF 宣布计划把 Savvy Games Group 与 EA 合并，独立开发者可关注大型发行商整合对合作与发行格局的影响。",
+  "en_title": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
+  "en_oneliner": "Saudi sovereign fund PIF plans to merge Savvy Games Group with EA, a consolidation indie developers may want to watch for its effects on publishing partnerships."
+ },
+ "https://mobilegamer.biz/savvy-entertainment-is-the-new-parent-company-of-ea-scopely-niantic-and-more": {
+  "zh_title": "Savvy Entertainment 成为 EA、Scopely、Niantic 等公司的新母公司",
+  "zh_oneliner": "新实体 Savvy Entertainment 将统辖 EA、Scopely 与 Niantic 等团队，由 EA 首席执行官 Andrew Wilson 掌舵并继续领导 EA。",
+  "en_title": "Savvy Entertainment is the new parent company of EA, Scopely, Niantic and more",
+  "en_oneliner": "Savvy Entertainment will sit above EA, Scopely and Niantic, led by EA CEO Andrew Wilson, who also remains in charge at EA."
+ },
+ "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026": {
+  "zh_title": "如何用 Xbox Design Lab 打造专属 Xbox 手柄",
+  "zh_oneliner": "Xbox 官方介绍 Design Lab 的定制流程，玩家可从手柄本体到各外部部件逐项搭配外观。",
+  "en_title": "How to Build an XBOX Controller With XBOX Design Lab",
+  "en_oneliner": "Xbox walks through its Design Lab, where players can customise a controller from the body down to its external components."
+ },
+ "https://dev.to/screwmaster/screw-master-a-nuts-and-bolts-puzzle-game-for-android-2a92": {
+  "zh_title": "Screw Master：一款 Android 螺母螺栓解谜游戏",
+  "zh_oneliner": "这款休闲解谜把木板变成机械小挑战，玩家需逐关拧下螺栓、整理彩色螺母并清空棋盘。",
+  "en_title": "Screw Master: A Nuts and Bolts Puzzle Game for Android",
+  "en_oneliner": "This casual puzzler turns a wooden board into a small mechanical challenge of unscrewing bolts and sorting coloured nuts to clear each level."
+ },
+ "https://80.lv/articles/pack-thousands-of-uv-islands-in-seconds-with-this-engine-accelerated-blender-add-on": {
+  "zh_title": "用这款引擎加速的 Blender 插件，几秒打包数千个 UV 岛",
+  "zh_oneliner": "UVPackmaster 4 可同时调用 CPU 与全部 GPU 加速 UV 打包，适合处理岛屿数量庞大的模型。",
+  "en_title": "Pack Thousands of UV Islands in Seconds with This Engine-Accelerated Blender Add-on",
+  "en_oneliner": "UVPackmaster 4 packs UVs using your CPU and all your GPUs at once, aimed at models with thousands of islands."
  }
 }
