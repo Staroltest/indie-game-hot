@@ -58594,5 +58594,29 @@
   "zh_oneliner": "Digital Extremes 为《Warframe》Switch 2 版推出更新，加入 40Hz 显示模式和底座模式下的可变刷新率支持。",
   "en_title": "Warframe Switch 2 Update Adds 40Hz Mode And Docked VRR Support",
   "en_oneliner": "Digital Extremes updates Warframe on Switch 2 with a 40Hz display mode and variable refresh rate support while docked."
+ },
+ "https://www.gcores.com/articles/223549": {
+  "zh_title": "《地牢大厨：桌面奇旅》正式公布",
+  "zh_oneliner": "前作在 Steam 售出逾 10 万份后，三人独立团队 CFire Games 公布续作，把地牢探索、怪物食材烹饪与奇幻餐厅经营做成可常驻桌面的游玩体验。",
+  "en_title": "Chef Knight: Desktop Adventures Announced",
+  "en_oneliner": "After the original sold over 100,000 copies on Steam, three-person indie team CFire Games announced a sequel that turns dungeon crawling, monster-ingredient cooking, and fantasy restaurant management into a desktop-resident experience."
+ },
+ "https://www.gcores.com/articles/223545": {
+  "zh_title": "《人间地狱》更新 22 今日上线：全新地图“巴拉顿湖”登场",
+  "zh_oneliner": "Team17 与 Expression Games 为这款二战射击游戏上线以 1945 年匈牙利巴拉顿湖战役为背景的新地图，包含冰封湖面、中央山脊与纵横战壕三种地形。",
+  "en_title": "Hell Let Loose Update 22 Launches with New Lake Balaton Map",
+  "en_oneliner": "Team17 and Expression Games released a new map for the WWII shooter set during the 1945 Battle of Lake Balaton in Hungary, featuring a frozen lake crossing, a central ridge, and an interconnected trench network."
+ },
+ "https://www.gcores.com/articles/223546": {
+  "zh_title": "好评肉鸽战棋游戏《尼罗河勇士 2》现已在 Xbox 及微软 PC 商城发售",
+  "zh_oneliner": "三人小队迎战罗马军团的 Roguelite 战棋登陆 Xbox Series X|S 与微软 PC 商城，支持 Xbox Play Anywhere 跨端游玩与存档互通，首发八折。",
+  "en_title": "Acclaimed Roguelite Tactics Game Warriors of the Nile 2 Launches on Xbox and Microsoft PC Store",
+  "en_oneliner": "The Roguelite tactics game pitting a three-warrior squad against Roman legions has launched on Xbox Series X|S and the Microsoft PC Store with Xbox Play Anywhere cross-platform saves and a 20% launch discount."
+ },
+ "https://dev.to/sequoyahc/intro-to-game-development-with-pixijs-29gl": {
+  "zh_title": "用 PixiJS 入门游戏开发",
+  "zh_oneliner": "面向已有 JavaScript、CSS 与 HTML 基础的新手，介绍如何借助 PixiJS 开始第一个游戏项目，并逐步理解游戏机制与世界构建。",
+  "en_title": "Intro to Game Development with PixiJS",
+  "en_oneliner": "A beginner-friendly introduction for people with basic JavaScript, CSS, and HTML skills on using PixiJS to start a first game project and learn game mechanics and world building."
  }
 }
