@@ -60520,5 +60520,23 @@
   "zh_oneliner": "一位细心的玩家扒出精灵头发贴图中隐藏的矮人嘴唇素材，引发社区热议。",
   "en_title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
   "en_oneliner": "A sharp-eyed player dug up dwarf-lip artwork hidden inside an elf hair texture, sparking bemused reactions across the community."
+ },
+ "https://dev.to/uqcmc/best-minecraft-bedrock-java-crossplay-server-hosting-2026-realms-vs-native-bedrock-vs-paper--1eoc": {
+  "zh_title": "2026 年 Minecraft Bedrock 与 Java 跨平台服务器托管对比：Realms、原生 Bedrock 与 Paper + GeyserMC",
+  "zh_oneliner": "对比三种让不同平台玩家一起玩 Minecraft 的服务器托管方案，帮开发者理清跨平台联机的取舍。",
+  "en_title": "Best Minecraft Bedrock & Java Crossplay Server Hosting (2026): Realms vs Native Bedrock vs Paper + GeyserMC",
+  "en_oneliner": "A comparison of three server hosting options for playing Minecraft together across platforms, clarifying the trade-offs of crossplay."
+ },
+ "https://dev.to/gogashare/publier-un-jeu-cree-avec-lia-et-recevoir-de-vrais-retours-sur-un-prototype-inacheve-3o27": {
+  "zh_title": "发布 AI 制作的游戏，为未完成的原型获取真实反馈",
+  "zh_oneliner": "Gogashare 介绍如何把 AI 辅助做的小型浏览器游戏发布出去，收集玩家对未完成原型的真实反馈。",
+  "en_title": "Publishing an AI-Made Game and Getting Real Feedback on an Unfinished Prototype",
+  "en_oneliner": "Gogashare explains how to publish a small AI-assisted browser game and collect real player feedback on an unfinished prototype."
+ },
+ "https://dev.to/gogashare/sudah-membuat-game-buatan-ai-cara-mempublikasikannya-dan-mendapatkan-feedback-untuk-prototipe-yang-3m2f": {
+  "zh_title": "做了 AI 游戏之后，如何发布并为未完成的原型获取反馈",
+  "zh_oneliner": "Gogashare 介绍如何发布 AI 辅助制作的浏览器游戏，并收集玩家对未完成原型的反馈。",
+  "en_title": "Made an AI Game? How to Publish It and Get Feedback on an Unfinished Prototype",
+  "en_oneliner": "Gogashare explains how to publish an AI-assisted browser game and collect player feedback on an unfinished prototype."
  }
 }
