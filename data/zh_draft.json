@@ -59854,5 +59854,35 @@
   "zh_oneliner": "EA 与 Savvy Games Group 宣布合并，新公司 Savvy Entertainment 将由 EA 首席执行官 Andrew Wilson 领导。",
   "en_title": "EA And Savvy Games Group Merge",
   "en_oneliner": "EA and Savvy Games Group are merging, with EA CEO Andrew Wilson set to lead the new company, Savvy Entertainment."
+ },
+ "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards": {
+  "zh_title": "GameDiscoverCo：巫师4、星球大战：旧共和国武士等既有品牌在 TGA 上获益最大",
+  "zh_oneliner": "GameDiscoverCo 数据显示今年 TGA 上《巫师4》的关注度提升最明显，榜单前列几乎被续作与扩展包等既有 IP 占据，提醒独立开发者大奖舞台的流量红利主要流向成熟品牌。",
+  "en_title": "GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards",
+  "en_oneliner": "GameDiscoverCo data shows The Witcher 4 gained the most attention at this year's Game Awards, with sequels and expansions of existing IPs dominating the list — a reminder that award-show buzz mostly flows to established brands."
+ },
+ "https://80.lv/articles/vfx-artist-shows-how-to-delete-default-cube-in-unreal-engine-5": {
+  "zh_title": "VFX 艺术家演示如何在 Unreal Engine 5 里删掉默认立方体",
+  "zh_oneliner": "一段几秒钟的趣味演示，把 Blender 标志性的默认立方体梗搬进 UE5，可当作特效练习的小参考。",
+  "en_title": "VFX Artist Shows How To Delete Default Cube In Unreal Engine 5",
+  "en_oneliner": "A few-seconds-long playful demo that brings Blender's iconic default cube joke into UE5, handy as a small VFX practice reference."
+ },
+ "https://dev.to/belvaba/emotional-sekhdam-designing-and-building-a-virtual-lampung-serdam-from-nusantara-58in": {
+  "zh_title": "Emotional Sekhdam：把楠榜的 Serdam 做成虚拟乐器",
+  "zh_oneliner": "印尼团队 Its Hello Audio 将楠榜传统乐器 Serdam 做成 VST 虚拟乐器，分享了从设计到插件成型的开发过程。",
+  "en_title": "Emotional Sekhdam: Designing and Building a Virtual Lampung Serdam From Nusantara",
+  "en_oneliner": "Indonesian team Its Hello Audio turned the traditional Lampung Serdam into a VST virtual instrument, sharing the design and development process behind the plugin."
+ },
+ "https://dev.to/jay_rerollmylife/best-life-simulator-games-from-a-save-files-point-of-view-restoring-a-run-and-keeping-it-21bk": {
+  "zh_title": "从存档视角看生活模拟游戏：如何恢复一局并保持中英双语一致",
+  "zh_oneliner": "作者跳出功能对比，从开发者角度拆解生活模拟游戏的存档恢复与双语状态一致性问题，对做长线存档的独立开发者有参考价值。",
+  "en_title": "Best Life Simulator Games, From a Save File's Point of View: Restoring a Run and Keeping It Consistent in English and Chinese",
+  "en_oneliner": "Skipping feature comparisons, the author breaks down save restoration and bilingual state consistency in life sims from a developer's perspective, useful for indie devs building long-lived saves."
+ },
+ "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group": {
+  "zh_title": "EA 将与沙特 Savvy Games Group 合并",
+  "zh_oneliner": "沙特公共投资基金计划组建 Savvy Entertainment，整合 Savvy Games Group 与 EA，交易仍待监管批准，行业整合再进一步。",
+  "en_title": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group",
+  "en_oneliner": "Saudi Arabia's Public Investment Fund plans to form Savvy Entertainment by combining Savvy Games Group with EA, a deal still subject to regulatory approval as industry consolidation deepens."
  }
 }
