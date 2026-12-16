@@ -58936,5 +58936,131 @@
   "zh_oneliner": "这款免手射箭游戏把真实呼吸变成瞄准机制，吸气与呼气会推动准星上下移动，呼气后的短暂停顿让准星稳定下来，玩家眨眼即可放箭，心跳还会给瞄准带来细微抖动。",
   "en_title": "Exhale Archer: aim with your breath, release with a blink (SmartSpectra SDK)",
   "en_oneliner": "This hands-free archery game turns real breathing into the aiming mechanic, with inhaling and exhaling pushing the crosshair up and down, the pause after an exhale steadying it, a blink releasing the arrow, and the heartbeat adding a slight tremor."
+ },
+ "https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-165": {
+  "zh_title": "NOVA海外独立游戏见闻 Vol.165",
+  "zh_oneliner": "indienova第165期海外见闻汇总12月7日至13日的独立游戏与行业动态，包括第二届Choose Wisely叙事游戏节开幕等消息。",
+  "en_title": "NOVA Overseas Indie Game Roundup Vol. 165",
+  "en_oneliner": "indienova's 165th overseas roundup covers indie game and industry news from December 7 to 13, including the opening of the second Choose Wisely Festival for choice-driven narrative games."
+ },
+ "https://forum.cocos.org/t/topic/178432": {
+  "zh_title": "每一天上班都当最后一天，然后就也不要怕被裁",
+  "zh_oneliner": "Cocos论坛一则职场感慨帖，作者以把每一天上班都当最后一天的心态，谈如何不再害怕被裁。",
+  "en_title": "Treat Every Workday as Your Last, and Stop Fearing Layoffs",
+  "en_oneliner": "A Cocos forum post reflecting on work and layoffs, arguing that treating every workday as your last removes the fear of being let go."
+ },
+ "https://dev.to/natalia_c8ace1e6703e8f29f/compressing-100-mib-glbs-in-the-browser-with-meshopt-and-webp-0-uploads-78-smaller-1i02": {
+  "zh_title": "在浏览器里用Meshopt和WebP压缩100 MiB的GLB（零上传，体积缩小约78%）",
+  "zh_oneliner": "介绍一套纯浏览器端的GLB压缩方案，用Meshopt与WebP把约100 MiB的3D模型压小约78%，全程不把文件上传到服务器。",
+  "en_title": "Compressing 100 MiB GLBs in the Browser with Meshopt and WebP (0 Uploads, ~78% Smaller)",
+  "en_oneliner": "A browser-only GLB compression approach using Meshopt and WebP that shrinks roughly 100 MiB 3D models by about 78% without uploading files to a server."
+ },
+ "https://dev.to/mdnexa/free-to-play-19-with-the-source-why-echo-is-both-514o": {
+  "zh_title": "免费玩、源码版19美元：ECHO为何两种卖法并行",
+  "zh_oneliner": "独立游戏ECHO可在官网、itch.io和Game Jolt免费游玩，附源码、说明文档与商用授权的版本则在Gumroad售价19美元，作者解释了双轨定价的原因。",
+  "en_title": "Free to play, $19 with the source: why ECHO is both",
+  "en_oneliner": "Indie game ECHO is free to play on its site, itch.io and Game Jolt, while a $19 Gumroad edition adds the source file, a README and a commercial licence, and the developer explains the dual pricing."
+ },
+ "https://dev.to/z50234/building-a-fixed-seed-split-planner-and-segment-timer-in-vanilla-web-js-4345": {
+  "zh_title": "用原生Web JS做一个固定种子分段规划器与分段计时器",
+  "zh_oneliner": "面向精准平台跳跃速通玩家的工具开发记录，用原生JavaScript实现固定种子路线规划与逐区域分段计时，对照个人最佳成绩看每段差距。",
+  "en_title": "Building a Fixed-Seed Split Planner and Segment Timer in Vanilla Web JS",
+  "en_oneliner": "A vanilla JavaScript tool for precision platformer speedrunners that plans fixed-seed routes and times each biome segment against a personal-best split."
+ },
+ "https://dev.to/z50234/computing-cosine-compatibility-across-a-20-archetype-six-axis-matrix-in-browser-js-22f": {
+  "zh_title": "在浏览器JS里计算20种原型六轴矩阵的余弦兼容度",
+  "zh_oneliner": "探讨人格分类测验如何保留连续特质信息，用浏览器JavaScript对20种原型、六个维度的矩阵计算两两余弦兼容度。",
+  "en_title": "Computing Cosine Compatibility Across a 20-Archetype Six-Axis Matrix in Browser JS",
+  "en_oneliner": "A browser JavaScript approach to personality quizzes that keeps continuous trait data and computes pairwise cosine compatibility across a 20-archetype, six-axis matrix."
+ },
+ "https://dev.to/ancoachstudio/your-first-hour-as-a-necromancer-8-tips-from-the-developer-5dnb": {
+  "zh_title": "当死灵法师的第一个小时：开发者给的8条建议",
+  "zh_oneliner": "Necromancer: Undead Legion RPG开发者给新手的入门建议，强调每次击杀留下的尸体都是可利用的资源。",
+  "en_title": "Your first hour as a necromancer: 8 tips from the developer",
+  "en_oneliner": "The developer of Necromancer: Undead Legion RPG shares eight beginner tips, starting with treating every slain enemy's corpse as a resource."
+ },
+ "https://www.youxituoluo.com/535155.html": {
+  "zh_title": "蔡浩宇AI游戏《星之低语》宣布永久停服",
+  "zh_oneliner": "米哈游联合创始人蔡浩宇领衔、Anuttacon研发的AI游戏《Whispers from the Star（星之低语）》宣布因公司政策调整将于12月24日永久关停，并开启玩家自愿退款申请。",
+  "en_title": "Cai Haoyu's AI Game Whispers from the Star Announces Permanent Shutdown",
+  "en_oneliner": "Whispers from the Star, the AI game from Anuttacon led by miHoYo co-founder Cai Haoyu, will shut down permanently on December 24 due to a company policy change, with voluntary refunds open to players."
+ },
+ "https://forum.cocos.org/t/topic/178440": {
+  "zh_title": "为匿名文字聊天室设计低延迟的浏览器破冰玩法",
+  "zh_oneliner": "讨论如何做免注册的双人匿名浏览器聊天，重点在WebSocket之外降低配对与互动延迟。",
+  "en_title": "Designing Low-Latency Browser Icebreakers for Anonymous Text Chat Rooms",
+  "en_oneliner": "Designing account-free, two-person anonymous browser chat with low-latency pairing and interaction beyond a plain WebSocket connection."
+ },
+ "https://forum.cocos.org/t/topic/178439": {
+  "zh_title": "3.8.8的Animation疑问",
+  "zh_oneliner": "用户从Cocos Creator 2.4.7升级到3.8.8后，询问Animation Timeline拖动帧游标时多出奇怪关键帧、多选关键帧移动不同步等问题。",
+  "en_title": "Animation Questions in Cocos Creator 3.8.8",
+  "en_oneliner": "After upgrading from Cocos Creator 2.4.7 to 3.8.8, a user asks about stray keyframes appearing in the Animation Timeline and multi-selected keyframes not moving together."
+ },
+ "https://forum.cocos.org/t/topic/178438": {
+  "zh_title": "Cocos 4温控系统一期：动态调节帧率与画质，缓解微信小游戏发热和掉帧",
+  "zh_oneliner": "Cocos引擎团队介绍Cocos 4新增的温控系统，可随负载切换画质档位，缓解微信小游戏长时间游玩发热与掉帧。",
+  "en_title": "Cocos 4 Thermal System Phase One: Dynamic Frame Rate and Quality Scaling for WeChat Mini Games",
+  "en_oneliner": "The Cocos engine team introduces Cocos 4's new thermal system, which switches quality tiers under load to ease overheating and frame drops in WeChat mini games."
+ },
+ "https://forum.cocos.org/t/topic/178437": {
+  "zh_title": "【美术资源】高自由度拼搭的国风Q版武侠2D场景与角色包《山野江湖·松山》上架",
+  "zh_oneliner": "一套人与妖共生的国风Q版武侠2D场景与角色素材包在Cocos Store上架，主打高自由度拼搭地图。",
+  "en_title": "[Art Assets] Modular Chinese-Style Chibi Wuxia 2D Scene and Character Pack 'Shanye Jianghu: Songshan' Released",
+  "en_oneliner": "A Chinese-style chibi wuxia 2D scene and character asset pack set in a world where humans and spirits coexist is now on the Cocos Store, built for modular map assembly."
+ },
+ "https://forum.cocos.org/t/topic/178436": {
+  "zh_title": "小团队用浏览器工具套件还是桌面安装软件的对比",
+  "zh_oneliner": "对比浏览器端工具套件与桌面安装软件对小团队的成本差异，包括插件安装、授权更新与跨系统文件兼容问题。",
+  "en_title": "Comparing browser-based utility suites against desktop installs for small teams",
+  "en_oneliner": "Comparing browser-based tool suites with desktop installs for small teams, covering plugin setup, licence updates and cross-platform file compatibility."
+ },
+ "https://forum.cocos.org/t/topic/178435": {
+  "zh_title": "《Rayman Legends Retold》的PC配置目标与帧节奏笔记",
+  "zh_oneliner": "讨论现代2D平台游戏重制对稳定帧节奏的依赖，以及节奏关卡与贴墙跳对硬件配置的要求。",
+  "en_title": "PC Spec Targets and Frame Pacing Notes for Rayman Legends Retold",
+  "en_oneliner": "Notes on PC spec targets and frame pacing for a modern 2D platformer remake, where minor stutters can break rhythm stages and tight wall jumps."
+ },
+ "https://forum.cocos.org/t/topic/178434": {
+  "zh_title": "USB-C线里的E-marker芯片为何把充电速度卡在60W或100W",
+  "zh_oneliner": "解释USB Power Delivery规范下，没有E-marker芯片的USB-C线会把100W充电器限制在60W。",
+  "en_title": "Why E-marker chips inside USB-C cables cap charging speeds at 60W or 100W",
+  "en_oneliner": "Explains how, under USB Power Delivery, a USB-C cable without an E-marker chip caps a 100W laptop charger at 60W."
+ },
+ "https://forum.cocos.org/t/topic/178433": {
+  "zh_title": "把扁平PNG标志转成可缩放SVG路径以适配响应式页头",
+  "zh_oneliner": "介绍将固定分辨率PNG标志转换为SVG路径的方法，让小站页头在高分屏上保持清晰。",
+  "en_title": "Converting Flat PNG Logos to Scalable SVG Paths for Responsive Headers",
+  "en_oneliner": "Converting fixed-resolution PNG logos into scalable SVG paths so small site headers stay crisp on retina displays."
+ },
+ "https://dev.to/ntoledo319/godot-45-inputmap-remapping-preventing-duplicate-key-captures-dead-zone-drift-and-unreadable-ogg": {
+  "zh_title": "Godot 4.5 InputMap按键重映射：防重复捕获、死区漂移等问题",
+  "zh_oneliner": "讲把Godot里简单的按键重绑定原型做成能经受真实玩家的设置菜单时常见的坑，包括重复键捕获与摇杆死区漂移。",
+  "en_title": "Godot 4.5 InputMap Remapping: Preventing Duplicate Key Captures, Dead-Zone Drift, and Unreadable Config Crashes",
+  "en_oneliner": "Turning a basic press-any-key rebinding prototype in Godot 4.5 into a shipping settings menu, covering duplicate key captures and dead-zone drift."
+ },
+ "https://dev.to/z50234/generating-tangent-space-normal-maps-and-ambient-occlusion-channels-locally-with-canvas-webgl-2274": {
+  "zh_title": "用Canvas在本地生成切线空间法线贴图与环境光遮蔽通道",
+  "zh_oneliner": "介绍在浏览器本地用Canvas计算法线贴图与AO通道的PBR工具，不把源贴图上传到远程服务器。",
+  "en_title": "Generating Tangent-Space Normal Maps and Ambient Occlusion Channels Locally With Canvas & WebGL",
+  "en_oneliner": "Generating tangent-space normal maps and ambient occlusion channels locally in the browser with Canvas, without uploading source textures to a server."
+ },
+ "https://dev.to/ntoledo319/the-referenced-script-unknown-on-this-behaviour-is-missing-catching-broken-unity-scenes-and-1h9g": {
+  "zh_title": "“此Behaviour引用的脚本（Unknown）丢失”：揪出损坏的Unity场景",
+  "zh_oneliner": "讲Unity项目合并后编译与测试都过、运行时却因场景或预制体丢脚本引用而报错的问题及排查方法。",
+  "en_title": "\"The referenced script (Unknown) on this Behaviour is missing!\" — Catching Broken Unity Scenes and Prefabs in CI Without Opening the Editor",
+  "en_oneliner": "Catching broken Unity scenes and prefabs that compile and pass tests but fail at runtime with missing script references."
+ },
+ "https://dev.to/luna0lab/building-60fps-html5-canvas-cascade-state-machines-delta-time-clamping-weighted-lookup-tables--185o": {
+  "zh_title": "我为何做了一个免登录60fps的HTML5机制沙盒，而不是装来路不明的APK",
+  "zh_oneliner": "作者做了免登录的HTML5小游戏机制沙盒，用60fps Canvas实现，避免为试玩一个街机玩法去下载可疑的第三方APK。",
+  "en_title": "Why I Built a Zero-Login 60fps HTML5 Mechanics Sandbox Instead of Installing Sketchy APKs (Fortune Tiger 3x3 Deep Dive)",
+  "en_oneliner": "Building a zero-login, 60fps HTML5 mechanics sandbox so players can test arcade loops without downloading sketchy third-party APKs."
+ },
+ "https://dev.to/meshyai/wrapping-a-3d-generation-api-in-a-game-engine-editor-how-unigine-built-its-meshy-plugin-1opb": {
+  "zh_title": "把3D生成API装进游戏引擎编辑器：UNIGINE如何做Meshy插件",
+  "zh_oneliner": "UNIGINE把Meshy的3D生成API做成引擎编辑器插件，帮助没有专职3D美术的小团队快速补齐场景道具。",
+  "en_title": "Wrapping a 3D Generation API in a Game Engine Editor: How UNIGINE Built Its Meshy Plugin",
+  "en_oneliner": "UNIGINE wrapped Meshy's 3D generation API into an editor plugin so small teams without a dedicated 3D artist can fill scenes with props."
  }
 }
