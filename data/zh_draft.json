@@ -58888,5 +58888,35 @@
   "zh_oneliner": "Dragon City 的 Unity 2022.3 WebGL 版在桌面与安卓运行正常、却在 iOS Safari 频繁内存溢出崩溃，作者分享定位与修复过程。",
   "en_title": "How I stopped a Unity WebGL game crashing on iOS Safari",
   "en_oneliner": "Dragon City's Unity 2022.3 WebGL build ran well on desktop and Android but kept crashing out of memory on iOS Safari; the author walks through diagnosing and fixing it."
+ },
+ "https://dev.to/louis_propdev/building-sub-millisecond-cognitive-deductive-assessment-simulators-in-pure-typescript-415c": {
+  "zh_title": "用纯 TypeScript 构建亚毫秒级认知与推理测评模拟器",
+  "zh_oneliner": "文章拆解如何用 requestAnimationFrame 与事件时间戳消除浏览器计时抖动，并用确定性生成保证推理题面答案唯一。",
+  "en_title": "Building Sub-Millisecond Cognitive & Deductive Assessment Simulators in Pure TypeScript",
+  "en_oneliner": "The post breaks down how to eliminate browser timing jitter with requestAnimationFrame and event timestamps, and how deterministic generation keeps deduction puzzles to a single valid answer."
+ },
+ "https://www.gcores.com/articles/223528": {
+  "zh_title": "在东京，我看到了苹果在游戏领域的“野心”",
+  "zh_oneliner": "机核编辑在东京观察苹果近年对游戏的布局，从硬件与生态角度谈这家公司想在游戏领域做到什么程度。",
+  "en_title": "In Tokyo, I Saw Apple's Ambition in Gaming",
+  "en_oneliner": "A Gcores editor reports from Tokyo on Apple's recent push into games, looking at how far the company wants to go across hardware and its ecosystem."
+ },
+ "https://www.gameres.com/901203914.html": {
+  "zh_title": "百万奖池，数千份投稿：2026游点灵AI游戏创作大赛获奖作品出炉",
+  "zh_oneliner": "2026游点灵全国AI游戏创作大赛公布190个获奖名额，数千份投稿展示了创作者借助AI平台把游戏创意低门槛落地的多样尝试。",
+  "en_title": "Million-Yuan Prize Pool, Thousands of Entries: Winners of the 2026 YouDianLing AI Game Creation Contest Announced",
+  "en_oneliner": "The 2026 YouDianLing national AI game creation contest named 190 winners from thousands of entries, showing how creators used AI platforms to turn game ideas into playable work with a low barrier to entry."
+ },
+ "https://dev.to/mindrace/our-3d-maths-game-lagged-on-phones-the-server-was-fine-the-people-models-were-not-1e2o": {
+  "zh_title": "我们的 3D 数学游戏在手机上卡顿：服务器没问题，人物模型才是瓶颈",
+  "zh_oneliner": "独立开发者复盘浏览器 3D 数学游戏在手机上的性能问题，定位到人物模型而非服务器，并分享优化思路。",
+  "en_title": "Our 3D maths game lagged on phones. The server was fine; the people models were not.",
+  "en_oneliner": "A solo developer traces phone lag in a browser-based 3D maths game to the character models rather than the server, and shares the optimization approach."
+ },
+ "https://dev.to/usoftglobal/sticker-discount-vs-true-checkout-cost-across-45-games-digital-gift-cards-modeling-payment-rail-69j": {
+  "zh_title": "标价折扣与真实结账成本：45 款游戏与数字礼品卡的支付通道附加费建模",
+  "zh_oneliner": "文章对比 45 款游戏充值与数字礼品卡的标价折扣和实际结账金额，拆解支付通道附加费如何吃掉优惠。",
+  "en_title": "Sticker Discount vs. True Checkout Cost Across 45 Games & Digital Gift Cards: Modeling Payment Rail Surcharges & UID-Only Safety",
+  "en_oneliner": "The post compares advertised discounts with actual checkout totals across 45 game top-ups and digital gift cards, modeling how payment-rail surcharges eat into the savings."
  }
 }
