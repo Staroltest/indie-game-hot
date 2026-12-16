@@ -60454,5 +60454,29 @@
   "zh_oneliner": "Panic 下调了 Playdate 的售价，在硬件普遍涨价的 2026 年实属罕见，也为这台小众掌机的独立游戏生态带来新的获客机会。",
   "en_title": "Panic lowers price of Playdate to $199",
   "en_oneliner": "Panic has cut the price of Playdate to $199, a rare move in a year of rising hardware prices and a fresh chance to grow the niche handheld's indie game audience."
+ },
+ "https://dev.to/playmoneyparty/i-simulated-10000-evenings-of-the-martingale-betting-system-3naf": {
+  "zh_title": "我模拟了 10000 个晚上的 Martingale 投注系统",
+  "zh_oneliner": "作者用一万次模拟检验输后翻倍的 Martingale 策略，拆解它看似稳赚背后的风险累积方式。",
+  "en_title": "I simulated 10,000 evenings of the Martingale betting system",
+  "en_oneliner": "The author runs 10,000 simulations of the double-after-a-loss Martingale strategy to unpack how its seemingly surefire logic accumulates risk."
+ },
+ "https://dev.to/cx858888prog/half-a-second-to-dodge-the-timing-math-behind-a-tiny-reflex-game-tested-with-a-bot-38m": {
+  "zh_title": "半秒闪避：一个小型反应游戏背后的时机数学，并用机器人实测",
+  "zh_oneliner": "一款小型反应游戏的开发者拆解了闪避时机窗口的计算方法，并用机器人测试来验证难度节奏是否合理。",
+  "en_title": "Half a second to dodge: the timing math behind a tiny reflex game, tested with a bot",
+  "en_oneliner": "The developer of a small reflex game breaks down how its dodge timing windows are calculated and uses bot testing to check whether the difficulty pacing feels right."
+ },
+ "https://dev.to/placidomakes/cutting-polygons-in-half-with-vanilla-js-no-pixel-counting-no-triangulation-3aao": {
+  "zh_title": "用原生 JS 把多边形切成两半（不用数像素，也不用三角剖分）",
+  "zh_oneliner": "一款每日浏览器小游戏的开发者分享了用原生 JavaScript 按面积比例切割多边形的实现思路，避开了像素计数与三角剖分。",
+  "en_title": "Cutting Polygons in Half with Vanilla JS (No Pixel Counting, No Triangulation)",
+  "en_oneliner": "The developer of a daily browser game shares how to split polygons by area ratio in vanilla JavaScript, without pixel counting or triangulation."
+ },
+ "https://www.blendernation.com/2026/12/16/superhive-and-cg-cookie-launch-gift-cards-for-blender-artists": {
+  "zh_title": "Superhive 与 CG Cookie 推出面向 Blender 艺术家的礼品卡",
+  "zh_oneliner": "Superhive 与 CG Cookie 背后的团队推出了两种礼品卡，让用户可以把 Blender 工具与培训课程送给其他创作者。",
+  "en_title": "Superhive and CG Cookie Launch Gift Cards for Blender Artists",
+  "en_oneliner": "The team behind Superhive and CG Cookie has launched two gift card options for giving Blender tools and training to other artists."
  }
 }
