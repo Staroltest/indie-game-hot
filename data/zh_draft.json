@@ -59602,5 +59602,71 @@
   "zh_oneliner": "Vanillaware 将于 2027 年把《胧村正：Revenant Blades》再次复刻带回掌机，最新实机画面延续了其标志性的手绘美术。",
   "en_title": "Vanillaware's Upcoming Wii Remaster Continues To Shine In New Gameplay Footage",
   "en_oneliner": "Vanillaware returns to handhelds in 2027 with another remaster of Muramasa: Revenant Blades, and the latest gameplay footage keeps its signature hand-drawn art front and center."
+ },
+ "https://dev.to/silverpalacelab/building-a-4-locale-interactive-puzzle-safe-code-tracker-in-static-astro-with-zero-runtime-36l8": {
+  "zh_title": "用零运行时依赖的静态 Astro 构建四语言交互式谜题与保险箱密码追踪器",
+  "zh_oneliner": "作者分享为开放世界动作 RPG 的伴随站搭建四语言谜题与密码追踪页面的做法，主打静态生成、无运行时依赖，以控制体积与维护成本。",
+  "en_title": "Building a 4-Locale Interactive Puzzle & Safe-Code Tracker in Static Astro with Zero Runtime Dependencies",
+  "en_oneliner": "The author shares how they built a four-locale puzzle and safe-code tracker for an open-world action RPG companion site using static Astro with no runtime dependencies to keep it lean and maintainable."
+ },
+ "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust": {
+  "zh_title": "《十字军之王3》更新重写了总监用 AI 匆忙拼凑的“丝绸与白银”事件，但这还不足以挽回我的信任",
+  "zh_oneliner": "《十字军之王3》正在重做“丝绸与白银”扩展中被指由 AI 匆忙生成的事件文本，作者认为光靠事后修补还难以挽回玩家信任。",
+  "en_title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
+  "en_oneliner": "Crusader Kings 3 is rewriting Silk & Silver event text that was reportedly slapped together with AI, and the author argues that patching it after the fact is not enough to win back player trust."
+ },
+ "https://indiegamesplus.com/the-prying-glass-preview": {
+  "zh_title": "《The Prying Glass》让你体验被窥视的感觉",
+  "zh_oneliner": "这款独立游戏以网络窥视与隐私暴露为主题，把玩家置于被观看的不安处境中，借此探讨互联网阴暗面的恐怖感。",
+  "en_title": "‘The Prying Glass’ has you being watched",
+  "en_oneliner": "This indie game builds its horror around online voyeurism and exposed privacy, putting the player in the unsettling position of being watched."
+ },
+ "https://www.gcores.com/radios/221876": {
+  "zh_title": "未来已来，玩家将迎来春天还是冬天？ | 中国单机游戏30年-免费回（下）",
+  "zh_oneliner": "机核这期节目下半场继续回顾中国单机游戏三十年的关键故事与人物，并讨论玩家与行业接下来将面对的走向。",
+  "en_title": "The Future Is Here: Will Players Face Spring or Winter? | 30 Years of Chinese Single-Player Games, Free Episode (Part 2)",
+  "en_oneliner": "The second half of this Gcores episode continues its look back at key stories and figures from thirty years of Chinese single-player games and where players and the industry go next."
+ },
+ "https://www.gamesindustry.biz/what-would-you-get-rid-of-in-2027-to-make-the-games-industry-a-better-place-year-in-review": {
+  "zh_title": "为了让游戏行业在 2027 年变得更好，你会淘汰什么？ | 年度回顾",
+  "zh_oneliner": "GamesIndustry.biz 在年末回顾中邀请从业者反思：展望 2027 年，行业里哪些做法应该被舍弃，才能让环境变得更好。",
+  "en_title": "What would you get rid of in 2027 to make the games industry a better place? | Year in Review",
+  "en_oneliner": "In its year-in-review piece, GamesIndustry.biz asks practitioners what the industry should leave behind in 2027 to make it a better place to work."
+ },
+ "https://www.aiandgames.com/p/reflecting-on-2026-predictions-for": {
+  "zh_title": "回顾我对 2026 年游戏 AI 的预测 | 16/12/26",
+  "zh_oneliner": "作者回头检验自己此前对 2026 年游戏 AI 发展趋势的预测，复盘哪些判断基本命中、哪些偏离了实际走向。",
+  "en_title": "Reflecting on 2026 Predictions for AI in Games | 16/12/26",
+  "en_oneliner": "The author revisits their earlier predictions for AI in games in 2026, checking which calls broadly landed and which missed the mark."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage": {
+  "zh_title": "《侠盗猎车手6》不是在嘲弄“怪诞佛罗里达”，而是一封充满爱意的致敬",
+  "zh_oneliner": "文章认为《侠盗猎车手6》对佛罗里达怪诞文化的描绘并非嘲讽，而是充满爱意的致敬，并从预告中的人物与地点细节展开分析。",
+  "en_title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
+  "en_oneliner": "The piece argues that Grand Theft Auto 6 treats weird Florida culture not as mockery but as an affectionate homage, reading that tone from its characters and places."
+ },
+ "https://dev.to/selvi_8c5a58ec9c0f1eacac3/why-your-unity-webgl-or-godot-web-game-stalls-when-you-pack-it-into-an-android-app-30dd": {
+  "zh_title": "为什么把 Unity WebGL 或 Godot 网页游戏打包成 Android 应用时会卡住",
+  "zh_oneliner": "把网页版游戏直接套壳成 Android 应用看似省事，却常在启动或加载阶段卡死，文章剖析这类打包方式特有的失败原因。",
+  "en_title": "Why Your Unity WebGL or Godot Web Game Stalls When You Pack It Into an Android App",
+  "en_oneliner": "Wrapping a web build as an Android app looks like a shortcut, but it often stalls on launch or loading, and this post breaks down why that packaging route fails in specific ways."
+ },
+ "https://kenney.nl/assets/animated-characters-retro": {
+  "zh_title": "复古风动画角色",
+  "zh_oneliner": "Kenney 发布“动画角色”系列的复古风 3D 资源包，含 10 个文件，涵盖角色、僵尸、幸存者等题材，可直接用于游戏原型。",
+  "en_title": "Animated Characters Retro",
+  "en_oneliner": "Kenney releases a retro entry in its Animated Characters series, a 3D pack of 10 files covering characters, zombies and survivors for use in game prototypes."
+ },
+ "https://www.pcgamer.com/software/windows/finally-the-moment-weve-all-been-waiting-for-windows-11-gets-a-fresh-new-run-dialog-box": {
+  "zh_title": "终于等到了：Windows 11 换上了全新的“运行”对话框",
+  "zh_oneliner": "微软为 Windows 11 更新了沿用多年的“运行”对话框界面，PC Gamer 以调侃口吻报道了这一迟来的小改动。",
+  "en_title": "Finally, the moment we've all been waiting for: Windows 11 gets a fresh new Run dialog box",
+  "en_oneliner": "Microsoft has refreshed the long-standing Run dialog in Windows 11, a small late-arriving interface change that PC Gamer reports with tongue firmly in cheek."
+ },
+ "https://www.nintendolife.com/reviews/switch-eshop/raider-kid-and-the-ruby-chest": {
+  "zh_title": "迷你评测：《Raider Kid and the Ruby Chest》（Switch）——一款出色的 GBC 风格“微型类银河战士恶魔城”",
+  "zh_oneliner": "评测认为这款 Switch 上的 GBC 风格微型类银河战士恶魔城游戏完成度很高，主角在神庙探险中展开紧凑的探索冒险。",
+  "en_title": "Mini Review: Raider Kid And The Ruby Chest (Switch) - A Winning GBC-Style 'Microvania'",
+  "en_oneliner": "The review praises this GBC-style microvania on Switch as a polished, compact exploration adventure set in a temple."
  }
 }
