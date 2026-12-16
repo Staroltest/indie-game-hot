@@ -59062,5 +59062,71 @@
   "zh_oneliner": "UNIGINE把Meshy的3D生成API做成引擎编辑器插件，帮助没有专职3D美术的小团队快速补齐场景道具。",
   "en_title": "Wrapping a 3D Generation API in a Game Engine Editor: How UNIGINE Built Its Meshy Plugin",
   "en_oneliner": "UNIGINE wrapped Meshy's 3D generation API into an editor plugin so small teams without a dedicated 3D artist can fill scenes with props."
+ },
+ "https://dev.to/polyforgeworks/how-to-fix-inverted-hull-outline-self-shadowing-build-dynamic-halftone-shaders-in-blender-53-5dae": {
+  "zh_title": "如何修复 Blender 5.3 EEVEE 中反转外壳描边的自阴影并打造动态半调着色器",
+  "zh_oneliner": "教程讲解用 Solidify 修改器做动漫风描边时自阴影问题的修复方法，并延伸到动态半调着色器的搭建，适合做卡通渲染的独立开发者参考。",
+  "en_title": "How to Fix Inverted-Hull Outline Self-Shadowing & Build Dynamic Halftone Shaders in Blender 5.3 EEVEE",
+  "en_oneliner": "A tutorial on fixing self-shadowing when building anime-style outlines with the Solidify modifier, extending into dynamic halftone shaders for indie developers working on toon rendering."
+ },
+ "https://dev.to/zane_5f4755a11fbe2755438a/2026-twitch-discord-animated-emote-export-guide-fixing-the-256kb-cap-dark-mode-green-halos-and-510": {
+  "zh_title": "2026 Twitch 与 Discord 动态表情导出指南：解决 256KB 上限、深色模式绿边与 28px GIF 模糊",
+  "zh_oneliner": "指南针对动态表情导出时常见的体积超限、深色背景下出现绿边和缩小后模糊三个问题给出处理办法，适合为直播与社区制作表情的创作者。",
+  "en_title": "2026 Twitch & Discord Animated Emote Export Guide: Fixing the 256KB Cap, Dark-Mode Green Halos, and Blurry 28px GIFs",
+  "en_oneliner": "A guide tackling three common animated emote export problems — file size caps, green halos on dark backgrounds, and blurriness at small sizes — for creators making emotes for streams and communities."
+ },
+ "https://www.gcores.com/articles/223582": {
+  "zh_title": "史上最萌像素塔防游戏《遗物守护者》DLC「至高天余烬」今日上线",
+  "zh_oneliner": "国产像素塔防《遗物守护者》推出新 DLC「至高天余烬」，这款以主控角色拉拽敌人、跳舞赚钱等搞怪机制见长且口碑不俗的作品迎来新内容。",
+  "en_title": "Adorable Pixel Tower Defense Relic Guardian Launches DLC Embers of the Highest Heaven Today",
+  "en_oneliner": "Chinese pixel tower defense game Relic Guardian has launched its new DLC, adding fresh content to the well-received title known for quirky mechanics like dragging enemies and dancing for money."
+ },
+ "https://80.lv/articles/epic-coo-says-ai-could-build-a-game-like-gta-6-game-in-months": {
+  "zh_title": "Epic 首席运营官称 AI 能在数月内做出一款《GTA 6》级别的游戏",
+  "zh_oneliner": "Epic 高管 Daniel Vogel 认为 AI 可承担游戏开发的大部分流程、人类专注打磨乐趣，CEO Tim Sweeney 也认同这一趋势只是时间问题。",
+  "en_title": "Epic COO Says AI Could Build a Game Like GTA 6 Game in Months",
+  "en_oneliner": "Epic executive Daniel Vogel believes AI could handle much of the development process while humans focus on honing the fun, a view CEO Tim Sweeney shares as only a matter of time."
+ },
+ "https://www.gcores.com/articles/223584": {
+  "zh_title": "TGA最佳配乐与音乐，为什么它能拿下？| 玩的核WonderCores",
+  "zh_oneliner": "文章拆解《佛罗里达打工记：杰与露》在 TGA 拿下最佳配乐的原因，分析其电台收录曲、原创歌曲与原创配乐三套音乐系统如何配合。",
+  "en_title": "Why Did It Win TGA Best Score and Music? | WonderCores",
+  "en_oneliner": "An analysis of why a Florida-set game won Best Score and Music at TGA, examining how its radio licensed tracks, original songs, and original score work together."
+ },
+ "https://dev.to/volutiontech/i-split-16000-steam-reviews-by-playtime-players-under-2-hours-are-far-harsher-2hae": {
+  "zh_title": "我按游玩时长拆分了 16000 条 Steam 评价，玩不足 2 小时的玩家严厉得多",
+  "zh_oneliner": "作者抓取八款游戏各 2000 条最新 Steam 评价并按游玩时长分组，揭示总好评率背后短时玩家评价明显更苛刻的现象。",
+  "en_title": "I split 16,000 Steam reviews by playtime. Players under 2 hours are far harsher.",
+  "en_oneliner": "The author pulled the newest 2,000 Steam reviews from each of eight games and grouped them by playtime, revealing that short-session players rate far more harshly than the headline positive percentage suggests."
+ },
+ "https://dev.to/tahirtechtools/tuning-embeddium-chunk-loading-and-ram-for-smoother-minecraft-35ge": {
+  "zh_title": "调优 Embeddium 区块加载与内存，让 Minecraft 更流畅",
+  "zh_oneliner": "文章讲解如何调整 Embeddium 的区块加载与内存设置，缓解进入新地形或高速移动时的卡顿。",
+  "en_title": "Tuning Embeddium Chunk Loading and RAM for Smoother Minecraft",
+  "en_oneliner": "A guide to adjusting Embeddium chunk loading and memory settings to reduce stutter when entering new terrain or moving at speed in Minecraft."
+ },
+ "https://dev.to/oker_j_6e75e2f13f4a93228e/building-colormatchingart-a-free-browser-paint-mixing-game-with-daily-5-challenges-mh3": {
+  "zh_title": "打造 ColorMatching.art：一款带每日 5 关挑战的免费浏览器调色游戏",
+  "zh_oneliner": "开发者分享其免费浏览器调色解谜游戏的上线历程，游戏以每日五道挑战为核心玩法。",
+  "en_title": "Building ColorMatching.art: A Free Browser Paint-Mixing Game with Daily 5 Challenges",
+  "en_oneliner": "A developer shares the launch story of a free browser paint-mixing puzzle game built around five daily challenges."
+ },
+ "https://www.youxituoluo.com/535156.html": {
+  "zh_title": "星辰无双濮冠楠：AI 时代单机游戏最后的船票",
+  "zh_oneliner": "星辰无双濮冠楠借《时空低语》预告片发布后的反馈，谈 AI 时代单机游戏的处境与团队的选择。",
+  "en_title": "Pu Guannan of Xingchen Wushuang: The Last Ticket for Single-Player Games in the AI Era",
+  "en_oneliner": "Pu Guannan of Xingchen Wushuang reflects on feedback to the Whispers of Time trailer and discusses the position of single-player games in the AI era."
+ },
+ "https://www.yystv.cn/p/14760": {
+  "zh_title": "《BeamNG.drive》0.41 版本更新，驶入凛冬！现已登陆 Steam 与 PS5！",
+  "zh_oneliner": "《BeamNG.drive》0.41 免费更新上线 Steam 与 PS5，新增雪山地图北喀斯喀特与越野车 Hirochi Starlander 等内容。",
+  "en_title": "BeamNG.drive 0.41 Update Drives Into Winter, Now on Steam and PS5",
+  "en_oneliner": "BeamNG.drive's free 0.41 update is live on Steam and PS5, adding the snowy North Cascades map and the Hirochi Starlander off-road vehicle."
+ },
+ "https://www.yystv.cn/p/14761": {
+  "zh_title": "动作迷别错过！《黑神话：悟空》《影之刃零》齐聚星图游戏嘉年华",
+  "zh_oneliner": "2026 星图游戏嘉年华将于 12 月 18 日至 20 日在上海举办，《黑神话：悟空》与《影之刃零》两款国产动作游戏将设展区亮相。",
+  "en_title": "Action Fans, Take Note: Black Myth: Wukong and Phantom Blade Zero Head to the Star Map Game Carnival",
+  "en_oneliner": "The 2026 Star Map Game Carnival runs December 18 to 20 in Shanghai, with exhibition areas for Chinese action games Black Myth: Wukong and Phantom Blade Zero."
  }
 }
