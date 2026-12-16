@@ -60274,5 +60274,29 @@
   "zh_oneliner": "这款本地合作派对游戏的试玩版加入了新手教程与多显示器分屏，最多支持 9 名玩家同屏。",
   "en_title": "UnderForged Demo Update and New Trailer",
   "en_oneliner": "The couch co-op party game demo adds a tutorial system and multi-monitor split screen for up to nine players."
+ },
+ "https://dev.to/almirgames/how-i-generate-random-mini-golf-holes-that-are-always-playable-2ech": {
+  "zh_title": "我如何生成永远可玩的随机迷你高尔夫球洞",
+  "zh_oneliner": "一位开发者分享为浏览器迷你高尔夫无尽模式做程序化关卡生成的经验，核心是保证每个随机球洞都能被打完。",
+  "en_title": "How I generate random mini golf holes that are always playable",
+  "en_oneliner": "A developer shares how procedural generation for an endless browser mini golf mode guarantees every random hole stays completable."
+ },
+ "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game": {
+  "zh_title": "等《上古卷轴6》期间，Skyrim 最佳模仿者的开发商又做出了一款全新游戏",
+  "zh_oneliner": "《Tainted Grail》团队公布新作《Tainted Grail: A King Foretold》，计划明年发售。",
+  "en_title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+  "en_oneliner": "The Tainted Grail team has announced a new game, Tainted Grail: A King Foretold, due out next year."
+ },
+ "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty": {
+  "zh_title": "《Big Walk》的 Jake Strasser 谈 PC Gamer 2026 年度游戏的制作",
+  "zh_oneliner": "House House 的 Jake Strasser 回顾《Big Walk》中 nubbins 的由来，并谈到工作室接下来的计划。",
+  "en_title": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
+  "en_oneliner": "House House's Jake Strasser looks back at where Big Walk's nubbins came from and what the studio plans next."
+ },
+ "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom": {
+  "zh_title": "《Pragmata》销量已超 300 万份，Capcom 的火热势头仍在延续",
+  "zh_oneliner": "Capcom 宣布动作冒险游戏《Pragmata》自今年 4 月发售以来销量已突破 300 万份。",
+  "en_title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
+  "en_oneliner": "Capcom says its action-adventure Pragmata has sold more than three million copies since launching in April."
  }
 }
