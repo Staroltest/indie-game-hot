@@ -60298,5 +60298,41 @@
   "zh_oneliner": "Capcom 宣布动作冒险游戏《Pragmata》自今年 4 月发售以来销量已突破 300 万份。",
   "en_title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
   "en_oneliner": "Capcom says its action-adventure Pragmata has sold more than three million copies since launching in April."
+ },
+ "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards": {
+  "zh_title": "报道：星球大战重制版预告片泄露后，The Game Awards 曾索要费用才保留其播出",
+  "zh_oneliner": "《星球大战：旧共和国武士》重制版原定在 The Game Awards 首曝，泄露险些让预告片被撤下，发行方不得不争取将其放回节目。",
+  "en_title": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
+  "en_oneliner": "The Star Wars: Knights of the Old Republic remake was meant to debut at The Game Awards, but a leak nearly got its trailer pulled and the publisher had to argue to get it back in the show."
+ },
+ "https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero": {
+  "zh_title": "Playdate 补货并重新推出，罕见降价的同时新增八款游戏",
+  "zh_oneliner": "带摇柄的掌机 Playdate 由 Panic 宣布补货、重启销售并下调价格，同时为 Season Zero 带来八款新游戏。",
+  "en_title": "The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games",
+  "en_oneliner": "Panic is restocking and relaunching its crank handheld Playdate at a lower price, alongside eight new games for Season Zero."
+ },
+ "https://www.eurogamer.net/marathon-free-starter-edition-reveal": {
+  "zh_title": "Bungie 公布《Marathon》免费入门版，明年推出以降低新玩家门槛",
+  "zh_oneliner": "Bungie 宣布为撤离射击游戏《Marathon》推出免费入门版，希望让新人更容易入坑，也为表现挣扎的游戏再添一把力。",
+  "en_title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+  "en_oneliner": "Bungie has announced a free starter edition for its extraction shooter Marathon, aiming to lower the barrier for newcomers and give the struggling game a second wind."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/juicy-60-fps-particle-explosions-in-10-lines-of-canvas-js-ai-prompts-4k25": {
+  "zh_title": "用 10 行 Canvas JS 加 AI 提示词做出 60 FPS 爆汁粒子爆炸",
+  "zh_oneliner": "文章主张用现代 HTML5 Canvas 优化和简洁写法实现粒子效果，避免为网页游戏引入臃肿的渲染库。",
+  "en_title": "Juicy 60 FPS Particle Explosions in 10 Lines of Canvas JS + AI Prompts",
+  "en_oneliner": "The post argues for using modern HTML5 Canvas optimizations and concise code patterns for particle effects, instead of bloating web games with heavy rendering libraries."
+ },
+ "https://dev.to/arthur_guilherme_bde137d0/why-a-frame-time-profiler-ranks-two-30-ms-frames-above-a-40-ms-spike-3hia": {
+  "zh_title": "为什么帧时间分析器会把两个 30 毫秒帧排在 40 毫秒尖峰之前",
+  "zh_oneliner": "作者在做驾驶游戏时想从长 CSV 捕获中快速定位值得回放的片段，并指出只按单帧时间排序会漏掉连续卡顿这类情况。",
+  "en_title": "Why a frame-time profiler ranks two 30 ms frames above a 40 ms spike",
+  "en_oneliner": "While building a driving game, the author wanted to jump from a long CSV capture to moments worth replaying, and notes that sorting single frame times misses cases like back-to-back hitches."
+ },
+ "https://nordicgame.com/vo-hohoho-te-its-christmas-at-the-nordic-game-trailer-park": {
+  "zh_title": "Nordic Game Trailer Park 迎来圣诞投票季",
+  "zh_oneliner": "Nordic Game 邀请玩家从 Trailer Park 前六期共 30 款游戏中投票选出最爱，活动带上了圣诞主题。",
+  "en_title": "Vo-hohoho-te! It’s Christmas at the Nordic Game Trailer Park!",
+  "en_oneliner": "Nordic Game invites players to vote for a favourite among the 30 games from the first six editions of its Trailer Park, in a Christmas-themed round."
  }
 }
