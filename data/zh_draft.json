@@ -60160,5 +60160,65 @@
   "zh_oneliner": "这款手机游戏主打在恰到好处的瞬间点击暂停，收录了一千多个关卡，已在 Google Play 免费上架。",
   "en_title": "Can You Stop It at the Perfect Moment? Perfect Pause: Timing Master Turns the Viral Pause Challenge Into 1000+ Levels",
   "en_oneliner": "This mobile game is built around tapping pause at exactly the right moment across more than 1,000 levels, free on Google Play."
+ },
+ "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced": {
+  "zh_title": "《星际公民》衍生作 Squadron 42 终定发售日，距首次公布已近十五年",
+  "zh_oneliner": "历经多次延期且功能完成已三年，这款集结众多明星阵容的单人游戏终于公布发售时间，长线开发的成本与节奏值得独立团队引以为戒。",
+  "en_title": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
+  "en_oneliner": "After many delays and three years since reaching feature complete, the star-studded single-player game finally has a release date, a reminder of the cost and pacing risks of very long development cycles."
+ },
+ "https://dev.to/zoomygames/one-bad-call-froze-our-physics-world-for-good-fuzzing-rapier-panics-in-a-browser-ragdoll-game-2cok": {
+  "zh_title": "一次错误调用冻住整个物理世界：为浏览器布娃娃游戏对 Rapier 做模糊测试",
+  "zh_oneliner": "开发者复盘浏览器布娃娃沙盒中 Rapier 物理引擎的崩溃问题，分享如何用模糊测试定位会让物理世界永久卡死的异常调用。",
+  "en_title": "One bad call froze our physics world for good: fuzzing Rapier panics in a browser ragdoll game",
+  "en_oneliner": "A developer recounts Rapier physics crashes in a browser ragdoll sandbox and shares how fuzzing helped pinpoint the bad call that could freeze the physics world for good."
+ },
+ "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online": {
+  "zh_title": "成就解锁：Fiesta Online 登陆 Xbox 背后的故事",
+  "zh_oneliner": "文章回顾这款运营多年的网游从 Roumen 小镇起步的历程，以及它如今登陆 Xbox 平台的来龙去脉。",
+  "en_title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
+  "en_oneliner": "The piece looks back on the long-running online game's journey from the town of Roumen to its arrival on Xbox."
+ },
+ "https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative": {
+  "zh_title": "2027 年预计超 5000 万部智能手机将用上翻新内存，PC 玩家或能间接受益",
+  "zh_oneliner": "内存供应趋紧下厂商转向翻新颗粒的趋势，可能缓解整体内存压力，对关注硬件成本的开发者与 PC 玩家都有参考价值。",
+  "en_title": "Over 50 million smartphones are forecast to get refurbished memory in 2027, and here's hoping us PC gamers benefit from the initiative",
+  "en_oneliner": "As memory supply tightens, manufacturers turning to refurbished chips could ease overall pressure, a trend worth watching for developers and PC players concerned about hardware costs."
+ },
+ "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada": {
+  "zh_title": "Blackbird Interactive 超过 160 名员工加入 CWA Canada 工会",
+  "zh_oneliner": "《Hardspace: Shipbreaker》开发商的员工集体加入工会，反映游戏行业劳工组织化趋势仍在延续。",
+  "en_title": "More than 160 Blackbird Interactive workers unionize with CWA Canada",
+  "en_oneliner": "Workers at the Hardspace: Shipbreaker developer have unionized, continuing the broader trend of labor organizing across the games industry."
+ },
+ "https://dev.to/erol4/carcassonne-puzzles-20c8": {
+  "zh_title": "Carcassonne 残局谜题解析",
+  "zh_oneliner": "作者用只剩一块板块与一个随从的残局设问，拆解桌游计分规则下的最优落子思路，对规则设计有参考价值。",
+  "en_title": "Carcassonne puzzles",
+  "en_oneliner": "Endgame puzzles with one tile and one follower left explore optimal placement under the board game's scoring rules, a useful lens on rules design."
+ },
+ "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak": {
+  "zh_title": "据报 The Game Awards 在《星球大战：旧共和国武士》重制版提前泄露后向发行商索要预告片席位费用",
+  "zh_oneliner": "重制版在颁奖典礼上的再度亮相因提前泄露横生波折，报道披露了大型展会预告席位背后的商业博弈。",
+  "en_title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
+  "en_oneliner": "The remake's return at the awards show was complicated by an early leak, with reporting shedding light on the commercial bargaining behind big showcase trailer slots."
+ },
+ "https://unity.com/blog/design-recognizable-video-game-characters": {
+  "zh_title": "如何为你的游戏设计有辨识度的角色",
+  "zh_oneliner": "Unity 官方教程从剪影、形状、色彩、比例与动作入手，讲解角色辨识度的基本功，以及如何把现成角色改出自己的风格。",
+  "en_title": "How to design a recognizable character for your video game",
+  "en_oneliner": "A Unity tutorial covering silhouette, shape, color, proportion and movement, plus how to make a ready-made character your own."
+ },
+ "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment": {
+  "zh_title": "《巫师4》游戏总监遗憾 Iorveth 未在《巫师3》登场，因契合当下时刻让他在续作回归",
+  "zh_oneliner": "开发团队谈老角色回归的叙事考量，展示续作如何把粉丝期待与新故事的主题需求对齐。",
+  "en_title": "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'",
+  "en_oneliner": "The team discusses the narrative thinking behind bringing back a fan-favorite character, aligning audience expectations with the new story's themes."
+ },
+ "https://dev.to/kargut/from-python-gifs-to-a-browser-game-fly-a-drone-through-a-3d-fractal-by-touch-typing-38f6": {
+  "zh_title": "从 Python GIF 到浏览器游戏：靠盲打键盘驾驶无人机穿越 3D 分形",
+  "zh_oneliner": "作者把分形渲染从离线 GIF 搬进浏览器实时游戏，分享在每帧 16.7 毫秒预算内、无引擎实现 3D 分形飞行的经验。",
+  "en_title": "From Python GIFs to a browser game: fly a drone through a 3D fractal by touch typing",
+  "en_oneliner": "Moving fractal rendering from offline GIFs into a real-time browser game, with notes on fitting 3D fractal flight into a 16.7 millisecond frame budget without an engine."
  }
 }
