@@ -59554,5 +59554,53 @@
   "zh_oneliner": "Keychron 警告其 Launcher 在 12 月 5 日至 9 日期间提供的下载可能已被篡改，Keychron Assist 与 QMK Toolbox 均可能受影响，提醒用户谨慎对待外设网页工具。",
   "en_title": "Downloads from Keychron Launcher 'may not have been genuine' between 5–9 December – now I've unlocked a new fear for keyboard and mouse web apps",
   "en_oneliner": "Keychron has warned that downloads served by its Launcher between 5 and 9 December may have been compromised, potentially affecting Keychron Assist and QMK Toolbox and raising fresh concerns about peripheral web apps."
+ },
+ "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode": {
+  "zh_title": "1.0 上线大热后，Grinding Gear 调整《流放之路2》问题较多的暗影与决斗者职业，并重平衡征服者联赛模式",
+  "zh_oneliner": "正式版发布不到一周，开发团队就着手修正两个职业的表现，并调整这个玩法另类的策略模式，值得关注大作上线后快速迭代的节奏。",
+  "en_title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode",
+  "en_oneliner": "Less than a week after the full release, the team is already fixing two underperforming classes and rebalancing its unconventional strategy mode, a good example of fast post-launch iteration."
+ },
+ "https://80.lv/articles/former-disney-animator-launches-web-based-2d-animation-app": {
+  "zh_title": "前迪士尼动画师推出网页版 2D 动画应用",
+  "zh_oneliner": "这款名为 PaperPop 的浏览器工具主打手绘动画创作，且明确不加入生成式 AI 功能。",
+  "en_title": "Former Disney Animator Launches Web-Based 2D Animation App",
+  "en_oneliner": "The browser-based tool PaperPop focuses on hand-drawn animation and deliberately includes no generative AI features."
+ },
+ "https://dev.to/ramniwas_saharan/watchcoins-and-loot-hub-two-small-android-apps-and-why-rewards-belong-in-cloud-functions-3jhh": {
+  "zh_title": "WatchCoins 与 Loot Hub：两款小型 Android 应用，以及奖励逻辑为何应放在 Cloud Functions",
+  "zh_oneliner": "作者复盘两款带虚拟金币的应用，分享为何奖励逻辑更适合放在服务端云函数中处理。",
+  "en_title": "WatchCoins and Loot Hub: two small Android apps, and why rewards belong in Cloud Functions",
+  "en_oneliner": "The author looks back on two apps with virtual coins and explains why reward logic is better handled in server-side cloud functions."
+ },
+ "https://dev.to/gogashare/your-mcp-servers-toolslist-might-be-463kb-measure-it-before-you-connect-an-agent-ff7": {
+  "zh_title": "你的 MCP 服务器 tools/list 可能有 463KB——接入智能体前先量一量",
+  "zh_oneliner": "工具描述本身也要占用上下文成本，文章提醒开发者在连接智能体前先测清工具清单的体积。",
+  "en_title": "Your MCP server's tools/list might be 463KB — measure it before you connect an agent",
+  "en_oneliner": "Tool descriptions carry a context cost of their own, so developers should measure their tool list before connecting an agent."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments": {
+  "zh_title": "《魔兽世界：Forever》将继续削弱“贵得离谱”的团队副本，昂贵消耗品也可能再调整",
+  "zh_oneliner": "官方承认上线时副本难度定得过高，后续还会下调成本，算是长线运营中快速纠偏的例子。",
+  "en_title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
+  "en_oneliner": "The team admits raid difficulty was set too high at launch and plans further cost reductions, a quick course correction in live operations."
+ },
+ "https://www.pocketgamer.biz/start-networking-today-meettomatch-is-live-for-pg-connects-london-2027": {
+  "zh_title": "现在就开始约人！MeetToMatch 已为 PG Connects London 2027 上线",
+  "zh_oneliner": "这场 2027 年 1 月 18 至 19 日举行的行业会议已开放线上约谈平台，参会者可提前安排商务会面。",
+  "en_title": "Start networking today! MeetToMatch is LIVE for PG Connects London 2027",
+  "en_oneliner": "The industry event running January 18 to 19, 2027 has opened its online meeting platform so attendees can arrange business meetings in advance."
+ },
+ "https://mobilegamer.biz/ai-is-helping-puzzle-specialist-mag-take-more-shots-on-goal": {
+  "zh_title": "AI 正帮助益智游戏专家 MAG“多投几次篮”",
+  "zh_oneliner": "这家公司以往每年做五到六个概念已算高产，仅第四季度就同时测试了六款新游戏，AI 明显加快了试错速度。",
+  "en_title": "AI is helping puzzle specialist MAG take ‘more shots on goal’",
+  "en_oneliner": "Five to six concepts a year used to be a high pace for the studio, yet it tested six new games in the fourth quarter alone as AI speeds up experimentation."
+ },
+ "https://www.nintendolife.com/news/2026/12/vanillawares-upcoming-wii-remaster-continues-to-shine-in-new-gameplay-footage": {
+  "zh_title": "Vanillaware 即将推出的 Wii 游戏复刻版在新实机画面中依旧亮眼",
+  "zh_oneliner": "Vanillaware 将于 2027 年把《胧村正：Revenant Blades》再次复刻带回掌机，最新实机画面延续了其标志性的手绘美术。",
+  "en_title": "Vanillaware's Upcoming Wii Remaster Continues To Shine In New Gameplay Footage",
+  "en_oneliner": "Vanillaware returns to handhelds in 2027 with another remaster of Muramasa: Revenant Blades, and the latest gameplay footage keeps its signature hand-drawn art front and center."
  }
 }
