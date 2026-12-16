@@ -59338,5 +59338,41 @@
   "zh_oneliner": "纽约游戏奖公布 2027 年提名名单，《GTA 6》在六个类别中获得八项提名。",
   "en_title": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027",
   "en_oneliner": "The New York Game Awards announced its 2027 nominees, with GTA 6 earning eight nominations across six categories."
+ },
+ "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions": {
+  "zh_title": "《火焰纹章：Fortunes Weave》第二波 Expansion Pass 更新上线，可借强大神明之力但有限制",
+  "zh_oneliner": "Nintendo 随 1.2.0 版推出的第二波扩展内容已上线，玩家可借助神明助战，但使用方式附带额外条件。",
+  "en_title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
+  "en_oneliner": "Nintendo's second wave of expansion content, arriving with version 1.2.0, lets players call on divine aid in battle, though with extra conditions attached."
+ },
+ "https://dev.to/david_gao_04307f5e5d33650/shipping-60fps-daily-browser-puzzles-without-a-frontend-framework-deterministic-utc-seeds-26p7": {
+  "zh_title": "不用前端框架做出 60fps 每日浏览器谜题：确定性 UTC 种子、零 CLS 布局与纯 HTML5",
+  "zh_oneliner": "作者分享了用纯 HTML5 搭建每日谜题目录的做法，靠确定性种子保证全球同题，并把布局偏移压到零以保持流畅。",
+  "en_title": "Shipping 60fps Daily Browser Puzzles Without a Frontend Framework: Deterministic UTC Seeds, Zero-CLS Layouts, and Pure HTML5",
+  "en_oneliner": "The author shares how a daily puzzle catalog was built in pure HTML5, using deterministic seeds so everyone gets the same puzzle and zero layout shift to keep it smooth."
+ },
+ "https://dev.to/treamz/an-ai-game-master-that-cant-fudge-the-dice-dicelore-43ii": {
+  "zh_title": "一个不能偷改骰子结果的 AI 游戏主持人：Dicelore",
+  "zh_oneliner": "Dicelore 是款靠打字推进的 iPhone 桌面角色扮演游戏，AI 主持人负责叙事，但掷骰结果不受其操控。",
+  "en_title": "An AI game master that can't fudge the dice: Dicelore",
+  "en_oneliner": "Dicelore is a text-driven tabletop role-playing game for iPhone where an AI game master narrates the story but cannot manipulate dice outcomes."
+ },
+ "https://dev.to/david_gao_04307f5e5d33650/shipping-60fps-daily-browser-puzzles-without-a-frontend-framework-deterministic-utc-seeds-5d93": {
+  "zh_title": "不用前端框架做出 60fps 每日浏览器谜题：确定性 UTC 种子、零 CLS 布局与纯 HTML5",
+  "zh_oneliner": "作者分享了用纯 HTML5 搭建每日谜题目录的做法，靠确定性种子保证全球同题，并把布局偏移压到零以保持流畅。",
+  "en_title": "Shipping 60fps Daily Browser Puzzles Without a Frontend Framework: Deterministic UTC Seeds, Zero-CLS Layouts, and Pure HTML5",
+  "en_oneliner": "The author shares how a daily puzzle catalog was built in pure HTML5, using deterministic seeds so everyone gets the same puzzle and zero layout shift to keep it smooth."
+ },
+ "https://dev.to/jisungstudio/every-steam-capsule-size-you-need-in-2026-free-browser-previewer-47g": {
+  "zh_title": "2026 年你需要的所有 Steam 胶囊图尺寸 + 免费浏览器预览工具",
+  "zh_oneliner": "文章汇总了 Steam 商店各位置胶囊图的精确尺寸，并附一个可在浏览器里预览缩略图效果的免费工具。",
+  "en_title": "Every Steam Capsule Size You Need in 2026 + Free Browser Previewer",
+  "en_oneliner": "This post collects the exact capsule image sizes Steam requires across its store placements, plus a free browser tool for previewing how thumbnails will look."
+ },
+ "https://dev.to/julianneagu/everyone-can-build-games-with-ai-but-who-will-get-paid-oho": {
+  "zh_title": "37 亿玩家如今都能用 AI 做游戏：他们在 2027 年需要的 5 项技能",
+  "zh_oneliner": "文章认为 AI 工具正让普通玩家也能做游戏，但安全、发行与变现等技能将决定谁能真正靠作品赚钱。",
+  "en_title": "3.7 Billion Gamers Can Now Build Games With AI: 5 Skills They'll Need in 2027",
+  "en_oneliner": "The post argues that AI tools are letting ordinary players build games, but skills around security, launching, and monetization will decide who actually earns from them."
  }
 }
