@@ -59236,5 +59236,29 @@
   "zh_oneliner": "2027 微信公开课 PRO 小游戏专场将于 1 月 7 日在广州举办，适逢小游戏第十年，将分享生态最新进展，报名已开启。",
   "en_title": "Registration open for the 2027 WeChat Open Class PRO mini-game session",
   "en_oneliner": "The 2027 WeChat Open Class PRO mini-game session runs January 7 in Guangzhou, marking ten years of mini-games with ecosystem updates and open registration."
+ },
+ "https://www.indiedb.com/games/trumpets-of-war/news/developer-diary-1-what-were-building": {
+  "zh_title": "开发日志 #1：我们在做什么",
+  "zh_oneliner": "《Trumpets of War》首篇开发日志介绍了其 1500 至 1800 年背景的 4X 大战略地图、重甲骑士与法式战斗队形，并预告了即将开启的试玩测试。",
+  "en_title": "Developer Diary #1: What We're Building",
+  "en_oneliner": "The first Trumpets of War dev diary introduces its 1500–1800 4X grand strategy map, armored Knights and French battle formations, and teases upcoming playtesting."
+ },
+ "https://www.indiedb.com/games/santa-pala/news/santa-pala-building-a-bahay-kubo-the-real-way": {
+  "zh_title": "Santa Pala：按真实工序建造一座 bahay kubo",
+  "zh_oneliner": "温馨建造游戏《Santa Pala》把首座住所的搭建拆成真实木匠的施工顺序，让玩家在稻田环绕的村落里亲手完成这座菲律宾传统竹屋。",
+  "en_title": "Santa Pala: building a bahay kubo the real way",
+  "en_oneliner": "Cozy building game Santa Pala breaks its first home into a real carpenter's build order, letting players hand-build a traditional Filipino bahay kubo in a village among the rice fields."
+ },
+ "https://dev.to/ivan_sushkov/how-we-grow-a-fir-tree-with-real-needles-in-threejs-instancing-baked-light-no-models-2b69": {
+  "zh_title": "如何用 three.js 长出一棵带真实针叶的冷杉（实例化、烘焙光照、无模型）",
+  "zh_oneliner": "作者不用下载的树木模型或针叶贴图，而是从种子程序化生成枝条与针叶，并用实例化和烘焙的彩灯光照在浏览器里呈现一棵冷杉。",
+  "en_title": "How We Grow a Fir Tree with Real Needles in three.js (Instancing, Baked Light, No Models)",
+  "en_oneliner": "Instead of downloaded tree models or needle textures, the author grows branches and needles procedurally from a seed, using instancing and baked garland light to render a fir in the browser."
+ },
+ "https://dev.to/webworkstudio/ten-levels-one-mechanic-what-makes-a-tiny-skill-game-fair-instead-of-annoying-ndc": {
+  "zh_title": "十个关卡、一个机制：让小型技巧游戏公平而非恼人的诀窍",
+  "zh_oneliner": "一款只有拉弓射环核心玩法的十关小游戏，靠逐关引入环体缩小、漂移、风力、计时与纵向移动等变量，探讨单机制难度曲线如何保持公平。",
+  "en_title": "Ten levels, one mechanic: what makes a tiny skill game fair instead of annoying",
+  "en_oneliner": "A ten-level game built only around drawing a bow and landing arrows in a ring explores how a single-mechanic difficulty curve stays fair, introducing smaller rings, drift, wind, timers and vertical movement one at a time."
  }
 }
