@@ -59788,5 +59788,71 @@
   "zh_oneliner": "开发商 nWay 宣布停止运营，其《Power Rangers》两款游戏的在线服务将于年底关闭，又一家长寿手游工作室退场。",
   "en_title": "nWay to close after 15 years as Power Rangers games shut down",
   "en_oneliner": "Developer nWay will cease operations after 15 years, with its two Power Rangers games shutting down online services by year end."
+ },
+ "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games": {
+  "zh_title": "Cranky Watermelon 效仿 House House 等独立工作室，将《Boomerang Fu》从 Xbox 商店下架以声援 BDS 抵制",
+  "zh_oneliner": "独立工作室 Cranky Watermelon 宣布把派对游戏《Boomerang Fu》从 Xbox 商店下架，以实际行动声援针对微软的 BDS 抵制倡议。",
+  "en_title": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games",
+  "en_oneliner": "Indie studio Cranky Watermelon has delisted its party game Boomerang Fu from the Xbox store in solidarity with the BDS boycott campaign against Microsoft."
+ },
+ "https://dev.to/cometforge/cistern-lines-vs-cinder-stair-which-solo-pnp-should-you-print-first-216e": {
+  "zh_title": "《Cistern Lines》对比《Cinder Stair》：单人纸笔游戏先打印哪一款",
+  "zh_oneliner": "作者对比两款单人打印游玩游戏，认为售价 3 美元的《Cistern Lines》凭借骰子与管道谜题更值得优先入手。",
+  "en_title": "Cistern Lines vs Cinder Stair: Which Solo PnP Should You Print First?",
+  "en_oneliner": "The author compares two solo print-and-play games and recommends the $3 Cistern Lines first for its dice-and-pipes puzzle design."
+ },
+ "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this": {
+  "zh_title": "《吸血鬼幸存者》公布最终更新内容，开发组自嘲“傻到敢这样宣布”",
+  "zh_oneliner": "《吸血鬼幸存者》开发组揭晓了游戏的最终更新，并表示这次扩充内容之多已无需再藏着掖着。",
+  "en_title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
+  "en_oneliner": "The Vampire Survivors team has revealed the game's final update, saying the expansion packs in so much content there is no point hiding it."
+ },
+ "https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo": {
+  "zh_title": "沙特公共投资基金推出 Savvy Entertainment，EA 的 Andrew Wilson 出任 CEO",
+  "zh_oneliner": "沙特阿拉伯公共投资基金宣布成立 Savvy Entertainment，并任命 EA 首席执行官 Andrew Wilson 执掌这家新公司。",
+  "en_title": "PIF launches Savvy Entertainment with EA's Andrew Wilson as CEO",
+  "en_oneliner": "Saudi Arabia's Public Investment Fund has unveiled Savvy Entertainment, naming EA chief executive Andrew Wilson as CEO of the new company."
+ },
+ "https://www.nintendolife.com/news/2026/12/random-did-you-know-this-hyrule-castle-gate-secret-in-ocarina-of-time": {
+  "zh_title": "冷知识：你知道《时之笛》里海拉鲁城堡大门的这个秘密吗",
+  "zh_oneliner": "文章分享了《塞尔达传说：时之笛》中海拉鲁城堡大门处一个容易被玩家忽略的小秘密。",
+  "en_title": "Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?",
+  "en_oneliner": "The article highlights an easily missed secret at the Hyrule Castle gate in The Legend of Zelda: Ocarina of Time."
+ },
+ "https://mcvuk.com/business-news/industry-news-anzu-partners-with-geoedge-to-strengthen-ad-quality-safety-for-game-and-app-publishers": {
+  "zh_title": "Anzu 与 GeoEdge 合作，为游戏与应用发行商强化广告质量与安全",
+  "zh_oneliner": "游戏内广告公司 Anzu 与 GeoEdge 达成合作，由后者审查其各平台广告素材，帮助发行商提升广告质量与用户安全。",
+  "en_title": "[Industry news] Anzu Partners with GeoEdge to Strengthen Ad Quality & Safety for Game and App Publishers",
+  "en_oneliner": "In-game advertising firm Anzu has partnered with GeoEdge to review ad creatives across platforms and improve ad quality and user safety for publishers."
+ },
+ "https://gameworldobserver.com/2026/12/16/official-electronic-arts-and-savvy-games-group-announce-merger": {
+  "zh_title": "官方消息：Electronic Arts 与 Savvy Games Group 宣布合并",
+  "zh_oneliner": "Electronic Arts 与 Savvy Games Group 正式宣布合并，合并后的实体将以 Savvy Entertainment 的名义运营。",
+  "en_title": "Official: Electronic Arts and Savvy Games Group Announce Merger",
+  "en_oneliner": "Electronic Arts and Savvy Games Group have officially announced their merger, with the combined entity operating as Savvy Entertainment."
+ },
+ "https://dev.to/snauzkd/minecrafts-edge-of-the-world-was-a-math-bug-at-12550824-blocks-here-it-is-in-a-few-lines-of-38al": {
+  "zh_title": "《Minecraft》“世界边缘”源于 12,550,824 格处的数学 bug，几行代码即可复现",
+  "zh_oneliner": "文章用几行代码拆解旧版《Minecraft》远离出生点约 1255 万格后地形崩坏的原因，并给出自查同类问题的方法。",
+  "en_title": "Minecraft's \"edge of the world\" was a math bug at 12,550,824 blocks. Here it is in a few lines of code",
+  "en_oneliner": "The article explains in a few lines of code why terrain broke about 12.5 million blocks from spawn in old Minecraft, and how to test your own game for the same issue."
+ },
+ "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch": {
+  "zh_title": "玩家抱怨终局太难，《流放之路 2》开发组公布上线后修复计划",
+  "zh_oneliner": "面对玩家对终局难度过高的抱怨，《流放之路 2》开发组承认多处终局内容上线前平衡不足，修复将在未来几天陆续实装。",
+  "en_title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
+  "en_oneliner": "Responding to complaints that the endgame is too hard, the Path of Exile 2 team admits several endgame systems lacked balance attention before launch and says fixes will roll out over the coming days."
+ },
+ "https://80.lv/articles/this-pixel-art-mystery-game-turns-greek-folklore-into-puzzles": {
+  "zh_title": "这款像素风悬疑游戏把希腊民间传说做成了谜题",
+  "zh_oneliner": "像素悬疑游戏《The Liturgy of St. Mormó》让玩家在拥有灵视的民俗学者与能窃听对话的医学生之间切换视角解谜。",
+  "en_title": "This Pixel Art Mystery Game Turns Greek Folklore Into Puzzles",
+  "en_oneliner": "Pixel art mystery game The Liturgy of St. Mormó lets players switch between a folklorist with second sight and a medical student who can eavesdrop on conversations."
+ },
+ "https://aftermath.site/electronic-arts-savvy-pif": {
+  "zh_title": "EA 与 Savvy Games Group 合并",
+  "zh_oneliner": "EA 与 Savvy Games Group 宣布合并，新公司 Savvy Entertainment 将由 EA 首席执行官 Andrew Wilson 领导。",
+  "en_title": "EA And Savvy Games Group Merge",
+  "en_oneliner": "EA and Savvy Games Group are merging, with EA CEO Andrew Wilson set to lead the new company, Savvy Entertainment."
  }
 }
