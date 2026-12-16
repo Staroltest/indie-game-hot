@@ -60400,5 +60400,35 @@
   "zh_oneliner": "教程演示如何在浏览器里不用布尔 CSG，直接把 2D 平面图墙体拉伸成水密的 OBJ/MTL 网格，避免非流形碎面与法线翻转等问题。",
   "en_title": "Extruding 2D Floor Plans Into Watertight 3D Wavefront .OBJ and .MTL Meshes in TypeScript (Zero CSG)",
   "en_oneliner": "A tutorial on extruding 2D floor-plan walls directly into watertight OBJ/MTL meshes in the browser without boolean CSG, avoiding non-manifold slivers and flipped normals."
+ },
+ "https://dev.to/merutolabs/how-one-checkbox-in-unity-6-silently-doubles-your-texture-ram-plus-free-vram-calculator-oss-282b": {
+  "zh_title": "Unity 6 中一个勾选项如何悄悄让纹理内存翻倍（附免费 VRAM 计算器与开源校验工具）",
+  "zh_oneliner": "纹理导入设置里的 Read/Write Enabled 会让纹理在内存中保留双份副本，作者拆解了其原理，并附上免费的显存估算与开源校验工具帮你排查。",
+  "en_title": "How One Checkbox in Unity 6 Silently Doubles Your Texture RAM (Plus Free VRAM Calculator & OSS Validator)",
+  "en_oneliner": "The Read/Write Enabled texture import setting keeps a second copy of each texture in memory, and the author explains why, with a free VRAM estimator and an open-source validator to help you audit it."
+ },
+ "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027": {
+  "zh_title": "《Marathon》将于 2027 年初推出免费的「入门版」",
+  "zh_oneliner": "Bungie 计划在 2027 年 3 月随大型 Evolved 更新同步推出免费入门版，为这款撤离射击游戏降低新玩家的入场门槛。",
+  "en_title": "Marathon is getting a free 'Starter Edition' in early 2027",
+  "en_oneliner": "Bungie plans to launch a free Starter Edition in March 2027 alongside the major Evolved update, lowering the barrier for new players to try the extraction shooter."
+ },
+ "https://dev.to/scaleandleafpress/we-synthesised-180-game-sound-effects-with-code-instead-of-a-microphone-c0l": {
+  "zh_title": "我们用代码合成了 180 个游戏音效，没用麦克风",
+  "zh_oneliner": "小团队音效预算有限，作者选择用程序化合成批量生成 180 个音效，替代购买素材包或自己录音的传统做法。",
+  "en_title": "We synthesised 180 game sound effects with code instead of a microphone",
+  "en_oneliner": "With a small sound budget, the author generated 180 effects procedurally in code instead of buying asset packs or recording sounds by hand."
+ },
+ "https://www.indiedb.com/games/concubine/news/better-combat-smarter-companions-a-little-holiday-magic": {
+  "zh_title": "更爽的战斗、更聪明的伙伴，还有一点节日魔法！",
+  "zh_oneliner": "《Concubine》0.5.2 更新将于 12 月 17 日上线，带来战斗与伙伴 AI 的改进、过场演出强化和节日装饰，并预告了下一站 Nameless Pit。",
+  "en_title": "Better Combat, Smarter Companions & a Little Holiday Magic!",
+  "en_oneliner": "Concubine update 0.5.2 arrives December 17 with improved combat, smarter companion AI, enhanced cutscenes and festive decorations, plus a preview of the next area, Nameless Pit."
+ },
+ "https://www.indiedb.com/games/idle-throne-mmo/news/the-bard-the-mage-split-arrows-and-runes": {
+  "zh_title": "吟游诗人、法师职业拆分、箭矢与符文",
+  "zh_oneliner": "《Idle Throne MMO》迎来迄今最大的装备更新：新增吟游诗人与鲁特琴，法师拆分为元素使、附魔师和牧师，还加入箭矢弹药槽、符文与 139 件新物品。",
+  "en_title": "The Bard, the Mage Split, Arrows and Runes",
+  "en_oneliner": "Idle Throne MMO gets its biggest gear update yet, adding the Bard and lute, splitting the mage into Elementalist, Enchanter and Cleric, and introducing an arrow ammo slot, runes and 139 new items."
  }
 }
