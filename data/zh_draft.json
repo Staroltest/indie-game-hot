@@ -58750,5 +58750,35 @@
   "zh_oneliner": "腾讯推出 AI 工具《吐司》，主打让普通玩家用一句话生成小游戏，加入今年下半年科技巨头集体下注的 AI 造游戏风口。",
   "en_title": "Tencent adds another AI tool: Toast wants ordinary players to make games with one sentence",
   "en_oneliner": "Tencent's new AI tool Toast aims to let ordinary players generate mini-games from a single sentence, joining the big-tech rush into AI game creation."
+ },
+ "http://www.gamelook.com.cn/2026/12/608772": {
+  "zh_title": "冯骥直呼 Astra“惨绝人寰”，有人用 AI 12 小时做了款《赛博朋克2077》？",
+  "zh_oneliner": "OpenAI 新模型 Astra 发布两天后，一段 12 小时手搓赛博朋克 Demo 的演示引爆讨论，连冯骥都下场感叹，AI 做游戏的边界再次被推到台前。",
+  "en_title": "Feng Ji calls Astra 'utterly inhuman' as someone builds a Cyberpunk 2077-style demo with AI in 12 hours",
+  "en_oneliner": "Two days after OpenAI's new Astra model launched, a 12-hour hand-built Cyberpunk-style demo sparked heated debate, with Feng Ji himself weighing in on how far AI game creation can go."
+ },
+ "https://dev.to/polyforgeworks/how-to-fix-action-has-no-attribute-fcurves-in-blender-5x-slotted-actions-build-maya-style-55la": {
+  "zh_title": "修复 Blender 5.x 分层动作中“Action has no attribute fcurves”报错，并搭建 Maya 式动画层",
+  "zh_oneliner": "针对 Blender 5.x 新的分层动作 API 导致的 fcurves 报错，给出迁移旧动画管线脚本的修法，并顺带搭一套 Maya 风格的动画层工作流。",
+  "en_title": "How to Fix 'Action has no attribute fcurves' in Blender 5.x Slotted Actions & Build Maya-Style Animation Layers",
+  "en_oneliner": "A fix for the fcurves error caused by Blender 5.x's new slotted and layered action API, plus a way to build Maya-style animation layers on top of it."
+ },
+ "https://forum.cocos.org/t/topic/178430": {
+  "zh_title": "【开源】改 Cocos Studio 老项目不用再切 Windows 了：Mac 原生编辑器 CSD Studio，内置 AI Agent，支持导出 CSB 和 JSON",
+  "zh_oneliner": "一款开源的 Mac 原生 Cocos Studio 编辑器 CSD Studio，内置 AI Agent 并支持导出 CSB 与 JSON，让维护 Cocos2d-x 老项目的人不用再开 Windows 虚拟机改界面。",
+  "en_title": "[Open source] No more switching to Windows for old Cocos Studio projects: CSD Studio, a native Mac editor with a built-in AI agent and CSB/JSON export",
+  "en_oneliner": "CSD Studio is an open-source native Mac editor for Cocos Studio with a built-in AI agent and CSB and JSON export, so maintaining legacy Cocos2d-x projects no longer means booting a Windows VM just to tweak UI."
+ },
+ "https://www.youxituoluo.com/535153.html": {
+  "zh_title": "D2C 收入占比超 50%！第三方支付开放后，海外手游收入结构迎大变化",
+  "zh_oneliner": "第三方支付开放后，越来越多海外手游厂商把玩家引导到自建网页商店充值，个别厂商的 D2C 收入占比已反超应用商店，发行收入结构正在重构。",
+  "en_title": "D2C revenue passes 50%: overseas mobile game income shifts after third-party payments open up",
+  "en_oneliner": "With third-party payments opening up, more overseas mobile publishers are steering players to their own web stores, and for some D2C revenue now outweighs the app stores, reshaping how mobile games make money."
+ },
+ "http://www.gamelook.com.cn/2026/12/608803": {
+  "zh_title": "拳头参投工作室 Stratosphere 破产！四款游戏连续失败、无力回天",
+  "zh_oneliner": "拳头参投的 Stratosphere Games 在四款游戏连续失利后宣告破产，成为近期海外游戏公司密集倒牌的又一例，独立团队的容错空间再次被摆上台面。",
+  "en_title": "Riot-backed studio Stratosphere goes bankrupt after four consecutive game failures",
+  "en_oneliner": "Riot-backed Stratosphere Games has filed for bankruptcy after four straight flops, another entry in the recent wave of overseas studio closures and a reminder of how little margin for error small teams have."
  }
 }
