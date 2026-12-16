@@ -59530,5 +59530,29 @@
   "zh_oneliner": "Capcom 新 IP 卖出 300 万份，说明带新想法的原创作品依然有市场，不必只靠重制和续作。",
   "en_title": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
   "en_oneliner": "Capcom's new IP passing three million copies shows original games with fresh ideas still find an audience beyond remakes and sequels."
+ },
+ "https://www.rockpapershotgun.com/i-loved-mewgenics-so-much-i-made-a-feline-family-tree-that-crashed-my-computer": {
+  "zh_title": "我太爱 Mewgenics 了，做了张猫咪家谱，把电脑都弄崩了",
+  "zh_oneliner": "作者沉迷 Mewgenics 的猫咪繁育系统，试图梳理庞大的猫咪家族关系，结果家谱规模大到让电脑不堪重负。",
+  "en_title": "I loved Mewgenics so much, I made a feline family tree that crashed my computer",
+  "en_oneliner": "The author became so absorbed in Mewgenics' cat-breeding system that mapping the huge feline family tree overwhelmed their computer."
+ },
+ "https://dev.to/merutolabs/unity-6-cctv-anomaly-horror-sprite-sheet-vfx-free-browser-tool-horrorkit-v11-architecture-ce7": {
+  "zh_title": "Unity 6 CCTV 异常恐怖与精灵图特效：免费浏览器工具 + HorrorKit v1.1 架构",
+  "zh_oneliner": "一篇 Unity 6 恐怖游戏开发分享，拆解四路监控画面带来的 RenderTexture 性能瓶颈，并介绍免费浏览器工具与 HorrorKit v1.1 的架构做法。",
+  "en_title": "Unity 6 CCTV Anomaly Horror & Sprite Sheet VFX: Free Browser Tool + HorrorKit v1.1 Architecture",
+  "en_oneliner": "A Unity 6 horror development write-up breaking down the RenderTexture performance bottlenecks of a four-camera monitor setup, plus a free browser tool and the HorrorKit v1.1 architecture."
+ },
+ "https://www.pocketgamer.biz/schedule-time-pg-connects-london-2027-28-track-seminar-walkthrough": {
+  "zh_title": "排期时刻：PG Connects London 2027 二十八条研讨专场全解析",
+  "zh_oneliner": "PocketGamer.biz 梳理 PG Connects London 2027 的 28 条研讨专场安排，帮参会者提前规划这场年初游戏行业大会的行程。",
+  "en_title": "Schedule time: PG Connects London 2027 28-track seminar walkthrough",
+  "en_oneliner": "PocketGamer.biz walks through the 28 seminar tracks at PG Connects London 2027 to help attendees plan their schedule for the start-of-year games industry conference."
+ },
+ "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps": {
+  "zh_title": "Keychron Launcher 在 12 月 5 日至 9 日的下载“可能并非正版”——键盘鼠标网页应用让我多了一种新恐惧",
+  "zh_oneliner": "Keychron 警告其 Launcher 在 12 月 5 日至 9 日期间提供的下载可能已被篡改，Keychron Assist 与 QMK Toolbox 均可能受影响，提醒用户谨慎对待外设网页工具。",
+  "en_title": "Downloads from Keychron Launcher 'may not have been genuine' between 5–9 December – now I've unlocked a new fear for keyboard and mouse web apps",
+  "en_oneliner": "Keychron has warned that downloads served by its Launcher between 5 and 9 December may have been compromised, potentially affecting Keychron Assist and QMK Toolbox and raising fresh concerns about peripheral web apps."
  }
 }
