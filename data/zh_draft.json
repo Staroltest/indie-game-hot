@@ -60370,5 +60370,35 @@
   "zh_oneliner": "Nordic Game 宣布 Massive Entertainment 动画总监 Rohit Jindal 将担任 2027 年 5 月 25 日至 28 日 NG27 大会的主旨演讲嘉宾。",
   "en_title": "From Red Dead to 007: Animation Director Rohit Jindal Keynotes NG27",
   "en_oneliner": "Nordic Game has announced Massive Entertainment animation director Rohit Jindal as a keynote speaker for NG27, running 25–28 May 2027."
+ },
+ "https://dev.to/juegostudiosofficial/writing-an-ios-games-privacy-manifest-and-app-tracking-transparency-flow-a-checklist-for-uk-4gc8": {
+  "zh_title": "为 iOS 游戏编写隐私清单与 App Tracking Transparency 流程：英国开发者清单",
+  "zh_oneliner": "面向英国 iOS 游戏开发者的合规清单，梳理 Apple 隐私清单、跟踪授权与 App Store 隐私标签，以及英国数据保护要求如何同时落到上架流程里。",
+  "en_title": "Writing an iOS Game's Privacy Manifest and App Tracking Transparency Flow: A Checklist for UK Developers",
+  "en_oneliner": "A compliance checklist for UK iOS game developers, covering Apple's privacy manifest, tracking authorization and App Store privacy labels alongside UK data protection requirements in the release process."
+ },
+ "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine": {
+  "zh_title": "FTC 开出 10 亿美元罚款后，Google 撤回对拒绝其 AI 工具学校的搜索停用决定",
+  "zh_oneliner": "Google 原计划停用拒绝其 AI 工具学校的搜索服务，在 FTC 开出 10 亿美元罚款后改口撤回。",
+  "en_title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
+  "en_oneliner": "Google has reversed its plan to disable search for schools that reject its AI tools after the FTC hit it with a $1 billion fine."
+ },
+ "https://aftermath.site/grand-theft-auto-vi-is-a-rags-to-rags-tale-for-the-modern-age": {
+  "zh_title": "《Grand Theft Auto VI》是一个属于现代的“从贫到贫”故事",
+  "zh_oneliner": "Aftermath 认为 GTA VI 的世界里几乎没有什么真正属于玩家，文章从这一设定出发解读其现代寓言意味。",
+  "en_title": "Grand Theft Auto VI Is A Rags-To-Rags Tale For The Modern Age",
+  "en_oneliner": "Aftermath argues that almost nothing in GTA VI's world is truly the player's to own, reading that premise as a modern-day fable."
+ },
+ "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation": {
+  "zh_title": "报道：Don't Nod 的《Lost Records: Bloom & Rage》将被改编成电视剧",
+  "zh_oneliner": "据报道，Don't Nod 的叙事游戏《Lost Records: Bloom & Rage》将继其此前作品之后被改编为电视剧。",
+  "en_title": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
+  "en_oneliner": "Don't Nod's narrative game Lost Records: Bloom & Rage is reportedly the studio's latest title set for a television adaptation."
+ },
+ "https://dev.to/clara_sutton/extruding-2d-floor-plans-into-watertight-3d-wavefront-obj-and-mtl-meshes-in-typescript-zero-csg-kc": {
+  "zh_title": "用 TypeScript 把 2D 平面图拉伸成水密的 3D Wavefront .OBJ 与 .MTL 网格（零 CSG）",
+  "zh_oneliner": "教程演示如何在浏览器里不用布尔 CSG，直接把 2D 平面图墙体拉伸成水密的 OBJ/MTL 网格，避免非流形碎面与法线翻转等问题。",
+  "en_title": "Extruding 2D Floor Plans Into Watertight 3D Wavefront .OBJ and .MTL Meshes in TypeScript (Zero CSG)",
+  "en_oneliner": "A tutorial on extruding 2D floor-plan walls directly into watertight OBJ/MTL meshes in the browser without boolean CSG, avoiding non-manifold slivers and flipped normals."
  }
 }
