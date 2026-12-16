@@ -59668,5 +59668,125 @@
   "zh_oneliner": "评测认为这款 Switch 上的 GBC 风格微型类银河战士恶魔城游戏完成度很高，主角在神庙探险中展开紧凑的探索冒险。",
   "en_title": "Mini Review: Raider Kid And The Ruby Chest (Switch) - A Winning GBC-Style 'Microvania'",
   "en_oneliner": "The review praises this GBC-style microvania on Switch as a polished, compact exploration adventure set in a temple."
+ },
+ "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge": {
+  "zh_title": "《Tainted Grail: A King Foretold》是类《上古卷轴》RPG 系列的收官作，开放世界更强调纵向攀爬",
+  "zh_oneliner": "开发商 Questline 公布续作，把开放世界探索改得更立体、更重攀爬，可作为小型团队做续作差异化的参考。",
+  "en_title": "Tainted Grail: A King Foretold is the final entry in the Skyrim-esque RPG series, upping the Wyrdness by making its open world a more vertical climbing challenge",
+  "en_oneliner": "Developer Questline has revealed a sequel that makes open-world exploration more vertical and climbing-focused, a useful reference for small teams differentiating a follow-up."
+ },
+ "https://80.lv/articles/make-blender-animation-easier-with-these-free-tools": {
+  "zh_title": "用这些免费工具让 Blender 动画更轻松",
+  "zh_oneliner": "原本用于 Maya 的 Animo 动画工具已移植到 Blender，为独立开发者提供一套免费的动画辅助选择。",
+  "en_title": "Make Blender Animation Easier With These Free Tools",
+  "en_oneliner": "Animo, previously a Maya animation tool, has been ported to Blender, giving indie developers a free option to ease animation work."
+ },
+ "https://dev.to/puexip/made-a-hand-checked-directory-of-games-like-krillion-2139": {
+  "zh_title": "做了一份人工核查的 Krillion 类游戏目录",
+  "zh_oneliner": "作者因多数同类推荐列表互相抄袭、充斥克隆品，自行整理并人工核查了一份每日谜题游戏指南。",
+  "en_title": "Made a hand-checked directory of games like Krillion",
+  "en_oneliner": "Frustrated that most similar-game lists copy each other and are full of clones, the author built a hand-checked guide to daily puzzle games."
+ },
+ "https://dev.to/sungwoongjung/upper-gi-loop-resistance-and-146-completed-runs-tuning-feel-in-a-threejs-endoscopy-game-2133": {
+  "zh_title": "上消化道、镜身阻力与 146 次通关：调校一款 Three.js 内窥镜游戏的手感",
+  "zh_oneliner": "一位不会写 JavaScript 的首尔内窥镜专科医生，借 AI 编程助手把临床手感经验调进一款浏览器游戏。",
+  "en_title": "Upper GI, loop resistance, and 146 completed runs: tuning feel in a Three.js endoscopy game",
+  "en_oneliner": "A Seoul endoscopy specialist who does not write JavaScript used an AI coding assistant to tune clinical feel into a browser game."
+ },
+ "https://dev.to/puexip/random-team-maker-with-lock-and-reroll-plus-mono-type-mode-2pae": {
+  "zh_title": "带锁定重抽与单属性模式的随机组队工具",
+  "zh_oneliner": "作者为 PokeTeam 做了一个可锁定任意槽位、只重抽其余成员的随机组队工具，并加入单属性玩法。",
+  "en_title": "Random team maker with lock and reroll, plus mono-type mode",
+  "en_oneliner": "The author built a PokeTeam randomizer that lets users lock any slot and reroll the rest, with an added mono-type mode."
+ },
+ "https://dev.to/599259501/how-i-built-zero-backend-game-calculators-in-vanilla-js-minecraft-anvil-tree-poe-2-regex-38h8": {
+  "zh_title": "我如何用原生 JS 做零后端游戏计算器（Minecraft 铁砧树与 PoE 2 正则）",
+  "zh_oneliner": "作者分享用原生 JavaScript 构建极速、零后端浏览器工具，解决游戏内真实数值计算需求的做法。",
+  "en_title": "How I Built Zero-Backend Game Calculators in Vanilla JS (Minecraft Anvil Tree & PoE 2 Regex)",
+  "en_oneliner": "The author shares how to build ultra-fast, zero-backend browser utilities in vanilla JavaScript for real in-game math problems."
+ },
+ "https://dev.to/gogashare/airo-mandeun-html-geim-gonggaeceo-11gos-bigyo-hyeongsigyongryangpideubaeg-bangsigggaji-24fb": {
+  "zh_title": "AI 做的 HTML 游戏去哪发布：11 个平台在格式、容量与反馈方式上的对比",
+  "zh_oneliner": "文章横向比较 11 个可发布 AI 生成 HTML 游戏的平台，帮开发者判断该把单文件游戏放到哪里拿反馈。",
+  "en_title": "Where to Publish AI-Made HTML Games: 11 Platforms Compared by Format, Size, and Feedback",
+  "en_oneliner": "A comparison of 11 platforms for publishing AI-generated HTML games, helping developers decide where to host a single-file game and get feedback."
+ },
+ "https://dev.to/gogashare/how-to-get-playtest-feedback-for-an-unfinished-browser-game-without-begging-your-friends-6ai": {
+  "zh_title": "如何为未完成的浏览器游戏拿到试玩反馈（不用求朋友）",
+  "zh_oneliner": "朋友的客气好评参考价值有限，文章给出为未完成浏览器游戏获取真实试玩反馈的替代路径。",
+  "en_title": "How to Get Playtest Feedback for an Unfinished Browser Game (Without Begging Your Friends)",
+  "en_oneliner": "Friends' polite praise has limited value, so this piece lays out alternative ways to get honest playtest feedback for an unfinished browser game."
+ },
+ "https://dev.to/navula_llc_cf798752300cfa/not-a-fake-ad-building-a-real-playable-3d-hyper-lane-runner-space-4x-in-142-mb-on-android-1e5j": {
+  "zh_title": "不是虚假广告：在 Android 上用 14.2MB 做一款真能玩的 3D 超休闲跑酷加太空 4X",
+  "zh_oneliner": "作者把手游广告里常见的 3D 跑酷玩法真做成可玩产品，并塞进太空 4X，包体控制在 14.2MB。",
+  "en_title": "Not a Fake Ad: Building a Real Playable 3D Hyper-Lane Runner + Space 4X in 14.2 MB on Android",
+  "en_oneliner": "The author turned the familiar mobile-ad 3D lane runner into a real playable game combined with a space 4X, kept to a 14.2 MB package."
+ },
+ "https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands": {
+  "zh_title": "Gamefam 报告：Roblox 品牌合作中 64% 来自回头品牌",
+  "zh_oneliner": "2026 年 Roblox 上有 300 多次品牌合作活动，其中近三分之二由曾合作过的品牌再次发起，显示品牌方复投意愿强。",
+  "en_title": "Gamefam Report: 64% of Roblox brand activations came from returning brands",
+  "en_oneliner": "More than 300 brand activations ran on Roblox in 2026, with nearly two-thirds from brands returning for another round."
+ },
+ "https://www.pocketgamer.biz/stay-developer-windup-minds-to-close": {
+  "zh_title": "《Stay》开发商 Windup Minds 宣布关闭",
+  "zh_oneliner": "Windup Minds 首席执行官表示公司资金跑道耗尽、团队尽力后仍决定关门，是又一例独立工作室现金流断裂。",
+  "en_title": "Stay developer Windup Minds to close",
+  "en_oneliner": "Windup Minds' CEO said the studio ran out of runway despite the team's efforts, another case of an indie studio's cash flow giving out."
+ },
+ "https://naavik.co/f2p-mobile/moon-actives-hybridcasual-bet": {
+  "zh_title": "Moon Active 的混合休闲押注",
+  "zh_oneliner": "Naavik 拆解 Moon Active 近五年收入韧性与下载下滑并存的局面，分析其转向混合休闲品类的赌注。",
+  "en_title": "Moon Active’s Hybridcasual Bet",
+  "en_oneliner": "Naavik examines Moon Active's resilient revenue alongside falling downloads and its bet on the hybridcasual category."
+ },
+ "https://dev.to/werkvst/one-tower-a-day-why-small-daily-games-beat-big-launches-25fj": {
+  "zh_title": "一天一座塔：为什么小型每日游戏胜过大发行",
+  "zh_oneliner": "一款仅 16KB、无构建无追踪的一键叠塔游戏，用每日同题的节奏论证小体量日更玩法的留存优势。",
+  "en_title": "One tower a day: why small daily games beat big launches",
+  "en_oneliner": "A 16 KB one-tap stacking game with no build step or tracking argues that a shared daily challenge beats big-launch retention."
+ },
+ "https://80.lv/articles/nintendo-is-cracking-down-on-eshop-slop-and-clones": {
+  "zh_title": "任天堂开始整治 eShop 上的粗制滥造与克隆游戏",
+  "zh_oneliner": "误导性截图、素材复用、几乎不能玩的作品可能被 Switch 与 Switch 2 的 eShop 下架，独立开发者上架时需注意页面素材真实性。",
+  "en_title": "Nintendo Is Cracking Down on eShop Slop and Clones",
+  "en_oneliner": "Misleading screenshots, recycled assets, and barely playable releases could be pulled from the Switch and Switch 2 eShop, so indie developers should keep store assets honest."
+ },
+ "https://www.pocketgamer.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4": {
+  "zh_title": "育碧任命 Roger Collum 为 Creative House 4 总经理",
+  "zh_oneliner": "该任命自 1 月 11 日生效，标志育碧四个 Creative House 的领导层全部就位，观察其组织重组走向可参考。",
+  "en_title": "Ubisoft appoints Roger Collum as general manager of Creative House 4",
+  "en_oneliner": "Effective January 11, the appointment completes leadership across Ubisoft's four Creative Houses, a marker for its restructuring direction."
+ },
+ "https://mobilegamer.biz/applovin-set-to-acquire-fellow-adtech-firm-criteo-in-1-5bn-deal": {
+  "zh_title": "AppLovin 拟以 15 亿美元收购广告技术公司 Criteo",
+  "zh_oneliner": "这笔拟议收购将扩大 AppLovin 在消费者广告、尤其欧盟市场的版图，可能影响手游买量与变现格局。",
+  "en_title": "AppLovin set to acquire fellow adtech firm Criteo in $1.5bn deal",
+  "en_oneliner": "The proposed acquisition would expand AppLovin's consumer advertising footprint, particularly in the EU, with potential effects on mobile user acquisition and monetization."
+ },
+ "https://dev.to/navula_llc_cf798752300cfa/nebular-o-jogo-de-14-mb-para-celular-fraco-sem-anuncios-que-realmente-entrega-o-gameplay-dos-22n0": {
+  "zh_title": "NEBULAR：一款 14MB、无广告、真能还原视频玩法的低配手机游戏",
+  "zh_oneliner": "作者介绍一款面向低配手机的轻量无广告游戏，强调实际玩法与宣传视频一致，回应玩家对虚假广告的不满。",
+  "en_title": "NEBULAR: The 14 MB Game for Weak Phones Without Ads That Really Delivers the Gameplay From the Videos (2026)",
+  "en_oneliner": "The author presents a lightweight, ad-free game for low-end phones whose actual gameplay matches its promo videos."
+ },
+ "https://dev.to/testers_hub/in-app-purchase-testing-for-mobile-games-a-practical-qa-guide-2fbk": {
+  "zh_title": "手游内购测试：实用 QA 指南",
+  "zh_oneliner": "指南讲解上线前在沙盒环境逐项测试购买、恢复、取消与中断付费流程，确保玩家准确拿到所购内容。",
+  "en_title": "In-App Purchase Testing for Mobile Games: A Practical QA Guide",
+  "en_oneliner": "A guide to sandbox-testing buying, restoring, cancelling, and interrupting every paid item before launch so players get exactly what they paid for."
+ },
+ "https://dev.to/testers_hub/outsource-game-testing-pre-launch-qa-checklist-for-2027-3e5l": {
+  "zh_title": "外包游戏测试：2027 年上线前 QA 清单",
+  "zh_oneliner": "清单面向独立与 AA 工作室，覆盖 Steam 新品节与多平台发行前如何排查卡关、存档损坏与帧率问题。",
+  "en_title": "Outsource Game Testing: Pre-Launch QA Checklist for 2027",
+  "en_oneliner": "A pre-launch QA checklist for indie and AA studios covering soft-locks, save corruption, and frame-rate drops before Steam Next Fest and multi-platform release."
+ },
+ "https://www.pocketgamer.biz/nway-to-close-after-15-years-as-power-rangers-games-shut-down": {
+  "zh_title": "nWay 在运营 15 年后关闭，《Power Rangers》游戏随之停服",
+  "zh_oneliner": "开发商 nWay 宣布停止运营，其《Power Rangers》两款游戏的在线服务将于年底关闭，又一家长寿手游工作室退场。",
+  "en_title": "nWay to close after 15 years as Power Rangers games shut down",
+  "en_oneliner": "Developer nWay will cease operations after 15 years, with its two Power Rangers games shutting down online services by year end."
  }
 }
