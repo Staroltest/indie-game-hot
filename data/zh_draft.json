@@ -58708,5 +58708,47 @@
   "zh_oneliner": "开发者分享一款五分钟小游戏的设计：在一片安静草地里寻找四叶草并读一封信，用极简互动传递治愈感。",
   "en_title": "I made a five-minute field of luck: finding a four-leaf clover and reading a letter",
   "en_oneliner": "A developer shares a five-minute game about finding a four-leaf clover in a quiet field and reading a letter, using minimal interaction for a calming effect."
+ },
+ "https://www.youxituoluo.com/535152.html": {
+  "zh_title": "杀疯了！首日位列日韩畅销榜头部，乐元素出海再爆一款",
+  "zh_oneliner": "乐元素新作《白银之城》公测首日冲进韩国 iOS 畅销榜第 2、日本第 4，PC 收入占比超过七成，出海与多平台表现一起爆了。",
+  "en_title": "Happy Elements scores another overseas hit, topping Japan and Korea grossing charts on day one",
+  "en_oneliner": "Happy Elements' new title Silver City reached No. 2 on Korea's iOS grossing chart and No. 4 in Japan on launch day, with PC accounting for over 70% of revenue."
+ },
+ "https://www.nintendolife.com/news/2026/12/stellar-blade-updated-to-version-1-0-4-adds-new-graphics-settings-docked-vrr-and-more": {
+  "zh_title": "《Stellar Blade》更新至 1.0.4 版，新增画质选项、底座模式 VRR 等",
+  "zh_oneliner": "Shift Up 为《Stellar Blade》推送 1.0.4 更新，加入新的画质设置与底座模式 VRR 支持，年末仍在持续打磨主机版表现。",
+  "en_title": "Stellar Blade Updated To Version 1.0.4, Adds New Graphics Settings, Docked VRR And More",
+  "en_oneliner": "Shift Up has released version 1.0.4 for Stellar Blade, adding new graphics settings and docked-mode VRR support as console polishing continues into year-end."
+ },
+ "https://www.indiedb.com/games/cavaleiros-celestiais/news/cavaleiros-celestiais-beta-opens-january-2-2027": {
+  "zh_title": "《Cavaleiros Celestiais》将于 2027 年 1 月 2 日开启 Beta 测试",
+  "zh_oneliner": "这款免费的动漫画风黑暗奇幻 MMORPG 宣布 2027 年 1 月 2 日开测，主打七大势力、十二个区域，并可直接在浏览器中游玩。",
+  "en_title": "Cavaleiros Celestiais beta opens January 2, 2027",
+  "en_oneliner": "This free dark-fantasy MMORPG with an anime look opens its beta on January 2, 2027, featuring seven Houses, twelve regions, and browser play."
+ },
+ "https://forum.cocos.org/t/topic/178429": {
+  "zh_title": "deepseek被刺我们",
+  "zh_oneliner": "Cocos 论坛有开发者吐槽 DeepSeek 新定价：此前 Pro 一天约花 10 元，如今 Flash 不到十分钟就跑掉 5 元，直言想退款转投 GPT。",
+  "en_title": "DeepSeek stabbed us in the back",
+  "en_oneliner": "A developer on the Cocos forum complains about DeepSeek's new pricing, saying Flash burned 5 yuan in under ten minutes versus about 10 yuan a day on Pro before."
+ },
+ "https://www.gameres.com/901203908.html": {
+  "zh_title": "像素风模拟审判游戏《地狱不空》发布全新预告，试玩版追加多语言支持！",
+  "zh_oneliner": "HellWorkerStudio 的像素风地狱审判叙事游戏《地狱不空》放出新预告，Steam 免费试玩版新增简中、英语、日语支持，预计 2027 年发售。",
+  "en_title": "Pixel-art judgment sim Hell Is Not Empty gets a new trailer, demo adds multi-language support",
+  "en_oneliner": "HellWorkerStudio's pixel-art hell-judgment narrative game Hell Is Not Empty has a new trailer, and its free Steam demo now supports Simplified Chinese, English, and Japanese ahead of a planned 2027 release."
+ },
+ "http://www.chuapp.com/article/291848.html": {
+  "zh_title": "触乐夜话：尝试语音输入",
+  "zh_oneliner": "触乐夜话作者因肩颈不适全程改用语音输入写稿，顺带吐槽如今中文输入法越来越难用，聊了聊准确性与护颈之间的取舍。",
+  "en_title": "Chuapp Night Talk: Trying voice input",
+  "en_oneliner": "Chuapp's nightly columnist wrote the whole piece by voice input to spare a sore neck and shoulders, while grumbling that Chinese input methods keep getting worse."
+ },
+ "http://www.gamelook.com.cn/2026/12/608775": {
+  "zh_title": "腾讯又多一个AI神器，《吐司》想让普通玩家“一句话造游戏”！",
+  "zh_oneliner": "腾讯推出 AI 工具《吐司》，主打让普通玩家用一句话生成小游戏，加入今年下半年科技巨头集体下注的 AI 造游戏风口。",
+  "en_title": "Tencent adds another AI tool: Toast wants ordinary players to make games with one sentence",
+  "en_oneliner": "Tencent's new AI tool Toast aims to let ordinary players generate mini-games from a single sentence, joining the big-tech rush into AI game creation."
  }
 }
