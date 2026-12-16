@@ -59128,5 +59128,113 @@
   "zh_oneliner": "2026 星图游戏嘉年华将于 12 月 18 日至 20 日在上海举办，《黑神话：悟空》与《影之刃零》两款国产动作游戏将设展区亮相。",
   "en_title": "Action Fans, Take Note: Black Myth: Wukong and Phantom Blade Zero Head to the Star Map Game Carnival",
   "en_oneliner": "The 2026 Star Map Game Carnival runs December 18 to 20 in Shanghai, with exhibition areas for Chinese action games Black Myth: Wukong and Phantom Blade Zero."
+ },
+ "https://dev.to/coderjingluo/i-built-a-tank-bot-that-spots-with-a-drone-and-shoots-from-behind-buildings-102-ranked-sets-on-2icl": {
+  "zh_title": "我做了一个用无人机侦察、躲在建筑后开火的坦克机器人——在 battle.training 打了 102 场排位",
+  "zh_oneliner": "作者为 battle.training 的付费机器人悬赏开发了这套原创控制器，并用公开天梯与本地测试数据复盘其侦察与隔建筑射击的表现。",
+  "en_title": "I built a tank bot that spots with a drone and shoots from behind buildings — 102 ranked sets on battle.training",
+  "en_oneliner": "The author built an original controller for a paid battle.training bot bounty and reviews its drone-spotting and behind-building shooting using public ladder and local test data."
+ },
+ "https://dev.to/dizitart/one-frame-too-far-the-off-by-one-that-crashed-my-godot-game-40-seconds-into-the-music-3bb5": {
+  "zh_title": "多出一帧：让我的 Godot 游戏在音乐播放 40 秒后崩溃的差一错误",
+  "zh_oneliner": "一款 Godot 解谜游戏在 Android 上无报错闪退，作者追踪后发现问题出在音乐播放约一分钟时的差一错误。",
+  "en_title": "One frame too far: the off-by-one that crashed my Godot game 40 seconds into the music",
+  "en_oneliner": "A Godot puzzle game kept closing on Android with no error or useful stack trace, until the author traced it to an off-by-one error about a minute into the music."
+ },
+ "https://forum.cocos.org/t/topic/178446": {
+  "zh_title": "native\\cocos\\scene\\RenderScene.cpp 灯光启用、禁用 bug",
+  "zh_oneliner": "报告指出 Cocos 原生 RenderScene 的点光源与方向光增删接口缺少场景挂载与卸载调用，可能导致灯光启用和禁用异常。",
+  "en_title": "Bug with enabling and disabling lights in native/cocos/scene/RenderScene.cpp",
+  "en_oneliner": "A report notes that Cocos native RenderScene light add and remove APIs lack scene attach and detach calls, which may break enabling and disabling lights."
+ },
+ "https://www.yystv.cn/p/14763": {
+  "zh_title": "《影之刃零》最有用的周边出现了",
+  "zh_oneliner": "《影之刃零》与 VITURE 推出联名 XR 眼镜 Phantom Beast，可连接 PC、手机和主机投射游戏画面，设计融入游戏的黑魔伤与红丝线元素。",
+  "en_title": "The most useful Phantom Blade Zero merchandise has arrived",
+  "en_oneliner": "Phantom Blade Zero and VITURE released the Phantom Beast co-branded XR glasses, which connect to PC, phones and consoles and borrow design cues from the game weapon and red thread."
+ },
+ "https://www.yystv.cn/p/14762": {
+  "zh_title": "从限时尝试到“玩法宇宙”：超体如何造出市面上最火爆的英雄吃鸡玩法",
+  "zh_oneliner": "文章回顾《和平精英》“超体对抗”四年的玩法演进，包括 4v4“超体激斗”、导师技能重置与插件池轮换等更新。",
+  "en_title": "From a limited-time experiment to a “gameplay universe”: how Super Body built the hottest hero battle-royale mode on the market",
+  "en_oneliner": "The article traces four years of Game for Peace Super Body mode, covering the 4v4 Super Body Clash, mentor skill reworks and plugin pool rotations."
+ },
+ "https://dev.to/joshua_isla_560439b549285/item-spotlight-owls-sight-tonic-56a9": {
+  "zh_title": "道具聚焦：猫头鹰视野药剂",
+  "zh_oneliner": "一款浏览器游戏介绍道具“猫头鹰视野药剂”，效果为提升专注与生命值，并附上图鉴与免费试玩链接。",
+  "en_title": "Item Spotlight: owl’s sight tonic",
+  "en_oneliner": "A browser game spotlights its owl’s sight tonic item, which boosts focus and health, with links to its guide and free browser play."
+ },
+ "https://dev.to/webworkstudio/what-makes-a-browser-game-worth-three-minutes-of-your-day-42h4": {
+  "zh_title": "什么样的浏览器游戏值得你花三分钟",
+  "zh_oneliner": "文章观察玩家打开浏览器游戏后迅速关闭的现象，认为能留住人的作品更像出色的填字游戏，而非主机游戏的缩小版。",
+  "en_title": "What makes a browser game worth three minutes of your day",
+  "en_oneliner": "The author observes players closing browser games within seconds and argues the ones that survive resemble good crosswords more than console games."
+ },
+ "https://www.yystv.cn/p/14764": {
+  "zh_title": "全球粉丝向天空伸手，只为应援这款在TGA上“满盘皆输”的游戏",
+  "zh_oneliner": "《皇牌空战8》获得 TGA 三项提名却空手而归，全球粉丝以应援回应这款系列三十年来首次入围 TGA 的作品。",
+  "en_title": "Fans around the world reach for the sky to cheer on the game that lost everything at TGA",
+  "en_oneliner": "Ace Combat 8 earned three TGA nominations but went home empty-handed, prompting fans worldwide to rally behind the series first TGA-nominated entry in thirty years."
+ },
+ "https://80.lv/articles/garry-s-mod-successor-s-box-is-now-free-to-play": {
+  "zh_title": "《盖瑞模组》继任者 s&box 现已免费游玩",
+  "zh_oneliner": "Facepunch Studios 宣布 s&box 改为免费游玩，同时移除了其中的香肠人角色。",
+  "en_title": "Garry's Mod Successor s&box Is Now Free to Play",
+  "en_oneliner": "Facepunch Studios made s&box free to play and also removed the sausage man."
+ },
+ "https://dev.to/webworkstudio/a-whole-game-in-one-indexhtml-what-the-single-file-constraint-actually-costs-46am": {
+  "zh_title": "把整个游戏塞进一个 index.html：单文件约束的真实代价",
+  "zh_oneliner": "作者把一款小游戏做成单个 index.html，内联全部代码、无构建与依赖，可离线运行，并复盘这种约束带来的取舍。",
+  "en_title": "A whole game in one index.html: what the single-file constraint actually costs",
+  "en_oneliner": "The author shipped a small skill game as a single index.html with inlined code, no build step or dependencies, and reviews what that constraint costs."
+ },
+ "https://dev.to/ababupdownba/i-built-a-game-engine-that-tells-ai-no-3o1": {
+  "zh_title": "我做了一个会向 AI 说“不”的游戏引擎",
+  "zh_oneliner": "作者质疑华丽的 AI 游戏演示缺少真实抉择，尝试让引擎约束 AI，保住玩家在资源取舍中的主动选择。",
+  "en_title": "I Built a Game Engine That Tells AI “No”",
+  "en_oneliner": "Skeptical of gorgeous AI game demos with little real choice, the author built an engine that constrains AI to preserve meaningful player decisions."
+ },
+ "https://dev.to/tyrboai/animating-games-with-ai-how-our-2d-and-3d-pipelines-make-characters-move-df6": {
+  "zh_title": "用 AI 做游戏动画：我们的 2D 与 3D 管线如何让角色动起来",
+  "zh_oneliner": "文章指出用 AI 生成角色只是前半程，真正的难点是保持每帧设计一致、脚步落地与循环动作流畅。",
+  "en_title": "Animating games with AI: how our 2D and 3D pipelines make characters move",
+  "en_oneliner": "Making a character with AI is the easy half; keeping the design consistent every frame, feet grounded and loops smooth is where most AI art falls apart."
+ },
+ "https://dev.to/hi3ris/making-flag-sharing-visible-per-team-flags-device-tags-and-what-actually-worked-against-cheating-j9c": {
+  "zh_title": "让 flag 分享无所遁形：每队独立 flag、设备标记与真正有效的防作弊手段",
+  "zh_oneliner": "文章讨论 CTF 中 flag 被私下分享的问题，介绍每队独立 flag 与设备标记等让作弊可被发现的做法。",
+  "en_title": "Making flag sharing visible: per-team flags, device tags and what actually worked against cheating",
+  "en_oneliner": "The article tackles CTF flag sharing, where one team can pass a flag to friends in seconds, and covers per-team flags and device tags that make cheating visible."
+ },
+ "https://dev.to/relatss/using-a-database-in-a-minecraft-plugin-without-lagging-the-server-4h14": {
+  "zh_title": "在 Minecraft 插件里用数据库，又不拖慢服务器",
+  "zh_oneliner": "文章讲解 Minecraft 插件存储玩家数据时如何选用 SQLite 或 MySQL，并避免数据库操作拖慢服务器。",
+  "en_title": "Using a database in a Minecraft plugin without lagging the server",
+  "en_oneliner": "The article explains how Minecraft plugins that store player data can use SQLite or MySQL without lagging the server."
+ },
+ "https://dev.to/webworkstudio/shipping-100-html5-games-as-one-static-folder-1kb5": {
+  "zh_title": "把 100 款 HTML5 游戏打包成一个静态文件夹发布",
+  "zh_oneliner": "作者把 100 款小型浏览器游戏做成纯 HTML 文件集合，指出这与其说是构建系统问题，不如说是文件组织问题。",
+  "en_title": "Shipping 100 HTML5 games as one static folder",
+  "en_oneliner": "A pack of 100 small browser games sounds like a build-system problem, but each game is a plain HTML file with inline or nearby JavaScript."
+ },
+ "https://www.gameres.com/901203917.html": {
+  "zh_title": "《惊悚乐园：平田的世界》悬疑推理互动影游，今日正式发售",
+  "zh_oneliner": "由 OntologyPlay 开发的悬疑推理互动影游《惊悚乐园：平田的世界》登陆 Steam，融合互动叙事与像素 RPG，首周享折扣。",
+  "en_title": "Thriller Paradise: Hirata World, a mystery interactive film game, launches today",
+  "en_oneliner": "OntologyPlay mystery interactive film game Thriller Paradise: Hirata World launched on Steam, blending interactive narrative with pixel RPG and a first-week discount."
+ },
+ "https://www.gameres.com/901203916.html": {
+  "zh_title": "圣诞童话与国风仙韵如约而至！《以闪亮之名》全新双五星时装叩响冬日心动",
+  "zh_oneliner": "《以闪亮之名》上线冬日新版本，推出圣诞与国风两套五星时装，并同步开启双节福利活动。",
+  "en_title": "Christmas fairy tale meets Chinese-style elegance in Life Makeover new double five-star outfits",
+  "en_oneliner": "Life Makeover launched a winter update with Christmas-themed and Chinese-style five-star outfits plus dual festival reward events."
+ },
+ "https://www.gameres.com/901203915.html": {
+  "zh_title": "报名开启！2027微信公开课PRO小游戏专场等你来",
+  "zh_oneliner": "2027 微信公开课 PRO 小游戏专场将于 1 月 7 日在广州举办，适逢小游戏第十年，将分享生态最新进展，报名已开启。",
+  "en_title": "Registration open for the 2027 WeChat Open Class PRO mini-game session",
+  "en_oneliner": "The 2027 WeChat Open Class PRO mini-game session runs January 7 in Guangzhou, marking ten years of mini-games with ecosystem updates and open registration."
  }
 }
