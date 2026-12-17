@@ -60670,5 +60670,59 @@
   "zh_oneliner": "只有 Meta Quest 和手机时能把 VR 游戏做到什么程度，作者逐条盘点可行路线及其上限。",
   "en_title": "How to make a VR game on your phone without a PC (what actually works)",
   "en_oneliner": "With only a Meta Quest and a phone, the author walks through which routes to making a VR game actually work and where each one runs out."
+ },
+ "https://www.indiedb.com/games/shrouded1/news/shrouded-main-menu-vehicles-early-gameplay-prototypes": {
+  "zh_title": "Shrouded – 主菜单、载具与早期玩法原型",
+  "zh_oneliner": "开发者分享了这款 Unreal Engine 5 作品的三段开发中视频，分别展示主菜单氛围、第三人称射击原型和带绞盘机制的载具驾驶。",
+  "en_title": "Shrouded – Main Menu, Vehicles & Early Gameplay Prototypes",
+  "en_oneliner": "The developer shared three work-in-progress videos from this Unreal Engine 5 project, covering the main menu atmosphere, a third-person shooter prototype, and vehicle driving with winch mechanics."
+ },
+ "https://www.indiedb.com/games/broken-union/news/broken-union-inside-central-commands-nuclear-arsenal": {
+  "zh_title": "Broken Union – 走进中央指挥部的核武库",
+  "zh_oneliner": "这篇开发日志介绍了中央指挥部的新单位与核武器研究，并附上最新版本的实机游玩录像。",
+  "en_title": "Broken Union – Inside Central Command’s Nuclear Arsenal",
+  "en_oneliner": "This devlog introduces Central Command's new units and nuclear research, with a gameplay recording from the latest version."
+ },
+ "https://www.indiedb.com/games/r13/news/why-i-wrote-my-own-engine-in-rust-for-r13": {
+  "zh_title": "我为什么为 R13 用 Rust 写了自己的引擎",
+  "zh_oneliner": "一款黑暗奇幻 FPS 开发满一年后，作者复盘自研 Rust 引擎的取舍，还聊到游戏里一个名为 CorpsePick 的枚举。",
+  "en_title": "Why I wrote my own engine in Rust for R13",
+  "en_oneliner": "A year into building a dark fantasy FPS, the developer explains the trade-offs of writing a custom Rust engine, including an enum in the game called CorpsePick."
+ },
+ "https://dev.to/cybermax/best-roblox-pet-system-kits-eggs-odds-inventory-and-price-compared-5fg6": {
+  "zh_title": "Roblox 宠物系统套件横评：蛋、概率、背包与价格",
+  "zh_oneliner": "文章对比了几款 Roblox 模拟器宠物系统套件，从孵蛋概率公示、幸运与保底机制到背包装备位和售价逐项打分。",
+  "en_title": "Best Roblox pet system kits: eggs, odds, inventory and price compared",
+  "en_oneliner": "A comparison of Roblox simulator pet system kits, scoring them on egg odds disclosure, luck and pity mechanics, inventory equip slots, and price."
+ },
+ "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox": {
+  "zh_title": "Mega Man: Dual Override 将于 2027 年 4 月 23 日登陆 Xbox Series X|S",
+  "zh_oneliner": "这款洛克人系列新作已在 Xbox 商店开启预购，定于 2027 年 4 月 23 日发售。",
+  "en_title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
+  "en_oneliner": "The new Mega Man entry is now open for pre-order on the Xbox Store ahead of its April 23, 2027 release."
+ },
+ "https://dev.to/scaleandleafpress/how-i-drew-40-dungeon-characters-in-python-with-one-32-colour-palette-iee": {
+  "zh_title": "我如何用 Python 和一套 32 色调色板画出 40 个地牢角色",
+  "zh_oneliner": "作者为地牢游戏 Crypt & Cavern 用 Python 与 Pillow 逐像素绘制了 8 名英雄和 32 只怪物，靠统一的 32 色调色板保证风格一致。",
+  "en_title": "How I drew 40 dungeon characters in Python with one 32-colour palette",
+  "en_oneliner": "For the dungeon game Crypt & Cavern, the author drew 8 heroes and 32 monsters pixel by pixel in Python with Pillow, using one shared 32-colour palette to keep the style consistent."
+ },
+ "https://dev.to/wolffe/rebuilding-a-2009-google-maps-driving-simulator-with-maplibre-gl-js-threejs-and-openstreetmap-4d5j": {
+  "zh_title": "用 MapLibre GL JS、Three.js 和 OpenStreetMap 重建 2009 年的谷歌地图驾驶模拟器",
+  "zh_oneliner": "作者当年做的浏览器小玩具因 API 涨价与弃用而失效，如今用开源地图与 3D 库从零重写了一遍。",
+  "en_title": "Rebuilding a 2009 Google Maps Driving Simulator with MapLibre GL JS, Three.js, and OpenStreetMap",
+  "en_oneliner": "API pricing and deprecations broke the author's 2009 browser toy, so it was rebuilt from scratch on open-source mapping and 3D libraries."
+ },
+ "https://www.gcores.com/articles/223614": {
+  "zh_title": "《异于天堂 STRANGER THAN HEAVEN》第二期演员访谈视频现已公开",
+  "zh_oneliner": "世嘉在官方 Bilibili 发布了这款 2027 年 1 月发售作品的第二期演员访谈，藤冈靛、西冈德马、Ado 与本宫泰风聊了参演反响与作品魅力。",
+  "en_title": "Stranger Than Heaven second cast interview video released",
+  "en_oneliner": "Sega released the second cast interview for this January 2027 title on its official Bilibili channel, with Dean Fujioka, Tokuma Nishioka, Ado, and Yasufumi Motomiya discussing the response to their casting and the game's appeal."
+ },
+ "https://www.gcores.com/articles/223613": {
+  "zh_title": "《异于天堂 STRANGER THAN HEAVEN》第一期演员访谈视频现已公开",
+  "zh_oneliner": "世嘉在官方 Bilibili 发布了这款 2027 年 1 月发售作品的第一期演员访谈，城田优、穗志萌香、大冢明夫与宇梶刚士分享了接到出演邀请时的心情。",
+  "en_title": "Stranger Than Heaven first cast interview video released",
+  "en_oneliner": "Sega released the first cast interview for this January 2027 title on its official Bilibili channel, with Yu Shirota, Moeka Hoshi, Akio Otsuka, and Takashi Ukaji sharing how they felt when invited to join the cast."
  }
 }
