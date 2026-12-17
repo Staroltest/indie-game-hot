@@ -61930,5 +61930,47 @@
   "zh_oneliner": "Oddwave Lab 的免费工具可在浏览器里生成太空环境贴图，并导出可直接用于 Cycles 的光照包。",
   "en_title": "Sky Forge: Free Browser Studio for 4K/8K Procedural Space HDRIs and Clean Blender 5.3 Cycles Lighting",
   "en_oneliner": "Oddwave Lab's free tool generates space environment maps in the browser and exports a lighting kit ready for Cycles."
+ },
+ "https://www.thegamebusiness.com/p/forget-rockstar-capcom-is-the-video": {
+  "zh_title": "别只盯着 Rockstar，Capcom 才是今年的游戏公司",
+  "zh_oneliner": "文章盘点 Capcom 今年的表现为何值得称道，并附与多家工作室及开发者的访谈，对观察大厂的年度打法有参考价值。",
+  "en_title": "Forget Rockstar, Capcom is the video game company of the year",
+  "en_oneliner": "A look at why Capcom's year stands out, alongside interviews with several studios and developers, offering a useful read on how a major publisher played its hand."
+ },
+ "https://dev.to/merutolabs/unity-6-draw-call-budgeting-safe-dependency-cleanup-stop-guessing-fps-drops-free-browser-g54": {
+  "zh_title": "Unity 6 Draw Call 预算与安全清理依赖：别再靠猜定位掉帧（附免费浏览器计算器）",
+  "zh_oneliner": "教程讲解如何为 Unity 6 项目设定 Draw Call 预算并安全清理冗余依赖，避免空场景正常、真机却掉帧的性能坑。",
+  "en_title": "Unity 6 Draw Call Budgeting & Safe Dependency Cleanup: Stop Guessing FPS Drops (Free Browser Calculator)",
+  "en_oneliner": "A tutorial on setting draw call budgets and safely cleaning up dependencies in Unity 6, avoiding the trap where empty test scenes run fine but real devices drop frames."
+ },
+ "https://dev.to/mentatcodes/odds-are-a-user-interface-for-assumptions-1000-absurd-fights-29f5": {
+  "zh_title": "赔率是假设的用户界面：1000 场荒诞对决",
+  "zh_oneliner": "作者用一场刻意荒诞的模拟对决说明概率数字背后藏着哪些假设，提醒开发者别把模型输出当成无条件事实。",
+  "en_title": "Odds are a user interface for assumptions: 1000 absurd fights",
+  "en_oneliner": "Using a deliberately absurd simulated fight, the author shows what assumptions hide behind probability numbers and why model outputs should not be treated as unconditional facts."
+ },
+ "https://dev.to/doors24team/how-we-label-uncertain-numbers-in-a-fan-made-game-guide-p7b": {
+  "zh_title": "我们如何在粉丝自制游戏攻略里标注不确定的数字",
+  "zh_oneliner": "团队分享为新游戏做攻略时如何区分实测数据与猜测，避免未经证实的数字被反复转载后变成所谓的事实。",
+  "en_title": "How we label uncertain numbers in a fan-made game guide",
+  "en_oneliner": "The team shares how they separate measured data from guesses in guides for a new game, so unverified numbers do not turn into facts through repeated copying."
+ },
+ "https://www.indiedb.com/games/byzen-embers-of-revolution/news/devlog-16-read-the-mud-who-walked-here": {
+  "zh_title": "开发日志 #16——读泥：谁从这里走过？",
+  "zh_oneliner": "Byzen 开发日志介绍雨后泥路如何留下靴子、蹄印与车辙等痕迹，并说明这套环境叙事机制的实现思路。",
+  "en_title": "DevLog #16 - Read the mud: who walked here?",
+  "en_oneliner": "A Byzen devlog on how muddy roads after a storm record boots, hoofprints and cart ruts, and how this environmental storytelling system works."
+ },
+ "https://www.indiedb.com/games/royal-risk/news/design-a-boss-for-royal-risk-one-seat-is-still-empty": {
+  "zh_title": "为 Royal Risk 设计一个 Boss：还剩一个席位",
+  "zh_oneliner": "Royal Risk 征集玩家设计的 Boss 创意，入选方案将进入游戏并在制作人员名单中署名，是社区共创的一次实操案例。",
+  "en_title": "Design a boss for Royal Risk: one seat is still empty",
+  "en_oneliner": "Royal Risk is inviting players to design a boss, with winning ideas entering the game and credited, a practical example of community co-creation."
+ },
+ "https://www.indiedb.com/games/semaphore-simulator/news/introducing-digital-semaphore-coding-system-from-alphabet-semaphore-to-chinese-semaphore": {
+  "zh_title": "介绍数字旗语编码系统——从字母旗语到中文旗语",
+  "zh_oneliner": "Semaphore Simulator 介绍一套实验性数字编码方案，尝试用两面旗语旗传递数千个汉字，探索旗语系统的表达上限。",
+  "en_title": "Introducing Digital Semaphore Coding System - From Alphabet Semaphore to Chinese Semaphore",
+  "en_oneliner": "Semaphore Simulator introduces an experimental numerical encoding scheme that tries to transmit thousands of Chinese characters with two semaphore flags, probing the limits of the system."
  }
 }
