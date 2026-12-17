@@ -486,6 +486,13 @@
    "name": "Fleon Labs",
    "tier": "T2",
    "url": "https://fleon.com/rss.xml"
+  },
+  {
+   "category_hint": "reviews",
+   "id": "ask-a-game-dev",
+   "name": "Ask a Game Dev",
+   "tier": "T2",
+   "url": "https://askagamedev.tumblr.com/rss"
   }
  ]
 }
