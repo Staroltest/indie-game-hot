@@ -61408,5 +61408,83 @@
   "zh_oneliner": "作者复盘用 AI 智能体搭建可全天候对战的坦克机器人时哪些方法真正有效，并声明该文为付费推广、相关代码与数据可公开核验。",
   "en_title": "My AI agent built a tank bot that fights 24/7 — here's what actually worked",
   "en_oneliner": "The author reviews what actually worked when building an AI-agent tank bot that fights around the clock, disclosing that the post is a paid placement with publicly verifiable code and numbers."
+ },
+ "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads": {
+  "zh_title": "Pierre Hintze 离任 Halo Studios，Damon Conn 与 Angela Hession 出任联席负责人",
+  "zh_oneliner": "Halo Studios 负责人更替，执行制作人与运营总监共同接掌工作室，值得关注大型工作室的组织交接方式。",
+  "en_title": "Pierre Hintze exits Halo Studios, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
+  "en_oneliner": "Halo Studios is changing leadership, with its executive producer and director of operations jointly taking over the studio, a useful look at how large studios handle succession."
+ },
+ "https://80.lv/articles/this-blender-add-on-lets-artists-edit-motion-paths-in-the-3d-viewport": {
+  "zh_title": "这款 Blender 插件让你直接在 3D 视口里编辑运动路径",
+  "zh_oneliner": "Lazy Path 把视口里的路径调整写回 Graph Editor 关键帧，还能用速度残影直观看到运动节奏，适合做动画的独立开发者。",
+  "en_title": "This Blender Add-On Lets Artists Edit Motion Paths in the 3D Viewport",
+  "en_oneliner": "Lazy Path writes viewport path edits back as Graph Editor keyframes and visualizes motion timing with speed ghosts, handy for indie developers doing animation."
+ },
+ "https://www.gcores.com/articles/223646": {
+  "zh_title": "《饿狼传说：群狼之城》×《铁拳8》联动DLC角色“丽奈”今日上线",
+  "zh_oneliner": "SNK 与 Bandai Namco 的格斗游戏联动角色正式上线，还配了大张正己制作的动画预告，是跨 IP 合作宣发的一个样本。",
+  "en_title": "Fatal Fury: City of the Wolves x Tekken 8 crossover DLC character Reina launches today",
+  "en_oneliner": "The SNK and Bandai Namco fighting game crossover character is now live with an animated trailer by Masami Obari, a sample of cross-IP collaboration marketing."
+ },
+ "https://dev.to/clearhop/arpdau-for-app-developers-the-formula-2026-game-benchmarks-and-when-it-misleads-lk6": {
+  "zh_title": "给应用开发者的 ARPDAU：公式、2026 年游戏基准与它何时会误导你",
+  "zh_oneliner": "拆解每日活跃用户平均收入的计算与 2026 年游戏行业参考值，并提醒这个指标在哪些情况下会给出错误信号。",
+  "en_title": "ARPDAU for App Developers: The Formula, 2026 Game Benchmarks, and When It Misleads",
+  "en_oneliner": "A breakdown of average revenue per daily active user, 2026 game benchmarks, and the situations where this metric gives misleading signals."
+ },
+ "https://dev.to/hireriveanimator/rive-bones-and-rigging-tutorial-build-a-character-rig-you-can-drive-from-code-3k40": {
+  "zh_title": "Rive 骨骼与绑定教程：做一套能用代码驱动的角色骨架",
+  "zh_oneliner": "手把手在 Rive 编辑器里给角色搭骨骼，让它能弯曲、环视和做出反应，而不是只播固定循环动画。",
+  "en_title": "Rive Bones and Rigging Tutorial: Build a Character Rig You Can Drive from Code",
+  "en_oneliner": "A step-by-step guide to rigging a character with bones in the Rive Editor so it can bend, look around and react instead of playing a fixed loop."
+ },
+ "https://dev.to/luna0lab/modeling-5-column-cascading-multiplier-state-machines-in-typescript-zero-dependencies-3nmk": {
+  "zh_title": "用 TypeScript 建模五列级联倍率状态机（零依赖）",
+  "zh_oneliner": "讨论街机式浏览器模拟里持久列倍率的建模方法，以及朴素浮点循环为什么很快就会出问题。",
+  "en_title": "Modeling 5-Column Cascading Multiplier State Machines in TypeScript (Zero Dependencies)",
+  "en_oneliner": "A look at modeling persistent column multipliers in arcade-style browser simulations and why naive floating-point loops break down quickly."
+ },
+ "https://dev.to/wgeorgeassistantia/hiding-an-8-step-quest-inside-a-web-page-without-breaking-the-page-5bic": {
+  "zh_title": "把一个八步任务藏进网页里，又不弄坏页面本身",
+  "zh_oneliner": "作者分享如何在浏览器逃脱游戏页面里埋一条不宣布、不设入口的隐藏任务线，靠场景细节引导玩家自己发现。",
+  "en_title": "Hiding an 8-Step Quest Inside a Web Page Without Breaking the Page",
+  "en_oneliner": "How to bury an unannounced quest with no button or menu entry inside a browser escape game page, letting scenery details guide players to discover it."
+ },
+ "https://dev.to/chaodong_wen_43e1a29635c8/i-built-10-small-3d-browser-games-in-threejs-to-see-which-genres-people-actually-replay-kmo": {
+  "zh_title": "我用 Three.js 做了 10 款小型 3D 浏览器游戏，看哪些类型真有人重玩",
+  "zh_oneliner": "作者用 Three.js 和 Blender 素材连做十款小游戏，用真实游玩来验证哪些核心循环在浏览器里手感最好。",
+  "en_title": "I built 10 small 3D browser games in Three.js to see which genres people actually replay",
+  "en_oneliner": "Ten small Three.js games built with Blender assets to test, through real play, which core loops actually feel good in a browser."
+ },
+ "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details": {
+  "zh_title": "《吸血鬼幸存者》公布 Final Update，但它其实不是最后一次更新，2027 年还会继续出新内容",
+  "zh_oneliner": "这款独立爆款开始走向长线支持的收尾阶段，先推出名为 Final Update 的扩展，但开发团队明说后续还有更多内容。",
+  "en_title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
+  "en_oneliner": "The indie hit is starting the wind-down of its long support run with an expansion called Final Update, while making clear more content is still coming."
+ },
+ "https://www.yystv.cn/p/14769": {
+  "zh_title": "最适合东亚宝宝体质的恐怖游戏，斩获了98%简中好评",
+  "zh_oneliner": "心理恐怖独立游戏《Am I Nima》靠东亚家庭关系叙事拿到极高简中好评，文章拆解它如何用玩家共鸣代替惊吓元素。",
+  "en_title": "The horror game tailor-made for East Asian players, earning 98% positive Simplified Chinese reviews",
+  "en_oneliner": "Psychological horror indie Am I Nima earns stellar Simplified Chinese reviews through East Asian family storytelling, using player resonance instead of jump scares."
+ },
+ "https://dev.to/winrogames/how-i-make-sure-every-daily-puzzle-has-an-honest-par-5770": {
+  "zh_title": "我如何保证每道每日谜题的标准步数都诚实可达",
+  "zh_oneliner": "每日谜题 Tide Turn 的作者分享如何为 4x4 棋盘的旋转玩法计算可信的标准步数，让玩家目标既公平又有挑战。",
+  "en_title": "How I make sure every daily puzzle has an honest par",
+  "en_oneliner": "The maker of daily puzzle Tide Turn explains how to compute a trustworthy par for its 4x4 rotating-block gameplay so goals stay fair yet challenging."
+ },
+ "https://www.pocketgamer.biz/mobile-mavens-biggest-games-industry-trends-of-2026-part-2": {
+  "zh_title": "Mobile Mavens 谈 2026 年游戏行业最大趋势（下篇）",
+  "zh_oneliner": "年末系列第二篇请手游行业专家回顾塑造 2026 年游戏业的关键趋势，供独立开发者判断风向。",
+  "en_title": "Mobile Mavens' biggest games industry trends of 2026 | Part 2",
+  "en_oneliner": "The second part of the year-end series asks mobile industry experts to reflect on the trends that shaped games in 2026."
+ },
+ "https://www.gameres.com/901203933.html": {
+  "zh_title": "Pearl Abyss 发布《多可比》2026年全新开发进展视频，展示最新游戏实机画面",
+  "zh_oneliner": "Pearl Abyss 公布《多可比》最新实机与开发进展，展示韩式融合开放世界与战斗玩法，预计 2028 年发售。",
+  "en_title": "Pearl Abyss releases new 2026 development update video for DokeV showing latest gameplay",
+  "en_oneliner": "Pearl Abyss shared the latest DokeV gameplay and development progress, showing its Korean-fusion open world and combat ahead of a planned 2028 launch."
  }
 }
