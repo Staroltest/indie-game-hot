@@ -62410,5 +62410,53 @@
   "zh_oneliner": "Mercer 谈到新任地下城主带来的更古典、托尔金式奇幻笔触，为关注叙事与主持风格的独立开发者提供了一个桌游叙事的观察样本。",
   "en_title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
   "en_oneliner": "Mercer discusses the new dungeon master's more classic, Tolkien-esque fantasy touch, an observation sample in tabletop storytelling for indie developers interested in narrative and hosting style."
+ },
+ "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff": {
+  "zh_title": "GameMaker 业务重组，裁减人数未公开的员工",
+  "zh_oneliner": "这款老牌引擎背后的公司正在调整商业模式，并把裁员称为转型中不得不走的一步，独立开发者值得留意其后续定价与支持政策变化。",
+  "en_title": "GameMaker restructures, lays off undisclosed number of staff",
+  "en_oneliner": "The company behind the long-running engine is changing its business model and calling layoffs a necessary step, so indie developers should watch for follow-on changes to pricing and support."
+ },
+ "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap": {
+  "zh_title": "STRANGER THAN HEAVEN 特别节目要点汇总",
+  "zh_oneliner": "SEGA 与 RGG Studio 用一档深夜脱口秀式节目集中展示了这款新作的新情报，是观察大厂如何包装宣发节奏的一个样本。",
+  "en_title": "Everything You Need to Know From the STRANGER THAN HEAVEN Special Show",
+  "en_oneliner": "SEGA and RGG Studio packaged the latest details on their new title into a late-night talk-show-style special, a useful sample of how big publishers stage announcement beats."
+ },
+ "https://dev.to/theluigiplayer/one-year-running-a-free-800-card-browser-rpg-solo-save-codecs-css-traps-and-sharded-firestore-goh": {
+  "zh_title": "一人运营免费 800+ 卡牌浏览器 RPG 一年：存档编码、CSS 陷阱与 Firestore 分片",
+  "zh_oneliner": "一位独立开发者复盘了用 React 与 Firebase 独自维护一款浏览器集卡游戏一整年的经验，重点在存档格式、样式坑和数据库分片这些长期运营问题上。",
+  "en_title": "One Year Running a Free 800+ Card Browser RPG Solo: Save Codecs, CSS Traps, and Sharded Firestore",
+  "en_oneliner": "A solo developer looks back on a year of running a browser card-collecting RPG built with React and Firebase, focusing on save formats, CSS pitfalls, and database sharding."
+ },
+ "https://80.lv/articles/this-stunning-lord-of-the-rings-inspired-environment-was-made-in-blender": {
+  "zh_title": "这套指环王风格的环境场景是用 Blender 做出来的",
+  "zh_oneliner": "艺术家 Maxime Gerardin 把法国实景的灵感融进奇幻场景里，整套环境在 Blender 中完成，可作独立项目场景氛围的参考。",
+  "en_title": "This Stunning Lord Of The Rings-Inspired Environment Was Made In Blender",
+  "en_oneliner": "Artist Maxime Gerardin blended inspiration from real locations in France into a fantasy environment built in Blender, a handy reference for scene mood in indie projects."
+ },
+ "https://80.lv/articles/80-level-contest-win-steam-keys-for-tcg-card-shop-simulator-card-collecting-game": {
+  "zh_title": "80 Level 抽奖：赢 TCG Card Shop Simulator 的 Steam 兑换码",
+  "zh_oneliner": "80 Level 正在送出这款卡牌店模拟游戏的 Steam 兑换码，也能顺便看看这类模拟经营题材在玩家社区的热度。",
+  "en_title": "80 Level Contest: Win Steam Keys for TCG Card Shop Simulator, Card Collecting Game",
+  "en_oneliner": "80 Level is giving away Steam keys for the card-shop simulator, which also offers a quick read on how hot this management-sim niche is with players."
+ },
+ "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series": {
+  "zh_title": "Injustice 3 公布后，格斗玩家开始回望系列最出彩与最离谱的瞬间",
+  "zh_oneliner": "新作在 The Game Awards 2026 上亮相后，老玩家纷纷翻出前作的名场面，是一次典型的续作公布带动系列情怀发酵的案例。",
+  "en_title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+  "en_oneliner": "After the sequel's reveal at The Game Awards 2026, longtime players have been resurfacing favorite moments from earlier entries, a classic case of an announcement reviving series nostalgia."
+ },
+ "https://dev.to/hiirokishi/building-3-zero-dependency-pixel-art-dev-tools-in-pure-vanilla-js-with-godot-4-tres-exports-366n": {
+  "zh_title": "用纯原生 JS 做 3 个零依赖像素画开发工具（支持导出 Godot 4 .tres）",
+  "zh_oneliner": "作者做了三款完全离线、打开就能用的浏览器像素画小工具，还能直接导出 Godot 4 资源文件，适合不想装重型工具链的独立开发者。",
+  "en_title": "Building 3 Zero-Dependency Pixel-Art Dev Tools in Pure Vanilla JS (With Godot 4 .tres Exports)",
+  "en_oneliner": "Three small, fully offline browser pixel-art tools that export straight to Godot 4 resource files, aimed at indie developers who want to skip heavy toolchains."
+ },
+ "https://dev.to/gogashare/vh-dhun-30-saal-se-kyon-yaad-hai-gem-kii-prsiddh-dhunon-ko-snket-sthaan-paatr-aur-anusstthaan-ke-ruup-21d1": {
+  "zh_title": "为什么那段旋律 30 年后还记得？把经典游戏音乐当作提示、地点、角色与仪式重读",
+  "zh_oneliner": "文章以马里奥、塞尔达等经典主题为例，拆解游戏旋律如何靠重复与场景绑定在玩家脑中留存数十年，对独立游戏配乐设计有启发。",
+  "en_title": "Why Do We Still Remember That Tune After 30 Years? Re-reading Famous Game Melodies as Cues, Places, Characters, and Rituals",
+  "en_oneliner": "Using classic themes from Mario, Zelda, and others, the piece unpacks how repetition and scene association keep game melodies in players' heads for decades, with lessons for indie soundtrack design."
  }
 }
