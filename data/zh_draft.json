@@ -61342,5 +61342,59 @@
   "zh_oneliner": "技嘉推出钛金雕 1600PG5 AI TOP 旗舰电源，1600W 输出并获 80 PLUS 钛金牌认证，支持多 GPU 配置，面向高端游戏 PC 与本地 AI 运算平台。",
   "en_title": "Gigabyte AORUS P1600W 80+ Titanium AI TOP power supply fuels high-end PCs and AI compute",
   "en_oneliner": "Gigabyte launches its flagship 1600PG5 AI TOP power supply with 1600W output and 80 PLUS Titanium certification, supporting multi-GPU setups for high-end gaming PCs and local AI platforms."
+ },
+ "https://dev.to/slivenred/building-a-zero-gc-flow-field-mazing-electrical-grid-solver-in-typescript-threejs-inside-53of": {
+  "zh_title": "用 TypeScript 与 Three.js 构建零 GC 的流场迷宫与电网求解器（POWER TD 内幕）",
+  "zh_oneliner": "浏览器塔防 POWER TD 的开发者拆解了如何在 TypeScript 里实现确定性、零垃圾回收的实时迷宫寻路与电力分配，支撑 144 座岛屿与 111 种防御塔。",
+  "en_title": "Building a Zero-GC Flow-Field Mazing & Electrical Grid Solver in TypeScript + Three.js (Inside POWER TD)",
+  "en_oneliner": "The developer of browser tower defense POWER TD breaks down how deterministic, zero-garbage-collection real-time maze pathfinding and power distribution are implemented in TypeScript across 144 islands and 111 tower types."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/mixing-paint-in-the-browser-drops-blend-distance-and-a-relay-that-passes-a-shade-by-link-b8m": {
+  "zh_title": "在浏览器里调色：颜料滴、混合距离与用链接传递色号的接力玩法",
+  "zh_oneliner": "一款免安装的浏览器调色游戏分享了如何用加权混合计算颜色，并让单人、记忆、双人与接力等模式共用同一套可信的混合状态。",
+  "en_title": "Mixing paint in the browser: drops, blend distance, and a relay that passes a shade by link",
+  "en_oneliner": "A no-install browser paint-mixing game shares how weighted blending computes colors and how single-player, memory, two-player and relay modes share one trustworthy mixture state."
+ },
+ "https://dev.to/devtino2605/building-a-deterministic-ai-tank-commander-for-battletraining-season-3-combined-arms-4l3": {
+  "zh_title": "为 battle.training 构建确定性 AI 坦克指挥官（第三赛季联合作战）",
+  "zh_oneliner": "这篇付费推广性质的技术走读介绍了如何为 battle.training 编写在隔离 QuickJS 虚拟机中以 20Hz 指挥装甲小队的确定性 JavaScript 控制器。",
+  "en_title": "Building a Deterministic AI Tank Commander for battle.training (Season 3 Combined Arms)",
+  "en_oneliner": "This sponsored technical walkthrough shows how to write a deterministic JavaScript controller for battle.training that commands an armored squad at 20 Hz inside an isolated QuickJS virtual machine."
+ },
+ "https://dev.to/_94be737e156beb4d74df2/got-five-minutes-4-ways-to-find-a-daily-game-worth-playing-2ien": {
+  "zh_title": "只有五分钟？四种找到值得一玩的每日游戏的方法",
+  "zh_oneliner": "作者以几款每日小游戏为例，介绍按玩法类型挑选每日游戏的四个去处，并披露自己运营其中第一个目录站。",
+  "en_title": "Got Five Minutes? 4 Ways to Find a Daily Game Worth Playing",
+  "en_oneliner": "Using a few daily mini-games as examples, the author introduces four places to find a daily game by play style and discloses running the first directory listed."
+ },
+ "https://www.yystv.cn/p/14766": {
+  "zh_title": "900万销量的反战游戏开发者，现场教我「怎么拷打玩家良心」",
+  "zh_oneliner": "游研社记录了 11 bit studios 制作人分享《这是我的战争》如何用资源匮乏与道德抉择拷打玩家良心，这款反战游戏全平台销量已超过 900 万份。",
+  "en_title": "The developer of the 9-million-selling anti-war game taught me in person how to interrogate the player's conscience",
+  "en_oneliner": "YYSTV records an 11 bit studios producer explaining how This War of Mine uses scarcity and moral choices to interrogate the player's conscience, with the anti-war game having sold over nine million copies across platforms."
+ },
+ "https://www.gcores.com/articles/223640": {
+  "zh_title": "《影之刃零》荣获外媒 PCGamesN 2026 年度游戏",
+  "zh_oneliner": "机核报道，灵游坊自研自发的国产武侠动作游戏《影之刃零》被 PCGamesN 编辑部评为 2026 年度游戏，编辑盛赞其功夫朋克美术、Boss 战与类银河恶魔城探索设计。",
+  "en_title": "Phantom Blade Zero named PCGamesN's 2026 Game of the Year",
+  "en_oneliner": "GCores reports that S-GAME's self-developed Chinese wuxia action game Phantom Blade Zero was voted PCGamesN's 2026 Game of the Year, with editors praising its kungfu-punk art, boss fights and metroidvania-style exploration."
+ },
+ "https://www.gcores.com/articles/223643": {
+  "zh_title": "Pearl Abyss 发布《多可比》2026 年全新开发进展视频，展示最新游戏实机画面",
+  "zh_oneliner": "Pearl Abyss 发布了开放世界动作冒险游戏《多可比》的开发进展视频，展示融合韩国传统与现代风貌的开放世界、生物收集与伙伴战斗，游戏计划 2028 年发售。",
+  "en_title": "Pearl Abyss releases a new 2026 development update video for Dokkaebi with fresh gameplay footage",
+  "en_oneliner": "Pearl Abyss has released a development update video for open-world action adventure Dokkaebi, showing its Korean-inspired open world, creature collecting and partner combat ahead of a planned 2028 launch."
+ },
+ "https://www.gcores.com/radios/223644": {
+  "zh_title": "聊成了另一期《魔兽世界无限》的茶话会，录音笔 VOL.849",
+  "zh_oneliner": "机核会员节目《录音笔》第 849 期是一期办公室闲聊，话题聊成了另一期围绕《魔兽世界无限》的茶话会。",
+  "en_title": "It turned into another World of Warcraft Infinite tea party, Recorder VOL.849",
+  "en_oneliner": "Episode 849 of GCores' member-only Recorder podcast is an office chat that turned into another tea-party discussion around World of Warcraft Infinite."
+ },
+ "https://dev.to/kuminart/a-game-hud-that-survives-every-engine-svg-css-variables-and-no-filters-47dd": {
+  "zh_title": "一套能在每个引擎里都活下来的游戏 HUD：SVG、CSS 变量，且不用滤镜",
+  "zh_oneliner": "作者分享了五个让同一套 HUD 素材在浏览器、Godot 与 Unity 导入流程中表现一致的设计决定，核心是避开滤镜并善用 SVG 与 CSS 变量。",
+  "en_title": "A game HUD that survives every engine: SVG, CSS variables, and no filters",
+  "en_oneliner": "The author shares five decisions that made one HUD kit behave consistently across a browser build, Godot and Unity's import pipeline, centered on avoiding filters and using SVG with CSS variables."
  }
 }
