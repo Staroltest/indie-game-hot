@@ -62620,5 +62620,65 @@
   "zh_oneliner": "这款为 SmartSpectra SDK 挑战赛开发的实验作品把港口吊机做成摆锤玩法，玩家用呼吸波形与眨眼操控装载，展示了生理信号作为游戏输入的可能性。",
   "en_title": "Slackwater: load the ship before the tide turns, blink to let go",
   "en_oneliner": "Built for the SmartSpectra SDK challenge, this experiment turns a harbour crane into a pendulum game controlled by breathing waveform and blinking, showing how physiological signals can work as game input."
+ },
+ "https://dev.to/youngjae_lee_8f1bb0f8ded9/8-days-to-christmas-why-i-built-a-motion-game-with-no-console-and-no-camera-uploads-4kan": {
+  "zh_title": "离圣诞还有 8 天：我为什么做了一款不用主机、也不上传摄像头画面的体感游戏",
+  "zh_oneliner": "作者为孩子做了款本地运行的体感游戏，摄像头画面不上传，聊了隐私与家庭场景下的取舍。",
+  "en_title": "8 days to Christmas: why I built a motion game with no console and no camera uploads",
+  "en_oneliner": "The author built a locally run motion game for kids that never uploads camera footage, discussing privacy trade-offs in a family setting."
+ },
+ "https://dev.to/navula_llc_cf798752300cfa/como-construi-um-jogo-3d-espacial-4x-em-java-17-puro-opengl-es-30-com-142-mb-148-mb-dex-e-0-4pom": {
+  "zh_title": "我如何用纯 Java 17 + OpenGL ES 3.0 做了一款仅 14.2 MB 的 3D 太空 4X 游戏（DEX 1.48 MB、.so 为 0 KB）",
+  "zh_oneliner": "葡语版开发日志：NEBULAR 团队不用引擎、纯 Java 渲染，把安卓太空 4X 压到十几 MB，避开大包体与广告 SDK。",
+  "en_title": "Como construí um jogo 3D espacial 4X em Java 17 puro + OpenGL ES 3.0 com 14.2 MB (1.48 MB DEX e 0 KB .so)",
+  "en_oneliner": "A Portuguese devlog on building the Android space 4X NEBULAR in pure Java without an engine, keeping it to a few dozen megabytes and free of ad SDKs."
+ },
+ "https://dev.to/navula_llc_cf798752300cfa/ein-3d-weltraum-4x-in-reinem-java-17-opengl-es-30-mit-142-mb-148-mb-dex-0-kb-so-0-kb-48m5": {
+  "zh_title": "用纯 Java 17 + OpenGL ES 3.0 做的 3D 太空 4X，仅 14.2 MB（DEX 1.48 MB、.so 与广告 SDK 均为 0 KB）",
+  "zh_oneliner": "德语版开发日志：对比动辄上 GB 的手游 4X，作者展示无引擎、无追踪库的轻量实现思路。",
+  "en_title": "Ein 3D-Weltraum-4X in reinem Java 17 + OpenGL ES 3.0 mit 14.2 MB (1.48 MB DEX, 0 KB .so, 0 KB Ad-SDKs)",
+  "en_oneliner": "A German devlog contrasting gigabyte-sized mobile 4X games with a lightweight, engine-free build carrying no tracking libraries."
+ },
+ "https://dev.to/navula_llc_cf798752300cfa/como-construi-un-juego-3d-espacial-4x-en-java-17-puro-opengl-es-30-de-solo-142-mb-148-mb-dex-4d77": {
+  "zh_title": "我如何用纯 Java 17 + OpenGL ES 3.0 做了一款仅 14.2 MB 的 3D 太空 4X 游戏（DEX 1.48 MB、.so 为 0 KB）",
+  "zh_oneliner": "西语版开发日志：讲中低端安卓机上跑 3D 太空策略时，如何靠自研渲染控制包体与发热。",
+  "en_title": "Cómo construí un juego 3D espacial 4X en Java 17 puro + OpenGL ES 3.0 de solo 14.2 MB (1.48 MB DEX y 0 KB .so)",
+  "en_oneliner": "A Spanish devlog on using a custom renderer to control package size and heat for a 3D space strategy game on low-end Android phones."
+ },
+ "https://www.indiedb.com/engines/001-game-creator/news/001-goes-global-website-wiki-in-31-languages-new-insider-update-winter-sale": {
+  "zh_title": "001 走向全球：官网与 Wiki 支持 31 种语言，Insider 新版更新加冬促开启",
+  "zh_oneliner": "001 Game Creator 扩大本地化与国际兼容，继续推进 Open Dev Kit，并开启最高八折的冬季促销。",
+  "en_title": "001 Goes Global: Website & Wiki in 31 Languages, New Insider Update + Winter Sale!",
+  "en_oneliner": "001 Game Creator expands localization and international compatibility, continues Open Dev Kit work, and opens a winter sale of up to 80% off."
+ },
+ "https://www.indiedb.com/games/unmortal/news/unmortals-first-public-build-delayed-to-q1-2027": {
+  "zh_title": "《Unmortal》首个公开版本延期到 2027 年第一季度",
+  "zh_oneliner": "原定 2026 年底的 15 至 30 分钟试玩版推迟，原因是未完工内容与 Steam 身份验证流程。",
+  "en_title": "Unmortal's First Public Build Delayed to Q1 2027",
+  "en_oneliner": "The 15-to-30-minute demo planned for late 2026 slips due to unfinished work and Steam identity verification."
+ },
+ "https://www.indiedb.com/games/dead-copies/news/dead-copies-free-demo-is-out-now-on-steam": {
+  "zh_title": "《Dead Copies》免费试玩版已上线 Steam",
+  "zh_oneliner": "试玩版覆盖 Windows、macOS 与 Linux，包含训练大厅、九个房间和班末复盘环节。",
+  "en_title": "Dead Copies free demo is out now on Steam",
+  "en_oneliner": "The demo runs on Windows, macOS and Linux and includes a training hall, nine rooms and an end-of-shift review."
+ },
+ "https://www.indiedb.com/games/neolithicto-the-end/news/dd-309-the-katan-bosses": {
+  "zh_title": "开发日志 #309：Katan 一族的 Boss 们",
+  "zh_oneliner": "本周更新给 GER 编辑器加了越南语本地化，并让三名 Katan Boss 出现在随机强盗事件中。",
+  "en_title": "DD# 309 The Katan Bosses",
+  "en_oneliner": "This week's update adds Vietnamese localization to the GER Editor and puts three Katan bosses into random bandit events."
+ },
+ "https://www.indiedb.com/games/project-sirius/news/project-sirius-pre-demo-update-second-flight": {
+  "zh_title": "《Project Sirius》试玩前更新：第二次飞行",
+  "zh_oneliner": "12 月 17 日更新带来新开场、两架 Kusari 战机与三个新星球，方便玩家提前试飞。",
+  "en_title": "Project Sirius Pre-Demo Update: Second Flight",
+  "en_oneliner": "The December 17 update adds a new opening, two Kusari fighters and three new planets for an early test flight."
+ },
+ "https://www.indiedb.com/games/spaceship-commander/news/thrust": {
+  "zh_title": "推力",
+  "zh_oneliner": "开发日志短篇，讲飞船从星球起飞为何离不开推力这一关键因素。",
+  "en_title": "Thrust",
+  "en_oneliner": "A short devlog on why thrust is the key factor that makes lifting off from a planet possible."
  }
 }
