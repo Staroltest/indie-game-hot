@@ -60934,5 +60934,23 @@
   "zh_oneliner": "《Necromancer: Undead Legion RPG》上线时只有 200 层迷宫，团队把已在制作的最后 100 层和结局分批解锁，避免玩家提前摸到终局。",
   "en_title": "Keeping a finished ending closed: shipping the last 100 floors behind one seal",
   "en_oneliner": "Necromancer: Undead Legion RPG launched with a 200-floor labyrinth, and the team unlocked the final 100 floors and ending in slices so players could not reach the finale early."
+ },
+ "https://dev.to/thy_vy_f983eed0d1c1d00ad/gta-6-clip-maker-searching-4-hours-of-gameplay-with-one-sentence-41kc": {
+  "zh_title": "GTA 6 剪辑工具：用一句话搜索 4 小时游戏录像",
+  "zh_oneliner": "作者分享了为 GTA 6 录像做语义检索剪辑工具的思路，让玩家能用一句自然语言描述快速定位数小时素材中的目标片段。",
+  "en_title": "GTA 6 Clip Maker: searching 4 hours of gameplay with one sentence",
+  "en_oneliner": "The author shares how they built a semantic search clip tool for GTA 6 footage, letting players find a target moment across hours of recordings with one natural-language description."
+ },
+ "http://www.gamelook.com.cn/2026/12/608878": {
+  "zh_title": "腾讯游戏变阵！IEG发行线再调整，背后是什么逻辑？",
+  "zh_oneliner": "GameLook 分析腾讯 IEG 国内发行线新一轮组织调整与干部任免，梳理其发行体系在上一轮大改之后再次变阵的动因。",
+  "en_title": "Tencent Games reshuffles again: what is behind the latest IEG publishing reorganization?",
+  "en_oneliner": "GameLook examines the latest reorganization and leadership changes in Tencent IEG's domestic publishing arm and what is driving another reshuffle after last year's overhaul."
+ },
+ "http://www.gamelook.com.cn/2026/12/608856": {
+  "zh_title": "大作井喷的年末都在等新神，但C位怎么还是《原神》？",
+  "zh_oneliner": "GameLook 借《原神》7.3 版本上线讨论年末大作扎堆之际，这款运营多年的产品为何仍能占据市场关注的中心。",
+  "en_title": "Year-end blockbusters are crowding in, so why is Genshin Impact still center stage?",
+  "en_oneliner": "GameLook uses the Genshin Impact 7.3 update to ask why a years-old live-service title still commands center stage amid a crowded year-end slate of big releases."
  }
 }
