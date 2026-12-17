@@ -61036,5 +61036,23 @@
   "zh_oneliner": "作者分享自制坦克对战机器人在 battle.training 竞技场中的打法思路，复盘它如何稳住阵地并击败官方入门对手。",
   "en_title": "Sit like a whale: how my tank bot cleared the house starter in battle.training",
   "en_oneliner": "The author shares how a home-built tank-battle bot held its ground in the battle.training arena and beat the house starter opponent."
+ },
+ "https://dev.to/moojungmakes/game-design-note-why-every-reading-in-my-speed-reading-game-ends-with-a-quiz-d": {
+  "zh_title": "游戏设计笔记：为什么我的速读游戏每次阅读都以测验收尾",
+  "zh_oneliner": "开发者分享速读 RPG《Moojung》的设计思路，认为只测眼动速度不够，每次阅读后都加入理解检查来确认玩家真的读懂。",
+  "en_title": "Game design note: why every reading in my speed reading game ends with a quiz",
+  "en_oneliner": "The developer of the speed reading RPG Moojung explains why measuring eye speed alone is not enough, ending every reading with a comprehension check to confirm players actually understood."
+ },
+ "https://dev.to/scaleandleafpress/a-river-that-joins-at-every-bend-building-421-pixel-tiles-with-python-and-pillow-3c1m": {
+  "zh_title": "在每个弯道汇合的河流——用 Python 和 Pillow 制作 421 块像素地砖",
+  "zh_oneliner": "作者用 Python 与 Pillow 程序化生成 421 块像素地砖，让路径能自动穿过地牢、草地并在河边停下，无需地图设计师逐个挑选转角。",
+  "en_title": "A river that joins at every bend — building 421 pixel tiles with Python and Pillow",
+  "en_oneliner": "The author procedurally generates 421 pixel tiles with Python and Pillow so paths can leave a dungeon, cross a meadow and stop at a river without a map designer picking every corner by hand."
+ },
+ "https://dev.to/one_extra_dev/i-built-an-akinator-style-guessing-game-with-no-ai-model-just-probability-5dob": {
+  "zh_title": "我不用 AI 模型、只靠概率做了一个 Akinator 式猜谜游戏",
+  "zh_oneliner": "一位数据科学家拆解 Akinator 式猜谜游戏背后的原理，并用纯概率方法复刻了一个无需 AI 模型的版本。",
+  "en_title": "I built an Akinator-style guessing game with no AI model, just probability",
+  "en_oneliner": "A data scientist breaks down how Akinator-style guessing games work and recreates one using pure probability with no AI model."
  }
 }
