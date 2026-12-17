@@ -61096,5 +61096,29 @@
   "zh_oneliner": "Falcom 宣布将推出《空之轨迹 the 3rd》与《零之轨迹》的全 3D 完全重制版，延续前两部重制获得好评后的系列重制计划，老 IP 盘活的节奏值得团队参考。",
   "en_title": "Full remakes of Trails in the Sky the 3rd and Trails from Zero officially announced",
   "en_oneliner": "Falcom has announced full 3D remakes of Trails in the Sky the 3rd and Trails from Zero, extending its series remake plan after the first two remakes were well received, a cadence worth noting for teams reviving older IP."
+ },
+ "https://www.gcores.com/articles/223635": {
+  "zh_title": "《英雄传说：界之轨迹2》正式官宣，将于2027年发售",
+  "zh_oneliner": "Falcom 公布了轨迹系列新作《界之轨迹2》，计划 2027 年登陆 PS5、Switch 2 与 Steam，为卡尔瓦德共和国篇收尾。",
+  "en_title": "The Legend of Heroes: Trails Beyond the Horizon II Announced for 2027",
+  "en_oneliner": "Falcom has announced Trails Beyond the Horizon II for PS5, Switch 2 and Steam in 2027, closing out the Calvard Republic arc."
+ },
+ "https://www.indiedb.com/games/steel-eats-steel/news/steel-eats-steel-launches-january-20-with-a-boss-that-eats-your-cover": {
+  "zh_title": "《Steel Eats Steel》1月20日发售，Boss 会吃掉你的掩体",
+  "zh_oneliner": "在这款坦克 roguelike 里废料能强化自身，而 Boss Salvage Maw 也会吞掉你的掩体来修复自己，逼玩家在进攻与躲藏之间取舍。",
+  "en_title": "Steel Eats Steel launches January 20 with a boss that eats your cover",
+  "en_oneliner": "In this tank roguelike scrap makes you stronger, but the boss Salvage Maw also devours your cover to repair itself, forcing a trade-off between attacking and hiding."
+ },
+ "https://dev.to/z50234/balancing-weighted-multi-axis-quiz-archetypes-so-dauntless-and-amity-prompts-dont-dominate-226p": {
+  "zh_title": "平衡加权多轴测验原型，避免 Dauntless 与 Amity 题目一家独大",
+  "zh_oneliner": "作者复盘 Faction Quiz 的计分调优，指出简单的一人一票会让高戏剧性原型占便宜，并分享加权多轴的平衡做法。",
+  "en_title": "Balancing Weighted Multi-Axis Quiz Archetypes So Dauntless and Amity Prompts Don't Dominate",
+  "en_oneliner": "A Faction Quiz tuning post-mortem showing how one-vote-per-option scoring over-rewards high-drama archetypes, and how weighted multi-axis scoring fixes it."
+ },
+ "https://dev.to/oker_j_6e75e2f13f4a93228e/how-we-built-a-5-hinge-unfolding-3d-cube-net-in-threejs-pure-js-gif89a-recorder-for-browser-games-1iml": {
+  "zh_title": "用 Three.js 做五铰链展开的 3D 立方体网，附纯 JS 的 GIF89a 录制器",
+  "zh_oneliner": "浏览器解谜游戏 Block Puzzle Torture 扩到 11 个世界后，团队分享了立方体展开动画与纯 JS GIF 录制的实现经验。",
+  "en_title": "How We Built a 5-Hinge Unfolding 3D Cube Net in Three.js + Pure-JS GIF89a Recorder for Browser Games",
+  "en_oneliner": "After expanding browser puzzler Block Puzzle Torture to 11 worlds, the team shares how they built its unfolding cube animation and pure-JS GIF recorder."
  }
 }
