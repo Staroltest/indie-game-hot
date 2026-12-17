@@ -61120,5 +61120,35 @@
   "zh_oneliner": "浏览器解谜游戏 Block Puzzle Torture 扩到 11 个世界后，团队分享了立方体展开动画与纯 JS GIF 录制的实现经验。",
   "en_title": "How We Built a 5-Hinge Unfolding 3D Cube Net in Three.js + Pure-JS GIF89a Recorder for Browser Games",
   "en_oneliner": "After expanding browser puzzler Block Puzzle Torture to 11 worlds, the team shares how they built its unfolding cube animation and pure-JS GIF recorder."
+ },
+ "https://80.lv/articles/ea-savvy-games-group-join-to-form-savvy-entertainment": {
+  "zh_title": "EA 与 Savvy Games Group 合并组建 Savvy Entertainment",
+  "zh_oneliner": "EA 与 Savvy Games Group 合并成新公司 Savvy Entertainment，由 EA 现任 CEO Andrew Wilson 掌舵，旗下还包括 Scopely 与 ESL FACEIT Group，资本整合的规模值得独立开发者留意其后续发行与投资动向。",
+  "en_title": "EA & Savvy Games Group Join to Form Savvy Entertainment",
+  "en_oneliner": "EA and Savvy Games Group are merging into a new company, Savvy Entertainment, led by EA CEO Andrew Wilson and also including Scopely and ESL FACEIT Group, a consolidation indie developers may want to watch for its publishing and investment moves."
+ },
+ "https://www.yystv.cn/p/14765": {
+  "zh_title": "2026星图游戏嘉年华明日开启：300余款游戏齐聚上海西岸",
+  "zh_oneliner": "2026 星图游戏嘉年华 12 月 18 日至 20 日在上海西岸国际会展中心举办，汇集 300 余款单机、独立、移动与桌游作品，是年末线下曝光和同行交流的一个窗口。",
+  "en_title": "2026 Star Map Game Carnival Opens Tomorrow: Over 300 Games Gather at Shanghai West Bund",
+  "en_oneliner": "The 2026 Star Map Game Carnival runs December 18-20 at Shanghai West Bund International Convention and Exhibition Center with over 300 single-player, indie, mobile and board games, a year-end window for offline exposure and peer exchange."
+ },
+ "https://dev.to/sherotree/why-removing-rotation-makes-a-4x4-block-puzzle-way-more-interesting-5ecd": {
+  "zh_title": "为什么去掉旋转功能，反而让 4x4 方块拼图更有趣",
+  "zh_oneliner": "一位开发者复盘自己的 4x4 方块拼图设计：拿掉常见的旋转按钮后，玩家不能再靠自动驾驶式操作过关，每块的摆放位置变得更需要取舍。",
+  "en_title": "Why Removing Rotation Makes a 4x4 Block Puzzle Way More Interesting",
+  "en_oneliner": "A developer breaks down their 4x4 block puzzle design: removing the usual rotate button stops players from autopiloting through rounds and makes every placement a real trade-off."
+ },
+ "https://dev.to/autorun/why-solo-playtesting-lies-balancing-browser-roguelites-with-400-run-headless-simulations-46jg": {
+  "zh_title": "为什么单人试玩会骗你：用 400 次无头模拟平衡浏览器 Roguelite",
+  "zh_oneliner": "作者指出开发者自己反复试玩会练出肌肉记忆、掩盖真实难度，于是改用 400 次无头自动模拟来平衡一款浏览器 Roguelite 的数值。",
+  "en_title": "Why Solo Playtesting Lies: Balancing Browser Roguelites with 400-Run Headless Simulations",
+  "en_oneliner": "The author argues that solo playtesting builds muscle memory that masks true difficulty, so they switched to 400 headless automated simulation runs to balance a browser roguelite."
+ },
+ "https://dev.to/abigaildavised/designing-an-evidence-tiered-pre-release-game-database-lessons-from-nodusfalldb-3gd": {
+  "zh_title": "设计按证据分级的预发行游戏数据库：NodusFallDB 的经验",
+  "zh_oneliner": "这篇文章分享预发行游戏数据库的数据建模难题：玩家想要确定的发售日与配置信息，官方却只零星放料，作者用证据分级来标注每条信息的可信程度。",
+  "en_title": "Designing an Evidence-Tiered Pre-Release Game Database: Lessons from NodusFallDB",
+  "en_oneliner": "This post shares the data-modeling challenge of pre-release game databases, where players want firm release dates and specs but publishers release details piecemeal, solved by tiering each fact by evidence strength."
  }
 }
