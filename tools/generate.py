@@ -2601,10 +2601,51 @@ def group_similar(items):
     return groups
 
 
+# 同事件词归一化（2026-12-18 把关）：两家媒体同报一件事时标题措辞
+# 往往完全不同（GameMaker restructures, lays off... / GameMaker
+# announces layoffs...），前缀规则抓不住。首词实体相同 + 共享事件词
+# 即判同题；近 7 天仿真仅命中 4 对且全为真同题，误伤面极小。
+_EVENT_CANON = {}
+for _canon, _words in {
+    "layoff": ("layoff", "layoffs", "lays", "laying"),
+    "acquire": ("acquire", "acquires", "acquired", "acquisition",
+                "acquiring"),
+    "close": ("close", "closes", "closed", "closing", "closure",
+              "shutdown", "shuts", "shuttered"),
+    "bankrupt": ("bankruptcy", "bankrupt"),
+    "delay": ("delay", "delays", "delayed", "delaying"),
+    "cancel": ("cancel", "cancels", "cancelled", "canceled",
+               "cancellation"),
+    "depart": ("depart", "departs", "departing", "departure",
+               "resigns", "resignation", "retires", "retirement"),
+    "union": ("union", "unionize", "unionizes", "unionized",
+              "strike", "strikes"),
+    "lawsuit": ("lawsuit", "sues", "sued", "settlement", "settles"),
+    "funding": ("funding", "raises", "raised", "valuation"),
+}.items():
+    for _w in _words:
+        _EVENT_CANON[_w] = _canon
+_TITLE_STOP = frozenset(
+    "the a an of to in on for and with is are be will has have "
+    "its it this that from at by as or".split())
+
+
+def _event_signature(title):
+    """英文原题的（首个实词, 事件词集合）；无事件词时返回 None。"""
+    toks = [w for w in re.findall(r"[a-z0-9]+", (title or "").lower())
+            if w not in _TITLE_STOP]
+    if not toks or len(toks[0]) < 4:
+        return None
+    events = {_EVENT_CANON[w] for w in toks if w in _EVENT_CANON}
+    return (toks[0], events) if events else None
+
+
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增）：归一化标题一短一长、
     短者是长者的前缀且至少 10 字 -> 同一事件（如两家媒体同报 UE 5.9 预览）。
     中文译题与原题任一对命中即算同题（2026-12-15 把关补原题比较）。
+    2026-12-18 补同事件规则：英文原题首词实体相同且共享事件词
+    （layoff/close/acquire 等归一化后）也算同题。
     只用于精选/热点/日报的取前 N 去重，时间线不受影响。"""
     for na in _title_variants(a):
         if len(na) < 10:
@@ -2612,7 +2653,9 @@ def _same_topic(a, b):
         for nb in _title_variants(b):
             if len(nb) >= 10 and (na.startswith(nb) or nb.startswith(na)):
                 return True
-    return False
+    sa = _event_signature(a.get("title"))
+    sb = _event_signature(b.get("title"))
+    return bool(sa and sb and sa[0] == sb[0] and sa[1] & sb[1])
 
 
 def dedup_topics(items):
