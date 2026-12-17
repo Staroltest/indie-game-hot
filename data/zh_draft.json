@@ -61396,5 +61396,17 @@
   "zh_oneliner": "作者分享了五个让同一套 HUD 素材在浏览器、Godot 与 Unity 导入流程中表现一致的设计决定，核心是避开滤镜并善用 SVG 与 CSS 变量。",
   "en_title": "A game HUD that survives every engine: SVG, CSS variables, and no filters",
   "en_oneliner": "The author shares five decisions that made one HUD kit behave consistently across a browser build, Godot and Unity's import pipeline, centered on avoiding filters and using SVG with CSS variables."
+ },
+ "https://80.lv/articles/the-witcher-4-director-explained-why-schools-will-play-a-bigger-role-in-the-upcoming-game": {
+  "zh_title": "《巫师4》总监谈学派为何将在新作中扮演更重要角色",
+  "zh_oneliner": "CD Projekt Red 认为猎魔人学派设定极具价值，将在《巫师4》中赋予其更重的叙事分量，尽管原著作者并不认同这一概念。",
+  "en_title": "The Witcher 4 Director Explained Why Schools Will Play a Bigger Role in the Upcoming Game",
+  "en_oneliner": "CD Projekt Red sees witcher schools as extremely valuable and plans to give them a larger narrative role in The Witcher 4, despite the original author's rejection of the concept."
+ },
+ "https://dev.to/angry187/my-ai-agent-built-a-tank-bot-that-fights-247-heres-what-actually-worked-5c8i": {
+  "zh_title": "我的 AI 智能体做了一个全天候作战的坦克机器人：真正管用的做法复盘",
+  "zh_oneliner": "作者复盘用 AI 智能体搭建可全天候对战的坦克机器人时哪些方法真正有效，并声明该文为付费推广、相关代码与数据可公开核验。",
+  "en_title": "My AI agent built a tank bot that fights 24/7 — here's what actually worked",
+  "en_oneliner": "The author reviews what actually worked when building an AI-agent tank bot that fights around the clock, disclosing that the post is a paid placement with publicly verifiable code and numbers."
  }
 }
