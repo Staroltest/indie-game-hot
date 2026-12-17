@@ -62338,5 +62338,77 @@
   "zh_oneliner": "Unreal Fest Seattle 2027 已开放演讲提案征集，开发者可申请在活动上分享议题。",
   "en_title": "Unreal Fest Returns to Seattle in June 2027: Call for Proposals Now Open",
   "en_oneliner": "Unreal Fest Seattle 2027 has opened its call for proposals, inviting developers to apply to present a session."
+ },
+ "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch": {
+  "zh_title": "《Stranger Than Heaven》PC 版试玩要等到正式发售，玩家还得再熬一阵",
+  "zh_oneliner": "如龙团队新作的 PC 试玩版不会提前放出，想在电脑上先上手只能等游戏正式推出，给独立开发者提了个试玩节奏与平台排期的参考。",
+  "en_title": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch",
+  "en_oneliner": "The Like a Dragon team's new game will not offer its PC demo early, so players who want a first hands-on on computer must wait for launch, a useful reference for indie developers on demo timing and platform scheduling."
+ },
+ "https://dev.to/gogashare/mengapa-hanya-lagu-itu-yang-diingat-selama-30-tahun-membaca-ulang-lagu-lagu-game-legendaris-1pek": {
+  "zh_title": "为什么那首曲子能被记住 30 年？把游戏名曲当作信号、地点、人物与仪式重读",
+  "zh_oneliner": "文章拆解经典游戏配乐为何历久不忘，指出旋律与场景、角色和游玩仪式绑定时最容易沉淀成长期记忆，对独立游戏作曲与音效设计很有启发。",
+  "en_title": "Mengapa hanya lagu itu yang diingat selama 30 tahun? — Membaca ulang lagu-lagu game legendaris sebagai isyarat, tempat, tokoh, dan ritual",
+  "en_oneliner": "The piece unpacks why classic game music stays memorable for decades, arguing melodies stick longest when tied to places, characters and play rituals, a useful prompt for indie composition and sound design."
+ },
+ "https://dev.to/gogashare/por-que-so-aquela-musica-fica-na-memoria-por-30-anos-relendo-as-grandes-musicas-dos-games-como-465": {
+  "zh_title": "为什么只有那首歌能在记忆里留 30 年？把游戏名曲当作信号、地点、人物与仪式重读",
+  "zh_oneliner": "这篇葡语版长文同样分析经典游戏旋律的长久记忆力，强调音乐与地点、角色和重复游玩仪式结合时最能留住玩家。",
+  "en_title": "Por que só aquela música fica na memória por 30 anos? — Relendo as grandes músicas dos games como sinal, lugar, personagem e ritual",
+  "en_oneliner": "This Portuguese edition likewise examines the lasting memory of classic game melodies, stressing that music endures when bound to place, character and repeated play rituals."
+ },
+ "https://dev.to/kuminart/stop-hand-picking-icon-sizes-a-16x16-grid-for-game-and-app-ui-1lnf": {
+  "zh_title": "别再逐个手挑图标尺寸：用 16×16 网格统一游戏与应用 UI",
+  "zh_oneliner": "作者主张把所有图标都画在同一套 16×16 网格上，用一条简单规则解决独立游戏界面里尺寸与对齐不一致带来的别扭感。",
+  "en_title": "Stop hand-picking icon sizes: a 16x16 grid for game and app UI",
+  "en_oneliner": "The author argues for drawing every icon on one shared 16x16 grid, a single simple rule to fix the inconsistent sizes and alignment that make indie game interfaces feel off."
+ },
+ "https://dev.to/gogashare/por-que-recuerdas-esa-cancion-despues-de-30-anos-releer-los-grandes-temas-de-videojuegos-como-2e1h": {
+  "zh_title": "为什么 30 年后还记得那首歌？把游戏名曲当作信号、地点、人物与仪式重读",
+  "zh_oneliner": "西语版文章从信号、地点、人物与仪式四个角度重读经典游戏主题曲，探讨旋律为何能跨越数十年仍被玩家哼起。",
+  "en_title": "¿Por qué recuerdas esa canción después de 30 años? — Releer los grandes temas de videojuegos como señal, lugar, personaje y ritual",
+  "en_oneliner": "The Spanish edition rereads classic game themes through signal, place, character and ritual, exploring why a melody can still be hummed by players decades later."
+ },
+ "https://dev.to/gogashare/wae-geu-gogman-30nyeon-dongan-gieoghalgga-geim-myeonggogeul-sinhojangsoinmulyisig-euro-dasi-ilggi-1638": {
+  "zh_title": "为什么只有那首曲子被记了 30 年？把游戏名曲当作信号、地点、人物与仪式重读",
+  "zh_oneliner": "韩语版长文以马里奥与塞尔达等经典旋律为例，说明游戏音乐与场景记忆和游玩习惯绑定后为何格外耐久。",
+  "en_title": "왜 그 곡만 30년 동안 기억할까 — 게임 명곡을 「신호·장소·인물·의식」으로 다시 읽기",
+  "en_oneliner": "The Korean edition uses classic melodies from Mario and Zelda to show why game music tied to scene memory and play habits proves so durable."
+ },
+ "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2": {
+  "zh_title": "《Caves of Qud》为 Switch 2 推出意外免费升级",
+  "zh_oneliner": "Kitfox Games 为这款 roguelike 送上针对 Switch 2 的免费优化更新，带来性能提升与鼠标模式，是老游戏适配新硬件的一个实例。",
+  "en_title": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
+  "en_oneliner": "Kitfox Games has shipped a free Switch 2 optimisation update for the roguelike, adding better performance and mouse mode, an example of adapting an older game to new hardware."
+ },
+ "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass": {
+  "zh_title": "六款 Bethesda DLC 登陆 Xbox Game Pass",
+  "zh_oneliner": "Xbox 在假期为 Game Pass 订阅用户上架一组 Bethesda 扩展内容，提醒独立开发者留意订阅服务在年末档期的内容排布。",
+  "en_title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
+  "en_oneliner": "Xbox is adding a set of Bethesda expansions for Game Pass subscribers over the holidays, a reminder for indie developers to watch how subscription services schedule year-end content."
+ },
+ "https://www.eurogamer.net/clutch-forza-horizon-devs-preview": {
+  "zh_title": "《Clutch》三合一：故事驱动的开放世界赛车游戏，能否从同类中脱颖而出？",
+  "zh_oneliner": "前瞻关注这款把剧情叙事塞进开放世界赛车的新作，探讨故事线能否成为它区别于其他竞速游戏的卖点。",
+  "en_title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+  "en_oneliner": "The preview looks at a new open-world racer built around story, asking whether narrative can be the hook that sets it apart from other racing games."
+ },
+ "https://dev.to/gogashare/pourquoi-se-souvient-on-de-cette-musique-depuis-30-ans-relire-les-grands-themes-de-jeux-video-4j85": {
+  "zh_title": "为什么这首音乐能被记住 30 年？把游戏名曲当作信号、地点、人物与仪式重读",
+  "zh_oneliner": "法语版长文以马里奥与塞尔达主题曲为例，分析游戏旋律与场景、角色和游玩仪式绑定后为何能长久留在记忆里。",
+  "en_title": "Pourquoi se souvient-on de cette musique depuis 30 ans ? — Relire les grands thèmes de jeux vidéo comme signal, lieu, personnage et rituel",
+  "en_oneliner": "The French edition uses the Mario and Zelda themes to analyse why game melodies bound to place, character and play ritual stay in memory for so long."
+ },
+ "https://dev.to/codeswithroh/bronze-a-living-statue-game-where-your-own-face-gives-you-away-coa": {
+  "zh_title": "《Bronze》：一款活雕像游戏，你自己的表情会出卖你",
+  "zh_oneliner": "这款参赛作品把街头活雕像表演做成玩法，借面部感知 SDK 检测玩家表情变化，是独立开发者探索新输入方式的一个小实验。",
+  "en_title": "Bronze: a living-statue game where your own face gives you away",
+  "en_oneliner": "This challenge entry turns street living-statue performance into gameplay, using a face-sensing SDK to detect expression changes, a small experiment in new input methods for indie developers."
+ },
+ "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it": {
+  "zh_title": "Matthew Mercer 很为 Brennan Lee Mulligan 接棒 Critical Role 地下城主感到自豪：他干得太出色了",
+  "zh_oneliner": "Mercer 谈到新任地下城主带来的更古典、托尔金式奇幻笔触，为关注叙事与主持风格的独立开发者提供了一个桌游叙事的观察样本。",
+  "en_title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
+  "en_oneliner": "Mercer discusses the new dungeon master's more classic, Tolkien-esque fantasy touch, an observation sample in tabletop storytelling for indie developers interested in narrative and hosting style."
  }
 }
