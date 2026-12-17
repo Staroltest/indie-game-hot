@@ -62734,5 +62734,35 @@
   "zh_oneliner": "一位开发者复盘给浏览器画鱼小游戏补齐橡皮、细线与撤销功能的做法，核心是用像素快照而非笔画重放实现 15 步撤销，并附实测数据说明取舍。",
   "en_title": "Undo in 15 snapshots: adding an eraser, fine line and undo to a canvas drawing game",
   "en_oneliner": "A developer walks through adding an eraser, fine line and undo to a small browser drawing game, using pixel snapshots instead of stroke replay for 15-step undo, with measured numbers behind the trade-offs."
+ },
+ "https://dev.to/biyikgokhan/one-flat-map-as-a-physics-plate-five-open-data-feeds-one-web-mercator-canvas-no-globe-3hil": {
+  "zh_title": "把平面地图做成物理板：五路开放数据、一块 Web Mercator 画布、不用地球仪",
+  "zh_oneliner": "开发者分享 DÜNYA 的地图层做法，把实时开放数据变成可在浏览器里抓取、抛掷、缩放和旋转的物理对象。",
+  "en_title": "One flat map as a physics plate: five open data feeds, one Web Mercator canvas, no globe",
+  "en_oneliner": "The developer shares how DÜNYA's map layer turns live open data into physics objects you can grab, throw, scale and rotate in the browser."
+ },
+ "https://www.indiedb.com/games/chess-discovery-lab/news/chess-discovery-lab-is-coming-to-steam-and-yes-there-are-lasers-on-the-chessboard": {
+  "zh_title": "Chess Discovery Lab 将登陆 Steam，棋盘上还真有激光",
+  "zh_oneliner": "这款棋类游戏已开放 Steam 愿望单，包含五个小世界，可学棋、解谜、与朋友对弈，还会用上传送门玩法。",
+  "en_title": "Chess Discovery Lab is coming to Steam, and yes, there are lasers on the chessboard",
+  "en_oneliner": "This chess game is now open for Steam wishlists, with five little worlds for learning chess, solving puzzles and playing with friends, portals included."
+ },
+ "https://dev.to/gabriellaandrews/minecraft-64x64-skin-rendering-in-the-browser-uv-offsets-alpha-leaks-and-mcpack-packaging-4nk4": {
+  "zh_title": "在浏览器里渲染 Minecraft 64x64 皮肤：UV 偏移、透明泄漏与 .mcpack 打包",
+  "zh_oneliner": "作者复盘浏览器端 Minecraft 皮肤编辑器的实现难点，涵盖 Three.js 盒体映射、UV 与透明处理以及导出打包。",
+  "en_title": "Minecraft 64x64 Skin Rendering in the Browser: UV Offsets, Alpha Leaks, and .mcpack Packaging",
+  "en_oneliner": "The author walks through the hard parts of a browser-based Minecraft skin editor, covering Three.js box mapping, UV and transparency handling, and export packaging."
+ },
+ "https://dev.to/gknmuslu/how-i-built-a-fast-500-game-static-html5-webgl-browser-portal-on-cloudflare-pages-gcp": {
+  "zh_title": "我如何用 Cloudflare Pages 建一个快速的 500 款 HTML5 与 WebGL 浏览器游戏门户",
+  "zh_oneliner": "PlaySnack Games 的开发者讲述如何避开臃肿前端包、强制注册和弹窗，做一个打开就能玩的静态游戏站。",
+  "en_title": "How I Built a Fast 500-Game Static HTML5 & WebGL Browser Portal on Cloudflare Pages",
+  "en_oneliner": "The PlaySnack Games developer explains how to avoid bloated front-end bundles, forced sign-ups and popups to build a static games site you can play right away."
+ },
+ "https://www.indiedb.com/games/nebular-dreadnought-battles/news/how-we-built-a-142-mb-pure-java-17-opengl-es-30-space-4x-real-3d-hyper-lane-game-zero-forced": {
+  "zh_title": "我们如何用纯 Java 17 与 OpenGL ES 3.0 做出 14.2 MB 的太空 4X 与真 3D 超空间航道游戏",
+  "zh_oneliner": "NEBULAR: Dreadnought Battles 幕后分享，讲如何在 2 GB 内存的 Android 设备上以 60 FPS 跑程序化生成的 3D 轨道设施，并保持零广告 SDK。",
+  "en_title": "How We Built a 14.2 MB Pure Java 17 + OpenGL ES 3.0 Space 4X & Real 3D Hyper-Lane Game (Zero Forced",
+  "en_oneliner": "A behind-the-scenes look at NEBULAR: Dreadnought Battles, running procedurally generated 3D orbital facilities at 60 FPS on 2 GB RAM Android devices with zero ad SDKs."
  }
 }
