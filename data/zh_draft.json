@@ -60562,5 +60562,113 @@
   "zh_oneliner": "这是同一主题的西班牙语版本，讨论浏览器 AI 游戏原型如何发布并获得真实玩家反馈。",
   "en_title": "How to publish an AI-made game and get real feedback for your prototype",
   "en_oneliner": "The Spanish version of the same topic, covering how to publish a browser AI game prototype and get feedback from real players."
+ },
+ "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed": {
+  "zh_title": "《洛克人：双重超越》公布英文配音阵容",
+  "zh_oneliner": "Capcom 在洛克人周年特别节目中公布了新作的英文配音演员名单，但仍未给出具体发售日期。",
+  "en_title": "Mega Man: Dual Override English Voice Actors Officially Revealed",
+  "en_oneliner": "Capcom revealed the English voice cast for the new Mega Man game during an anniversary special, though a release date is still unannounced."
+ },
+ "https://www.gameres.com/901203919.html": {
+  "zh_title": "Gameloft正版授权手游《地牢猎手6》12月17日半周年庆典来袭",
+  "zh_oneliner": "《地牢猎手6》半周年庆典 12 月 17 日开启，带来冬季限定主城、SP 随从支援系统与全职业战斗时装等新内容。",
+  "en_title": "Dungeon Hunter 6 Marks Half-Anniversary With December 17 Celebration",
+  "en_oneliner": "Dungeon Hunter 6 kicks off its half-anniversary celebration on December 17 with a winter-themed hub, an SP companion support system, and new battle outfits for every class."
+ },
+ "https://askagamedev.tumblr.com/post/836177011241304064": {
+  "zh_title": "游戏如何区分“不该做”和“真的不该做”的玩家行为",
+  "zh_oneliner": "Ask a Game Dev 拆解开发者如何用系统后果、警告与硬性限制，分层处理玩家的越界行为。",
+  "en_title": "So games have things you actually shouldn’t do, like jump off this balcony, or kill this npc; and they have things you “really shouldn’t” do, like rob this cool mansion or start a fight with that guy behind the waterfall. How do you signpost the fake don’t from the real don’t?",
+  "en_oneliner": "Ask a Game Dev breaks down how developers use systemic consequences, warnings, and hard limits to handle different levels of player misbehavior."
+ },
+ "https://askagamedev.tumblr.com/post/835995935253381120": {
+  "zh_title": "DLC 该隔多久出？从《羊蹄山之魂》看发行节奏",
+  "zh_oneliner": "作者对比强节奏系列的 DLC 排期，指出《羊蹄山之魂》的更新速度其实偏慢。",
+  "en_title": "Related to the dlc pricing question, I was wondering about dlc timing. For a real world example, ghost of yotei launched Oct 2025 and dlc was announced Feb 2026, with actual launch March 2026. That gave me (a reasonably average player) 5 month to play and 100% the base game and I was super excited about Legends mode/dlc. Raids were added about a month later. I played the heck out of that mode for several months and again got excited about the paid DLC announced in August for an Oct launch. But at the point of launch, it was about 7 months since legends was live and I found myself well into other games by that point. Even though I felt I was a die hard player, the thought of going back to a story I’d finished many months ago and a game mode I’d left a couple months ago was just…too much. And I’ve wondered if they built the timing around the holiday rush maybe? Because it seems like they would’ve been able to retain far more players and gotten way more revenue if they hadn’t waited so long. Anyway I guess my question is generally about your perspective on timing dlc for the holidays vs maximizing player retention when the game is still “fresh”.",
+  "en_oneliner": "Comparing against franchises with a strong DLC cadence, the author argues Ghost of Yotei's update schedule is actually on the slow side."
+ },
+ "https://askagamedev.tumblr.com/post/835724254852087808": {
+  "zh_title": "为什么 DLC 定价总显得与本体不成比例",
+  "zh_oneliner": "作者指出价格与投入工时只有松散关联，玩家用内容量衡量价值的直觉并不等于真实成本结构。",
+  "en_title": "Bit of a random non-topical one but I often think about how DLC pricing always seems uneven with core product pricing. You’ll buy a game with 30 characters, 30 stages, and all sorts of gameplay modes and extra side content for $60, then a DLC pack for ONE new character and/or ONE stage with no new modes or anything else will be $8 or so. Is this common price disparity reflected in the challenges and cost of developing DLC with a (I assume) smaller team compared to the core product in any way? An attempt to offset the fact that DLC audiences are automatically always smaller than that of the initial core product? A little of both and/or something else entirely?",
+  "en_oneliner": "The author notes that price only loosely correlates with labor, and players' content-volume intuition does not match real cost structures."
+ },
+ "https://askagamedev.tumblr.com/post/835633516401262592": {
+  "zh_title": "游戏不是爆款就关工作室，成败到底看什么",
+  "zh_oneliner": "作者认为玩家规模是判断一款游戏（尤其 3A）成败的核心指标，它决定后续开发与变现的预测。",
+  "en_title": "We’ve seen several games in recent years spend years in development, ship, and then when its not an instant hit, the studio shuts down. I understand that they need to make a return on investment, but I am confused by how fast it happens, there seems to be very minimal effort into salvaging the situation. Am I just falling for the sunken cost falacy in thinking they should give a bit more time and effort into trying to get at least some return on investment?",
+  "en_oneliner": "The author argues player base size is the key success metric for a game, especially AAA, driving forecasts for continued development and monetization."
+ },
+ "https://askagamedev.tumblr.com/post/835543467199512576": {
+  "zh_title": "《钢铁侠》玩法像《圣歌》，原团队还有机会回归吗",
+  "zh_oneliner": "作者认为可能性不大，并回顾了 EA Motive 在 2017 年吸收 BioWare Montreal 团队的经过。",
+  "en_title": "Iron Man was just announced! The gameplay looks similar to Anthem. Any chance that team got to come back in spite of layoffs?",
+  "en_oneliner": "The author doubts it, recounting how EA Motive absorbed most of BioWare Montreal's team back in 2017."
+ },
+ "https://askagamedev.tumblr.com/post/835363238081429504": {
+  "zh_title": "砸钱到什么程度也救不回失控的游戏制作",
+  "zh_oneliner": "作者建议把“钱”换成“人”来理解制作问题：预算买到的是人力，而加人本身会带来新的协调成本。",
+  "en_title": "I think you talked about before how putting more money into something doesn’t always help solve problems. But at what point does game production became so problematic that more money wouldn’t help?",
+  "en_oneliner": "The author suggests replacing 'money' with 'people' when thinking about production problems, since budgets buy headcount and adding people brings its own coordination costs."
+ },
+ "https://askagamedev.tumblr.com/post/835089828435673088": {
+  "zh_title": "零售 Xbox 变开发机，会降低独立开发门槛吗",
+  "zh_oneliner": "作者认为影响有限，现有 Xbox 主机早已具备类似能力，真正用上的独立开发者并不多。",
+  "en_title": "I assume you’ve seen the news that retail xbox consoles will soon function as devkits. What are your thoughts on how this will affect indie gamedev? Will this remove a significant barrier to entry, or is it just a small dent in the budget? Any potential downsides?",
+  "en_oneliner": "The author expects little change, since current Xbox consoles already offer similar capability and few indie developers have used it."
+ },
+ "https://askagamedev.tumblr.com/post/834909967425355776": {
+  "zh_title": "加入游戏行业工会有什么好处",
+  "zh_oneliner": "作者梳理工会带来的收益，包括集体谈判推高整体薪酬中位数等。",
+  "en_title": "With the last post explaining the reasons one might have to not join a union, what are the benefits for why someone would want to be in a union?",
+  "en_oneliner": "The author outlines the benefits of unionization, including how collective bargaining raises median pay overall."
+ },
+ "https://askagamedev.tumblr.com/post/834819756646449152": {
+  "zh_title": "Rockstar 工会投票失败，是被“霸凌”了吗",
+  "zh_oneliner": "作者从工会运作的权衡角度，分析开发者可能不愿加入工会的原因。",
+  "en_title": "So the rockstar union vote failed and the net seems convinced that they were “bullied” into it. I am aware of how union busting works but want your take.",
+  "en_oneliner": "Looking at the tradeoffs of how unions actually work, the author explains why some developers may not want to join one."
+ },
+ "https://askagamedev.tumblr.com/post/834274454532194304": {
+  "zh_title": "#SaveMassEffect 声援运动能改变什么",
+  "zh_oneliner": "作者谈玩家与配音演员的声援对开发者的意义，以及这类运动的实际影响边界。",
+  "en_title": "What do you think of the movement of #savemasseffect with all these voice actors participating, petitions, fundraising, and the Canadian parliament support? Will it have any significant effect like the 2012 “Retake Mass Effect” movement?",
+  "en_oneliner": "The author discusses what player and voice-actor support means to developers, and where the real impact of such movements ends."
+ },
+ "https://askagamedev.tumblr.com/post/834185522602721280": {
+  "zh_title": "游戏关卡要经历几轮“美术迭代”",
+  "zh_oneliner": "作者介绍环境美术方向通常在开发早期试错定型，后续按需修订而非整轮重做。",
+  "en_title": "I was watching a video discussing the art evolution of Deadlock’s map and it made me wonder, how many “art passes” do levels or even the entire game go through? How common is it for a game to start out as a Cyberpunk Neon themed game in early testing and come out the end as a pulpy occult art deco design?",
+  "en_oneliner": "The author explains that environment art direction is usually explored early in development and revised as needed, rather than redone in full passes."
+ },
+ "https://askagamedev.tumblr.com/post/833730860404670464": {
+  "zh_title": "游戏设计有多依赖玩家的反应速度",
+  "zh_oneliner": "作者以自己做 QTE 系统的教训为例，说明反应与时机类玩法必须把人类反应速度算进设计。",
+  "en_title": "How much of game design is based on human reaction speeds? When does fast become too fast for players?",
+  "en_oneliner": "Drawing on lessons from building a QTE system, the author explains why reflex and timing gameplay must account for human reaction speed."
+ },
+ "https://askagamedev.tumblr.com/post/833640309827207168": {
+  "zh_title": "行业内部如何看待 The Game Awards",
+  "zh_oneliner": "作者坦言自己从未入围过，并推测提名团队对这份认可的感受与局外人视角的差异。",
+  "en_title": "Since it’s almost coming up, how do you as someone in the industry (or others in general) look at The Game Awards and similar stuff? Does it differ if one’s game is in it? Does the whole idea give validation/appreciation to ones work? Those kind of thoughts.",
+  "en_oneliner": "The author admits to never having been a nominee and speculates on how nominated teams feel about the recognition versus outside observers."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1214-1220-part-3": {
+  "zh_title": "本周 Steam 值得关注的游戏 12.14 - 12.20（三）",
+  "zh_oneliner": "indienova 整理 12 月 14 日至 20 日 Steam 即将发售的独立游戏清单，本期为第三部分。",
+  "en_title": "Steam Games to Watch This Week: Dec 14-20 (Part 3)",
+  "en_oneliner": "indienova rounds up indie games launching on Steam from December 14 to 20, in the third part of its weekly list."
+ },
+ "https://dev.to/aleksandar_mlade_b8c39fe5/how-to-export-every-steam-review-of-a-game-to-csv-free-api-plus-a-no-code-option-fc6": {
+  "zh_title": "如何把一款游戏的全部 Steam 评测导出为 CSV（免费 API 与免代码方案）",
+  "zh_oneliner": "Steam 有免费的公开评测接口且无需 API 密钥，作者介绍如何用它批量导出评测，也给出免代码的替代做法。",
+  "en_title": "How to export every Steam review of a game to CSV (free API, plus a no-code option)",
+  "en_oneliner": "Steam offers a free public reviews endpoint that needs no API key, and the author shows how to export reviews in bulk, plus a no-code alternative."
+ },
+ "https://dev.to/vrbuildnotes/how-to-make-a-vr-game-on-your-phone-without-a-pc-what-actually-works-2o5j": {
+  "zh_title": "没有电脑，如何只用手机做 VR 游戏（哪些路真的走得通）",
+  "zh_oneliner": "只有 Meta Quest 和手机时能把 VR 游戏做到什么程度，作者逐条盘点可行路线及其上限。",
+  "en_title": "How to make a VR game on your phone without a PC (what actually works)",
+  "en_oneliner": "With only a Meta Quest and a phone, the author walks through which routes to making a VR game actually work and where each one runs out."
  }
 }
