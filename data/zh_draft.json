@@ -61060,5 +61060,41 @@
   "zh_oneliner": "作者用 Three.js、Solid.js 与 ew-solid-ui 在浏览器里复刻一款老 FPS 的手感，复盘了模型包解压与场景加载时序等实际翻车点，对想做 WebGL 重制或浏览器游戏的开发者有参考价值。",
   "en_title": "Rebuilding Black Rain: the things that broke, and where ew-solid-ui is at",
   "en_oneliner": "The author recreates the feel of an old browser FPS with Three.js, Solid.js and ew-solid-ui, and walks through real breakages such as model-bundle decompression and scene-loading timing, a useful reference for developers building WebGL remakes or browser games."
+ },
+ "https://www.gcores.com/articles/223634": {
+  "zh_title": "《人格解体》联机模组「雾都之心」今日上线",
+  "zh_oneliner": "像素风克苏鲁跑团 RPG《人格解体》推出首个联机模组「雾都之心」，支持最多 4 人在 PC 与移动端跨端联机并同步开启限时七折，为独立团队安排联机更新与促销节奏提供了一个现成样本。",
+  "en_title": "The co-op module \"Heart of the Fog City\" for 《人格解体》 launches today",
+  "en_oneliner": "The pixel-art Cthulhu tabletop RPG 《人格解体》 has released its first co-op module, \"Heart of the Fog City\", supporting up to four players across PC and mobile alongside a limited-time 30% discount, a handy reference for indie teams timing co-op updates with promotions."
+ },
+ "https://dev.to/z50234/separating-multiplicative-event-boosts-from-additive-pet-earnings-in-client-side-game-calculators-1f75": {
+  "zh_title": "在客户端游戏计算器中区分乘法活动加成与加法宠物收益",
+  "zh_oneliner": "文章拆解放置类游戏计算器里常见的公式混淆，说明为何应把固定基础产出、变异倍率与临时加成代码分开计算，而不是全部塞进同一个乘积里。",
+  "en_title": "Separating Multiplicative Event Boosts From Additive Pet Earnings in Client-Side Game Calculators",
+  "en_oneliner": "The post breaks down a common formula mix-up in idle-game calculators, explaining why flat base yields, mutation multipliers and temporary boost codes should be computed separately rather than folded into a single product."
+ },
+ "https://dev.to/agnialto/how-a-work-order-sets-up-the-horror-in-wakeshaft-2847": {
+  "zh_title": "一张工单如何为《Wakeshaft》铺设恐怖氛围",
+  "zh_oneliner": "开发者复盘恐怖游戏《Wakeshaft》的开场设计：从夜间维修工单切入，让玩家在空置多年的设施与故障电梯中逐步失去方位感，用日常任务先建立不安感。",
+  "en_title": "How a work order sets up the horror in Wakeshaft",
+  "en_oneliner": "The developer walks through the opening of horror game Wakeshaft, which starts from a routine night maintenance work order and uses a long-empty facility and a malfunctioning lift to build unease before anything overtly happens."
+ },
+ "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month": {
+  "zh_title": "你的 Switch 2026 年度回顾将于下月到来",
+  "zh_oneliner": "任天堂确认 Switch 与 Switch 2 的 2026 年度回顾将于下月上线，玩家届时可回看今年的游玩记录，对关注平台运营节奏的开发者是个值得留意的时间点。",
+  "en_title": "Your Switch 'Year In Review' For 2026 Will Arrive Next Month",
+  "en_oneliner": "Nintendo has confirmed that the 2026 Year in Review for Switch and Switch 2 arrives next month, letting players revisit their play records for the year, a timing note worth watching for developers tracking platform engagement cycles."
+ },
+ "https://indienova.com/indie-game-news/sunset-sway-lewis-gordon-can-video-games-change-people-s-minds-about-the-climate-crisis": {
+  "zh_title": "Lewis Gordon 电子游戏能改变人们对气候问题的想法吗？",
+  "zh_oneliner": "译介文章探讨新一代游戏制作者如何试图用作品影响关切环境的玩家，并追问这种影响是否真的足够有效，对做议题向游戏的开发者颇有启发。",
+  "en_title": "Lewis Gordon: Can video games change people's minds about the climate crisis?",
+  "en_oneliner": "This translated feature looks at how a new generation of game makers is trying to influence environmentally conscious players, and asks whether that influence is actually effective enough, useful reading for developers working on issue-driven games."
+ },
+ "https://www.gcores.com/articles/223633": {
+  "zh_title": "《英雄传说 空之轨迹 the 3rd》及《英雄传说 零之轨迹》重制版正式官宣",
+  "zh_oneliner": "Falcom 宣布将推出《空之轨迹 the 3rd》与《零之轨迹》的全 3D 完全重制版，延续前两部重制获得好评后的系列重制计划，老 IP 盘活的节奏值得团队参考。",
+  "en_title": "Full remakes of Trails in the Sky the 3rd and Trails from Zero officially announced",
+  "en_oneliner": "Falcom has announced full 3D remakes of Trails in the Sky the 3rd and Trails from Zero, extending its series remake plan after the first two remakes were well received, a cadence worth noting for teams reviving older IP."
  }
 }
