@@ -61054,5 +61054,11 @@
   "zh_oneliner": "一位数据科学家拆解 Akinator 式猜谜游戏背后的原理，并用纯概率方法复刻了一个无需 AI 模型的版本。",
   "en_title": "I built an Akinator-style guessing game with no AI model, just probability",
   "en_oneliner": "A data scientist breaks down how Akinator-style guessing games work and recreates one using pure probability with no AI model."
+ },
+ "https://dev.to/eveningwater/rebuilding-black-rain-the-things-that-broke-and-where-ew-solid-ui-is-at-2mln": {
+  "zh_title": "重建《Black Rain》：踩过的坑，以及 ew-solid-ui 现在到哪一步了",
+  "zh_oneliner": "作者用 Three.js、Solid.js 与 ew-solid-ui 在浏览器里复刻一款老 FPS 的手感，复盘了模型包解压与场景加载时序等实际翻车点，对想做 WebGL 重制或浏览器游戏的开发者有参考价值。",
+  "en_title": "Rebuilding Black Rain: the things that broke, and where ew-solid-ui is at",
+  "en_oneliner": "The author recreates the feel of an old browser FPS with Three.js, Solid.js and ew-solid-ui, and walks through real breakages such as model-bundle decompression and scene-loading timing, a useful reference for developers building WebGL remakes or browser games."
  }
 }
