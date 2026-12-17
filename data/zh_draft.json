@@ -62506,5 +62506,35 @@
   "zh_oneliner": "PC Gamer 试玩国产动作游戏《影之刃零》，认为其武侠战斗的爽快感对被 Boss 战折磨的玩家格外治愈。",
   "en_title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
   "en_oneliner": "PC Gamer's hands-on with Phantom Blade Zero praises its martial-arts combat as a refreshing antidote for players battered by boss fights."
+ },
+ "https://aftermath.site/dc-killer-queen-51st": {
+  "zh_title": "走近华盛顿特区一群小众街机游戏的忠实玩家",
+  "zh_oneliner": "Aftermath 探访华盛顿特区围绕 Killer Queen 聚集的玩家社群，记录这款小众街机游戏如何成为当地人难得的线下社交据点。",
+  "en_title": "Meet The D.C. Devotees Of A Very Niche Arcade Game",
+  "en_oneliner": "Aftermath visits the Washington, D.C. player community gathered around Killer Queen, showing how this niche arcade game has become a rare offline social hub for locals."
+ },
+ "https://dev.to/dizitart/a-stranger-on-linkedin-told-me-7-mb-of-my-game-was-uncompressed-music-they-were-right-2e5h": {
+  "zh_title": "LinkedIn 陌生人指出我的游戏有 7 MB 是未压缩音乐，他说对了",
+  "zh_oneliner": "一位 Godot 4 解谜游戏开发者复盘把作品移植到浏览器时被网友指出四首音乐以 WAV 导入、占了包体大头，提醒独立开发者留意音频导入格式对 Web 版体积的影响。",
+  "en_title": "A stranger on LinkedIn told me 7 MB of my game was uncompressed music. They were right.",
+  "en_oneliner": "A Godot 4 puzzle game developer recounts how a commenter spotted four music tracks imported as WAV taking up most of the web build, a reminder to watch audio import formats when shipping for the browser."
+ },
+ "https://www.indiedb.com/games/mini-mart-survivors/news/mini-mart-survivors-is-30-off-in-the-steam-winter-sale": {
+  "zh_title": "《Mini Mart Survivors》Steam 冬季特卖七折",
+  "zh_oneliner": "独立游戏《Mini Mart Survivors》在 Steam 冬季特卖期间降价三成并提供免费试玩版，可作小型作品借平台大促做曝光与转化的参考。",
+  "en_title": "Mini Mart Survivors Is 30% Off in the Steam Winter Sale",
+  "en_oneliner": "Indie title Mini Mart Survivors is discounted by 30% in the Steam Winter Sale with a free demo available, a small example of using a platform sale for visibility and conversion."
+ },
+ "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart": {
+  "zh_title": "困扰 roguelike 社区七年的著名谜题被 AI 解开",
+  "zh_oneliner": "PC Gamer 报道《Noita》复杂的 Eye 密码在困扰玩家社区七年后据称借助大语言模型被破解，也引发了关于 AI 参与解谜是否算数的讨论。",
+  "en_title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+  "en_oneliner": "PC Gamer reports that Noita's complex Eye cipher, which stumped its player community for seven years, has apparently been cracked with help from large language models, sparking debate over AI-assisted puzzle solving."
+ },
+ "https://www.indiedb.com/games/glyphdrome/news/glyphdrome-brings-tactical-spellcasting-to-meta-quest-in-early-access": {
+  "zh_title": "《GLYPHDROME》登陆 Meta Quest 抢先体验，主打战术施法",
+  "zh_oneliner": "JollyCo 的 3v3 战术 VR 射击游戏《GLYPHDROME》已在 Meta Quest 开启抢先体验，核心卖点是手势施法、可自定义的战斗无人机与团队目标玩法。",
+  "en_title": "GLYPHDROME Brings Tactical Spellcasting to Meta Quest in Early Access",
+  "en_oneliner": "JollyCo's 3v3 tactical VR shooter GLYPHDROME has entered Early Access on Meta Quest, built around gesture-based spellcasting, customizable combat drones and team objectives."
  }
 }
