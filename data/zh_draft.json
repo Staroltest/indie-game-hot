@@ -62716,5 +62716,17 @@
   "zh_oneliner": "PC Gamer 报道《魔兽世界：Forever》的硬核永久死亡规则现已开放测试、计划明年正式上线，但部分玩家担心暴雪推进得太仓促。",
   "en_title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
   "en_oneliner": "PC Gamer reports that WoW: Forever's hardcore permadeath ruleset is now open for testing ahead of a launch next year, though some players worry Blizzard is moving too fast."
+ },
+ "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not": {
+  "zh_title": "Paradox 要求员工全面拥抱 AI：要能说清 AI 用在哪、不用在哪",
+  "zh_oneliner": "策略游戏发行商 Paradox 在近期争议后进一步把 AI 使用推为全公司要求，员工需说明工作中如何使用 AI、以及哪些环节不用，给独立团队看大厂 AI 落地口径提供了参照。",
+  "en_title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+  "en_oneliner": "Strategy publisher Paradox is making AI use a company-wide expectation after recent controversy, asking staff to show where AI fits into their work and where it does not, a reference point for indie teams watching how large studios formalize AI adoption."
+ },
+ "https://www.blendernation.com/2026/12/17/koshizu-trees-1-0-1-japanese-garden-trees-for-blender-with-five-evergreens-coming-free-in-v1-1": {
+  "zh_title": "Koshizu Trees 1.0.1：Blender 日式庭院树木插件，v1.1 将免费新增五种常绿树",
+  "zh_oneliner": "Koshizu Space 更新了基于 Geometry Nodes 的日式庭院树木程序化插件，并预告下一版免费加入五种常绿树，适合需要快速搭建日式场景植被的独立开发者留意。",
+  "en_title": "Koshizu Trees 1.0.1: Japanese garden trees for Blender, with five evergreens coming free in v1.1",
+  "en_oneliner": "Koshizu Space updated its procedural Geometry Nodes add-on for Japanese garden trees and announced five free evergreens for the next version, useful for indie developers building Japanese-style vegetation quickly."
  }
 }
