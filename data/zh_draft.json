@@ -61222,5 +61222,125 @@
   "zh_oneliner": "PocketGamer.biz 提醒 PG Connects London 会议早鸟票即将截止，最高可省 150 英镑，该会将于 1 月 18 至 19 日在伦敦举行，面向手游与独立游戏从业者。",
   "en_title": "PG Connects London - just hours left to save up to £150!",
   "en_oneliner": "PocketGamer.biz flags that early-bird tickets for PG Connects London are about to close with savings of up to £150, ahead of the January 18-19 conference for mobile and indie game professionals."
+ },
+ "https://dev.to/scaleandleafpress/from-one-drawing-to-a-16-frame-sprite-sheet-in-a-browser-tab-4261": {
+  "zh_title": "从一张画到 16 帧精灵图，全在浏览器标签页里完成",
+  "zh_oneliner": "作者用红缨骑士的像素画检验浏览器内的精灵图工具，指出 32×32 小尺寸下源像素取样偏差会让细节直接消失，是做像素动画管线时值得注意的精度问题。",
+  "en_title": "From one drawing to a 16-frame sprite sheet in a browser tab",
+  "en_oneliner": "Using a red-plumed knight as a test case, the author shows how a browser-based sprite tool can lose tiny details at 32x32 when source-pixel sampling is off, a precision pitfall for pixel animation pipelines."
+ },
+ "https://www.youxituoluo.com/535160.html": {
+  "zh_title": "上线8个月：我们还是低估了《异环》的可能性",
+  "zh_oneliner": "游戏陀螺复盘完美世界《异环》上线八个月的表现，全球累计流水已超 27 亿元并接连获奖提名，讨论这款跨端产品进入长线运营的底气从何而来。",
+  "en_title": "Eight months after launch: we still underestimated Neverness to Everness",
+  "en_oneliner": "Youxituoluo reviews Perfect World's Neverness to Everness eight months after launch, with global revenue past 2.7 billion yuan and recent awards and nominations, asking what sustains its long-term operation across platforms."
+ },
+ "https://dev.to/ward_ed_6b5e6aa8ded94a987/gameatlas-on-hugging-face-0-of-6-rows-are-verified-iteration-adds-4-to-15-points-and-one-models-4paf": {
+  "zh_title": "Hugging Face 上的 GameAtlas：6 行成绩无一通过验证，迭代能加 4 到 15 分",
+  "zh_oneliner": "作者核查 GameAtlas 在 Hugging Face 上的编码智能体排行榜，发现 6 个模型成绩均未验证，并分析多轮迭代与重试对分数的实际提升幅度。",
+  "en_title": "GameAtlas on Hugging Face: 0 of 6 Rows Are Verified, Iteration Adds 4 to 15 Points, and One Model's Retries Beat Another's First Try",
+  "en_oneliner": "The author audits the GameAtlas coding-agent leaderboard on Hugging Face, finding none of its six model rows verified, and measures how much iteration and retries actually lift the scores."
+ },
+ "https://dev.to/alok_krishali/unity-3d-beyond-gaming-10-industries-using-real-time-3d-in-2026-p6d": {
+  "zh_title": "游戏之外的 Unity 3D：2026 年使用实时 3D 的 10 个行业",
+  "zh_oneliner": "文章梳理 Unity 实时 3D 在游戏之外的十个应用行业，说明引擎技能正向工业、医疗与建筑等领域迁移，对考虑跨界接活的开发者有参考意义。",
+  "en_title": "Unity 3D Beyond Gaming: 10 Industries Using Real-Time 3D in 2026",
+  "en_oneliner": "A rundown of ten industries using Unity real-time 3D beyond games, showing how engine skills are migrating into fields like industry, healthcare and architecture, useful for developers considering cross-sector work."
+ },
+ "https://gamedev.net/blogs/entry/2298864-sumeru-ai-ceo-cheng-feng-on-next-generation-general-purpose-visual-content-creation-one-set-of-3d-assets-for-both-video-and-games-36kr-wise-2026-kings-of-business-conference": {
+  "zh_title": "Sumeru AI CEO 程峰谈下一代通用视觉内容创作：一套 3D 资产通吃视频与游戏",
+  "zh_oneliner": "36氪 WISE 大会上，Sumeru AI 创始人程峰阐述让同一套 3D 资产同时服务视频与游戏的交互式内容技术路线，反映 AI 生成资产管线的最新野心。",
+  "en_title": "Sumeru AI CEO Cheng Feng on Next-Generation General-Purpose Visual Content Creation — One Set of 3D Assets for Both Video and Games | 36Kr WISE 2026 Kings of Business Conference",
+  "en_oneliner": "At the 36Kr WISE conference, Sumeru AI founder Cheng Feng outlines a technology route where one set of 3D assets serves both video and games, reflecting the latest ambitions for AI-generated asset pipelines."
+ },
+ "https://dev.to/shubhamsonicse/how-a-fast-word-finder-works-binary-search-over-170000-english-words-gj4": {
+  "zh_title": "快速查词工具如何工作：在 17 万英文单词上做二分查找",
+  "zh_oneliner": "作者拆解一个极简查词工具的实现思路，先按长度分桶、排序一次，再用二分查找匹配前缀，适合文字游戏开发者借鉴词库检索的低成本做法。",
+  "en_title": "How a Fast Word Finder Works: Binary Search Over 170,000 English Words",
+  "en_oneliner": "The author breaks down a minimal word finder that buckets roughly 170,000 English words by length, sorts once, then binary-searches prefixes, a low-cost dictionary lookup approach word-game developers can borrow."
+ },
+ "https://www.blendernation.com/2026/12/17/material-lighting-nodes-full-control-over-light-in-eevee": {
+  "zh_title": "Material Lighting 节点：在 EEVEE 中完全掌控光照",
+  "zh_oneliner": "BlenderNation 介绍 EEVEE 新增的 Material Lighting 节点，让风格化与非写实渲染不再被物理光照模型束缚，艺术家可直接控制光线如何落在材质上。",
+  "en_title": "Material Lighting Nodes: full control over light in EEVEE",
+  "en_oneliner": "BlenderNation covers EEVEE's new Material Lighting nodes, which free stylized and non-photorealistic rendering from physical lighting models by letting artists control directly how light falls on a material."
+ },
+ "https://gamedev.net/blogs/entry/2298863-katon-mastery-early-stage-testing": {
+  "zh_title": "火遁精通（早期测试）",
+  "zh_oneliner": "开发者放出火遁技能的早期测试片段，展示豪火球等火焰招式的初步效果，是同人动作项目迭代技能表现的开发日志。",
+  "en_title": "Katon Mastery (Early Stage Testing)",
+  "en_oneliner": "A developer shares early test footage of fire-style abilities, showing the first pass at moves like the Great Fireball in a fan-made action project."
+ },
+ "https://gamedev.net/blogs/entry/2298862-ice-fusion-early-testing": {
+  "zh_title": "冰遁融合（早期测试）",
+  "zh_oneliner": "新的元素技能测试登场：先用水制造混乱再冻结成冰、随后在冰面上滑行，开发者记录了冰遁融合玩法的初步实现。",
+  "en_title": "Ice Fusion (Early Testing)",
+  "en_oneliner": "A new elemental ability test makes a mess with water, freezes it into ice, then skates across the surface, documenting the first implementation of an ice-fusion mechanic."
+ },
+ "https://gamedev.net/blogs/entry/2298859-equipment-system-gear-the-sabaku-gourd-and-the-kubikiribochou": {
+  "zh_title": "装备系统：装备槽、砂葫芦与斩首大刀",
+  "zh_oneliner": "开发日志演示已跑通的装备界面，逐项走过装备槽、背包与穿戴两件装备的流程，是 RPG 系统 UI 落地的一个具体样本。",
+  "en_title": "Equipment System: Gear, the Sabaku Gourd, and the Kubikiribochou",
+  "en_oneliner": "A devlog walks through a working equipment screen step by step, covering gear slots, the bag and equipping two items, a concrete sample of RPG system UI in practice."
+ },
+ "https://gamedev.net/blogs/entry/2298858-sand-tsunami-test-work-in-progress": {
+  "zh_title": "砂海啸测试（制作中）",
+  "zh_oneliner": "砂海啸技能进入测试阶段，巨量砂浪席卷区域且所经地面随之改变，开发者展示了大范围地形破坏效果的当前进度。",
+  "en_title": "Sand Tsunami Test (Work in Progress)",
+  "en_oneliner": "A sand tsunami ability is in testing, sending a huge mass of sand across the area and changing the ground it crosses, showing current progress on large-scale terrain effects."
+ },
+ "https://www.indiedb.com/games/feral-souls-metroidvania/news/i-built-a-metroidvania-ish-game-in-a-month": {
+  "zh_title": "我用一个月做了一款以战斗为核心的类银河战士恶魔城游戏",
+  "zh_oneliner": "开发者复盘一个月内做出的类银河战士恶魔城游戏，只保留一次回溯、三项能力与一个 Boss，把全部精力压在打击感上并自认手感成立。",
+  "en_title": "I spent a month making a metroidvania where the combat is the whole point",
+  "en_oneliner": "A developer recaps building a metroidvania in one month with a single backtrack, three abilities and one boss, putting all the effort into combat feel and concluding that hitting things genuinely feels good."
+ },
+ "https://www.indiedb.com/games/mewpounce/news/mewpounce-is-out-now-a-high-speed-3d-action-roguelike": {
+  "zh_title": "《Mewpounce!》现已发售：一款高速 3D 动作 Roguelike",
+  "zh_oneliner": "猫咪武士主角的高速 3D 动作 Roguelike《Mewpounce!》正式发售，主打 120 种各具攻击动画的武器、闪避机制与鼠标驱动操作，并提供免费试玩版。",
+  "en_title": "Mewpounce! Is Out Now! A High-Speed 3D Action Roguelike",
+  "en_oneliner": "Mewpounce!, a high-speed 3D action roguelike starring a cat samurai, is out now with 120 weapons each carrying unique attack animations, dodge mechanics, mouse-driven controls and a free demo."
+ },
+ "https://www.youxituoluo.com/535161.html": {
+  "zh_title": "中国音数协副理事长兼秘书长李弘在2026年度游戏行业精选案例成果交流会上的致辞",
+  "zh_oneliner": "游戏陀螺刊出中国音像与数字出版协会副理事长兼秘书长李弘在 2026 年度游戏行业精选案例成果交流会上的致辞全文，会议在上海西岸国际会展中心举行，聚焦优质游戏产品与企业的社会责任。",
+  "en_title": "Li Hong of the China Audio-Video and Digital Publishing Association addresses the 2026 game industry selected-cases exchange",
+  "en_oneliner": "Youxituoluo publishes the full address by Li Hong, vice chairman and secretary-general of the China Audio-Video and Digital Publishing Association, at the 2026 game industry selected-cases exchange in Shanghai, focused on quality games and corporate social responsibility."
+ },
+ "https://80.lv/articles/squadron-42-gets-a-release-date-will-have-full-vr-support-at-launch": {
+  "zh_title": "《Squadron 42》公布发售日，首发即完整支持 VR",
+  "zh_oneliner": "80 Level 报道《星际公民》单人战役《Squadron 42》已确定发售日期且首发完整支持 VR，玩家将扮演 UEE 海军新兵展开剧情。",
+  "en_title": "Squadron 42 Gets a Release Date & Will Have Full VR Support at Launch",
+  "en_oneliner": "80 Level reports that Star Citizen's single-player campaign Squadron 42 now has a release date and will ship with full VR support, following a new recruit in the UEE Navy."
+ },
+ "https://www.gameres.com/901203932.html": {
+  "zh_title": "年末装机不用愁，技嘉两套主机助你畅玩TGA优秀大作",
+  "zh_oneliner": "游资网介绍技嘉借 TGA 2026 获奖名单推出的两套装机方案，分别主打 2K 高刷与 4K 画质，涵盖主板、显卡与显示器等硬件搭配。",
+  "en_title": "Gigabyte offers two year-end PC builds for playing TGA-winning games",
+  "en_oneliner": "GameRes covers two Gigabyte PC build configurations timed to the TGA 2026 winners, one targeting 2K high-refresh gaming and the other 4K visuals, spanning motherboards, GPUs and monitors."
+ },
+ "https://www.gameres.com/901203931.html": {
+  "zh_title": "技嘉AI TOP AERO将本地AI开发与创作带到Windows桌面",
+  "zh_oneliner": "游资网报道技嘉 AI TOP AERO 紧凑型桌面电脑，搭载 NVIDIA RTX Spark N1X 芯片运行 Windows 11 on Arm，定位个人 AI 工作室，支持本地 AI 应用验证与文生图创作。",
+  "en_title": "Gigabyte AI TOP AERO brings local AI development and creation to the Windows desktop",
+  "en_oneliner": "GameRes reports on Gigabyte's AI TOP AERO compact desktop, built on NVIDIA's RTX Spark N1X chip running Windows 11 on Arm and positioned as a personal AI studio for local AI validation and image generation."
+ },
+ "https://www.gameres.com/901203930.html": {
+  "zh_title": "2026 Unity中国开发挑战赛圆满收官，AI 游戏创作探索迈向深度人机协作",
+  "zh_oneliner": "2026 Unity 中国开发挑战赛以“Beyond Coding，不止于代码”为主题收官，双赛道吸引千余名开发者与 272 件作品，探索 AI 游戏创作的深度人机协作模式。",
+  "en_title": "2026 Unity China Developer Challenge concludes, pushing AI game creation toward deep human-machine collaboration",
+  "en_oneliner": "The 2026 Unity China Developer Challenge has wrapped up under the theme Beyond Coding, drawing over a thousand developers and 272 entries across two tracks to explore deep human-machine collaboration in AI game creation."
+ },
+ "https://www.gameres.com/901203929.html": {
+  "zh_title": "技嘉特色硬件盘点｜AORUS雕妹系列与40周年INFINITY定制",
+  "zh_oneliner": "游资网盘点技嘉 2026 年特色硬件，包括 AORUS 雕妹系列主题主板与显卡，以及 40 周年 INFINITY 定制款板卡的外观与功能设计亮点。",
+  "en_title": "Gigabyte special hardware roundup: AORUS mascot series and 40th anniversary INFINITY customs",
+  "en_oneliner": "GameRes rounds up Gigabyte's special 2026 hardware, including AORUS mascot-themed motherboards and GPUs plus 40th anniversary INFINITY custom boards, highlighting their design and feature details."
+ },
+ "https://www.gameres.com/901203928.html": {
+  "zh_title": "技嘉钛金雕1600PG5 AI TOP电源，为高端PC与AI算力注入强劲动力",
+  "zh_oneliner": "技嘉推出钛金雕 1600PG5 AI TOP 旗舰电源，1600W 输出并获 80 PLUS 钛金牌认证，支持多 GPU 配置，面向高端游戏 PC 与本地 AI 运算平台。",
+  "en_title": "Gigabyte AORUS P1600W 80+ Titanium AI TOP power supply fuels high-end PCs and AI compute",
+  "en_oneliner": "Gigabyte launches its flagship 1600PG5 AI TOP power supply with 1600W output and 80 PLUS Titanium certification, supporting multi-GPU setups for high-end gaming PCs and local AI platforms."
  }
 }
