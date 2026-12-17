@@ -60892,5 +60892,47 @@
   "zh_oneliner": "手机端开发工具 OrinIDE 更新至 1.3.1，改进 3D 游戏画面、加入滑动相机并修复影响游玩的多个问题。",
   "en_title": "🚀 OrinIDE 1.3.1 is here: better 3D games, swipe camera, and it still runs on your phone",
   "en_oneliner": "Mobile development tool OrinIDE reaches version 1.3.1 with better-looking 3D games, a swipe camera, and fixes for bugs that made games hard to play."
+ },
+ "https://dev.to/capafy_factory/the-collectible-was-on-the-map-twice-and-one-copy-could-never-be-checked-off-4gne": {
+  "zh_title": "收藏品在地图上出现了两次，其中一份永远勾不掉",
+  "zh_oneliner": "开放世界收集清单最怕同一物品被重复登记，作者复盘了这种让完成度永远差一格的地图数据问题是怎么来的。",
+  "en_title": "The Collectible Was on the Map Twice, and One Copy Could Never Be Checked Off",
+  "en_oneliner": "An open-world collectible list breaks when the same item gets registered twice, and the author traces how that left completion permanently one short."
+ },
+ "https://dev.to/autorun/how-we-removed-black-sidebars-on-mobile-html5-canvas-games-without-breaking-aiming-ooh": {
+  "zh_title": "不弄坏瞄准的前提下，我们怎么去掉了移动端 HTML5 Canvas 游戏的黑边",
+  "zh_oneliner": "同一款 Canvas 游戏要适配手机浏览器、竖屏和 16:9 游戏门户，作者分享了兼顾画面填充与瞄准坐标的布局做法。",
+  "en_title": "How We Removed Black Sidebars on Mobile HTML5 Canvas Games Without Breaking Aiming",
+  "en_oneliner": "One Canvas game has to fit mobile browsers, portrait phones and 16:9 portals, so the author shares a layout approach that fills the screen without breaking aim coordinates."
+ },
+ "https://dev.to/scaleandleafpress/how-i-drew-64-animated-dungeon-props-with-32-colours-and-python-2kc5": {
+  "zh_title": "我用 32 种颜色和 Python 画了 64 件带动画的地牢道具",
+  "zh_oneliner": "作者用受限调色板加脚本批量绘制地牢道具，并聊了宝箱这类长时间停留在画面上的动画帧该怎么处理。",
+  "en_title": "How I drew 64 animated dungeon props with 32 colours and Python",
+  "en_oneliner": "The author batch-drew dungeon props with a limited palette and scripts, and discusses how to handle animation frames like a chest that stay on screen for a long time."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/a-one-pixel-halo-fixed-11714-mismatches-in-a-tiled-blur-4na0": {
+  "zh_title": "一像素光晕修好了分块模糊里的 11,714 处不一致",
+  "zh_oneliner": "分块做 3×3 盒式模糊时边缘采样会出错，作者用一像素的邻边扩展消除了上万处与整图模糊的差异。",
+  "en_title": "A one-pixel halo fixed 11,714 mismatches in a tiled blur",
+  "en_oneliner": "Tiling a 3×3 box blur breaks edge sampling, and a one-pixel halo of neighbouring pixels eliminated over ten thousand differences from blurring the whole image."
+ },
+ "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch": {
+  "zh_title": "《恶魔城：贝尔蒙特的诅咒》1.1.5 更新已登陆 Switch",
+  "zh_oneliner": "Konami 公布了这款恶魔城新作在 Switch 等平台的 1.1.5 版更新内容，Switch 版即将推送给玩家。",
+  "en_title": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
+  "en_oneliner": "Konami has detailed the version 1.1.5 update for this Castlevania entry on Switch and other platforms, with the Switch rollout coming soon."
+ },
+ "https://dev.to/groundplane-labs/i-wrote-a-tank-bot-that-beats-the-house-bots-78-of-the-time-the-bug-that-mattered-most-was-5a93": {
+  "zh_title": "我写的坦克机器人 78% 能打赢官方机器人，最要命的 bug 出在算术上",
+  "zh_oneliner": "这是一篇付费推广的复盘：作者为 battle.training 做机器人时发现，真正影响胜率的不是策略，而是一处算术错误。",
+  "en_title": "I wrote a tank bot that beats the house bots 78% of the time. The bug that mattered most was arithmetic.",
+  "en_oneliner": "In this paid-promotion postmortem, the author built a bot for battle.training and found an arithmetic bug, not strategy, was what really moved the win rate."
+ },
+ "https://gamedev.net/blogs/entry/2298861-keeping-a-finished-ending-closed-shipping-the-last-100-floors-behind-one-seal": {
+  "zh_title": "让已做完的结局先封着：用一道封印分批放出最后 100 层",
+  "zh_oneliner": "《Necromancer: Undead Legion RPG》上线时只有 200 层迷宫，团队把已在制作的最后 100 层和结局分批解锁，避免玩家提前摸到终局。",
+  "en_title": "Keeping a finished ending closed: shipping the last 100 floors behind one seal",
+  "en_oneliner": "Necromancer: Undead Legion RPG launched with a 200-floor labyrinth, and the team unlocked the final 100 floors and ending in slices so players could not reach the finale early."
  }
 }
