@@ -62062,5 +62062,41 @@
   "zh_oneliner": "GamesIndustry.biz 报道，《GTA 6》发售仅 12 天就登上 Newzoo 11 月主机收入与月活跃用户两项榜单的榜首。",
   "en_title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
   "en_oneliner": "GamesIndustry.biz reports that Grand Theft Auto 6 topped Newzoo's November console revenue and monthly active user charts after just 12 days on sale."
+ },
+ "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model": {
+  "zh_title": "《Undertale》与《Spelunky》所用引擎 GameMaker 开发商裁员，称需改变商业模式",
+  "zh_oneliner": "YoYo Games 宣布对 GameMaker 团队进行未公开人数的裁员，称公司需要调整商业模式，这款工具曾是多款知名独立游戏的基础。",
+  "en_title": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\"",
+  "en_oneliner": "YoYo Games has announced an unspecified number of layoffs on the GameMaker team, saying the company needs to adjust its business model for the tool behind several well-known indie games."
+ },
+ "https://gamedevjs.com/tools/pixijs-3d-models-and-sprites": {
+  "zh_title": "PixiJS 3D 让模型与精灵同台呈现",
+  "zh_oneliner": "文章通过一个旋转的商店物品和两款可玩游戏，带读者体验 PixiJS 3D 测试版，并讨论输入、相机与 2D 界面等实际问题。",
+  "en_title": "PixiJS 3D puts models and sprites on the same stage",
+  "en_oneliner": "The article explores the PixiJS 3D beta through a rotating shop item and two playable games, covering practical questions around input, cameras and 2D interfaces."
+ },
+ "https://dev.to/faddeiwang/3-retro-horror-sci-fi-audio-dsp-recipes-in-pure-web-audio-api-vhs-analog-horror-8-bit-45bf": {
+  "zh_title": "纯 Web Audio API 实现的 3 种复古恐怖与科幻音频 DSP 配方",
+  "zh_oneliner": "作者分享用原生 Web Audio API 做 VHS 模拟恐怖、8 位位压缩和外星移相效果的方法，适合独立恐怖游戏与复古像素 RPG 的角色声音处理。",
+  "en_title": "3 Retro Horror & Sci-Fi Audio DSP Recipes in Pure Web Audio API (VHS Analog Horror, 8-Bit Bitcrusher & Alien Phaser)",
+  "en_oneliner": "The author shares ways to build VHS analog horror, 8-bit bitcrusher and alien phaser effects with the native Web Audio API, aimed at character voices in indie horror games and retro pixel RPGs."
+ },
+ "https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system": {
+  "zh_title": "《RuneScape》现已推出 Linux 官方启动器",
+  "zh_oneliner": "PC Gamer 报道，《RuneScape》已经有了面向 Linux 的官方启动器。",
+  "en_title": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system",
+  "en_oneliner": "PC Gamer reports that RuneScape now has an official launcher for Linux."
+ },
+ "https://dev.to/igorloktev/a-game-spec-template-for-ai-builders-fill-it-in-before-you-prompt-25dm": {
+  "zh_title": "给 AI 构建者的游戏规格模板：写提示词前先填好它",
+  "zh_oneliner": "作者认为 AI 做的游戏不完善往往不是工具的问题，而是提示词里关键决策没定清楚，并提供一份先填规格再写提示词的模板。",
+  "en_title": "A game spec template for AI builders: fill it in before you prompt",
+  "en_oneliner": "The author argues imperfect AI-built games usually stem from key decisions left undefined in the prompt rather than the tool itself, and offers a spec template to fill in before prompting."
+ },
+ "https://dev.to/idangibauto/replays-that-stay-exact-a-herding-game-where-your-old-runs-come-back-as-dogs-3c68": {
+  "zh_title": "精确回放的牧羊游戏：你过去的操作会变成狗回来帮忙",
+  "zh_oneliner": "这款游戏里你要在 30 秒内把 100 只羊赶进羊圈，每局操作会被保留，下一局以另一只狗的形式在你身边重放。",
+  "en_title": "Replays that stay exact: a herding game where your old runs come back as dogs",
+  "en_oneliner": "In this game you have 30 seconds to push 100 sheep into a fold, and each run is kept and replayed beside you next round as one more dog."
  }
 }
