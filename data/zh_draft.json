@@ -61804,5 +61804,131 @@
   "zh_oneliner": "文章介绍如何通过快速互动对话检验原创角色的声线，避免独立游戏剧本里所有人物说话都像作者本人。",
   "en_title": "Stress-Testing Original Characters Using Structured Dialogue Prompts",
   "en_oneliner": "The article shows how quick interactive chats can test an original character's voice, so indie game scripts do not make every character sound like the author."
+ },
+ "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026": {
+  "zh_title": "GTA 6 与《时之笛》带动美国游戏消费 11 月增长 31% 至 71.4 亿美元",
+  "zh_oneliner": "两款重磅作品把美国 11 月游戏支出推到创纪录水平，显示头部新作对整个大盘的拉动有多强。",
+  "en_title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
+  "en_oneliner": "Two blockbuster releases pushed US game spending in November to a record level, showing how strongly top titles can lift the whole market."
+ },
+ "https://www.gcores.com/radios/223659": {
+  "zh_title": "“音乐将会与主线故事深度绑定”｜聊聊最新的《异于天堂》线下试玩",
+  "zh_oneliner": "试玩者从战斗、首领战和探索出发，聊了音乐制作人玩法如何与主线叙事互相咬合。",
+  "en_title": "\"Music Will Be Deeply Tied to the Main Story\" | Talking About the Latest Stranger Than Heaven Hands-On",
+  "en_oneliner": "A hands-on session explores how the music-producer gameplay is woven into the main story alongside combat, boss fights and exploration."
+ },
+ "https://www.gcores.com/videos/223657": {
+  "zh_title": "「机品#18」30分钟品鉴《STRANGER THAN HEAVEN》（异于天堂）试玩全关卡",
+  "zh_oneliner": "半小时视频走完试玩的全部切片，呈现双手操控战斗与演出策划玩法的实际手感。",
+  "en_title": "[Jipin #18] 30 Minutes with Every Stranger Than Heaven Demo Stage",
+  "en_oneliner": "A thirty-minute video walks through every demo slice, showing how the two-handed combat and show-planning gameplay actually feel."
+ },
+ "https://www.gcores.com/articles/223654": {
+  "zh_title": "“演艺事业玩法将与故事深度绑定”｜《STRANGER THAN HEAVEN》制作人阪本宽之现场访谈",
+  "zh_oneliner": "制作人阪本宽之在现场访谈中谈到演艺事业玩法与剧情的结合，以及试玩场景的氛围营造。",
+  "en_title": "\"The Entertainment Career Gameplay Will Be Deeply Tied to the Story\" | Interview with Stranger Than Heaven Producer Hiroyuki Sakamoto",
+  "en_oneliner": "Producer Hiroyuki Sakamoto discusses how the entertainment-career gameplay ties into the story and how the demo setting builds its mood."
+ },
+ "https://www.nintendolife.com/previews/hands-on-overcooked-devs-escape-room-puzzler-is-feeling-like-something-special": {
+  "zh_title": "上手体验：《胡闹厨房》开发者的密室逃脱解谜游戏感觉别有新意",
+  "zh_oneliner": "合作解谜的乐趣在于共同攻克难题，这款密室题材新作的试玩印象相当讨喜。",
+  "en_title": "Hands On: 'Overcooked' Dev's Escape Room Puzzler Is Feeling Like Something Special",
+  "en_oneliner": "Cooperative puzzle-solving is the appeal here, and this escape-room puzzler made a strong first impression in hands-on play."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report": {
+  "zh_title": "毫不意外，GTA 6 成为美国史上最大游戏首发，并带动了行业各板块",
+  "zh_oneliner": "GTA 6 不仅登顶 11 月销量，还刷新了美国游戏首发纪录，并把其他细分市场一并抬高。",
+  "en_title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+  "en_oneliner": "GTA 6 topped November sales, set a US launch record, and lifted other segments of the industry along with it."
+ },
+ "https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads": {
+  "zh_title": "Roblox 与 VideoAmp 合作，衡量视频广告的触达效果",
+  "zh_oneliner": "Roblox 引入第三方测量来评估平台上视频广告的实际覆盖与增量触达。",
+  "en_title": "Roblox partners with VideoAmp to measure reach of video ads",
+  "en_oneliner": "Roblox is bringing in third-party measurement to gauge the reach and incremental reach of video ads on its platform."
+ },
+ "https://www.gcores.com/articles/223642": {
+  "zh_title": "轻肉鸽塔防自走棋《地城安保公司》定档2027年1月25日正式发售",
+  "zh_oneliner": "加拿大独立团队 KRNK Studios 的地城建造塔防新作已定档 Steam，中文试玩版可先下载体验。",
+  "en_title": "Light Roguelite Tower Defense Auto-Battler Underground Security Inc. Launches January 25, 2027",
+  "en_oneliner": "Canadian indie studio KRNK Studios has dated its dungeon-building tower defense game for Steam, with a Chinese demo available to try."
+ },
+ "https://dev.to/autorun/designing-readable-hazard-boss-telegraphs-in-60-fps-html5-survivor-games-1ce5": {
+  "zh_title": "为 60 FPS HTML5 幸存者游戏设计清晰可读的危险与 Boss 预警",
+  "zh_oneliner": "文章指出浏览器幸存者游戏最伤留存的不是帧率，而是玩家看不懂自己为何而死，并给出预警设计方法。",
+  "en_title": "Designing Readable Hazard & Boss Telegraphs in 60 FPS HTML5 Survivor Games",
+  "en_oneliner": "The piece argues unreadable deaths hurt browser survivor games more than frame rate, and lays out ways to telegraph hazards and bosses clearly."
+ },
+ "https://dev.to/randompoke/5-things-random-pokemon-generators-get-wrong-d8f": {
+  "zh_title": "随机宝可梦生成器常犯的 5 个错误",
+  "zh_oneliner": "作者对比多款随机生成工具，指出它们在挑战玩法场景下容易忽略的规则与体验问题。",
+  "en_title": "5 things random Pokémon generators get wrong",
+  "en_oneliner": "A comparison of random Pokémon generators highlights the rules and experience issues they tend to miss for challenge-run players."
+ },
+ "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode": {
+  "zh_title": "《守望先锋》排位 6v6 职责队列大受欢迎，约占全部游玩时长的 15%",
+  "zh_oneliner": "Aaron Keller 透露回归的 6v6 职责队列已吃下可观的游玩时长，说明经典模式仍有强劲需求。",
+  "en_title": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'",
+  "en_oneliner": "Aaron Keller says the returning 6v6 role queue now accounts for a sizable share of play hours, showing lasting demand for the classic format."
+ },
+ "https://80.lv/articles/see-how-this-mesmerizing-2d-like-painterly-final-fantasy-inspired-animation-was-made-in-3d": {
+  "zh_title": "看这段如 2D 手绘般的《最终幻想》风动画如何在 3D 中做出来",
+  "zh_oneliner": "Yota Tasaki 在 Blender 里打造了这段氛围感十足的场景，展示三维工具模拟手绘质感的思路。",
+  "en_title": "See How This Mesmerizing 2D-Like, Painterly Final Fantasy-Inspired Animation Was Made in 3D",
+  "en_oneliner": "Yota Tasaki built this atmospheric scene in Blender, showing how 3D tools can mimic a hand-painted look."
+ },
+ "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing": {
+  "zh_title": "Creative Assembly 终于为《全面战争：战锤40K》最冒险的灵族派系放出正式视频",
+  "zh_oneliner": "灵族作为新作中最具风险与潜行色彩的派系，首次得到完整的视频展示。",
+  "en_title": "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing",
+  "en_oneliner": "The Eldar, the riskiest and sneakiest faction in the new Total War: Warhammer 40,000, finally get a proper video showcase."
+ },
+ "https://80.lv/articles/this-blender-animation-will-make-you-feel-like-you-re-riding-real-train-in-winter": {
+  "zh_title": "这段 Blender 动画会让你感觉真的在冬天乘火车",
+  "zh_oneliner": "Cz Chan 分享了这段冬日列车动画及幕后制作过程，氛围与光影是其看点。",
+  "en_title": "This Blender Animation Will Make You Feel Like You're Riding Real Train In Winter",
+  "en_oneliner": "Cz Chan shared this winter train animation along with a behind-the-scenes look at how its mood and lighting were made."
+ },
+ "https://dev.to/fancy39_9841cbc02f99f729c/godot-wont-import-your-gif-a-30-line-text-file-will-3p0e": {
+  "zh_title": "Godot 不会导入你的 GIF，但一个 30 行文本文件可以",
+  "zh_oneliner": "Godot 4 原生不支持 GIF 导入，作者给出一个轻量文本方案绕过这个限制。",
+  "en_title": "Godot Won't Import Your GIF. A 30-Line Text File Will.",
+  "en_oneliner": "Godot 4 has no native GIF importer, and this post offers a lightweight text-file workaround for the limitation."
+ },
+ "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina": {
+  "zh_title": "GTA 6 的 Lucia Caminos 告诉我们，拉丁裔女性没有单一模样",
+  "zh_oneliner": "文章从 Lucia 的人物塑造出发，讨论游戏如何呈现拉丁裔身份的多样面貌。",
+  "en_title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
+  "en_oneliner": "This piece looks at Lucia's characterisation and how the game presents Latina identity in more than one way."
+ },
+ "https://gameworldobserver.com/2026/12/17/in-2026-mobile-games-are-being-released-much-more-frequently-than-before-but-they-are-earning-less-according-to-analytics": {
+  "zh_title": "分析显示：2026 年手游发布更频繁了，收入却更少了",
+  "zh_oneliner": "Sensor Tower 数据显示手游供给加速增长的同时单作收益承压，竞争格局值得独立团队警惕。",
+  "en_title": "In 2026, mobile games are being released much more frequently than before, but they are earning less, according to analytics",
+  "en_oneliner": "Sensor Tower data shows mobile releases accelerating while per-game earnings come under pressure, a competitive shift indie teams should watch."
+ },
+ "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran": {
+  "zh_title": "Halo 新掌门 Methodical Games 聘请 13 年 Bungie 老将主导新作剧情",
+  "zh_oneliner": "CJ Cowan 加入 Methodical Games 任叙事设计总监，负责尚未公布的 Halo 新作故事。",
+  "en_title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
+  "en_oneliner": "CJ Cowan has joined Methodical Games as narrative design director to lead the story of its unannounced Halo game."
+ },
+ "https://dev.to/navula_llc_cf798752300cfa/i-built-a-142-mb-3d-android-space-4x-in-pure-java-17-opengl-es-30-plus-a-133-kb-60-fps-3p2m": {
+  "zh_title": "我用纯 Java 17 + OpenGL ES 3.0 做了一个 14.2 MB 的 3D 安卓太空 4X，还附 13.3 KB 的 60 FPS 浏览器演示",
+  "zh_oneliner": "作者分享轻量技术栈做 3D 太空策略游戏的经验，并用极小的浏览器演示降低玩家试玩门槛。",
+  "en_title": "I Built a 14.2 MB 3D Android Space 4X in Pure Java 17 + OpenGL ES 3.0 — Plus a 13.3 KB 60 FPS Browser Demo",
+  "en_oneliner": "The author shares building a 3D space strategy game on a lean stack, using a tiny browser demo to lower the barrier to trying it."
+ },
+ "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability": {
+  "zh_title": "深入了解 PS5 如何做质量与可靠性测试",
+  "zh_oneliner": "PlayStation 官方揭秘主机出厂前的耐久与品质验证流程，展示硬件品控的幕后工作。",
+  "en_title": "An inside look at how PS5 is tested for quality and reliability",
+  "en_oneliner": "PlayStation reveals the durability and quality checks consoles go through before shipping, showing the work behind hardware reliability."
+ },
+ "https://www.blendernation.com/2026/12/17/sky-forge-free-browser-studio-for-4k-8k-procedural-space-hdris-and-clean-blender-5-3-cycles-lighting": {
+  "zh_title": "Sky Forge：免费浏览器工作室，生成 4K/8K 程序化太空 HDRI 与干净的 Blender 5.3 Cycles 光照",
+  "zh_oneliner": "Oddwave Lab 的免费工具可在浏览器里生成太空环境贴图，并导出可直接用于 Cycles 的光照包。",
+  "en_title": "Sky Forge: Free Browser Studio for 4K/8K Procedural Space HDRIs and Clean Blender 5.3 Cycles Lighting",
+  "en_oneliner": "Oddwave Lab's free tool generates space environment maps in the browser and exports a lighting kit ready for Cycles."
  }
 }
