@@ -60970,5 +60970,35 @@
   "zh_oneliner": "这篇社区故事讲述 TSGG 如何把触屏与手游当作一种易入门、易分享的创作语言，让新人因游玩、好奇与艺术相聚。",
   "en_title": "TSGG: The Touch Screen Gaming Gang and the Community Built by Play",
   "en_oneliner": "This community story describes how TSGG treats touch-screen and mobile gaming as an accessible, shareable creative language that brings newcomers together through play, curiosity, and art."
+ },
+ "https://dev.to/kadafimuamar/what-93-rated-sets-taught-me-about-building-a-battle-bot-that-does-not-throw-games-away-121": {
+  "zh_title": "93 场评级对局教会我的事：如何打造不会白白输掉比赛的战斗机器人",
+  "zh_oneliner": "作者复盘自研战斗机器人在天梯中的实测表现，分享避免优势局被翻盘的策略调整经验，并披露本文为付费推广内容。",
+  "en_title": "What 93 rated sets taught me about building a battle bot that does not throw games away",
+  "en_oneliner": "The author reviews ladder results from a self-built battle bot and shares strategy tweaks for avoiding thrown winning games, disclosing that the post is paid promotion."
+ },
+ "https://forum.cocos.org/t/topic/178456": {
+  "zh_title": "playable 试玩广告接单",
+  "zh_oneliner": "一则试玩广告制作接单帖，附上了可在线预览的 playable 广告示例链接。",
+  "en_title": "Playable Ad Production Services Offered",
+  "en_oneliner": "A service post offering playable ad production, with a link to a live playable ad demo."
+ },
+ "https://dev.to/meshyai/low-poly-game-props-from-concept-art-face-budgets-remeshing-and-skin-variants-with-meshy-2g25": {
+  "zh_title": "从概念图到低多边形游戏道具：面数预算、重拓扑与皮肤变体（Meshy 实践）",
+  "zh_oneliner": "文章讲解如何用 Meshy 把概念图转成符合平台面数预算、可换皮肤且能干净导入引擎的低多边形道具。",
+  "en_title": "Low-Poly Game Props from Concept Art: Face Budgets, Remeshing and Skin Variants with Meshy",
+  "en_oneliner": "A walkthrough of using Meshy to turn concept art into low-poly props that fit platform face budgets, support skin variants, and import cleanly into an engine."
+ },
+ "https://dev.to/scaleandleafpress/can-you-loot-the-same-chest-twice-a-one-room-pixel-art-test-1edi": {
+  "zh_title": "同一个宝箱能搜刮两次吗？一个单房间像素风测试",
+  "zh_oneliner": "作者用两把钥匙和一个上锁宝箱做极小场景测试，验证玩家反复进出房间时会不会重复开箱刷出奖励。",
+  "en_title": "Can you loot the same chest twice? A one-room pixel art test",
+  "en_oneliner": "A tiny test scene with two keys and one locked chest checks whether re-entering a room lets players loot the same chest twice."
+ },
+ "https://www.gcores.com/radios/223629": {
+  "zh_title": "与漫威区“半壁江山”生吞活剥《复仇者联盟5:毁灭日》！",
+  "zh_oneliner": "机核电台节目聊《复仇者联盟5：毁灭日》，回顾漫威七年来的起伏，并讨论毁灭博士为何成为新的核心反派。",
+  "en_title": "Dissecting Avengers: Doomsday with Marvel's Biggest Fans",
+  "en_oneliner": "A Gcores radio episode on Avengers: Doomsday, looking back at Marvel's ups and downs over seven years and why Doctor Doom is now its central villain."
  }
 }
