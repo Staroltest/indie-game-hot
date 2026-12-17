@@ -61000,5 +61000,41 @@
   "zh_oneliner": "机核电台节目聊《复仇者联盟5：毁灭日》，回顾漫威七年来的起伏，并讨论毁灭博士为何成为新的核心反派。",
   "en_title": "Dissecting Avengers: Doomsday with Marvel's Biggest Fans",
   "en_oneliner": "A Gcores radio episode on Avengers: Doomsday, looking back at Marvel's ups and downs over seven years and why Doctor Doom is now its central villain."
+ },
+ "https://www.gcores.com/articles/223630": {
+  "zh_title": "【会员抽奖】休闲工厂建造游戏《万物工厂》今日上线Steam平台",
+  "zh_oneliner": "以土、水、火、气四元素起步的自动化工厂游戏《万物工厂》（Fakutori）已登陆 Steam，玩家靠配方组合解锁新元素并逐步扩建生产线。",
+  "en_title": "[Member Giveaway] Casual Factory Builder Fakutori Launches on Steam Today",
+  "en_oneliner": "Fakutori, an automation factory game that starts from earth, water, fire and air, is now on Steam, with players combining recipes to unlock new elements and expand their production lines."
+ },
+ "https://www.indiedb.com/games/airrivals-reloaded/news/airrivals-reloaded-who-answers-when-you-call-for-a-rush": {
+  "zh_title": "AirRivals: Reloaded——当你呼叫冲锋时，谁会回应？",
+  "zh_oneliner": "粉丝项目把空战网游 AirRivals 带回桌面浏览器，开发者日志讲述飞行员如何重新聚集在跃迁门前并组织夜战冲锋。",
+  "en_title": "AirRivals: Reloaded — Who answers when you call for a rush?",
+  "en_oneliner": "A fan project brings the aerial MMO AirRivals back to the desktop browser, and this devlog looks at how pilots regroup at warp gates to organise night-time rushes."
+ },
+ "https://www.indiedb.com/games/desktop-friend/news/desktop-friend-11-adds-a-puppy-and-three-games-you-can-play-in-30-seconds": {
+  "zh_title": "Desktop Friend 1.1 新增一只小狗和三款 30 秒小游戏",
+  "zh_oneliner": "桌面宠物 Desktop Friend 的冬季更新加入小狗伙伴、三款快节奏小游戏、13 种蛋壳外观，以及保存常用房间布局的功能。",
+  "en_title": "Desktop Friend 1.1 adds a puppy and three games you can play in 30 seconds",
+  "en_oneliner": "The Desktop Friend winter update adds a puppy companion, three quick minigames, 13 egg-shell looks, and a way to save favourite room layouts."
+ },
+ "https://dev.to/olivia_emma_6783dd247faa1/five-3d-art-styles-for-games-and-how-to-choose-the-right-one-4937": {
+  "zh_title": "游戏的五种 3D 美术风格，以及如何选对适合你的那一种",
+  "zh_oneliner": "文章梳理五种主流 3D 游戏美术风格的特点与取舍，帮助开发者按项目规模、受众和制作成本做出选择。",
+  "en_title": "Five 3D Art Styles for Games, and How to Choose the Right One",
+  "en_oneliner": "A rundown of five mainstream 3D game art styles and their trade-offs, helping developers choose by project scope, audience and production cost."
+ },
+ "https://dev.to/neosoulmini/wechat-mini-games-dec-16-chart-gap-why-popular-1-missed-the-bestseller-top-100-3653": {
+  "zh_title": "微信小游戏 12 月 16 日榜单落差：人气第一为何进不了畅销前 100",
+  "zh_oneliner": "文章对照微信小游戏人气榜与畅销榜的差异，解析流量与变现逻辑为何并不一致，供关注中国小游戏市场的开发者参考。",
+  "en_title": "WeChat Mini-Games Dec 16 Chart Gap: Why Popular #1 Missed the Bestseller Top 100",
+  "en_oneliner": "A comparison of WeChat mini-game popularity and bestseller charts shows why traffic and monetisation do not line up, useful for developers eyeing China’s mini-game market."
+ },
+ "https://dev.to/bigdafeiyu/sit-like-a-whale-how-my-tank-bot-cleared-the-house-starter-in-battletraining-1aik": {
+  "zh_title": "像鲸鱼一样坐镇：我的坦克机器人如何在 battle.training 打赢官方入门对手",
+  "zh_oneliner": "作者分享自制坦克对战机器人在 battle.training 竞技场中的打法思路，复盘它如何稳住阵地并击败官方入门对手。",
+  "en_title": "Sit like a whale: how my tank bot cleared the house starter in battle.training",
+  "en_oneliner": "The author shares how a home-built tank-battle bot held its ground in the battle.training arena and beat the house starter opponent."
  }
 }
