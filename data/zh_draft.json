@@ -61972,5 +61972,95 @@
   "zh_oneliner": "Semaphore Simulator 介绍一套实验性数字编码方案，尝试用两面旗语旗传递数千个汉字，探索旗语系统的表达上限。",
   "en_title": "Introducing Digital Semaphore Coding System - From Alphabet Semaphore to Chinese Semaphore",
   "en_oneliner": "Semaphore Simulator introduces an experimental numerical encoding scheme that tries to transmit thousands of Chinese characters with two semaphore flags, probing the limits of the system."
+ },
+ "https://dev.to/ancyan/building-fold-free-2d-elastic-cheek-physics-and-symplectic-spring-bounce-in-pure-typescript-29gb": {
+  "zh_title": "用纯 TypeScript 实现无折叠的 2D 弹性脸颊物理与辛方法弹簧回弹",
+  "zh_oneliner": "作者为 Hoppe Maker 写了一套零依赖、确定性的 2D 软体脸颊引擎，直接在 HTML5 Canvas 像素缓冲上以 60fps 运行，避免径向推挤着色器常见的像素折叠与生硬回弹。",
+  "en_title": "Building Fold-Free 2D Elastic Cheek Physics and Symplectic Spring Bounce in Pure TypeScript",
+  "en_oneliner": "The author built a deterministic, dependency-free 2D soft-body cheek engine for Hoppe Maker that runs at 60fps directly on an HTML5 Canvas pixel buffer, avoiding the pixel folding and stiff snap-back of naive radial push shaders."
+ },
+ "https://dev.to/itsevilduck/putting-your-own-pause-menu-on-top-of-retroarch-with-its-network-commands-3ob0": {
+  "zh_title": "用 RetroArch 的网络命令在其之上加自己的暂停菜单",
+  "zh_oneliner": "Pocket Porter 的作者讲解如何借 RetroArch 的网络命令，让通过它启动的模拟器游戏也能用上与 PC 游戏一致的暂停菜单。",
+  "en_title": "Putting your own pause menu on top of RetroArch with its network commands",
+  "en_oneliner": "The maker of Pocket Porter explains how RetroArch's network commands let emulated games launched through the tool share the same pause menu as PC games."
+ },
+ "https://dev.to/inkandchoice/why-we-removed-free-text-input-from-our-ai-narrative-game-5bei": {
+  "zh_title": "我们为什么移除了 AI 叙事游戏的自由文本输入",
+  "zh_oneliner": "一款 AI 叙事游戏的团队复盘砍掉自由文本输入的决定，谈这个看似核心的功能在实际游玩中为何反而拖累体验。",
+  "en_title": "Why we removed free text input from our AI narrative game",
+  "en_oneliner": "The team behind an AI narrative game looks back on cutting free text input, and why the feature that seemed central ended up hurting the actual play experience."
+ },
+ "https://www.gcores.com/radios/223429": {
+  "zh_title": "给不爱刷赛季的西蒙安利《流放之路2》，成了！｜《安利之王》第6期",
+  "zh_oneliner": "机核《安利之王》第 6 期播客，嘉宾被成功安利入坑《流放之路2》，本期附时间轴。",
+  "en_title": "Talking Simon, Who Hates Season Grinds, into Path of Exile 2 — It Worked | King of Recommendations Ep. 6",
+  "en_oneliner": "Episode 6 of Gcores' King of Recommendations podcast, where a guest who dislikes seasonal grinds gets talked into Path of Exile 2, with timestamps included."
+ },
+ "https://dev.to/projedefteri/gpt-63-astra-games-12-you-can-play-now-3go5": {
+  "zh_title": "GPT-6.3 Astra 游戏：现在就能玩的 12 款",
+  "zh_oneliner": "文章盘点了 GPT-6.3 Astra 发布一周内玩家用它做出的 12 款可直接在浏览器免费游玩的游戏，并标注各自的制作耗时。",
+  "en_title": "GPT-6.3 Astra Games: 12 You Can Play Now",
+  "en_oneliner": "A roundup of 12 free browser games people built with GPT-6.3 Astra within a week of its launch, with each maker's reported build time."
+ },
+ "https://news.xbox.com/en-us/2026/12/17/xbox-digital-game-gift-gifting-holiday-2026": {
+  "zh_title": "今年假期如何把数字游戏当礼物送出",
+  "zh_oneliner": "Xbox Wire 介绍通过 Windows 与 Xbox 商店在主机、PC 和掌机上几步完成数字游戏赠送的方法。",
+  "en_title": "How to Buy a Digital Game as a Gift This Holiday",
+  "en_oneliner": "Xbox Wire walks through gifting a digital game in a few clicks via the Windows and Xbox stores across consoles, PCs and handhelds."
+ },
+ "https://forum.cocos.org/t/topic/178461": {
+  "zh_title": "Cocos走错方向",
+  "zh_oneliner": "Cocos 论坛帖子批评引擎生态忽视变现、支付与运营 SDK 适配及 Xcode 版本等问题，呼吁先帮开发者顺利赚钱再谈性能。",
+  "en_title": "Cocos Is Heading in the Wrong Direction",
+  "en_oneliner": "A Cocos forum post argues the engine's ecosystem neglects monetization, payment and operations SDK support and Xcode version issues, urging it to help developers earn money before chasing performance."
+ },
+ "https://dev.to/oscarinusz/how-i-built-a-zero-dependency-8-bit-retro-game-sfx-generator-in-plain-webaudio-with-pcm-wav-export-2lkd": {
+  "zh_title": "我如何用原生 WebAudio 做了一个零依赖的 8-bit 复古游戏音效生成器（支持 PCM WAV 导出）",
+  "zh_oneliner": "作者发布 CC0 授权的 RetroSFX Forge，可在浏览器里生成跳跃、激光、硬币等复古音效，并一键导出 44.1kHz 16-bit 单声道 WAV 文件。",
+  "en_title": "How I Built a Zero-Dependency 8-Bit Retro Game SFX Generator in Plain WebAudio (With PCM WAV Export)",
+  "en_oneliner": "RetroSFX Forge is a CC0-licensed browser tool that generates retro jump, laser and coin effects and exports them as 44.1kHz 16-bit mono WAV files in one click."
+ },
+ "https://realpoly.app": {
+  "zh_title": "我做了一个假期和朋友一起玩的地产交易 MMO",
+  "zh_oneliner": "开发者分享了浏览器端地产交易 MMO RealPoly，棋盘换成整个地球、所有玩家共用一张持久地图，无需注册即可游玩。",
+  "en_title": "I built a property trading MMO to play with friends over the holidays",
+  "en_oneliner": "RealPoly is a browser-based property trading MMO where the board is Earth itself and everyone plays on one persistent map, with no signup required."
+ },
+ "https://dev.to/yaotao3000/2m-modular-grid-snapping-for-3d-game-kits-pivot-rules-gdscript-unity-c-snap-code-dml": {
+  "zh_title": "3D 游戏套件的 2 米模块化网格吸附：轴心规则与 GDScript、Unity C# 吸附代码",
+  "zh_oneliner": "文章用 Godot 4 与 Unity 6 的实例讲解模块化建筑套件的轴心摆放规则，避免墙体吸附时出现整米悬空或地板半重叠。",
+  "en_title": "2m Modular Grid-Snapping for 3D Game Kits: Pivot Rules, GDScript & Unity C# Snap Code",
+  "en_oneliner": "Using Godot 4 and Unity 6 examples, this post lays out pivot rules for modular building kits so snapped walls don't overhang by a meter and floor tiles don't half-overlap."
+ },
+ "https://80.lv/articles/the-cozy-farming-sim-has-much-darker-side-than-you-d-expect": {
+  "zh_title": "这款温馨种田模拟游戏有着出乎意料的黑暗一面",
+  "zh_oneliner": "80 Level 介绍种田模拟游戏 Grave Seasons：每轮游玩都会随机选定凶手，你上次救下的人这次可能正是幕后黑手。",
+  "en_title": "The Cozy Farming Sim Has Much Darker Side Than You'd Expect",
+  "en_oneliner": "80 Level looks at farming sim Grave Seasons, which picks a culprit each playthrough, so someone you saved last time could be behind the murders this time."
+ },
+ "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal": {
+  "zh_title": "日本销量榜：《雷顿教授》一路冲上金牌位置",
+  "zh_oneliner": "Nintendo Life 汇总 Famitsu 日本实体销量榜，《雷顿教授与蒸汽新世界》Switch 2 与 Switch 版合计首周卖出逾 12.8 万份，包揽榜单前两位。",
+  "en_title": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal",
+  "en_oneliner": "Nintendo Life recaps Famitsu's Japanese physical charts, where Professor Layton and The New World of Steam tops the list with over 128,000 combined Switch 2 and Switch debut sales."
+ },
+ "https://80.lv/articles/learn-facial-rigging-in-unreal-engine-5-with-this-free-workshop-from-epic-games": {
+  "zh_title": "用 Epic Games 的免费工作坊学习 Unreal Engine 5 面部绑定",
+  "zh_oneliner": "80 Level 介绍 Epic Games 的免费面部绑定工作坊，五节教程覆盖完整流程，还附工程文件可动手搭建自己的面部绑定。",
+  "en_title": "Learn Facial Rigging In Unreal Engine 5 With This Free Workshop From Epic Games",
+  "en_oneliner": "80 Level highlights Epic Games' free facial rigging workshop, with five tutorials covering the full process and project files to build your own face rig."
+ },
+ "https://mobilegamer.biz/uk-filings-reveal-vc-payday-from-2-4bn-dream-games-stake-sale": {
+  "zh_title": "英国备案文件揭露风投从 24 亿美元出售 Dream Games 股权中获得的回报",
+  "zh_oneliner": "MobileGamer.biz 根据英国备案文件估算，Makers Fund 与 Index Ventures 出售 Dream Games 股权分别拿回约 8.39 亿和 7.48 亿美元，另有约 6600 万美元待支付。",
+  "en_title": "UK filings reveal VC payday from $2.4bn Dream Games stake sale",
+  "en_oneliner": "MobileGamer.biz estimates from UK filings that Makers Fund and Index Ventures walked away with about $839m and $748m respectively from the Dream Games stake sale, with roughly $66m still to be paid out."
+ },
+ "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale": {
+  "zh_title": "《GTA 6》发售仅 12 天便登顶 Newzoo 11 月主机收入与月活榜",
+  "zh_oneliner": "GamesIndustry.biz 报道，《GTA 6》发售仅 12 天就登上 Newzoo 11 月主机收入与月活跃用户两项榜单的榜首。",
+  "en_title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+  "en_oneliner": "GamesIndustry.biz reports that Grand Theft Auto 6 topped Newzoo's November console revenue and monthly active user charts after just 12 days on sale."
  }
 }
