@@ -62728,5 +62728,11 @@
   "zh_oneliner": "Koshizu Space 更新了基于 Geometry Nodes 的日式庭院树木程序化插件，并预告下一版免费加入五种常绿树，适合需要快速搭建日式场景植被的独立开发者留意。",
   "en_title": "Koshizu Trees 1.0.1: Japanese garden trees for Blender, with five evergreens coming free in v1.1",
   "en_oneliner": "Koshizu Space updated its procedural Geometry Nodes add-on for Japanese garden trees and announced five free evergreens for the next version, useful for indie developers building Japanese-style vegetation quickly."
+ },
+ "https://dev.to/cx858888prog/undo-in-15-snapshots-adding-an-eraser-fine-line-and-undo-to-a-canvas-drawing-game-3i6h": {
+  "zh_title": "用 15 张快照做撤销：给 Canvas 画画游戏加橡皮、细线与撤销",
+  "zh_oneliner": "一位开发者复盘给浏览器画鱼小游戏补齐橡皮、细线与撤销功能的做法，核心是用像素快照而非笔画重放实现 15 步撤销，并附实测数据说明取舍。",
+  "en_title": "Undo in 15 snapshots: adding an eraser, fine line and undo to a canvas drawing game",
+  "en_oneliner": "A developer walks through adding an eraser, fine line and undo to a small browser drawing game, using pixel snapshots instead of stroke replay for 15-step undo, with measured numbers behind the trade-offs."
  }
 }
