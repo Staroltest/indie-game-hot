@@ -62680,5 +62680,41 @@
   "zh_oneliner": "开发日志短篇，讲飞船从星球起飞为何离不开推力这一关键因素。",
   "en_title": "Thrust",
   "en_oneliner": "A short devlog on why thrust is the key factor that makes lifting off from a planet possible."
+ },
+ "https://dev.to/tyrboai/why-ai-made-3d-characters-fall-apart-the-moment-they-move-28l4": {
+  "zh_title": "为什么 AI 生成的 3D 角色一动起来就散架",
+  "zh_oneliner": "作者复盘 AI 生成的 3D 角色静态下好看、一做动作就出现尖刺手臂和衣物吞腿等问题的原因，对用 AI 做角色资产的独立开发者有参考价值。",
+  "en_title": "Why AI-made 3D characters fall apart the moment they move",
+  "en_oneliner": "The author breaks down why AI-generated 3D characters look fine standing still but develop spiked arms and cloth swallowing legs once they move, a useful reference for indie developers using AI for character assets."
+ },
+ "https://dev.to/kota_buddies/we-built-5-free-word-games-you-can-play-with-friends-in-the-browser-no-sign-up-ji8": {
+  "zh_title": "我们做了 5 款可在浏览器里和朋友玩的免费文字游戏（无需注册）",
+  "zh_oneliner": "一支小团队分享了他们自制的五款轻量文字游戏，手机和电脑都能直接打开玩，无需安装和注册，也没有广告。",
+  "en_title": "We built 5 free word games you can play with friends in the browser (no sign-up)",
+  "en_oneliner": "A small team shares five lightweight word games they built themselves, playable right in the browser on phone or computer with no install, no account, and no ads."
+ },
+ "https://dev.to/emiliano_zavala/world-war-24ob": {
+  "zh_title": "世界大战",
+  "zh_oneliner": "一篇 Dev.to 投稿，内容是让 AI 生成一款包含绘画、随机事件、战争机制与太空旅行等功能的游戏代码。",
+  "en_title": "world war",
+  "en_oneliner": "A Dev.to post about having AI generate code for a game with drawing, random events, war mechanics, and space travel."
+ },
+ "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here": {
+  "zh_title": "《PBA Pro Bowling 2027》现已推出——这是自 2026 版以来最大的变化",
+  "zh_oneliner": "Xbox Wire 介绍保龄球游戏新作《PBA Pro Bowling 2027》相比上一代的主要改动，上一代曾随 Xbox Game Pass 推出。",
+  "en_title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
+  "en_oneliner": "Xbox Wire walks through the biggest changes in bowling game PBA Pro Bowling 2027 compared with the previous entry, which had launched with Xbox Game Pass."
+ },
+ "https://aftermath.site/paradox-grand-strategy-ai": {
+  "zh_title": "Paradox 管理层在气氛失控的全员大会上就强制使用 AI 威胁员工",
+  "zh_oneliner": "Aftermath 报道 Paradox 内部因强制推行 AI 工具引发员工强烈不满，管理层在全员大会上的表态进一步激化了矛盾。",
+  "en_title": "Paradox Leadership Threaten Workers Over Mandatory AI Usage In Deranged Town Hall Meeting",
+  "en_oneliner": "Aftermath reports on staff anger inside Paradox over mandatory AI tools, with leadership remarks at a town hall meeting further inflaming tensions."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early": {
+  "zh_title": "“这将是一场血战”：《魔兽世界：Forever》即将推出的永久死亡模式让玩家担心暴雪上线太早",
+  "zh_oneliner": "PC Gamer 报道《魔兽世界：Forever》的硬核永久死亡规则现已开放测试、计划明年正式上线，但部分玩家担心暴雪推进得太仓促。",
+  "en_title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+  "en_oneliner": "PC Gamer reports that WoW: Forever's hardcore permadeath ruleset is now open for testing ahead of a launch next year, though some players worry Blizzard is moving too fast."
  }
 }
