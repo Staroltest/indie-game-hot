@@ -60952,5 +60952,23 @@
   "zh_oneliner": "GameLook 借《原神》7.3 版本上线讨论年末大作扎堆之际，这款运营多年的产品为何仍能占据市场关注的中心。",
   "en_title": "Year-end blockbusters are crowding in, so why is Genshin Impact still center stage?",
   "en_oneliner": "GameLook uses the Genshin Impact 7.3 update to ask why a years-old live-service title still commands center stage amid a crowded year-end slate of big releases."
+ },
+ "https://dev.to/almirgames/building-a-classic-minesweeper-in-under-20-kb-for-school-chromebooks-2ajm": {
+  "zh_title": "为学校 Chromebook 打造 20 KB 以内的经典扫雷",
+  "zh_oneliner": "作者把扫雷压进单个 HTML 文件、不用图片和库、全部用 Canvas 绘制，让低配设备也能即开即玩，并拆解了省体积的关键取舍。",
+  "en_title": "Building a classic Minesweeper in under 20 KB for school Chromebooks",
+  "en_oneliner": "The author squeezed Minesweeper into a single HTML file with no images or libraries, drawing everything on Canvas so low-end devices can play instantly, and breaks down the key size-saving trade-offs."
+ },
+ "https://dev.to/luckfisher/building-a-fast-static-wiki-interactive-pc-spec-checker-for-frostrail-early-access-jan-21-2027-on7": {
+  "zh_title": "为 Frostrail 打造快速静态 Wiki 与交互式 PC 配置检测工具（2027 年 1 月 21 日抢先体验）",
+  "zh_oneliner": "作者用 Vite 与 React 静态预渲染为即将抢先体验的生存 FPS《Frostrail》做了轻量参考站，附配置检测等工具，避开传统游戏 Wiki 的臃肿脚本与广告。",
+  "en_title": "Building a Fast Static Wiki & Interactive PC Spec Checker for Frostrail (Early Access Jan 21, 2027)",
+  "en_oneliner": "Using Vite and React static prerendering, the author built a lightweight reference site with tools such as a PC spec checker for the upcoming survival FPS Frostrail, avoiding the bloated scripts and ads of typical game wikis."
+ },
+ "https://dev.to/anime_animeanime_cbaee/tsgg-the-touch-screen-gaming-gang-and-the-community-built-by-play-4e67": {
+  "zh_title": "TSGG：触屏游戏帮，以及由游玩凝聚的社区",
+  "zh_oneliner": "这篇社区故事讲述 TSGG 如何把触屏与手游当作一种易入门、易分享的创作语言，让新人因游玩、好奇与艺术相聚。",
+  "en_title": "TSGG: The Touch Screen Gaming Gang and the Community Built by Play",
+  "en_oneliner": "This community story describes how TSGG treats touch-screen and mobile gaming as an accessible, shareable creative language that brings newcomers together through play, curiosity, and art."
  }
 }
