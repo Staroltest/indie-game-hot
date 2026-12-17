@@ -61174,5 +61174,53 @@
   "zh_oneliner": "文章介绍在自有 NVIDIA 显卡上本地运行开源图片转 3D 模型的做法，既省下云端点数费用，也避免把未公开的美术素材上传到第三方服务。",
   "en_title": "Run image to 3D locally instead of paying Meshy or Tripo credits",
   "en_oneliner": "The article shows how to run open image-to-3D models locally on your own NVIDIA card, saving cloud credits and keeping unreleased art off third-party services."
+ },
+ "https://dev.to/seed_map_0edb4c28effd76e5/converting-between-overworld-and-nether-coordinates-in-a-few-lines-1p3i": {
+  "zh_title": "几行代码换算主世界与下界坐标",
+  "zh_oneliner": "文章讲解 Minecraft 传送门坐标按八比一换算的方法，提醒负数时要用向下取整而非向零截断，并指出往返换算会损失精度。",
+  "en_title": "Converting Between Overworld and Nether Coordinates in a Few Lines",
+  "en_oneliner": "The post explains the eight-to-one coordinate conversion for Minecraft portals, warns that negative values need floor division rather than truncation toward zero, and notes that round trips lose precision."
+ },
+ "https://dev.to/ranedorizaldi/a-phaser-quiz-template-where-reskinning-is-editing-two-files-not-code-dph": {
+  "zh_title": "一款 Phaser 答题模板：换皮只需改两个文件，不用动代码",
+  "zh_oneliner": "作者分享 Phaser 3 答题模板的数据驱动设计，把标题、配色、玩法数值与题库都抽到配置文件里，让换主题从改场景代码变成几分钟的配置调整。",
+  "en_title": "A Phaser quiz template where reskinning is editing two files, not code",
+  "en_oneliner": "The author shares a data-driven Phaser 3 quiz template that moves the title, colours, gameplay numbers and questions into config files, turning a reskin from scene-code edits into a few minutes of configuration."
+ },
+ "https://dev.to/froggy_pew_2aad449c06d9b5/when-the-arrow-keys-scroll-the-page-instead-of-moving-your-player-19n5": {
+  "zh_title": "方向键滚动了页面，却没有移动你的角色",
+  "zh_oneliner": "文章复盘网页游戏门户的键盘焦点问题：游戏跑在 iframe 里时方向键可能只滚动外层页面，排查时应先确认焦点落在哪个文档，再决定监听器加在哪里。",
+  "en_title": "When the arrow keys scroll the page instead of moving your player",
+  "en_oneliner": "The post walks through a keyboard-focus pitfall on web game portals, where arrow keys scroll the outer page while the game runs in an iframe, and advises checking which document holds focus before placing the key listener."
+ },
+ "https://80.lv/articles/crafting-moves-that-feel-natural-using-motion-capture-for-resonance-a-plague-tale-legacy": {
+  "zh_title": "用动作捕捉打造自然动作：《瘟疫传说：遗产》共鸣篇的动画做法",
+  "zh_oneliner": "动画师 Christophe Sayaveth 分享如何以动捕数据为基础再手工调整，让角色动作既保留真实感又贴合游戏表现，并谈到不同捕捉方式的取舍。",
+  "en_title": "Crafting Moves That Feel Natural Using Motion Capture for Resonance: A Plague Tale Legacy",
+  "en_oneliner": "Animator Christophe Sayaveth shares how motion-capture data is hand-adjusted afterwards so character movement stays believable while serving gameplay, and discusses the trade-offs between capture approaches."
+ },
+ "https://forum.cocos.org/t/topic/178458": {
+  "zh_title": "用 Cocos 做的治愈系微信小游戏《快乐纸盒小火车》上线啦，欢迎大佬们试玩指点！",
+  "zh_oneliner": "开发者在 Cocos 社区发布用 Cocos Creator 制作的 3D 纸盒折纸风休闲微信小游戏《快乐纸盒小火车》，主打温暖治愈的碎片时间体验，并向社区征求试玩意见。",
+  "en_title": "My cozy WeChat mini game Happy Cardboard Train, made with Cocos, is live — feedback welcome!",
+  "en_oneliner": "A developer shares Happy Cardboard Train, a 3D papercraft-style casual WeChat mini game built with Cocos Creator, aimed at warm, relaxing bite-size sessions, and asks the community for playtest feedback."
+ },
+ "https://www.gcores.com/articles/223639": {
+  "zh_title": "江湖入杭，邀你试刃！「吉考斯工业×影之刃零」限时快闪店空降杭州",
+  "zh_oneliner": "机核报道《影之刃零》与吉考斯工业在杭州清河坊开设限时快闪店，以功夫朋克主题陈列、联名服饰与拍照道具做线下 IP 宣发，可作独立团队线下活动的参考。",
+  "en_title": "Phantom Blade Zero x G-COX pop-up store lands in Hangzhou",
+  "en_oneliner": "Gcores reports a limited-time Phantom Blade Zero pop-up store in Hangzhou's Qinghefang, using kung-fu-punk themed displays, co-branded apparel and photo props for offline IP promotion, a useful reference for indie teams planning physical events."
+ },
+ "https://dev.to/keithwy1030/i-analyzed-591-unreleased-steam-games-pages-with-a-demo-have-6x-the-median-followers-1250": {
+  "zh_title": "我分析了 591 款未发售 Steam 游戏：带试玩版的页面关注者中位数高 6 倍",
+  "zh_oneliner": "作者追踪 591 款未发售 Steam 游戏的公开关注者数据做基准分析，发现提供试玩版的商店页关注者中位数约为无试玩版的六倍，对独立开发者安排 Demo 节奏有直接参考价值。",
+  "en_title": "I analyzed 591 unreleased Steam games: pages with a demo have 6x the median followers",
+  "en_oneliner": "Tracking public follower counts for 591 unreleased Steam games, the author finds store pages offering a demo have roughly six times the median followers of those without, a direct reference for indie developers timing their demo."
+ },
+ "https://www.pocketgamer.biz/pg-connects-london-just-hours-left-to-save-up-to-150": {
+  "zh_title": "PG Connects London 早鸟优惠只剩数小时，最高可省 150 英镑",
+  "zh_oneliner": "PocketGamer.biz 提醒 PG Connects London 会议早鸟票即将截止，最高可省 150 英镑，该会将于 1 月 18 至 19 日在伦敦举行，面向手游与独立游戏从业者。",
+  "en_title": "PG Connects London - just hours left to save up to £150!",
+  "en_oneliner": "PocketGamer.biz flags that early-bird tickets for PG Connects London are about to close with savings of up to £150, ahead of the January 18-19 conference for mobile and indie game professionals."
  }
 }
