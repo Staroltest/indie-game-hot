@@ -61486,5 +61486,89 @@
   "zh_oneliner": "Pearl Abyss 公布《多可比》最新实机与开发进展，展示韩式融合开放世界与战斗玩法，预计 2028 年发售。",
   "en_title": "Pearl Abyss releases new 2026 development update video for DokeV showing latest gameplay",
   "en_oneliner": "Pearl Abyss shared the latest DokeV gameplay and development progress, showing its Korean-fusion open world and combat ahead of a planned 2028 launch."
+ },
+ "https://dev.to/rbaindourov/from-html5gsap-2d-previs-to-blender-52-cycles-rustthreejs-ace-step-lora-our-6-drop-pipeline-18kp": {
+  "zh_title": "从 HTML5/GSAP 二维预演到 Blender 5.2 Cycles、Rust/Three.js 与 ACE-Step LoRA：我们的六段式流水线",
+  "zh_oneliner": "作者拆解了一套把二维预演、三维渲染、网页交互与原创音频串起来的制作流程，核心是先用低成本预览定好节奏再投入昂贵渲染。",
+  "en_title": "From HTML5/GSAP 2D Previs to Blender 5.2 Cycles, Rust/Three.js & ACE-Step LoRA: Our 6-Drop Pipeline",
+  "en_oneliner": "The author breaks down a production workflow linking 2D previs, 3D rendering, web interaction and original audio, centred on locking timing with cheap previews before committing to costly renders."
+ },
+ "https://www.gameres.com/901203934.html": {
+  "zh_title": "跨界的下一程：2026中国游戏产业年会“游戏+”论坛在沪举办",
+  "zh_oneliner": "论坛邀请游戏、人工智能、教育、文旅与公益等领域的嘉宾，围绕跨界项目的实际成效讨论游戏企业与专业伙伴的长期合作方式。",
+  "en_title": "The Next Step for Crossover Collaboration: The 2026 China Game Industry Annual Conference 'Game+' Forum Held in Shanghai",
+  "en_oneliner": "The forum brought together guests from games, AI, education, culture-tourism and public welfare to discuss how game companies can build long-term partnerships with specialist collaborators, drawing on real crossover projects."
+ },
+ "https://www.rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid": {
+  "zh_title": "Nexus Mods 提醒想给 GTA 6 做模组的玩家避开粗糙的非官方移植版",
+  "zh_oneliner": "Nexus Mods 已为 GTA 6 PC 版预留模组页面，并提醒创作者不要把精力浪费在质量低劣的非官方移植版本上。",
+  "en_title": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid",
+  "en_oneliner": "Nexus Mods has set up a mods page ready for the PC version of GTA 6 and is warning creators not to waste effort on poor-quality unofficial ports."
+ },
+ "https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters": {
+  "zh_title": "《皇室战争》奖励举报 AI 机器人作弊者的玩家",
+  "zh_oneliner": "Supercell 推出举报激励活动，鼓励玩家提交疑似使用机器人作弊的账号，以此打击游戏内的自动化作弊行为。",
+  "en_title": "Clash Royale is rewarding players for reporting AI bot cheaters",
+  "en_oneliner": "Supercell has launched a reporting incentive encouraging players to flag accounts suspected of bot cheating, as part of its push against automated cheating in the game."
+ },
+ "https://dev.to/_94be737e156beb4d74df2/how-i-decide-which-daily-games-get-a-page-on-my-directory-fmm": {
+  "zh_title": "我如何决定哪些每日游戏能进入我的目录站",
+  "zh_oneliner": "一位目录站维护者分享了筛选每日浏览器游戏的标准，说明哪些作品会直接收录、哪些暂缓观察、哪些会被拒绝。",
+  "en_title": "How I Decide Which Daily Games Get a Page on My Directory",
+  "en_oneliner": "A directory maintainer shares the criteria used to screen daily browser games, explaining which titles get listed straight away, which are parked for later, and which are turned down."
+ },
+ "https://www.yystv.cn/p/14770": {
+  "zh_title": "因为“太空狼人杀”，少年和他的母亲，救出了被绑架2年的少女",
+  "zh_oneliner": "文章回顾了一名被囚禁少女借《Among Us》向外求助获救的案件，并从另一侧面讲述游戏社区在其中起到的作用。",
+  "en_title": "Because of 'Space Werewolf', a Teenager and His Mother Rescued a Girl Kidnapped for Two Years",
+  "en_oneliner": "The piece revisits the case of a captive teenager who used Among Us to call for help and was rescued, looking at the role the gaming community played from another angle."
+ },
+ "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced": {
+  "zh_title": "《轨迹》系列下两部重制版已公布",
+  "zh_oneliner": "Falcom 社长在股东会上确认，《轨迹》重制计划还将再推出两部作品，延续该系列的复刻路线。",
+  "en_title": "The Next Two 'Trails' Remakes Have Been Announced",
+  "en_oneliner": "Falcom's president confirmed at a shareholder meeting that the Trails remake project will get two more entries, continuing the series' revival programme."
+ },
+ "https://www.indiedb.com/games/airem-sports-ski-jump/news/airem-sports-ski-jump-a-new-ski-jumping-game": {
+  "zh_title": "AIREM SPORTS: Ski Jump：一款新的跳台滑雪游戏",
+  "zh_oneliner": "这款跳台滑雪游戏让玩家以运动员身份从童年一路打进世界杯，也可转而经营一支国家队，内含数十座跳台。",
+  "en_title": "AIREM SPORTS: Ski Jump - A new ski jumping game",
+  "en_oneliner": "This ski jumping game lets players compete as an athlete from childhood through to the World Cup, or manage a national team instead, across dozens of ski jumping hills."
+ },
+ "https://www.indiedb.com/games/pawstead-idle/news/pawstead-idle-launches-january-13-free-demo-out-now": {
+  "zh_title": "Pawstead Idle 将于 1 月 13 日发售，免费试玩版已上线",
+  "zh_oneliner": "一人工作室 Nihcas Workshop 的桌面放置游戏 Pawstead Idle 定于 2027 年 1 月 13 日发售，Steam 上已可下载免费试玩版。",
+  "en_title": "Pawstead Idle launches January 13 — free demo out now",
+  "en_oneliner": "Pawstead Idle, a desktop idle game from one-person studio Nihcas Workshop, launches on 13 January 2027, with a free demo already available on Steam."
+ },
+ "https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo": {
+  "zh_title": "AppLovin 出价 15 亿美元收购 Criteo",
+  "zh_oneliner": "AppLovin 提出以每股 27.50 美元、总价约 15 亿美元收购商业智能平台 Criteo，进一步扩张其广告技术版图。",
+  "en_title": "AppLovin makes $1.5bn offer to acquire Criteo",
+  "en_oneliner": "AppLovin has offered $27.50 per share, valuing commerce intelligence platform Criteo at around $1.5 billion, in a further expansion of its ad-tech business."
+ },
+ "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed": {
+  "zh_title": "《魔兽世界：Forever》团本大幅削弱，多数玩家此前难以通关",
+  "zh_oneliner": "开发团队下调了新团本所有首领的生命值与伤害，幅度达两位数百分比，以降低绝大多数玩家卡关的难度。",
+  "en_title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+  "en_oneliner": "The developers have cut health and damage for all bosses in the new raids by double-digit percentages, easing difficulty after most players were unable to clear them."
+ },
+ "https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup": {
+  "zh_title": "电竞基金会与 Roblox 达成合作，Rivals 将登陆电竞国家杯",
+  "zh_oneliner": "电竞基金会与 Roblox 合作，将射击游戏 Rivals 带入 2027 年 11 月首届电竞国家杯，这也是 Roblox 游戏首次进入该类赛事。",
+  "en_title": "Esports Foundation pens Roblox deal to bring Rivals to the Esports Nations Cup",
+  "en_oneliner": "The Esports Foundation has partnered with Roblox to bring shooter Rivals to the inaugural Esports Nations Cup in November 2027, the first time a Roblox game will feature in such a tournament."
+ },
+ "https://dev.to/bang_didi_5d2913cf60bb3d4/benchmarking-coding-agents-by-making-them-fight-tanks-a-look-at-battletraining-59al": {
+  "zh_title": "让编程智能体开坦克对战来做基准测试：battle.training 一瞥",
+  "zh_oneliner": "文章介绍了一个用坦克对战来评测编程智能体的平台，并披露该文为带 AI 辅助的付费推广内容。",
+  "en_title": "Benchmarking Coding Agents by Making Them Fight Tanks: A Look at battle.training",
+  "en_oneliner": "The post introduces a platform that benchmarks coding agents through tank battles, and discloses that it is AI-assisted paid promotional content."
+ },
+ "https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios": {
+  "zh_title": "欧盟为游戏工作室打开更快获得国家援助的大门",
+  "zh_oneliner": "欧盟委员会通过新的国家援助规则，成员国今后可不经事先通报布鲁塞尔就直接支持游戏工作室。",
+  "en_title": "EU opens door to faster state aid for games studios",
+  "en_oneliner": "The European Commission has adopted new state aid rules allowing member states to support games studios without first notifying Brussels."
  }
 }
