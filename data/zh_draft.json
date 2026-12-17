@@ -62536,5 +62536,29 @@
   "zh_oneliner": "JollyCo 的 3v3 战术 VR 射击游戏《GLYPHDROME》已在 Meta Quest 开启抢先体验，核心卖点是手势施法、可自定义的战斗无人机与团队目标玩法。",
   "en_title": "GLYPHDROME Brings Tactical Spellcasting to Meta Quest in Early Access",
   "en_oneliner": "JollyCo's 3v3 tactical VR shooter GLYPHDROME has entered Early Access on Meta Quest, built around gesture-based spellcasting, customizable combat drones and team objectives."
+ },
+ "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo": {
+  "zh_title": "《神秘岛》创作者 Rand Miller 退休，Cyan Worlds 任命新任 CEO",
+  "zh_oneliner": "1987 年共同创办 Cyan Worlds 并长期担任 CEO 的 Rand Miller 宣布退休，公司已选定接任者，这家经典冒险游戏工作室迎来领导层交接。",
+  "en_title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
+  "en_oneliner": "Rand Miller, who co-founded Cyan Worlds in 1987 and served as its CEO ever since, is retiring, and the classic adventure game studio has named his successor."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/juicy-60-fps-canvas-particle-explosions-in-10-lines-of-vanilla-js-using-ai-1bik": {
+  "zh_title": "用 10 行原生 JS（借助 AI）做出 60 FPS 的 Canvas 粒子爆炸效果",
+  "zh_oneliner": "一篇实作分享，演示如何用极少的代码给独立游戏加上利落的粒子爆发特效，省去从头编写粒子引擎的样板工作。",
+  "en_title": "Juicy 60 FPS Canvas Particle Explosions in 10 Lines of Vanilla JS (Using AI)",
+  "en_oneliner": "A hands-on walkthrough showing how to add snappy particle burst effects to an indie game with very little code, skipping the boilerplate of building a particle engine from scratch."
+ },
+ "https://dev.to/synthplaygames/order-bowl-free-casual-browser-game-built-with-html-19mh": {
+  "zh_title": "ORDER BOWL：一款用 HTML 制作的免费休闲浏览器游戏",
+  "zh_oneliner": "玩家要按顾客给出的目标重量或目标价格凭手感配出一碗，是一款考验估量与判断的休闲浏览器小游戏。",
+  "en_title": "ORDER BOWL: Free CASUAL Browser Game Built with HTML",
+  "en_oneliner": "A casual browser game where customers name a target weight or price and you build their bowl by eye, testing your sense of estimation and judgement."
+ },
+ "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes": {
+  "zh_title": "《雷顿教授与蒸汽新世界》更新将至，补丁说明公布",
+  "zh_oneliner": "Level-5 为本作推出包含内容调整与问题修复的更新，PS5 与 Steam 版先行，Switch 版将稍后跟进。",
+  "en_title": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
+  "en_oneliner": "Level-5 is rolling out an update with adjustments and bug fixes, arriving first on PS5 and Steam with the Switch versions to follow later."
  }
 }
