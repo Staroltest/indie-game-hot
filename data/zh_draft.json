@@ -61150,5 +61150,29 @@
   "zh_oneliner": "这篇文章分享预发行游戏数据库的数据建模难题：玩家想要确定的发售日与配置信息，官方却只零星放料，作者用证据分级来标注每条信息的可信程度。",
   "en_title": "Designing an Evidence-Tiered Pre-Release Game Database: Lessons from NodusFallDB",
   "en_oneliner": "This post shares the data-modeling challenge of pre-release game databases, where players want firm release dates and specs but publishers release details piecemeal, solved by tiering each fact by evidence strength."
+ },
+ "https://dev.to/liu_jemmy_654321/solving-120-sliding-block-puzzles-in-540ms-building-a-minimum-drag-bfs-hint-engine-in-typescript-1n1b": {
+  "zh_title": "540 毫秒解 120 道滑块谜题：用 TypeScript 构建最小拖动 BFS 提示引擎",
+  "zh_oneliner": "作者复盘一款零引擎依赖的 6×6 滑块交通谜题，讲解如何用 BFS 找到拖动次数最少的解法并做成即时提示系统。",
+  "en_title": "Solving 120 Sliding-Block Puzzles in 540ms: Building a Minimum-Drag BFS Hint Engine in TypeScript",
+  "en_oneliner": "The author breaks down a zero-engine-dependency 6x6 sliding-block traffic puzzle and explains how BFS finds minimum-drag solutions to power an instant hint system."
+ },
+ "https://dev.to/punziwars/punzi-wars-how-a-market-works-34h6": {
+  "zh_title": "PUNZI WARS：市场如何运作",
+  "zh_oneliner": "这篇白皮书节选介绍了 PUNZI WARS 的市场机制设计，想了解其经济系统规则的开发者可参考原文的完整技术说明。",
+  "en_title": "PUNZI WARS: How a Market Works",
+  "en_oneliner": "This whitepaper excerpt explains the market mechanics designed for PUNZI WARS, with the full technical specification available in the original document."
+ },
+ "https://forum.cocos.org/t/topic/178457": {
+  "zh_title": "pink都没人用的吗？为什么一个基本的九宫格设置都有问题！",
+  "zh_oneliner": "有开发者反馈在 Cocos 中设置图片九宫格后图片不显示，并指出 3.8.8 版本没有这个问题，可供遇到同样情况的人对照排查。",
+  "en_title": "Is no one using pink? Why does a basic nine-slice setting have problems!",
+  "en_oneliner": "A developer reports that images stop displaying after nine-slice settings are applied in Cocos, noting that version 3.8.8 did not have this problem."
+ },
+ "https://dev.to/megistestudio/run-image-to-3d-locally-instead-of-paying-meshy-or-tripo-credits-7ap": {
+  "zh_title": "本地运行图片转 3D，不再为 Meshy 或 Tripo 付点数",
+  "zh_oneliner": "文章介绍在自有 NVIDIA 显卡上本地运行开源图片转 3D 模型的做法，既省下云端点数费用，也避免把未公开的美术素材上传到第三方服务。",
+  "en_title": "Run image to 3D locally instead of paying Meshy or Tripo credits",
+  "en_oneliner": "The article shows how to run open image-to-3D models locally on your own NVIDIA card, saving cloud credits and keeping unreleased art off third-party services."
  }
 }
