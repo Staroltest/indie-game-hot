@@ -61714,5 +61714,83 @@
   "zh_oneliner": "《Escape the Backrooms》推出 Afterparty 更新，为这款合作恐怖游戏新增三个令人毛骨悚然的新关卡，现已正式上线。",
   "en_title": "Escape the Backrooms invites you to the Afterparty Update, live today",
   "en_oneliner": "Escape the Backrooms launches its Afterparty Update today, adding three new terrifying levels to the co-op horror game."
+ },
+ "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed": {
+  "zh_title": "《The Long Dark 2》的新生火系统胜过多数生存游戏，明知会害死自己也让人着迷",
+  "zh_oneliner": "Hinterland 公布了生存续作 Blackfrost: The Long Dark 2 的首段实机画面，细致的生火玩法成了最大亮点，可作生存系统设计的参考。",
+  "en_title": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed",
+  "en_oneliner": "Hinterland has shown the first substantial gameplay from survival sequel Blackfrost: The Long Dark 2, with its detailed fire-making system standing out as a design reference."
+ },
+ "https://dev.to/gogashare/repomix-compress-cut-my-ai-handoff-by-35-of-tokens-and-why-i-dont-trust-its-secret-scan-lg1": {
+  "zh_title": "Repomix --compress 让我的 AI 交接少了 35% token——以及我为何不信任它的密钥扫描对勾",
+  "zh_oneliner": "作者用 Repomix 把代码仓库打包成单个 AI 友好文件并开启压缩，交接成本明显下降，但提醒其密钥扫描结果不能当作安全保证。",
+  "en_title": "Repomix --compress cut my AI handoff by 35% of tokens — and why I don't trust its secret-scan checkmark",
+  "en_oneliner": "The author uses Repomix to pack a repository into a single AI-friendly file with compression, cutting handoff tokens while warning that its secret scan is no security guarantee."
+ },
+ "https://80.lv/articles/geoff-keighley-reportedly-asked-saber-to-pay-for-kotor-remake-s-game-awards-spot-after-leak": {
+  "zh_title": "据报 Geoff Keighley 在泄密后要求 Saber 为《KOTOR》重制版的 Game Awards 席位付费",
+  "zh_oneliner": "《星球大战：旧共和国武士》重制版原本计划作为当晚最后一支免费首发预告亮相，泄密后据报被要求为颁奖礼曝光付费。",
+  "en_title": "Geoff Keighley Reportedly Asked Saber to Pay for KOTOR Remake's Game Awards Spot After Leak",
+  "en_oneliner": "The Star Wars: Knights of the Old Republic remake was reportedly set to close the show as a free world premiere before a leak allegedly turned its Game Awards slot into a paid one."
+ },
+ "https://www.indiedb.com/games/dust-circuit/news/wanted-rivals-with-a-price-on-their-head-live-daily-missions-and-a-podium-streak": {
+  "zh_title": "悬赏通缉对手、实时每日任务与领奖台连胜奖励",
+  "zh_oneliner": "竞速游戏 Dust Circuit 新增通缉系统：连续撞毁两辆车的对手会被悬赏，每日任务会在比赛中实时显示，连续登台还有额外加成。",
+  "en_title": "Wanted rivals with a price on their head, live daily missions and a podium streak",
+  "en_oneliner": "Racing game Dust Circuit adds a wanted system that puts a bounty on rivals who wreck two cars in a row, live daily missions during races, and bonuses for podium streaks."
+ },
+ "https://www.indiedb.com/games/hendichen/news/the-free-demo-of-hendichen-is-out-a-cooking-game-where-nobody-can-cook-alone": {
+  "zh_title": "《Hendichen》免费试玩版上线，一款没人能独自下厨的烹饪游戏",
+  "zh_oneliner": "2 至 3 人在线合作烹饪游戏 Hendichen 已在 Steam 推出免费试玩，包含教程和厨房经营的前四天内容。",
+  "en_title": "The free demo of Hendichen is out, a cooking game where nobody can cook alone",
+  "en_oneliner": "Hendichen, an online co-op cooking game for two or three players, now has a free Steam demo covering the tutorial and the first four days in the kitchen."
+ },
+ "https://www.pcgamer.com/software/browsers/microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026-thanks-to-its-sleeping-tabs-feature-which-i-guess-makes-it-some-kind-of-ram-crisis-hero": {
+  "zh_title": "微软称 Edge 靠休眠标签页在 2026 年省下了 17.5 万亿 MB 内存，堪称内存危机里的英雄",
+  "zh_oneliner": "微软公布 Edge 休眠标签页一年节省的内存总量，对内存有限的笔记本用户尤其有参考价值。",
+  "en_title": "Microsoft says Edge saved 17.5 trillion MB of memory in 2026 thanks to its sleeping tabs feature, which I guess makes it some kind of RAM crisis hero",
+  "en_oneliner": "Microsoft says Edge's sleeping tabs saved a vast amount of memory over 2026, a useful data point for anyone on a memory-constrained laptop."
+ },
+ "https://www.pcgamer.com/movies-tv/matthew-mercer-created-julian-as-his-d-and-d-character-for-critical-role-because-he-quickly-realized-we-needed-a-sh-t-stirrer": {
+  "zh_title": "Matthew Mercer 为 Critical Role 创作 Julian，原是他自己的 D&D 角色，因为他很快意识到团队需要一个搅局者",
+  "zh_oneliner": "Matthew Mercer 谈 Julian 的创作由来，这个角色源于他为 Critical Role 设计的 D&D 人物，定位是制造团队内部冲突。",
+  "en_title": "Matthew Mercer created Julian as his D&D character for Critical Role because he 'quickly realized we needed a sh*t-stirrer'",
+  "en_oneliner": "Matthew Mercer explains that Julian began as his own D&D character for Critical Role, created to stir conflict within the party."
+ },
+ "https://dev.to/gogashare/the-godot-mcp-plugin-disables-itself-in-headless-mode-3-traps-from-trying-godot-ai-4hc3": {
+  "zh_title": "Godot MCP 插件在 --headless 模式下会自行禁用——试用 godot-ai 踩到的 3 个坑",
+  "zh_oneliner": "作者在原版 Godot 4.7.2 上试用了让 AI 代理操作编辑器的 MCP 插件 godot-ai 4.5.0，整体可用，但无头模式等场景有几个容易踩的坑。",
+  "en_title": "The Godot MCP plugin disables itself in --headless mode — 3 traps from trying godot-ai",
+  "en_oneliner": "The author tried godot-ai 4.5.0, an MCP plugin that lets an AI agent drive the Godot editor, on stock Godot 4.7.2 and found it works, with a few traps around headless use."
+ },
+ "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red": {
+  "zh_title": "在《巫师 3》被冷落后，CD Projekt Red 要在《巫师 4》里给 Iorveth 一个交代，让他成为关键角色",
+  "zh_oneliner": "Game Awards 2026 上《巫师 4》的一大消息是精灵反抗者 Iorveth 回归，这位在前作中戏份重要的角色将在续作担纲关键位置。",
+  "en_title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
+  "en_oneliner": "One of the biggest Witcher 4 reveals at The Game Awards 2026 was the return of elven rebel Iorveth, who will play a key role in the sequel."
+ },
+ "https://dev.to/imran_khan_a3cc224344dbcf/how-i-run-5000-retro-browser-games-with-no-downloads-webassembly-emulatorjs-2de0": {
+  "zh_title": "我如何免下载运行 5000+ 复古与浏览器游戏（WebAssembly + EmulatorJS）",
+  "zh_oneliner": "作者分享运营浏览器游戏站的工程经验：难点不在游戏本身，而是让五千多款游戏在学校 Chromebook 的标签页里免安装、免插件即开即玩。",
+  "en_title": "How I Run 5,000+ Retro & Browser Games With No Downloads (WebAssembly + EmulatorJS)",
+  "en_oneliner": "A browser-games site operator explains the hard part was not the games but making over 5,000 of them boot instantly in a tab with no installs or plugins."
+ },
+ "https://www.gameres.com/901203937.html": {
+  "zh_title": "披甲上阵，性能超神，一加 Turbo 7 系列重新定义 Turbo 档体验标准",
+  "zh_oneliner": "一加 Turbo 7 系列于 12 月 17 日发布，含 Turbo 7 与 Turbo 7 Pro 两款，主打性能、散热、屏幕与续航的全面升级。",
+  "en_title": "OnePlus Turbo 7 series launches with flagship-level gaming performance, redefining the Turbo tier",
+  "en_oneliner": "The OnePlus Turbo 7 series launched on December 17 with Turbo 7 and Turbo 7 Pro models, upgrading performance, cooling, display and battery life."
+ },
+ "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month": {
+  "zh_title": "不是你的错觉，这个月有些 Windows 更新会卡在 99% 然后失败",
+  "zh_oneliner": "本月部分 Windows 更新在进度 99% 时失败，已有临时解决办法，开发机更新前值得留意。",
+  "en_title": "It’s not just you, some Windows updates are getting to 99% and failing this month",
+  "en_oneliner": "Some Windows updates this month are failing at 99 percent, though a workaround is available for affected machines."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death": {
+  "zh_title": "Hinterland 刚公布《The Long Dark 2》首段实机画面，生火复杂得让人觉得自己肯定会冻死",
+  "zh_oneliner": "Hinterland 公布生存续作《The Long Dark 2》首段实机，繁复的生火流程凸显了游戏的严寒生存基调。",
+  "en_title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
+  "en_oneliner": "Hinterland has released the first gameplay footage of survival sequel The Long Dark 2, where building a fire looks punishingly involved."
  }
 }
