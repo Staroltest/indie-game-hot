@@ -62458,5 +62458,53 @@
   "zh_oneliner": "文章以马里奥、塞尔达等经典主题为例，拆解游戏旋律如何靠重复与场景绑定在玩家脑中留存数十年，对独立游戏配乐设计有启发。",
   "en_title": "Why Do We Still Remember That Tune After 30 Years? Re-reading Famous Game Melodies as Cues, Places, Characters, and Rituals",
   "en_oneliner": "Using classic themes from Mario, Zelda, and others, the piece unpacks how repetition and scene association keep game melodies in players' heads for decades, with lessons for indie soundtrack design."
+ },
+ "https://www.fellowtraveller.games/blog/jump-over-the-age-90-off-flash-sale": {
+  "zh_title": "《Jump Over the Age》限时一折闪促",
+  "zh_oneliner": "Fellow Traveller 宣布这款叙事冒险游戏开启九折力度的限时折扣，优惠到 1 月 4 日后结束，可作独立游戏节庆促销节奏的参考。",
+  "en_title": "Jump Over the Age 90% Off Flash Sale!",
+  "en_oneliner": "Fellow Traveller is running a steep limited-time discount on this narrative adventure until January 4, a useful reference for indie holiday sale timing."
+ },
+ "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft": {
+  "zh_title": "GTA 6 上市时抢走的玩家最多来自《我的世界》",
+  "zh_oneliner": "Ampere Analysis 研究了 GTA 6 去年 11 月上市时玩家从哪些游戏转过来游玩，结果显示《我的世界》是流失玩家最多的来源。",
+  "en_title": "GTA 6 stole the most players from Minecraft",
+  "en_oneliner": "Ampere Analysis studied which games players switched from to play GTA 6 at its November launch, finding Minecraft was the biggest source of switchers."
+ },
+ "https://dev.to/ifustudios/what-a-publisher-should-hand-an-external-co-development-partner-for-multiplayer-and-simulation-363d": {
+  "zh_title": "发行商把多人与模拟系统交给外部协同时应提供什么",
+  "zh_oneliner": "文章梳理发行商引入外部协同开发伙伴负责多人与模拟等难点时，应提前交接的资料与边界，帮助双方减少返工。",
+  "en_title": "What a publisher should hand an external co-development partner for multiplayer and simulation",
+  "en_oneliner": "A practical look at what publishers should hand over when bringing in an external co-development partner for multiplayer and simulation work, so both sides avoid rework."
+ },
+ "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests": {
+  "zh_title": "受《哥特王朝》启发的阴郁开放世界 RPG《Sword Hero》比名字更有看头",
+  "zh_oneliner": "这款开放世界奇幻 RPG 以三方势力争夺的风蚀岛屿为舞台，玩法与氛围都带着老派《哥特王朝》的粗粝感。",
+  "en_title": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests",
+  "en_oneliner": "This open-world fantasy RPG is set on a weather-beaten island contested by three factions, channelling the crusty spirit of the Gothic series."
+ },
+ "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring": {
+  "zh_title": "2026 年口碑农场模拟游戏明年春季 DLC 将加入新惊吓与角色",
+  "zh_oneliner": "日本一的恐怖农场模拟游戏《Village in the Shade》走红后宣布明年推出 DLC，新增惊吓内容与角色延续热度。",
+  "en_title": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
+  "en_oneliner": "Nippon Ichi's spooky farm sim Village in the Shade will get DLC next spring with new scares and characters following its success."
+ },
+ "https://dev.to/almirgames/how-i-added-online-multiplayer-to-my-browser-games-with-cloudflare-durable-objects-327p": {
+  "zh_title": "我如何用 Cloudflare Durable Objects 给浏览器游戏加上在线多人",
+  "zh_oneliner": "作者分享为棋类等小型 HTML5 浏览器游戏接入在线对战的实作经验，用 Cloudflare Durable Objects 处理房间与状态同步。",
+  "en_title": "How I added online multiplayer to my browser games with Cloudflare Durable Objects",
+  "en_oneliner": "A developer shares how they added online multiplayer to small HTML5 browser games using Cloudflare Durable Objects for rooms and state sync."
+ },
+ "https://www.pcgamer.com/games/steam-winter-sale-2026-live": {
+  "zh_title": "Steam 2026 冬季特卖开启",
+  "zh_oneliner": "Steam 冬季特卖回归，数千款游戏打折并同步开启 Steam 大奖投票，是独立开发者观察节庆流量与折扣策略的窗口。",
+  "en_title": "The Steam Winter Sale returns for 2026",
+  "en_oneliner": "The Steam Winter Sale is back with discounts on thousands of games plus Steam Award voting, a key window for indie developers to watch holiday traffic and discount strategy."
+ },
+ "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul": {
+  "zh_title": "《影之刃零》试玩：武侠打斗爽感少有游戏能及",
+  "zh_oneliner": "PC Gamer 试玩国产动作游戏《影之刃零》，认为其武侠战斗的爽快感对被 Boss 战折磨的玩家格外治愈。",
+  "en_title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
+  "en_oneliner": "PC Gamer's hands-on with Phantom Blade Zero praises its martial-arts combat as a refreshing antidote for players battered by boss fights."
  }
 }
