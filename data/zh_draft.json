@@ -60868,5 +60868,29 @@
   "zh_oneliner": "作者指出多数像素特效问题源于帧间距、线性过滤与帧时序等导入前环节，并分享在 Godot 4 与 Phaser 3 中的校验方法。",
   "en_title": "Why Pixel-Art VFX Sprite Sheets Break in Godot 4 & Phaser 3 (And How to Validate Them Before Importing)",
   "en_oneliner": "Most pixel-art VFX problems start before import, in frame padding, filtering and timing, and the author shares how to validate sheets for Godot 4 and Phaser 3."
+ },
+ "https://www.gameres.com/901203924.html": {
+  "zh_title": "《苏维埃共和国》开发商新作公布！拟真摄影模拟器《PhotoSim: Top Models》预计2027年Q2开启抢先体验",
+  "zh_oneliner": "3DIVISION 公布拟真摄影模拟游戏《PhotoSim: Top Models》，玩家扮演摄影师拍摄人像并体验沙盒与任务模式，计划 2027 年第二季度在 Steam 开启抢先体验。",
+  "en_title": "Workers & Resources Developer Announces PhotoSim: Top Models, a Realistic Photography Simulator Planned for Early Access in Q2 2027",
+  "en_oneliner": "3DIVISION has announced PhotoSim: Top Models, a realistic photography simulator where players shoot portraits in sandbox and mission modes, planned for Steam Early Access in Q2 2027."
+ },
+ "https://www.youxituoluo.com/535159.html": {
+  "zh_title": "海外厂商“抄”中国小游戏“作业”？登顶全球100多个手游市场",
+  "zh_oneliner": "堆叠寻物游戏《Tdiy Room》借鉴中国小游戏玩法后迅速走红海外，短时间内冲进一百多个国家和地区的 iOS 下载榜前列。",
+  "en_title": "Did an Overseas Studio Copy a Chinese Mini-Game Formula? It Topped Mobile Charts in Over 100 Markets",
+  "en_oneliner": "Stacking hidden-object game Tdiy Room borrowed a Chinese mini-game formula and quickly surged overseas, reaching the top of iOS download charts across more than 100 markets."
+ },
+ "https://www.pcgamer.com/games/rpg/exodus-guide": {
+  "zh_title": "《Exodus》已知信息汇总：前《质量效应》开发者打造的太空 RPG",
+  "zh_oneliner": "PC Gamer 汇总了前《质量效应》开发者新作太空 RPG《Exodus》的已知细节，涵盖其太空歌剧设定与主要看点。",
+  "en_title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+  "en_oneliner": "PC Gamer rounds up what is known about Exodus, the space RPG from former Mass Effect developers, including its space-opera premise and headline features."
+ },
+ "https://dev.to/nandan_das_369/orinide-131-is-here-better-3d-games-swipe-camera-and-it-still-runs-on-your-phone-4l3": {
+  "zh_title": "OrinIDE 1.3.1 发布：更好的 3D 游戏与滑动相机，依然能在手机上运行",
+  "zh_oneliner": "手机端开发工具 OrinIDE 更新至 1.3.1，改进 3D 游戏画面、加入滑动相机并修复影响游玩的多个问题。",
+  "en_title": "🚀 OrinIDE 1.3.1 is here: better 3D games, swipe camera, and it still runs on your phone",
+  "en_oneliner": "Mobile development tool OrinIDE reaches version 1.3.1 with better-looking 3D games, a swipe camera, and fixes for bugs that made games hard to play."
  }
 }
