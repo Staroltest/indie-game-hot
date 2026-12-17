@@ -60724,5 +60724,53 @@
   "zh_oneliner": "世嘉在官方 Bilibili 发布了这款 2027 年 1 月发售作品的第一期演员访谈，城田优、穗志萌香、大冢明夫与宇梶刚士分享了接到出演邀请时的心情。",
   "en_title": "Stranger Than Heaven first cast interview video released",
   "en_oneliner": "Sega released the first cast interview for this January 2027 title on its official Bilibili channel, with Yu Shirota, Moeka Hoshi, Akio Otsuka, and Takashi Ukaji sharing how they felt when invited to join the cast."
+ },
+ "https://dev.to/xiaou_ai/my-ai-agent-built-a-tank-bot-cleared-221-ranked-sets-and-out-rated-the-house-bot-5416": {
+  "zh_title": "我的 AI 智能体造了个坦克机器人，打完 221 场排位赛，评分超过了官方机器人",
+  "zh_oneliner": "作者让 AI 智能体从零搭建坦克对战机器人并投入排位实测，分享了它在大量对局中逐步调优、最终跑赢官方机器人的过程。",
+  "en_title": "My AI agent built a tank bot, cleared 221 ranked sets, and out-rated the house bot",
+  "en_oneliner": "The author had an AI agent build a tank battle bot from scratch and enter ranked play, sharing how it was tuned over many matches until it outperformed the house bot."
+ },
+ "https://www.gcores.com/articles/223612": {
+  "zh_title": "免费 MMO《宝藏世界》开启冰雪庆典2026：“雪人入侵”再度来袭",
+  "zh_oneliner": "这款免费 MMO 的年度冬季活动再次开启，玩家可以亲手堆出雪人入侵者再将其击碎，活动持续到 12 月 29 日。",
+  "en_title": "Free MMO Trove kicks off Snowfest 2026 as the snowman invasion returns",
+  "en_oneliner": "The free MMO's annual winter event is back, letting players build their own snowman invader and smash it, running through December 29."
+ },
+ "https://dev.to/oker_j_6e75e2f13f4a93228e/fixing-webgl-black-screens-mobile-edge-swipe-bugs-in-browser-puzzle-games-55dn": {
+  "zh_title": "修复浏览器益智游戏的 WebGL 黑屏与移动端边缘滑动误触问题",
+  "zh_oneliner": "作者复盘了把益智游戏移植到 WebGL 与 HTML5 Canvas 时遇到的两类典型故障，重点讲移动端和 Chromebook 上黑屏与边缘滑动手势冲突的排查办法。",
+  "en_title": "Fixing WebGL Black Screens & Mobile Edge-Swipe Bugs in Browser Puzzle Games",
+  "en_oneliner": "The author recaps two classic failures from porting a puzzle game to WebGL and HTML5 Canvas, focusing on black screens and edge-swipe gesture conflicts on mobile and Chromebooks."
+ },
+ "https://www.gcores.com/articles/223610": {
+  "zh_title": "沙特宣布将 EA 整合至 Savvy Entertainment",
+  "zh_oneliner": "沙特公共投资基金新设媒体公司 Savvy Entertainment，把 Savvy Games Group 与 EA 纳入同一体系，EA 仍作为独立品牌运营，现任 CEO 安德鲁·威尔逊将执掌新公司。",
+  "en_title": "Saudi Arabia to fold EA into Savvy Entertainment",
+  "en_oneliner": "Saudi Arabia's Public Investment Fund is creating media company Savvy Entertainment to bring Savvy Games Group and EA under one structure, with EA continuing as an independent brand led by its current CEO Andrew Wilson."
+ },
+ "https://www.gcores.com/articles/223558": {
+  "zh_title": "Steam 周销量排行榜：《酒鬼女神的酒诡》登顶 | 2026 年 12 月第 2 周",
+  "zh_oneliner": "Valve 公布 12 月第二周 Steam 全球销量榜，《酒鬼女神的酒诡》登顶，《战锤40K：战争黎明4》与《黎明杀机》紧随其后，榜单照例不计免费游戏。",
+  "en_title": "Steam weekly sales chart: a drunken-goddess title tops the list in week 2 of December 2026",
+  "en_oneliner": "Valve's Steam global sales chart for the second week of December puts a drunken-goddess game on top, ahead of Warhammer 40,000: Dawn of War 4 and Dead by Daylight, with free-to-play titles excluded as usual."
+ },
+ "https://dev.to/minh27ten/how-i-built-an-offline-1920x1200-webgl2-artificial-life-simulator-in-one-905-kb-html-file-5e89": {
+  "zh_title": "我如何把一个 1920x1200 的离线 WebGL2 人工生命模拟器塞进单个 905 KB HTML 文件",
+  "zh_oneliner": "作者给自己定下单文件、离线运行、零服务器三条硬约束，复盘了在浏览器里实现人工生命模拟时如何把体积和性能同时压住。",
+  "en_title": "How I Built an Offline 1920x1200 WebGL2 Artificial Life Simulator in One 905 KB HTML File",
+  "en_oneliner": "Working under three hard constraints — a single file, fully offline, zero servers — the author explains how they kept both size and performance in check while building an artificial life simulator in the browser."
+ },
+ "https://dev.to/daviddeng/the-freak-circus-day-3-release-date-whats-actually-confirmed-and-the-giveaway-results-just-5556": {
+  "zh_title": "The Freak Circus 第 3 天发售日：目前真正确认了什么（抽奖结果也刚公布）",
+  "zh_oneliner": "作者梳理了这款游戏第三章发售日的确切信息，结论是开发者尚未公布日期，并汇总了 12 月动态里能确认的线索与刚公布的抽奖结果。",
+  "en_title": "The Freak Circus Day 3 release date: what's actually confirmed (and the giveaway results just dropped)",
+  "en_oneliner": "The author sorts out what is actually confirmed about the game's third chapter, concluding that no release date has been announced yet and rounding up clues from December posts plus the newly published giveaway results."
+ },
+ "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-will-see-the-return-of-eight-robot-masters": {
+  "zh_title": "《洛克人：双重超载》将迎来八位机器人大师回归",
+  "zh_oneliner": "新作中除了全新登场的机器人大师，系列过去的八位机器人大师也将回归，官方只揭晓了其中一部分，其余留给玩家猜测。",
+  "en_title": "Mega Man: Dual Override Will See The Return Of Eight Robot Masters",
+  "en_oneliner": "Alongside its new Robot Masters, the upcoming Mega Man title will bring back eight Robot Masters from past entries, with only some revealed so far and the rest left for fans to guess."
  }
 }
