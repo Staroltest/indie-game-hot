@@ -62098,5 +62098,101 @@
   "zh_oneliner": "这款游戏里你要在 30 秒内把 100 只羊赶进羊圈，每局操作会被保留，下一局以另一只狗的形式在你身边重放。",
   "en_title": "Replays that stay exact: a herding game where your old runs come back as dogs",
   "en_oneliner": "In this game you have 30 seconds to push 100 sheep into a fold, and each run is kept and replayed beside you next round as one more dog."
+ },
+ "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year": {
+  "zh_title": "提醒：今年仍可为你喜欢的 Switch 1 与 Switch 2 游戏打分",
+  "zh_oneliner": "Nintendo Life 提醒读者仍可为 2026 年的 Switch 游戏打分，这些评分将影响下周公布的读者年度游戏榜单。",
+  "en_title": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+  "en_oneliner": "Nintendo Life reminds readers they can still rate 2026 Switch games, with those scores shaping next week's reader-ranked game of the year list."
+ },
+ "https://dev.to/alban_pasquelin_bcc1e7ada/how-i-made-a-2-km-city-street-run-in-a-browser-tab-with-webgpu-6nl": {
+  "zh_title": "我如何用 WebGPU 让一条 2 公里长的城市街道在浏览器标签页里跑起来",
+  "zh_oneliner": "独立开发者 Alban 分享其用 TypeScript 与 Rust 打造的 Trillion3D WebGPU 引擎，如何解决在浏览器中渲染长距离城市街道的问题。",
+  "en_title": "How I made a 2 km city street run in a browser tab with WebGPU",
+  "en_oneliner": "Solo developer Alban explains how Trillion3D, a WebGPU engine built with TypeScript and Rust, tackles rendering a long city street in the browser."
+ },
+ "https://dev.to/quirkytranslators/ewok-translator-ewokese-explained-37g8": {
+  "zh_title": "Ewok 翻译器：解读 Ewokese 语言",
+  "zh_oneliner": "文章探讨虚构语言为何显得真实，并以只有数百个有据可查词汇的 Ewokese 为例，说明翻译工具如何处理这种语言。",
+  "en_title": "Ewok Translator: Ewokese Explained",
+  "en_oneliner": "The post explores what makes a fictional language feel real, using Ewokese and its few hundred documented words to show how a translator handles it."
+ },
+ "https://dev.to/vshandev/how-to-build-clean-minecraft-circles-ovals-spheres-domes-without-guessing-2026-pixel-circle-3175": {
+  "zh_title": "如何不用靠猜就搭出整洁的 Minecraft 圆形、椭圆、球体与穹顶（2026 像素圆指南）",
+  "zh_oneliner": "这份指南针对在 Minecraft 中靠目测搭曲线容易走样的问题，给出塔楼、灯塔与穹顶等结构的像素圆搭建方法。",
+  "en_title": "How to Build Clean Minecraft Circles, Ovals, Spheres & Domes Without Guessing (2026 Pixel Circle Guide)",
+  "en_oneliner": "This guide tackles how eyeballing curves in Minecraft quickly goes wrong, offering pixel-circle methods for towers, lighthouses and domes."
+ },
+ "https://dev.to/inkandchoice/pricing-the-paywall-in-a-generative-game-when-every-free-generation-costs-you-money-195n": {
+  "zh_title": "为生成式游戏的付费墙定价：当每次免费生成都要花钱时",
+  "zh_oneliner": "文章指出免费游戏通常假设免费用户的边际成本近乎为零，但生成式游戏的免费体验本身就会持续产生真实成本，定价逻辑因此完全不同。",
+  "en_title": "\"Pricing the paywall in a generative game when every free generation costs you money\"",
+  "en_oneliner": "The post argues free-to-play assumes a free user costs almost nothing, while generative games make the free experience itself carry real ongoing costs."
+ },
+ "https://www.nintendolife.com/news/2026/12/we-cant-thank-you-enough-queens-domain-speeds-past-yet-another-sales-milestone": {
+  "zh_title": "“感激不尽”——《Queen's Domain》销量再破一个里程碑",
+  "zh_oneliner": "Freshly Baked 开发的第一人称类 King's Field 游戏《Queen's Domain》自 10 月下旬走红后，销量又跨过了一个新里程碑。",
+  "en_title": "\"We Can't Thank You Enough\" - Queen's Domain Speeds Past Yet Another Sales Milestone",
+  "en_oneliner": "Freshly Baked's first-person King's Field-like Queen's Domain, a breakout since late October, has passed yet another sales milestone."
+ },
+ "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected": {
+  "zh_title": "《Thief VR》开发商进入破产管理：收入仅 10 万英镑，远低于预期的 200 万英镑",
+  "zh_oneliner": "Maze Theory Limited 在收入远不及预期后进入破产管理，其业务与资产以 4 万英镑售予另一家同名公司。",
+  "en_title": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected",
+  "en_oneliner": "Maze Theory Limited entered administration after revenue fell far short of expectations, with its business and assets sold for £40,000 to another company of the same name."
+ },
+ "https://80.lv/articles/bungie-will-add-a-free-to-play-starter-edition-for-marathon-in-march-2027": {
+  "zh_title": "Bungie 将于 2027 年 3 月为《Marathon》推出免费入门版",
+  "zh_oneliner": "Bungie 在 Symbiosis Open Play Week 结束时宣布，将为《Marathon》推出免费入门版。",
+  "en_title": "Bungie Will Add a Free-to-Play Starter Edition for Marathon in March 2027",
+  "en_oneliner": "Bungie announced at the end of the Symbiosis Open Play Week that Marathon will get a free-to-play starter edition."
+ },
+ "https://aws.amazon.com/blogs/gametech/sizing-lore-on-aws-what-it-costs-and-how-it-scales": {
+  "zh_title": "在 AWS 上为 Lore 定规模：成本几何、如何扩展",
+  "zh_oneliner": "AWS GameTech 拆解在 AWS 上运行 Epic Games 的 Lore 的成本与扩展方式，并按小、中、大型工作室给出基准规模指南与月成本估算。",
+  "en_title": "Sizing Lore on AWS: What it costs and how it scales",
+  "en_oneliner": "AWS GameTech breaks down the cost and scaling of running Epic Games' Lore on AWS, with benchmarked sizing guidance and monthly estimates for small, medium and large studios."
+ },
+ "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california": {
+  "zh_title": "加州两辆卡车后部追回价值逾 2 亿美元的被盗 Nvidia 芯片",
+  "zh_oneliner": "价值超过 2 亿美元的被盗 Nvidia 芯片在加州两辆卡车后部被追回。",
+  "en_title": "Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California",
+  "en_oneliner": "Stolen Nvidia chips worth over $200 million were recovered from the back of two trucks in California."
+ },
+ "https://dev.to/karl_ephrem_439978a6345be/how-i-render-a-pixel-art-3d-steam-locomotive-in-threejs-jhp": {
+  "zh_title": "我如何在 three.js 中渲染一台像素风 3D 蒸汽机车",
+  "zh_oneliner": "作者分享用 three.js 的四个小设置做出粗像素风格机械短视频的方法，最新一期主角是蒸汽机车。",
+  "en_title": "How I render a pixel-art 3D steam locomotive in three.js",
+  "en_oneliner": "The author shares how four small three.js settings create a chunky pixel look for short mechanical videos, most recently a steam locomotive."
+ },
+ "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada": {
+  "zh_title": "Blackbird Interactive 与 CWA Canada 组建工会",
+  "zh_oneliner": "《Hardspace: Shipbreaker》与《Minecraft Legends》的开发商 Blackbird Interactive 完成工会化，部分省份支持率超过九成。",
+  "en_title": "Blackbird Interactive unionizes with CWA Canada",
+  "en_oneliner": "Blackbird Interactive, the studio behind Hardspace: Shipbreaker and Minecraft Legends, has unionized with over 90 percent support in some provinces."
+ },
+ "https://dev.to/simulatedsphere/why-do-games-lag-frame-rate-ping-and-what-actually-causes-it-57p3": {
+  "zh_title": "游戏为什么会卡？帧率、Ping 与真正的原因",
+  "zh_oneliner": "文章拆解“卡”这个词背后的两类不同问题，区分帧率与网络延迟各自的成因。",
+  "en_title": "Why Do Games Lag? Frame Rate, Ping, and What Actually Causes It",
+  "en_oneliner": "The post separates the two different problems hidden under the word lag, distinguishing frame rate issues from network delay."
+ },
+ "https://dev.to/tesserapaper/zero-dependency-sprite-sheet-slicer-maxrects-atlas-packer-in-one-52-kb-html-file-with-a-pure-js-1i3o": {
+  "zh_title": "零依赖精灵图切片与 MaxRects 图集打包工具，塞进一个 52 KB 的 HTML 文件（附纯 JS CRC32 ZIP）",
+  "zh_oneliner": "作者把 2D 游戏常用的精灵图切帧、紧凑图集打包与引擎可读元数据导出，做成了一个零依赖的单文件 HTML 工具。",
+  "en_title": "Zero-Dependency Sprite Sheet Slicer & MaxRects Atlas Packer in One 52 KB HTML File (With a Pure-JS CRC32 ZIP)",
+  "en_oneliner": "The author packed sprite-sheet slicing, tight atlas packing and engine-readable metadata export into a single zero-dependency HTML file for 2D games."
+ },
+ "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026": {
+  "zh_title": "Free Play Days：《Call of Duty: Modern Warfare 4》《NBA 2K27》《Palworld》《Mega Man Legacy Collection 2》等",
+  "zh_oneliner": "Xbox 公布本期 Free Play Days 阵容，包括《NBA 2K27》《Palworld》《ARK: Survival Ascended》与《Stellaris: Console Edition》等游戏。",
+  "en_title": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
+  "en_oneliner": "Xbox announced this round of Free Play Days, including NBA 2K27, Palworld, ARK: Survival Ascended and Stellaris: Console Edition."
+ },
+ "https://dev.to/gogashare/ai-se-bnaayaa-gem-khaan-publish-kren-adhuure-prototype-pr-feedback-paane-kaa-triikaa-171e": {
+  "zh_title": "用 AI 做的游戏该发到哪里？如何为未完成的原型拿到反馈",
+  "zh_oneliner": "运营 Gogashare 的 U.ZU Inc. 介绍如何发布 AI 制作的浏览器游戏原型并收集反馈，并坦承该平台规模尚小、不保证玩家与反馈数量。",
+  "en_title": "Where to publish a game made with AI? How to get feedback on an unfinished prototype",
+  "en_oneliner": "U.ZU Inc., which runs Gogashare, explains how to publish an AI-made browser game prototype for feedback, while noting the platform is still small and guarantees no player or feedback numbers."
  }
 }
