@@ -62602,5 +62602,23 @@
   "zh_oneliner": "据报道，这位《光环》工作室负责人离职后，将由执行制作人 Damon Conn 与运营总监 Angela Hession 接手相关职责。",
   "en_title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
   "en_oneliner": "Hintze is reportedly being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession."
+ },
+ "https://gpuopen.com/learn/illfonic-halloween-the-game-threadripper-fsr": {
+  "zh_title": "IllFonic 谈用 AMD Ryzen Threadripper 与 FSR 打造《Halloween: The Game》",
+  "zh_oneliner": "IllFonic 分享其如何用 Threadripper PRO 构建虚拟机承担各平台版本构建，并接入 FSR 超分辨率与帧生成技术，对关注构建流水线与性能优化的团队有参考价值。",
+  "en_title": "IllFonic on Building Halloween: The Game with AMD Ryzen Threadripper and AMD FSR",
+  "en_oneliner": "IllFonic shares how it uses Threadripper PRO build VMs for every platform build and integrated FSR upscaling and frame generation, a useful reference for teams working on build pipelines and performance."
+ },
+ "https://dev.to/talha_ramzan_3878156fea8c/host-a-pterodactyl-20-panel-and-a-minecraft-server-on-railway-that-sleeps-when-nobody-plays-51he": {
+  "zh_title": "在 Railway 上托管 Pterodactyl 2.0 面板与 Minecraft 服务器（无人游玩时自动休眠）",
+  "zh_oneliner": "作者发布了两个 Railway 一键模板，可快速部署游戏服务器管理面板与 Minecraft Java 服务器，并支持在无人游玩时休眠以节省成本，适合想低成本自建联机服务器的开发者参考。",
+  "en_title": "Host a Pterodactyl 2.0 panel and a Minecraft server on Railway (that sleeps when nobody plays)",
+  "en_oneliner": "The author released two one-click Railway templates for a game server panel and a Minecraft Java server that sleeps when nobody is playing, a handy reference for developers who want low-cost self-hosted multiplayer servers."
+ },
+ "https://dev.to/aheadkit/slackwater-load-the-ship-before-the-tide-turns-blink-to-let-go-4358": {
+  "zh_title": "《Slackwater》：赶在潮汐转向之前装船，靠眨眼松手",
+  "zh_oneliner": "这款为 SmartSpectra SDK 挑战赛开发的实验作品把港口吊机做成摆锤玩法，玩家用呼吸波形与眨眼操控装载，展示了生理信号作为游戏输入的可能性。",
+  "en_title": "Slackwater: load the ship before the tide turns, blink to let go",
+  "en_oneliner": "Built for the SmartSpectra SDK challenge, this experiment turns a harbour crane into a pendulum game controlled by breathing waveform and blinking, showing how physiological signals can work as game input."
  }
 }
