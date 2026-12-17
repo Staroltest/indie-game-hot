@@ -62764,5 +62764,17 @@
   "zh_oneliner": "NEBULAR: Dreadnought Battles 幕后分享，讲如何在 2 GB 内存的 Android 设备上以 60 FPS 跑程序化生成的 3D 轨道设施，并保持零广告 SDK。",
   "en_title": "How We Built a 14.2 MB Pure Java 17 + OpenGL ES 3.0 Space 4X & Real 3D Hyper-Lane Game (Zero Forced",
   "en_oneliner": "A behind-the-scenes look at NEBULAR: Dreadnought Battles, running procedurally generated 3D orbital facilities at 60 FPS on 2 GB RAM Android devices with zero ad SDKs."
+ },
+ "https://gamedev.net/blogs/entry/2298865-chidori-early-build": {
+  "zh_title": "Chidori（早期版本）",
+  "zh_oneliner": "开发者展示 Chidori 技能的早期测试版：闪电在手中凝聚成球，蓄力越久体积与威力越大。",
+  "en_title": "Chidori (Early Build)",
+  "en_oneliner": "A developer shows an early test build of the Chidori skill, where lightning gathers into a ball in hand and grows larger and stronger the longer it is charged."
+ },
+ "https://gamedev.net/blogs/entry/2298866-fifa-16-pc-edition-a-classic-football-experience-that-still-deserves-attention": {
+  "zh_title": "FIFA 16 PC 版——一款仍值得关注的经典足球游戏",
+  "zh_oneliner": "文章回顾 EA Sports 的 FIFA 16 如何靠更讲究站位、时机与团队配合的战术踢法，成为经典足球游戏的代表。",
+  "en_title": "FIFA 16 PC Edition – A Classic Football Experience That Still Deserves Attention",
+  "en_oneliner": "A look back at how EA Sports’ FIFA 16 became a classic football title through tactical play built on positioning, timing and teamwork."
  }
 }
