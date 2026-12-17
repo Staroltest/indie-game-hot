@@ -62560,5 +62560,47 @@
   "zh_oneliner": "Level-5 为本作推出包含内容调整与问题修复的更新，PS5 与 Steam 版先行，Switch 版将稍后跟进。",
   "en_title": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
   "en_oneliner": "Level-5 is rolling out an update with adjustments and bug fixes, arriving first on PS5 and Steam with the Switch versions to follow later."
+ },
+ "https://www.nintendolife.com/features/opinion-dont-let-silksong-dlc-distract-you-from-the-best-metroidvania-of-the-year": {
+  "zh_title": "观点：别让《丝之歌》DLC 抢走今年最佳类银河战士恶魔城的风头",
+  "zh_oneliner": "作者提醒玩家，《空洞骑士：丝之歌》的扩展内容固然出色，但今年还有一款同样值得独立开发者与玩家细看的类银河战士恶魔城作品不应被忽视。",
+  "en_title": "Opinion: Don't Let Silksong DLC Distract You From The Best Metroidvania Of The Year",
+  "en_oneliner": "The author argues that while the Hollow Knight: Silksong expansion is excellent, another standout Metroidvania from this year deserves just as much attention from players and indie developers."
+ },
+ "https://dev.to/gussform/free-multi-engine-stylized-water-caustics-shader-pack-for-godot-4-unity-urp-ue5-webgl-55l": {
+  "zh_title": "免费多引擎风格化水面与焦散着色器包，支持 Godot 4、Unity URP、UE5 与 WebGL",
+  "zh_oneliner": "这套免费资源包为多个主流引擎提供风格化水面与焦散效果，并附浏览器在线演示，方便独立开发者快速评估是否适合自己的项目。",
+  "en_title": "Free + Multi-Engine Stylized Water & Caustics Shader Pack for Godot 4, Unity URP, UE5 & WebGL",
+  "en_oneliner": "This free asset pack brings stylized water and caustics effects to several major engines, with a live browser demo so indie developers can quickly judge whether it fits their project."
+ },
+ "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release": {
+  "zh_title": "《Fell & Sell》登陆主机，带来由玩家反馈驱动的更新",
+  "zh_oneliner": "开发者分享了这款开店题材游戏登陆主机平台的经历，并介绍了根据玩家反馈推进的后续更新，值得关注主机移植与社区运营的独立团队参考。",
+  "en_title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
+  "en_oneliner": "The developer shares how this shopkeeping game reached consoles and how player feedback is shaping its updates, a useful reference for indie teams planning ports and community work."
+ },
+ "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods": {
+  "zh_title": "《GTA 6》登陆 PC 后，我们最想先看到的 10 个模组",
+  "zh_oneliner": "文章盘点了玩家期待在 PC 版上率先出现的模组方向，从解除限制到扩展拍照模式，反映了大型开放世界游戏的模组生态需求。",
+  "en_title": "The first 10 GTA 6 mods we want when it comes to PC",
+  "en_oneliner": "The piece lists the mods players most want to see first on PC, from removed restrictions to an expanded photo mode, reflecting demand in the modding ecosystem for large open-world games."
+ },
+ "https://unity.com/blog/difficulty-and-balancing-in-video-games": {
+  "zh_title": "游戏难度与平衡：到底该改什么",
+  "zh_oneliner": "Unity 官方拆解了难度与平衡背后的具体调节杠杆，帮助开发者准确描述自己游戏里太难或太易的问题出在哪里。",
+  "en_title": "Difficulty and balancing in video games: What to change",
+  "en_oneliner": "Unity breaks down the specific levers behind difficulty and balancing, helping developers pinpoint exactly what feels too hard or too easy in their own game."
+ },
+ "https://unity.com/blog/unity-pipeline-meet-you-where-you-work": {
+  "zh_title": "Unity Pipeline：到你工作的地方与你相遇",
+  "zh_oneliner": "Unity 介绍其 Pipeline 如何与 Unity CLI、插件和资产库配合，让 Claude Code、Codex 等智能体也能参与构建游戏。",
+  "en_title": "Our commitment to meeting you where you work",
+  "en_oneliner": "Unity shows how its Pipeline works with the Unity CLI, plugins and asset library so agents like Claude Code and Codex can help build your game."
+ },
+ "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company": {
+  "zh_title": "报道：Halo Studios 负责人 Pierre Hintze 将离职",
+  "zh_oneliner": "据报道，这位《光环》工作室负责人离职后，将由执行制作人 Damon Conn 与运营总监 Angela Hession 接手相关职责。",
+  "en_title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
+  "en_oneliner": "Hintze is reportedly being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession."
  }
 }
