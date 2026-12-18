@@ -64036,5 +64036,47 @@
   "zh_oneliner": "JiPuzzle作者分享经验：拼图块数越多并不必然越难，真正决定难度的是图案、形状与玩家策略等其他因素。",
   "en_title": "What I learned building a browser jigsaw puzzle: piece count is not difficulty",
   "en_oneliner": "The JiPuzzle author shares a lesson from building a browser jigsaw game: more pieces do not necessarily mean harder puzzles, as image, piece shape and player strategy matter more."
+ },
+ "https://dev.to/flow_labatelier_09712dbf/drop-the-knights-and-tarots-minor-arcana-becomes-a-52-card-deck-card-game-engines-in-typescript-4p9d": {
+  "zh_title": "去掉骑士牌，塔罗小阿卡纳就成了 52 张牌组：用 TypeScript 写卡牌游戏引擎",
+  "zh_oneliner": "作者分享如何用纯 TypeScript 函数承载大贫民、排七与克朗代克接龙等规则，让同一套逻辑能跨平台运行。",
+  "en_title": "Drop the Knights and Tarot's Minor Arcana Becomes a 52-Card Deck: Card Game Engines in TypeScript",
+  "en_oneliner": "The author shares how pure TypeScript functions can carry the rules for Daifugo, Sevens and Klondike solitaire so the same logic runs across platforms."
+ },
+ "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom": {
+  "zh_title": "RGG 工作室负责人称《人中之龙》女性玩家全流失也无妨、只要男性玩家留下来，理由令人费解",
+  "zh_oneliner": "文章质疑横山昌义这番关于女性玩家流失的表态是否被误译，并讨论其对系列受众的潜在影响。",
+  "en_title": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
+  "en_oneliner": "The piece questions whether Masayoshi Yokoyama's remarks about losing female players were mistranslated and discusses what they could mean for the series' audience."
+ },
+ "https://www.pocketgamer.biz/meet-the-winners-of-the-huawei-appgallery-editors-choice-awards-2026": {
+  "zh_title": "认识 2026 年华为 AppGallery 编辑精选奖的获奖作品",
+  "zh_oneliner": "华为公布第七届 AppGallery 编辑精选奖名单，表彰表现突出的手游、应用与商业合作伙伴。",
+  "en_title": "Meet the winners of the HUAWEI AppGallery Editors’ Choice Awards 2026",
+  "en_oneliner": "Huawei has named the winners of its seventh AppGallery Editors' Choice Awards, recognising standout mobile games, apps and commercial partners."
+ },
+ "https://dev.to/jia_liyuan_ea34a53df6db8c/the-spangram-explained-the-one-word-that-unlocks-a-themed-word-search-ibm": {
+  "zh_title": "详解 Spangram：解锁主题找词谜题的那一个关键词",
+  "zh_oneliner": "文章拆解主题找词游戏中贯穿棋盘的主题词如何成为理清剩余字母、推进解谜的关键。",
+  "en_title": "The Spangram, Explained: The One Word That Unlocks a Themed Word Search",
+  "en_oneliner": "The article breaks down how the theme word running through a themed word-search board becomes the key to making sense of the remaining letters and progressing through the puzzle."
+ },
+ "https://80.lv/articles/cartesian-caramel-recreates-spider-verse-s-the-spot-with-geometry-nodes": {
+  "zh_title": "Cartesian Caramel 用 Geometry Nodes 还原《蜘蛛侠：纵横宇宙》中的 Spot",
+  "zh_oneliner": "这篇教程拆解创作者如何借助 Geometry Nodes 复刻该角色标志性的斑点造型。",
+  "en_title": "Cartesian Caramel Recreates Spider-Verse's The Spot With Geometry Nodes",
+  "en_oneliner": "This tutorial walks through how the creator recreated the character's distinctive spotted look with Geometry Nodes."
+ },
+ "https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review": {
+  "zh_title": "2026 年划下了行业未来十年的战线｜年度回顾",
+  "zh_oneliner": "这篇年度回顾梳理过去一年游戏行业的变化，判断哪些事件会在十年后仍被视为转折点。",
+  "en_title": "2026 drew the battle lines for the industry's next decade | Year in Review",
+  "en_oneliner": "This year-in-review surveys the past year in games and asks which events will still look like turning points a decade from now."
+ },
+ "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview": {
+  "zh_title": "《最终幻想 X》25 周年访谈",
+  "zh_oneliner": "PlayStation 博客在《最终幻想 X》登陆 PS2 二十五年之际回顾这款 RPG 在系列中的地位，并通过访谈重温其创作历程。",
+  "en_title": "Final Fantasy X: 25th Anniversary Interview",
+  "en_oneliner": "Twenty-five years after its PlayStation 2 release, the PlayStation Blog revisits Final Fantasy X's place in the RPG series through an anniversary interview."
  }
 }
