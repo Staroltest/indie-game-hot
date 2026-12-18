@@ -64792,5 +64792,23 @@
   "zh_oneliner": "文章介绍在 Unreal Engine 5.9 中用 0.30 灰阶细节光照检查 3D 资产，能暴露普通打光视口截图容易掩盖的材质与接缝缺陷，适合自动化改资产后的验收。",
   "en_title": "Why 0.30 Gray Detail Lighting Catches UE 5.9 Material & Seam Bugs That Lit Screenshots Hide",
   "en_oneliner": "The article shows how 0.30 gray detail lighting in Unreal Engine 5.9 exposes material and seam flaws in 3D assets that ordinary lit viewport screenshots tend to hide, making it useful for checking assets after automated edits."
+ },
+ "https://dev.to/learnmahjong/building-a-free-browser-trainer-to-teach-american-mahjong-by-playing-42fi": {
+  "zh_title": "做一个免费的浏览器练习器，边打边学美式麻将",
+  "zh_oneliner": "作者分享如何做一款免费网页练习工具，让新手通过实际对局逐步熟悉美式麻将的百搭牌、换牌流程与年度牌型卡。",
+  "en_title": "Building a Free Browser Trainer to Teach American Mahjong by Playing",
+  "en_oneliner": "The author shares building a free web trainer that lets beginners learn American mahjong by playing, covering jokers, the Charleston pass, and the yearly hand card."
+ },
+ "https://dev.to/cx858888prog/a-countdown-that-survives-background-tabs-adding-a-5-minute-mode-to-a-word-wheel-game-2gj6": {
+  "zh_title": "让倒计时扛住后台标签页：给单词轮盘游戏加 5 分钟模式",
+  "zh_oneliner": "为提升复玩率，作者给每日九字母单词游戏 Spokeword 新增五分钟挑战模式，并处理浏览器切到后台时计时不准的问题。",
+  "en_title": "A countdown that survives background tabs: adding a 5-minute mode to a word wheel game",
+  "en_oneliner": "To boost replay, the author added a five-minute challenge mode to the daily nine-letter word game Spokeword and fixed timer drift when the browser tab goes to the background."
+ },
+ "https://dev.to/_1632d47f08cb745f873df/why-flagship-webgl-io-games-block-third-party-iframes-coopcoep-csp-frame-ancestors--362g": {
+  "zh_title": "为什么头部 WebGL 与 .io 游戏封锁第三方 iframe：COOP/COEP、CSP frame-ancestors 与不对称 Bento CSS",
+  "zh_oneliner": "文章拆解 Three.js、Godot 4 与竞技 .io 网页游戏常用的跨源隔离与嵌入限制，说明这些响应头如何影响第三方 iframe 集成。",
+  "en_title": "Why Flagship WebGL & .io Games Block Third-Party Iframes (COOP/COEP, CSP frame-ancestors & Asymmetric Bento CSS)",
+  "en_oneliner": "The article breaks down the cross-origin isolation and embedding restrictions used by Three.js, Godot 4, and competitive .io web games, and how those headers affect third-party iframe integration."
  }
 }
