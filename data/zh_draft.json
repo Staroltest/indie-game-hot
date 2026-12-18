@@ -64480,5 +64480,35 @@
   "zh_oneliner": "Red Barrels 的恐怖游戏《逃生》将搬上大银幕，合作方包括 Zach Cregger 版《生化危机》电影的制片人以及《8 号出口》的发行方。",
   "en_title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
   "en_oneliner": "Red Barrels' horror game Outlast is heading to the big screen, in a partnership involving the producer of Zach Cregger's Resident Evil film and the distributor of Exit 8."
+ },
+ "https://indiegamereviewer.com/rubinite-review-dance-of-death": {
+  "zh_title": "Rubinite 评测：与死亡共舞的 Boss 战",
+  "zh_oneliner": "评测认为这款以 Boss 战为核心的作品节奏如舞蹈般讲究时机，考验耐心，也奖励熟练操作。",
+  "en_title": "Rubinite Review – Dance of Death",
+  "en_oneliner": "The review praises this boss-focused game for dance-like combat timing that tests patience and rewards skillful play."
+ },
+ "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them": {
+  "zh_title": "CD Projekt：《巫师 4》将加入全新怪物，旧怪物也会重新设计",
+  "zh_oneliner": "开发团队表示正全面打磨怪物外观与新种类，目标是让玩家更沉浸于职业猎魔人的体验。",
+  "en_title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
+  "en_oneliner": "The team says it is giving monsters a full visual pass and adding new types to deepen the professional monster-hunter fantasy."
+ },
+ "https://dev.to/hacksgr/baldurs-gate-ii-the-exhausting-effort-behind-a-gaming-legend-3h8g": {
+  "zh_title": "《博德之门 II》：一款传奇背后的高强度开发",
+  "zh_oneliner": "文章回顾 BioWare 在不到 18 个月内赶工完成这款经典 CRPG 的过程，以及发行方介入砍内容、立规矩的幕后故事。",
+  "en_title": "Baldur's Gate II: The Exhausting Effort Behind a Gaming Legend",
+  "en_oneliner": "A look back at how BioWare built the classic CRPG in under 18 months amid crunch, publisher intervention, and content cuts."
+ },
+ "https://www.pocketgamer.biz/ea-and-savvys-future-creator-concerns-over-roblox-ads-and-spyke-games-recipe-for-repeat-success-week-in-views": {
+  "zh_title": "EA 与 Savvy 的未来、Roblox 广告引发创作者担忧、Spyke Games 的连环成功秘诀 | Week in Views",
+  "zh_oneliner": "PocketGamer.biz 本周专栏复盘三件行业大事：EA 与 Savvy 的走向、Roblox 广告争议，以及 Spyke Games 持续做成爆款的方法。",
+  "en_title": "EA and Savvy's future, creator concerns over Roblox ads and Spyke Games' recipe for repeat success | Week in Views",
+  "en_oneliner": "PocketGamer.biz revisits the week's big stories, from EA and Savvy to Roblox ad concerns and Spyke Games' repeat-success formula."
+ },
+ "https://dev.to/porepopclinic/making-asynchronous-browser-game-challenges-fair-with-seeded-layouts-2bkd": {
+  "zh_title": "用种子布局让异步浏览器游戏挑战更公平",
+  "zh_oneliner": "开发者分享如何用固定种子锁定关卡布局，让朋友在完全相同的 60 秒回合条件下比拼分数。",
+  "en_title": "Making asynchronous browser-game challenges fair with seeded layouts",
+  "en_oneliner": "A developer explains using seeded layouts so friends can compete on the exact same 60-second round conditions."
  }
 }
