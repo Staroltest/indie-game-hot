@@ -63400,5 +63400,29 @@
   "zh_oneliner": "Daniel Vogel认为，只要设计清晰、基础设施现成并有试玩反馈，小团队用三到四个月就可能交付一款同类规模的作品。",
   "en_title": "Epic COO Outlines How AI Could Make a GTA-Style Game in Months",
   "en_oneliner": "Daniel Vogel argues that with a clear design, ready infrastructure, and playtester feedback, a small team could ship a game of that scale in three to four months."
+ },
+ "https://forum.cocos.org/t/topic/178466": {
+  "zh_title": "现阶段 AI",
+  "zh_oneliner": "一位 Cocos 开发者反思 AI 辅助写代码、做插件之后，真正的突破应来自想法本身而非跟风复刻。",
+  "en_title": "AI at this stage",
+  "en_oneliner": "A Cocos developer reflects that after AI-assisted coding and plugins, the real breakthrough should come from the idea itself rather than copying others."
+ },
+ "https://dev.to/mechafrontier/the-replay-knew-who-won-260-frames-before-the-viewer-did-2a22": {
+  "zh_title": "回放比观众提前 260 帧就知道谁赢了",
+  "zh_oneliner": "开发者复盘回放日志如何提前剧透战斗结果，探讨把判定信息叠到视频上时的时序处理。",
+  "en_title": "The replay knew who won 260 frames before the viewer did",
+  "en_oneliner": "A developer examines how replay logs can reveal a fight's outcome early, and how to handle timing when overlaying results on video."
+ },
+ "https://www.indiedb.com/games/irsen/news/devblog-44-saving-and-loading-a-procedural-roguelite": {
+  "zh_title": "开发日志 #44：程序化 Roguelite 的存档与读档",
+  "zh_oneliner": "IRSEN 开发日志第 44 期，介绍其程序化世界存档系统的实现思路。",
+  "en_title": "Devblog #44. Saving and Loading a Procedural Roguelite",
+  "en_oneliner": "IRSEN devblog #44 outlines how the save system works for its procedural world."
+ },
+ "https://dev.to/lnyqf/i-shipped-an-html5-puzzle-game-to-playgama-qualification-numbers-and-a-free-traffic-lever-2hdc": {
+  "zh_title": "我把一款 HTML5 益智游戏上架 Playgama：资格期数据与免费流量杠杆",
+  "zh_oneliner": "作者分享 HTML5 益智游戏在 Playgama 资格期的播放与广告指标，以及可用的免费曝光手段。",
+  "en_title": "I shipped an HTML5 puzzle game to Playgama — qualification numbers and a free traffic lever",
+  "en_oneliner": "The author shares qualification-period play and ad metrics for an HTML5 puzzle game on Playgama, plus free exposure levers to try."
  }
 }
