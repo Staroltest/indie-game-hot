@@ -62872,5 +62872,77 @@
   "zh_oneliner": "《s&box》改为免费游玩并回归沙盒玩法，插件与 Steam 创意工坊同步恢复，团队称重心已从做引擎转回打磨游戏本身的体验。",
   "en_title": "s&box goes free-to-play with a renewed focus on the game experience",
   "en_oneliner": "s&box is now free to play and back to its sandbox roots, with addons and the Steam Workshop restored as the team shifts focus from engine work to the game experience itself."
+ },
+ "https://www.gcores.com/articles/223660": {
+  "zh_title": "《警察模拟器》公开费尔蒙特市风貌预告片",
+  "zh_oneliner": "astragon Entertainment 与 GRIP Studios 放出城市风貌预告，展示以美国东海岸大城市为蓝本的费尔蒙特市三大城区及其街区地标，可作开放世界城市构建的参考。",
+  "en_title": "Police Simulator trailer tours the city of Fairmont",
+  "en_oneliner": "astragon Entertainment and GRIP Studios released a city trailer showcasing Fairmont, modeled on major US East Coast cities, with its three districts and neighborhood landmarks — a useful reference for open-world city building."
+ },
+ "https://www.gcores.com/articles/223656": {
+  "zh_title": "美国民俗恐怖惊悚游戏《血色鹿影》将于1月19日凌晨发售",
+  "zh_oneliner": "Daedalic Entertainment 与 One O One Games 定档民俗恐怖游戏《血色鹿影》于 2027 年 1 月 19 日发售，同步开启预购并在 Steam 放出 PC 试玩版。",
+  "en_title": "American folk-horror thriller 《血色鹿影》 launches on January 19",
+  "en_oneliner": "Daedalic Entertainment and One O One Games dated their folk-horror game 《血色鹿影》 for January 19, 2027, opening pre-orders alongside a PC demo on Steam."
+ },
+ "https://dev.to/tristan942/-5a58": {
+  "zh_title": "《It Hears You》：用真实心跳学习玩家恐惧的恐怖游戏",
+  "zh_oneliner": "开发者 Tristan Havel 投稿 Presage SmartSpectra SDK 挑战赛，恐怖游戏《It Hears You》读取玩家的真实心跳来判断什么最吓人，并据此调整惊吓内容。",
+  "en_title": "It Hears You: a horror game that learns what scares you from your real heartbeat",
+  "en_oneliner": "Developer Tristan Havel's Presage SmartSpectra SDK challenge entry It Hears You reads the player's real heartbeat to learn what scares them most and adapts its scares accordingly."
+ },
+ "https://www.gameres.com/901203939.html": {
+  "zh_title": "把荒芜修回生机，浅述焕新主题游戏的多重体验",
+  "zh_oneliner": "以《绿意新生》为核心案例，拆解“把荒芜修回生机”这一焕新主题游戏的玩法设计与多重体验层次，并梳理同类产品所在的赛道格局。",
+  "en_title": "Restoring barren land to life: the many layers of renewal-themed games",
+  "en_oneliner": "Using 《绿意新生》 as the central case, this piece breaks down the gameplay design and layered experience of renewal-themed games about restoring barren land, and maps the niche they compete in."
+ },
+ "https://www.gameres.com/901203938.html": {
+  "zh_title": "游戏数值设计：资深数值策划的底层思考",
+  "zh_oneliner": "资深数值策划分享底层方法论，涵盖数值设计的奥卡姆剃刀原则与体验核心逻辑，以及 MMO 成长数值的架构搭建与时间管理方法。",
+  "en_title": "Game numbers design: a veteran systems designer's foundational thinking",
+  "en_oneliner": "A veteran systems designer shares foundational methodology covering Occam's razor in numbers design, the core logic of numerical experience, and how to architect MMO progression numbers and manage time."
+ },
+ "https://www.gcores.com/articles/223663": {
+  "zh_title": "《星际公民》衍生单机游戏《42中队》将于27年6月30日发售",
+  "zh_oneliner": "Cloud Imperium Games 打造的《星际公民》衍生单机游戏《42中队》定档 2027 年 6 月 30 日，玩家将以 UEE 海军新兵身份展开电影感的单人太空冒险。",
+  "en_title": "Star Citizen spin-off Squadron 42 launches June 30, 2027",
+  "en_oneliner": "Cloud Imperium Games' Star Citizen spin-off Squadron 42 is dated for June 30, 2027, casting the player as a UEE Navy recruit in a cinematic single-player space adventure."
+ },
+ "http://www.gamelook.com.cn/2026/12/608907": {
+  "zh_title": "腾讯、莉莉丝相继入股前《梦幻西游》主策划戴彦祺创业公司",
+  "zh_oneliner": "腾讯与莉莉丝相继入股前《梦幻西游》主策划戴彦祺创办的广州肥啾科技有限公司，分别持有 6% 和 4% 的股份。",
+  "en_title": "Tencent and Lilith take stakes in former Fantasy Westward Journey lead designer's startup",
+  "en_oneliner": "Tencent and Lilith have taken 6% and 4% stakes respectively in Guangzhou Feijiu Technology, the startup founded by former Fantasy Westward Journey lead designer Dai Yanqi."
+ },
+ "http://www.gamelook.com.cn/2026/12/608896": {
+  "zh_title": "鹰角党委书记董骁:《明日方舟:终末地》如何科技赋能国风之美？",
+  "zh_oneliner": "鹰角党委书记董骁在中国游戏产业年会上分享《明日方舟：终末地》如何以科技赋能国风之美，谈技术驱动下的游戏文化创新表达。",
+  "en_title": "Hypergryph's Dong Xiao: how Arknights: Endfield uses technology to elevate Chinese aesthetics",
+  "en_oneliner": "At the China Game Industry Annual Conference, Hypergryph's Dong Xiao shared how Arknights: Endfield uses technology to elevate Chinese-style aesthetics and drive cultural innovation in games."
+ },
+ "https://dev.to/darrellbest/godot-4-enemy-state-machine-tutorial-reusable-state-and-statemachine-nodes-with-idle-patrol-231b": {
+  "zh_title": "Godot 4 敌人状态机教程：可复用的 State 与 StateMachine 节点，含待机、巡逻、追击、攻击、受伤与击退",
+  "zh_oneliner": "教程用可复用的 State 与 StateMachine 节点替代一长串 if 与 match，搭建包含待机、巡逻、追击、攻击、受伤与击退的敌人行为状态机。",
+  "en_title": "Godot 4 enemy state machine tutorial: reusable State and StateMachine nodes with idle, patrol, chase, attack, hurt and knockback",
+  "en_oneliner": "This tutorial replaces one long script of if and match statements with reusable State and StateMachine nodes to build enemy behavior covering idle, patrol, chase, attack, hurt and knockback."
+ },
+ "https://dev.to/darrellbest/godot-4-inventory-tutorial-grid-inventory-and-hotbar-with-stack-splitting-drag-and-drop-and-json-em0": {
+  "zh_title": "Godot 4 背包教程：网格背包与快捷栏，含堆叠拆分、拖放与 JSON 存读档",
+  "zh_oneliner": "教程实现网格背包与快捷栏，处理物品堆叠拆分、同类合并与拖放交互，并用 JSON 保存和读取背包数据。",
+  "en_title": "Godot 4 inventory tutorial: grid inventory and hotbar with stack splitting, drag and drop, and JSON save and load",
+  "en_oneliner": "This tutorial builds a grid inventory and hotbar handling stack splitting, merging, and drag-and-drop, with JSON save and load for the inventory data."
+ },
+ "https://dev.to/darrellbest/godot-4-settings-menu-tutorial-real-silence-volume-sliders-mute-toggles-key-rebinding-and-42e9": {
+  "zh_title": "Godot 4 设置菜单教程：真静音音量滑杆、静音开关、按键重绑定与 ConfigFile 存读",
+  "zh_oneliner": "教程做一个靠谱的设置菜单：音量滑到零真静音、静音开关记住原音量、按键重绑定防冲突，并用 ConfigFile 保存和读取设置。",
+  "en_title": "Godot 4 settings menu tutorial: real-silence volume sliders, mute toggles, key rebinding and ConfigFile save and load",
+  "en_oneliner": "This tutorial builds a settings menu that behaves: volume sliders that reach real silence, mute toggles that remember the level, conflict-safe key rebinding, and ConfigFile save and load."
+ },
+ "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm": {
+  "zh_title": "Rayman 进《任天堂明星大乱斗》？系列品牌制作人表示完全理解粉丝的热情",
+  "zh_oneliner": "Rayman 系列品牌制作人回应粉丝希望 Rayman 加入《任天堂明星大乱斗》的呼声，表示完全理解这份热情。",
+  "en_title": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
+  "en_oneliner": "The Rayman series brand producer responded to fans hoping Rayman joins Super Smash Bros., saying they completely understand the enthusiasm."
  }
 }
