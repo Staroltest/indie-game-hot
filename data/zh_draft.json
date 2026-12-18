@@ -62818,5 +62818,35 @@
   "zh_oneliner": "Fellow Traveller 公布文字角色扮演游戏《Roadless》，由《Roadwarden》作者打造，灵感来自经典桌面奇幻冒险，核心是选择、后果与妥协。",
   "en_title": "Roadless",
   "en_oneliner": "Fellow Traveller announces Roadless, a text-based roleplaying game from the creator of Roadwarden, inspired by classic tabletop fantasy adventures and built around choice, consequence and compromise."
+ },
+ "https://www.gcores.com/articles/223666": {
+  "zh_title": "华丽枪战动作游戏《GUNGRAVE G.O.R.E: BLOOD HEAT》2027年3月25日发售",
+  "zh_oneliner": "世嘉将联合发行 IGGYMOB 的枪战动作游戏《GUNGRAVE G.O.R.E: BLOOD HEAT》，2027 年 3 月 25 日登陆 PS5 与 Steam，其联合发行与档期安排可供参考。",
+  "en_title": "Stylish gun-action game GUNGRAVE G.O.R.E: BLOOD HEAT launches March 25, 2027",
+  "en_oneliner": "Sega will co-publish IGGYMOB's gun-action game GUNGRAVE G.O.R.E: BLOOD HEAT on PS5 and Steam on March 25, 2027, a useful reference for co-publishing deals and release timing."
+ },
+ "https://www.indiedb.com/games/yatai-master-fukuoka-street-food/news/the-final-stretch-assistants-boosters-challenges-and-auctions": {
+  "zh_title": "《Yatai Master》发售前冲刺：助手、加速道具、挑战与鱼市拍卖",
+  "zh_oneliner": "福冈街头小吃经营游戏《Yatai Master》临近发售，开发者详解新手助手、食材品质提示、加速道具、挑剔顾客挑战与鱼市拍卖等收尾打磨。",
+  "en_title": "The final stretch: assistants, boosters, challenges and auctions",
+  "en_oneliner": "Fukuoka street-food sim Yatai Master is in its final stretch before launch, with the developer detailing helper assistants, clearer ingredient quality, boosters, picky-customer challenges and fish auctions."
+ },
+ "https://dev.to/y1uda/ctrlz-is-not-enough-building-checkpoints-for-ai-edits-in-the-godot-editor-3ibk": {
+  "zh_title": "Ctrl+Z 不够用：为 Godot 编辑器里的 AI 修改做检查点",
+  "zh_oneliner": "Godot MCP Pro 作者复盘 1.25 版的 AI 编辑检查点功能，讲清让 AI 在 Godot 编辑器内的改动可安全回退的难点。",
+  "en_title": "Ctrl+Z is not enough: building checkpoints for AI edits in the Godot editor",
+  "en_oneliner": "The maker of Godot MCP Pro breaks down the AI-edit checkpoint feature in version 1.25 and what made safe rollback of AI changes inside the Godot editor hard to build."
+ },
+ "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale": {
+  "zh_title": "Steam 冬季特卖里 6 款被低估、值得入手的游戏",
+  "zh_oneliner": "PC Gamer 盘点 Steam 冬季特卖中容易被错过的六款游戏，对独立开发者观察特卖期间的曝光与媒体选品角度有参考价值。",
+  "en_title": "6 underappreciated games to buy in the Steam Winter Sale",
+  "en_oneliner": "PC Gamer rounds up six easily overlooked games in the Steam Winter Sale, a useful look at sale-season visibility and how media picks standouts for indie developers."
+ },
+ "https://aftermath.site/xqc-asmongold-ai-vibecoding-twitch-kick": {
+  "zh_title": "两位争议主播在 Twitch 上直播用 AI 编程做游戏",
+  "zh_oneliner": "Aftermath 记录 xQc 与 Asmongold 直播用 AI 氛围编程做游戏的闹剧，折射出 AI 做游戏话题被流量化的另一面。",
+  "en_title": "The Worst People You’ve Heard Of Are Giving Themselves AI Psychosis Live On Twitch",
+  "en_oneliner": "Aftermath covers xQc and Asmongold livestreaming AI vibe-coding game development, a look at how AI game-making is turning into stream spectacle."
  }
 }
