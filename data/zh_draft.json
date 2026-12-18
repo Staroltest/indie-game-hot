@@ -63328,5 +63328,29 @@
   "zh_oneliner": "团队分享在没有 Vite 等打包工具的纯 HTML5 游戏里做多语言的办法，绕开主流本地化方案对构建管线的默认假设。",
   "en_title": "How We Added Zero-Bloat Sync i18n to a 100-Day No-Bundler HTML5 Merge Game",
   "en_oneliner": "The team explains how they added localization to a plain HTML5 game with no bundler, sidestepping the build-pipeline assumptions behind most web game i18n guides."
+ },
+ "https://forum.cocos.org/t/topic/178465": {
+  "zh_title": "AI 造假能力确实牛逼",
+  "zh_oneliner": "一位 Cocos 开发者分享用 AI 在不支持光照与动画的条件下做出以假乱真视觉效果的尝试，并附上 macOS 体验包供同行试玩。",
+  "en_title": "AI fakery is genuinely impressive",
+  "en_oneliner": "A Cocos developer shares how AI helped fake convincing visuals without lighting or animation support, with a macOS demo build for peers to try."
+ },
+ "https://dev.to/quady3d-ai/what-survives-the-export-checking-ai-generated-3d-assets-across-stl-3mf-gltf-and-fbx-3lpi": {
+  "zh_title": "导出后还剩下什么？核查 AI 生成 3D 资产在 STL、3MF、glTF 与 FBX 之间的损耗",
+  "zh_oneliner": "文章逐项对比四种常见导出格式对几何、UV、材质、层级与单位的保留情况，提醒开发者导出后逐项核查，别把能打开当成资产完好。",
+  "en_title": "What survives the export? Checking AI-generated 3D assets across STL, 3MF, glTF and FBX",
+  "en_oneliner": "The post compares how four common export formats preserve geometry, UVs, materials, hierarchy and units, urging developers to verify each after export rather than trusting that a file opens."
+ },
+ "https://www.gameres.com/901203947.html": {
+  "zh_title": "《太吾绘卷》制作人茄子亮相游戏行业AI人才发展分论坛，探索AI游戏创作新路径",
+  "zh_oneliner": "在 2026 游戏产业年会的 AI 人才发展分论坛上，《太吾绘卷》制作人茄子分享了 AI 辅助创作的实践，并介绍了其团队研发的意图全解析工作台。",
+  "en_title": "The Scroll of Taiwu producer Qiezi speaks at the game industry AI talent forum on new paths for AI game creation",
+  "en_oneliner": "At the 2026 game industry annual conference's AI talent forum, The Scroll of Taiwu producer Qiezi shared AI-assisted creation practices and introduced the team's intent-parsing AI workbench."
+ },
+ "https://www.gcores.com/articles/223705": {
+  "zh_title": "UGA 2026 游戏大赏线上投票正式开启！投票即抽PS5等近千份好礼",
+  "zh_oneliner": "由多家中国游戏媒体联合主办的 UGA 2026 游戏大赏开启线上投票，21 个奖项覆盖年度游戏、独立游戏与玩家之声三大赛道。",
+  "en_title": "UGA 2026 Game Awards online voting opens, with PS5 and nearly a thousand prizes up for grabs",
+  "en_oneliner": "The UGA 2026 Game Awards, co-hosted by several Chinese game media outlets, has opened online voting across 21 awards in game of the year, indie game and players' voice tracks."
  }
 }
