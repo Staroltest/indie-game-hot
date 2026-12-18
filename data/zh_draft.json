@@ -62848,5 +62848,29 @@
   "zh_oneliner": "Aftermath 记录 xQc 与 Asmongold 直播用 AI 氛围编程做游戏的闹剧，折射出 AI 做游戏话题被流量化的另一面。",
   "en_title": "The Worst People You’ve Heard Of Are Giving Themselves AI Psychosis Live On Twitch",
   "en_oneliner": "Aftermath covers xQc and Asmongold livestreaming AI vibe-coding game development, a look at how AI game-making is turning into stream spectacle."
+ },
+ "https://www.gcores.com/articles/223653": {
+  "zh_title": "《勇闯死人谷：暗黑之日》1.0正式版27年3月10日上线",
+  "zh_oneliner": "丧尸生存游戏《勇闯死人谷：暗黑之日》公布1.0正式版将于2027年3月10日推出，抢先体验阶段的售价也将在此前上调。",
+  "en_title": "Into the Dead: Darkest Days 1.0 launches on March 10, 2027",
+  "en_oneliner": "The zombie survival game Into the Dead: Darkest Days will leave early access with its 1.0 release on March 10, 2027, with a price increase planned beforehand."
+ },
+ "https://dev.to/chaodong_wen_43e1a29635c8/what-i-learned-shipping-11-zero-download-3d-browser-games-in-threejs-2637": {
+  "zh_title": "用 Three.js 上线11款零下载3D浏览器游戏，我学到了什么",
+  "zh_oneliner": "作者复盘连续做11款小型3D浏览器游戏的经验，指出加载太慢或帧率不稳就会让玩家直接关掉页面，性能调优比堆内容更先决定留存。",
+  "en_title": "What I learned shipping 11 zero-download 3D browser games in Three.js",
+  "en_oneliner": "A developer recaps building eleven small 3D browser games and argues that slow loading or unstable frame rates make players close the tab, so performance tuning matters before adding more content."
+ },
+ "https://www.gcores.com/articles/223661": {
+  "zh_title": "新海诚全新动画电影《窓》正式公布",
+  "zh_oneliner": "新海诚时隔五年公布新动画电影《窓》，计划2027年上映，故事围绕少女、家庭与共同体展开，时间与空间尺度远超日常叙事。",
+  "en_title": "Makoto Shinkai announces new animated film Mado",
+  "en_oneliner": "Makoto Shinkai has announced Mado, his first new animated film in five years, planned for 2027 and centered on a girl, family and community across a vast span of time and space."
+ },
+ "https://www.gcores.com/articles/223664": {
+  "zh_title": "《s&box》现已转为免费游玩，全面完善游戏体验",
+  "zh_oneliner": "《s&box》改为免费游玩并回归沙盒玩法，插件与 Steam 创意工坊同步恢复，团队称重心已从做引擎转回打磨游戏本身的体验。",
+  "en_title": "s&box goes free-to-play with a renewed focus on the game experience",
+  "en_oneliner": "s&box is now free to play and back to its sandbox roots, with addons and the Steam Workshop restored as the team shifts focus from engine work to the game experience itself."
  }
 }
