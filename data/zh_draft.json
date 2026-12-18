@@ -63076,5 +63076,53 @@
   "zh_oneliner": "Square Enix 公布这款怪物对战游戏的免费更新计划，将加入新的 Battle Arena 功能与 The Wrangler's Cauldron 等内容。",
   "en_title": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month",
   "en_oneliner": "Square Enix has announced a free update for its monster battler, adding new Battle Arena features and The Wrangler's Cauldron, among other content."
+ },
+ "https://www.gcores.com/articles/223669": {
+  "zh_title": "《赤痕：绯红誓约》公布最新开发者日志，背景故事与角色设定大公开",
+  "zh_oneliner": "505 Games 与 ArtPlay 推出开发者日志视频系列，由五十岚孝司出镜介绍这款哥特动作 RPG 的世界观与角色设定。",
+  "en_title": "Bloodstained: The Scarlet Engagement Reveals New Developer Diary on Story and Characters",
+  "en_oneliner": "505 Games and ArtPlay have launched a developer diary video series in which Koji Igarashi walks through the world and characters of the gothic action RPG."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/what-should-survive-a-round-trip-through-8-bit-premultiplied-alpha-ood": {
+  "zh_title": "8 位预乘 Alpha 往返一圈，什么应该留下来？",
+  "zh_oneliner": "文章用半透明像素的往返换算说明，8 位预乘 Alpha 在取整后无法无损还原原色，测试预期需要为这种精度损失留出余地。",
+  "en_title": "What should survive a round trip through 8-bit premultiplied alpha?",
+  "en_oneliner": "Using semi-transparent pixels as an example, this piece shows why 8-bit premultiplied alpha cannot round-trip losslessly once values are rounded to integers, so tests need room for that precision loss."
+ },
+ "https://dev.to/igamingtools/slot-specs-change-after-launch-how-we-caught-gates-of-olympus-rewriting-its-own-rules-screen-1a8b": {
+  "zh_title": "老虎机规格上线后还会变：我们如何发现 Gates of Olympus 改写了自己的规则页",
+  "zh_oneliner": "作者重新抓取这款老虎机的官方演示并与旧数据比对，发现其规则说明在上线后已被悄悄修改，提醒开发者别把发行日参数当作永久不变。",
+  "en_title": "Slot specs change after launch. How we caught Gates of Olympus rewriting its own rules screen",
+  "en_oneliner": "By re-capturing the slot's official demo and diffing it against older data, the author found its rules screen had quietly changed after launch, a reminder not to treat release-day parameters as permanent."
+ },
+ "https://dev.to/reseorchai/passcue-qa-checklist-recheck-flags-from-smartspectra-face-signals-4f8k": {
+  "zh_title": "PassCue：用 SmartSpectra 面部信号标记 QA 清单的复查项",
+  "zh_oneliner": "一位韩国独立开发者兼前 QA 测试员分享了参赛作品 PassCue，尝试用面部信号在长时间回归测试中提示哪些检查项值得复核。",
+  "en_title": "PassCue: QA checklist recheck flags from SmartSpectra face signals",
+  "en_oneliner": "A solo Korean developer and former QA tester shares PassCue, a challenge entry that uses face signals to flag checklist items worth rechecking during long regression passes."
+ },
+ "https://www.gameres.com/901203945.html": {
+  "zh_title": "极致游戏《纵横修仙界》今日定档，1月8日全平台公测",
+  "zh_oneliner": "放置修仙 RPG《纵横修仙界》宣布 1 月 8 日全平台公测，并配合预约活动推出多重开服福利。",
+  "en_title": "Idle Cultivation RPG Zongheng Xiuxianjie Sets January 8 Open Beta Across Platforms",
+  "en_oneliner": "The idle cultivation RPG Zongheng Xiuxianjie has announced an open beta across all platforms on January 8, paired with pre-registration rewards."
+ },
+ "https://www.gcores.com/radios/223684": {
+  "zh_title": "Vol.278 跑题大王暴论《机战Z 破界篇》重制版",
+  "zh_oneliner": "机核播客机战专题第三期，嘉宾丸子与主持人一起畅谈《机战Z2 破界篇》重制版的种种设想。",
+  "en_title": "Vol.278: Hot Takes on a Super Robot Wars Z2 Remake",
+  "en_oneliner": "In the third installment of GCORES' Super Robot Wars podcast series, guest Maruko joins the hosts to riff on what a remake of Super Robot Wars Z2 could look like."
+ },
+ "https://www.gcores.com/articles/223686": {
+  "zh_title": "芬兰选手 Tommi Hallman 勇夺 FIA 电竞全球拉力巡回赛总决赛冠军",
+  "zh_oneliner": "505 Games 与 Supernova Games Studios 联合 FIA 公布，芬兰选手 Tommi Hallman 夺得 FIA 电竞全球拉力巡回赛总冠军。",
+  "en_title": "Finland's Tommi Hallman Wins FIA Esports Global Rally Tour Final",
+  "en_oneliner": "505 Games and Supernova Games Studios, together with the FIA, announced that Finland's Tommi Hallman has won the FIA Esports Global Rally Tour championship."
+ },
+ "http://www.gamelook.com.cn/2026/12/609010": {
+  "zh_title": "2026星图游戏嘉年华将于12月18日开启：300余款游戏齐聚上海西岸",
+  "zh_oneliner": "2026 星图游戏嘉年华 12 月 18 日在上海西岸开幕，以“一起玩，一起造”为理念，汇集 300 余款游戏，涵盖热门单机与中小团队原创作品。",
+  "en_title": "2026 Star Map Game Carnival Opens December 18 With Over 300 Games in Shanghai",
+  "en_oneliner": "The 2026 Star Map Game Carnival opens December 18 at Shanghai's West Bund, gathering more than 300 games spanning hit single-player titles and original works from small and mid-sized teams."
  }
 }
