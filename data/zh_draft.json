@@ -63646,5 +63646,83 @@
   "zh_oneliner": "开发商 AdHoc Studio 确认，《Dispatch》在 Switch 与 Switch 2 上将在后续更新中取消内容审查限制。",
   "en_title": "Dispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update",
   "en_oneliner": "Developer AdHoc Studio has confirmed that Dispatch will become fully uncensored on Switch and Switch 2 in an upcoming update."
+ },
+ "https://www.gcores.com/articles/223726": {
+  "zh_title": "【会员抽奖】手绘治愈平台解谜《公主猫物语》Steam冬促迎来史低",
+  "zh_oneliner": "手绘平台解谜《公主猫物语》参加 Steam 冬促并提供免费 Demo，可作为小型独立游戏借促销与试玩拉新的一例。",
+  "en_title": "Hand-drawn cozy platform puzzler Princess of the Water Lilies hits a historic low in the Steam Winter Sale",
+  "en_oneliner": "The hand-drawn platform puzzler Princess of the Water Lilies joins the Steam Winter Sale with a free demo, a small example of using discounts and trials to win new players."
+ },
+ "https://dev.to/fkqzghayplrw/how-we-verified-150-3d-cutting-puzzles-with-an-exact-cover-solver-21i2": {
+  "zh_title": "我们如何用精确覆盖求解器验证 150 道 3D 切割谜题",
+  "zh_oneliner": "作者用精确覆盖求解器逐关核查 150 道 3D 切割谜题的剩余切割次数，展示如何自动验证谜题难度与冗余解。",
+  "en_title": "How We Verified 150 3D Cutting Puzzles with an Exact Cover Solver",
+  "en_oneliner": "The author uses an exact cover solver to check spare cuts across 150 3D cutting puzzles, showing how to automatically verify difficulty and redundant solutions."
+ },
+ "https://80.lv/articles/hinterland-revealed-the-blackfrost-the-long-dark-2-gameplay-trailer": {
+  "zh_title": "Hinterland 公布《BLACKFROST: The Long Dark 2》实机预告",
+  "zh_oneliner": "Hinterland 发布续作实机预告，重点展示严寒森林中生火求生等核心生存玩法。",
+  "en_title": "Hinterland Revealed the BLACKFROST: The Long Dark 2 Gameplay Trailer",
+  "en_oneliner": "Hinterland released a gameplay trailer for the sequel, highlighting core survival play such as building campfires in a freezing forest."
+ },
+ "https://dev.to/gabriellaandrews/4-canvas-export-bugs-building-a-browser-based-vtt-token-generator-in-typescript-1a35": {
+  "zh_title": "用 TypeScript 做浏览器 VTT Token 生成器时踩到的 4 个 Canvas 与导出坑",
+  "zh_oneliner": "作者复盘浏览器端虚拟桌面 Token 生成器的圆形裁切、边框叠加与 PNG 导出问题，给出可复用的避坑经验。",
+  "en_title": "4 Canvas & Export Bugs Building a Browser-Based VTT Token Generator in TypeScript",
+  "en_oneliner": "The author recaps circular clipping, border layering, and PNG export issues in a browser-based virtual tabletop token generator, with reusable fixes."
+ },
+ "https://dev.to/lumiogames/wechat-app-store-google-play-tiktok-all-approved-11-platforms-live-and-1000-daily-visitors-53do": {
+  "zh_title": "微信、App Store、Google Play 与 TikTok 全部过审：11 个平台上线、日访客破千",
+  "zh_oneliner": "团队分享自发行小游戏拿下四个最难商业平台审核的经历，11 个平台已上线并带来每日上千访客。",
+  "en_title": "WeChat, App Store, Google Play & TikTok All Approved: 11 Platforms Live and 1,000+ Daily Visitors",
+  "en_oneliner": "The team shares how its self-published mini game passed the four toughest commercial storefront reviews, reaching 11 live platforms and over a thousand daily visitors."
+ },
+ "https://www.gcores.com/articles/223725": {
+  "zh_title": "MINTROCKET公开“Dev Dive”年末视频，《潜水员戴夫》将推出官方模组支持",
+  "zh_oneliner": "MINTROCKET 在年末 Dev Dive 视频中宣布《潜水员戴夫》将加入官方模组支持，并同步新作开发进展。",
+  "en_title": "MINTROCKET shares year-end Dev Dive video, Dave the Diver to get official mod support",
+  "en_oneliner": "In its year-end Dev Dive video, MINTROCKET announced official mod support for Dave the Diver and shared progress on its next game."
+ },
+ "https://dev.to/atlasworldmodel/gaussian-splat-to-glb-a-blender-and-unity-pipeline-you-can-script-2hck": {
+  "zh_title": "从 Gaussian Splat 到 GLB：一条可脚本化的 Blender 与 Unity 流水线",
+  "zh_oneliner": "文章介绍把高斯泼溅场景转成三角网格 GLB 的脚本化流程，方便导入 Blender 与 Unity 做物理和编辑。",
+  "en_title": "Gaussian splat to GLB: a Blender and Unity pipeline you can script",
+  "en_oneliner": "The post walks through a scriptable pipeline that converts Gaussian splat scenes into triangle-mesh GLB files for physics and editing in Blender and Unity."
+ },
+ "http://www.chuapp.com/article/291858.html": {
+  "zh_title": "《白银之城》这次铁了心要做一个全球玩家都知道的IP",
+  "zh_oneliner": "触乐从广州线下快闪切入，观察《白银之城》如何用线下活动与玩法梗推广其全球化 IP 目标。",
+  "en_title": "Silver City is determined this time to build an IP known to players worldwide",
+  "en_oneliner": "ChuApp looks at a Guangzhou pop-up event to see how Silver City uses offline activities and gameplay hooks to push its global IP ambitions."
+ },
+ "https://www.indiedb.com/games/barracuda/news/barracuda-033-new-sea-caribbean-blue-hole": {
+  "zh_title": "《Barracuda》0.3.3：新海域加勒比蓝洞",
+  "zh_oneliner": "独立游戏《Barracuda》0.3.3 新增加勒比蓝洞海域，包含钟乳石洞穴、水下雕塑园与六种新生物。",
+  "en_title": "Barracuda 0.3.3: new sea, Caribbean blue hole",
+  "en_oneliner": "Indie game Barracuda 0.3.3 adds a Caribbean blue hole area with stalactite caverns, an underwater sculpture garden, and six new species."
+ },
+ "https://www.gameres.com/901203958.html": {
+  "zh_title": "2026中国移动校园电竞联赛年度总决赛暨电竞狂欢夜正式官宣",
+  "zh_oneliner": "2026 中国移动校园电竞联赛总决赛将于 12 月 24 日至 26 日在南京举办，包含七大项目赛事与线下嘉年华活动。",
+  "en_title": "2026 China Mobile Campus Esports League finals and esports carnival night officially announced",
+  "en_oneliner": "The 2026 China Mobile Campus Esports League finals will run December 24-26 in Nanjing, with seven tournament titles and an offline carnival."
+ },
+ "https://www.blendernation.com/2026/12/18/blender-jobs-for-december-18-2026": {
+  "zh_title": "Blender 招聘汇总：2026 年 12 月 18 日",
+  "zh_oneliner": "BlenderNation 汇总 Blender Artists、ArtStation 等平台的最新 Blender 相关职位，含远程高级环境美术等岗位。",
+  "en_title": "Blender Jobs for December 18, 2026",
+  "en_oneliner": "BlenderNation rounds up the latest Blender-related openings from Blender Artists, ArtStation, and other boards, including remote senior environment art roles."
+ },
+ "https://dev.to/nothink_5df5c6106cd93acbd/making-snow-settle-on-other-apps-windows-on-macos-and-windows-from-rust-5hb7": {
+  "zh_title": "用 Rust 让雪落在其他应用窗口上：macOS 与 Windows 实现",
+  "zh_oneliner": "作者介绍桌面应用 ChillDesk 如何用 Rust 检测其他应用窗口位置，让雪花堆积在窗口顶部而非只落在屏幕底部。",
+  "en_title": "Making snow settle on other apps' windows, on macOS and Windows, from Rust",
+  "en_oneliner": "The author explains how the ChillDesk desktop app uses Rust to detect other app windows so snow piles up on top of them instead of only at the screen bottom."
+ },
+ "https://dev.to/fkqzghayplrw/threejs-on-mobile-how-we-cut-41-from-our-games-startup-script-in-a-build-test-12o8": {
+  "zh_title": "移动端 Three.js：四组构建测试中把游戏启动脚本砍掉 41%",
+  "zh_oneliner": "团队发现胜利海报图片被内嵌进 JavaScript 拖慢移动端启动，通过四组构建对比把启动脚本体积削减了 41%。",
+  "en_title": "Three.js on Mobile — How We Cut 41% From Our Game’s Startup Script in a Build Test",
+  "en_oneliner": "The team found a victory poster image embedded in JavaScript slowing mobile startup, and cut the startup script by 41% across a four-build comparison."
  }
 }
