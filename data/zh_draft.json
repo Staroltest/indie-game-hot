@@ -63124,5 +63124,35 @@
   "zh_oneliner": "2026 星图游戏嘉年华 12 月 18 日在上海西岸开幕，以“一起玩，一起造”为理念，汇集 300 余款游戏，涵盖热门单机与中小团队原创作品。",
   "en_title": "2026 Star Map Game Carnival Opens December 18 With Over 300 Games in Shanghai",
   "en_oneliner": "The 2026 Star Map Game Carnival opens December 18 at Shanghai's West Bund, gathering more than 300 games spanning hit single-player titles and original works from small and mid-sized teams."
+ },
+ "https://www.gcores.com/articles/223688": {
+  "zh_title": "你是说《无人深空》的制作组要发行《分手厨房》的最新作？",
+  "zh_oneliner": "机核试玩 Ghost Town Games 的新作《怪镇奇旅》，聊聊《分手厨房》发售十年后这支团队带来的新尝试。",
+  "en_title": "Wait, the No Man's Sky Studio Is Publishing the Overcooked Team's Latest Game?",
+  "en_oneliner": "Gcores tries Ghost Town Games' new title and looks at what the team has made a decade after Overcooked launched."
+ },
+ "http://www.gamelook.com.cn/2026/12/609037": {
+  "zh_title": "中国音数协副理事长兼秘书长李弘在2026年度游戏行业精选案例成果交流会上的致辞",
+  "zh_oneliner": "李弘在2026年度游戏行业精选案例成果交流会上致辞，谈游戏产业健康发展与精选案例的展示意义。",
+  "en_title": "Li Hong's Speech at the 2026 Game Industry Selected Cases Exchange",
+  "en_oneliner": "Li Hong addressed the 2026 exchange on selected game industry cases, discussing healthy industry development and the value of showcasing exemplary work."
+ },
+ "http://www.gamelook.com.cn/2026/12/609032": {
+  "zh_title": "潮起徐汇，游创未来：徐汇游戏产业高地建设携手会圆满举办",
+  "zh_oneliner": "徐汇游戏产业高地建设携手会与中国游戏产业年会同日举行，聚焦当地游戏产业集聚与合作发展。",
+  "en_title": "Xuhui Game Industry Hub Partnership Meeting Held Successfully",
+  "en_oneliner": "Held alongside the China Game Industry Annual Conference, the Xuhui meeting focused on building a local game industry cluster and fostering collaboration."
+ },
+ "https://dev.to/whitecubestudios/architecting-co-op-in-unity-lessons-from-greak-2-p03": {
+  "zh_title": "在 Unity 中构建合作玩法架构：《Greak 2》的经验教训",
+  "zh_oneliner": "以《Greak 2》为例，讲为什么合作多人要从架构阶段就纳入设计，避免单人原型成型后再硬加联机带来的返工。",
+  "en_title": "Architecting Co-Op in Unity: Lessons from Greak 2",
+  "en_oneliner": "Using Greak 2 as an example, this piece explains why co-op multiplayer should be designed into the architecture from the start rather than bolted onto a finished single-player prototype."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included": {
+  "zh_title": "Nintendo Music 更新新增两张马里奥 Picross 专辑，附完整曲目",
+  "zh_oneliner": "Nintendo Music 新增两款马里奥 Picross 游戏的原声专辑，文中列出了全部收录曲目。",
+  "en_title": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
+  "en_oneliner": "Nintendo Music has added soundtrack albums from two Mario Picross games, with the full track listing included."
  }
 }
