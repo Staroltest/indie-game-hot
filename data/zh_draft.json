@@ -64288,5 +64288,65 @@
   "zh_oneliner": "文章讲解如何用 TypeScript 生成自上而下求值的 .filter 规则文件，避免 Hide 块位置或未加引号的 BaseType 导致物品被误隐藏。",
   "en_title": "Generating Path of Exile 2 (1.0) .filter Files in Pure TypeScript",
   "en_oneliner": "The post shows how to generate top-to-bottom .filter rule files in TypeScript without misplaced Hide blocks or unquoted BaseType values hiding items."
+ },
+ "https://aftermath.site/podcasts/aftermath-site-game-of-year-award-rammys": {
+  "zh_title": "介绍 The Rammys：一场表彰游戏行业最愚蠢决策的颁奖秀",
+  "zh_oneliner": "Aftermath 推出一档戏谑的年度颁奖节目，专门盘点过去一年游戏行业里最令人费解的决策。",
+  "en_title": "Introducing The Rammys: An Award Show Honoring The Video Game Industry’s Dumbest Decisions",
+  "en_oneliner": "Aftermath introduces a tongue-in-cheek awards show spotlighting the game industry's most baffling decisions of the past year."
+ },
+ "https://dev.to/andystanly/designing-zero-spoiler-qr-rooms-and-ink-friendly-print-kits-for-living-room-web-games-892": {
+  "zh_title": "为客厅网页游戏设计零剧透 QR 房间与省墨打印套件",
+  "zh_oneliner": "作者分享如何用二维码房间和省墨打印材料，让客厅多人网页游戏免下载、免注册且不剧透地开局。",
+  "en_title": "Designing Zero-Spoiler QR Rooms and Ink-Friendly Print Kits for Living-Room Web Games",
+  "en_oneliner": "A developer shares how QR-code rooms and ink-friendly print kits let living-room web party games start without downloads, accounts, or spoilers."
+ },
+ "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week": {
+  "zh_title": "《塞尔达传说》首支预告下周在任天堂专场 Direct 中公布",
+  "zh_oneliner": "任天堂宣布举办《塞尔达传说》专场 Direct，届时将首次正式展示计划于 2027 年上映的真人电影。",
+  "en_title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
+  "en_oneliner": "Nintendo will host a dedicated Legend of Zelda Direct to give a first proper look at the live-action film planned for 2027."
+ },
+ "https://dev.to/mechafrontier/same-battery-45-hp-apart-testing-the-order-of-a-turn-in-mecha-frontier-edg": {
+  "zh_title": "同一电池、相差 45 点生命值：在《Mecha Frontier》中测试回合顺序",
+  "zh_oneliner": "开发团队借 0.9.5 版战斗日志复盘能量、维修无人机与行动结算顺序如何影响一回合的结果。",
+  "en_title": "Same battery, 45 HP apart. Testing the order of a turn in Mecha Frontier",
+  "en_oneliner": "The Mecha Frontier team uses version 0.9.5 battle logs to examine how energy, repair drones, and turn resolution order shape an outcome."
+ },
+ "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it": {
+  "zh_title": "《First Light》续作已在开发中，仍由 IO Interactive 制作",
+  "zh_oneliner": "在外界猜测 Amazon 可能接手该系列后，官方确认续作仍由原开发商 IO Interactive 负责。",
+  "en_title": "A First Light sequel is in the works, and IO Interactive is making it",
+  "en_oneliner": "Following speculation that Amazon might take over the series, IO Interactive has been confirmed as the developer of the First Light sequel."
+ },
+ "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report": {
+  "zh_title": "用 GDC 反作弊报告给自己补一课游戏安全",
+  "zh_oneliner": "GDC 新报告汇总了工作室与发行商在对抗外挂和作弊者一线的经验，适合开发者快速建立游戏安全认知。",
+  "en_title": "Give yourself a game security primer with GDC's anti-cheat report",
+  "en_oneliner": "GDC's new anti-cheat report gathers frontline lessons from studios and publishers fighting hackers and cheaters."
+ },
+ "https://www.aiandgames.com/p/goty-discussions-ai-and-games-podcast": {
+  "zh_title": "年度游戏讨论 | AI and Games 播客第 12 期",
+  "zh_oneliner": "AI and Games 播客三位主持人分享各自的年度游戏选择，并展开讨论。",
+  "en_title": "GOTY Discussions | AI and Games Podcast #12",
+  "en_oneliner": "The AI and Games podcast hosts share and discuss their game-of-the-year picks in episode 12."
+ },
+ "https://www.unrealengine.com/spotlights/on-dasher-inside-brown-bag-films-all-in-unreal-engine-pipeline": {
+  "zh_title": "《On, Dasher!》幕后：Brown Bag Films 全面采用 Unreal Engine 的制作管线",
+  "zh_oneliner": "Brown Bag Films 分享如何用 Unreal Engine 完成 Disney Junior 与 Disney+ 节日特辑，包括关键帧动画与实时管线带来的评审变化。",
+  "en_title": "On, Dasher! Inside Brown Bag Films’ all-in Unreal Engine pipeline",
+  "en_oneliner": "Brown Bag Films explains how it made its Disney Junior and Disney+ holiday special entirely in Unreal Engine, keyframe animation included."
+ },
+ "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free": {
+  "zh_title": "《Ace Combat 8》新试玩版免费开放前四关",
+  "zh_oneliner": "《Ace Combat 8》推出新试玩版，玩家可免费体验游戏的前四项任务。",
+  "en_title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+  "en_oneliner": "A new Ace Combat 8 demo lets players try the game's first four missions for free."
+ },
+ "https://www.pocketgamer.biz/the-mobile-games-industry-trends-that-shaped-2026": {
+  "zh_title": "塑造 2026 年的手游行业趋势",
+  "zh_oneliner": "PocketGamer.biz 回顾 2026 年手游行业的主要趋势，包括中国厂商崛起、监管变化与 AI 的持续影响。",
+  "en_title": "The mobile games industry trends that shaped 2026",
+  "en_oneliner": "PocketGamer.biz reviews the mobile games trends that defined 2026, from China's rise and regulation to AI."
  }
 }
