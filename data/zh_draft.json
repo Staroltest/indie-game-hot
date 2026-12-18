@@ -64546,5 +64546,71 @@
   "zh_oneliner": "开发者 Jehan 介绍其正在制作的 Roblox 增量模拟游戏《Snatch & Hatch Brainrots!》。",
   "en_title": "Introducing Snatch & Hatch Brainrots!, my 16+ Roblox game in development",
   "en_oneliner": "Developer Jehan introduces Snatch & Hatch Brainrots!, an incremental simulator for Roblox that is currently in development."
+ },
+ "https://gamedev.net/blogs/entry/2298871-peel-devlog-5-our-monster-was-cute": {
+  "zh_title": "PEEL 开发日志 #5：我们的怪物太可爱了",
+  "zh_oneliner": "PEEL 开发日志复盘主怪物早期版本太像布偶、动作又僵硬，抓人时只引人发笑，恐怖感完全立不住。",
+  "en_title": "PEEL devlog #5: Our monster was cute",
+  "en_oneliner": "The PEEL devlog looks back at an early main monster that looked like a puppet and moved stiffly, making players laugh instead of scaring them."
+ },
+ "https://www.indiedb.com/games/super-video-golf/news/winter-sale-2026": {
+  "zh_title": "2026 冬季特卖",
+  "zh_oneliner": "Super Video Golf 本体与 DLC 已在 Steam 和 itch.io 开启折扣。",
+  "en_title": "Winter Sale 2026",
+  "en_oneliner": "Super Video Golf and its DLC are now discounted on Steam and itch.io."
+ },
+ "https://www.indiedb.com/games/berserker-3-the-last-sacrifice/news/berserker-3-takes-asbjorn-and-vlva-to-england": {
+  "zh_title": "《Berserker 3》把 Asbjorn 与 Völva 带到英格兰",
+  "zh_oneliner": "维京题材动作 RPG 三部曲终章公布预告片与三张截图，故事舞台转到英格兰。",
+  "en_title": "Berserker 3 takes Asbjorn and Völva to England",
+  "en_oneliner": "The final chapter of the Viking action RPG trilogy gets an announcement trailer and three screenshots as the story moves to England."
+ },
+ "https://www.indiedb.com/news/firestorm-released": {
+  "zh_title": "《Firestorm》正式发售",
+  "zh_oneliner": "等待七年之后，Firestorm 今日正式上线。",
+  "en_title": "Firestorm released!",
+  "en_oneliner": "After a seven-year wait, Firestorm is finally out today."
+ },
+ "https://www.indiedb.com/games/survirail-deep-space/news/survirail-deep-space-demo-available-now": {
+  "zh_title": "《SurviRail: Deep Space》试玩版现已推出",
+  "zh_oneliner": "太空列车经营游戏放出试玩版，可探索太空、收集资源并扩建列车，为首航做准备。",
+  "en_title": "SurviRail: Deep Space – Demo Available Now!",
+  "en_oneliner": "The space-train management game has a playable demo featuring exploration, resource gathering and train expansion ahead of the first journey."
+ },
+ "https://www.indiedb.com/games/pillars-party/news/we-made-a-party-game-where-you-can-literally-scream-your-friends-off-their-pillars": {
+  "zh_title": "我们做了款能把朋友吼下柱子的派对游戏",
+  "zh_oneliner": "Pillars Party 把近距离语音做成核心玩法，玩家能谈判、背刺、变声，甚至靠喊声把对手震下台。",
+  "en_title": "We Made a Party Game Where You Can Literally Scream Your Friends Off Their Pillars!",
+  "en_oneliner": "Pillars Party turns proximity voice chat into the core mechanic, letting players negotiate, betray, change their voice and scream rivals off their pillars."
+ },
+ "https://dev.to/almirgames/i-wrote-two-game-ais-in-about-40-lines-of-javascript-each-can-you-beat-them-4k5n": {
+  "zh_title": "我用约 40 行 JavaScript 各写了一个游戏 AI，你能赢吗？",
+  "zh_oneliner": "作者不用库、服务器和机器学习，为四子棋类与点格棋浏览器游戏做了三档难度 AI，并拆解关键技巧。",
+  "en_title": "I Wrote Two Game AIs in About 40 Lines of JavaScript Each – Can You Beat Them?",
+  "en_oneliner": "Without libraries, a server or machine learning, the author built three difficulty levels for Four in a Row and Dots & Boxes and breaks down the tricks that mattered most."
+ },
+ "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover": {
+  "zh_title": "Epic 承认“搞砸了”：上架三天就下架《Palworld》并取消 Fortnite 联动",
+  "zh_oneliner": "Epic 未说明是技术还是行政问题，Palworld 上架仅三天便被移除，原定的 Fortnite 联动也随之取消。",
+  "en_title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+  "en_oneliner": "Epic has not said whether the problem is technical or administrative, but Palworld was pulled just three days after launch and the planned Fortnite crossover was cancelled."
+ },
+ "https://askagamedev.tumblr.com/post/836358918391398400": {
+  "zh_title": "开发者会给彩蛋和隐藏收集品多少提示，又会逼玩家绕多远的路？",
+  "zh_oneliner": "Ask a Game Dev 谈彩蛋提示尺度：取决于类型与预期发现难度，有些彩蛋至今无人找到，也有些游戏玩家太少根本没人去找。",
+  "en_title": "How much do developers try to signal where Easter Eggs/hidden collectibles are and how much do developers force the player to truly go out of their way from where the game “should” take place.",
+  "en_oneliner": "Ask a Game Dev explains that Easter egg hinting depends on the type and intended discovery difficulty, noting some have never been found and some games simply lack enough players to look."
+ },
+ "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia": {
+  "zh_title": "本周分享：《Grand Theft Auto VI》Jason 与 Lucia",
+  "zh_oneliner": "PlayStation Blog 汇总玩家投稿的 Jason 与 Lucia 肖像截图，选出本周精选作品。",
+  "en_title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
+  "en_oneliner": "PlayStation Blog rounds up player-submitted portraits of Jason and Lucia for this week's featured selection."
+ },
+ "https://www.eurogamer.net/vampire-survivors-party-game-free": {
+  "zh_title": "节日快乐：《Vampire Survivors》作者突袭发布向朋友扔石头的派对游戏，限时免费",
+  "zh_oneliner": "poncle 推出圣诞惊喜派对游戏 Vampire Party，玩法是向朋友扔石头，限时免费领取。",
+  "en_title": "Happy Holidays - Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+  "en_oneliner": "poncle has released Vampire Party, a surprise Christmas party game about throwing rocks at friends, free for a limited time."
  }
 }
