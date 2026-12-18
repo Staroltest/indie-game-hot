@@ -64846,5 +64846,35 @@
   "zh_oneliner": "该版本已在 Windows 上线，新增可直接操控英雄的 RPG 模式、单抽与十连召唤动画，以及焕新的 Pathfinder 界面。",
   "en_title": "3D RPG Tycoon 1.0.11: RPG mode, hero summons and a new interface",
   "en_oneliner": "Now live on Windows, this version adds an RPG mode with direct hero control, single and ten-pull summon animations, and a refreshed Pathfinder interface."
+ },
+ "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc": {
+  "zh_title": "《Dumpster Gang》登陆 PC：与走红的浣熊游戏创作者聊聊“垃圾话”",
+  "zh_oneliner": "Xbox Wire 采访了这款以浣熊为主角、此前在网络上走红的游戏的创作者，聊它登陆 PC 平台的幕后。",
+  "en_title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+  "en_oneliner": "Xbox Wire talks with the creators of the viral raccoon game about bringing it to PC."
+ },
+ "https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc": {
+  "zh_title": "《Billy Debug》：一款源于打字失误的游戏",
+  "zh_oneliner": "作者把 BeeLadybug 误打成 billydebug 后顺势用自研 BeeEngine 做了一款 2D 平台游戏，主角穿行于代码构成的关卡、用扳手修 bug，目前已有可玩的第一关。",
+  "en_title": "Billy Debug: a game born from a typo",
+  "en_oneliner": "After mistyping BeeLadybug as billydebug, the author built a 2D platformer in their own BeeEngine where the hero crosses code-built levels fixing bugs with a wrench, with a playable first level already out."
+ },
+ "https://dev.to/nikita_vassilenko/my-dad-and-i-have-been-building-a-3d-game-with-ai-for-months-heres-our-whole-setup-47n3": {
+  "zh_title": "我和父亲用 AI 做了几个月 3D 游戏：这是我们的全套工作流",
+  "zh_oneliner": "父子俩用 Unity 开发第一人称劫案游戏 RAMHood，分享了靠游戏圣经、统一规则文件和交接文档让 AI 协作不崩盘的十条经验。",
+  "en_title": "My dad and I have been building a 3D game with AI for months. Here's our whole setup",
+  "en_oneliner": "A father-son team building the Unity first-person heist game RAMHood shares ten rules, from a game bible to shared rules and handoff files, that kept their AI-assisted workflow from falling apart."
+ },
+ "https://aftermath.site/lucia-caminos-instagrams-grand-theft-auto-vi-gta-6": {
+  "zh_title": "Lucia Caminos 成了 Instagram 上的新晋人气偶像",
+  "zh_oneliner": "文章聊《GTA VI》主角 Lucia 如何在游戏发售前就先在 Instagram 上走红，成为粉丝追捧的时尚偶像。",
+  "en_title": "Lucia Caminos Is Instagram’s New It-Girl",
+  "en_oneliner": "A look at how GTA VI protagonist Lucia became an Instagram fashion icon before the game is even out."
+ },
+ "https://dev.to/chengnan808/terrain-class-8-will-bench-your-bot-a-passability-first-checklist-for-battletraining-pek": {
+  "zh_title": "8 类地形会让你的机器人坐冷板凳：battle.training 通行性优先清单",
+  "zh_oneliner": "这篇付费推广文提醒 battle.training 玩家，入围冒烟测试的地图里藏着寻路算法容易误判的地形类别，并给出一份以通行性为先的检查清单。",
+  "en_title": "Terrain class 8 will bench your bot: a passability-first checklist for battle.training",
+  "en_oneliner": "This paid placement warns battle.training players that enrolment smoke-test maps hide terrain classes pathfinders easily misread, and offers a passability-first checklist."
  }
 }
