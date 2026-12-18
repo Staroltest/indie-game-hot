@@ -64138,5 +64138,89 @@
   "zh_oneliner": "Epic 在法庭文件中指控 Apple 在外链佣金争议中扣留数百份文件，包括内部财务报表。",
   "en_title": "Epic Games accuses Apple of withholding hundreds of App Store documents",
   "en_oneliner": "Epic accused Apple in a court filing of withholding hundreds of documents, including internal financial statements, in the link-out commission dispute."
+ },
+ "https://www.unrealengine.com/learning/december-epic-learning-content-unreal-canvas-gaussian-splats-and-more": {
+  "zh_title": "Epic 12 月学习内容：Unreal Canvas、高斯泼溅等",
+  "zh_oneliner": "Epic 汇总了 12 月的 Unreal 学习资源，涵盖 UE 5.9 的 Unreal Canvas 与 WebAssembly、Verse 与蓝图对比、大型开放世界构建和高斯泼溅等主题。",
+  "en_title": "December Epic learning content: Unreal Canvas, Gaussian splats, and more",
+  "en_oneliner": "Epic rounds up its December Unreal learning resources, covering Unreal Canvas and WebAssembly in UE 5.9, Verse versus Blueprint, building massive open worlds, and Gaussian splats."
+ },
+ "https://80.lv/articles/2d-inspired-3d-take-on-lilith-from-netflix-s-steps": {
+  "zh_title": "受 2D 启发的 3D 版 Lilith，源自 Netflix《Steps》",
+  "zh_oneliner": "艺术家 Mani Salguero 将 Anastasiia Platoshyna 的原始设计转化为 3D 作品，呈现了 Netflix《Steps》中 Lilith 的立体化演绎。",
+  "en_title": "2D-Inspired 3D Take On Lilith From Netflix's Steps",
+  "en_oneliner": "Artist Mani Salguero brought Anastasiia Platoshyna's original design into 3D, reinterpreting Lilith from Netflix's Steps as a stylized three-dimensional piece."
+ },
+ "https://www.gcores.com/radios/223430": {
+  "zh_title": "大众不喜欢，反而自己很喜欢的作品是？核市奇谭Vol.132",
+  "zh_oneliner": "本期播客聊聊与大众口味相悖的个人喜好，并顺带推荐了几部近期看过的书影音作品。",
+  "en_title": "Works the crowd dislikes but you love? Gadio Market Tales Vol.132",
+  "en_oneliner": "This podcast episode talks about personal tastes that run against popular opinion, with a few recent book, film, and TV recommendations along the way."
+ },
+ "https://www.gcores.com/articles/223737": {
+  "zh_title": "《007》新作正式公开，继续由IOI开发并发行",
+  "zh_oneliner": "新的《007》游戏正式公布，仍由 IO Interactive 开发发行，并与亚马逊米高梅工作室合作，詹姆斯·邦德将开启一段全新冒险。",
+  "en_title": "New 007 game officially revealed, still developed and published by IOI",
+  "en_oneliner": "A new 007 game has been officially revealed, again developed and published by IO Interactive in partnership with Amazon MGM Studios, with James Bond returning for a fresh adventure."
+ },
+ "https://www.yystv.cn/p/14780": {
+  "zh_title": "一场中日韩游戏聚会，没给出“什么才是好手游”的标准答案",
+  "zh_oneliner": "在东京的 Apple Gaming Showcase 上，中日韩三国开发者带着各自的游戏同场亮相，却没有谁能给出好手游的统一标准。",
+  "en_title": "A China-Japan-Korea game gathering offered no standard answer to what makes a good mobile game",
+  "en_oneliner": "At Apple's Gaming Showcase in Tokyo, developers from China, Japan, and South Korea showed their games side by side without settling on a single definition of a good mobile game."
+ },
+ "https://www.yystv.cn/p/14779": {
+  "zh_title": "《异于天堂》做出了最好玩的“左右脑互搏模拟器”",
+  "zh_oneliner": "世嘉 RGG 工作室的《异于天堂》横跨五个时代与地区，是一款必须亲自上手才能体会其独特魅力的特立独行之作。",
+  "en_title": "Stranger Than Heaven is the most fun left-brain-versus-right-brain simulator yet",
+  "en_oneliner": "Sega's RGG Studio made Stranger Than Heaven span five eras and regions, a defiantly original game whose appeal only really lands when you play it yourself."
+ },
+ "https://www.yystv.cn/p/14778": {
+  "zh_title": "带着对《银翼杀手》最特别的致敬，Warframe又冲上了畅销榜一",
+  "zh_oneliner": "Warframe 年度大版本“Tau星系”以黑色科幻侦探片的风格致敬《银翼杀手》，并再次冲上畅销榜榜首。",
+  "en_title": "With a special tribute to Blade Runner, Warframe tops the bestseller chart again",
+  "en_oneliner": "Warframe's annual Tau expansion channels noir sci-fi detective films like Blade Runner, and the long-running looter shooter has climbed back to number one on the bestseller chart."
+ },
+ "https://dev.to/rpscripts-dev/running-an-emote-menu-on-your-fivem-server-rpemotes-reborn-exports-and-the-usual-breakage-2fj2": {
+  "zh_title": "在 FiveM 服务器上跑表情菜单：rpemotes-reborn、导出接口与常见故障",
+  "zh_oneliner": "文章介绍开源表情菜单 rpemotes-reborn 在 FiveM 角色扮演服务器上的用法，涵盖动作、姿势、步态与表情，以及常见的集成问题。",
+  "en_title": "Running an emote menu on your FiveM server: rpemotes-reborn, exports and the usual breakage",
+  "en_oneliner": "A walkthrough of rpemotes-reborn, the open-source emote menu many FiveM roleplay servers use for emotes, poses, walk styles, and facial expressions, plus the usual integration breakage."
+ },
+ "https://dev.to/rpscripts-dev/building-a-fivem-nui-panel-with-plain-html-and-javascript-2172": {
+  "zh_title": "用原生 HTML 和 JavaScript 构建 FiveM NUI 面板",
+  "zh_oneliner": "文章讲解 FiveM 的 NUI 界面层如何工作：资源指向一个 HTML 文件，页面跑在内嵌 Chromium 中，Lua 与 JavaScript 通过消息和回调通信。",
+  "en_title": "Building a FiveM NUI panel with plain HTML and JavaScript",
+  "en_oneliner": "An explainer on FiveM's NUI layer, where a resource points at one HTML file running in an embedded Chromium and Lua talks to JavaScript through messages and callbacks."
+ },
+ "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive": {
+  "zh_title": "《007 First Light》续作已在 IO Interactive 开发中",
+  "zh_oneliner": "IO Interactive 与亚马逊米高梅工作室确认《007 First Light》续作已进入开发阶段，尽管首作尚未登陆 Switch 2。",
+  "en_title": "007 First Light Sequel Is Now In Development At IO Interactive",
+  "en_oneliner": "IO Interactive and Amazon MGM Studios have confirmed a sequel to 007 First Light is in development, even though the first game has yet to reach Switch 2."
+ },
+ "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25": {
+  "zh_title": "下周 Xbox 新游：12 月 21 日至 25 日发售阵容",
+  "zh_oneliner": "Xbox 官方周报汇总了 12 月 21 日至 25 日登陆 Xbox Series X|S、Xbox One、PC 与 Game Pass 的新游戏。",
+  "en_title": "Next Week on XBOX: New Games for December 21 to 25",
+  "en_oneliner": "Xbox's weekly roundup covers the games arriving December 21 to 25 across Xbox Series X|S, Xbox One, PC, and Game Pass."
+ },
+ "https://defold.com/2026/12/18/Defold-GameMaker-Jam": {
+  "zh_title": "Defold + GameMaker Jam 正式宣布",
+  "zh_oneliner": "Defold 基金会与 GameMaker 联手在 itch.io 举办为期两周的游戏 Jam，邀请两个社区的开发者一起做游戏、试新想法。",
+  "en_title": "Announcing the Defold + GameMaker Jam!",
+  "en_oneliner": "The Defold Foundation is teaming up with GameMaker for a two-week game jam on itch.io, inviting developers from both communities to make games and try new ideas."
+ },
+ "https://www.pocketgamer.biz/gamemaker-lays-off-staff-as-it-changes-its-business-model": {
+  "zh_title": "GameMaker 在调整商业模式之际裁员",
+  "zh_oneliner": "GameMaker 在重组并调整商业模式期间裁减了数量未公开的员工，受影响员工已开始在 LinkedIn 上分享消息。",
+  "en_title": "GameMaker lays off staff as it changes its business model",
+  "en_oneliner": "GameMaker has laid off an unspecified number of staff as the company restructures and changes its business model, with affected employees sharing the news on LinkedIn."
+ },
+ "https://www.pocketgamer.biz/mattel-game-studios-east-appoints-devin-nambiar-as-general-manager": {
+  "zh_title": "Mattel Game Studios East 任命 Devin Nambiar 为总经理",
+  "zh_oneliner": "Mattel Game Studios East 任命 Devin Nambiar 为新任总经理兼负责人，接替执掌该业务八年后卸任的 Amy Huang。",
+  "en_title": "Mattel Game Studios East appoints Devin Nambiar as general manager",
+  "en_oneliner": "Mattel Game Studios East has appointed Devin Nambiar as its new general manager and head, succeeding Amy Huang after eight years leading the business."
  }
 }
