@@ -62944,5 +62944,47 @@
   "zh_oneliner": "Rayman 系列品牌制作人回应粉丝希望 Rayman 加入《任天堂明星大乱斗》的呼声，表示完全理解这份热情。",
   "en_title": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
   "en_oneliner": "The Rayman series brand producer responded to fans hoping Rayman joins Super Smash Bros., saying they completely understand the enthusiasm."
+ },
+ "http://www.gamelook.com.cn/2026/12/608936": {
+  "zh_title": "吴玮杰：智谱AI大模型如何玩转游戏开发，让生产力飞升？",
+  "zh_oneliner": "智谱吴玮杰在中国游戏产业年会分享大模型如何进入游戏开发流程，目标是把团队生产力再抬一截。",
+  "en_title": "Wu Weijie: How Zhipu AI's Large Models Can Boost Game Development Productivity",
+  "en_oneliner": "Zhipu's Wu Weijie spoke at the China Game Industry Annual Conference on bringing large models into the game development pipeline to lift team productivity."
+ },
+ "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-label": {
+  "zh_title": "Capcom 更新《Mega Man: Dual Override》Switch 2 盒装图，标注 Game-Key Card",
+  "zh_oneliner": "Capcom 换上了带 Game-Key Card 标签的正式盒装图，确认这款游戏的 Switch 2 版本将以钥匙卡形式发行。",
+  "en_title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Label",
+  "en_oneliner": "Capcom has swapped in final box art carrying the Game-Key Card label, confirming the Switch 2 version will ship as a key card release."
+ },
+ "https://dev.to/futuretechlc/i-need-12-testers-for-my-pyramid-troll-platformer-12-languages-1mcg": {
+  "zh_title": "我的金字塔整蛊平台游戏需要 12 名测试者（支持 12 种语言）",
+  "zh_oneliner": "埃及独立开发者为已完成、含 300 个手工房间的金字塔整蛊平台游戏招募 Google Play 封闭测试者，以满足上架前的测试要求。",
+  "en_title": "I need 12 testers for my pyramid troll platformer (12 languages)",
+  "en_oneliner": "An Egyptian solo developer is recruiting Google Play closed testers for a finished pyramid troll platformer with 300 hand-made rooms to meet the pre-launch testing requirement."
+ },
+ "http://www.gamelook.com.cn/2026/12/608912": {
+  "zh_title": "游戏美术的革命！VAST李颖丽：Tripo AI重塑3D创作和生产",
+  "zh_oneliner": "VAST 李颖丽分享 Tripo AI 如何改变 3D 美术的创作与生产方式，为游戏美术流程带来新的可能。",
+  "en_title": "A Revolution in Game Art: VAST's Li Yingli on How Tripo AI Is Reshaping 3D Creation and Production",
+  "en_oneliner": "VAST's Li Yingli shares how Tripo AI is changing the way 3D art is created and produced, opening new possibilities for game art pipelines."
+ },
+ "https://forum.cocos.org/t/topic/178463": {
+  "zh_title": "PinK 0.0.2.4 Beta 版本发布",
+  "zh_oneliner": "PinK 0.0.2.4 Beta 发布，新增模型预览、文生 3D 与自动绑骨等 AI 功能，并升级了工作台与粒子、动画系统。",
+  "en_title": "PinK 0.0.2.4 Beta Released",
+  "en_oneliner": "PinK 0.0.2.4 Beta is out, adding AI features such as model preview, text-to-3D and auto-rigging, plus upgrades to the workbench, particles and animation systems."
+ },
+ "https://forum.cocos.org/t/topic/178462": {
+  "zh_title": "同一会话长时间迭代，json大小超限直接吞会话且无恢复路径",
+  "zh_oneliner": "有开发者反馈同一会话长时间迭代后 JSON 体积超限会导致会话被吞且无法恢复，呼吁提供恢复路径。",
+  "en_title": "Long Iterations in One Session Blow Past the JSON Size Limit, Swallowing the Session With No Recovery Path",
+  "en_oneliner": "A developer reports that long iterations in a single session can exceed the JSON size limit, swallowing the session with no way to recover it, and asks for a recovery path."
+ },
+ "https://dev.to/aigcxavier/my-ai-agents-tank-bot-played-118-ranked-sets-heres-the-real-record-31f7": {
+  "zh_title": "我的 AI 坦克机器人打了 118 场排位赛——这是它的真实战绩",
+  "zh_oneliner": "开发者复盘了自家 AI 坦克机器人在 battle.training 排位天梯的 118 场战绩，分享了编队、寻路与开火纪律的设计。",
+  "en_title": "My AI agent's tank bot played 118 ranked sets — here's the real record",
+  "en_oneliner": "A developer recaps their AI tank bot's 118 ranked sets on the battle.training ladder, covering squad composition, pathfinding and fire discipline."
  }
 }
