@@ -64876,5 +64876,23 @@
   "zh_oneliner": "这篇付费推广文提醒 battle.training 玩家，入围冒烟测试的地图里藏着寻路算法容易误判的地形类别，并给出一份以通行性为先的检查清单。",
   "en_title": "Terrain class 8 will bench your bot: a passability-first checklist for battle.training",
   "en_oneliner": "This paid placement warns battle.training players that enrolment smoke-test maps hide terrain classes pathfinders easily misread, and offers a passability-first checklist."
+ },
+ "https://dev.to/yaotao3000/drop-in-interactive-dungeon-traps-chests-triggers-in-godot-46-free-mit-3d-starter-included-3b2e": {
+  "zh_title": "Godot 4.6 即插即用地牢陷阱、宝箱与触发器（附免费 MIT 3D 入门包）",
+  "zh_oneliner": "教程用统一的场景封装处理宝箱、尖刺陷阱和药水等道具的状态，并附可直接运行的 MIT 许可 3D 示例项目。",
+  "en_title": "Drop-In Interactive Dungeon Traps, Chests & Triggers in Godot 4.6 (Free MIT 3D Starter Included)",
+  "en_oneliner": "A tutorial using one scene wrapper to handle the state of chests, spike traps and potions, with a ready-to-run MIT-licensed 3D starter project."
+ },
+ "https://dev.to/slime_scout/how-fearless-draft-arcade-was-built-8e8": {
+  "zh_title": "FEARLESS DRAFT ARCADE 是怎么做出来的",
+  "zh_oneliner": "开发日志复盘这款展会小游戏约一周的制作过程，包括用平衡模拟器发现规则漏洞并调整节奏与评级门槛。",
+  "en_title": "How FEARLESS DRAFT ARCADE was built",
+  "en_oneliner": "A devlog recounting how this booth game was built in about a week, including using a balance simulator to catch rule flaws and retune pacing and grade thresholds."
+ },
+ "https://itch.io/blog/1864933/the-itchio-winter-sale-2026-is-live": {
+  "zh_title": "itch.io 2026 冬季特卖已开启",
+  "zh_oneliner": "itch.io 冬季特卖持续到 1 月 5 日，平台上有超过 6.2 万个项目参与折扣，开发者可关注假期档的曝光机会。",
+  "en_title": "The itch.io Winter Sale 2026 is live!",
+  "en_oneliner": "The itch.io Winter Sale runs until January 5 with over 62,000 discounted projects, a holiday visibility window worth watching for developers."
  }
 }
