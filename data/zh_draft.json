@@ -63934,5 +63934,53 @@
   "zh_oneliner": "多个《Destiny 2》粉丝复刻项目在与 Bungie 会面后宣布停止开发，并称这是他们自愿作出的决定。",
   "en_title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
   "en_oneliner": "Several Destiny 2 fan restoration projects have ceased development after meeting with Bungie to discuss the game's future, saying the decision was made of their own volition."
+ },
+ "https://indiegamesplus.com/girl-designer-preview": {
+  "zh_title": "《Girl Designer》：扮演靠接单为生的自由插画师",
+  "zh_oneliner": "这款剧情向小品让玩家体验自由艺术家靠接委托维持生计的日常，对想把创作职业本身做成题材的开发者是个轻巧的参考。",
+  "en_title": "‘Girl Designer’ is all about freelancing as an artist",
+  "en_oneliner": "This story-driven game puts players in the shoes of a freelance artist earning a living from commissions, a neat reference for developers turning creative work itself into a game theme."
+ },
+ "https://dev.to/yonka/elf-factory-the-story-behind-my-first-game-3of3": {
+  "zh_title": "Elf Factory：我的第一款游戏诞生记",
+  "zh_oneliner": "作者复盘用 AI 智能体辅助开发一款 2D 圣诞浏览器小游戏的经历，重点不在产品复杂度，而在如何把规划、实现、测试与评审串成有效的工程流程。",
+  "en_title": "Elf Factory: The Story Behind My First Game",
+  "en_oneliner": "The author looks back on building a small 2D Christmas browser game with AI agents, focusing less on product complexity and more on wiring planning, implementation, testing and review into an effective engineering process."
+ },
+ "https://dev.to/framesprite-team/i-fixed-the-foot-pop-in-an-eight-way-walk-then-the-lamp-switched-hands-3cl1": {
+  "zh_title": "修好了八方向行走的脚部跳帧，提灯却换了手",
+  "zh_oneliner": "一次 FrameSprite 像素动画练习记录了只画五个方向再镜像复用的取舍，以及镜像后前后脚与提灯手位对不上的细节问题，并附 Godot 工程可下载对照。",
+  "en_title": "I fixed the foot pop in an eight-way walk. Then the lamp switched hands.",
+  "en_oneliner": "A FrameSprite pixel-animation exercise examines drawing only five directions and mirroring the rest, including how mirrored frames swap the front boot and the lamp hand, with a downloadable Godot project to compare."
+ },
+ "https://www.gcores.com/articles/223733": {
+  "zh_title": "《冰汽时代 2》终章「激流」现已正式推出",
+  "zh_oneliner": "《冰汽时代 2》第三个也是最后一个 DLC 已登陆 PC、PlayStation 5 与 Xbox Series X|S，新场景以特斯拉能量塔和电力基础设施为核心，Steam 限时折扣持续到 2027 年 1 月 5 日。",
+  "en_title": "Frostpunk 2's final chapter DLC is now available",
+  "en_oneliner": "The third and final DLC for Frostpunk 2 has launched on PC, PlayStation 5 and Xbox Series X|S, with a new scenario built around the Tesla energy tower and power infrastructure, alongside a Steam sale running until January 5, 2027."
+ },
+ "https://www.blendernation.com/2026/12/18/blender52-is-back-in-2027": {
+  "zh_title": "Blender52 将于 2027 年回归",
+  "zh_oneliner": "每周一题的 Blender 创作挑战 Blender52 宣布 2027 年以新形象和新网站回归，全年 52 个周提示可作为练手与保持产出节奏的工具。",
+  "en_title": "Blender52 is BACK in 2027",
+  "en_oneliner": "The weekly Blender art challenge Blender52 returns in 2027 with a new look and website, offering 52 weekly prompts as a way to keep practicing and shipping small pieces."
+ },
+ "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes": {
+  "zh_title": "《Rayman Legends Retold》第二波更新带来 250 多项修复",
+  "zh_oneliner": "Ubisoft 在发售不到两周内为这款重制版推出第二个补丁，赶在假期季前再修 250 多个问题，更新说明已公布。",
+  "en_title": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
+  "en_oneliner": "Ubisoft has shipped a second patch for the remaster less than two weeks after launch, fixing another 250-plus issues ahead of the holiday season, with full patch notes published."
+ },
+ "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners": {
+  "zh_title": "PlayStation Blog 2026 年度游戏获奖名单公布",
+  "zh_oneliner": "PlayStation 官方博客公布了由玩家投票选出的 2026 年度游戏各奖项得主，表彰今年定义了 PlayStation 平台的作品与创作者。",
+  "en_title": "PS Blog Game of the Year 2026: The Winners",
+  "en_oneliner": "PlayStation Blog has announced the winners of its player-voted 2026 Game of the Year awards, celebrating the titles and creators that defined the platform this year."
+ },
+ "https://dev.to/jamesopj/every-coin-is-a-soldier-the-coingecko-data-layer-behind-my-solana-game-242": {
+  "zh_title": "每枚币都是一个士兵：我 Solana 游戏背后的 CoinGecko 数据层",
+  "zh_oneliner": "作者拆解如何把 CoinGecko 的两万多种加密货币行情数据接入一款 3 分钟对战小游戏，让每种币都能变成场上的士兵。",
+  "en_title": "Every coin is a soldier: the CoinGecko data layer behind my Solana game",
+  "en_oneliner": "The author breaks down wiring CoinGecko data for more than 21,000 cryptocurrencies into a three-minute battle game where any coin can become a soldier on the field."
  }
 }
