@@ -64222,5 +64222,71 @@
   "zh_oneliner": "Mattel Game Studios East 任命 Devin Nambiar 为新任总经理兼负责人，接替执掌该业务八年后卸任的 Amy Huang。",
   "en_title": "Mattel Game Studios East appoints Devin Nambiar as general manager",
   "en_oneliner": "Mattel Game Studios East has appointed Devin Nambiar as its new general manager and head, succeeding Amy Huang after eight years leading the business."
+ },
+ "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today": {
+  "zh_title": "《Fate/Extra Record》试玩版今日登陆 PS5",
+  "zh_oneliner": "该作的试玩版已上架 PlayStation Store，玩家可先体验月之圣杯战争的开篇内容。",
+  "en_title": "Fate/Extra Record demo launches on PS5 today",
+  "en_oneliner": "The demo is now on the PlayStation Store, letting players try the opening stretch of the Moon Holy Grail War."
+ },
+ "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
+  "zh_title": "《007 First Light》续作确认，IO Interactive 继续操刀",
+  "zh_oneliner": "Amazon MGM Studios 已确认续作立项，并继续与 IO Interactive 合作开发詹姆斯·邦德新作。",
+  "en_title": "007 First Light sequel confirmed with developer IOI to say on, as Amazon praises studio as \"an outstanding partner\"",
+  "en_oneliner": "Amazon MGM Studios has confirmed a sequel and will keep working with IO Interactive on the next James Bond game."
+ },
+ "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports": {
+  "zh_title": "ONS：GTA 6 带动英国 11 月零售价格指数上涨 0.3%",
+  "zh_oneliner": "英国国家统计局数据显示，GTA 6 对上月英国整体零售价格指数的上涨起到了拉动作用。",
+  "en_title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
+  "en_oneliner": "ONS data shows GTA 6 helped lift the UK's overall retail price index last month."
+ },
+ "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson": {
+  "zh_title": "《007 First Light》将出续作，IO 承诺创意打法与更多小道具",
+  "zh_oneliner": "IO Interactive 将再做一款詹姆斯·邦德游戏，官方称续作会拓展玩法思路并加入更多装备。",
+  "en_title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson",
+  "en_oneliner": "IO Interactive is making another James Bond game, promising a fresh creative direction and more gadgets."
+ },
+ "https://80.lv/articles/explore-afterlife-in-this-fear-hunger-like-gory-horror-jrpg": {
+  "zh_title": "在类《Fear & Hunger》的血腥恐怖 JRPG 里探索冥界",
+  "zh_oneliner": "恐怖 JRPG《Mondrayn》允许瞄准敌人不同身体部位攻击，甚至砍下头颅也未必能终结战斗。",
+  "en_title": "Explore Afterlife in This Fear & Hunger-Like Gory Horror JRPG",
+  "en_oneliner": "Horror JRPG Mondrayn lets you target specific body parts, and even decapitation may not end a fight."
+ },
+ "https://www.yystv.cn/p/14781": {
+  "zh_title": "回到千禧年！星图游戏嘉年华怀旧展区等你来玩",
+  "zh_oneliner": "12 月 18 日至 20 日，星图游戏嘉年华的怀旧展区用实物还原千禧年前后的电脑房，可亲手体验老电脑。",
+  "en_title": "Back to the Millennium: a retro zone awaits at the Star Atlas Game Carnival",
+  "en_oneliner": "From December 18 to 20, the carnival's retro zone recreates a turn-of-the-millennium computer room with playable vintage PCs."
+ },
+ "https://dev.to/darrellbest/godot-4-spell-system-tutorial-spelldata-resources-mana-regen-cast-bars-cooldowns-and-elemental-d4g": {
+  "zh_title": "Godot 4 法术系统教程：SpellData 资源、法力回复、施法条、冷却与元素状态",
+  "zh_oneliner": "教程演示如何用 SpellData 资源把法力、施法计时、冷却与持续伤害从玩家脚本中拆出，避免系统越堆越乱。",
+  "en_title": "Godot 4 spell system tutorial: SpellData resources, mana regen, cast bars, cooldowns, and elemental status effects",
+  "en_oneliner": "The tutorial shows how SpellData resources keep mana, cast timers, cooldowns and damage-over-time out of a tangled player script."
+ },
+ "https://dev.to/_21fd064819ff1707b8060/i-went-back-through-1500-or-so-nonograms-to-answer-a-comment-on-dev-4dcp": {
+  "zh_title": "为回复一条 DEV 评论，我回看了约 1500 道数织谜题",
+  "zh_oneliner": "数织游戏《Whale Squares》作者复盘了此前收到的难度反馈，并逐一回检了自己做过的大量谜题。",
+  "en_title": "I went back through 1,500 or so nonograms to answer a comment on DEV",
+  "en_oneliner": "The maker of nonogram game Whale Squares revisits earlier difficulty feedback by reviewing some 1,500 puzzles."
+ },
+ "https://dev.to/rpscripts-dev/how-to-spawn-a-vehicle-in-fivem-model-names-createvehicle-and-the-gotchas-2i9i": {
+  "zh_title": "FiveM 如何生成载具：模型名、CreateVehicle 与常见坑",
+  "zh_oneliner": "文章按顺序梳理 FiveM 生成载具要调用的原生函数，重点提醒模型名写错或模型未加载等常见问题。",
+  "en_title": "How to spawn a vehicle in FiveM: model names, CreateVehicle and the gotchas",
+  "en_oneliner": "The post walks through the FiveM natives for spawning vehicles in order, flagging wrong model names and unloaded models."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel": {
+  "zh_title": "任天堂发布 Switch 2 的 2026 年度回顾短片",
+  "zh_oneliner": "任天堂用一支约五分钟的回顾短片盘点了 Switch 2 进入第二年以来的重要时刻。",
+  "en_title": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
+  "en_oneliner": "Nintendo marked the Switch 2's second year with a roughly five-minute highlights reel."
+ },
+ "https://dev.to/miller_leo/generating-path-of-exile-2-10-filter-files-in-pure-typescript-2fe5": {
+  "zh_title": "用纯 TypeScript 生成《流放之路 2》1.0 的 .filter 文件",
+  "zh_oneliner": "文章讲解如何用 TypeScript 生成自上而下求值的 .filter 规则文件，避免 Hide 块位置或未加引号的 BaseType 导致物品被误隐藏。",
+  "en_title": "Generating Path of Exile 2 (1.0) .filter Files in Pure TypeScript",
+  "en_oneliner": "The post shows how to generate top-to-bottom .filter rule files in TypeScript without misplaced Hide blocks or unquoted BaseType values hiding items."
  }
 }
