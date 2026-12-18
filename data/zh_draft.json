@@ -64780,5 +64780,17 @@
   "zh_oneliner": "GameDiscoverCo 汇总 2026 年新发 PC 与主机游戏的表现，并附各平台发行数量统计。",
   "en_title": "Revealed: the top new PC/console games of 2026",
   "en_oneliner": "GameDiscoverCo rounds up how 2026's new PC and console games performed, with release counts by platform."
+ },
+ "https://dev.to/kaptraxyz/can-browser-games-built-with-ai-share-one-currency-4-new-games-in-kaptra-arcade-4lpo": {
+  "zh_title": "AI 做的浏览器游戏能共用一种货币吗？Kaptra Arcade 上线 4 款新作",
+  "zh_oneliner": "Kaptra Arcade 一口气上线 4 款 AI 参与制作的浏览器游戏，并尝试让它们共用同一套游戏内货币，探索跨游戏经济的玩法。",
+  "en_title": "Can browser games built with AI share one currency? 4 new games in Kaptra Arcade",
+  "en_oneliner": "Kaptra Arcade has launched four new browser games built with AI and is experimenting with a single shared in-game currency across them to explore cross-game economies."
+ },
+ "https://dev.to/argoness-prime/why-030-gray-detail-lighting-catches-ue-59-material-seam-bugs-that-lit-screenshots-hide-akm": {
+  "zh_title": "为何 0.30 灰阶细节光照能揪出 UE 5.9 材质与接缝问题，而打光截图却藏得住",
+  "zh_oneliner": "文章介绍在 Unreal Engine 5.9 中用 0.30 灰阶细节光照检查 3D 资产，能暴露普通打光视口截图容易掩盖的材质与接缝缺陷，适合自动化改资产后的验收。",
+  "en_title": "Why 0.30 Gray Detail Lighting Catches UE 5.9 Material & Seam Bugs That Lit Screenshots Hide",
+  "en_oneliner": "The article shows how 0.30 gray detail lighting in Unreal Engine 5.9 exposes material and seam flaws in 3D assets that ordinary lit viewport screenshots tend to hide, making it useful for checking assets after automated edits."
  }
 }
