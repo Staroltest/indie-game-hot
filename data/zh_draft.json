@@ -64432,5 +64432,53 @@
   "zh_oneliner": "作者的游戏在上线前五天已技术就绪，却被 Google Play 的封闭测试人数要求卡住，提醒独立开发者把招募测试者排进发行计划的早期。",
   "en_title": "Google's 12-tester wall is the final boss of indie Android dev — and nobody warns you about it",
   "en_oneliner": "The author's game was technically ready five days before launch but got stuck on Google Play's closed-testing headcount requirement, a reminder to recruit testers early in the release plan."
+ },
+ "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe": {
+  "zh_title": "指南：任天堂欧洲“假日特惠”中 70 多款 Switch 1 与 Switch 2 折扣游戏精选",
+  "zh_oneliner": "任天堂欧洲 eShop 假日促销开启，文章从大量打折游戏中挑出最值得入手的一批 Switch 与 Switch 2 作品。",
+  "en_title": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)",
+  "en_oneliner": "With Nintendo's European eShop holiday sale under way, this guide picks out the Switch and Switch 2 discounts most worth grabbing."
+ },
+ "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of": {
+  "zh_title": "3.5 盎司的乐趣：Xbox Nano 手柄的诞生",
+  "zh_oneliner": "文章回顾了这款迷你 Xbox 手柄的设计过程，讲述团队如何把完整操控体验塞进小巧机身。",
+  "en_title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
+  "en_oneliner": "The piece looks back at how the team designed the miniature Xbox controller and packed a full control experience into its tiny body."
+ },
+ "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash": {
+  "zh_title": "《十字军之王》开发商 Paradox 据报强制推行生成式 AI，引发玩家反弹",
+  "zh_oneliner": "据报道 Paradox 要求开发团队在后续工作中使用生成式 AI，这一决定在玩家群体中招致不满。",
+  "en_title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+  "en_oneliner": "Paradox is reportedly requiring its developers to use generative AI in future work, a move that has drawn criticism from players."
+ },
+ "https://dev.to/inputize/aim-assist-is-a-game-feature-not-a-tool-feature-two-pc-builds-that-say-yes-and-two-that-say-no-3mgm": {
+  "zh_title": "瞄准辅助是游戏功能而非工具功能：两款 PC 构建说行、两款说不行",
+  "zh_oneliner": "文章指出瞄准辅助必须写进游戏代码并按武器与距离调校，外部程序只能改变输入设备，无法真正添加这一功能。",
+  "en_title": "Aim assist is a game feature, not a tool feature: two PC builds that say yes and two that say no",
+  "en_oneliner": "Aim assist has to live in the game's code and be tuned per weapon and distance, while external programs can only change the input device and cannot truly add the feature."
+ },
+ "https://dev.to/srtohyknwumx/i-shipped-a-mobile-roguelike-defense-game-as-a-solo-dev-with-an-ai-writing-most-of-the-code-325a": {
+  "zh_title": "我以独立开发者身份发布了一款手游 Roguelike 塔防，代码大多由 AI 编写",
+  "zh_oneliner": "韩国独立开发者 Hyojin Park 分享了用 Unity 6 并借助 AI 大量写代码，独自完成并上线 Dofarming: Roguelike Defense 的经历。",
+  "en_title": "I shipped a mobile roguelike defense game as a solo dev, with an AI writing most of the code",
+  "en_oneliner": "South Korean solo developer Hyojin Park shares how they built and shipped Dofarming: Roguelike Defense in Unity 6 with AI writing much of the code."
+ },
+ "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance": {
+  "zh_title": "“她们全走也无所谓”：RGG 工作室负责人直播言论轻视增长中的女性粉丝群",
+  "zh_oneliner": "横山昌义称自己不想讨好任何性别，却在直播中特别点名女性玩家，引发争议。",
+  "en_title": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
+  "en_oneliner": "Masayoshi Yokoyama said he does not want to pander to any gender, yet singled out women players during a livestream, sparking controversy."
+ },
+ "https://dev.to/johnx4321/tidethief-steal-back-the-sunrise-with-your-breath-21lb": {
+  "zh_title": "TIDETHIEF：用呼吸夺回日出",
+  "zh_oneliner": "这款为 Presage SmartSpectra SDK 挑战赛打造的解谜潜入游戏，设定在一座被洪水淹没的发条城市中。",
+  "en_title": "TIDETHIEF: Steal Back the Sunrise With Your Breath",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this puzzle heist is set in a flooded clockwork city."
+ },
+ "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film": {
+  "zh_title": "《生化危机》新片制片人与《8 号出口》发行方联手 Red Barrels 打造《逃生》电影",
+  "zh_oneliner": "Red Barrels 的恐怖游戏《逃生》将搬上大银幕，合作方包括 Zach Cregger 版《生化危机》电影的制片人以及《8 号出口》的发行方。",
+  "en_title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
+  "en_oneliner": "Red Barrels' horror game Outlast is heading to the big screen, in a partnership involving the producer of Zach Cregger's Resident Evil film and the distributor of Exit 8."
  }
 }
