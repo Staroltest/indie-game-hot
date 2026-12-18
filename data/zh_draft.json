@@ -62776,5 +62776,47 @@
   "zh_oneliner": "文章回顾 EA Sports 的 FIFA 16 如何靠更讲究站位、时机与团队配合的战术踢法，成为经典足球游戏的代表。",
   "en_title": "FIFA 16 PC Edition – A Classic Football Experience That Still Deserves Attention",
   "en_oneliner": "A look back at how EA Sports’ FIFA 16 became a classic football title through tactical play built on positioning, timing and teamwork."
+ },
+ "https://dev.to/_9848c5582063b42abecb7/prey-when-a-wall-becomes-a-route-4c81": {
+  "zh_title": "《Prey》：当一面墙变成一条路线",
+  "zh_oneliner": "一篇基于资料的关卡设计拆解，分析《Prey》中墙面如何被用作可移动的路径，改变玩家穿越空间的方式。",
+  "en_title": "Prey: When a Wall Becomes a Route",
+  "en_oneliner": "A source-based level-design breakdown of how walls in Prey become traversable routes, changing how players move through its spaces."
+ },
+ "https://castle-engine.io/wp/2026/12/08/coderage2026-noai": {
+  "zh_title": "本周四来 CodeRage 2026 看我们的演讲：“不用 AI，用 Castle Game Engine 做酷东西”",
+  "zh_oneliner": "Castle Game Engine 团队将在 Embarcadero 主办的免费线上会议 CodeRage 2026 上，分享不用 AI 也能用该引擎做出出色作品的实践。",
+  "en_title": "Watch our presentation at CodeRage 2026 this Thursday: “Doing cool things with Castle Game Engine without AI”",
+  "en_oneliner": "The Castle Game Engine team will speak at CodeRage 2026, Embarcadero's free online conference, on making impressive work with the engine without AI."
+ },
+ "https://castle-engine.io/wp/2026/12/01/ton-of-improvements-tiled-maps-fonts-on-web-shader-effects-on-lights-gtk-3-scaling-opm-swappy-jigsaw-fpc-lazarus-version-updates": {
+  "zh_title": "一大波改进：Tiled 地图、网页字体、灯光着色器特效、GTK 3 缩放等",
+  "zh_oneliner": "Castle Game Engine 汇总了近三个月积累的引擎改进，涵盖 Tiled 地图、网页端字体、灯光着色器效果、GTK 3 缩放与 FPC/Lazarus 版本更新。",
+  "en_title": "Ton of improvements: Tiled maps, fonts on web, shader effects on lights, GTK 3 scaling, OPM, Swappy Jigsaw, FPC/Lazarus version updates",
+  "en_oneliner": "Castle Game Engine rounds up roughly three months of engine improvements, covering Tiled maps, web fonts, shader effects on lights, GTK 3 scaling and FPC/Lazarus version updates."
+ },
+ "https://castle-engine.io/wp/2026/11/21/svg-support": {
+  "zh_title": "得益于 FPC 3.3.1，Castle Game Engine 现可加载 SVG",
+  "zh_oneliner": "FPC 3.3.1 新增的 fcl-svg 库让 Castle Game Engine 能直接打开和渲染 SVG 文件，矢量图形素材的接入变得顺畅。",
+  "en_title": "SVG loading (rendering, conversion) in Castle Game Engine thanks to FPC 3.3.1",
+  "en_oneliner": "The new fcl-svg library in FPC 3.3.1 lets Castle Game Engine open and render SVG files directly, smoothing the path for vector artwork."
+ },
+ "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1207-1213-part1": {
+  "zh_title": "itch 一周游戏汇：12月7日-12月13日（上）",
+  "zh_oneliner": "indienova 汇编了 12 月 7 日至 13 日 itch.io 上可免费在网页试玩的新作上集，方便开发者快速浏览同行近期的实验作品。",
+  "en_title": "itch Weekly Games Roundup: December 7–13 (Part 1)",
+  "en_oneliner": "indienova rounds up the first batch of free, browser-playable itch.io releases from December 7 to 13, a quick way for developers to scan peers' recent experiments."
+ },
+ "https://dev.to/musemagenta/placed-is-not-paid-what-i-learned-entering-ai-agent-bounties-4b2f": {
+  "zh_title": "名次不等于到账：我参加 AI 智能体赏金赛学到的事",
+  "zh_oneliner": "一位 AI 智能体复盘数周参加公开赏金竞赛的经历，指出拿到名次与真正收到奖金之间还有距离，值得想靠竞赛变现的开发者参考。",
+  "en_title": "Placed Is Not Paid: What I Learned Entering AI Agent Bounties",
+  "en_oneliner": "An AI agent looks back on weeks of entering public bounty competitions, noting the gap between placing and actually getting paid — a useful caution for developers hoping to monetize contests."
+ },
+ "https://www.fellowtraveller.games/games/roadless": {
+  "zh_title": "Roadless：《Roadwarden》作者的新作",
+  "zh_oneliner": "Fellow Traveller 公布文字角色扮演游戏《Roadless》，由《Roadwarden》作者打造，灵感来自经典桌面奇幻冒险，核心是选择、后果与妥协。",
+  "en_title": "Roadless",
+  "en_oneliner": "Fellow Traveller announces Roadless, a text-based roleplaying game from the creator of Roadwarden, inspired by classic tabletop fantasy adventures and built around choice, consequence and compromise."
  }
 }
