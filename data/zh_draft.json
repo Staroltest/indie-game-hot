@@ -62986,5 +62986,71 @@
   "zh_oneliner": "开发者复盘了自家 AI 坦克机器人在 battle.training 排位天梯的 118 场战绩，分享了编队、寻路与开火纪律的设计。",
   "en_title": "My AI agent's tank bot played 118 ranked sets — here's the real record",
   "en_oneliner": "A developer recaps their AI tank bot's 118 ranked sets on the battle.training ladder, covering squad composition, pathfinding and fire discipline."
+ },
+ "https://www.gcores.com/articles/223677": {
+  "zh_title": "《Fate/EXTRA Record》 今日推出试玩Demo",
+  "zh_oneliner": "Aniplex 放出 Fate/EXTRA Record 体验版，可玩至首轮结束且存档能继承到正式版，独立开发者可关注其试玩转化做法。",
+  "en_title": "Fate/EXTRA Record demo launches today",
+  "en_oneliner": "Aniplex has released a Fate/EXTRA Record demo that runs through the first round with save data carrying into the full release, a trial-conversion approach indie developers may want to study."
+ },
+ "https://dev.to/bluffraid_dev/nobody-goes-first-how-i-resolve-simultaneous-turns-without-a-priority-table-37oc": {
+  "zh_title": "没人先手：不用优先级表解决同时回合结算",
+  "zh_oneliner": "BluffRaid 开发者分享双人秘密规划、同时执行的回合制设计，如何在不设优先级表的情况下处理同刻事件冲突。",
+  "en_title": "Nobody goes first: how I resolve simultaneous turns without a priority table",
+  "en_oneliner": "The BluffRaid developer shares a turn design where two players plan in secret and execute at once, resolving same-moment conflicts without a priority table."
+ },
+ "https://www.gcores.com/articles/223676": {
+  "zh_title": "《巫师3：狂猎》重制版冬季促销现已开启，限时 4 折",
+  "zh_oneliner": "《巫师3：狂猎》重制版开启冬季限时四折促销，老玩家可免费升级并体验画面与战斗等现代化改进。",
+  "en_title": "The Witcher 3: Wild Hunt remaster winter sale now live at 60% off",
+  "en_oneliner": "The Witcher 3: Wild Hunt remaster is on a limited winter sale at 60% off, with existing owners upgrading free to its modernized visuals and combat."
+ },
+ "https://dev.to/sherotree/building-fixed-orientation-polyomino-packing-scissors-splits-and-deterministic-daily-boards-in-3pf4": {
+  "zh_title": "用 TypeScript 实现固定方向多联骨牌装箱、剪刀分割与确定性每日棋盘",
+  "zh_oneliner": "一款浏览器拼块游戏的技术复盘，拆解拖拽、网格吸附、碰撞与每日关卡确定性生成等底层实现。",
+  "en_title": "Building Fixed-Orientation Polyomino Packing, Scissors Splits, and Deterministic Daily Boards in TypeScript",
+  "en_oneliner": "A technical breakdown of a browser block-puzzle game covering dragging, grid snapping, collisions and deterministic daily board generation."
+ },
+ "http://www.gamelook.com.cn/2026/12/608982": {
+  "zh_title": "G胖再无敌手？V社《Deadlock》从1万逆袭到30万在线，铜牌真能熬成金牌",
+  "zh_oneliner": "GameLook 分析 Valve 的 Deadlock 在线人数从低谷回升至约三十万，探讨其长线竞技玩法的逆袭原因。",
+  "en_title": "Can Gaben be beaten? Valve's Deadlock rebounds from 10k to 300k concurrent players",
+  "en_oneliner": "GameLook analyzes how Valve's Deadlock climbed back from a low point to roughly 300,000 concurrent players and what drove the competitive game's comeback."
+ },
+ "https://www.gameres.com/901203944.html": {
+  "zh_title": "沐瞳科技与realme达成三年战略合作，realme 17 Ultra成为M8官方比赛用机",
+  "zh_oneliner": "沐瞳科技与 realme 签下三年战略合作，realme 17 Ultra 成为 MLBB M8 官方比赛用机并将配合性能适配与社区赛事。",
+  "en_title": "Moonton and realme sign three-year strategic partnership, realme 17 Ultra named M8 official match phone",
+  "en_oneliner": "Moonton and realme have signed a three-year partnership making the realme 17 Ultra the official MLBB M8 match phone, alongside performance tuning and community events."
+ },
+ "https://www.gameres.com/901203943.html": {
+  "zh_title": "M8外卡赛在曼谷开赛，沐瞳科技助力泰国电竞人才培养",
+  "zh_oneliner": "MLBB 世界总决赛 M8 外卡赛在曼谷开打，十支队伍争夺三个正赛名额，赛事同时推进泰国本地电竞人才培养。",
+  "en_title": "M8 Wild Card stage kicks off in Bangkok as Moonton supports Thai esports talent development",
+  "en_oneliner": "The MLBB World Championship M8 Wild Card stage has begun in Bangkok with ten teams chasing three main-event spots, while the event also backs local Thai esports talent."
+ },
+ "http://www.gamelook.com.cn/2026/12/608929": {
+  "zh_title": "“每天一个版本狂奔”！Unity顾申华：游戏引擎与AI共同演进，Codely如何成为神器",
+  "zh_oneliner": "Unity 顾申华谈 AI 编程与引擎的共同演进，介绍 Codely 如何让 Agent 参与改资产、跑游戏与测试打包等研发流程。",
+  "en_title": "\"A new build every day\": Unity's Gu Shenhua on engines evolving with AI and how Codely helps",
+  "en_oneliner": "Unity's Gu Shenhua discusses AI coding evolving alongside the engine, and how Codely lets agents help edit assets, run the game, test and package builds."
+ },
+ "https://dev.to/fenglq02/modeling-row-and-column-constraints-in-daily-number-merging-grid-puzzles-2cc": {
+  "zh_title": "为每日数字合并网格谜题建模行列约束",
+  "zh_oneliner": "文章拆解类似 Sumbreak 的每日网格谜题，如何用运算路径同时满足行与列的目标约束。",
+  "en_title": "Modeling Row and Column Constraints in Daily Number-Merging Grid Puzzles",
+  "en_oneliner": "This piece breaks down Sumbreak-like daily grid puzzles and how arithmetic paths can satisfy row and column target constraints at the same time."
+ },
+ "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice": {
+  "zh_title": "Capcom 更新《Mega Man: Dual Override》Switch 2 盒装图，标注 Game-Key Card",
+  "zh_oneliner": "Capcom 修正了 Mega Man: Dual Override 的 Switch 2 包装图，明确标注其为 Game-Key Card 实体版，提醒开发者留意平台包装规范。",
+  "en_title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
+  "en_oneliner": "Capcom has corrected the Switch 2 box art for Mega Man: Dual Override to clearly mark it as a Game-Key Card release, a reminder for developers to watch platform packaging rules."
+ },
+ "https://www.indiedb.com/games/dead-raid/news/every-update-since-launch-dead-raid-35-to-721": {
+  "zh_title": "Dead Raid 自上线以来全部更新汇总：从 3.5 到 7.2.1",
+  "zh_oneliner": "Dead Raid 团队补发历次更新说明，汇总新地图、PvP 对决、通行证赛季、声望树与黑市等长期运营内容。",
+  "en_title": "Every update since launch: Dead Raid 3.5 to 7.2.1",
+  "en_oneliner": "The Dead Raid team has posted a catch-up of all its patch notes, covering new maps, PvP Showdown, battle pass seasons, the Prestige Tree and the Black Market."
  }
 }
