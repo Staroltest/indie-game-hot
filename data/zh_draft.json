@@ -64702,5 +64702,53 @@
   "zh_oneliner": "Ken Levine 认为 AI 适合绕过游戏开发里枯燥重复的工序，但他对把 AI 当作创意工具本身兴趣不大。",
   "en_title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
   "en_oneliner": "Ken Levine sees AI as a way to skip the dull, repetitive parts of game development, while showing little interest in it as a creative tool itself."
+ },
+ "https://www.indiedb.com/games/snowball-arena/news/snowball-arena-update-cover-snow-trails-and-a-gentler-first-round": {
+  "zh_title": "Snowball Arena 更新：掩体、雪痕与更温和的首回合",
+  "zh_oneliner": "这次更新让机器人更会利用掩体躲避，并让近处雪球的轨迹更容易看清，首回合的节奏也放缓了。",
+  "en_title": "Snowball Arena update: cover, snow trails and a gentler first round",
+  "en_oneliner": "This update makes bots better at using cover, makes nearby snowballs easier to track, and eases the pace of the first round."
+ },
+ "https://www.indiedb.com/games/lewis-entropy/news/my-first-real-build-is-alive-place-your-bets": {
+  "zh_title": "我的第一个真正可玩版本上线了——来下注吧",
+  "zh_oneliner": "开发者记录了首个浏览器可玩版的制作过程，涵盖界面、计时与衰减系统、三消式种田、七种食物以及仓库容量等资源限制。",
+  "en_title": "My First Real Build Is Alive — Place Your Bets 🔥",
+  "en_oneliner": "The developer walks through building the first playable browser version, covering UI, timers and decay, match-3 farming, seven food types, and warehouse and resource limits."
+ },
+ "https://dev.to/joshua_isla_560439b549285/item-spotlight-heartwood-infusion-m0k": {
+  "zh_title": "道具聚焦：心木浸剂",
+  "zh_oneliner": "一款浏览器 MMORPG 介绍其恢复道具心木浸剂，可回复生命并提升专注，文中附有图鉴与免费试玩入口。",
+  "en_title": "Item Spotlight: heartwood infusion",
+  "en_oneliner": "A browser MMORPG spotlights its heartwood infusion, a restorative brew that restores health and focus, with a wiki guide and a free browser demo."
+ },
+ "https://dev.to/quady3d-ai/collision-pivots-and-lods-what-ai-generated-3d-assets-still-need-before-a-game-scene-3bi0": {
+  "zh_title": "碰撞、轴心与 LOD：AI 生成的 3D 资产进场景前还缺什么",
+  "zh_oneliner": "文章拆解 AI 生成网格落地为游戏资产前要补的功课，包括合理尺寸、可用轴心、碰撞体、可导出的材质与细节层级规划。",
+  "en_title": "Collision, pivots and LODs: what AI-generated 3D assets still need before a game scene",
+  "en_oneliner": "A breakdown of what an AI-generated mesh still needs before it becomes a game asset, from sensible scale and a usable pivot to collision, export-safe materials and level-of-detail planning."
+ },
+ "https://dev.to/quady3d-ai/from-preview-to-game-prop-five-checks-before-an-ai-generated-mesh-enters-a-scene-ggg": {
+  "zh_title": "从预览到游戏道具：AI 生成网格进场景前的五项检查",
+  "zh_oneliner": "作者分享验收 AI 生成或修复道具的五步检查法，重点看尺寸、朝向与轴心是否经得起引擎、玩家和光照的实际考验。",
+  "en_title": "From preview to game prop: five checks before an AI-generated mesh enters a scene",
+  "en_oneliner": "Five checks for accepting an AI-generated or repaired prop, focused on whether its scale, orientation and pivot hold up against the engine, the player and the lighting."
+ },
+ "https://dev.to/youngjae_lee_8f1bb0f8ded9/a-week-before-christmas-the-browser-tab-is-the-console-i-wish-wed-had-3bk4": {
+  "zh_title": "圣诞前一周，浏览器标签页就是我想要的那台主机",
+  "zh_oneliner": "开发者反思家庭游戏设备繁琐的开机设置，并介绍自己做的免主机浏览器体感游戏，用手机或笔记本打开网页就能玩。",
+  "en_title": "A week before Christmas, the browser tab is the console I wish we'd had",
+  "en_oneliner": "A developer reflects on the tedious setup ritual of family game hardware and introduces a console-free browser motion game that runs on a phone or laptop."
+ },
+ "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance": {
+  "zh_title": "在街机清版射击《Outbreak Vengeance》中迎战尸潮，现已发售",
+  "zh_oneliner": "这款街机风格的打僵尸游戏已登陆 Xbox Series X|S 并支持 Xbox Play Anywhere，官方同时分享了上手技巧与隐藏要素。",
+  "en_title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
+  "en_oneliner": "This arcade-style zombie slay-em-up has launched on Xbox Series X|S with Xbox Play Anywhere support, alongside official gameplay tips and secrets."
+ },
+ "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam": {
+  "zh_title": "《Ace Combat 8: Wings of Theve》在 Steam 上线免费试玩版",
+  "zh_oneliner": "这款飞行游戏已在 Steam 放出免费 Demo，玩家可以先试飞体验，再决定是否购买。",
+  "en_title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+  "en_oneliner": "The flight game now has a free demo on Steam, letting players try it before deciding whether to buy."
  }
 }
