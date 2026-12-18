@@ -64612,5 +64612,47 @@
   "zh_oneliner": "poncle 推出圣诞惊喜派对游戏 Vampire Party，玩法是向朋友扔石头，限时免费领取。",
   "en_title": "Happy Holidays - Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
   "en_oneliner": "poncle has released Vampire Party, a surprise Christmas party game about throwing rocks at friends, free for a limited time."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/60-fps-camera-lerp-in-vanilla-js-ship-smooth-target-tracking-fast-with-ai-600": {
+  "zh_title": "原生 JS 实现 60 FPS 相机插值：快速做出顺滑的目标跟随",
+  "zh_oneliner": "讲解如何用数学插值消除 2D 浏览器游戏的镜头抖动，让相机跟随目标时既顺滑又不拖沓。",
+  "en_title": "60 FPS Camera Lerp in Vanilla JS: Ship Smooth Target Tracking Fast with AI",
+  "en_oneliner": "Explains how mathematical interpolation removes camera jitter in 2D browser games, keeping target tracking smooth without feeling sluggish."
+ },
+ "https://dev.to/jay_rerollmylife/building-a-browser-based-bitlife-alternative-deterministic-event-scheduling-with-eligibility-gates-1dg8": {
+  "zh_title": "做一款浏览器版 BitLife 替代品：带资格门槛与冷却的确定性事件调度",
+  "zh_oneliner": "拆解人生模拟游戏背后的事件系统，说明如何用确定性调度、触发条件和冷却时间控制每年的随机事件。",
+  "en_title": "Building a Browser-Based BitLife Alternative: Deterministic Event Scheduling With Eligibility Gates and Cooldowns",
+  "en_oneliner": "Breaks down the event system behind a life-sim game, showing how deterministic scheduling, eligibility conditions, and cooldowns govern each year's random events."
+ },
+ "https://dev.to/api_ton_5a09e89ff79d2435b/destructible-terrain-in-a-browser-worms-like-a-1-bit-mask-copy-on-write-tiles-and-a-carve-log-3pkd": {
+  "zh_title": "浏览器版类 Worms 可破坏地形：1 位掩码、写时复制瓦片与挖掘日志",
+  "zh_oneliner": "以浏览器炮战游戏 Bear Wars 的源码为例，介绍爆炸挖洞背后的地形数据结构与增量记录方法。",
+  "en_title": "Destructible terrain in a browser Worms-like: a 1-bit mask, copy-on-write tiles and a carve log",
+  "en_oneliner": "Using the source of browser artillery game Bear Wars, it walks through the terrain data structures and incremental logging behind explosion-carved holes."
+ },
+ "https://aftermath.site/boss-fight-age-of-empires": {
+  "zh_title": "《帝国时代》标志性“Wololo”背后的故事",
+  "zh_oneliner": "回顾这句经典僧侣台词的由来，开发者坦言当初只是开玩笑放进去，想看看玩家反应。",
+  "en_title": "The Story Behind Age Of Empires' Iconic 'Wololo'",
+  "en_oneliner": "Looks back at how the classic monk line came to be, with its developer admitting it began as a joke to test player reactions."
+ },
+ "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation": {
+  "zh_title": "索尼 CEO 称公司不急于推出次世代主机",
+  "zh_oneliner": "尽管 PlayStation 6 的迹象不断，索尼高层表示将放慢主机世代交替的节奏。",
+  "en_title": "Sony CEO says the company is not rushing its next-generation consoles",
+  "en_oneliner": "Despite growing signs of a PlayStation 6, Sony's leadership says it will take the console generational transition more slowly."
+ },
+ "https://www.pocketgamer.biz/new-release-roundup-silver-palace-minecraft-dungeons-angry-birds-egg-wars-and-more": {
+  "zh_title": "新游汇总：Silver Palace、Minecraft Dungeons、Angry Birds: Egg Wars 等",
+  "zh_oneliner": "汇总近期发布的多款新游戏，涵盖 Silver Palace、Minecraft Dungeons 与 Angry Birds: Egg Wars 等作品。",
+  "en_title": "New release roundup: Silver Palace, Minecraft Dungeons, Angry Birds: Egg Wars, and more",
+  "en_oneliner": "A roundup of recent game releases, including Silver Palace, Minecraft Dungeons, and Angry Birds: Egg Wars."
+ },
+ "https://www.yystv.cn/p/14783": {
+  "zh_title": "AI彻底征服《杀戮尖塔》后，只留给人类参悟不透的天书",
+  "zh_oneliner": "专门训练的强化学习 AI 已攻克《杀戮尖塔2》最高难度，其打法反过来成了人类玩家研究的新标杆。",
+  "en_title": "After AI Conquered Slay the Spire, All That Remains Is a Playbook Humans Cannot Decipher",
+  "en_oneliner": "Specially trained reinforcement-learning AIs have beaten Slay the Spire 2 on its highest difficulty, and their play has become a new benchmark for human players to study."
  }
 }
