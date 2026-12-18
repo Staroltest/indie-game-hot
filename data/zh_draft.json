@@ -64078,5 +64078,65 @@
   "zh_oneliner": "PlayStation 博客在《最终幻想 X》登陆 PS2 二十五年之际回顾这款 RPG 在系列中的地位，并通过访谈重温其创作历程。",
   "en_title": "Final Fantasy X: 25th Anniversary Interview",
   "en_oneliner": "Twenty-five years after its PlayStation 2 release, the PlayStation Blog revisits Final Fantasy X's place in the RPG series through an anniversary interview."
+ },
+ "https://80.lv/articles/build-a-forest-for-three-seasons-with-this-unity-asset-pack": {
+  "zh_title": "用这套 Unity 资源包搭出三季森林",
+  "zh_oneliner": "一套 Unity 森林环境资源可切换夏、秋、冬景色，并控制积雪分布，支持 URP 与 HDRP 管线。",
+  "en_title": "Build a Forest for Three Seasons With This Unity Asset Pack",
+  "en_oneliner": "A Unity forest environment pack lets you switch between summer, autumn and winter scenes and control snow placement in URP or HDRP."
+ },
+ "https://www.gcores.com/videos/223717": {
+  "zh_title": "从小给魔兽充点卡月卡终于轮到魔兽送我典藏版了",
+  "zh_oneliner": "机核新视频账号首期聊起多年为魔兽充值的回忆，以及收到典藏版的经历。",
+  "en_title": "After Years of Paying for WoW, Blizzard Finally Sent Me a Collector's Edition",
+  "en_oneliner": "A new Gcores video channel opens with memories of years spent paying for World of Warcraft and receiving a collector's edition."
+ },
+ "https://www.gcores.com/articles/223735": {
+  "zh_title": "《塞尔达传说》大电影直面会将于12月22日举行",
+  "zh_oneliner": "任天堂宣布12月22日晚举行塞尔达真人电影专场直面会，届时首次公开影片画面。",
+  "en_title": "The Legend of Zelda Movie Direct Set for December 22",
+  "en_oneliner": "Nintendo will hold a Zelda live-action movie Direct on the evening of December 22, showing footage from the film for the first time."
+ },
+ "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december": {
+  "zh_title": "塞尔达大电影下周12月22日办专场直面会",
+  "zh_oneliner": "任天堂下周为塞尔达电影单独办一场直面会，时间为12月22日。",
+  "en_title": "The Legend Of Zelda Movie Gets A Nintendo Direct Next Week, 22nd December",
+  "en_oneliner": "Nintendo is holding a dedicated Direct for the Zelda movie next week on December 22."
+ },
+ "https://dev.to/zimlearn/high-performance-javascript-confetti-and-particle-effects-on-canvas-vs-dom-zim-1p8": {
+  "zh_title": "高性能 JavaScript 五彩纸屑与粒子特效：Canvas 对比 DOM（ZIM）",
+  "zh_oneliner": "文章对比用 Canvas 与 DOM 实现五彩纸屑和火花粒子，指出大量增删 DOM 元素会拖慢浏览器。",
+  "en_title": "High-Performance JavaScript Confetti and Particle Effects on Canvas vs DOM (ZIM)",
+  "en_oneliner": "A comparison of Canvas and DOM for confetti and spark particles, noting that constantly adding and removing DOM elements slows the browser."
+ },
+ "https://www.indiedb.com/games/chronicles-of-vaeltaja-in-search-of-the-great-wanderer/news/the-great-north-pt2-update-will-be-released-during-steam-winter-sale": {
+  "zh_title": "《Chronicles of Vaeltaja》The Great North Pt.2 更新将在 Steam 冬促期间上线",
+  "zh_oneliner": "这款独立 RPG 的下个内容更新带来新大地图区域与主线地牢，并优化既有区域，计划冬促期间发布。",
+  "en_title": "The Great North Pt.2 Update Will Be Released During Steam Winter Sale",
+  "en_oneliner": "The indie RPG's next content update adds a new overworld area and main story dungeon plus improvements to existing areas, planned for the Steam Winter Sale."
+ },
+ "https://dev.to/tony_chen_2026/7-ways-to-list-supported-text-to-speech-voices-before-saving-narrator-choices-38nc": {
+  "zh_title": "保存旁白选择前列出支持的 TTS 语音的 7 种方法",
+  "zh_oneliner": "文章建议用带版本的语音目录列出可用 TTS 声音，并在保存前用同一快照校验旁白选择。",
+  "en_title": "7 Ways to List Supported Text-to-Speech Voices Before Saving Narrator Choices",
+  "en_oneliner": "The post suggests listing TTS voices from a versioned catalog and validating narrator choices against that same snapshot before saving."
+ },
+ "https://www.indiedb.com/games/combat-orders-42/news/co-42-dev-diary-5-new-demo-and-happy-holidays": {
+  "zh_title": "《CO '42》开发日志 #5：新试玩版与节日问候",
+  "zh_oneliner": "开发团队发布第五篇日志，介绍新版试玩 demo 的进展并送上节日问候。",
+  "en_title": "CO ’42 Dev Diary #5 - New demo and happy holidays",
+  "en_oneliner": "The developers share their fifth dev diary with an update on the new demo version and holiday greetings."
+ },
+ "https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android": {
+  "zh_title": "Netflix 在安卓上测试即点即玩小游戏",
+  "zh_oneliner": "Netflix 向美国部分会员开放安卓端即点即玩小游戏测试，首批为几款轻量作品。",
+  "en_title": "Netflix tests instantly playable mini-games on Android",
+  "en_oneliner": "Netflix is testing instantly playable mini-games with select members in the US on Android, starting with a handful of bite-sized titles."
+ },
+ "https://www.pocketgamer.biz/epic-games-accuses-apple-of-withholding-hundreds-of-app-store-documents": {
+  "zh_title": "Epic 指控 Apple 扣留数百份 App Store 文件",
+  "zh_oneliner": "Epic 在法庭文件中指控 Apple 在外链佣金争议中扣留数百份文件，包括内部财务报表。",
+  "en_title": "Epic Games accuses Apple of withholding hundreds of App Store documents",
+  "en_oneliner": "Epic accused Apple in a court filing of withholding hundreds of documents, including internal financial statements, in the link-out commission dispute."
  }
 }
