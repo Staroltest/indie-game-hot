@@ -63982,5 +63982,59 @@
   "zh_oneliner": "作者拆解如何把 CoinGecko 的两万多种加密货币行情数据接入一款 3 分钟对战小游戏，让每种币都能变成场上的士兵。",
   "en_title": "Every coin is a soldier: the CoinGecko data layer behind my Solana game",
   "en_oneliner": "The author breaks down wiring CoinGecko data for more than 21,000 cryptocurrencies into a three-minute battle game where any coin can become a soldier on the field."
+ },
+ "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft": {
+  "zh_title": "PS1经典RPG《Alundra》登陆PC，却陷入生成式AI与创意盗用指控",
+  "zh_oneliner": "《Alundra》PC复刻版更新了画面与操作，却因被指使用生成式AI且原作团队未参与而引发争议，给老游戏移植的授权与口碑敲响警钟。",
+  "en_title": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
+  "en_oneliner": "The PC remaster of Alundra updates its graphics and controls, but accusations of generative AI use and no involvement from the original team have sparked controversy, a warning for licensing and reputation in retro ports."
+ },
+ "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people": {
+  "zh_title": "Epic高管坚持认为，AI生成的GTA 6级游戏到2027年初只需几个月就能做出来",
+  "zh_oneliner": "Epic高管再次强调小型AI核心团队的潜力，认为AI工具正迅速缩短大型游戏的开发周期，开发者应尽早调整自己的工作方式。",
+  "en_title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+  "en_oneliner": "An Epic executive again stressed the potential of small AI-focused core teams, arguing that AI tools are rapidly shortening large-game development cycles and developers should adapt their workflows early."
+ },
+ "https://dev.to/jia_liyuan_ea34a53df6db8c/strands-unlimited-where-an-endless-themed-word-search-fits-in-a-daily-puzzle-habit-35j1": {
+  "zh_title": "Strands Unlimited：无尽主题找词如何融入每日益智习惯",
+  "zh_oneliner": "文章探讨每日益智游戏解完只能等明天的节奏局限，以及无尽主题找词模式如何填补等待空档并延长玩家停留时间。",
+  "en_title": "Strands Unlimited: Where an Endless Themed Word Search Fits in a Daily Puzzle Habit",
+  "en_oneliner": "The post explores the limits of daily puzzle games where finishing means waiting until tomorrow, and how an endless themed word-search mode can fill that gap and extend player engagement."
+ },
+ "https://www.deconstructoroffun.com/blog/2026-predictions-scorecard": {
+  "zh_title": "十二分之六点五：给我的2026年预测打分",
+  "zh_oneliner": "Deconstructor of Fun 回顾自己对2026年的行业预测，逐条核对命中、半对与落空之处，是一次难得的预测复盘样本。",
+  "en_title": "Six and a Half Out of Twelve: Grading My 2026 Predictions",
+  "en_oneliner": "Deconstructor of Fun revisits its 2026 industry predictions, scoring the hits, half-hits and misses in a rare public forecast post-mortem."
+ },
+ "https://dev.to/nesimrazon/how-do-you-score-a-daily-puzzle-leaderboard-stars-then-speed-4gb1": {
+  "zh_title": "每日益智排行榜怎么计分？先看星级，再比速度",
+  "zh_oneliner": "文章分享每日益智游戏排行榜的计分规则设计：先以星级区分完成质量，再用速度打破同分，兼顾公平与竞争感。",
+  "en_title": "How Do You Score a Daily Puzzle Leaderboard? Stars, Then Speed",
+  "en_oneliner": "The post shares a leaderboard scoring rule for daily puzzle games: rank by stars first to reflect completion quality, then use speed as the tiebreaker for fairness and competition."
+ },
+ "https://dev.to/nesimrazon/ad-consent-never-shows-when-an-app-opens-offline-the-fix-4c4h": {
+  "zh_title": "应用离线首次打开时广告同意弹窗永不出现：修复方法",
+  "zh_oneliner": "Android应用首次离线启动时Google UMP同意请求会失败，导致整轮会话广告SDK无法启动，文章给出这一隐蔽问题的修复办法。",
+  "en_title": "Ad Consent Never Shows When an App Opens Offline: The Fix",
+  "en_oneliner": "When an Android app first launches offline, the Google UMP consent request fails and the ad SDK never starts that session; the post explains the fix for this hidden issue."
+ },
+ "https://80.lv/articles/explore-caves-on-a-foreign-planet-in-this-mina-the-hollower-style-2d-survival-horror": {
+  "zh_title": "在这款Mina the Hollower风格的2D生存恐怖游戏中探索异星洞穴",
+  "zh_oneliner": "《Casualties: Unknown》让玩家在敌对星球上执行回收失落货物的危险任务，以复古2D画面营造生存恐怖氛围。",
+  "en_title": "Explore Caves on a Foreign Planet in This Mina the Hollower-Style 2D Survival Horror",
+  "en_oneliner": "Casualties: Unknown sends players to recover lost cargo on a hostile planet, using retro 2D visuals to build a survival-horror mood."
+ },
+ "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data": {
+  "zh_title": "新数据显示，GTA 6发售三周后仍占玩家游戏时间的55%",
+  "zh_oneliner": "数据显示GTA 6发售三周后仍占据玩家过半游戏时间，尽管总时长有所回落，竞品也只收回了其中一小部分。",
+  "en_title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
+  "en_oneliner": "Data shows GTA 6 still takes over half of its players' gaming time three weeks after launch, even as total hours fell and rival titles recovered only a fraction."
+ },
+ "https://dev.to/jipuzzle/what-i-learned-building-a-browser-jigsaw-puzzle-piece-count-is-not-difficulty-3id": {
+  "zh_title": "做浏览器拼图游戏的心得：块数不等于难度",
+  "zh_oneliner": "JiPuzzle作者分享经验：拼图块数越多并不必然越难，真正决定难度的是图案、形状与玩家策略等其他因素。",
+  "en_title": "What I learned building a browser jigsaw puzzle: piece count is not difficulty",
+  "en_oneliner": "The JiPuzzle author shares a lesson from building a browser jigsaw game: more pieces do not necessarily mean harder puzzles, as image, piece shape and player strategy matter more."
  }
 }
