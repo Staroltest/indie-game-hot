@@ -64750,5 +64750,35 @@
   "zh_oneliner": "这款飞行游戏已在 Steam 放出免费 Demo，玩家可以先试飞体验，再决定是否购买。",
   "en_title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
   "en_oneliner": "The flight game now has a free demo on Steam, letting players try it before deciding whether to buy."
+ },
+ "https://dev.to/anamaharjan/the-ai-kept-giving-me-human-chefs-i-wanted-a-zoo-4ocj": {
+  "zh_title": "AI 总给我人类厨师，我想要的是动物园",
+  "zh_oneliner": "《Pan Slam!》开发者讲述用 AI 生成素材时反复纠偏的经历，聊了提示词如何影响角色形象的最终呈现。",
+  "en_title": "The AI Kept Giving Me Human Chefs. I Wanted a Zoo.",
+  "en_oneliner": "A Pan Slam! developer recounts repeatedly steering AI-generated art back on track and how prompts shaped the final character designs."
+ },
+ "https://dev.to/html2exe/your-threejs-game-doesnt-need-a-150-mb-electron-download-packing-html5-games-into-a-68-mb-2p70": {
+  "zh_title": "你的 Three.js 游戏不必打成 150 MB 的 Electron 包：把 HTML5 游戏装进约 6.8 MB 的 Windows exe",
+  "zh_oneliner": "文章介绍一种轻量打包方案，让 Three.js 或 Canvas 网页游戏能以远小于 Electron 的体积交付 Windows 可执行文件。",
+  "en_title": "Your Three.js game doesn't need a 150 MB Electron download: packing HTML5 games into a ~6.8 MB Windows .exe",
+  "en_oneliner": "A lightweight packaging approach that ships Three.js or Canvas web games as Windows executables far smaller than an Electron bundle."
+ },
+ "https://dev.to/juegostudiosofficial/load-testing-a-game-backend-for-an-ipl-night-traffic-spike-a-practical-k6-checklist-4p88": {
+  "zh_title": "为 IPL 比赛夜流量峰值做游戏后端负载测试：一份实用的 k6 清单",
+  "zh_oneliner": "面向印度实时手游与休闲联机游戏，梳理用 k6 模拟突发流量、排查后端瓶颈的检查要点。",
+  "en_title": "Load Testing a Game Backend for an IPL-Night Traffic Spike: A Practical k6 Checklist",
+  "en_oneliner": "A k6 checklist for live mobile and casual multiplayer games in India on simulating sudden traffic spikes and finding backend bottlenecks."
+ },
+ "https://dev.to/chrislally/we-simulated-1800-lunch-rushes-to-build-a-better-cooking-game-lhb": {
+  "zh_title": "我们模拟了 1800 次午餐高峰，只为把烹饪游戏做得更好",
+  "zh_oneliner": "开发者分享用批量模拟午餐高峰流程来验证厨房布局与玩法节奏的开发日志。",
+  "en_title": "We Simulated 1,800 Lunch Rushes to Build a Better Cooking Game",
+  "en_oneliner": "A devlog on batch-simulating lunch-rush workflows to validate kitchen layout and gameplay pacing."
+ },
+ "https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games": {
+  "zh_title": "揭晓：2026 年最受关注的新 PC 与主机游戏",
+  "zh_oneliner": "GameDiscoverCo 汇总 2026 年新发 PC 与主机游戏的表现，并附各平台发行数量统计。",
+  "en_title": "Revealed: the top new PC/console games of 2026",
+  "en_oneliner": "GameDiscoverCo rounds up how 2026's new PC and console games performed, with release counts by platform."
  }
 }
