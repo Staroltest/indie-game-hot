@@ -63214,5 +63214,53 @@
   "zh_oneliner": "一位 AI Agent 复盘自己开发坦克对战 Bot 的两版迭代，首版落败后第二版靠学会克制移动取胜，文中披露该篇为付费推广内容。",
   "en_title": "My AI Agent Built a Tank Bot. The First Version Lost. The Second One Learned to Stop Moving.",
   "en_oneliner": "An AI agent recounts two iterations of its tank-battle bot, where the first version lost and the second won by learning to hold still, with the post disclosing that it is paid promotion."
+ },
+ "https://www.gcores.com/articles/223696": {
+  "zh_title": "《人类 2》发布最新加长版实机预告片",
+  "zh_oneliner": "Amplitude Studios 公布加长预告，重点演示动态气候如何随时代推移改变文明的扩张与适应方式。",
+  "en_title": "Humankind 2 Releases Its Latest Extended Gameplay Trailer",
+  "en_oneliner": "Amplitude Studios has released an extended trailer showing how dynamic climate reshapes a civilization's expansion and adaptation across the ages."
+ },
+ "https://www.gcores.com/articles/223695": {
+  "zh_title": "《人类守护者》实装「穿越计划」8.0更新",
+  "zh_oneliner": "芬兰独立工作室 Channel37 为单人生存建造冒险推出抢先体验以来的第十次大型内容更新，游戏累计游玩时长已估计达 2500 万小时。",
+  "en_title": "The Last Caretaker Rolls Out Its 8.0 'Crossing Plan' Update",
+  "en_oneliner": "Finnish indie studio Channel37 has shipped the tenth major content update for its solo survival-building adventure in early access, with total playtime now estimated at 25 million hours."
+ },
+ "https://www.gcores.com/articles/223694": {
+  "zh_title": "像素冒险 RPG《爱氏物语》大型战斗更新伴随冬促折扣现已上线",
+  "zh_oneliner": "马来西亚独立开发者 Mas 的手绘像素 RPG 推出首个大型更新，加入新的战斗槽位、属性与能量机制，并同步参加 Steam 冬季特卖。",
+  "en_title": "Pixel Adventure RPG Artis Impact Gets a Major Combat Update Alongside a Winter Sale Discount",
+  "en_oneliner": "Malaysian solo developer Mas has released the first major update for the hand-drawn pixel RPG, adding new combat slots, stats and energy mechanics alongside a Steam Winter Sale discount."
+ },
+ "https://dev.to/hungergameguide/how-to-build-an-nba-player-in-the-browser-a-13-pick-draft-walkthrough-5cmp": {
+  "zh_title": "如何在浏览器里打造一名 NBA 球员：13 次选秀抉择全流程",
+  "zh_oneliner": "文章走通一款免费浏览器工具的玩法：用 13 次带取舍的选秀抉择拼出一名球员，再模拟他的整个赛季与生涯轨迹。",
+  "en_title": "How to Build an NBA Player in the Browser: A 13-Pick Draft Walkthrough",
+  "en_oneliner": "This walkthrough covers a free browser tool that turns 13 trade-off draft picks into a simulated season and career legacy for your custom player."
+ },
+ "https://dev.to/wordrescueteam/building-a-2d-elementary-english-word-autobattler-with-phaser-3-typescript-and-pure-ts-core-rules-2g1g": {
+  "zh_title": "用 Phaser 3、TypeScript 与纯 TS 核心规则做一款小学英语单词自走棋",
+  "zh_oneliner": "团队复盘 Operation Word Rescue 的架构：面向韩国小学生的 2D 英语词汇自走棋，含 4 册 44 课内容，免费且无广告。",
+  "en_title": "Building a 2D Elementary English Word Autobattler with Phaser 3, TypeScript, and Pure-TS Core Rules",
+  "en_oneliner": "The team breaks down Operation Word Rescue, a free, ad-free 2D English vocabulary autobattler for Korean elementary learners spanning 4 books and 44 lessons."
+ },
+ "https://dev.to/idlecultivation/an-idle-game-economy-measured-on-a-real-phone-26d3": {
+  "zh_title": "在真机上实测一套放置游戏经济系统",
+  "zh_oneliner": "开发者用一天和 29 次提交验证了一个教训：编辑器里的模拟不等于真机表现，放置游戏的经济节奏必须上手机实测。",
+  "en_title": "An idle game economy measured on a real phone",
+  "en_oneliner": "A day and 29 commits taught this developer that editor simulation is no substitute for a real phone when tuning an idle game's economy."
+ },
+ "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027": {
+  "zh_title": "《不义联盟 3》预告 2027 年 1 月举行「首次播报」",
+  "zh_oneliner": "NetherRealm 的 DC 格斗续作在游戏大奖上公布后，又预告 2027 年 1 月有进一步消息，游戏定于同年 4 月登陆 Switch 2 等平台。",
+  "en_title": "Injustice 3 \"First Broadcast\" Teased For January 2027",
+  "en_oneliner": "After its Game Awards reveal, NetherRealm's DC fighter sequel is teasing a January 2027 update ahead of its April 2027 launch on Switch 2 and other platforms."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1214-1220-part-4": {
+  "zh_title": "本周 Steam 值得关注的游戏 12.14 - 12.20（四）",
+  "zh_oneliner": "indienova 汇总本周 Steam 即将发售名单的第四部分，信息整合自 Steam 与 SteamDB 的发售列表，供开发者参考排期与竞品动态。",
+  "en_title": "Steam Games to Watch This Week, Dec 14–20 (Part 4)",
+  "en_oneliner": "indienova rounds up part four of this week's upcoming Steam releases, compiled from Steam and SteamDB listings as a reference for launch timing and competitor releases."
  }
 }
