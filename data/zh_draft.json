@@ -63556,5 +63556,95 @@
   "zh_oneliner": "网易公司副总裁庞大智在 2026 中国游戏产业年会上以“精品筑根基，游戏通世界”为题演讲，分享了网易在技术筑基与数智创新方面的实践与思考。",
   "en_title": "NetEase's Pang Dazhi: when technology brings more choices, making good choices matters more",
   "en_oneliner": "NetEase vice president Pang Dazhi spoke at the 2026 China Game Industry Annual Conference on building foundations with quality titles and taking games global, sharing NetEase's work on technology and intelligent innovation."
+ },
+ "https://80.lv/articles/dune-part-three-avengers-doomsday-open-in-theaters": {
+  "zh_title": "《沙丘3》与《复仇者联盟：毁灭日》登陆院线",
+  "zh_oneliner": "两部大片同周末上映的“Dunesday”档期临近，80 Level 关注这一罕见的院线撞档现象。",
+  "en_title": "Dune: Part Three & Avengers: Doomsday Open in Theaters",
+  "en_oneliner": "With the “Dunesday” weekend of two blockbusters opening together approaching, 80 Level looks at this rare box-office clash."
+ },
+ "https://www.gcores.com/articles/223722": {
+  "zh_title": "模拟游戏发行商astragon旗下多款模拟游戏参与Steam冬季特卖",
+  "zh_oneliner": "astragon 旗下多款模拟游戏参与 Steam 冬季特卖，活动持续至2027年1月4日，折扣覆盖游戏本体、季票与豪华包。",
+  "en_title": "Simulation publisher astragon puts multiple titles in the Steam Winter Sale",
+  "en_oneliner": "Multiple simulation games from astragon are discounted in the Steam Winter Sale through January 4, 2027, covering base games, season passes, and deluxe packs."
+ },
+ "https://www.gcores.com/articles/223716": {
+  "zh_title": "特别好评一战生存恐怖《战壕惊魂：导演剪辑版》现已登陆更多平台",
+  "zh_oneliner": "Team17 与 Catchweight Studio 的一战生存恐怖游戏导演剪辑版登陆主机、Switch、GOG 与 Epic，Steam 版同步更新至 v2.2 并以问题修复为主。",
+  "en_title": "Well-reviewed WWI survival horror Trench Horror: Director's Cut launches on more platforms",
+  "en_oneliner": "Team17 and Catchweight Studio's WWI survival horror Director's Cut arrives on consoles, Switch, GOG, and Epic, with the Steam version updated to v2.2 focused on fixes."
+ },
+ "https://dev.to/jaco_77/computing-exact-soft-pity-dual-track-gacha-probability-distributions-in-zero-backend-javascript-59cg": {
+  "zh_title": "在零后端 JavaScript 中精确计算软保底与双轨抽卡概率分布",
+  "zh_oneliner": "文章介绍不用蒙特卡洛模拟、直接算出抽卡软保底与双轨概率分布的精确方法，可用于预算与出货概率测算。",
+  "en_title": "Computing Exact Soft-Pity & Dual-Track Gacha Probability Distributions in Zero-Backend JavaScript",
+  "en_oneliner": "The article shows how to compute exact soft-pity and dual-track gacha probability distributions without Monte Carlo simulation, useful for budget and pull-odds planning."
+ },
+ "https://www.gameres.com/901203956.html": {
+  "zh_title": "腾讯游戏安全ACE携手游游多启动游戏安全共建计划",
+  "zh_oneliner": "腾讯游戏安全 ACE 与游游多在深圳启动游戏安全共建计划，聚焦网吧场景反作弊与账号安全，首批12家合作网吧获颁计划证书。",
+  "en_title": "Tencent Games ACE and Youyouduo launch a game security co-building program",
+  "en_oneliner": "Tencent Games ACE and Youyouduo launched a game security co-building program in Shenzhen focused on internet-café anti-cheat and account security, certifying the first 12 partner cafés."
+ },
+ "https://unity.com/blog/elm-park-labs-vr-training": {
+  "zh_title": "Elm Park Labs 如何用 AI 让专家主导 VR 培训内容制作",
+  "zh_oneliner": "Elm Park Labs 用 AI 搭建 Unity 编辑器工具，让领域专家可直接编辑 VR 培训内容，并以同一工作流加速 Meta Quest 3 上的 AptiveXR 开发。",
+  "en_title": "How Elm Park Labs used AI to put experts in charge of VR training",
+  "en_oneliner": "Elm Park Labs built AI-assisted Unity editor tools so domain experts can edit VR training content directly, then used the same workflow to speed up AptiveXR development on Meta Quest 3."
+ },
+ "https://www.yystv.cn/p/14777": {
+  "zh_title": "今日开幕！2026星图游戏嘉年华现场人气爆棚",
+  "zh_oneliner": "2026 星图游戏嘉年华今日在上海西岸国际会展中心开幕，300余款游戏、主舞台节目与 Coser 互动同步登场。",
+  "en_title": "Opening Today! The 2026 Star Map Game Carnival Draws a Packed Crowd",
+  "en_oneliner": "The 2026 Star Map Game Carnival opened today at Shanghai's West Bund International Convention and Exhibition Center, with over 300 games, main-stage shows, and coser interactions."
+ },
+ "https://80.lv/articles/princess-mononoke-inspired-forest-spirit-made-in-houdini-karma": {
+  "zh_title": "受《幽灵公主》启发的森林之灵：用 Houdini 与 Karma 打造",
+  "zh_oneliner": "Loïc Frimat 分享为 CG Lounge 挑战创作 Soul of the Forest 的过程，在 Houdini 中用树枝构建鹿形生物并处理 SpeedTree 基础模型。",
+  "en_title": "Princess Mononoke-Inspired Forest Spirit Made in Houdini & Karma",
+  "en_oneliner": "Loïc Frimat shares how he created Soul of the Forest for the CG Lounge challenge, building a stag-like creature from branches in Houdini and working from SpeedTree bases."
+ },
+ "https://80.lv/articles/inside-the-making-of-stop-motion-inspired-3d-animated-circus-short": {
+  "zh_title": "定格动画风格 3D 马戏团短片的幕后制作",
+  "zh_oneliner": "学生团队揭秘短片 FOOL 的创作过程，从灵感、角色开发到纹理与绑定，呈现定格风格 3D 动画的制作细节。",
+  "en_title": "Inside The Making Of Stop-Motion-Inspired 3D Animated Circus Short",
+  "en_oneliner": "The student team goes behind the scenes of FOOL, covering its themes and creative process from inspiration and character development to texturing and rigging."
+ },
+ "https://dev.to/reseorchai/playtrace-a-browser-game-playtester-whose-sentry-traces-cut-input-tokens-by-779-54b2": {
+  "zh_title": "playtrace：用 Sentry 追踪把输入 token 砍掉 77.9% 的浏览器游戏测试员",
+  "zh_oneliner": "韩国一人工作室 ReSeorch.AI 介绍浏览器游戏自动测试工具 playtrace，借助 Sentry 追踪大幅减少智能体测试的输入 token 消耗。",
+  "en_title": "playtrace: a browser game playtester whose Sentry traces cut input tokens by 77.9%",
+  "en_oneliner": "Korean one-person studio ReSeorch.AI introduces playtrace, a browser game playtester that uses Sentry traces to sharply cut input tokens for agent-driven testing."
+ },
+ "https://www.gameres.com/901203957.html": {
+  "zh_title": "咪咕互娱亮相2026游戏产业年会：以精品游戏讲好文化故事",
+  "zh_oneliner": "咪咕互娱在2026中国游戏产业年会展示战略转型成果，从精品内容、云游戏布局与数智生态三方面分享发展路径。",
+  "en_title": "Migu Interactive at the 2026 Game Industry Annual Conference: Telling Cultural Stories Through Quality Games",
+  "en_oneliner": "Migu Interactive showcased its strategic transformation at the 2026 China Game Industry Annual Conference, covering premium content, cloud gaming, and its digital ecosystem."
+ },
+ "https://www.gcores.com/articles/223724": {
+  "zh_title": "Steam冬季特卖开启：《逃脱者2》《永恒空间》等游戏最高优惠90%",
+  "zh_oneliner": "Steam 冬季特卖持续至2027年1月4日，Team17、Daedalic、astragon 等多家发行商作品参与，最高优惠达九折力度。",
+  "en_title": "Steam Winter Sale Begins: Up to 90% Off The Escapists 2, Everspace, and More",
+  "en_oneliner": "The Steam Winter Sale runs through January 4, 2027, with Team17, Daedalic, astragon, and other publishers discounting titles by up to 90%."
+ },
+ "http://www.chuapp.com/article/291857.html": {
+  "zh_title": "触乐夜话：真正的高手玩什么都行云流水",
+  "zh_oneliner": "触乐夜话聊起观赏高手游玩的解压感，并以多人派对游戏《黄金矿工：派对狂欢》的抢先体验版为例展开。",
+  "en_title": "Chuapp Night Talk: True Experts Make Any Game Look Effortless",
+  "en_oneliner": "Chuapp's night column reflects on the relaxing pleasure of watching expert players, using the early-access party game Gold Miner: Party Craze as an example."
+ },
+ "http://www.chuapp.com/article/291855.html": {
+  "zh_title": "对话“暗黑地牢”传播总监：两代游戏并行，维持更长久的生命力",
+  "zh_oneliner": "Red Hook Studios 传播总监谈两代《暗黑地牢》并行运营，初代发售十年后仍通过 DLC 反向吸收续作角色与系统延续生命力。",
+  "en_title": "Talking to Darkest Dungeon's Comms Director: Running Two Games in Parallel for a Longer Life",
+  "en_oneliner": "Red Hook Studios' communications director discusses running both Darkest Dungeon games in parallel, with the decade-old original still absorbing sequel characters and systems via DLC."
+ },
+ "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update": {
+  "zh_title": "《Dispatch》Switch 版将在后续更新中完全取消审查",
+  "zh_oneliner": "开发商 AdHoc Studio 确认，《Dispatch》在 Switch 与 Switch 2 上将在后续更新中取消内容审查限制。",
+  "en_title": "Dispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update",
+  "en_oneliner": "Developer AdHoc Studio has confirmed that Dispatch will become fully uncensored on Switch and Switch 2 in an upcoming update."
  }
 }
