@@ -64654,5 +64654,35 @@
   "zh_oneliner": "专门训练的强化学习 AI 已攻克《杀戮尖塔2》最高难度，其打法反过来成了人类玩家研究的新标杆。",
   "en_title": "After AI Conquered Slay the Spire, All That Remains Is a Playbook Humans Cannot Decipher",
   "en_oneliner": "Specially trained reinforcement-learning AIs have beaten Slay the Spire 2 on its highest difficulty, and their play has become a new benchmark for human players to study."
+ },
+ "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay": {
+  "zh_title": "GDC 支线：Wordle 与 Connections 教《纽约时报》如何做 Crossplay",
+  "zh_oneliner": "从 Wordle、Connections 到 Crossplay，《纽约时报》已把益智游戏做成媒体业务的一部分，并分享这条路上的经验。",
+  "en_title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
+  "en_oneliner": "From Wordle and Connections to Crossplay, the New York Times has made puzzle games part of its media business and shares lessons from that journey."
+ },
+ "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm": {
+  "zh_title": "《007 First Light》续作公布，与 Amazon MGM 合作",
+  "zh_oneliner": "这款 2026 年作品的续作已提前公布，由 IO Interactive 与 Amazon MGM 合作开发。",
+  "en_title": "007 First Light sequel announced in conjunction with Amazon MGM",
+  "en_oneliner": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM."
+ },
+ "https://store.steampowered.com/news/group/4145017/view/689776572217952829": {
+  "zh_title": "Steam 第三方活动",
+  "zh_oneliner": "Steam 近几个月改进了促销活动机制，力求更个性化的用户体验，并为游戏提供更多曝光机会。",
+  "en_title": "Third-Party Events on Steam",
+  "en_oneliner": "Steam has spent recent months improving how promotions work, aiming for a more personalized customer experience and more featuring opportunities for games."
+ },
+ "https://dev.to/jay_rerollmylife/building-a-historical-life-simulator-in-the-browser-era-state-machines-bilingual-interpolation-47j9": {
+  "zh_title": "在浏览器里做历史人生模拟器：时代状态机、双语插值与本地存档",
+  "zh_oneliner": "开发者拆解一款纯浏览器文字人生模拟器的架构，包括时代状态机、双语模板插值、版本化本地存档，以及本地评分与 AI 传记生成的分工。",
+  "en_title": "Building a Historical Life Simulator in the Browser: Era State Machines, Bilingual Interpolation, and Local Run Persistence",
+  "en_oneliner": "A developer breaks down the architecture of a browser-only text life simulator, covering era state machines, bilingual template interpolation, versioned local saves, and the split between local scoring and AI biography generation."
+ },
+ "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer": {
+  "zh_title": "PlayStation 官方播客第 555 期：年度游戏与节日气氛",
+  "zh_oneliner": "PlayStation 官方播客迎来 2026 年最后一期，主持人回顾各自心目中的年度游戏并送上节日祝福。",
+  "en_title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
+  "en_oneliner": "The Official PlayStation Podcast closes out 2026 with the hosts discussing their favorite games of the year and sharing holiday cheer."
  }
 }
