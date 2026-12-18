@@ -63292,5 +63292,41 @@
   "zh_oneliner": "Lazy Bear Games 的黑色幽默模拟经营游戏《守墓人2》开启 Steam 冬季特惠，国区八折至 68 元并持平历史最低价，优惠持续到 2027 年 1 月 5 日。",
   "en_title": "Graveyard Keeper 2 is 20% off in the Steam Winter Sale, matching its historic low at 68 yuan",
   "en_oneliner": "Lazy Bear Games' darkly comic management sim Graveyard Keeper 2 is 20% off in the Steam Winter Sale, down to 68 yuan in China and matching its historic low until January 5, 2027."
+ },
+ "https://www.gcores.com/articles/223700": {
+  "zh_title": "《零秒：时光的归途》全新终局模式“ZERO次元”正式上线",
+  "zh_oneliner": "Flyway Games 为时间操控动作 Roguelike《零秒：时光的归途》推出免费终局模式，通关主线后可从零重构装备、在限时探索中挑战动荡的时间线。",
+  "en_title": "Zero Seconds: The Way Home adds endgame mode ZERO Dimension",
+  "en_oneliner": "Flyway Games has added a free endgame mode to its time-bending action roguelike, letting players who finish the story rebuild their loadout from scratch and race through unstable timelines."
+ },
+ "https://www.gcores.com/articles/223701": {
+  "zh_title": "《魔女：终末旅途》25%新史低，开启人格解体联动",
+  "zh_oneliner": "多人卡牌 Roguelite《魔女：终末旅途》迎来大版本更新，新增四位魔女与三套卡包并刷新界面，同时开启与《人格解体》的联动。",
+  "en_title": "Witch: The Final Journey hits a new low price and starts a Dissociative crossover",
+  "en_oneliner": "The multiplayer card roguelite Witch: The Final Journey gets a major update with four new witches, three card packs and a refreshed interface, alongside a crossover event."
+ },
+ "https://dev.to/hashwalker125/how-i-built-arcade-hub-70-browser-games-daily-logic-puzzles-no-login-multiplayer-in-react--5a8k": {
+  "zh_title": "我如何用 React + Supabase 打造 Arcade Hub：70 多款浏览器游戏、每日逻辑谜题与免登录联机",
+  "zh_oneliner": "作者复盘用 React 与 Supabase 搭建轻广告浏览器游戏站的经验，重点在让玩家免登录、几秒内就能开局并与朋友联机。",
+  "en_title": "How I Built Arcade Hub: 70+ Browser Games, Daily Logic Puzzles & No-Login Multiplayer in React + Supabase",
+  "en_oneliner": "A build log on making a light-ad browser games hub with React and Supabase, focused on letting players jump into a game with friends in seconds and without an account."
+ },
+ "https://dev.to/quady3d-ai/what-an-ai-3d-preview-cannot-tell-you-282b": {
+  "zh_title": "AI 3D 预览告诉不了你的事",
+  "zh_oneliner": "文章指出 AI 生成的 3D 模型单角度看着成立不代表能进入生产管线，真正的差距在可检查的模型质量环节而非渲染效果。",
+  "en_title": "What an AI 3D preview cannot tell you",
+  "en_oneliner": "A generated 3D model can look convincing from one angle yet fail in production, and the article argues the real gap lies in inspectable model quality rather than rendering."
+ },
+ "https://dev.to/neosoulmini/wechat-mini-game-radar-dec-18-only-3-of-20-games-overlap-between-bestseller-and-popular-charts-59n2": {
+  "zh_title": "微信小游戏雷达（12月18日）：畅销榜与热门榜前 20 仅 3 款重合",
+  "zh_oneliner": "12 月 18 日的微信小游戏榜单观察显示，流量与收入明显分离，畅销与热门两个榜单前 20 名只有 3 款游戏同时上榜。",
+  "en_title": "WeChat Mini-Game Radar (Dec 18): Only 3 of 20 Games Overlap Between Bestseller and Popular Charts",
+  "en_oneliner": "A December 18 look at WeChat mini-game charts shows traffic and revenue pulling apart, with only three titles appearing in both the bestseller and popular top 20s."
+ },
+ "https://dev.to/tacofortuna/how-we-added-zero-bloat-sync-i18n-to-a-100-day-no-bundler-html5-merge-game-46pc": {
+  "zh_title": "我们如何为一款开发百日、无打包器的 HTML5 合成游戏加上零臃肿同步 i18n",
+  "zh_oneliner": "团队分享在没有 Vite 等打包工具的纯 HTML5 游戏里做多语言的办法，绕开主流本地化方案对构建管线的默认假设。",
+  "en_title": "How We Added Zero-Bloat Sync i18n to a 100-Day No-Bundler HTML5 Merge Game",
+  "en_oneliner": "The team explains how they added localization to a plain HTML5 game with no bundler, sidestepping the build-pipeline assumptions behind most web game i18n guides."
  }
 }
