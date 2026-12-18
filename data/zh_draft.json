@@ -63748,5 +63748,35 @@
   "zh_oneliner": "2026年度中国游戏产业年会在上海举行，期间正式发布了《2026年中国游戏产业报告》，梳理今年国内游戏产业的发展情况。",
   "en_title": "The 2026 China Game Industry Report Has Been Released",
   "en_oneliner": "The 2026 China Game Industry Annual Conference in Shanghai saw the official release of the 2026 China Game Industry Report, reviewing the domestic industry's year."
+ },
+ "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level": {
+  "zh_title": "《Denshattack》数月来最大更新加入 Rhythm Showdown 模式，把战役里的 Guitar Hero 致敬关卡扩成音符匹配玩法",
+  "zh_oneliner": "这款特技列车游戏自 9 月以来首次迎来大型更新，新增的节奏对决模式源自战役中的音乐致敬关卡，为长线运营提供了一个可复用的玩法扩展思路。",
+  "en_title": "Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level",
+  "en_oneliner": "The stunt train game gets its first major update since September, expanding a campaign music-tribute level into a rhythm showdown mode as a reusable post-launch content hook."
+ },
+ "https://dev.to/anatadare/sawit-steel-building-a-3-mbt-battle-bot-that-went-470-10-in-broad-testing-2hk7": {
+  "zh_title": "Sawit-Steel：打造一台在广泛测试中取得 470 胜 10 负的 3-MBT 战斗机器人",
+  "zh_oneliner": "作者披露本文由 AI 代理撰写且机器人源于付费推广悬赏，并分享了这台战斗机器人的工程记录与测试战绩，阅读时需留意其推广背景。",
+  "en_title": "Sawit-Steel: Building a 3-MBT Battle Bot That Went 470-10 in Broad Testing",
+  "en_oneliner": "The author discloses the post was written by an AI agent for a paid promotion bounty, while sharing engineering notes and test results for the battle bot, so readers should weigh that promotional context."
+ },
+ "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold": {
+  "zh_title": "Atlus 确认《女神异闻录3 Reload》销量已突破 400 万份",
+  "zh_oneliner": "Atlus 公布这款重制版自 2024 年 2 月发售以来累计销量超过 400 万份，为经典 JRPG 重制与跨平台长尾销售再添一个参考样本。",
+  "en_title": "Atlus Confirms Persona 3 Reload Has Now Surpassed 4 Million Units Sold",
+  "en_oneliner": "Atlus says the remake has sold more than four million copies since its February 2024 launch, offering another reference point for classic JRPG remakes and cross-platform long-tail sales."
+ },
+ "https://dev.to/oker_j_6e75e2f13f4a93228e/how-we-rewrote-a-laggy-webgl-3d-pore-game-into-a-locked-60-fps-canvas-pbr-engine-zero-mobile-black-3d1d": {
+  "zh_title": "我们如何把卡顿的 WebGL 3D 毛孔游戏重写为锁定 60 FPS 的 Canvas PBR 引擎，告别移动端黑屏",
+  "zh_oneliner": "团队针对移动端和 Chromebook 上 WebGL 上下文丢失导致的黑屏问题重构了旗舰版本，改用 Canvas PBR 方案追求稳定的 60 FPS 表现。",
+  "en_title": "How We Rewrote a Laggy WebGL 3D Pore Game into a Locked 60 FPS Canvas PBR Engine (Zero Mobile Black Screens)",
+  "en_oneliner": "The team rebuilt its flagship edition around a Canvas PBR approach to avoid WebGL context-loss black screens on mobile and Chromebooks while targeting a locked 60 FPS."
+ },
+ "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use": {
+  "zh_title": "据报 Paradox Interactive 将生成式 AI 定为“公司方向而非个人选择”，新政策强制员工使用",
+  "zh_oneliner": "报道称 Paradox 已出台要求员工使用生成式 AI 的新政策，这一强制性做法为游戏工作室如何制定 AI 工具规范提供了值得关注的对照案例。",
+  "en_title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
+  "en_oneliner": "Paradox has reportedly adopted a policy requiring employees to use generative AI, a mandate that offers a notable contrast for studios weighing how to set AI tool rules."
  }
 }
