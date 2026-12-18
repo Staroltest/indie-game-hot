@@ -63724,5 +63724,29 @@
   "zh_oneliner": "团队发现胜利海报图片被内嵌进 JavaScript 拖慢移动端启动，通过四组构建对比把启动脚本体积削减了 41%。",
   "en_title": "Three.js on Mobile — How We Cut 41% From Our Game’s Startup Script in a Build Test",
   "en_oneliner": "The team found a victory poster image embedded in JavaScript slowing mobile startup, and cut the startup script by 41% across a four-build comparison."
+ },
+ "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play": {
+  "zh_title": "有人在 Steam Deck 上为 Steam Deck 开发浏览器，可边玩边画中画浏览",
+  "zh_oneliner": "一名开发者正在 Steam Deck 上打造一款支持画中画的浏览器，让玩家不用切出游戏就能查攻略或看视频，未来还计划在 Steam 上付费发行。",
+  "en_title": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
+  "en_oneliner": "A developer is building a picture-in-picture browser on and for the Steam Deck, letting players check guides or watch videos without leaving their game, with a paid Steam release planned."
+ },
+ "https://www.gcores.com/articles/223727": {
+  "zh_title": "墙上的画与脚下的路｜机事本12.12-12.18",
+  "zh_oneliner": "机核编辑随笔栏目本周合集，几位编辑围绕搬家、通勤与日常生活各写一篇轻便小文。",
+  "en_title": "Paintings on the Wall and the Road Underfoot | Jishiben, Dec 12-18",
+  "en_oneliner": "This week's edition of Gcores' editor essay column collects short pieces on moving house, commuting and everyday life."
+ },
+ "https://80.lv/articles/ubisoft-animator-shares-expression-test-for-rayman-legends-retold": {
+  "zh_title": "Ubisoft 动画师分享《Rayman Legends Retold》表情测试",
+  "zh_oneliner": "Ubisoft 动画师 Lucas Pico 公开了为雷曼新作制作的角色表情测试，展示了他在 Maya 中的动画过程。",
+  "en_title": "Ubisoft Animator Shares Expression Test for Rayman Legends Retold",
+  "en_oneliner": "Ubisoft animator Lucas Pico shared a character expression test for the new Rayman game, showing how he animated it in Maya."
+ },
+ "https://www.gcores.com/articles/223728": {
+  "zh_title": "《2026年中国游戏产业报告》正式发布",
+  "zh_oneliner": "2026年度中国游戏产业年会在上海举行，期间正式发布了《2026年中国游戏产业报告》，梳理今年国内游戏产业的发展情况。",
+  "en_title": "The 2026 China Game Industry Report Has Been Released",
+  "en_oneliner": "The 2026 China Game Industry Annual Conference in Shanghai saw the official release of the 2026 China Game Industry Report, reviewing the domestic industry's year."
  }
 }
