@@ -64510,5 +64510,41 @@
   "zh_oneliner": "开发者分享如何用固定种子锁定关卡布局，让朋友在完全相同的 60 秒回合条件下比拼分数。",
   "en_title": "Making asynchronous browser-game challenges fair with seeded layouts",
   "en_oneliner": "A developer explains using seeded layouts so friends can compete on the exact same 60-second round conditions."
+ },
+ "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china": {
+  "zh_title": "90 年代 FMV 游戏的精神在中国依然鲜活",
+  "zh_oneliner": "文章关注中国真人影像互动游戏的复兴，探讨这类以真人演出和分支叙事为核心的作品为何重新赢得玩家。",
+  "en_title": "The spirit of '90s FMV games is alive and well in China",
+  "en_oneliner": "The article looks at the revival of live-action interactive games in China and why works built on real performances and branching stories are winning players back."
+ },
+ "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong": {
+  "zh_title": "PlayStation 不急于推出 PS6，PS5 销量强劲时不会激进推动世代交替",
+  "zh_oneliner": "内存价格前景不明且 PS5 销售表现强劲，Sony 因此并不急于开启 PlayStation 的下一世代。",
+  "en_title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong",
+  "en_oneliner": "With memory prices uncertain and PS5 sales still strong, Sony sees no need to rush into the next PlayStation generation."
+ },
+ "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring": {
+  "zh_title": "腰射才是最佳射击：开镜瞄准如何让射击游戏变得无聊",
+  "zh_oneliner": "文章质疑现代射击游戏普遍采用的开镜瞄准设计，认为它以牺牲移动和节奏为代价，让战斗变得单调。",
+  "en_title": "Hipfire is the best-fire: How aim-down-sights made shooters boring",
+  "en_oneliner": "The article questions the aim-down-sights design common in modern shooters, arguing it makes combat dull by sacrificing movement and pace."
+ },
+ "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst": {
+  "zh_title": "Rand Miller 在 40 年后离开 Cyan Worlds，Myst 的缔造者将令人怀念",
+  "zh_oneliner": "《Myst》联合创作者 Rand Miller 在公司创立 40 年后从 Cyan Worlds 退休，这款作品曾长期保持 PC 游戏销量纪录。",
+  "en_title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
+  "en_oneliner": "Myst co-creator Rand Miller is retiring from Cyan Worlds 40 years after the studio was founded, having created a game that long held the PC sales record."
+ },
+ "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes": {
+  "zh_title": "《Peak》新更新让 Switch 2 玩法更流畅，完整补丁说明公布",
+  "zh_oneliner": "Aggro Crab 与 Landfall 的合作攀登游戏《Peak》推出 3.2.0 版更新，为 Switch 2 版本带来更流畅的游玩体验。",
+  "en_title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+  "en_oneliner": "Aggro Crab and Landfall's co-op climber Peak has received its version 3.2.0 update, bringing smoother gameplay to the Switch 2 edition."
+ },
+ "https://dev.to/cyrilrhanouna/je-presente-snatch-hatch-brainrots-mon-jeu-roblox-16-en-developpement-2m00": {
+  "zh_title": "介绍我正在开发的 16+ Roblox 游戏《Snatch & Hatch Brainrots!》",
+  "zh_oneliner": "开发者 Jehan 介绍其正在制作的 Roblox 增量模拟游戏《Snatch & Hatch Brainrots!》。",
+  "en_title": "Introducing Snatch & Hatch Brainrots!, my 16+ Roblox game in development",
+  "en_oneliner": "Developer Jehan introduces Snatch & Hatch Brainrots!, an incremental simulator for Roblox that is currently in development."
  }
 }
