@@ -63052,5 +63052,23 @@
   "zh_oneliner": "Dead Raid 团队补发历次更新说明，汇总新地图、PvP 对决、通行证赛季、声望树与黑市等长期运营内容。",
   "en_title": "Every update since launch: Dead Raid 3.5 to 7.2.1",
   "en_oneliner": "The Dead Raid team has posted a catch-up of all its patch notes, covering new maps, PvP Showdown, battle pass seasons, the Prestige Tree and the Black Market."
+ },
+ "http://www.gamelook.com.cn/2026/12/608990": {
+  "zh_title": "玩家震惊！《河洛群侠传2》宣布暂停开发，制作组坦言：“品质未达预期”",
+  "zh_oneliner": "河洛工作室宣布暂停《河洛群侠传2》的开发，称经过慎重评估后认为当前品质未达到团队预期。",
+  "en_title": "Heluo Qunxia Zhuan 2 Development Paused as Studio Says Quality Falls Short of Expectations",
+  "en_oneliner": "Heluo Studio has paused development of Heluo Qunxia Zhuan 2 after concluding that its current quality falls short of the team's expectations."
+ },
+ "https://dev.to/lucasvancenotes/roblox-shirt-template-canvas-bug-fixing-585x559-uv-bleed-86p": {
+  "zh_title": "Roblox 衬衫模板 Canvas 故障：修复 585x559 UV 渗色",
+  "zh_oneliner": "作者复盘了在 HTML5 Canvas 中预览 Roblox 衬衫模板时接缝渗色的排查过程，指出元凶是像素对齐与透明边界的默认处理方式。",
+  "en_title": "Roblox Shirt Template Canvas Bug: Fixing 585x559 UV Bleed",
+  "en_oneliner": "A post-mortem on seam bleed when previewing a Roblox shirt template in HTML5 Canvas, tracing the cause to default pixel alignment and alpha boundary handling."
+ },
+ "https://dev.to/harris_alexandre_f905927f/i-made-a-pixel-art-arpg-where-your-tech-stack-is-the-spellbook-free-in-the-browser-3fbc": {
+  "zh_title": "我做了一款像素风 ARPG，你的技术栈就是法术书（免费，浏览器即玩）",
+  "zh_oneliner": "开发者分享了免费浏览器游戏 Devspell，一款等距像素 ARPG，把真实编程技术栈做成法术体系，六名英雄各有五派技能流派。",
+  "en_title": "I made a pixel-art ARPG where your tech stack is the spellbook (free, in the browser)",
+  "en_oneliner": "A developer shares Devspell, a free browser-based isometric pixel-art ARPG that turns real programming stacks into spell schools, with six heroes each offering five skill paths."
  }
 }
