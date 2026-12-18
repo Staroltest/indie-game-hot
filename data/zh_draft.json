@@ -63874,5 +63874,65 @@
   "zh_oneliner": "作者为桌游主持人与独立开发者做了一个零依赖工具，把手工维护的战利品表变成可直接分享的精美图片。",
   "en_title": "Building a Zero-Dependency RPG Loot Sheet Builder with Vanilla JS & HTML5 Canvas",
   "en_oneliner": "The author built a zero-dependency tool for tabletop GMs and indie developers that turns hand-made loot tables into polished, shareable images."
+ },
+ "https://dev.to/hanluoo/why-player-slot-math-breaks-dedicated-survival-servers-modeling-palworld-enshrouded-ram-in-54cd": {
+  "zh_title": "为什么玩家槽位算法会让生存游戏专用服务器估算失真：用 TypeScript 建模 Palworld 与 Enshrouded 的内存占用",
+  "zh_oneliner": "文章指出只按玩家人数估算专用服务器配置很容易低估内存需求，并用 TypeScript 模型拆解 Palworld 与 Enshrouded 等生存游戏的实际占用。",
+  "en_title": "Why Player-Slot Math Breaks Dedicated Survival Servers: Modeling Palworld & Enshrouded RAM in TypeScript",
+  "en_oneliner": "The article argues that sizing dedicated servers by player count alone easily underestimates memory needs, and uses a TypeScript model to break down actual usage in survival games such as Palworld and Enshrouded."
+ },
+ "https://www.indiedb.com/games/sea-sun-sand/news/sea-sun-sand-is-now-on-steam-and-youre-in-charge-of-everyones-summer-holiday": {
+  "zh_title": "《Sea Sun Sand》已上架 Steam，让你经营所有人的夏日假期",
+  "zh_oneliner": "这款海滩度假村经营游戏已开放 Steam 愿望单，玩家要迎接渡轮游客并打理小小的海滨度假地。",
+  "en_title": "Sea Sun Sand is now on Steam, and you're in charge of everyone's summer holiday",
+  "en_oneliner": "This beach resort management game is now open for wishlists on Steam, with players welcoming ferry visitors and running a small seaside holiday spot."
+ },
+ "https://www.indiedb.com/games/wayfarers-call-of-osiris/news/call-of-osiris-development-update": {
+  "zh_title": "《Call of Osiris》开发更新：发售目标推迟至 2027 年",
+  "zh_oneliner": "开发团队称游戏已可在 PC、Xbox 与 PlayStation 上完整通关，现进入收尾阶段，并将发售目标延至 2027 年以完成本地化等工作。",
+  "en_title": "Call of Osiris – Development Update",
+  "en_oneliner": "The team says the game is now playable start to finish on PC, Xbox and PlayStation and in its final stretch, with the release target moved to 2027 to finish localization and other remaining work."
+ },
+ "https://www.indiedb.com/games/forgotten-trails/news/forgotten-trails-update-062-is-out": {
+  "zh_title": "《Forgotten Trails》0.6.2 更新已发布",
+  "zh_oneliner": "开发团队宣布 0.6.2 版本正式上线，并称这是面向全球玩家的游戏更新。",
+  "en_title": "🌲 Forgotten Trails - Update 0.6.2 is OUT! 🚀",
+  "en_oneliner": "The development team has announced that version 0.6.2 is officially live as a global game update."
+ },
+ "https://www.indiedb.com/games/the-omins/news/the-omins-in-the-indiedb-top-100-2026-showcase-steam-demo-news": {
+  "zh_title": "《The Omins》入围 IndieDB 年度独立游戏 Top 100，并公布 2026 展示与 Steam 试玩消息",
+  "zh_oneliner": "《The Omins》进入 IndieDB 2026 年度独立游戏 Top 100，团队借此推出回顾全年进化的展示内容并分享 Steam 试玩版消息。",
+  "en_title": "The Omins in the IndieDB Top 100 | 2026 Showcase & Steam Demo News",
+  "en_oneliner": "The Omins has reached the Top 100 of the IndieDB 2026 Indie of the Year Awards, and the team is marking it with a showcase of the game's evolution over the year plus Steam demo news."
+ },
+ "https://www.indiedb.com/games/zero-point/news/seven-waves-rins-lab-can-wait-zero-point-night-8": {
+  "zh_title": "七波攻势，Rin 的实验室先放一放：《Zero Point》Night 8",
+  "zh_oneliner": "完整的 Night 8 实机录像展示 Dr. Rin 抵御七波攻势，包含地面战斗、与 Loca 一同飞行、紧急维修和船员收尾对话。",
+  "en_title": "Seven waves. Rin’s lab can wait. | Zero Point Night 8",
+  "en_oneliner": "The complete Night 8 gameplay recording shows Dr. Rin defending the colony through seven waves, including ground combat, flying with Loca, urgent repairs and a closing crew conversation."
+ },
+ "https://www.indiedb.com/games/rapid-miner/news/devlog-3-bare-hands-a-base-to-build-and-nights-that-come-for-the-elevator": {
+  "zh_title": "开发日志 #3：赤手空拳、建一座基地，以及夜里来袭的电梯威胁",
+  "zh_oneliner": "《Rapid Miner》第三篇开发日志介绍徒手开局、可升级的地表基地墙、铁匠 Knox 处的全部升级，以及地下沉睡的魔像房间。",
+  "en_title": "Devlog #3: Bare hands, a base to build, and nights that come for the elevator",
+  "en_oneliner": "Rapid Miner devlog #3 covers a bare-hands start, upgradeable surface base walls, all upgrades at Knox the smith, and a sleeping golem room underground."
+ },
+ "https://fleon.com/blog/introducing-openspritekit": {
+  "zh_title": "介绍 OpenSpriteKit：用同一份 Swift 代码把 SpriteKit 游戏带到 Android、Windows 与网页",
+  "zh_oneliner": "作者介绍自己打造的 OpenSpriteKit，它能让 SpriteKit 游戏以同一份 Swift 代码运行在 Android、Windows 和网页上，并说明其定位与边界。",
+  "en_title": "Introducing OpenSpriteKit",
+  "en_oneliner": "The author introduces OpenSpriteKit, which runs a SpriteKit game on Android, Windows and the web from the same Swift code, and explains what it is and is not."
+ },
+ "https://dev.to/belvaba/emotional-bansi-a-free-virtual-minangkabau-bamboo-flute-vst3-au-standalone-3mj3": {
+  "zh_title": "Emotional Bansi：一款免费的米南加保竹笛虚拟乐器（VST3 / AU / 独立版）",
+  "zh_oneliner": "印尼音频插件团队 Its Hello Audio 推出免费虚拟乐器 Emotional Bansi，以米南加保竹笛为原型，提供 VST3、AU 与独立版。",
+  "en_title": "Emotional Bansi: A Free Virtual Minangkabau Bamboo Flute (VST3 / AU / Standalone)",
+  "en_oneliner": "Indonesian audio plugin team Its Hello Audio has released Emotional Bansi, a free virtual instrument modeled on the Minangkabau bamboo flute in VST3, AU and standalone formats."
+ },
+ "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition": {
+  "zh_title": "《Destiny 2》复刻项目在与 Bungie 会面讨论游戏未来后停止开发",
+  "zh_oneliner": "多个《Destiny 2》粉丝复刻项目在与 Bungie 会面后宣布停止开发，并称这是他们自愿作出的决定。",
+  "en_title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
+  "en_oneliner": "Several Destiny 2 fan restoration projects have ceased development after meeting with Bungie to discuss the game's future, saying the decision was made of their own volition."
  }
 }
