@@ -63154,5 +63154,47 @@
   "zh_oneliner": "Nintendo Music 新增两款马里奥 Picross 游戏的原声专辑，文中列出了全部收录曲目。",
   "en_title": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
   "en_oneliner": "Nintendo Music has added soundtrack albums from two Mario Picross games, with the full track listing included."
+ },
+ "https://dev.to/simulationgamesnet/hunger-games-simulator-an-unofficial-fan-made-browser-game-199h": {
+  "zh_title": "《饥饿游戏》模拟器：一款非官方粉丝制作的浏览器游戏",
+  "zh_oneliner": "作者做了一款可在浏览器里玩的非官方粉丝版《饥饿游戏》模拟器，可把朋友或电影角色放进 3D 场景中押注胜者、投放礼物并放出狼群。",
+  "en_title": "Hunger Games Simulator: an unofficial fan-made browser game",
+  "en_oneliner": "The author built an unofficial fan-made Hunger Games simulator for the browser, letting you drop friends or a movie cast into a 3D arena to pick a winner, send gifts, and release the wolves."
+ },
+ "https://www.youxituoluo.com/535164.html": {
+  "zh_title": "2026年度游戏行业精选案例成果正式揭晓！",
+  "zh_oneliner": "游戏陀螺公布 2026 年度游戏行业精选案例成果，汇总本年度值得关注的行业实践案例。",
+  "en_title": "2026 Game Industry Selected Cases Results Officially Announced!",
+  "en_oneliner": "Youxi Tuoluo has announced its 2026 selection of notable game industry cases, rounding up standout industry practices from the year."
+ },
+ "https://www.gcores.com/articles/223691": {
+  "zh_title": "《全面战争：战锤40000》最新视频及《全面战争：中世纪3》新资讯公开",
+  "zh_oneliner": "世嘉公开《全面战争》系列年末直播回放，涵盖《战锤40000》开发中实机画面、《战锤3》与《中世纪3》的最新进展及核心技术总监问答。",
+  "en_title": "New Total War: Warhammer 40,000 Video and Total War: Medieval III Updates Revealed",
+  "en_oneliner": "Sega has posted the replay of its Total War year-end showcase, covering in-development Warhammer 40,000 footage, updates on Warhammer III and Medieval III, and a Q&A with the core technology director."
+ },
+ "https://www.youxituoluo.com/535165.html": {
+  "zh_title": "2026星图游戏嘉年华将于12月18日开启：300余款游戏齐聚上海西岸",
+  "zh_oneliner": "2026 星图游戏嘉年华 12 月 18 日在上海西岸开幕，汇集 300 余款游戏，涵盖热门单机、中小团队原创、移动游戏、桌游与高校创作。",
+  "en_title": "2026 Star Map Game Carnival Opens December 18: Over 300 Games Gather at Shanghai West Bund",
+  "en_oneliner": "The 2026 Star Map Game Carnival opens December 18 at Shanghai West Bund with over 300 games spanning hit single-player titles, small-team originals, mobile games, board games, and student works."
+ },
+ "https://www.youxituoluo.com/535166.html": {
+  "zh_title": "潮起徐汇，游创未来：徐汇游戏产业高地建设携手会圆满举办",
+  "zh_oneliner": "2026 年度中国游戏产业年会期间，徐汇游戏产业高地建设携手会在上海西岸举行，围绕政策支持、AI 技术变革与游戏出海竞争展开研讨。",
+  "en_title": "Tide Rising in Xuhui, Creating the Future of Games: Xuhui Game Industry Hub Partnership Meeting Held",
+  "en_oneliner": "During the 2026 China Game Industry Annual Conference, a Xuhui game industry hub partnership meeting was held at Shanghai West Bund, discussing policy support, AI-driven change, and global competition for Chinese games."
+ },
+ "https://dev.to/zzskm/adding-korean-to-a-unity-game-without-shipping-a-font-a-runtime-textmeshpro-atlas-k4n": {
+  "zh_title": "不打包字体为 Unity 游戏添加韩文：运行时 TextMeshPro 图集方案",
+  "zh_oneliner": "作者为没有韩文本地化的《Black Future '88》做了非官方 BepInEx 5 补丁，用运行时生成的 TextMeshPro 图集显示韩文，无需随游戏打包字体。",
+  "en_title": "Adding Korean to a Unity game without shipping a font (a runtime TextMeshPro atlas)",
+  "en_oneliner": "The author built an unofficial BepInEx 5 Korean patch for Black Future '88, which lacks Korean localization, using a runtime-generated TextMeshPro atlas so no font needs to ship with the game."
+ },
+ "https://dev.to/zeeshan_aslamdurrani_11c/what-i-learned-building-a-free-browser-games-hub-that-loads-fast-3cn0": {
+  "zh_title": "做一个加载飞快的免费浏览器游戏站，我学到了什么",
+  "zh_oneliner": "作者复盘自己运营的浏览器游戏站的实操经验，强调浏览器游戏的生死取决于最初几秒的加载速度，并披露了与所提站点的利益关系。",
+  "en_title": "What I learned building a free browser games hub that loads fast",
+  "en_oneliner": "The author shares practical lessons from building their own browser games hub, stressing that browser games live or die in the first few seconds of loading, with a disclosure about running the site mentioned."
  }
 }
