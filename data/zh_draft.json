@@ -63262,5 +63262,35 @@
   "zh_oneliner": "indienova 汇总本周 Steam 即将发售名单的第四部分，信息整合自 Steam 与 SteamDB 的发售列表，供开发者参考排期与竞品动态。",
   "en_title": "Steam Games to Watch This Week, Dec 14–20 (Part 4)",
   "en_oneliner": "indienova rounds up part four of this week's upcoming Steam releases, compiled from Steam and SteamDB listings as a reference for launch timing and competitor releases."
+ },
+ "https://www.indiedb.com/games/just-madness-earth-apocalypse-1979/news/devlog-post-feedback-demo-updates": {
+  "zh_title": "开发日志：反馈与试玩版更新",
+  "zh_oneliner": "《Just Madness》作者感谢近期试玩最新试玩版的两个频道，并已根据实况反馈着手处理几个关键问题。",
+  "en_title": "Devlog Post - Feedback & Demo Updates",
+  "en_oneliner": "The developer of Just Madness thanks two channels that played the latest demo and has already started addressing several key points from their feedback."
+ },
+ "https://dev.to/jingjing008005source/notes-from-61-ranked-sets-on-battletraining-what-changed-between-v1-and-v2-5dce": {
+  "zh_title": "battle.training 61 场排位对局笔记：v1 到 v2 有何变化",
+  "zh_oneliner": "作者复盘 battle.training 上的 61 场排位对局并对比 v1 与 v2 的变化，文中披露该文属于付费推广内容。",
+  "en_title": "Notes from 61 Ranked Sets on battle.training: What Changed Between v1 and v2",
+  "en_oneliner": "The author reviews 61 ranked sets on battle.training and compares what changed between v1 and v2, disclosing that the post is paid promotion."
+ },
+ "https://www.indiedb.com/games/there-goes-the-kingdom/news/two-new-heroes-the-forever-dm-and-the-gatepuppy": {
+  "zh_title": "两位新英雄：永恒 DM 与守门小犬",
+  "zh_oneliner": "《There Goes the Kingdom》新增两位英雄，永恒 DM 以骰子和三只涂装微缩模型作战，击败守门犬后它的三头幼崽也会加入队伍。",
+  "en_title": "Two new heroes: the Forever DM and the Gatepuppy",
+  "en_oneliner": "There Goes the Kingdom adds two heroes: the Forever DM, who fights with dice and three painted miniatures, and the Gatehound's three-headed pup, who joins after you beat the Gatehound."
+ },
+ "https://dev.to/opentypeless/what-an-ai-3d-preview-cannot-tell-you-1nad": {
+  "zh_title": "AI 3D 预览看不出的那些问题",
+  "zh_oneliner": "生成的 3D 模型从某个角度看似可信，下一步却可能露馅，作者指出这本质上是可着手检查的检验问题，而非渲染问题。",
+  "en_title": "What an AI 3D preview cannot tell you",
+  "en_oneliner": "A generated 3D model can look convincing from one angle and still fail at the next step, which the author frames as a checkable inspection problem rather than a rendering one."
+ },
+ "https://www.gcores.com/articles/223699": {
+  "zh_title": "《守墓人2》Steam 冬促八折，68 元平史低",
+  "zh_oneliner": "Lazy Bear Games 的黑色幽默模拟经营游戏《守墓人2》开启 Steam 冬季特惠，国区八折至 68 元并持平历史最低价，优惠持续到 2027 年 1 月 5 日。",
+  "en_title": "Graveyard Keeper 2 is 20% off in the Steam Winter Sale, matching its historic low at 68 yuan",
+  "en_oneliner": "Lazy Bear Games' darkly comic management sim Graveyard Keeper 2 is 20% off in the Steam Winter Sale, down to 68 yuan in China and matching its historic low until January 5, 2027."
  }
 }
