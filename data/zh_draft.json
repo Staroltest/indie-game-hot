@@ -64810,5 +64810,41 @@
   "zh_oneliner": "文章拆解 Three.js、Godot 4 与竞技 .io 网页游戏常用的跨源隔离与嵌入限制，说明这些响应头如何影响第三方 iframe 集成。",
   "en_title": "Why Flagship WebGL & .io Games Block Third-Party Iframes (COOP/COEP, CSP frame-ancestors & Asymmetric Bento CSS)",
   "en_oneliner": "The article breaks down the cross-origin isolation and embedding restrictions used by Three.js, Godot 4, and competitive .io web games, and how those headers affect third-party iframe integration."
+ },
+ "https://www.indiedb.com/mods/moonfang-the-last-watch/news/watch-the-empty-hand-moonfangs-first-experimental-beta-for-bannerlord": {
+  "zh_title": "看那只空手｜Moonfang 为 Bannerlord 推出的首个实验性测试版",
+  "zh_oneliner": "Moonfang 模组的首个实验性测试版已登陆 Nexus Mods，面向 Steam 的 Windows 版，更新说明介绍了自宣传片以来的改动以及如何开启测试战役。",
+  "en_title": "Watch the empty hand | Moonfang’s first experimental beta for Bannerlord",
+  "en_oneliner": "The Moonfang mod's first experimental beta is now on Nexus Mods for the Steam Windows version, with notes on what changed since the film and how to start a test campaign."
+ },
+ "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place": {
+  "zh_title": "Steam 不允许第三方活动顶替已取消的 Next Fest，原因正是导致其取消的构建审核流程与积压",
+  "zh_oneliner": "Steam 正在调整第三方活动规则以改善组织者体验，并避免重蹈原定 2 月举行的 Next Fest 因构建审核积压被取消的覆辙。",
+  "en_title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+  "en_oneliner": "Steam is changing its third-party event rules to improve things for organizers and avoid a repeat of the build-review backlog that forced the planned February Next Fest to be cancelled."
+ },
+ "https://www.indiedb.com/games/3d-rpg-tycoon/news/rpg-mode-and-x10-hero-summons-arrive-in-3d-rpg-tycoon-1011": {
+  "zh_title": "3D RPG Tycoon 1.0.11 加入 RPG 模式与十连英雄召唤",
+  "zh_oneliner": "Windows 版 1.0.11 已发布，玩家可直接操控英雄、以单抽或十连方式召唤并观看动画揭晓，界面也换上了新的 Pathfinder 设计。",
+  "en_title": "RPG mode and x10 hero summons arrive in 3D RPG Tycoon 1.0.11",
+  "en_oneliner": "Version 1.0.11 is out on Windows, letting players directly control a hero, summon heroes singly or ten at a time with an animated reveal, and use the new Pathfinder interface."
+ },
+ "https://dev.to/darrellbest/godot-4-space-shooter-weapons-and-shields-weapondata-resources-charge-shots-overheat-and-178b": {
+  "zh_title": "Godot 4 太空射击武器与护盾：WeaponData 资源、蓄力射击、过热与可再生能量护盾",
+  "zh_oneliner": "这篇教程把武器数据拆成独立资源，讲解蓄力射击、过热机制与能量护盾回复，避免把冷却、热量和音效逻辑全塞进玩家脚本。",
+  "en_title": "Godot 4 Space Shooter Weapons and Shields: WeaponData Resources, Charge Shots, Overheat, and Regenerating Energy Shields",
+  "en_oneliner": "This tutorial moves weapon data into dedicated resources and covers charge shots, overheating, and energy shield regeneration so cooldown, heat, and audio logic do not all pile into the player script."
+ },
+ "https://gamedev.net/blogs/entry/2298873-balancing-a-deckbuilders-card-economy-six-checks-before-your-first-external-playtest": {
+  "zh_title": "平衡牌组构筑游戏的卡牌经济：首次外部试玩前的六项检查",
+  "zh_oneliner": "文章为 roguelike 与战术牌组构筑游戏梳理首次外部试玩前的六项卡牌经济检查，帮助小团队跳出内部成员太熟悉自家打法带来的盲点。",
+  "en_title": "Balancing a Deckbuilder's Card Economy: Six Checks Before Your First External Playtest",
+  "en_oneliner": "A rundown of six card-economy checks for roguelike and tactical deckbuilders before their first external playtest, aimed at small teams blinded by their own familiarity with the game."
+ },
+ "https://www.indiedb.com/games/3d-rpg-tycoon/news/3d-rpg-tycoon-1011-rpg-mode-hero-summons-and-a-new-interface": {
+  "zh_title": "3D RPG Tycoon 1.0.11：RPG 模式、英雄召唤与新界面",
+  "zh_oneliner": "该版本已在 Windows 上线，新增可直接操控英雄的 RPG 模式、单抽与十连召唤动画，以及焕新的 Pathfinder 界面。",
+  "en_title": "3D RPG Tycoon 1.0.11: RPG mode, hero summons and a new interface",
+  "en_oneliner": "Now live on Windows, this version adds an RPG mode with direct hero control, single and ten-pull summon animations, and a refreshed Pathfinder interface."
  }
 }
