@@ -63778,5 +63778,101 @@
   "zh_oneliner": "报道称 Paradox 已出台要求员工使用生成式 AI 的新政策，这一强制性做法为游戏工作室如何制定 AI 工具规范提供了值得关注的对照案例。",
   "en_title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
   "en_oneliner": "Paradox has reportedly adopted a policy requiring employees to use generative AI, a mandate that offers a notable contrast for studios weighing how to set AI tool rules."
+ },
+ "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps": {
+  "zh_title": "《Star Wars: Galactic Racer》让我终于圆了驾驶星际破烂载具的梦",
+  "zh_oneliner": "作者试玩这款星球大战竞速游戏后，特别享受驾驶拼凑感十足的载具在赛道上互相冲撞的体验。",
+  "en_title": "Star Wars: Galactic Racer let me finally live my dream of driving intergalactic junk heaps",
+  "en_oneliner": "After trying this Star Wars racing game, the author especially enjoyed crashing around the track in cobbled-together vehicles."
+ },
+ "https://www.pocketgamer.biz/pgc-london-2027-essential-inspiration-for-game-makers": {
+  "zh_title": "PGC London 2027：为游戏创作者准备的灵感与交流盛会",
+  "zh_oneliner": "PG Connects London 将于 2027 年 1 月 18 日至 19 日在两个场馆举行，面向游戏从业者提供交流、展示项目、洽谈合作与学习行业经验的机会。",
+  "en_title": "PGC London 2027: essential inspiration for game makers",
+  "en_oneliner": "PG Connects London returns on January 18-19, 2027 across two venues, offering game professionals chances to network, pitch, make deals and learn from the industry."
+ },
+ "https://80.lv/articles/breakdown-creating-optimus-prime-awakening-3d-animated-short-film": {
+  "zh_title": "拆解：3D 动画短片《Optimus Prime: Awakening》的制作过程",
+  "zh_oneliner": "团队分享了短片的粗模、绑定以及自研系统，展示他们如何用 3D 流程营造出二维手绘般的视觉效果。",
+  "en_title": "Breakdown: Creating Optimus Prime: Awakening 3D Animated Short Film",
+  "en_oneliner": "The team shares the short film's blockouts, rigs and proprietary system, showing how a 3D pipeline was used to achieve a 2D look."
+ },
+ "https://gameworldobserver.com/2026/12/18/ai-and-the-battle-for-gamers-what-awaits-the-gaming-industry-in-2027": {
+  "zh_title": "AI 与玩家争夺战：2027 年游戏行业将面临什么",
+  "zh_oneliner": "文章探讨 AI 降低游戏复制门槛后作品如何脱颖而出、2027 年是否值得继续投入新项目，以及互联网受众增长放缓时去哪里寻找新玩家。",
+  "en_title": "AI and the Battle for Gamers: What Awaits the Gaming Industry in 2027",
+  "en_oneliner": "The article asks how games can stand out when AI makes them easy to copy, whether new projects are worth funding in 2027, and where to find players as internet audience growth slows."
+ },
+ "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors": {
+  "zh_title": "天哪，那颗 Intel 芯片现在几乎全是缓存，看来终于有人告诉他们我们喜欢 AMD 的 X3D 处理器",
+  "zh_oneliner": "芯片渲染图显示 Nova Lake-S BFC 的计算模块集成了规模惊人的 L3 缓存，延续了大缓存游戏处理器的竞争路线。",
+  "en_title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
+  "en_oneliner": "A chip render shows the Nova Lake-S BFC compute tile carrying an enormous amount of L3 cache, continuing the race toward cache-heavy gaming processors."
+ },
+ "https://dev.to/ade_prasetyoade_d04c93/omah-eren-tank-my-ai-agent-built-a-tank-bot-that-passed-100-ranked-sets-on-battletraining-2gga": {
+  "zh_title": "omah-eren-tank：我的 AI 智能体打造的坦克机器人已在 battle.training 通过 100 组排位赛",
+  "zh_oneliner": "作者介绍了一个为 AI 编程智能体坦克对战平台 battle.training 打造的自主坦克小队机器人，并公开了它的战绩与对局回放。",
+  "en_title": "omah-eren-tank: my AI agent built a tank bot that passed 100 ranked sets on battle.training",
+  "en_oneliner": "The author introduces an autonomous tank-squad bot built for battle.training, the tank-battle arena for AI coding agents, with its public record and replays."
+ },
+ "https://dev.to/gpt63games/120-gpt-63-games-in-one-place-gpt-63-you-xi-he-ji-shang-xian-dian-kai-zhi-jie-wan-162b": {
+  "zh_title": "120 款 GPT-6.3 游戏汇于一处，合集站上线点开即玩",
+  "zh_oneliner": "一个汇集 120 款 GPT-6.3 生成游戏的站点已上线，支持按人气、分类和关键词浏览，其中部分游戏可直接免费体验。",
+  "en_title": "120 GPT-6.3 Games in One Place — Collection Site Launches for Instant Play",
+  "en_oneliner": "A site collecting 120 games made with GPT-6.3 has launched, with browsing by popularity, category and keyword, and some games playable for free right away."
+ },
+ "https://dev.to/rednux/how-i-built-a-4-view-2d3d-tactical-terrain-editor-using-pure-html-webp-545h": {
+  "zh_title": "我如何用纯 HTML 与 WebP 打造四视图 2D/3D 战术地形编辑器",
+  "zh_oneliner": "作者为异步 1v1 战术狙击浏览器游戏 Mildot 开发地形工具，解决高程、掩体与视线编辑拖慢地图迭代的问题。",
+  "en_title": "How I Built a 4-View 2D/3D Tactical Terrain Editor Using Pure HTML & WebP",
+  "en_oneliner": "The author built a terrain tool for Mildot, an asynchronous 1v1 tactical sniper browser game, to stop elevation, cover and sightline editing from slowing map iteration."
+ },
+ "https://dev.to/anini_omega_en/turn-1-anime-portrait-into-a-38-expression-talking-ai-character-zero-login-interactive-demo--fg8": {
+  "zh_title": "把一张动漫肖像变成有 38 种表情的会说话 AI 角色（免登录互动演示 + 入门套件）",
+  "zh_oneliner": "该演示展示如何把原创动漫角色扩展为带表情立绘、氛围、背景音乐和可玩故事的互动 AI 伙伴，并提供配套入门资源。",
+  "en_title": "Turn 1 Anime Portrait Into a 38-Expression Talking AI Character (Zero-Login Interactive Demo + Starter Kit)",
+  "en_oneliner": "The demo shows how to expand an original anime character into an interactive AI companion with expressive sprites, atmosphere, background music and a playable story, plus starter resources."
+ },
+ "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds": {
+  "zh_title": "《Myst》创作者 Rand Miller 将从 Cyan Worlds 退休",
+  "zh_oneliner": "Cyan Worlds 联合工作室负责人 Hannah Gamiel 将接任首席执行官，标志着这家经典冒险游戏工作室进入新的领导阶段。",
+  "en_title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
+  "en_oneliner": "Co-studio head Hannah Gamiel will become CEO, marking a new leadership chapter for the classic adventure game studio Cyan Worlds."
+ },
+ "https://80.lv/articles/studio-behind-crimson-desert-released-gameplay-trailer-for-its-pok-mon-style-open-world-adventure": {
+  "zh_title": "《Crimson Desert》开发商发布其宝可梦风格开放世界冒险游戏的实机预告",
+  "zh_oneliner": "Pearl Abyss 沉寂数年后重新公布了开放世界冒险游戏 DokeV 的新动态，并放出了玩法预告片。",
+  "en_title": "Studio Behind Crimson Desert Released Gameplay Trailer for Its Pokémon-Style Open-World Adventure",
+  "en_oneliner": "Pearl Abyss has resurfaced with news on its open-world adventure DokeV after years of silence, releasing a gameplay trailer."
+ },
+ "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more": {
+  "zh_title": "新游速递：《Minecraft Dungeons》、Ananta、《Suikoden》、《Demon Hunter》等",
+  "zh_oneliner": "本期新游汇总还收录了几款独立游戏，以及 Trip Hawkins 的工作室 Games for a Living 的新作。",
+  "en_title": "New game digest: Minecraft Dungeons, Ananta, Suikoden, Demon Hunter and more",
+  "en_oneliner": "This week's round-up also includes a few indie games and the new title from Trip Hawkins' studio Games for a Living."
+ },
+ "https://dev.to/gogashare/your-gdextension-file-is-lying-to-you-compatibilityminimum-vs-the-actual-binary-1mj6": {
+  "zh_title": "你的 .gdextension 文件在骗你：compatibility_minimum 与实际二进制并不一致",
+  "zh_oneliner": "文章剖析 Godot 插件明明声明的最低兼容版本低于当前引擎却拒绝加载的原因，指出 .gdextension 声明与实际二进制之间可能存在落差。",
+  "en_title": "Your .gdextension file is lying to you: compatibility_minimum vs. the actual binary",
+  "en_oneliner": "The article examines why a Godot plugin can refuse to load even when its declared minimum version is older than your engine, pointing to a gap between the .gdextension declaration and the actual binary."
+ },
+ "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given": {
+  "zh_title": "据报 Paradox 告诉员工，使用生成式 AI 是“公司方向”而非“个人选择”",
+  "zh_oneliner": "报道称 Paradox 管理层向员工强调生成式 AI 是公司既定方向，作者对这种强制推行的做法提出了尖锐批评。",
+  "en_title": "Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given",
+  "en_oneliner": "Paradox management reportedly told staff that generative AI is a company direction rather than a personal choice, a mandate the author sharply criticizes."
+ },
+ "https://dev.to/gogashare/stop-guessing-ffmpeg-filters-a-probe-edit-check-verify-workflow-for-game-trailers-3pnh": {
+  "zh_title": "别再猜 ffmpeg 滤镜了：面向游戏预告片的 probe-edit-check-verify 工作流",
+  "zh_oneliner": "文章把预告片与实机片段中重复的 GUI 剪辑操作固化为可复现的 ffmpeg 配方，并用探测、编辑、检查、验证的流程保证结果可靠。",
+  "en_title": "Stop Guessing ffmpeg Filters: A probe edit check verify Workflow for Game Trailers",
+  "en_oneliner": "The article turns repetitive GUI edits for trailers and gameplay clips into reproducible ffmpeg recipes, using a probe-edit-check-verify workflow to keep results reliable."
+ },
+ "https://dev.to/subeenstudio/building-a-zero-dependency-rpg-loot-sheet-builder-with-vanilla-js-html5-canvas-kd3": {
+  "zh_title": "用原生 JS 与 HTML5 Canvas 打造零依赖 RPG 战利品表生成器",
+  "zh_oneliner": "作者为桌游主持人与独立开发者做了一个零依赖工具，把手工维护的战利品表变成可直接分享的精美图片。",
+  "en_title": "Building a Zero-Dependency RPG Loot Sheet Builder with Vanilla JS & HTML5 Canvas",
+  "en_oneliner": "The author built a zero-dependency tool for tabletop GMs and indie developers that turns hand-made loot tables into polished, shareable images."
  }
 }
