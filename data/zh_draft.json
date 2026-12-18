@@ -64684,5 +64684,23 @@
   "zh_oneliner": "PlayStation 官方播客迎来 2026 年最后一期，主持人回顾各自心目中的年度游戏并送上节日祝福。",
   "en_title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
   "en_oneliner": "The Official PlayStation Podcast closes out 2026 with the hosts discussing their favorite games of the year and sharing holiday cheer."
+ },
+ "https://dev.to/idlecultivation/cultivation-game-tips-from-a-watched-first-hour-59e7": {
+  "zh_title": "从旁观玩家首小时体验看修仙游戏的引导设计",
+  "zh_oneliner": "一位开发者复盘其 3D 修仙游戏的开发记录，指出这类游戏的玩法提示大多集中在开局一小时，值得重点打磨新手引导。",
+  "en_title": "Cultivation game tips from a watched first hour",
+  "en_oneliner": "A developer reviews work on a 3D cultivation game and notes that most gameplay cues land in the opening hour, making early onboarding worth extra polish."
+ },
+ "https://news.xbox.com/en-us/2026/12/18/carx-street-beyond-the-limits-arrives-with-elite-tournaments": {
+  "zh_title": "CarX Street 推出 Beyond the Limits 更新，新增精英锦标赛",
+  "zh_oneliner": "赛车游戏 CarX Street 上线大型更新，加入精英锦标赛等新玩法，并扩充了城市探索与车辆改装内容。",
+  "en_title": "CarX Street Beyond the Limits Arrives with Elite Tournaments",
+  "en_oneliner": "Racing game CarX Street gets a major update adding elite tournaments, plus more city exploration and car customization."
+ },
+ "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps": {
+  "zh_title": "BioShock 联合创作者 Ken Levine：AI 可省去开发中最繁琐的环节",
+  "zh_oneliner": "Ken Levine 认为 AI 适合绕过游戏开发里枯燥重复的工序，但他对把 AI 当作创意工具本身兴趣不大。",
+  "en_title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+  "en_oneliner": "Ken Levine sees AI as a way to skip the dull, repetitive parts of game development, while showing little interest in it as a creative tool itself."
  }
 }
