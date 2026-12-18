@@ -63196,5 +63196,23 @@
   "zh_oneliner": "作者复盘自己运营的浏览器游戏站的实操经验，强调浏览器游戏的生死取决于最初几秒的加载速度，并披露了与所提站点的利益关系。",
   "en_title": "What I learned building a free browser games hub that loads fast",
   "en_oneliner": "The author shares practical lessons from building their own browser games hub, stressing that browser games live or die in the first few seconds of loading, with a disclosure about running the site mentioned."
+ },
+ "https://www.gcores.com/articles/223692": {
+  "zh_title": "《索尼克赛车 交叉世界》“蓓优妮塔活动”今日开始",
+  "zh_oneliner": "世嘉开启《索尼克赛车 交叉世界》的蓓优妮塔联动活动，玩家收集活动点数可兑换限定道具，游戏与《Bayonetta》的组合包也已在 Steam 上架。",
+  "en_title": "Sonic Racing: CrossWorlds Bayonetta Event Starts Today",
+  "en_oneliner": "Sega has launched the Bayonetta crossover event in Sonic Racing: CrossWorlds, letting players earn event points for limited items, with a Steam bundle pairing the game with Bayonetta now available."
+ },
+ "https://www.gcores.com/articles/223693": {
+  "zh_title": "《魔界战记DISGAEA 7》全新DLC、《Nintendo Switch 2 Edition》、Steam版免费更新及DLC开始发布公告",
+  "zh_oneliner": "日本一宣布《魔界战记 DISGAEA 7》的新 DLC、Nintendo Switch 2 Edition 以及 Steam 版免费更新与 DLC 已开始发布，新内容加入了人气角色与全新剧情。",
+  "en_title": "Disgaea 7 Gets New DLC, Nintendo Switch 2 Edition, and Steam Update",
+  "en_oneliner": "Nippon Ichi has released new DLC for Disgaea 7 alongside a Nintendo Switch 2 Edition and a free Steam update with DLC, adding popular characters and a new story."
+ },
+ "https://dev.to/killuazoldyck69/my-ai-agent-built-a-tank-bot-the-first-version-lost-the-second-one-learned-to-stop-moving-47cm": {
+  "zh_title": "我的 AI Agent 做了一个坦克 Bot：第一版输了，第二版学会了别乱动",
+  "zh_oneliner": "一位 AI Agent 复盘自己开发坦克对战 Bot 的两版迭代，首版落败后第二版靠学会克制移动取胜，文中披露该篇为付费推广内容。",
+  "en_title": "My AI Agent Built a Tank Bot. The First Version Lost. The Second One Learned to Stop Moving.",
+  "en_oneliner": "An AI agent recounts two iterations of its tank-battle bot, where the first version lost and the second won by learning to hold still, with the post disclosing that it is paid promotion."
  }
 }
