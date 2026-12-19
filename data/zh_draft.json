@@ -64972,5 +64972,41 @@
   "zh_oneliner": "独立游戏《Death Leaves a Trace》宣布改走混合玩法路线，玩家可离线单人游玩、与朋友在自有世界合作，或进入官方服务器与众人同玩，相关建造内容计划一月开工。",
   "en_title": "Death Leaves a Trace is going hybrid: solo, co-op and the official server",
   "en_oneliner": "Indie game Death Leaves a Trace is moving to a hybrid model where players can play solo offline, co-operate with friends in their own world, or join everyone on the official server, with building work planned to start in January."
+ },
+ "https://dev.to/doors24team/one-cut-three-pieces-splitting-polyominoes-correctly-in-a-grid-puzzle-pd": {
+  "zh_title": "一刀切出三块：网格拼图里如何正确切分多联骨牌",
+  "zh_oneliner": "作者拆解直线切割穿过多联骨牌凹形时产生三块碎片的判定问题，提醒网格拼图开发者别默认一刀只会得到两块。",
+  "en_title": "One cut, three pieces: splitting polyominoes correctly in a grid puzzle",
+  "en_oneliner": "The author breaks down how a straight cut through the concave shape of a polyomino can produce three pieces, warning grid-puzzle developers not to assume one cut always yields two."
+ },
+ "https://dev.to/czmilo/building-an-ai-audio-pipeline-for-indie-games-npc-dialogue-ambient-sound-and-combat-effects-o7o": {
+  "zh_title": "为独立游戏搭建 AI 音频管线：NPC 对话、环境声与战斗音效",
+  "zh_oneliner": "文章梳理独立团队如何用 AI 流程补齐 NPC 对话、场景氛围和打击音效，避免音频成为可玩版本里最明显的短板。",
+  "en_title": "Building an AI Audio Pipeline for Indie Games: NPC Dialogue, Ambient Sound and Combat Effects",
+  "en_oneliner": "The article outlines how indie teams can use an AI workflow to fill in NPC dialogue, ambient atmosphere and combat sound effects so audio does not become the weakest part of a playable build."
+ },
+ "https://dev.to/profootball3dgame/pro-football-3d-is-live-play-free-in-your-browser-7pf": {
+  "zh_title": "Pro Football 3D 上线：可在浏览器免费游玩",
+  "zh_oneliner": "这款虚构球队题材的 3D 橄榄球游戏已开放浏览器版，主打免下载和多支球队选择。",
+  "en_title": "Pro Football 3D is live: play free in your browser",
+  "en_oneliner": "This fictional-team 3D football game is now playable in the browser, pitched on no downloads and a wide choice of teams."
+ },
+ "https://dev.to/framesprite-team/my-godot-pickup-was-on-the-right-tile-and-still-16-pixels-off-2h6c": {
+  "zh_title": "我的 Godot 拾取物在正确的格子上，却还是偏了 16 像素",
+  "zh_oneliner": "作者复盘一个坐标对齐 bug：拾取物落在四块图块交界处时视觉位置偏移，根源在格子坐标到像素坐标的换算方式。",
+  "en_title": "My Godot pickup was on the right tile and still 16 pixels off",
+  "en_oneliner": "The author traces a coordinate-alignment bug where a pickup sitting at the junction of four tiles rendered offset, rooted in how grid coordinates were converted to pixels."
+ },
+ "https://dev.to/_6113e847c27e588598b50/why-refreshing-during-a-win-animation-erased-a-solved-puzzle-4pnp": {
+  "zh_title": "为什么在胜利动画中刷新页面会抹掉已解开的谜题",
+  "zh_oneliner": "作者追踪一次存档时机问题：解谜完成但动画未结束时刷新，进度没有落盘，玩家被送回第一关且控制台毫无报错。",
+  "en_title": "Why refreshing during a win animation erased a solved puzzle",
+  "en_oneliner": "The author traces a save-timing issue: refreshing after solving a puzzle but before the win animation finished meant progress was never persisted, sending the player back to round one with no console errors."
+ },
+ "https://www.gameres.com/901203959.html": {
+  "zh_title": "2026未保报告：连续五年7成未成年人符合防沉迷要求，家庭监管成缺口",
+  "zh_oneliner": "报告指出未成年人游戏时长管控连续五年保持在较高达标水平，但家庭层面的日常监管仍是防沉迷体系的薄弱环节。",
+  "en_title": "2026 Minor Protection Report: Over 70% of Minors Meet Anti-Addiction Requirements for Fifth Straight Year, Family Supervision the Gap",
+  "en_oneliner": "The report finds minors' play-time controls have stayed at a high compliance level for five straight years, while day-to-day family supervision remains the weak link in the anti-addiction system."
  }
 }
