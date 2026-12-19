@@ -65170,5 +65170,17 @@
   "zh_oneliner": "文章主张治愈系 RPG 原型不必先画两周草地，只需无缝地面、少量道具、四方向动画角色和可编辑地图四样东西，就能先验证想法好不好玩。",
   "en_title": "A cozy RPG kit you can prototype with in an afternoon",
   "en_oneliner": "The post argues a cozy RPG prototype does not need two weeks of grass art first, just seamless ground, a few props, a four-direction animated character and an editable map to test whether the idea is fun."
+ },
+ "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413": {
+  "zh_title": "这个周末大家都在玩什么？",
+  "zh_oneliner": "Rock Paper Shotgun 团队进入圣诞假期前的周末闲聊，编辑们分享各自假期打算玩的游戏。",
+  "en_title": "What are we all playing this weekend?",
+  "en_oneliner": "The Rock Paper Shotgun team shares what everyone plans to play over the Christmas holiday break in its weekend chat."
+ },
+ "https://dev.to/klprism/keeping-name-d-and-rpg-maker-control-codes-intact-when-translating-game-strings-4a4o": {
+  "zh_title": "翻译游戏文本时如何完整保留 {name}、%d 与 RPG Maker 控制码",
+  "zh_oneliner": "文章提醒本地化时占位符和控制码一旦丢失或错位就可能让游戏崩溃，并介绍在 JSON、CSV 等文本格式中保护这些标记的做法。",
+  "en_title": "Keeping {name}, %d, and RPG Maker Control Codes Intact When Translating Game Strings",
+  "en_oneliner": "A localization guide warning that lost or shifted placeholders and control codes can crash a build, with ways to protect them in JSON, CSV and other string formats."
  }
 }
