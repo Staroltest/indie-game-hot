@@ -65638,5 +65638,29 @@
   "zh_oneliner": "这款免费同人游戏新增可解锁角色 Margaret 并补齐日语支持，现已覆盖英、葡、西、日四种语言。",
   "en_title": "Universo Persona v12.1 is out",
   "en_oneliner": "This free fan game adds Margaret as an unlockable character and full Japanese support, now covering English, Portuguese, Spanish and Japanese."
+ },
+ "https://www.gcores.com/radios/223431": {
+  "zh_title": "黑不提白不提，核周报 12.19",
+  "zh_oneliner": "机核本周播客盘点中国游戏产业年会、任天堂 eShop 开发者内容规范更新等一周行业动态。",
+  "en_title": "Neither Black nor White: Gcores Weekly, Dec 19",
+  "en_oneliner": "Gcores' weekly podcast rounds up the China Game Industry Annual Conference, Nintendo's updated eShop developer content guidelines, and other industry news from the week."
+ },
+ "https://dev.to/mapony/what-counts-as-a-player-in-a-browser-game-10nk": {
+  "zh_title": "浏览器游戏里，什么才算一个“玩家”？",
+  "zh_oneliner": "作者以自己在做的浏览器游戏 ElseSelf 为例，探讨玩家身份与选择的界定，并邀请读者试玩反馈。",
+  "en_title": "What counts as a player in a browser game?",
+  "en_oneliner": "Using their browser game ElseSelf as an example, the author explores how player identity and choice are defined, and invites readers to try it and share feedback."
+ },
+ "https://dev.to/darrellbest/godot-4-2d-platformer-movement-coyote-time-jump-buffering-variable-jump-height-and-corner-5h7j": {
+  "zh_title": "Godot 4 二维平台跳跃手感：土狼时间、跳跃缓冲、可变跳高与拐角修正",
+  "zh_oneliner": "教程讲解如何用这四项技巧改善 Godot 4 平台游戏的跳跃手感，让操作更跟手、更容错。",
+  "en_title": "Godot 4 2D Platformer Movement: Coyote Time, Jump Buffering, Variable Jump Height, and Corner Correction",
+  "en_oneliner": "A tutorial on using these four techniques to make jumps in a Godot 4 platformer feel responsive and forgiving."
+ },
+ "https://dev.to/ron_dagdag/think-fast-reflect-slow-building-an-ai-agent-with-two-brains-178g": {
+  "zh_title": "快思考、慢反思：给 AI 智能体装上两个大脑",
+  "zh_oneliner": "作者分享双层架构 AI 机器人的做法：快速反应层负责即时行动，慢速反思层负责复盘与指导。",
+  "en_title": "Think Fast, Reflect Slow: Building an AI Agent with Two Brains",
+  "en_oneliner": "The author shares a two-layer AI bot design where a fast reactive layer handles immediate action and a slower reflective layer reviews and coaches."
  }
 }
