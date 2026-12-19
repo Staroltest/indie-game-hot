@@ -65554,5 +65554,29 @@
   "zh_oneliner": "PIXXO 3D 演示如何用 Cell Fracture 插件切碎模型，并用一个小技巧让物体在落地前看起来完好无损。",
   "en_title": "Fall and Break Objects: a beginner fracture tutorial for Blender",
   "en_oneliner": "PIXXO 3D shows beginners how to fracture a model with the Cell Fracture add-on while keeping it looking intact until it hits the ground."
+ },
+ "https://dev.to/mikamika06/i-built-a-minecraft-like-game-with-anthropics-new-language-rattle-and-got-it-running-in-the-browser-3oml": {
+  "zh_title": "我用 Anthropic 新语言 Rattle 做了一个 Minecraft 式游戏，并在浏览器里跑了起来",
+  "zh_oneliner": "作者试用 Anthropic 新发布的 Rattle 语言，做出一款可在浏览器运行的方块建造游戏，并分享了这门带证明检查的语言的实际体验。",
+  "en_title": "I built a Minecraft-like game with Anthropic's new language Rattle and got it running in the browser",
+  "en_oneliner": "The author tried Anthropic's newly released Rattle language to build a block-building game that runs in the browser, sharing hands-on impressions of its proof-checking compiler."
+ },
+ "https://dev.to/lanceandcrown/can-a-squad-fit-through-that-gap-designing-a-castle-siege-in-lance-crown-3239": {
+  "zh_title": "小队能从那个缺口挤过去吗？为《Lance & Crown》设计一场城堡攻防战",
+  "zh_oneliner": "开发者拆解攻城战中缺口宽度的设计，探讨单个士兵与整支小队通过速度的差异如何影响防守方的应对节奏。",
+  "en_title": "Can a squad fit through that gap? Designing a castle siege in Lance & Crown",
+  "en_oneliner": "The developer breaks down breach-width design in a castle siege, exploring how the difference between one soldier slipping through and a whole squad passing shapes the defenders' response timing."
+ },
+ "https://dev.to/gilboard_boss/devlog-6-four-player-notes-that-changed-how-i-onboard-players-in-my-free-k-pop-agency-sim-13o7": {
+  "zh_title": "开发日志 #6：四条玩家反馈如何改变了我免费 K-pop 经纪公司模拟游戏的新手引导",
+  "zh_oneliner": "免费浏览器游戏《Debut Project》的作者根据四条玩家反馈调整新手引导，让玩家更快理解选秀、定概念与打榜的核心循环。",
+  "en_title": "Devlog #6: four player notes that changed how I onboard players in my free K-pop agency sim",
+  "en_oneliner": "The creator of the free browser game Debut Project used four pieces of player feedback to rework onboarding, helping players grasp the scout, concept and chart-climbing loop faster."
+ },
+ "https://dev.to/jack_song_638b02c614b3d97/solving-6-720-permutations-in-04ms-anti-dead-deal-guardrails-for-blind-sports-draft-games-in-1kd2": {
+  "zh_title": "0.4 毫秒内求解 6! = 720 种排列：用原生 JS 为盲选体育选秀游戏加上防死局护栏",
+  "zh_oneliner": "作者用原生 JavaScript 枚举全部 720 种排列，为每日盲选选秀玩法设置防死局机制，避免玩家在信息隐藏时陷入无解局面。",
+  "en_title": "Solving 6! = 720 Permutations in <0.4ms: Anti-Dead-Deal Guardrails for Blind Sports Draft Games in Vanilla JS",
+  "en_oneliner": "The author enumerates all 720 permutations in vanilla JavaScript to add anti-dead-deal guardrails to a daily blind-draft game, keeping hidden-information deals from becoming unsolvable."
  }
 }
