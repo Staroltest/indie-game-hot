@@ -65074,5 +65074,17 @@
   "zh_oneliner": "独立解谜游戏《Blackout City》第一幕已上线，玩家与五名机器人队友互换位置重连电网，包含 50 个战役谜题与 300 个一笔画挑战。",
   "en_title": "Blackout City is out — swap robots, restore power",
   "en_oneliner": "The first act of indie puzzler Blackout City is out, letting players swap places with five robot teammates to reconnect the power grid across 50 campaign puzzles and 300 one-stroke challenges."
+ },
+ "https://forum.cocos.org/t/topic/178470": {
+  "zh_title": "动画事件无法输入中文",
+  "zh_oneliner": "有开发者反馈 Cocos 动画事件里无法输入中文，而 3.8.8 版本此前可正常输入并运行。",
+  "en_title": "Animation events won't accept Chinese text input",
+  "en_oneliner": "A developer reports that Cocos animation events no longer accept Chinese text input, which worked and ran fine in version 3.8.8."
+ },
+ "https://dev.to/olivia_emma_6783dd247faa1/what-an-indie-game-really-costs-to-make-in-2026-ck9": {
+  "zh_title": "2026 年做一款独立游戏到底要花多少钱",
+  "zh_oneliner": "一篇成本指南拆解独立游戏预算的构成，给出不同品类与平台的样本预算，并梳理 2026 年的平台与引擎费用。",
+  "en_title": "What an Indie Game Really Costs to Make in 2026",
+  "en_oneliner": "A cost guide breaks down what drives an indie game budget, with sample budgets by genre and platform and the 2026 platform and engine fees to plan for."
  }
 }
