@@ -65602,5 +65602,41 @@
   "zh_oneliner": "PocketGamer.biz 三位编辑在本期播客中盘点今年手游行业的最新动态与主要趋势。",
   "en_title": "The top mobile games industry trends of the year | Week in Mobile Games podcast",
   "en_oneliner": "Three PocketGamer.biz editors discuss the latest developments and main trends in the mobile games industry this year in this podcast episode."
+ },
+ "https://dev.to/hacksgr/epic-games-executives-claim-that-artificial-intelligence-can-make-games-like-gta-in-a-few-months-1gkp": {
+  "zh_title": "Epic 高管称 AI 几个月就能做出 GTA 级游戏",
+  "zh_oneliner": "Epic 运营负责人认为 AI 已能快速搭出核心玩法，独立开发者可关注这一判断对大作开发周期与小团队机会的影响。",
+  "en_title": "Epic Games executives claim that artificial intelligence can make games like GTA in a few months",
+  "en_oneliner": "Epic's operations chief argues AI can already build core gameplay quickly, a claim indie developers may want to weigh for what it means for big-game timelines and small-team opportunities."
+ },
+ "https://dev.to/freema/wallhammer-web-0120-units-in-the-names-weather-by-name-5ekm": {
+  "zh_title": "Wallhammer Web 0.12.0：命名带单位，天气按名称调用",
+  "zh_oneliner": "这款浏览器 3D 引擎本版把速度等参数的单位写进变量名以消除歧义，并让天气可按名称配置，适合关注 Web 引擎 API 设计的开发者。",
+  "en_title": "Wallhammer Web 0.12.0: units in the names, weather by name",
+  "en_oneliner": "This browser 3D engine now bakes units into parameter names to remove ambiguity and lets weather be configured by name, a useful API design reference for Web engine developers."
+ },
+ "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way": {
+  "zh_title": "《RuneScape: Dragonwilds》Switch 2 版性能更新将至",
+  "zh_oneliner": "Jagex 计划下月推出 1.1.1 更新改善 Switch 2 版表现，其主机移植后的性能修复节奏可供跨平台团队参考。",
+  "en_title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+  "en_oneliner": "Jagex plans a 1.1.1 update next month to improve the Switch 2 version, a post-port performance fix cadence cross-platform teams can learn from."
+ },
+ "https://www.indiedb.com/games/prometheuswept/news/version-0668-fear-system-overhaul-behavioural-weaknesses-6-new-perks-more": {
+  "zh_title": "0.668 版：恐惧系统大改、敌人行为弱点与 6 个新天赋",
+  "zh_oneliner": "本次更新扩展恐惧机制、为敌人加入怕血等行为弱点，并新增天赋与多项平衡和体验优化，是系统驱动玩法迭代的参考。",
+  "en_title": "Version 0.668: Fear System Overhaul, Behavioural Weaknesses, 6 New Perks & More!",
+  "en_oneliner": "This update expands the fear system, gives enemies behavioural weaknesses such as fear of blood, and adds new perks plus balance and quality-of-life improvements."
+ },
+ "https://www.indiedb.com/games/mercatorio/news/mercatorio-season-9": {
+  "zh_title": "《Mercatorio》第九赛季即将开启",
+  "zh_oneliner": "这款中世纪经济模拟游戏新赛季将于 1 月 1 日开启，加入地形加成、捕鲸与灯塔等海洋扩张内容。",
+  "en_title": "Mercatorio Season 9",
+  "en_oneliner": "The medieval economy simulator opens its ninth season on January 1 with terrain-based bonuses and a maritime expansion featuring whaling and lighthouses."
+ },
+ "https://www.indiedb.com/games/universo-persona/news/universo-persona-v121-is-out": {
+  "zh_title": "《Universo Persona》v12.1 发布",
+  "zh_oneliner": "这款免费同人游戏新增可解锁角色 Margaret 并补齐日语支持，现已覆盖英、葡、西、日四种语言。",
+  "en_title": "Universo Persona v12.1 is out",
+  "en_oneliner": "This free fan game adds Margaret as an unlockable character and full Japanese support, now covering English, Portuguese, Spanish and Japanese."
  }
 }
