@@ -65746,5 +65746,17 @@
   "zh_oneliner": "PC Gamer 认为这款作品获奖是评选的惯常结果，并指出独立 RPG 今年要付出多得多的努力才可能得到认可，几款佳作仍被冷落。",
   "en_title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
   "en_oneliner": "PC Gamer calls the win the conventional outcome and argues indie RPGs had to work far harder for recognition this year, with several standouts still snubbed."
+ },
+ "https://dev.to/enoch_hou/a-fifteenth-five-minute-deduction-puzzle-can-you-spot-the-lie-4joo": {
+  "zh_title": "第十五道五分钟推理谜题——你能找出谁在撒谎吗？",
+  "zh_oneliner": "作者延续自己的南瓜谜题小传统，带来第十五道可独立游玩的五分钟推理题，玩家需在村庄集市几位邻居的陈述中揪出说谎者。",
+  "en_title": "A fifteenth five-minute deduction puzzle — can you spot the lie?",
+  "en_oneliner": "Continuing a small pumpkin-puzzle tradition, the author shares a fifteenth standalone five-minute deduction puzzle where players must spot the liar among neighbours at a village fête."
+ },
+ "https://dev.to/md_zoheb_8386785d6a92cfa2/when-typography-meets-physics-creating-interactive-text-experiences-with-javascript-557i": {
+  "zh_title": "当排版遇上物理：用 JavaScript 打造互动文字体验",
+  "zh_oneliner": "文章探讨如何打破网页文字的静止状态，借助 JavaScript 物理效果让标题与段落变成可以互动的体验。",
+  "en_title": "When Typography Meets Physics: Creating Interactive Text Experiences with JavaScript",
+  "en_oneliner": "The article explores how to break web text out of its static state, using JavaScript physics effects to turn headings and paragraphs into interactive experiences."
  }
 }
