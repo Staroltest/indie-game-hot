@@ -65056,5 +65056,23 @@
   "zh_oneliner": "文章从长青游戏挤占新游空间的行业困局切入，报道鸿蒙游戏在今年产业年会上的新动作。",
   "en_title": "At This Year's Industry Conference, HarmonyOS Games Make a New Move",
   "en_oneliner": "Starting from how long-lived games crowd out new releases, the article reports on HarmonyOS gaming's latest moves at this year's industry conference."
+ },
+ "https://dev.to/jollymango/building-a-zero-backend-rpg-dps-stat-weight-simulator-in-vanilla-javascript-5hjh": {
+  "zh_title": "用原生 JavaScript 搭建零后端 RPG DPS 与属性权重模拟器",
+  "zh_oneliner": "作者分享如何只用原生 JavaScript 在浏览器端计算 RPG 的 DPS 与属性权重，无需后端服务器或重型模拟引擎，适合想给玩家做配装工具的开发者参考。",
+  "en_title": "Building a Zero-Backend RPG DPS & Stat-Weight Simulator in Vanilla JavaScript",
+  "en_oneliner": "The author shows how to calculate RPG DPS and stat weights entirely in the browser with vanilla JavaScript, without a backend server or heavy simulation engine, a useful reference for developers building gear-planning tools for players."
+ },
+ "https://dev.to/marina_youkai/building-a-browser-soundboard-with-hotkeys-and-shared-rooms-1391": {
+  "zh_title": "打造带快捷键与共享房间的浏览器音效板",
+  "zh_oneliner": "作者复盘一款浏览器音效板的开发，重点讲快捷键触发与多人共享房间如何解决桌游和通话场景里音效必须即时播放的问题。",
+  "en_title": "Building a browser soundboard with hotkeys and shared rooms",
+  "en_oneliner": "The author recaps building a browser soundboard, focusing on hotkey triggering and shared rooms to solve the need for instant sound playback during tabletop sessions and calls."
+ },
+ "https://www.indiedb.com/games/blackout-city/news/blackout-city-is-out-swap-robots-restore-power": {
+  "zh_title": "《Blackout City》已发布：与机器人换位、恢复供电",
+  "zh_oneliner": "独立解谜游戏《Blackout City》第一幕已上线，玩家与五名机器人队友互换位置重连电网，包含 50 个战役谜题与 300 个一笔画挑战。",
+  "en_title": "Blackout City is out — swap robots, restore power",
+  "en_oneliner": "The first act of indie puzzler Blackout City is out, letting players swap places with five robot teammates to reconnect the power grid across 50 campaign puzzles and 300 one-stroke challenges."
  }
 }
