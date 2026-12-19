@@ -65158,5 +65158,17 @@
   "zh_oneliner": "两颗同色、同透明度的心在淡出中途颜色却不一样，问题藏在看不见的透明端像素里，这篇拆解淡入淡出时颜色跑偏的原因。",
   "en_title": "Why does a red sprite turn purple halfway through a fade?",
   "en_oneliner": "Two hearts with the same color and opacity end up different shades mid-fade, and the culprit hides in an invisible transparent-end pixel, as this piece unpacks why fade colors drift."
+ },
+ "https://dev.to/studiolimai/only-1-pass-how-i-built-a-30-second-daily-challenge-game-in-one-html-file-7h4": {
+  "zh_title": "只有 1% 能过关：我如何用单个 HTML 文件做出 30 秒每日挑战游戏",
+  "zh_oneliner": "开发者分享一款免费浏览器小游戏的制作思路：每天同一张 6×6 数字棋盘、30 秒内按顺序点完 1 到 36，点错罚时，用每日种子保证所有人成绩可比。",
+  "en_title": "Only 1% Pass: How I Built a 30-Second Daily Challenge Game in One HTML File",
+  "en_oneliner": "A developer shares how they built a free browser game where everyone gets the same daily 6×6 number grid and must tap 1 to 36 in order within 30 seconds, with time penalties for mistakes and a daily seed keeping scores comparable."
+ },
+ "https://dev.to/ashbornlabs/a-cozy-rpg-kit-you-can-prototype-with-in-an-afternoon-1kb6": {
+  "zh_title": "一套一下午就能做出原型的治愈系 RPG 素材包",
+  "zh_oneliner": "文章主张治愈系 RPG 原型不必先画两周草地，只需无缝地面、少量道具、四方向动画角色和可编辑地图四样东西，就能先验证想法好不好玩。",
+  "en_title": "A cozy RPG kit you can prototype with in an afternoon",
+  "en_oneliner": "The post argues a cozy RPG prototype does not need two weeks of grass art first, just seamless ground, a few props, a four-direction animated character and an editable map to test whether the idea is fun."
  }
 }
