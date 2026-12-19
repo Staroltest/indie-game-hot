@@ -64936,5 +64936,29 @@
   "zh_oneliner": "文章以单提示词生成的浏览器射击游戏 Saltline 为例，讨论这类原型在传输体积之外还需实测启动、内存与运行成本。",
   "en_title": "Evaluating an AI-Generated Browser FPS: What Saltline Can and Can't Tell Us",
   "en_oneliner": "Using Saltline, a browser shooter generated from a single prompt, the article argues that such prototypes need measured startup, memory, and runtime costs beyond their transfer size."
+ },
+ "https://dev.to/biozal/ive-used-c-since-10-i-finally-threw-a-firebolt-with-it-2h2m": {
+  "zh_title": "用 C# 从 1.0 写到现在，终于用它扔出了一发 Firebolt",
+  "zh_oneliner": "一位从 C# 1.0 写起的老程序员复盘自己如何把一款多人卡牌游戏从 SwiftUI 与 SpriteKit 移植到 MonoGame，第一次真正用 C# 做游戏。",
+  "en_title": "I've used C# since 1.0. I finally threw a Firebolt with it.",
+  "en_oneliner": "A developer who has written C# since version 1.0 recounts porting a multiplayer card game from SwiftUI and SpriteKit to MonoGame, finally making a game in C# for the first time."
+ },
+ "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced": {
+  "zh_title": "《最终幻想》40 周年优衣库联名系列正式公布",
+  "zh_oneliner": "优衣库为《最终幻想》40 周年推出主题联名服饰系列，经典 JRPG 的 IP 授权与周边变现再添一例。",
+  "en_title": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
+  "en_oneliner": "Uniqlo has unveiled a themed clothing line for Final Fantasy's 40th anniversary, another example of a classic JRPG monetizing its IP through licensed merchandise."
+ },
+ "https://dev.to/pricedproper/how-many-triangles-are-in-a-seven-face-house-count-them-in-python-4gde": {
+  "zh_title": "七面房子有多少个三角形？用 Python 数一数",
+  "zh_oneliner": "一篇讲网格三角化的小文提醒开发者：只数面数会低估真实三角形数量，做关卡面数预算时要按三角化后的结果算。",
+  "en_title": "How many triangles are in a seven-face house? Count them in Python",
+  "en_oneliner": "A short piece on mesh triangulation warns developers that counting faces alone underestimates the real triangle count, so level budgets should be based on the triangulated result."
+ },
+ "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance": {
+  "zh_title": "与 Skydance 合作扩展《光环》与《魔兽》世界",
+  "zh_oneliner": "Xbox 宣布扩大与 Skydance 的合作，把《光环》与《魔兽》两大 IP 搬上新银幕，包括首部《光环》真人电影。",
+  "en_title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+  "en_oneliner": "Xbox is expanding its partnership with Skydance to bring the Halo and Warcraft worlds to new screens, including the first-ever Halo feature film."
  }
 }
