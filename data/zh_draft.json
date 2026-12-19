@@ -65662,5 +65662,17 @@
   "zh_oneliner": "作者分享双层架构 AI 机器人的做法：快速反应层负责即时行动，慢速反思层负责复盘与指导。",
   "en_title": "Think Fast, Reflect Slow: Building an AI Agent with Two Brains",
   "en_oneliner": "The author shares a two-layer AI bot design where a fast reactive layer handles immediate action and a slower reflective layer reviews and coaches."
+ },
+ "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz": {
+  "zh_title": "《使命召唤：现代战争4》本周末免费试玩，含完整 DMZ 模式",
+  "zh_oneliner": "该作即日起至12月21日可免费游玩，开放内容包含完整的 DMZ 模式。",
+  "en_title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+  "en_oneliner": "The game is free to play from now until December 21, with the full DMZ mode included."
+ },
+ "https://gamedevjs.com/articles/mojo-ski-playcanvas-snapchat": {
+  "zh_title": "Mojo Ski 如何把 Snapchat 滑雪游戏压进 1.3 MB",
+  "zh_oneliner": "创作者复盘了这款 PlayCanvas 游戏在计分、音效、场景与 Bitmoji 碰撞上的取舍，其在 Snapchat 上获得了 3 亿次观看。",
+  "en_title": "How Mojo Ski packed a Snapchat snowboarding game into 1.3 MB",
+  "en_oneliner": "The creator breaks down the scoring, sound, scenery and Bitmoji collision trade-offs behind this PlayCanvas game, which drew 300 million views on Snapchat."
  }
 }
