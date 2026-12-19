@@ -64918,5 +64918,23 @@
   "zh_oneliner": "《Who Are You》第二章已经上线，团队借冬季与入围 IndieDB Top100 之机，在 Steam 开启七折促销。",
   "en_title": "Episode 2 Out Now! and 30% Off",
   "en_oneliner": "Episode 2 of Who Are You is out now, and the team is marking winter and its IndieDB Top100 placement with a 30% discount on Steam."
+ },
+ "https://dev.to/jeon_pilgoo_e3b2c5df94af8/building-1000-unique-solution-skyscraper-star-battle-puzzles-that-load-in-0ms-1bpg": {
+  "zh_title": "打造 1000 道唯一解的 Skyscraper 与 Star Battle 谜题，加载零等待",
+  "zh_oneliner": "作者分享为 2Day Games 生成各 500 道 Skyscraper 与 Star Battle 关卡的方法，靠解的数量验证与精简线索保证每道题都有唯一解。",
+  "en_title": "Building 1,000 Unique-Solution Skyscraper & Star Battle Puzzles That Load in 0ms",
+  "en_oneliner": "The author shares how they generated 500 Skyscraper and 500 Star Battle stages for 2Day Games, using solution counting and clue stripping to guarantee a unique solution for every puzzle."
+ },
+ "https://dev.to/mechafrontier/a-50-shield-blocked-zero-damage-we-tested-14994-shots-to-find-out-why-3cm7": {
+  "zh_title": "50% 护盾却挡下零伤害：用 14994 次射击测试找原因",
+  "zh_oneliner": "Mecha Frontier 团队用固定随机种子做对照战斗测试，追踪同级护盾对不同武器伤害吸收不一致的问题出在哪里。",
+  "en_title": "A 50% shield blocked zero damage. We tested 14,994 shots to find out why",
+  "en_oneliner": "The Mecha Frontier team ran controlled battle tests with fixed random seeds to track down why same-tier shields absorb damage inconsistently against different weapons."
+ },
+ "https://dev.to/best-sites/evaluating-an-ai-generated-browser-fps-what-saltline-can-and-cant-tell-us-1fgk": {
+  "zh_title": "评估一款 AI 生成的浏览器 FPS：Saltline 能告诉我们什么、不能告诉什么",
+  "zh_oneliner": "文章以单提示词生成的浏览器射击游戏 Saltline 为例，讨论这类原型在传输体积之外还需实测启动、内存与运行成本。",
+  "en_title": "Evaluating an AI-Generated Browser FPS: What Saltline Can and Can't Tell Us",
+  "en_oneliner": "Using Saltline, a browser shooter generated from a single prompt, the article argues that such prototypes need measured startup, memory, and runtime costs beyond their transfer size."
  }
 }
