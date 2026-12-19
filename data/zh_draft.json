@@ -65698,5 +65698,35 @@
   "zh_oneliner": "作者列出一份圣诞愿望清单，盘点自己最想玩却大概永远不会被做出来的梦想 MMO。",
   "en_title": "My Christmas list of dream MMOs that'll probably never happen",
   "en_oneliner": "The author shares a Christmas wish list of dream MMOs they would love to play but that will probably never be made."
+ },
+ "https://www.eurogamer.net/bioshock-remake-1-million-wishlists": {
+  "zh_title": "《BioShock》重制版在 TGA 公布不到一周，愿望单已破百万",
+  "zh_oneliner": "从零重制的《BioShock》在 The Game Awards 亮相后不到一周，愿望单数量已突破 100 万，可作大型 IP 重制宣发节奏的参考。",
+  "en_title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+  "en_oneliner": "The ground-up BioShock remake passed 1 million wishlists less than a week after its reveal at The Game Awards, a useful reference point for the marketing cadence of big-IP remakes."
+ },
+ "https://dev.to/aditya_sorathiya_069252f4/i-built-an-audio-reactive-particle-universe-turn-sound-into-interactive-3d-visuals-12o8": {
+  "zh_title": "我做了一个随音频律动的粒子宇宙：把声音变成可交互的 3D 视觉",
+  "zh_oneliner": "作者打造了 Audio Particle Observatory，把声音实时转化为可交互的 3D 粒子视觉效果，探索音频驱动的沉浸式表现。",
+  "en_title": "I Built an Audio-Reactive Particle Universe 🌌 | Turn Sound Into Interactive 3D Visuals",
+  "en_oneliner": "The author built Audio Particle Observatory, turning sound in real time into interactive 3D particle visuals to explore audio-driven immersion."
+ },
+ "https://dev.to/shakirdmr/building-1000-offline-games-one-android-app-for-games-without-wifi-239f": {
+  "zh_title": "打造 1000 款离线游戏合集：一个无 WiFi 也能玩的 Android 应用",
+  "zh_oneliner": "把多款游戏塞进一个 Android 应用，难点不在单个玩法，而在统一声音设置、暂停行为与存档等跨游戏体验。",
+  "en_title": "Building 1000 Offline Games: one Android app for games without WiFi",
+  "en_oneliner": "Putting many games in one Android app is less about any single game and more about unifying sound settings, pause behavior and saves across all of them."
+ },
+ "https://dev.to/inkandchoice/we-removed-freeform-input-from-our-ai-fiction-app-players-got-more-freedom-15f7": {
+  "zh_title": "「我们移除了 AI 小说应用的自由输入，玩家反而更自由了」",
+  "zh_oneliner": "团队删掉让玩家任意打字的文本框，改为从选项中挑选行动，反而让 LLM 驱动的故事体验更顺畅、更有掌控感。",
+  "en_title": "\"We removed freeform input from our AI fiction app. Players got *more* freedom\"",
+  "en_oneliner": "The team deleted the type-anything text box and switched to picking actions from options, which made their LLM-driven story experience smoother and more empowering."
+ },
+ "https://www.blendernation.com/2026/12/19/jet-engine-test-made-in-blender": {
+  "zh_title": "喷气发动机测试动画——用 Blender 制作",
+  "zh_oneliner": "DemNikoArt 用新做的喷气发动机绑定做了一段测试动画，并附拆解视频，展示它在 Blender 与 DaVinci Resolve 中的制作过程。",
+  "en_title": "Jet Engine Test – Made in Blender",
+  "en_oneliner": "DemNikoArt made a short jet engine test animation with a new rig, plus a breakdown video showing how it came together in Blender and DaVinci Resolve."
  }
 }
