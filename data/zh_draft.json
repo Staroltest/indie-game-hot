@@ -65914,5 +65914,17 @@
   "zh_oneliner": "Lost Gateways 已登陆 Steam 并带来大量更新，还加入本地化及玩家自制本地化的方法。",
   "en_title": "Updates, Steam Release",
   "en_oneliner": "Lost Gateways has launched on Steam with extensive updates, plus localization and a way for players to make their own."
+ },
+ "https://www.blendernation.com/2026/12/19/blender-5-2-6-lts-and-4-5-18-lts-released": {
+  "zh_title": "Blender 5.2.6 LTS 与 4.5.18 LTS 发布",
+  "zh_oneliner": "Blender 基金会发布两个 LTS 维护版本，仅包含错误修复，适合追求稳定的制作管线及时更新。",
+  "en_title": "Blender 5.2.6 LTS and 4.5.18 LTS released",
+  "en_oneliner": "The Blender Foundation has released two LTS maintenance updates containing bug fixes only, a timely upgrade for pipelines that value stability."
+ },
+ "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet": {
+  "zh_title": "在受 Pokémon 启发的竞技 Roguelite RPG《Coinflict》中，你的命就是你的钱",
+  "zh_oneliner": "《Coinflict》把金币同时当作生命值与消费资源，玩家推进游戏的每一步都要在花钱变强和保命之间做取舍。",
+  "en_title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+  "en_oneliner": "Coinflict makes coins serve as both health and spending money, forcing players to trade survival against progress with every purchase."
  }
 }
