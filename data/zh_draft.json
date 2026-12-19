@@ -65818,5 +65818,47 @@
   "zh_oneliner": "玩家扮演外星基地幸存者中的太空陆战队员，探索危险区域、迎战怪物，并不断精进技能、升级武器与战斗装甲，新预告片已放出可一窥玩法面貌。",
   "en_title": "The new Xenolocus trailer is out!",
   "en_oneliner": "Play as a space marine among the survivors of an alien base, exploring dangerous locations, fighting monsters, and upgrading your skills, weapons, and combat armor — the new trailer offers a look at the gameplay."
+ },
+ "https://dev.to/fernandesemes/simple-si-scripting-api-reference-16": {
+  "zh_title": "Simple（.si）脚本 API 参考手册",
+  "zh_oneliner": "一份类 Unity 风格的完整参考，汇总 Simple 编程语言 129 个内置原生函数，涵盖运行时、游戏 API、引擎、图形与着色器等功能。",
+  "en_title": "Simple (`.si`) Scripting API Reference",
+  "en_oneliner": "A complete Unity-style reference for all 129 built-in native functions in the Simple programming language, covering runtime, game API, engine, graphics and shader features."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/build-a-silky-60-fps-camera-lerp-for-html5-games-in-10-lines-vanilla-js-ai-1b0h": {
+  "zh_title": "用 10 行代码为 HTML5 游戏做丝滑的 60 FPS 相机插值",
+  "zh_oneliner": "用线性插值和 AI 代码助手，以极少的原生 JavaScript 代码消除 HTML5 浏览器游戏的相机抖动，实现平滑跟随。",
+  "en_title": "Build a Silky 60 FPS Camera Lerp for HTML5 Games in 10 Lines (Vanilla JS + AI)",
+  "en_oneliner": "Using linear interpolation and modern AI code assistants, this tutorial shows how a few lines of vanilla JavaScript can eliminate camera jitter and give HTML5 browser games smooth follow movement."
+ },
+ "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years": {
+  "zh_title": "《Moonblade: The Goddess of the Abyss》：3DS 画风的类银河战士恶魔城，舞台是封存两万年的地心世界",
+  "zh_oneliner": "这款类银河战士恶魔城游戏采用致敬 Nintendo 3DS 时代的画面风格，故事发生在封闭两万年的大门之后的中空地球内部。",
+  "en_title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
+  "en_oneliner": "This metroidvania adopts a visual style honoring the Nintendo 3DS era, set inside a hollowed-out Earth hidden behind a door sealed for twenty thousand years."
+ },
+ "https://dev.to/sultan_alfarisi/i-built-a-tank-battle-bot-called-musang-it-lost-its-first-ranked-set-0-2-1c0l": {
+  "zh_title": "我做了一个叫 Musang 的坦克对战机器人，它首场排位 0-2 落败",
+  "zh_oneliner": "作者让 AI 智能体为 battle.training 坦克对战竞技场编写 JavaScript 控制器，复盘其首场排位赛失利的经验。",
+  "en_title": "I Built a Tank-Battle Bot Called Musang — It Lost Its First Ranked Set 0-2",
+  "en_oneliner": "The author had an AI agent write a JavaScript controller for the battle.training tank-battle arena and reflects on lessons from its first ranked loss."
+ },
+ "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games": {
+  "zh_title": "《巫师 4》依然主打精彩支线任务，开发团队称这是玩家最喜欢的部分之一",
+  "zh_oneliner": "CD Projekt Red 表示，《巫师 4》将延续系列以高质量支线任务见长的传统，因为这正是玩家对他们游戏最认可的地方。",
+  "en_title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+  "en_oneliner": "CD Projekt Red says The Witcher 4 will continue the series' tradition of standout sidequests, which players especially appreciate in their games."
+ },
+ "https://dev.to/grenishrai/i-built-an-mcp-so-my-ai-agents-would-stop-forgetting-my-cat-game-21a1": {
+  "zh_title": "我为自己的猫咪游戏做了一个 MCP，让 AI 智能体不再健忘",
+  "zh_oneliner": "作者为 Godot 4.7 治愈系像素游戏《Cat Town》搭建 MCP 服务，帮助 AI 智能体记住项目上下文，不再反复遗忘设定。",
+  "en_title": "I built an MCP so my AI agents would stop forgetting my cat game",
+  "en_oneliner": "The author built an MCP service for Cat Town, a cozy Godot 4.7 pixel-art game, so AI agents can retain project context instead of repeatedly forgetting its details."
+ },
+ "https://dev.to/rileyfastdigital/how-to-architect-clean-decoupled-2d-combat-in-godot-4-hitboxhurtbox-damage-packets-knockback--3mfl": {
+  "zh_title": "如何在 Godot 4 中架构干净解耦的 2D 战斗系统：判定框、伤害包、击退与状态效果",
+  "zh_oneliner": "教程讲解如何超越简单的 Area2D 碰撞扣血写法，用判定框、伤害包、击退和状态效果搭建可扩展的 Godot 4 二维战斗架构。",
+  "en_title": "How to Architect Clean, Decoupled 2D Combat in Godot 4 (Hitbox/Hurtbox, Damage Packets, Knockback & Status Effects)",
+  "en_oneliner": "This tutorial goes beyond simple Area2D collision damage to build a scalable Godot 4 2D combat architecture with hitboxes, damage packets, knockback and status effects."
  }
 }
