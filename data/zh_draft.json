@@ -65182,5 +65182,29 @@
   "zh_oneliner": "文章提醒本地化时占位符和控制码一旦丢失或错位就可能让游戏崩溃，并介绍在 JSON、CSV 等文本格式中保护这些标记的做法。",
   "en_title": "Keeping {name}, %d, and RPG Maker Control Codes Intact When Translating Game Strings",
   "en_oneliner": "A localization guide warning that lost or shifted placeholders and control codes can crash a build, with ways to protect them in JSON, CSV and other string formats."
+ },
+ "https://www.indiedb.com/games/crusader-craft/news/crusader-craft-a-fantasy-open-world-building-block-rpg": {
+  "zh_title": "《Crusader Craft》：开放世界方块建造 RPG 登场",
+  "zh_oneliner": "这款开放世界方块 RPG 让玩家从一无所有起步，探索遍布国家、任务与怪物的土地，靠采矿、制造与建设把营地发展成王国。",
+  "en_title": "Crusader Craft - A Fantasy Open World Building Block-RPG",
+  "en_oneliner": "This open-world block RPG starts players with nothing and lets them explore lands of nations, quests and monsters, mining, crafting and building a camp into a kingdom."
+ },
+ "https://dev.to/avengersbrawl/why-releasing-a-key-one-event-later-changes-a-jab-into-an-uppercut-28pi": {
+  "zh_title": "为何晚一个事件松开按键，会把刺拳变成上勾拳",
+  "zh_oneliner": "文章以格斗游戏同一模拟帧内的输入顺序为例，拆解按键释放时机的细微差别如何改变连招判定结果。",
+  "en_title": "Why releasing a key one event later changes a jab into an uppercut",
+  "en_oneliner": "Using input order within the same simulation tick in a fighting game, the article breaks down how a slight difference in key-release timing changes combo detection."
+ },
+ "https://dev.to/lihong397/building-a-zero-wasm-video-to-sprite-sheet-maxrects-texture-atlas-packer-in-the-browser-no-2n0p": {
+  "zh_title": "在浏览器里打造零 WASM 的视频转精灵图与 MaxRects 图集打包工具",
+  "zh_oneliner": "作者介绍了一款完全在浏览器本地运行的工具，可把视频转成精灵图并用 MaxRects 算法打包纹理图集，无需上传未发布的游戏美术素材。",
+  "en_title": "Building a Zero-WASM Video to Sprite Sheet & MaxRects Texture Atlas Packer in the Browser (No Uploads)",
+  "en_oneliner": "The author presents a fully in-browser tool that converts video to sprite sheets and packs texture atlases with the MaxRects algorithm, without uploading unpublished game art."
+ },
+ "https://dev.to/rocksnowball/procedural-loot-icons-in-godot-4-16x16-swords-potions-and-gems-from-a-seed-4mbo": {
+  "zh_title": "Godot 4 程序化战利品图标：用种子生成 16×16 剑、药水与宝石",
+  "zh_oneliner": "文章分享了在 Godot 4 中逐像素程序化绘制战利品图标的方法，仅凭随机种子即可生成剑、药水和宝石等 16×16 像素图标。",
+  "en_title": "Procedural loot icons in Godot 4: 16x16 swords, potions and gems from a seed",
+  "en_oneliner": "The article shares a way to draw loot icons procedurally pixel by pixel in Godot 4, generating 16×16 swords, potions and gems from a random seed alone."
  }
 }
