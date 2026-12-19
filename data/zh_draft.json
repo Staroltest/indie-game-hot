@@ -65350,5 +65350,59 @@
   "zh_oneliner": "作者把儿时红绿灯定格玩法做成雕像盗窃小游戏，参加 Presage SmartSpectra SDK 挑战第二轮。",
   "en_title": "Red light, green light but it's a statue heist :)",
   "en_oneliner": "The author turns the childhood Red Light, Green Light freeze game into a statue-heist mini game for round two of the Presage SmartSpectra SDK Challenge."
+ },
+ "https://dev.to/infinitewardle/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest-l50": {
+  "zh_title": "做一个单词游戏计分器：两遍扫描规则与守住正确性的测试",
+  "zh_oneliner": "Infinite Wardle 团队拆解单词游戏里重复字母判定这个经典坑，用两遍扫描的计分规则配上一组测试来保证结果不出错。",
+  "en_title": "Building a Word-Game Scorer: The Two-Pass Rule and the Tests That Keep It Honest",
+  "en_oneliner": "The Infinite Wardle team breaks down the classic duplicate-letter scoring trap in word games, using a two-pass rule backed by tests to keep results correct."
+ },
+ "https://www.yystv.cn/p/14788": {
+  "zh_title": "2026星图游戏嘉年华第二日：主舞台热度不减，各展区人气爆棚",
+  "zh_oneliner": "上海西岸的星图游戏嘉年华进入第二天，300余款作品参展，主舞台挑战赛、制作人分享与试玩长队让现场热度持续走高。",
+  "en_title": "2026 Star Map Game Carnival Day Two: Main Stage Stays Hot, Every Zone Packed",
+  "en_oneliner": "Day two of the 2026 Star Map Game Carnival in Shanghai kept the energy high, with over 300 games on show, main-stage challenges, producer talks and long demo queues."
+ },
+ "https://dev.to/tanay1206/i-built-arcadepulse-a-free-instant-browser-arcade-site-just-for-fun-56bc": {
+  "zh_title": "我做了一个免费即开即玩的浏览器街机站 ArcadePulse，纯属好玩",
+  "zh_oneliner": "一位开发者分享自己随手搭的免费浏览器街机站 ArcadePulse，桌面和手机打开就能玩，主打即开即玩。",
+  "en_title": "I built ArcadePulse, a free instant browser arcade site just for fun",
+  "en_oneliner": "A developer shares ArcadePulse, a free browser arcade site built just for fun that runs instantly on desktop and mobile."
+ },
+ "https://dev.to/joaopinho_solutions/google-play-wants-12-testers-for-14-days-how-a-solo-dev-is-getting-them-4kh": {
+  "zh_title": "Google Play 要 12 名测试者测满 14 天：一个独立开发者怎么凑齐",
+  "zh_oneliner": "新开发者账号上架前要过 12 人 14 天封闭测试这道坎，一位单人开发者逐步记录自己怎么找齐愿意真玩的测试者。",
+  "en_title": "Google Play wants 12 testers for 14 days: how a solo dev is getting them",
+  "en_oneliner": "New Google Play developer accounts must pass a 12-tester, 14-day closed test, and one solo dev walks through how he is finding people who will actually play."
+ },
+ "https://dev.to/brainwavegameverse/best-game-developers-in-bangladesh-2026-ka6": {
+  "zh_title": "2026 年孟加拉国优秀游戏开发者盘点",
+  "zh_oneliner": "盘点孟加拉国正在崛起的游戏开发社区，涵盖做手游、教育游戏与独立游戏的团队，供有外包或合作需求的人参考。",
+  "en_title": "Best Game Developers in Bangladesh (2026)",
+  "en_oneliner": "A roundup of Bangladesh's growing game development community, covering mobile, educational and indie teams for anyone looking to hire or collaborate."
+ },
+ "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday": {
+  "zh_title": "《吸血鬼幸存者》作者突袭发布派对游戏：互扔石头，周日前免费",
+  "zh_oneliner": "《吸血鬼幸存者》开发者突然推出派对游戏 Vampire Party，玩家互扔石头闹成一团，限时免费到周日。",
+  "en_title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+  "en_oneliner": "The Vampire Survivors developer surprise-launched Vampire Party, a party game about throwing rocks at each other, free until Sunday."
+ },
+ "https://gamedev.net/blogs/entry/2298870-bloody-hell-1015-in-sales": {
+  "zh_title": "天哪！卖出 1015 份了！",
+  "zh_oneliner": "Obliteration Universe 自 6 月发售以来销量突破 1015 份，团队发文感谢玩家与支持者的捧场。",
+  "en_title": "BLOODY HELL! 1,015 IN SALES!",
+  "en_oneliner": "Obliteration Universe has sold over 1,015 copies since its June launch, and the team posted a big thank-you to players and supporters."
+ },
+ "https://gamedev.net/blogs/entry/2298869-the-shoot-machine": {
+  "zh_title": "新功能预告：Shoot! Machine 自动售货机",
+  "zh_oneliner": "开发日志介绍即将加入的 Shoot! Machine，灵感来自 COD Zombies 与 Killing Floor 里的同类售货机机制。",
+  "en_title": "The Shoot! Machine",
+  "en_oneliner": "A devlog previews the upcoming Shoot! Machine, a vending-machine feature inspired by similar mechanics in COD Zombies and Killing Floor."
+ },
+ "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans": {
+  "zh_title": "RGG 工作室负责人：不会为迎合增长的女性玩家改变《人中之龙》，她们离开也「没关系」",
+  "zh_oneliner": "如龙工作室负责人横山昌义表示不会为迎合不断增长的女性粉丝群而改变系列方向，甚至称她们全部离开也无妨，言论引发争议。",
+  "en_title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+  "en_oneliner": "RGG Studio head Masayoshi Yokoyama said he will not change the Like a Dragon series to cater to its growing female fanbase, and that it would be fine if they all left."
  }
 }
