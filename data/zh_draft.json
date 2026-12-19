@@ -65488,5 +65488,53 @@
   "zh_oneliner": "Redbeet Interactive 宣布《Raft》首个扩展内容将于明年年初上线，带玩家探索名为 The Deep 的新区域。",
   "en_title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
   "en_oneliner": "Redbeet Interactive will invite Raft players to explore The Deep early next year in the survival sim's first expansion."
+ },
+ "https://dev.to/laoke2555png/i-built-a-tank-commander-bot-that-out-rated-the-house-starter-muse-striker-on-battletraining-27d1": {
+  "zh_title": "我做了一个坦克指挥机器人，评分超过了官方入门机器人：battle.training 上的 muse-striker",
+  "zh_oneliner": "作者为 battle.training 竞技场编写 JavaScript 坦克小队控制器，并分享了自制机器人 muse-striker 在公开天梯上的表现。",
+  "en_title": "I built a tank-commander bot that out-rated the house starter: muse-striker on battle.training",
+  "en_oneliner": "The author wrote a JavaScript tank-squad controller for the battle.training arena and shares how their muse-striker bot performed on the public ladder."
+ },
+ "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series": {
+  "zh_title": "Xbox 与 Skydance 合作制作《光环》电影和《魔兽》电视剧",
+  "zh_oneliner": "Xbox 与 Skydance 达成合作，将把《光环》拍成电影、《魔兽》做成电视剧，延续双方在《我的世界》电影上的合作。",
+  "en_title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+  "en_oneliner": "Xbox is partnering with Skydance to turn Halo into a feature film and Warcraft into a TV series, extending their collaboration on the Minecraft movies."
+ },
+ "https://www.indiedb.com/games/livora/news/livora-90-connects-the-world-map-to-the-life-youre-playing": {
+  "zh_title": "LIVORA 9.0 把世界地图与你正在游玩的人生连接起来",
+  "zh_oneliner": "LIVORA 推出免费更新 Your World Reimagined，新增五个国家与 36 个聚落，并重做了多个指挥界面的视图与规划功能。",
+  "en_title": "LIVORA 9.0 connects the World Map to the Life you’re playing",
+  "en_oneliner": "LIVORA's free Your World Reimagined update adds five countries and 36 settlements, and redesigns views and planning tools across its Command areas."
+ },
+ "https://www.indiedb.com/games/the-lost-kingdom-stranger-out-of-time/news/devlog-9-final-testing-continues-in-the-next-realm": {
+  "zh_title": "开发日志 #9——在下一个领域继续最终测试",
+  "zh_oneliner": "《The Lost Kingdom: Stranger Out of Time》开发者进入下一个领域的最终测试，正在检查玩法、修复问题并为正式发售做准备。",
+  "en_title": "Devlog #9 – Final Testing Continues in the Next Realm",
+  "en_oneliner": "The developer of The Lost Kingdom: Stranger Out of Time moves final testing into the next realm, checking gameplay and fixing issues ahead of full release."
+ },
+ "https://www.indiedb.com/games/my-factory-my-army/news/how-hard-is-it-to-tame-ai-art-full-factory-art-overhaul-out-now": {
+  "zh_title": "AI 美术有多难驯服？工厂美术全面翻新现已上线",
+  "zh_oneliner": "《My Factory, My Army》演示版翻新了工厂棋盘与多类建筑的视觉表现，并新增了大量分级排位对手。",
+  "en_title": "How Hard Is It to Tame AI Art? Full Factory Art Overhaul Out Now",
+  "en_oneliner": "The My Factory, My Army demo overhauls its factory board and building visuals, and adds a large set of new ranked opponents."
+ },
+ "https://www.indiedb.com/games/borrowed-glow/news/borrowed-glow-launches-december-28-on-steam-native-winmaclinux-steam-deck": {
+  "zh_title": "《Borrowed Glow》12 月 28 日登陆 Steam，原生支持 Win/Mac/Linux 与 Steam Deck",
+  "zh_oneliner": "2.5D 雪原悬疑叙事解谜游戏《Borrowed Glow》将于 12 月 28 日在 Steam 发售，支持 30 个成就与 6 种语言。",
+  "en_title": "Borrowed Glow Launches December 28 on Steam — Native Win/Mac/Linux & Steam Deck",
+  "en_oneliner": "The 2.5D snowbound mystery and narrative puzzle game Borrowed Glow launches December 28 on Steam with 30 achievements and six languages."
+ },
+ "https://www.indiedb.com/games/barely-civilized/news/barely-civilized-from-two-trees-to-alpha-3": {
+  "zh_title": "《Barely Civilized》：从两棵树到 Alpha 3",
+  "zh_oneliner": "生存游戏《Barely Civilized》团队回顾近两个月打磨故事的历程，并分享其 Alpha 3 版本的进展。",
+  "en_title": "Barely Civilized | From Two Trees to Alpha 3",
+  "en_oneliner": "The Barely Civilized team looks back on nearly two months spent shaping the survival game's story on the way to Alpha 3."
+ },
+ "https://www.indiedb.com/games/miolhr/news/miolhr-lime-mmo-edition-live": {
+  "zh_title": "《Miolhr Lime MMO Edition》现已上线",
+  "zh_oneliner": "《Miolhr Lime MMO Edition》现已免费开放游玩，开发团队正式宣布该版本上线。",
+  "en_title": "Miolhr Lime MMO Edition LIVE",
+  "en_oneliner": "Miolhr Lime MMO Edition is now available to play for free, the development team has announced."
  }
 }
