@@ -65122,5 +65122,29 @@
   "zh_oneliner": "长文上篇梳理模拟经营游戏数十年的演变，从市场机制的隐喻一路谈到自动化工厂带来的玩法转变。",
   "en_title": "From the \"Invisible Hand\" to Automated Factories: Decades of Simulation Management Games (Part 1)",
   "en_oneliner": "Part one of a long essay tracing decades of simulation management games, from market metaphors to the shift toward automated factories."
+ },
+ "https://www.gameres.com/901203960.html": {
+  "zh_title": "DNF年度发布会爆料：国风团本登仙录1月登场，120级新赛季来袭！",
+  "zh_oneliner": "DNF年度发布会公布了1月国风团本与3月120级新赛季等后续版本规划，可作大型网游长线运营节奏的参考。",
+  "en_title": "DNF Annual Showcase: Chinese-Style Raid Dengxianlu Arrives in January, Level 120 Season Announced",
+  "en_oneliner": "DNF's annual showcase laid out upcoming updates including a Chinese-style raid in January and a level 120 season in March, a useful reference for long-term live-service pacing."
+ },
+ "https://dev.to/ashbornlabs/normal-maps-for-pixel-sprites-without-redrawing-them-3a6a": {
+  "zh_title": "不重绘像素精灵也能做出的法线贴图方法",
+  "zh_oneliner": "文章探讨如何调和像素画的硬边缘与法线贴图所需的平滑渐变，让像素精灵获得动态光照效果。",
+  "en_title": "Normal maps for pixel sprites without redrawing them",
+  "en_oneliner": "The post explores how to reconcile pixel art's hard edges with the smooth gradients normal maps need, so pixel sprites can respond to dynamic lighting."
+ },
+ "https://dev.to/ashbornlabs/how-a-47-tile-blob-autotile-set-actually-works-4dnj": {
+  "zh_title": "47块Blob自动拼接图块集的原理拆解",
+  "zh_oneliner": "文章拆解47块Blob自动拼接图块如何根据相邻格状态选图，帮手工绘制图块集的开发者理清这套组合逻辑。",
+  "en_title": "How a 47-tile blob autotile set actually works",
+  "en_oneliner": "The post breaks down how a 47-tile blob autotile set picks tiles based on neighbouring cells, clarifying the combination logic for developers painting tilesets by hand."
+ },
+ "https://www.indiedb.com/games/burning-boat/news/burning-boat-launches-december-24-on-steam-5-days-left": {
+  "zh_title": "明朝题材悬疑视觉小说《Burning Boat》12月24日登陆Steam",
+  "zh_oneliner": "这款以明朝为背景的暗黑悬疑视觉小说将于12月24日在Steam发售，首发八折并支持六种语言。",
+  "en_title": "Burning Boat Launches December 24 on Steam (5 Days Left!)",
+  "en_oneliner": "This dark Ming-dynasty mystery visual novel launches on Steam on December 24 with a 20% launch discount and support for six languages."
  }
 }
