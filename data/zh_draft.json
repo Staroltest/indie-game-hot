@@ -64894,5 +64894,11 @@
   "zh_oneliner": "itch.io 冬季特卖持续到 1 月 5 日，平台上有超过 6.2 万个项目参与折扣，开发者可关注假期档的曝光机会。",
   "en_title": "The itch.io Winter Sale 2026 is live!",
   "en_oneliner": "The itch.io Winter Sale runs until January 5 with over 62,000 discounted projects, a holiday visibility window worth watching for developers."
+ },
+ "https://dev.to/framesprite-team/the-sword-swings-west-why-does-the-hit-land-east-a-godot-4-test-2ejc": {
+  "zh_title": "剑向西挥，命中为何落在东边？一次 Godot 4 测试",
+  "zh_oneliner": "作者用 Godot 4 复现了一个方向判定问题：攻击前摇中途反向输入会让剑的视觉朝向与实际伤害判定不一致，并探讨接触瞬间切换方向时的成因。",
+  "en_title": "The sword swings west. Why does the hit land east? A Godot 4 test",
+  "en_oneliner": "The author reproduces a direction-check bug in Godot 4 where reversing input mid-wind-up makes the sword's visual facing disagree with where damage actually lands, and explores what happens when the switch occurs just before contact."
  }
 }

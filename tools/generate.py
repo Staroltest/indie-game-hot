@@ -292,7 +292,8 @@ def classify(item, categories, fallback):
 def score(item, cfg, now):
     sc = cfg["scoring"]
     total = sc["base"]
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    # 未来日期（源站预排/时钟错误）按刚发布算，绝不给负年龄加成
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)
     for rule in sc["recency"]:
         if age_h <= rule["max_hours"]:
             total += rule["bonus"]
@@ -4111,6 +4112,10 @@ def main():
         fetched += len(new_items)
         for it in new_items:
             pub = it["published"] or now
+            # 源站偶有未来日期（预排稿/时钟错误，如 Game Developer 标到 5 天后）：
+            # 已出现在 feed 里即视为已发布，钳到抓取时刻，避免负年龄热度爆炸
+            if pub > now:
+                pub = now
             it["published"] = pub.astimezone(timezone.utc).isoformat()
             it["id"] = hashlib.sha1(norm_link(it["link"]).encode()).hexdigest()
             if it["id"] in history:
@@ -4138,6 +4143,18 @@ def main():
         if pub.tzinfo is None:
             pub = pub.replace(tzinfo=timezone.utc)
         item = dict(it)
+        # 存量未来日期同样钳制：用首次抓取时刻（无则现在），展示与打分都不超前
+        if pub > now:
+            fa = it.get("fetched_at")
+            try:
+                pub = datetime.fromisoformat(fa) if fa else now
+                if pub.tzinfo is None:
+                    pub = pub.replace(tzinfo=timezone.utc)
+            except ValueError:
+                pub = now
+            if pub > now:
+                pub = now
+            item["published"] = pub.astimezone(timezone.utc).isoformat()
         item["_pub"] = pub
         item["_tier"] = it.get("tier") or src_by_id.get(it["source_id"], {}).get("tier", "T2")
         item["category"] = it.get("category") or classify(
@@ -4180,7 +4197,7 @@ def main():
 
     last_7d = [it for it in live if (now - it["_pub"]) <= timedelta(days=sc["hot_days"])]
     for it in last_7d:
-        age_days = (now - it["_pub"]).total_seconds() / 86400.0
+        age_days = max(0.0, (now - it["_pub"]).total_seconds() / 86400.0)
         it["hot_score"] = round(it["score"] * (sc["decay_base"] ** age_days), 1)
     hot = dedup_topics(sorted(last_7d, key=lambda x: x["hot_score"], reverse=True))
     # 单源上限：同一信源在热点榜最多占 hot_per_source_max 席，避免高产源
