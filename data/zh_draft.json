@@ -65578,5 +65578,29 @@
   "zh_oneliner": "作者用原生 JavaScript 枚举全部 720 种排列，为每日盲选选秀玩法设置防死局机制，避免玩家在信息隐藏时陷入无解局面。",
   "en_title": "Solving 6! = 720 Permutations in <0.4ms: Anti-Dead-Deal Guardrails for Blind Sports Draft Games in Vanilla JS",
   "en_oneliner": "The author enumerates all 720 permutations in vanilla JavaScript to add anti-dead-deal guardrails to a daily blind-draft game, keeping hidden-information deals from becoming unsolvable."
+ },
+ "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six": {
+  "zh_title": "《毁灭战士》游戏总监认为当前设计理念仍有潜力：“肯定还能再做一款，说不定两款甚至六款”",
+  "zh_oneliner": "《毁灭战士》游戏总监表示，系列现行的设计方向远未挖尽，团队心中已有具体的下一步构想。",
+  "en_title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+  "en_oneliner": "Doom's game director says the series' current design direction is far from exhausted, and the team already has a specific next step in mind."
+ },
+ "https://dev.to/webworkstudio/making-an-html5-arcade-game-run-from-a-single-file-17-modules-165-kb-four-ways-it-broke-468j": {
+  "zh_title": "让一款 HTML5 街机游戏塞进单个文件运行：17 个模块、165 KB 与四次翻车",
+  "zh_oneliner": "作者复盘把一款依赖 17 个 JavaScript 模块的街机游戏打包成可离线运行的单文件时遇到的四类问题。",
+  "en_title": "Making an HTML5 arcade game run from a single file: 17 modules, 165 KB, four ways it broke",
+  "en_oneliner": "The author recounts four kinds of problems encountered while packaging an arcade game built from 17 JavaScript modules into a single file that runs offline."
+ },
+ "https://dev.to/8gblab/eternal-verse-on-cheerpj-the-gc-patch-raised-vf-from-0-1-to-3-on-iphone-but-a-5-6-second-audio-3449": {
+  "zh_title": "《Eternal Verse》在 CheerpJ 上：GC 补丁把 iPhone 的 vf 从 0–1 提升到 3，但仍有 5–6 秒音频延迟",
+  "zh_oneliner": "实机测试显示，GC 补丁明显改善了对话场景的运行表现，但 iPhone 上数秒的音频滞后仍未解决。",
+  "en_title": "Eternal Verse on CheerpJ: The GC Patch Raised vf From 0-1 to 3 on iPhone, but a 5-6 Second Audio Lag Remains",
+  "en_oneliner": "Testing on a real iPhone shows the GC patch noticeably improved performance in the conversation scene, but an audio lag of several seconds remains unresolved."
+ },
+ "https://www.pocketgamer.biz/the-top-mobile-games-industry-trends-of-the-year-week-in-mobile-games-podcast": {
+  "zh_title": "今年手游行业的主要趋势｜《Week in Mobile Games》播客",
+  "zh_oneliner": "PocketGamer.biz 三位编辑在本期播客中盘点今年手游行业的最新动态与主要趋势。",
+  "en_title": "The top mobile games industry trends of the year | Week in Mobile Games podcast",
+  "en_oneliner": "Three PocketGamer.biz editors discuss the latest developments and main trends in the mobile games industry this year in this podcast episode."
  }
 }
