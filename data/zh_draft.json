@@ -65008,5 +65008,29 @@
   "zh_oneliner": "报告指出未成年人游戏时长管控连续五年保持在较高达标水平，但家庭层面的日常监管仍是防沉迷体系的薄弱环节。",
   "en_title": "2026 Minor Protection Report: Over 70% of Minors Meet Anti-Addiction Requirements for Fifth Straight Year, Family Supervision the Gap",
   "en_oneliner": "The report finds minors' play-time controls have stayed at a high compliance level for five straight years, while day-to-day family supervision remains the weak link in the anti-addiction system."
+ },
+ "https://gamedev.net/blogs/entry/2298872-six-months-into-building-my-first-game-epoch-of-nations": {
+  "zh_title": "做第一款游戏六个月：Epoch Of Nations 开发日志",
+  "zh_oneliner": "一位新人开发者分享大战略游戏 Epoch Of Nations 的半年开发历程，起因是嫌现有游戏里核武威力太小、数据分析太粗糙。",
+  "en_title": "Six months into building my first game, Epoch Of Nations",
+  "en_oneliner": "A first-time developer shares six months of work on the grand strategy game Epoch Of Nations, started out of frustration with weak nukes and thin analytics in existing titles."
+ },
+ "https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-lag-browser-memory-game-with-vanilla-javascript-400": {
+  "zh_title": "用原生 JavaScript 做一款零延迟浏览器记忆游戏",
+  "zh_oneliner": "一篇前端实作分享，讲如何只用原生 JavaScript 在浏览器里做出响应流畅的记忆配对小游戏，顺带锻炼模式识别能力。",
+  "en_title": "Building a Zero-Lag Browser Memory Game with Vanilla JavaScript",
+  "en_oneliner": "A front-end build log on making a snappy browser memory game with plain JavaScript, framed as a quick pattern-recognition workout between coding sessions."
+ },
+ "https://dev.to/dumbgamelab/i-made-a-table-to-prove-our-threads-account-was-shadow-limited-h1c": {
+  "zh_title": "我做了张表，证明我们的 Threads 账号被限流了",
+  "zh_oneliner": "一个小团队发现 Threads 帖子一小时只有 3 次浏览、0 个赞，花了一天做数据表排查，最后发现问题出在帖子没配图。",
+  "en_title": "I made a table to prove our Threads account was shadow-limited",
+  "en_oneliner": "A small team whose Threads post got 3 views and no likes in its first hour spent a day tabulating data to check for shadow-limiting, and found the post simply had no photo."
+ },
+ "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2": {
+  "zh_title": "《使命召唤：现代战争4》Switch 2 免费试玩开启",
+  "zh_oneliner": "Activision 在 Switch 2 上开放《使命召唤：现代战争4》限时免费试玩至 12 月 21 日，包含战役前两关与多人模式。",
+  "en_title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+  "en_oneliner": "Activision has opened a free trial of Call of Duty: Modern Warfare 4 on Switch 2 until December 21, covering the first two campaign missions and multiplayer."
  }
 }
