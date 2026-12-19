@@ -65890,5 +65890,29 @@
   "zh_oneliner": "文章讲解如何把制作、装备属性和套装效果从 UI 脚本的硬编码判断中拆出来，建成更易扩展的系统结构。",
   "en_title": "How to Architect Decoupled Crafting Recipes, Stat Modifier Pipelines & Set Bonuses in Godot 4",
   "en_oneliner": "The article explains how to move crafting, equipment stats and set bonuses out of hard-coded UI checks into a system structure that is easier to extend."
+ },
+ "https://dev.to/rileyfastdigital/how-to-architect-modular-enemy-ai-behavior-trees-multi-phase-boss-state-machines-in-godot-4-21h6": {
+  "zh_title": "如何在 Godot 4 中架构模块化敌人 AI、行为树与多阶段 Boss 状态机（GDScript）",
+  "zh_oneliner": "教程用分层设计拆解 Godot 敌人逻辑，由行为树负责决策、感知层处理目标选择，避免状态堆叠让脚本失控。",
+  "en_title": "How to Architect Modular Enemy AI, Behavior Trees & Multi-Phase Boss State Machines in Godot 4 (GDScript)",
+  "en_oneliner": "A layered approach to Godot enemy logic, with a behavior tree making decisions and a perception layer handling targeting, so stacked states do not let the script spiral out of control."
+ },
+ "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2": {
+  "zh_title": "《Guild Wars 3》公布最后一个可玩种族：发光精灵，背负一段早于前两作的悲伤历史",
+  "zh_oneliner": "官方披露新种族设定，强调其魅力不止于外表，历史渊源可追溯到系列前两作之前很久。",
+  "en_title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+  "en_oneliner": "The newly revealed race is presented as more than a pretty face, with a history reaching back well before the first two games."
+ },
+ "https://www.indiedb.com/games/reino-pixel-online/news/v360-no-ar-50-monstros-de-terror-at-o-lv-100-e-30-magias-novas-grtis-no-navegador": {
+  "zh_title": "v3.6.0 上线：50 只恐怖怪物升至 100 级、新增 30 种魔法，浏览器免费游玩",
+  "zh_oneliner": "Reino Pixel Online 的终局内容扩展到 100 级，加入新怪物与多阶魔法，并升级了现有生物的画面表现。",
+  "en_title": "v3.6.0 is live: 50 horror monsters up to Lv 100 and 30 new spells, free in the browser",
+  "en_oneliner": "Reino Pixel Online extends its endgame to level 100 with new monsters and tiered spells, alongside a visual upgrade for existing creatures."
+ },
+ "https://www.indiedb.com/games/lost-gateways/news/updates-steam-release": {
+  "zh_title": "更新与 Steam 发行",
+  "zh_oneliner": "Lost Gateways 已登陆 Steam 并带来大量更新，还加入本地化及玩家自制本地化的方法。",
+  "en_title": "Updates, Steam Release",
+  "en_oneliner": "Lost Gateways has launched on Steam with extensive updates, plus localization and a way for players to make their own."
  }
 }
