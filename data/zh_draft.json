@@ -65860,5 +65860,17 @@
   "zh_oneliner": "教程讲解如何超越简单的 Area2D 碰撞扣血写法，用判定框、伤害包、击退和状态效果搭建可扩展的 Godot 4 二维战斗架构。",
   "en_title": "How to Architect Clean, Decoupled 2D Combat in Godot 4 (Hitbox/Hurtbox, Damage Packets, Knockback & Status Effects)",
   "en_oneliner": "This tutorial goes beyond simple Area2D collision damage to build a scalable Godot 4 2D combat architecture with hitboxes, damage packets, knockback and status effects."
+ },
+ "https://dev.to/johnsonrobert1239/what-endless-runners-teach-about-android-input-and-version-checks-6el": {
+  "zh_title": "无尽跑酷游戏对 Android 输入与版本检查的启示",
+  "zh_oneliner": "以跑酷游戏对滑动响应的严苛要求为例，讨论移动端输入延迟如何直接决定操作成败，以及版本检查为何同样不能马虎。",
+  "en_title": "What Endless Runners Teach About Android Input and Version Checks",
+  "en_oneliner": "Using the strict swipe-response demands of endless runners as an example, it discusses how mobile input latency can directly decide success or failure, and why version checks deserve the same care."
+ },
+ "https://dev.to/siriuspowerpc/what-stress-testing-a-gaming-pc-actually-catches-5c3c": {
+  "zh_title": "游戏 PC 压力测试到底能测出什么",
+  "zh_oneliner": "文章指出能开机、能装更新、能进游戏并不等于整机可靠，许多小故障只有在升温、满载或长时间运行后才会暴露。",
+  "en_title": "What Stress Testing a Gaming PC Actually Catches",
+  "en_oneliner": "It argues that booting up, installing updates and launching a game do not prove a PC is reliable, since many small faults only surface once the system heats up, runs under load, or stays on for a long stretch."
  }
 }
