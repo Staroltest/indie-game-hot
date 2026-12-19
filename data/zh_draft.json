@@ -65944,5 +65944,59 @@
   "zh_oneliner": "文章讨论城市人群、风中森林等超大同屏规模场景在 Unity 中的规划思路，以及如何让引擎扛住这类负载。",
   "en_title": "How to plan a Unity game with millions of objects on screen",
   "en_oneliner": "The article looks at how to plan Unity scenes with huge on-screen counts, from crowded cities to wind-blown forests, and how to make the engine carry that load."
+ },
+ "https://dev.to/merutolabs/steam-vs-unity-asset-store-vs-itchio-vs-google-play-vs-gumroad-real-indie-payout-math-free-5a88": {
+  "zh_title": "Steam、Unity Asset Store、itch.io、Google Play 与 Gumroad 对比：独立开发者真实到账算账（免费计算器）",
+  "zh_oneliner": "对比五大平台的分成、支付手续费、退款与预扣税，算清独立开发者的销售额最终实际到账多少，并附免费计算器。",
+  "en_title": "Steam vs Unity Asset Store vs itch.io vs Google Play vs Gumroad: Real Indie Payout Math (Free Calculator)",
+  "en_oneliner": "A comparison of revenue shares, payment fees, refunds and tax withholding across five platforms shows what indie developers actually take home, with a free calculator included."
+ },
+ "https://dev.to/framesprite-team/how-a-one-pixel-sprite-gutter-turns-4-mib-into-16-mib-492g": {
+  "zh_title": "一像素的精灵图边距如何把 4 MiB 变成 16 MiB",
+  "zh_oneliner": "拆解纹理图集填充为何会让估算体积暴涨，说明精灵四周的边距与对齐规则怎样把小图推向更大的纹理尺寸。",
+  "en_title": "How a one-pixel sprite gutter turns 4 MiB into 16 MiB",
+  "en_oneliner": "A breakdown of why texture atlas padding can inflate estimated size so sharply, as sprite gutters and alignment rules push small images into larger texture dimensions."
+ },
+ "https://dev.to/danilanatsievskyi/building-a-dd-5e-text-rpg-inside-telegram-and-max-ux-limits-custom-emoji-and-shipping-in-two-39e6": {
+  "zh_title": "在 Telegram 和 MAX 里做 D&D 5e 文字 RPG：UX 限制、自定义表情与双语上线",
+  "zh_oneliner": "分享把 AI 主持的 D&D 5e 文字 RPG 搬进 Telegram 与俄罗斯应用 MAX 的经验，涉及界面限制、自定义表情和俄英双语发布。",
+  "en_title": "Building a D&D 5e text RPG inside Telegram and MAX: UX limits, custom emoji, and shipping in two languages",
+  "en_oneliner": "Lessons from bringing an AI-run D&D 5e text RPG to Telegram and the Russian messenger MAX, covering interface limits, custom emoji and shipping in Russian and English."
+ },
+ "https://www.indiedb.com/games/the-omins/news/massive-brawl-of-100-omins": {
+  "zh_title": "100 个 Omins 的大乱斗！",
+  "zh_oneliner": "介绍《The Omins》的新模式：四方阵营、不用武器和策略，只靠拳打脚踢混战，Umak 还在背景里围观跳舞。",
+  "en_title": "Massive Brawl of 100 Omins!",
+  "en_oneliner": "The Omins introduces a mode with four factions, no weapons and no strategy, just slapping, punching and kicking while the Umaks watch and dance in the background."
+ },
+ "https://www.indiedb.com/games/age-of-failon-birth-of-the-hero/news/major-update-0110-a-new-era-of-combat": {
+  "zh_title": "重大更新 0.11.0——战斗的新纪元",
+  "zh_oneliner": "《Age of Failon》0.11.0 带来新战场、增强动画、更好的战斗反馈与扩展音频，并同步更新免费试玩版。",
+  "en_title": "Major Update 0.11.0 – A New Era of Combat",
+  "en_oneliner": "Age of Failon update 0.11.0 adds a new battlefield, enhanced animations, improved combat feedback and expanded audio, alongside an updated free demo."
+ },
+ "https://www.indiedb.com/games/idle-throne-mmo/news/10000-views-4000-plays-and-a-brand-new-first-ten-minutes": {
+  "zh_title": "1 万浏览、4000 次游玩，以及全新的开局十分钟",
+  "zh_oneliner": "《Idle Throne》浏览与游玩量创新高后，团队发现许多新人还没打第一场就流失，于是重做了新手引导的开局体验。",
+  "en_title": "10,000 views, 4,000 plays, and a brand new first ten minutes",
+  "en_oneliner": "After Idle Throne passed 10,000 page views and 4,000 plays, the team found many newcomers left before their first fight and rebuilt the tutorial opening."
+ },
+ "https://www.indiedb.com/games/no-king-in-hell/news/no-king-in-hell-devlog-the-story-beyond-ashen-castletown": {
+  "zh_title": "《NO KING IN HELL》开发日志：灰烬城堡镇之外的故事",
+  "zh_oneliner": "开发日志介绍第三幕与深海阵营章节的进展，回顾开场试玩中兄妹俩的处境，并说明替代试玩版的规划。",
+  "en_title": "NO KING IN HELL Devlog: The Story Beyond Ashen Castletown",
+  "en_oneliner": "A devlog on work toward the third act and an abyssal sea faction chapter, revisiting where the opening demo left the siblings and plans for its replacement."
+ },
+ "https://www.indiedb.com/games/broadside/news/broadside-new-maps-steam-integration": {
+  "zh_title": "《Broadside》新地图与 Steam 集成",
+  "zh_oneliner": "《Broadside》新地图进入轮换，载具物理大幅优化，Steam 集成落地，多个核心系统也重新做了平衡。",
+  "en_title": "Broadside - New Maps & Steam Integration",
+  "en_oneliner": "Broadside adds new maps to the rotation, gives vehicle physics a major pass, lands Steam integration and rebalances several core systems."
+ },
+ "https://dev.to/deleanmafra/i-built-a-business-simulator-where-your-biggest-problem-might-not-be-a-bug-3fom": {
+  "zh_title": "我做了一款商业模拟游戏，你最大的麻烦可能不是 Bug",
+  "zh_oneliner": "一款让你经营整家软件公司的模拟游戏，把开发者、客户、基础设施、财务规划、技术债与合规都变成要操心的经营难题。",
+  "en_title": "I Built a Business Simulator Where Your Biggest Problem Might Not Be a Bug",
+  "en_oneliner": "A simulator about running an entire software company, where developers, customers, infrastructure, financial planning, technical debt and compliance become the real problems."
  }
 }
