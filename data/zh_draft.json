@@ -65536,5 +65536,23 @@
   "zh_oneliner": "《Miolhr Lime MMO Edition》现已免费开放游玩，开发团队正式宣布该版本上线。",
   "en_title": "Miolhr Lime MMO Edition LIVE",
   "en_oneliner": "Miolhr Lime MMO Edition is now available to play for free, the development team has announced."
+ },
+ "https://dev.to/yorozuyait/ai-built-my-quiz-game-in-minutes-making-it-fun-took-much-longer-55md": {
+  "zh_title": "AI 几分钟就做出了我的问答游戏，让它变得好玩却花了长得多的时间",
+  "zh_oneliner": "作者用 AI 快速搭出四选一答题游戏的骨架，却发现真正耗时的不是写代码，而是把玩法打磨得有趣。",
+  "en_title": "AI Built My Quiz Game in Minutes. Making It Fun Took Much Longer.",
+  "en_oneliner": "The author used AI to quickly build the skeleton of a four-choice quiz game, only to find that making it fun took far longer than writing the code."
+ },
+ "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox": {
+  "zh_title": "《光环》终于要拍电影了，《辐射》制片方将打造《魔兽》电视剧，Xbox 扩大与 Skydance 的合作",
+  "zh_oneliner": "Xbox 扩大与 Skydance 的合作，《光环》将迎来首部院线电影，《魔兽》则被改编成电视剧，游戏 IP 影视化再添两部大作。",
+  "en_title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+  "en_oneliner": "Xbox is expanding its Skydance partnership, with Halo getting its first feature film and Warcraft heading to television as a series."
+ },
+ "https://www.blendernation.com/2026/12/19/fall-and-break-objects-a-beginner-fracture-tutorial-for-blender": {
+  "zh_title": "物体坠落与破碎：Blender 新手碎裂教程",
+  "zh_oneliner": "PIXXO 3D 演示如何用 Cell Fracture 插件切碎模型，并用一个小技巧让物体在落地前看起来完好无损。",
+  "en_title": "Fall and Break Objects: a beginner fracture tutorial for Blender",
+  "en_oneliner": "PIXXO 3D shows beginners how to fracture a model with the Cell Fracture add-on while keeping it looking intact until it hits the ground."
  }
 }
