@@ -65926,5 +65926,23 @@
   "zh_oneliner": "《Coinflict》把金币同时当作生命值与消费资源，玩家推进游戏的每一步都要在花钱变强和保命之间做取舍。",
   "en_title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
   "en_oneliner": "Coinflict makes coins serve as both health and spending money, forcing players to trade survival against progress with every purchase."
+ },
+ "https://dev.to/cx858888prog/one-puzzle-per-date-seeding-a-daily-christmas-tree-board-from-the-calendar-checked-by-a-solver-2b4a": {
+  "zh_title": "每天一道谜题：用日期种子生成圣诞树棋盘，并用求解器校验",
+  "zh_oneliner": "作者分享 Glowfir 每日谜题的做法：以日期为种子生成圣诞树形电线旋转棋盘，再用求解器确认每道题都可解。",
+  "en_title": "One puzzle per date: seeding a daily Christmas-tree board from the calendar, checked by a solver",
+  "en_oneliner": "The author shares how Glowfir generates its daily puzzle: seeding a Christmas-tree wire-rotation board from the date and verifying with a solver that every board is solvable."
+ },
+ "https://dev.to/movetio/movetio-update-009-new-murder-system-hitlist-overhauled-smuggle-1iio": {
+  "zh_title": "Movetio 更新 #009：新谋杀系统、暗杀名单与走私玩法大改",
+  "zh_oneliner": "Movetio 本次更新上线谋杀系统与暗杀名单，重做了走私玩法，并同步更新了游戏手册。",
+  "en_title": "Movetio Update #009: New Murder System, Hitlist & Overhauled Smuggle",
+  "en_oneliner": "Movetio's latest update adds a murder system and a hitlist, overhauls smuggling, and brings the in-game handbook up to date."
+ },
+ "https://dev.to/ifustudios/how-to-plan-a-unity-game-with-millions-of-objects-on-screen-585k": {
+  "zh_title": "如何规划一款同屏数百万物体的 Unity 游戏",
+  "zh_oneliner": "文章讨论城市人群、风中森林等超大同屏规模场景在 Unity 中的规划思路，以及如何让引擎扛住这类负载。",
+  "en_title": "How to plan a Unity game with millions of objects on screen",
+  "en_oneliner": "The article looks at how to plan Unity scenes with huge on-screen counts, from crowded cities to wind-blown forests, and how to make the engine carry that load."
  }
 }
