@@ -65146,5 +65146,17 @@
   "zh_oneliner": "这款以明朝为背景的暗黑悬疑视觉小说将于12月24日在Steam发售，首发八折并支持六种语言。",
   "en_title": "Burning Boat Launches December 24 on Steam (5 Days Left!)",
   "en_oneliner": "This dark Ming-dynasty mystery visual novel launches on Steam on December 24 with a 20% launch discount and support for six languages."
+ },
+ "https://dev.to/rileyfastdigital/pixel-perfect-2d-collision-in-godot-4-tracing-sprite-alpha-with-bitmapopaquetopolygons-5672": {
+  "zh_title": "Godot 4 像素级精准 2D 碰撞：用 BitMap.opaque_to_polygons() 描摹精灵 Alpha 轮廓",
+  "zh_oneliner": "手工描一个道具的碰撞轮廓还行，道具、动画敌人和单向平台一多就撑不住，这篇讲如何从精灵的透明通道自动生成贴合像素的碰撞多边形。",
+  "en_title": "Pixel-Perfect 2D Collision in Godot 4: Tracing Sprite Alpha with BitMap.opaque_to_polygons()",
+  "en_oneliner": "Hand-tracing one prop's collision outline is fine, but it breaks down across many props, animated enemies and one-way platforms, so this piece shows how to generate pixel-hugging collision polygons automatically from a sprite's alpha channel."
+ },
+ "https://dev.to/framesprite-team/why-does-a-red-sprite-turn-purple-halfway-through-a-fade-36f5": {
+  "zh_title": "为什么红色精灵淡出到一半会变紫？",
+  "zh_oneliner": "两颗同色、同透明度的心在淡出中途颜色却不一样，问题藏在看不见的透明端像素里，这篇拆解淡入淡出时颜色跑偏的原因。",
+  "en_title": "Why does a red sprite turn purple halfway through a fade?",
+  "en_oneliner": "Two hearts with the same color and opacity end up different shades mid-fade, and the culprit hides in an invisible transparent-end pixel, as this piece unpacks why fade colors drift."
  }
 }
