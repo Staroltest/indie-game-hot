@@ -64966,5 +64966,11 @@
   "zh_oneliner": "作者分享如何把一款四人合作僵尸 FPS 塞进单个 687KB 的 index.html，用 Three.js 与 WebGL 渲染、MQTT 实现联机，免安装免构建，打开链接即可游玩。",
   "en_title": "One index.html, Four Players, Zero Build Step: Come Build a Zombie FPS With Me",
   "en_oneliner": "The author shares how a four-player co-op zombie FPS fits into a single 687KB index.html, rendered with Three.js and WebGL and networked over MQTT, with no install or build step — just open the link and play."
+ },
+ "https://www.indiedb.com/games/death-leaves-a-trace/news/death-leaves-a-trace-is-going-hybrid-solo-co-op-and-the-official-server": {
+  "zh_title": "《Death Leaves a Trace》走向混合模式：单人、合作与官方服务器",
+  "zh_oneliner": "独立游戏《Death Leaves a Trace》宣布改走混合玩法路线，玩家可离线单人游玩、与朋友在自有世界合作，或进入官方服务器与众人同玩，相关建造内容计划一月开工。",
+  "en_title": "Death Leaves a Trace is going hybrid: solo, co-op and the official server",
+  "en_oneliner": "Indie game Death Leaves a Trace is moving to a hybrid model where players can play solo offline, co-operate with friends in their own world, or join everyone on the official server, with building work planned to start in January."
  }
 }
