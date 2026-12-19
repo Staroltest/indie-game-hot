@@ -65728,5 +65728,23 @@
   "zh_oneliner": "DemNikoArt 用新做的喷气发动机绑定做了一段测试动画，并附拆解视频，展示它在 Blender 与 DaVinci Resolve 中的制作过程。",
   "en_title": "Jet Engine Test – Made in Blender",
   "en_oneliner": "DemNikoArt made a short jet engine test animation with a new rig, plus a breakdown video showing how it came together in Blender and DaVinci Resolve."
+ },
+ "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still": {
+  "zh_title": "Valve 拒绝开发者自办 Steam Next Fest 式活动，称积压问题仍未解决",
+  "zh_oneliner": "Valve 取消 2 月 Steam Next Fest 后进一步限制第三方同类活动，理由是提交积压严重，独立开发者靠自办试玩节争取曝光的路子被堵住。",
+  "en_title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+  "en_oneliner": "After cancelling February's Steam Next Fest, Valve is also barring third-party lookalike events, citing a submission backlog that leaves indie developers fewer routes to demo visibility."
+ },
+ "https://dev.to/tell_chess/streaming-your-opponents-cursor-in-real-time-chess-4em5": {
+  "zh_title": "实时同步对手光标的在线国际象棋实现",
+  "zh_oneliner": "Tell Chess 通过 Socket.IO 以每秒至多 20 次同步对手光标与拿放棋子的动作，把线下对弈时观察对方犹豫的过程带回在线棋局。",
+  "en_title": "Streaming your opponent's cursor in real-time chess",
+  "en_oneliner": "Tell Chess syncs each player's cursor and piece handling over Socket.IO up to 20 times a second, restoring the hesitation cues of over-the-board play to online chess."
+ },
+ "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick": {
+  "zh_title": "《The Blood of Dawnwalker》拿下 TGA 最佳 RPG，意料之中的稳妥之选",
+  "zh_oneliner": "PC Gamer 认为这款作品获奖是评选的惯常结果，并指出独立 RPG 今年要付出多得多的努力才可能得到认可，几款佳作仍被冷落。",
+  "en_title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+  "en_oneliner": "PC Gamer calls the win the conventional outcome and argues indie RPGs had to work far harder for recognition this year, with several standouts still snubbed."
  }
 }
