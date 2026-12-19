@@ -65284,5 +65284,53 @@
   "zh_oneliner": "作者分享了开发每日竞猜游戏 magnitudle 的经验，玩家要估计动物、地标或日常物品的尺寸与重量。",
   "en_title": "What building a daily size-guessing game taught me about estimation",
   "en_oneliner": "The creator of magnitudle reflects on building a daily game about estimating the size or weight of animals, landmarks and everyday objects."
+ },
+ "https://www.gameres.com/901203961.html": {
+  "zh_title": "高奇幻策略RPG《叙世沙》首曝，起笔测试招募开启",
+  "zh_oneliner": "高奇幻策略 RPG《叙世沙》首次曝光并开启起笔测试招募，展示了架空西幻世界观、角色设定与三人混抽卡牌玩法。",
+  "en_title": "High-fantasy strategy RPG 《叙世沙》 revealed, first playtest recruitment opens",
+  "en_oneliner": "The high-fantasy strategy RPG 《叙世沙》 has been revealed with recruitment open for its first playtest, showcasing its invented Western-fantasy world, characters, and three-character mixed-draw card gameplay."
+ },
+ "http://www.chuapp.com/article/291860.html": {
+  "zh_title": "搜打撤也能萌，《雾海之下》想要这个品类更轻松",
+  "zh_oneliner": "《雾海之下》把搜打撤的撤离后生活做成陆兽背上的家园与城镇社交，试图让这一品类少些紧绷、多些日常感。",
+  "en_title": "Extraction can be cozy too: 《雾海之下》 wants the genre to feel more relaxed",
+  "en_oneliner": "《雾海之下》 turns post-extraction downtime into a home on a land beast's back plus town socializing, aiming to make the extraction genre less tense and more everyday."
+ },
+ "https://dev.to/framesprite-team/three-pngs-pass-the-same-screenshot-test-only-one-animation-is-right-281k": {
+  "zh_title": "三张 PNG 都能通过同一张截图测试，只有一种动画是对的",
+  "zh_oneliner": "文章用静帧截图都合格、动起来却分出对错的例子，说明动画导出需要检查帧时序而不能只看单帧画面。",
+  "en_title": "Three PNGs pass the same screenshot test. Only one animation is right.",
+  "en_oneliner": "Using cases that look identical in a still frame but diverge once moving, the post argues animation exports need timing checks, not just single-frame screenshots."
+ },
+ "https://dev.to/brainwavegameverse/how-much-does-game-development-cost-in-bangladesh-2026-guide-44eg": {
+  "zh_title": "在孟加拉国做一款游戏要花多少钱？（2026 指南）",
+  "zh_oneliner": "这份 2026 指南按简单手游、休闲益智与中重度等类型，估算在孟加拉国开发游戏的大致成本区间。",
+  "en_title": "How Much Does Game Development Cost in Bangladesh? (2026 Guide)",
+  "en_oneliner": "This 2026 guide estimates game development costs in Bangladesh by project type, from simple mobile and casual puzzle games to mid-core titles."
+ },
+ "https://dev.to/slime_scout/what-made-you-star-a-small-browser-game-repo-357d": {
+  "zh_title": "是什么让你给一个小型浏览器游戏仓库点了 Star？",
+  "zh_oneliner": "小型浏览器游戏 FEARLESS DRAFT ARCADE 开源数日仍零 Star，作者向开发者征集大家愿意给小游戏仓库点 Star 的原因。",
+  "en_title": "What made you star a small browser game repo?",
+  "en_oneliner": "After its small browser game FEARLESS DRAFT ARCADE sat open-source for days with zero stars, the team asks developers what makes them star a small game repo."
+ },
+ "https://dev.to/dalgiskdev/core-line-a-browser-digging-game-built-with-3-llms-i5j": {
+  "zh_title": "Core Line：一款由 3 个大模型合力做出的浏览器挖矿游戏",
+  "zh_oneliner": "作者让 Gemini、Opus 与 GPT 协作开发浏览器挖矿游戏 Core Line，再亲手收拾模型留下的混乱部分，记录多模型协作做游戏的实际体验。",
+  "en_title": "Core Line: a browser digging game built with 3 LLMs",
+  "en_oneliner": "The author had Gemini, Opus, and GPT build the browser mining game Core Line together, then cleaned up the messy parts by hand to see how multi-model game development actually goes."
+ },
+ "https://dev.to/rileyfastdigital/building-a-bug-free-inventory-weighted-loot-table-atomic-crafting-system-in-godot-4-pure-3d07": {
+  "zh_title": "在 Godot 4 里用纯 GDScript 做无 bug 的背包、加权掉落表与原子化合成系统",
+  "zh_oneliner": "教程用纯 GDScript 处理堆叠溢出、背包已满时合成等边界情况，搭建背包、加权掉落与原子化合成系统。",
+  "en_title": "Building a Bug-Free Inventory, Weighted Loot Table & Atomic Crafting System in Godot 4 (Pure GDScript)",
+  "en_oneliner": "The tutorial uses pure GDScript to handle edge cases like stack overflow and crafting with a full bag while building inventory, weighted loot, and atomic crafting systems."
+ },
+ "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs": {
+  "zh_title": "我们最近在玩什么——“我喜欢那些会说话的青蛙”",
+  "zh_oneliner": "Eurogamer 的固定栏目汇总编辑部本周在玩的游戏，本期聊到了会说话的青蛙等作品。",
+  "en_title": "What we've been playing - \"I liked the talking frogs\"",
+  "en_oneliner": "Eurogamer's regular column rounds up what the team has been playing this week, including a game with talking frogs."
  }
 }
