@@ -65404,5 +65404,89 @@
   "zh_oneliner": "如龙工作室负责人横山昌义表示不会为迎合不断增长的女性粉丝群而改变系列方向，甚至称她们全部离开也无妨，言论引发争议。",
   "en_title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
   "en_oneliner": "RGG Studio head Masayoshi Yokoyama said he will not change the Like a Dragon series to cater to its growing female fanbase, and that it would be fine if they all left."
+ },
+ "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay": {
+  "zh_title": "《Marathon》的大胆设计与世界观甚至盖过 Bungie 标志性的枪械手感",
+  "zh_oneliner": "文章认为这款撤离射击游戏最抓人的不是射击本身，而是其美术风格与碎片化叙事共同营造的异质感。",
+  "en_title": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
+  "en_oneliner": "The piece argues the extraction shooter's strongest draw is not the shooting itself, but the alien atmosphere built by its art direction and fragmented storytelling."
+ },
+ "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games": {
+  "zh_title": "指南：Nintendo Switch 1 与 2 最佳派对游戏",
+  "zh_oneliner": "Nintendo Life 更新了节日聚会向的 Switch 派对游戏推荐清单，供多人同乐时选游参考。",
+  "en_title": "Guide: Best Nintendo Switch 1 & 2 Party Games",
+  "en_oneliner": "Nintendo Life has refreshed its festive-season list of Switch party games for multiplayer gatherings."
+ },
+ "https://dev.to/peter_newing_e0e7f60e3e49/what-a-plush-ai-cohost-can-and-cant-see-in-a-gta-vi-capture-feed-2hck": {
+  "zh_title": "毛绒 AI 副播在 GTA VI 直播画面里能看见什么、又看不见什么",
+  "zh_oneliner": "作者复盘自家 Kick 直播项目，测试带语音的毛绒猩猩 AI 主播能从游戏画面中识别到多少信息。",
+  "en_title": "What a plush AI cohost can and can't see in a GTA VI capture feed",
+  "en_oneliner": "The author reviews their own Kick streaming project, testing how much a voiced plush-orangutan AI cohost can actually pick up from the game feed."
+ },
+ "https://dev.to/zsjd666/build-a-breakout-game-in-vanilla-javascript-with-ai-generated-levels-full-code-166h": {
+  "zh_title": "用原生 JavaScript 做一款 Breakout 打砖块游戏，关卡由 AI 生成——附完整代码",
+  "zh_oneliner": "教程拆解高速球穿砖、挡板边缘粘连与切标签物理失控等坑，并给出可直接运行的完整实现。",
+  "en_title": "Build a Breakout Game in Vanilla JavaScript with AI-Generated Levels — Full Code",
+  "en_oneliner": "The tutorial tackles pitfalls like high-speed ball tunnelling, paddle edge-sticking and physics breaking on tab switches, with a complete runnable implementation."
+ },
+ "https://dev.to/almighty3d/ai-3d-model-generator-commercial-licenses-in-2026-meshy-vs-tripo-vs-hyper3d-rodin-vs-sloyd-vs-287m": {
+  "zh_title": "2026 年 AI 3D 模型生成器商用授权对比：Meshy、Tripo、Hyper3D Rodin、Sloyd 与 Almighty",
+  "zh_oneliner": "文章提醒独立开发者在把 AI 生成模型放进商业项目前，先核清各家服务条款里的商用权利边界。",
+  "en_title": "AI 3D Model Generator Commercial Licenses in 2026: Meshy vs Tripo vs Hyper3D Rodin vs Sloyd vs Almighty",
+  "en_oneliner": "The article urges indie developers to check each service's terms for commercial-use rights before shipping AI-generated models in a commercial project."
+ },
+ "https://gamedevjs.com/games/henry-cavill-mustache-protocol": {
+  "zh_title": "Henry Cavill 的胡子梗如何变成一款浏览器游戏",
+  "zh_oneliner": "《Mustache Protocol》把一个流传多年的玩笑做成三关浏览器冒险，还给主角配了梳子剑与主题曲。",
+  "en_title": "How Henry Cavill’s moustache became a browser game",
+  "en_oneliner": "Mustache Protocol turns a long-running joke into a three-level browser adventure, complete with a comb sword and a theme song for its hero."
+ },
+ "https://www.eurogamer.net/outlast-movie-neon-jt-petty": {
+  "zh_title": "《Outlast》电影再次提上日程",
+  "zh_oneliner": "这款恐怖游戏的电影改编重新启动，剧本由游戏原作者 JT Petty 亲自操刀。",
+  "en_title": "An Outlast movie is once again in the works",
+  "en_oneliner": "The horror game's film adaptation is back in development, with original game writer JT Petty writing the script."
+ },
+ "https://dev.to/gogashare/circle-it-to-fix-it-pillowforts-markup-might-matter-more-than-its-generation-1f0f": {
+  "zh_title": "圈出来改掉：Pillowfort 的标注功能可能比生成能力更重要",
+  "zh_oneliner": "文章讨论 Google Labs 的浏览器 AI 做游戏实验工具 Pillowfort，认为圈选标注式的修改交互才是其关键价值。",
+  "en_title": "Circle It to Fix It: Pillowfort's Markup Might Matter More Than Its Generation",
+  "en_oneliner": "A look at Google Labs' browser-based AI game-making experiment Pillowfort, arguing its circle-to-annotate editing interaction may be its real strength."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/why-my-rgb565-round-trip-test-passed-with-the-wrong-shade-of-white-2iae": {
+  "zh_title": "为什么我的 RGB565 往返测试用错了的白色也通过了",
+  "zh_oneliner": "作者复盘一个颜色解码 bug：纯白像素经 RGB565 转换后带上了绿偏，测试却因为断言方式不当而误报通过。",
+  "en_title": "Why my RGB565 round-trip test passed with the wrong shade of white",
+  "en_oneliner": "A postmortem on a colour-decoding bug where pure white came back green-tinted after an RGB565 round trip, yet the test still passed."
+ },
+ "https://dev.to/gogashare/packaging-an-html-game-as-a-windows-exe-5-mb-with-webview2-or-68-mb-with-electron-kbg": {
+  "zh_title": "把 HTML 游戏打包成 Windows exe：WebView2 的 5 MB 还是 Electron 的 68 MB？",
+  "zh_oneliner": "文章对比两种把网页游戏打成 Windows 可执行文件的方案，权衡包体大小与离线、展会等分发场景的适配。",
+  "en_title": "Packaging an HTML game as a Windows exe: 5 MB with WebView2 or 68 MB with Electron?",
+  "en_oneliner": "Comparing two ways to package an HTML game as a Windows executable, weighing bundle size against offline and exhibition distribution needs."
+ },
+ "https://www.gameres.com/901203963.html": {
+  "zh_title": "《咒术回战 激斗：幸存潮汐》“熊猫”“东堂葵”确定作为可操作角色参战",
+  "zh_oneliner": "集英社游戏在 JUMP FESTA 2027 公布这款生存大逃杀游戏的新可操作角色，并同步放出参战预告片。",
+  "en_title": "Jujutsu Kaisen: Survivor Tide adds Panda and Aoi Todo as playable characters",
+  "en_oneliner": "Shueisha Games revealed new playable characters for its battle-royale survival game at JUMP FESTA 2027, alongside a character trailer."
+ },
+ "https://www.gameres.com/901203962.html": {
+  "zh_title": "《封神演义 逆命承天》最新预告片等内容于 JUMP FESTA 2027 特别舞台公开",
+  "zh_oneliner": "集英社游戏公开这款类 Rogue 动作游戏的新预告、新 BOSS 与声优阵容，作品预定 2027 年登陆多平台。",
+  "en_title": "Hoshin Engi: Gyakumei Shoten reveals new trailer at JUMP FESTA 2027 stage",
+  "en_oneliner": "Shueisha Games showed a new trailer, a new boss and the voice cast for its roguelike action game, planned for multiple platforms in 2027."
+ },
+ "https://dev.to/catstory/110-sculpting-brushes-and-an-agent-that-knows-which-one-to-pick-4m59": {
+  "zh_title": "Calopic：110 多支雕刻笔刷，以及一个知道该选哪支的智能体",
+  "zh_oneliner": "这款 AI 工作空间把 110 多支雕刻笔刷分成九个家族，并用智能体帮用户按场景挑选合适的笔刷。",
+  "en_title": "Calopic:110+ Sculpting Brushes, and an Agent That Knows Which One to Pick",
+  "en_oneliner": "The AI workspace organizes over 110 sculpting brushes into nine families, with an agent that helps pick the right brush for the job."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion": {
+  "zh_title": "离开抢先体验四年后，人气生存模拟《Raft》迎来首个扩展包",
+  "zh_oneliner": "Redbeet Interactive 宣布《Raft》首个扩展内容将于明年年初上线，带玩家探索名为 The Deep 的新区域。",
+  "en_title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+  "en_oneliner": "Redbeet Interactive will invite Raft players to explore The Deep early next year in the survival sim's first expansion."
  }
 }
