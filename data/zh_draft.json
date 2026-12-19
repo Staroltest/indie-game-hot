@@ -65032,5 +65032,29 @@
   "zh_oneliner": "Activision 在 Switch 2 上开放《使命召唤：现代战争4》限时免费试玩至 12 月 21 日，包含战役前两关与多人模式。",
   "en_title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
   "en_oneliner": "Activision has opened a free trial of Call of Duty: Modern Warfare 4 on Switch 2 until December 21, covering the first two campaign missions and multiplayer."
+ },
+ "https://www.gcores.com/radios/223703": {
+  "zh_title": "不做美少女改做历史名将？和制作组聊聊《卫青传》【视频播客音频版】",
+  "zh_oneliner": "核电波访谈异美工作室主策划与执行制作人，聊从《海沙风云》《梦灯花》到新作《卫青传》的创作转向。",
+  "en_title": "From Pretty Girls to a Historical General? Talking with the Team Behind Wei Qing Zhuan [Video Podcast Audio]",
+  "en_oneliner": "Gcores' podcast interviews Yimei Studio's lead designer and executive producer about moving from their earlier titles to the new game Wei Qing Zhuan."
+ },
+ "https://dev.to/yang_rocky_2ac2041abd9a8c/structuring-365-linnaean-species-and-201-field-recorded-wildlife-calls-for-zero-login-browser-2bpm": {
+  "zh_title": "为免登录浏览器推理游戏构建365个林奈物种与201条野外录制叫声的结构化数据",
+  "zh_oneliner": "作者介绍如何用林奈分类体系的亲缘关系替代纯文本匹配，让玩家在猜动物游戏中靠分类层级逐步推理。",
+  "en_title": "Structuring 365 Linnaean Species and 201 Field-Recorded Wildlife Calls for Zero-Login Browser Deduction",
+  "en_oneliner": "The author explains using Linnaean taxonomy relationships instead of plain-text matching so players can deduce animals through classification levels in a browser guessing game."
+ },
+ "https://dev.to/uchitchakma/engineering-3d-table-tennis-in-the-browser-magnus-spin-physics-swept-paddle-collisions-1v1-4lkp": {
+  "zh_title": "在浏览器中实现3D乒乓球：马格努斯旋转物理、扫掠球拍碰撞与1v1 WebSocket同步",
+  "zh_oneliner": "文章拆解浏览器乒乓球游戏的旋转物理、高速碰撞检测与双人实时同步做法，应对球速极快带来的判定难题。",
+  "en_title": "Engineering 3D Table Tennis in the Browser: Magnus Spin Physics, Swept Paddle Collisions & 1v1 WebSocket Sync",
+  "en_oneliner": "A breakdown of spin physics, swept collision detection, and real-time 1v1 sync for a fast browser table-tennis game."
+ },
+ "https://www.youxituoluo.com/535173.html": {
+  "zh_title": "今年产业年会，鸿蒙游戏又有了新动作",
+  "zh_oneliner": "文章从长青游戏挤占新游空间的行业困局切入，报道鸿蒙游戏在今年产业年会上的新动作。",
+  "en_title": "At This Year's Industry Conference, HarmonyOS Games Make a New Move",
+  "en_oneliner": "Starting from how long-lived games crowd out new releases, the article reports on HarmonyOS gaming's latest moves at this year's industry conference."
  }
 }
