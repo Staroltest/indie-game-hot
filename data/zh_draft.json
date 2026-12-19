@@ -64900,5 +64900,11 @@
   "zh_oneliner": "作者用 Godot 4 复现了一个方向判定问题：攻击前摇中途反向输入会让剑的视觉朝向与实际伤害判定不一致，并探讨接触瞬间切换方向时的成因。",
   "en_title": "The sword swings west. Why does the hit land east? A Godot 4 test",
   "en_oneliner": "The author reproduces a direction-check bug in Godot 4 where reversing input mid-wind-up makes the sword's visual facing disagree with where damage actually lands, and explores what happens when the switch occurs just before contact."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on": {
+  "zh_title": "Dean Hall 推出潜艇经营新作 Torpedia，并为其上线新游戏平台",
+  "zh_oneliner": "《DayZ》创作者 Dean Hall 的潜艇经营游戏 Torpedia 经历近九年开发后进入抢先体验，并选择在一个上线仅数月的新游戏平台发行。",
+  "en_title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+  "en_oneliner": "DayZ creator Dean Hall's submarine management game Torpedia has entered early access after nearly nine years of development, launching on a games platform that is only a couple of months old."
  }
 }
