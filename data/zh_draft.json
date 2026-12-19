@@ -65254,5 +65254,35 @@
   "zh_oneliner": "游研社分析 Mundfish 在《原子之心2》之外同步推进的多人在线 RPG 射击新作 The CUBE，讨论这家新晋工作室双线开发的野心与风险。",
   "en_title": "Atomic Heart's shared-world RPG shooter spin-off is seriously ambitious",
   "en_oneliner": "YYSTV examines The CUBE, Mundfish's multiplayer online RPG shooter set in the Atomic Heart universe, and the ambition and risk of building it alongside Atomic Heart 2."
+ },
+ "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december": {
+  "zh_title": "话题：这个周末你玩什么？（12月19日）",
+  "zh_oneliner": "Nintendo Life 在圣诞前最后一个周末发起玩家讨论，回顾相对平静的一周并聊聊大家正在玩的游戏。",
+  "en_title": "Talking Point: What Are You Playing This Weekend? (19th December)",
+  "en_oneliner": "Nintendo Life invites players to share what they are playing on the last weekend before Christmas after a quieter week."
+ },
+ "https://www.gcores.com/articles/223750": {
+  "zh_title": "《魔兽争霸》影视剧及《光环》电影正式官宣",
+  "zh_oneliner": "Xbox 与 Skydance 宣布开发《魔兽争霸》剧集和《光环》电影，前者将融合即时战略与网络角色扮演游戏的素材。",
+  "en_title": "Warcraft TV Series and Halo Film Officially Announced",
+  "en_oneliner": "Xbox and Skydance have announced a Warcraft series drawing on both the strategy and online role-playing games, alongside a Halo film."
+ },
+ "https://dev.to/rileyfastdigital/dialogue-branching-choices-and-quest-state-in-godot-4-a-json-dialogue-graph-quest-state-machine-13ge": {
+  "zh_title": "Godot 4 中的对话、分支选择与任务状态：JSON 对话图加任务状态机",
+  "zh_oneliner": "这篇教程用 JSON 对话图和任务状态机，在 Godot 4 中组织分支对话、玩家选择与任务进度。",
+  "en_title": "Dialogue, Branching Choices and Quest State in Godot 4: A JSON Dialogue Graph + Quest State Machine",
+  "en_oneliner": "This tutorial uses a JSON dialogue graph and a quest state machine to organize branching dialogue, player choices and quest progress in Godot 4."
+ },
+ "https://dev.to/emma_john/three-cuts-leave-five-squares-only-one-solves-this-javascript-puzzle-3dc4": {
+  "zh_title": "三刀留下五个方块，只有一刀能解开这道 JavaScript 谜题",
+  "zh_oneliner": "这道 JavaScript 谜题要求沿行列之间直线切割并滑动保留的一侧，在不旋转或翻转的前提下拼出目标形状。",
+  "en_title": "Three cuts leave five squares. Only one solves this JavaScript puzzle.",
+  "en_oneliner": "This JavaScript puzzle asks players to cut along straight lines between rows or columns and slide one side onto the target without turning or flipping it."
+ },
+ "https://dev.to/zoewhitaker/what-building-a-daily-size-guessing-game-taught-me-about-estimation-28k2": {
+  "zh_title": "做一款每日尺寸竞猜游戏，教会了我什么叫估算",
+  "zh_oneliner": "作者分享了开发每日竞猜游戏 magnitudle 的经验，玩家要估计动物、地标或日常物品的尺寸与重量。",
+  "en_title": "What building a daily size-guessing game taught me about estimation",
+  "en_oneliner": "The creator of magnitudle reflects on building a daily game about estimating the size or weight of animals, landmarks and everyday objects."
  }
 }
