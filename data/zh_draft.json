@@ -65998,5 +65998,41 @@
   "zh_oneliner": "一款让你经营整家软件公司的模拟游戏，把开发者、客户、基础设施、财务规划、技术债与合规都变成要操心的经营难题。",
   "en_title": "I Built a Business Simulator Where Your Biggest Problem Might Not Be a Bug",
   "en_oneliner": "A simulator about running an entire software company, where developers, customers, infrastructure, financial planning, technical debt and compliance become the real problems."
+ },
+ "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of": {
+  "zh_title": "《Vampire Party》是《吸血鬼幸存者》最新衍生作，致敬 Konami 一款冷门 PS1 派对游戏",
+  "zh_oneliner": "poncle 把《吸血鬼幸存者》IP 扩展到派对游戏，向 Konami 的 PS1 冷门作品致敬，延续其不断尝试随机新玩法的路线。",
+  "en_title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+  "en_oneliner": "poncle expands the Vampire Survivors IP into a party game homage to a little-known Konami PS1 title, continuing its habit of trying unexpected new formats."
+ },
+ "https://dev.to/storyxworld/how-we-made-story-characters-remember-what-you-did-and-the-300-character-bug-that-broke-it-2o3i": {
+  "zh_title": "我们如何让故事角色记住你的所作所为（以及那个弄坏它的 300 字符 bug）",
+  "zh_oneliner": "StoryX 团队分享让互动故事角色在完结后仍能延续对话与记忆的实现，以及一个 300 字符限制引发的故障排查。",
+  "en_title": "How we made story characters remember what you did (and the 300-character bug that broke it)",
+  "en_oneliner": "The StoryX team shares how its interactive-story characters keep conversing and remembering after the ending, and how a 300-character limit broke that system."
+ },
+ "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead": {
+  "zh_title": "《光环》剧集和《魔兽》电影都无疾而终，Xbox 于是宣布改拍《光环》电影和《魔兽》剧集",
+  "zh_oneliner": "Xbox 调换了两个游戏 IP 的影视改编形式，将《光环》改为电影、《魔兽》改为剧集。",
+  "en_title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+  "en_oneliner": "Xbox is swapping the screen formats for two game IPs, turning Halo into a film and Warcraft into a series."
+ },
+ "https://dev.to/infinit-groupe/i-built-vexel-world-free-roblox-tools-with-no-login-made-with-ai-498j": {
+  "zh_title": "我用 AI 做了 Vexel World：免登录的免费 Roblox 工具",
+  "zh_oneliner": "作者为快速制作 Roblox 服装而开发了免登录的免费工具集 Vexel World，并分享了用 AI 辅助开发的经过。",
+  "en_title": "I built Vexel World: free Roblox tools with no login (made with AI)",
+  "en_oneliner": "The author built Vexel World, a free no-login toolset for making Roblox clothing quickly, with AI assisting the development."
+ },
+ "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware": {
+  "zh_title": "《女神异闻录4 Revival》的新画面对推荐硬件要求不低",
+  "zh_oneliner": "《女神异闻录4 Revival》公布的推荐配置显示，其画面升级对 PC 硬件提出了较高要求。",
+  "en_title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+  "en_oneliner": "Persona 4 Revival's recommended PC specs show its visual upgrade will demand fairly beefy hardware."
+ },
+ "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry": {
+  "zh_title": "《巫师4》游戏总监仍在哀悼 BioWare 的衰落：“这对我和整个行业都是重大损失”",
+  "zh_oneliner": "CD Projekt 与 BioWare 渊源深厚，《巫师4》总监谈到 BioWare 近年境遇时称这是行业的一大损失。",
+  "en_title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+  "en_oneliner": "With CD Projekt and BioWare sharing much history, The Witcher 4's director calls BioWare's decline a major loss for the industry."
  }
 }
