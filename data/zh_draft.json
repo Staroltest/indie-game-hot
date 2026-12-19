@@ -65206,5 +65206,29 @@
   "zh_oneliner": "文章分享了在 Godot 4 中逐像素程序化绘制战利品图标的方法，仅凭随机种子即可生成剑、药水和宝石等 16×16 像素图标。",
   "en_title": "Procedural loot icons in Godot 4: 16x16 swords, potions and gems from a seed",
   "en_oneliner": "The article shares a way to draw loot icons procedurally pixel by pixel in Godot 4, generating 16×16 swords, potions and gems from a random seed alone."
+ },
+ "https://dev.to/rileyfastdigital/crash-safe-saves-in-godot-4-atomic-writes-bak-recovery-and-schema-migrations-3je3": {
+  "zh_title": "Godot 4 防崩溃存档：原子写入、.bak 恢复与数据结构迁移",
+  "zh_oneliner": "讲解如何避免写入中途断电或关窗损坏存档，涵盖原子写入、备份恢复与存档版本迁移的做法。",
+  "en_title": "Crash-Safe Saves in Godot 4: Atomic Writes, .bak Recovery and Schema Migrations",
+  "en_oneliner": "How to keep a power cut or closed window from corrupting a save mid-write, covering atomic writes, backup recovery and save-version migrations."
+ },
+ "https://dev.to/rp_clock/what-a-fivem-server-really-costs-slots-element-club-and-the-cheapest-way-to-start-1lcj": {
+  "zh_title": "FiveM 服务器真实成本：槽位、Element Club 与最省钱的开服方式",
+  "zh_oneliner": "拆解 FiveM 开服的托管费用构成，比较槽位与 Element Club 等支出，给出低成本起步的选法。",
+  "en_title": "What a FiveM server really costs: slots, Element Club and the cheapest way to start",
+  "en_oneliner": "A breakdown of what hosting a FiveM server actually costs, comparing slots and Element Club expenses with the cheapest way to get started."
+ },
+ "https://dev.to/rileyfastdigital/game-feel-in-godot-4-trauma-based-camera2d-shake-and-a-hit-flash-shader-2glc": {
+  "zh_title": "Godot 4 打击感：基于创伤值的 Camera2D 震屏与受击闪白着色器",
+  "zh_oneliner": "用镜头震动、敌人闪白等反馈把单纯扣血变成有冲击感的命中，附 Camera2D 震屏与着色器的做法。",
+  "en_title": "Game Feel in Godot 4: Trauma-Based Camera2D Shake and a Hit-Flash Shader",
+  "en_oneliner": "Using camera shake and enemy hit-flash feedback to turn plain health loss into an impactful hit, with Camera2D and shader techniques."
+ },
+ "https://www.blendernation.com/2026/12/19/best-of-blender-artists-2026-51": {
+  "zh_title": "Blender Artists 精选：2026 年第 51 周",
+  "zh_oneliner": "汇总本周 Blender Artists 论坛里值得一看的艺术家作品。",
+  "en_title": "Best of Blender Artists: 2026-51",
+  "en_oneliner": "A roundup of standout artist work shared on the Blender Artists forum this week."
  }
 }
