@@ -65332,5 +65332,23 @@
   "zh_oneliner": "Eurogamer 的固定栏目汇总编辑部本周在玩的游戏，本期聊到了会说话的青蛙等作品。",
   "en_title": "What we've been playing - \"I liked the talking frogs\"",
   "en_oneliner": "Eurogamer's regular column rounds up what the team has been playing this week, including a game with talking frogs."
+ },
+ "https://dev.to/stanleynguyen/lmao-3fbb": {
+  "zh_title": "笑死我了",
+  "zh_oneliner": "一篇 Dev.to 短帖，调侃转发了用 Presage SmartSpectra SDK 做的红绿灯雕像盗窃参赛游戏。",
+  "en_title": "Lmao",
+  "en_oneliner": "A short Dev.to post jokingly sharing a Red Light, Green Light statue-heist entry built with the Presage SmartSpectra SDK."
+ },
+ "https://dev.to/_ed179994b6c24a61b5e3db/why-blue-and-yellow-make-gray-in-javascript-and-three-tests-for-a-paint-game-3igm": {
+  "zh_title": "为什么 JavaScript 里蓝加黄会变灰，以及颜料游戏的三个测试",
+  "zh_oneliner": "讲解 RGB 简单平均混色为何得不到预期的绿色，并给出颜料混合游戏可用的三组验证思路。",
+  "en_title": "Why blue and yellow make gray in JavaScript, and three tests for a paint game",
+  "en_oneliner": "Explains why simply averaging RGB values fails to produce the expected green, with three test ideas for a paint-mixing game."
+ },
+ "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8": {
+  "zh_title": "红灯绿灯，但这次是雕像大盗",
+  "zh_oneliner": "作者把儿时红绿灯定格玩法做成雕像盗窃小游戏，参加 Presage SmartSpectra SDK 挑战第二轮。",
+  "en_title": "Red light, green light but it's a statue heist :)",
+  "en_oneliner": "The author turns the childhood Red Light, Green Light freeze game into a statue-heist mini game for round two of the Presage SmartSpectra SDK Challenge."
  }
 }
