@@ -65872,5 +65872,23 @@
   "zh_oneliner": "文章指出能开机、能装更新、能进游戏并不等于整机可靠，许多小故障只有在升温、满载或长时间运行后才会暴露。",
   "en_title": "What Stress Testing a Gaming PC Actually Catches",
   "en_oneliner": "It argues that booting up, installing updates and launching a game do not prove a PC is reliable, since many small faults only surface once the system heats up, runs under load, or stays on for a long stretch."
+ },
+ "https://dev.to/idlecultivation/idle-rpg-progression-139-commits-two-games-one-weekend-lki": {
+  "zh_title": "放置 RPG 成长系统：一个周末、139 次提交、两款游戏",
+  "zh_oneliner": "开发者复盘了一个周末里推进两款放置游戏成长系统的过程，分支合并让提交记录集中涌入，也暴露了拆分开发节奏的难题。",
+  "en_title": "Idle rpg progression: 139 commits, two games, one weekend",
+  "en_oneliner": "A developer recaps a weekend spent advancing progression in two idle games, where a merged side branch brought in a flood of commits and exposed the difficulty of splitting the work cleanly."
+ },
+ "https://dev.to/jenniferevangelistade/breath-dragon-i-turned-every-presage-signal-into-a-game-control-blink-fireball-breath--4351": {
+  "zh_title": "Breath Dragon：把 Presage 信号变成游戏操作，眨眼喷火、呼吸飞行",
+  "zh_oneliner": "这款街机游戏用身体信号操控飞行，呼吸控制升降、眨眼释放火球、面部动作切换形态，探索了无手柄的体感玩法。",
+  "en_title": "Breath Dragon: I turned every Presage signal into a game control (blink = fireball, breath = flight, face = form)",
+  "en_oneliner": "This arcade game turns body signals into flight controls, using breath for altitude, blinks for fireballs and facial movements to change form in a controller-free experiment."
+ },
+ "https://dev.to/rileyfastdigital/how-to-architect-decoupled-crafting-recipes-stat-modifier-pipelines-set-bonuses-in-godot-4-1mc3": {
+  "zh_title": "在 Godot 4 中架构解耦的制作配方、属性修正管线与套装加成",
+  "zh_oneliner": "文章讲解如何把制作、装备属性和套装效果从 UI 脚本的硬编码判断中拆出来，建成更易扩展的系统结构。",
+  "en_title": "How to Architect Decoupled Crafting Recipes, Stat Modifier Pipelines & Set Bonuses in Godot 4",
+  "en_oneliner": "The article explains how to move crafting, equipment stats and set bonuses out of hard-coded UI checks into a system structure that is easier to extend."
  }
 }
