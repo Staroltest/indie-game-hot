@@ -65086,5 +65086,41 @@
   "zh_oneliner": "一篇成本指南拆解独立游戏预算的构成，给出不同品类与平台的样本预算，并梳理 2026 年的平台与引擎费用。",
   "en_title": "What an Indie Game Really Costs to Make in 2026",
   "en_oneliner": "A cost guide breaks down what drives an indie game budget, with sample budgets by genre and platform and the 2026 platform and engine fees to plan for."
+ },
+ "https://dev.to/sofiaforcastdistribucion/como-entrar-a-byte-y-explorar-juegos-directo-desde-tu-mascota-de-escritorio-38i1": {
+  "zh_title": "如何进入 Byte，直接从桌面宠物里探索游戏 🎮",
+  "zh_oneliner": "介绍如何通过桌面宠物 7ots 的菜单打开 Byte，在不打断工作流的情况下快速浏览游戏。",
+  "en_title": "Cómo entrar a Byte y explorar juegos directo desde tu mascota de escritorio 🎮",
+  "en_oneliner": "Shows how to open Byte from the 7ots desktop pet menu to browse games quickly without leaving your workflow."
+ },
+ "https://dev.to/faizan_elahi_097501b46047/i-shipped-bytebots-a-free-android-color-sort-puzzle-that-clears-pixel-art-2lmg": {
+  "zh_title": "我发布了 ByteBots：一款通过消除像素画来玩的免费 Android 颜色分类益智游戏",
+  "zh_oneliner": "开发者分享已上线的免费 Android 益智游戏 ByteBots，玩家点选颜色舱派出无人机，消除像素画边缘的同色方块。",
+  "en_title": "I shipped ByteBots: a free Android color-sort puzzle that clears pixel art",
+  "en_oneliner": "A developer shares the launch of ByteBots, a free Android puzzle where tapping color pods sends out drones to clear matching pixel blocks from the edge of a picture."
+ },
+ "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party": {
+  "zh_title": "《吸血鬼幸存者》开发商 Poncle 惊喜推出“沙发派对”式新作 Vampire Party，称想送玩家一份圣诞小礼物",
+  "zh_oneliner": "Poncle 借鉴 Crash Bash 与 Poy Poy 等派对游戏，悄悄发布了主打本地多人同乐的 Vampire Party，给粉丝送上节日惊喜。",
+  "en_title": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+  "en_oneliner": "Poncle drew on party games like Crash Bash and Poy Poy to quietly release Vampire Party, a local-multiplayer surprise for fans this holiday season."
+ },
+ "https://dev.to/pricedproper/sketch-a-cable-run-in-the-console-before-building-it-in-roblox-studio-195a": {
+  "zh_title": "先在控制台草拟电缆走向，再到 Roblox Studio 里搭建",
+  "zh_oneliner": "作者用俯视草图规划两根横担之间的四条电缆位置，方便在 Roblox Studio 中照着搭建。",
+  "en_title": "Sketch a cable run in the console before building it in Roblox Studio",
+  "en_oneliner": "The author sketches four cables between two crossarms from above to plan their placement before building them in Roblox Studio."
+ },
+ "https://forum.cocos.org/t/topic/178472": {
+  "zh_title": "【开源】我用AI写了一个CocosCreator",
+  "zh_oneliner": "作者开源了一款借助 AI 开发的轻量级 3D 引擎，C++ 底层加 TypeScript 脚本，带可视化编辑器、组件系统与多个示例项目。",
+  "en_title": "[Open Source] I Built a Cocos Creator-Style Engine with AI",
+  "en_oneliner": "The author open-sourced a lightweight 3D engine built with AI help, pairing a C++ core with TypeScript scripting, a visual editor, a component system, and sample projects."
+ },
+ "https://indienova.com/indie-game-review/from-invisible-hand-to-automated-factories-simulation-games-overview-part-1": {
+  "zh_title": "从“看不见的手”到自动化工厂：漫谈模拟经营游戏数十年演变（上）",
+  "zh_oneliner": "长文上篇梳理模拟经营游戏数十年的演变，从市场机制的隐喻一路谈到自动化工厂带来的玩法转变。",
+  "en_title": "From the \"Invisible Hand\" to Automated Factories: Decades of Simulation Management Games (Part 1)",
+  "en_oneliner": "Part one of a long essay tracing decades of simulation management games, from market metaphors to the shift toward automated factories."
  }
 }
