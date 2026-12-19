@@ -65758,5 +65758,59 @@
   "zh_oneliner": "文章探讨如何打破网页文字的静止状态，借助 JavaScript 物理效果让标题与段落变成可以互动的体验。",
   "en_title": "When Typography Meets Physics: Creating Interactive Text Experiences with JavaScript",
   "en_oneliner": "The article explores how to break web text out of its static state, using JavaScript physics effects to turn headings and paragraphs into interactive experiences."
+ },
+ "https://dev.to/ericdust/los-angeles-to-mars-in-168-missions-kill-orbit-is-the-beta-that-refuses-to-pretend-it-is-finished-1l2i": {
+  "zh_title": "从洛杉矶到火星的 168 个任务：Kill Orbit 是那个不装作已完成的 Beta 版",
+  "zh_oneliner": "作者介绍其 Windows 动作 RPG 射击游戏 Kill Orbit 的公开 Beta，包含八章战役、168 个任务、在线多人与专用服务器，并坦言仍在打磨中。",
+  "en_title": "Los Angeles to Mars in 168 Missions: Kill Orbit Is the Beta That Refuses to Pretend It Is Finished",
+  "en_oneliner": "The developer introduces the public beta of Kill Orbit, a Windows action-RPG shooter with an eight-chapter campaign, 168 missions, online multiplayer and dedicated servers, while openly noting it is still being polished."
+ },
+ "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities": {
+  "zh_title": "《Raft》首个扩展包 The Deep 看起来像一场深海恐惧噩梦，正合沉没城市爱好者胃口",
+  "zh_oneliner": "《Raft》首个扩展包 The Deep 将玩家带向沉没城市与深海场景，氛围阴森，适合喜欢探索水下遗迹的玩家。",
+  "en_title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+  "en_oneliner": "Raft's first expansion, The Deep, takes players into sunken cities and deep-sea settings with an eerie atmosphere suited to fans of underwater ruins."
+ },
+ "https://dev.to/bovinx/how-to-build-html5-playable-ads-under-150-kb-google-ads-meta-mraid-specs-4neh": {
+  "zh_title": "如何打造 150 KB 以内的 HTML5 可玩广告（Google Ads、Meta 与 MRAID 规范）",
+  "zh_oneliner": "文章讲解在广告网络严格的文件大小与离线校验规则下，如何用 Phaser、Three.js 等工具做出合规的互动小游戏广告。",
+  "en_title": "How to Build HTML5 Playable Ads Under 150 KB (Google Ads, Meta & MRAID Specs)",
+  "en_oneliner": "The article explains how to build compliant interactive mini-game ads with tools like Phaser and Three.js under ad networks' strict file-size and offline validation rules."
+ },
+ "https://dev.to/rileyfastdigital/procedural-dungeons-in-godot-4-seeded-bsp-rooms-bfs-connectivity-checks-a-budget-based-wave-4n93": {
+  "zh_title": "Godot 4 程序化地牢：带种子的 BSP 房间、BFS 连通性检查与预算式波次生成器（纯 GDScript）",
+  "zh_oneliner": "教程用纯 GDScript 实现可复现的地牢生成，结合 BSP 分房、连通性校验和按预算刷怪，避免死路房间与重复布局。",
+  "en_title": "Procedural Dungeons in Godot 4: Seeded BSP Rooms, BFS Connectivity Checks & a Budget-Based Wave Spawner (Pure GDScript)",
+  "en_oneliner": "This tutorial builds reproducible dungeon generation in pure GDScript, combining BSP room splitting, connectivity checks and budget-based spawning to avoid dead-end rooms and repetitive layouts."
+ },
+ "https://dev.to/rileyfastdigital/clean-enemy-ai-in-godot-4-combining-a-hierarchical-state-machine-behavior-tree-2d-steering-131i": {
+  "zh_title": "Godot 4 干净的敌人 AI：结合分层状态机、行为树与 2D 转向（纯 GDScript）",
+  "zh_oneliner": "文章拆解如何把巡逻、调查、追击与逃跑等行为组织进分层状态机和行为树，避免敌人逻辑散落在多处难以维护。",
+  "en_title": "Clean Enemy AI in Godot 4: Combining a Hierarchical State Machine, Behavior Tree & 2D Steering (Pure GDScript)",
+  "en_oneliner": "The article breaks down how to organize patrolling, investigating, chasing and fleeing into a hierarchical state machine and behavior tree so enemy logic does not scatter across the codebase."
+ },
+ "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers": {
+  "zh_title": "全球最早的互联网游戏服务之一，如何成为了日本最著名开发商之一的东家",
+  "zh_oneliner": "文章追溯 Dwango 的两段历史，讲述这家早期网络游戏服务公司如何一步步成为日本知名游戏开发商的母公司。",
+  "en_title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+  "en_oneliner": "The article traces Dwango's history, showing how an early online gaming service gradually became the parent company of a famous Japanese game developer."
+ },
+ "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone": {
+  "zh_title": "《合金装备 Solid 1》实现 60fps 渲染，粉丝 Mod 达成新里程碑",
+  "zh_oneliner": "粉丝 Mod 让经典《合金装备 Solid 1》能以 60fps 渲染运行，成为社区修复老游戏表现的又一进展。",
+  "en_title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+  "en_oneliner": "A fan mod now lets the classic Metal Gear Solid 1 render at 60fps, marking another step in community efforts to modernize older games."
+ },
+ "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters": {
+  "zh_title": "我今年玩过最好的游戏，是一场满是小丑、音乐剧和形似《动物森友会》角色的解谜恐怖梦魇",
+  "zh_oneliner": "作者回顾一款风格怪诞的解谜恐怖游戏，它把小丑、音乐剧段落和可爱角色揉成一场令人难忘的梦魇体验。",
+  "en_title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+  "en_oneliner": "The author looks back on a bizarre puzzle-horror game that mixes clowns, musical numbers and cute characters into an unforgettable fever dream."
+ },
+ "https://dev.to/itsdailyflare/io-interactive-confirms-007-first-light-sequel-is-in-development-lj7": {
+  "zh_title": "IO Interactive 确认《007 First Light》续作正在开发中",
+  "zh_oneliner": "IO Interactive 与 Amazon MGM Studios 宣布《007 First Light》续作已在开发，这家丹麦工作室将继续其詹姆斯·邦德游戏系列。",
+  "en_title": "IO Interactive Confirms 007 First Light Sequel Is in Development",
+  "en_oneliner": "IO Interactive and Amazon MGM Studios have announced that a sequel to 007 First Light is in development, continuing the Danish studio's James Bond game series."
  }
 }
