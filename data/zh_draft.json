@@ -65674,5 +65674,29 @@
   "zh_oneliner": "创作者复盘了这款 PlayCanvas 游戏在计分、音效、场景与 Bitmoji 碰撞上的取舍，其在 Snapchat 上获得了 3 亿次观看。",
   "en_title": "How Mojo Ski packed a Snapchat snowboarding game into 1.3 MB",
   "en_oneliner": "The creator breaks down the scoring, sound, scenery and Bitmoji collision trade-offs behind this PlayCanvas game, which drew 300 million views on Snapchat."
+ },
+ "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2": {
+  "zh_title": "特稿：向《异度神剑2》的莱克斯公开道歉",
+  "zh_oneliner": "作者重访《异度神剑2》第七章妮娅向莱克斯表白的名场面，反思自己当年对这位主角的误解。",
+  "en_title": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
+  "en_oneliner": "The author revisits the famous Chapter 7 scene in Xenoblade Chronicles 2 where Nia confesses her feelings to Rex, and rethinks how they once misjudged the protagonist."
+ },
+ "https://dev.to/trigves/new-game-init-options-screen-4mcf": {
+  "zh_title": "新游戏初始化选项界面",
+  "zh_oneliner": "开发者记录为新游戏搭建初始化选项界面的过程，把难度与武器等设置做成可调资产，并排查了精灵枢轴点与一处竞态问题。",
+  "en_title": "New game init options screen",
+  "en_oneliner": "A developer walks through building a new-game initialization options screen, making difficulty and weapon settings tunable as assets while fixing a sprite pivot issue and a race condition."
+ },
+ "https://gamefromscratch.com/layoffs-at-gamemaker": {
+  "zh_title": "GameMaker 出现裁员",
+  "zh_oneliner": "在 GameMaker 宣布转向商用免费的商业模式调整后，这款老牌独立游戏引擎传出裁员消息，引发对调整背后压力的关注。",
+  "en_title": "Layoffs At GameMaker",
+  "en_oneliner": "After GameMaker announced a business-model shift to free commercial use, the long-running indie engine has reportedly seen layoffs, raising questions about the pressure behind the change."
+ },
+ "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen": {
+  "zh_title": "我的圣诞愿望清单：那些大概永远不会实现的梦想 MMO",
+  "zh_oneliner": "作者列出一份圣诞愿望清单，盘点自己最想玩却大概永远不会被做出来的梦想 MMO。",
+  "en_title": "My Christmas list of dream MMOs that'll probably never happen",
+  "en_oneliner": "The author shares a Christmas wish list of dream MMOs they would love to play but that will probably never be made."
  }
 }
