@@ -65230,5 +65230,29 @@
   "zh_oneliner": "汇总本周 Blender Artists 论坛里值得一看的艺术家作品。",
   "en_title": "Best of Blender Artists: 2026-51",
   "en_oneliner": "A roundup of standout artist work shared on the Blender Artists forum this week."
+ },
+ "https://dev.to/ahmed_qaddoura/syncverse-unity-050-webrtc-for-native-players-26pa": {
+  "zh_title": "SyncVerse Unity 0.5.0：原生玩家也能走 WebRTC",
+  "zh_oneliner": "多人后端 SyncVerse 的 Unity SDK 更新到 0.5.0，Android、iOS、桌面与编辑器等原生端现在也能用 WebRTC 数据通道同步游戏状态。",
+  "en_title": "SyncVerse Unity 0.5.0: WebRTC for native players",
+  "en_oneliner": "The Unity SDK for multiplayer backend SyncVerse reaches 0.5.0, letting native builds on Android, iOS, desktop and in the editor sync game state over WebRTC data channels."
+ },
+ "https://dev.to/akhilesh60/best-free-3d-browser-games-in-2026-no-download-inside-avatarplays-instant-webgl-arcade-79g": {
+  "zh_title": "2026 年免费 3D 浏览器游戏盘点：AvatarPlay 的即开即玩 WebGL 街机厅",
+  "zh_oneliner": "这篇盘点介绍 AvatarPlay 如何用 WebGL 把赛车、竞技场射击等 3D 游戏做成免下载、打开浏览器就能玩的即时体验。",
+  "en_title": "Best Free 3D Browser Games in 2026 (No Download): Inside AvatarPlay’s Instant WebGL Arcade",
+  "en_oneliner": "A roundup of how AvatarPlay uses WebGL to deliver 3D racers and arena shooters that run instantly in the browser with no download."
+ },
+ "https://dev.to/emma_john/why-i-left-spot-33-uncleared-in-a-javascript-game-234g": {
+  "zh_title": "我为什么在 JavaScript 游戏里留着第 33 个黑头不清",
+  "zh_oneliner": "开发者复盘一款 3D 挤黑头小游戏的设计取舍，解释为何特意留下一个位置，并聊到计数器等实现细节背后的 JavaScript 原因。",
+  "en_title": "Why I left spot 33 uncleared in a JavaScript game",
+  "en_oneliner": "A developer explains the design and JavaScript reasoning behind deliberately leaving one spot uncleared in a 3D blackhead-removal mini game."
+ },
+ "https://www.yystv.cn/p/14787": {
+  "zh_title": "《原子之心》的“共享世界RPG射击”新作，野心真的很大",
+  "zh_oneliner": "游研社分析 Mundfish 在《原子之心2》之外同步推进的多人在线 RPG 射击新作 The CUBE，讨论这家新晋工作室双线开发的野心与风险。",
+  "en_title": "Atomic Heart's shared-world RPG shooter spin-off is seriously ambitious",
+  "en_oneliner": "YYSTV examines The CUBE, Mundfish's multiplayer online RPG shooter set in the Atomic Heart universe, and the ambition and risk of building it alongside Atomic Heart 2."
  }
 }
