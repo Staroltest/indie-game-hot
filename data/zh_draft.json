@@ -66964,5 +66964,35 @@
   "zh_oneliner": "一套免费 CC0 像素美术资源与浏览器工具，适合在 Godot、Tiled、Unity 或 GameMaker 中快速做 2D 原型。",
   "en_title": "Free 86-File CC0 Pixel-Art Starter Pack (VFX, Normal Maps, 47-Tile Autotiles) + Free Browser Outline & Palette Tool",
   "en_oneliner": "A free CC0 pixel-art pack and browser tool for quickly prototyping 2D games in Godot, Tiled, Unity, or GameMaker."
+ },
+ "https://dev.to/mona4891/running-trylls-on-device-ai-server-outside-a-game-editor-every-error-i-hit-2eeg": {
+  "zh_title": "在游戏编辑器外运行 Tryll 本地 AI 服务器：我踩到的每个坑",
+  "zh_oneliner": "作者把为 Palworld 服务器问答机器人试的本地 AI 方案搬到编辑器外运行，逐一记录部署中遇到的报错与排查过程。",
+  "en_title": "Running Tryll's on-device AI server outside a game editor: every error I hit",
+  "en_oneliner": "The author runs a local AI setup, trialled for a Palworld server Q&A bot, outside the editor and documents each deployment error and how it was debugged."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/build-a-60-fps-camera-lerp-in-vanilla-js-fast-ai-assisted-game-dev-3oa7": {
+  "zh_title": "用原生 JS 快速做 60 FPS 相机平滑跟随：AI 辅助游戏开发",
+  "zh_oneliner": "文章用线性插值实现平滑的相机跟随，并展示如何借助 AI 重构提示把抖动压下去、稳住帧率。",
+  "en_title": "Build a 60 FPS Camera Lerp in Vanilla JS Fast: AI-Assisted Game Dev",
+  "en_oneliner": "The article uses linear interpolation for smooth camera follow and shows how AI refactoring prompts help remove jitter while holding the frame rate."
+ },
+ "https://dev.to/dynasturn/tech-dev-diary-06-seamless-180deg-cylindrical-world-wraparound-continuous-orbit-to-closeup-camera-6c5": {
+  "zh_title": "技术开发日志 #06：Godot 4 中 180 度柱面世界无缝环绕、轨道到特写的连续相机与 2.8 秒 8K 启动缓存",
+  "zh_oneliner": "Shanhe Atlas 地图工程系列第六篇，拆解柱面世界环绕、从轨道视角连续推近地面的相机，以及 8K 地图数据的快速启动缓存。",
+  "en_title": "Tech Dev Diary #06: Seamless 180 Cylindrical World Wraparound, Continuous Orbit-to-Closeup Camera & 2.8-Second 8K Startup Cache in Godot 4",
+  "en_oneliner": "Part six of the Shanhe Atlas map engineering series breaks down cylindrical world wraparound, a camera that pushes continuously from orbit to close-up, and a fast startup cache for 8K map data."
+ },
+ "https://dev.to/dynasturn/procedural-grand-strategy-roads-multi-span-3d-bridges-in-godot-4-2807-zero-clip-roads-in-64ms-19c8": {
+  "zh_title": "Godot 4 中的程序化大战略道路与多跨 3D 桥梁：64 毫秒生成 2807 条零穿模道路",
+  "zh_oneliner": "系列第五篇介绍如何程序化生成大战略地图的道路网与跨越地形的多跨桥梁，并把生成耗时压到几十毫秒量级。",
+  "en_title": "Procedural Grand Strategy Roads & Multi-Span 3D Bridges in Godot 4 (2,807 Zero-Clip Roads in 64ms)",
+  "en_oneliner": "Part five of the series covers procedural road networks and multi-span bridges for a grand-strategy map, with generation kept down to tens of milliseconds."
+ },
+ "https://dev.to/dynasturn/tech-dev-diary-03-200000-gpu-instanced-forests-1860-cultural-3d-cities-data-driven-seasonal-1l3b": {
+  "zh_title": "技术开发日志 #03：20 万棵 GPU 实例化森林、1860 座文化 3D 城市与数据驱动的季节雪线",
+  "zh_oneliner": "地图渲染架构系列收官篇，讲 GPU 实例化森林、批量生成的 3D 城市，以及由数据驱动的季节雪线表现。",
+  "en_title": "Tech Dev Diary #03: 200,000 GPU-Instanced Forests, 1,860 Cultural 3D Cities & Data-Driven Seasonal Snowlines",
+  "en_oneliner": "The closing part of the map rendering series covers GPU-instanced forests, batch-generated 3D cities, and data-driven seasonal snowlines."
  }
 }
