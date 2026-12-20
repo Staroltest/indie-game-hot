@@ -66940,5 +66940,29 @@
   "zh_oneliner": "Defold 公告将更新服务条款与隐私政策以澄清含糊之处，新版将于 2027 年 1 月 19 日生效。",
   "en_title": "We are updating our Terms of Service and Privacy Policy",
   "en_oneliner": "Defold announces updates to its Terms of Service and Privacy Policy to clarify ambiguities, taking effect on 19 January 2027."
+ },
+ "https://dev.to/dynasturn/tech-dev-diary-02-8k-vector-3d-border-ribbons-non-shrinking-taubin-smoothing-7-layer-3d-1afm": {
+  "zh_title": "技术开发日志 #02：8K 矢量 3D 边境丝带、不收缩的 Taubin 平滑与 7 层 3D 书法标签",
+  "zh_oneliner": "Shanhe Atlas 地图渲染系列第二篇，讲解如何在 Godot 中用矢量边境丝带、Taubin 平滑和分层书法标签做出立体疆界效果。",
+  "en_title": "Tech Dev Diary #02: 8K Vector 3D Border Ribbons, Non-Shrinking Taubin Smoothing & 7-Layer 3D Calligraphy Labels",
+  "en_oneliner": "Part two of the Shanhe Atlas map rendering series shows how to build raised borders in Godot with vector ribbons, Taubin smoothing, and layered calligraphy labels."
+ },
+ "https://dev.to/dynasturn/tech-dev-diary-01-building-an-8k-grand-strategy-map-surface-in-godot-4-forward-province-id-24b5": {
+  "zh_title": "技术开发日志 #01：在 Godot 4 Forward+ 中构建 8K 大战略地图表面——省份 ID 编码、双 1D LUT 与零重建的 7 种地图模式",
+  "zh_oneliner": "Shanhe Atlas 地图渲染系列首篇，拆解用省份 ID 编码和双 1D LUT 在 Godot 中支撑 8K 大战略地图与多种地图模式的做法。",
+  "en_title": "Tech Dev Diary #01: Building an 8K Grand Strategy Map Surface in Godot 4 Forward+ — Province ID Encoding, Dual 1D LUTs & Zero-Rebuild 7 Map Modes",
+  "en_oneliner": "The first Shanhe Atlas map rendering deep dive breaks down province ID encoding and dual 1D LUTs for an 8K grand strategy map with multiple map modes in Godot."
+ },
+ "https://dev.to/dynasturn/hybrid-land-sea-a-pathfinding-runtime-8k-dynamic-canals-in-godot-4-25nc": {
+  "zh_title": "Godot 4 中的海陆混合 A* 寻路与运行时 8K 动态运河",
+  "zh_oneliner": "Shanhe Atlas 工程深挖第四篇，介绍海陆混合 A* 寻路以及运行时动态运河如何与 8K 地图表面配合。",
+  "en_title": "Hybrid Land-Sea A* Pathfinding & Runtime 8K Dynamic Canals in Godot 4",
+  "en_oneliner": "The fourth Shanhe Atlas engineering deep dive covers hybrid land-sea A* pathfinding and runtime dynamic canals working with an 8K map surface."
+ },
+ "https://dev.to/hiirokishi/free-86-file-cc0-pixel-art-starter-pack-vfx-normal-maps-47-tile-autotiles-free-browser-33g5": {
+  "zh_title": "免费 86 文件 CC0 像素美术入门包（VFX、法线贴图、47 格自动拼接）+ 免费浏览器描边与调色板工具",
+  "zh_oneliner": "一套免费 CC0 像素美术资源与浏览器工具，适合在 Godot、Tiled、Unity 或 GameMaker 中快速做 2D 原型。",
+  "en_title": "Free 86-File CC0 Pixel-Art Starter Pack (VFX, Normal Maps, 47-Tile Autotiles) + Free Browser Outline & Palette Tool",
+  "en_oneliner": "A free CC0 pixel-art pack and browser tool for quickly prototyping 2D games in Godot, Tiled, Unity, or GameMaker."
  }
 }
