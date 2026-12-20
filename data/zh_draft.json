@@ -67042,5 +67042,23 @@
   "zh_oneliner": "《巫师4》导演透露，最新预告中埋有关于新猞猁学派的细节，细微到反复观看多次才可能发现。",
   "en_title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
   "en_oneliner": "The Witcher 4's director says the latest trailer hides details about the new Lynx School so subtle that repeated viewings are needed to spot them."
+ },
+ "https://dev.to/orrelanesystems/building-retro-timeline-a-zero-tracking-daily-1950s-1990s-history-game-with-365-deterministic-12ca": {
+  "zh_title": "制作 Retro Timeline：零追踪的每日历史排序游戏，含 365 道确定性谜题，覆盖 1950 至 1990 年代",
+  "zh_oneliner": "开发者分享一款免费浏览器日更游戏的制作思路，玩家每天要把五件 1950 至 1999 年间的大事按年代排好顺序。",
+  "en_title": "Building Retro Timeline: A Zero-Tracking Daily 1950s–1990s History Game with 365 Deterministic Puzzles",
+  "en_oneliner": "A developer shares how they built a free daily browser game where players put five milestones from 1950 to 1999 in chronological order."
+ },
+ "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window": {
+  "zh_title": "Pearl Abyss 那款像生物收集版 GTA 的游戏时隔五年再度现身，确认 2028 年发售窗口",
+  "zh_oneliner": "这款融合生物收集与开放世界玩法的作品沉寂五年后重新露面，并给出了 2028 年的发售窗口。",
+  "en_title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+  "en_oneliner": "The creature-collecting open-world game has resurfaced after five years with a 2028 release window."
+ },
+ "https://dev.to/kehinde_owolabi_e2e54567a/nullpoint-update-kill-rush-last-one-standing-private-matches-and-skins-in-one-html-file-51ko": {
+  "zh_title": "NULLPOINT 更新：Kill Rush、Last One Standing、私人对局与皮肤，全装进一个 HTML 文件",
+  "zh_oneliner": "这款浏览器第一人称射击游戏只用单个 HTML 文件和 Canvas 光线投射实现，不依赖 WebGL 也不下载素材，本次更新加入了新模式、私人对局与皮肤。",
+  "en_title": "NULLPOINT update: Kill Rush, Last One Standing, private matches and skins, in one HTML file",
+  "en_oneliner": "The browser FPS runs from a single HTML file using canvas raycasting with no WebGL or asset downloads, and its latest update adds new modes, private matches and skins."
  }
 }
