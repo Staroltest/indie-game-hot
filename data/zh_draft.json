@@ -66748,5 +66748,29 @@
   "zh_oneliner": "本期节目解构年度最佳《复联5：康之王朝》，探讨“家”如何成为英雄与反派的共同主题。",
   "en_title": "Vol.150 Deconstructing the Year's Best, Avengers 5: The Kang Dynasty — Home as the Shared Theme of Heroes and Villains",
   "en_oneliner": "This episode deconstructs the year's best, Avengers 5: The Kang Dynasty, exploring how home becomes the shared theme of its heroes and villains."
+ },
+ "https://dev.to/crawlslim_dev/indie-game-asset-pipeline-browser-tools-for-3d-to-2d-sprites-seamless-pbr-tilesets-and-sfx-3d4e": {
+  "zh_title": "独立游戏素材流水线：用浏览器工具做 3D 转 2D 精灵、无缝 PBR、瓦片集与音效",
+  "zh_oneliner": "面向独立与小团队开发者的浏览器素材工具梳理，覆盖 3D 模型转精灵帧、平铺贴图接缝修复、自动瓦片与音效处理等日常素材活。",
+  "en_title": "Indie Game Asset Pipeline: Browser Tools for 3D-to-2D Sprites, Seamless PBR, Tilesets and SFX",
+  "en_oneliner": "A roundup of browser-based asset tools for solo and small-team developers, covering 3D-to-sprite conversion, seamless tiling textures, autotiles and sound effects."
+ },
+ "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal": {
+  "zh_title": "Megabonk 开发者 Vedinad 原来就是 YouTuber Dani，他想证明不用粉丝也能做出爆款",
+  "zh_oneliner": "爆款 Megabonk 的作者 Vedinad 承认自己就是 YouTuber Dani，称做这款游戏是为了验证抛开既有受众也能靠作品本身走红。",
+  "en_title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+  "en_oneliner": "Megabonk creator Vedinad has confirmed he is YouTuber Dani, saying he made the hit to prove a game could break out without leaning on his existing audience."
+ },
+ "https://dev.to/darrellbest/godot-4-crafting-and-smelting-system-recipe-resources-fuel-driven-furnace-queues-anvil-forging-37b9": {
+  "zh_title": "Godot 4 制作与熔炼系统：配方资源、燃料驱动的熔炉队列、铁砧锻造与 JSON 存读档",
+  "zh_oneliner": "一篇 Godot 4 制作系统实作，处理连点锻造、熔炼中途燃料耗尽、队列未完就存档等边界情况，配方用资源定义、状态用 JSON 保存。",
+  "en_title": "Godot 4 Crafting and Smelting System: Recipe Resources, Fuel-Driven Furnace Queues, Anvil Forging, and JSON Save/Load",
+  "en_oneliner": "A Godot 4 crafting implementation handling edge cases like double-clicking forge, running out of fuel mid-smelt and saving with items still queued, using recipe resources and JSON state."
+ },
+ "https://dev.to/bm_lm_a5b33702d6aa3271c49/building-a-daily-5x5-cat-packing-puzzle-with-an-mrv-bitmask-solver-and-cut-edge-dividers-32dm": {
+  "zh_title": "做一款每日 5x5 猫咪装箱谜题：MRV 位掩码求解器与切边分隔",
+  "zh_oneliner": "每日谜题 Fits or Hiss 的开发记录，把七只多格猫咪无缝塞进 5×5 纸箱，关卡生成与求解用了 MRV 位掩码算法。",
+  "en_title": "Building a Daily 5x5 Cat-Packing Puzzle With an MRV Bitmask Solver and Cut-Edge Dividers",
+  "en_oneliner": "A devlog for the daily puzzle Fits or Hiss, packing seven polyomino cats into a 5x5 box with an MRV bitmask solver generating and checking levels."
  }
 }
