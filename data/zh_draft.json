@@ -66388,5 +66388,53 @@
   "zh_oneliner": "一款把职场人对 AI 替代焦虑做成玩法的游戏，用夸张的出拳互动把不安变成笑点。",
   "en_title": "Everyone's worried AI will take their job. So we made a game where you punch it.",
   "en_oneliner": "A game turns workplace anxiety about AI replacement into comedy, letting players literally punch back at the thing they fear."
+ },
+ "https://dev.to/manny_raven/modeling-nba-schedule-variance-roster-synergy-thresholds-in-an-82-game-browser-simulator-obe": {
+  "zh_title": "用82场浏览器模拟器建模 NBA 赛程波动与阵容协同阈值",
+  "zh_oneliner": "探讨体育模拟里单场爆冷概率的调校难题，强队胜率过高会让整个赛季失去悬念。",
+  "en_title": "Modeling NBA Schedule Variance & Roster Synergy Thresholds in an 82-Game Browser Simulator",
+  "en_oneliner": "A look at the tricky tuning of single-game upset odds in sports simulation, where an overly dominant team drains a whole season of suspense."
+ },
+ "https://dev.to/manny_raven/splitting-duo-matching-pfps-transparent-circle-crops-locally-with-html5-canvas-37j3": {
+  "zh_title": "用 HTML5 Canvas 在本地切分双人匹配头像并做透明圆形裁剪",
+  "zh_oneliner": "针对玩家为 Discord 与主机平台裁截图时圆形头像易被切边的问题，介绍纯本地的 Canvas 处理做法。",
+  "en_title": "Splitting Duo Matching PFPs & Transparent Circle Crops Locally with HTML5 Canvas",
+  "en_oneliner": "A purely local Canvas approach to cropping screenshots for Discord and console platforms without circular avatars clipping the edges."
+ },
+ "https://dev.to/andystanly/hold-a-safe-answer-before-you-hunt-for-a-better-one-1bmn": {
+  "zh_title": "先守住一个稳妥答案，再去找更好的",
+  "zh_oneliner": "从分类答题的常见翻车说起，提醒玩家别轻易放弃第一时间想到的可靠答案去冒险搜寻。",
+  "en_title": "Hold a Safe Answer Before You Hunt for a Better One",
+  "en_oneliner": "Starting from a common trivia failure mode, a reminder not to abandon the reliable answer you spotted first while hunting for a better one."
+ },
+ "https://dev.to/maxxai/i-built-5-reskinnable-html5-game-templates-in-vanilla-javascript-heres-what-broke-361c": {
+  "zh_title": "我用原生 JavaScript 做了5个可换皮的 HTML5 游戏模板——这些地方出了问题",
+  "zh_oneliner": "复盘五款浏览器游戏模板的开发过程，涵盖放置经营、合成、竞技场、三消与塔防等类型。",
+  "en_title": "I Built 5 Reskinnable HTML5 Game Templates in Vanilla JavaScript — Here's What Broke",
+  "en_oneliner": "A postmortem on building five browser game templates spanning idle tycoon, merge, arena survivors, match-3 and tower defense."
+ },
+ "https://dev.to/mcbuildingtools/how-to-test-voxel-circle-symmetry-with-a-small-javascript-function-36jc": {
+  "zh_title": "如何用一个小 JavaScript 函数测试体素圆形的对称性",
+  "zh_oneliner": "方块网格上的圆由整数坐标拼成，差一格就会左右不对称，文中给出简单的对称性校验方法。",
+  "en_title": "How to test voxel-circle symmetry with a small JavaScript function",
+  "en_oneliner": "A circle on a block grid is built from integer coordinates where one cell off breaks symmetry, and this shows a simple way to check it."
+ },
+ "https://dev.to/crawlslim_dev/burauzade47tairublobototairuwosheng-cheng-godot-4-tresunity-ruletilerpgtukurua2heshu-kichu-si-4l1": {
+  "zh_title": "在浏览器生成47图块 Blob 自动图块：导出到 Godot 4 .tres、Unity RuleTile 与 RPG Maker A2",
+  "zh_oneliner": "介绍在浏览器里生成俯视角2D游戏常用的47图块 Blob 自动图块，并导出到主流引擎使用的方法。",
+  "en_title": "Generate 47-Tile Blob Autotiles in the Browser: Export to Godot 4 .tres, Unity RuleTile and RPG Maker A2",
+  "en_oneliner": "How to generate the 47-tile Blob autotile set common in top-down 2D games right in the browser and export it to major engines."
+ },
+ "https://dev.to/crawlslim_dev/47-tile-blob-autotiles-explained-bitmasking-corner-pruning-live-paint-testing-in-the-browser-5d3j": {
+  "zh_title": "47图块 Blob 自动图块详解：位掩码、角部修剪与浏览器实时绘制测试",
+  "zh_oneliner": "讲解俯视角2D游戏主力自动图块的工作原理，以及在浏览器中生成和实时测试的做法。",
+  "en_title": "47-Tile Blob Autotiles Explained: Bitmasking, Corner Pruning & Live Paint Testing in the Browser",
+  "en_oneliner": "How the workhorse autotile set for top-down 2D games works, and how to generate and live-test it in the browser."
+ },
+ "https://www.yystv.cn/p/14789": {
+  "zh_title": "年底二游决赛圈，杀出一个真·牌佬？",
+  "zh_oneliner": "初创团队 Pawphet 的高奇幻策略 RPG《叙世沙》首曝 PV 迅速走红，美术表现引发大量讨论。",
+  "en_title": "A Real Card-Game Fan Emerges in the Year-End Anime-Game Finals",
+  "en_oneliner": "Startup Pawphet's high-fantasy strategy RPG saw its debut trailer go viral within hours, sparking wide discussion of its art."
  }
 }
