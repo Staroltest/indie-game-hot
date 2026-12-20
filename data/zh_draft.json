@@ -66094,5 +66094,17 @@
   "zh_oneliner": "作者梳理手指滑出屏幕、指针取消等中断手势的测试矩阵，强调把拖拽预览与已提交棋盘状态分开，避免下一次触摸误完成上一步操作。",
   "en_title": "When a touch disappears: five regression tests for browser games",
   "en_oneliner": "The author lays out a test matrix for interrupted gestures such as a finger leaving the screen or a cancelled pointer, stressing that drag previews should stay separate from committed board state so the next touch cannot accidentally finish an abandoned move."
+ },
+ "https://dev.to/mechafrontier/why-six-impacts-from-a-mechs-hammer-only-cost-one-charge-2gp5": {
+  "zh_title": "为什么机甲锤的六次砸击只消耗一次充能",
+  "zh_oneliner": "一篇开发日志拆解机甲锤的充能判定，说明多次命中为何只扣一次资源，以及这种设计如何影响 Boss 战的节奏与容错。",
+  "en_title": "Why six impacts from a mech’s hammer only cost one charge",
+  "en_oneliner": "A devlog breaks down how a mech hammer's charge check works, why multiple hits cost only one charge, and how that choice shapes boss-fight pacing and forgiveness."
+ },
+ "https://dev.to/wordrescueteam/scaling-a-phaser-3-capacitor-word-autobattler-to-44-lessons-wkwebview-audio-resume-568dp-3296": {
+  "zh_title": "把 Phaser 3 + Capacitor 单词自走棋扩展到 44 节课：WKWebView 音频恢复、568dp 钳制与零后端家长汇总",
+  "zh_oneliner": "开发者分享一款免费无广告的词汇自走棋游戏的移动端适配经验，涵盖 WKWebView 音频恢复、界面尺寸钳制和零后端家长汇总的设计。",
+  "en_title": "Scaling a Phaser 3 + Capacitor Word Autobattler to 44 Lessons: WKWebView Audio Resume, 568dp Clamping, and a Zero-Backend Parent Summary",
+  "en_oneliner": "A developer shares mobile adaptation lessons from a free, ad-free vocabulary autobattler, covering WKWebView audio resume, layout clamping, and a zero-backend parent summary."
  }
 }
