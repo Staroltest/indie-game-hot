@@ -66514,5 +66514,17 @@
   "zh_oneliner": "文章借《动物井》《Öoo》等作品拆解“知识类银河城”：进度锁从新能力变成对机制的理解，专破玩家的思维惯性。",
   "en_title": "The 98%-rated 'knowledge Metroidvania' that cures players' mental ruts",
   "en_oneliner": "Using Animal Well, Öoo and others, the piece breaks down the 'knowledge Metroidvania', where progress is locked not by new abilities but by understanding the mechanics, breaking players out of mental ruts."
+ },
+ "https://dev.to/crawlslim_dev/a-practical-workflow-for-game-sfx-ui-sound-packs-procedural-synthesis-seeded-variations-batch-2b5o": {
+  "zh_title": "游戏音效与 UI 声音包实用工作流：程序化合成、种子变体与批量 WAV 导出",
+  "zh_oneliner": "面向独立开发者的实操指南，用程序化合成加种子变体批量生成不重复的游戏音效与 UI 声音，并批量导出 WAV，告别千篇一律的素材库音效。",
+  "en_title": "A Practical Workflow for Game SFX & UI Sound Packs: Procedural Synthesis, Seeded Variations, Batch WAV Export",
+  "en_oneliner": "A hands-on guide for indie developers on using procedural synthesis with seeded variations to batch-generate non-repetitive game SFX and UI sounds and export them as WAV files, instead of relying on identical stock sounds."
+ },
+ "https://dev.to/andystanly/why-a-rare-answer-is-not-automatically-a-top-one-5al2": {
+  "zh_title": "为什么稀有答案不自动等于最佳答案",
+  "zh_oneliner": "拆解只按稀有度单轴排名的系统为何会把最冷门的结果推到榜首，提醒做排行与推荐机制的开发者稀有不等于优质。",
+  "en_title": "Why a Rare Answer Is Not Automatically a Top One",
+  "en_oneliner": "An analysis of why single-axis rarity ranking systems push the most obscure result to the top, reminding developers building ranking and recommendation mechanics that rare does not mean best."
  }
 }
