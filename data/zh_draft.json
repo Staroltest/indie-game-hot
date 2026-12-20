@@ -66670,5 +66670,47 @@
   "zh_oneliner": "CG Boost 演示如何把文字转成体积，再用密度映射让积雪质感的标题在 Blender 中逐渐生长出来。",
   "en_title": "Text Dissolve Effect: grow a snowy title with volumes in Geometry Nodes",
   "en_oneliner": "CG Boost shows how to convert text into a volume and use density mapping to grow a snowy title gradually in Blender."
+ },
+ "https://dev.to/flow_labatelier_09712dbf/daifugo-engine-revolution-round-two-card-exchange-and-a-simple-cpu-n1g": {
+  "zh_title": "大富豪纸牌引擎：革命规则、第二轮换牌与简单 CPU 对手",
+  "zh_oneliner": "作者拆解日式攀爬纸牌游戏大富豪的引擎实现，涵盖革命规则、第二轮换牌以及一个简单 CPU 对手的打法逻辑。",
+  "en_title": "Daifugo engine: revolution, round-two card exchange, and a simple CPU",
+  "en_oneliner": "The author breaks down building an engine for the Japanese climbing card game Daifugo, covering the revolution rule, second-round card exchange, and a simple CPU opponent."
+ },
+ "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq": {
+  "zh_title": "Tim Sweeney 称 Kotaku 的 AI 建议会让开发者走向“毁灭”，前 Epic 高管则嘲讽批评者智商低",
+  "zh_oneliner": "Epic 首席执行官 Tim Sweeney 公开抨击 Kotaku 给开发者的 AI 建议，称其会毁掉开发者，而一位前 Epic 高管对批评者的嘲讽也让这场争论继续升温。",
+  "en_title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+  "en_oneliner": "Epic CEO Tim Sweeney publicly attacked Kotaku's AI advice for developers as ruinous, while a former Epic executive's mockery of critics kept the argument escalating."
+ },
+ "https://dev.to/type33dev/how-to-build-a-lag-free-paper-1204-boxpvp-duels-server-on-java-21-8ab": {
+  "zh_title": "如何在 Java 21 上搭建无卡顿的 Paper 1.20.4 BoxPvP 与决斗服务器",
+  "zh_oneliner": "这篇教程讲如何在配置不高的硬件上流畅运行 Minecraft 1.20.4 PvP 服务器，重点是 JVM 参数、精简的插件组合与干净的区域配置。",
+  "en_title": "How to Build a Lag-Free Paper 1.20.4 BoxPvP & Duels Server on Java 21",
+  "en_oneliner": "This tutorial explains how to run a smooth Minecraft 1.20.4 PvP server on modest hardware, focusing on JVM flags, a lean plugin stack, and clean region setup."
+ },
+ "https://dev.to/ashenvex/i-built-a-60-second-three-character-game-scene-with-ai-voices-the-pipeline-you-can-copy-117o": {
+  "zh_title": "我用 AI 语音做了一个 60 秒三人游戏场景——这套流水线你可以直接抄",
+  "zh_oneliner": "作者用三名角色、八句带导演意图的台词和音乐床做了一段 60 秒场景，实测 AI 语音到底能不能撑起真正的游戏对话。",
+  "en_title": "I built a 60-second, three-character game scene with AI voices — the pipeline you can copy",
+  "en_oneliner": "The author built a 60-second scene with three characters, eight directed lines, and a music bed to test whether AI voices can carry real game dialogue."
+ },
+ "https://dev.to/eric_dev735/i-gave-my-to-do-list-an-hp-bar-7-rules-that-kept-it-fair-433g": {
+  "zh_title": "我给待办清单加了血条：让它保持公平的 7 条规则",
+  "zh_oneliner": "作者把真实待办清单做成浏览器 RPG 的任务日志，分享了七条规则，避免惩罚机制把习惯养成变成劝退玩家的负担。",
+  "en_title": "I Gave My To-Do List an HP Bar: 7 Rules That Kept It Fair",
+  "en_oneliner": "The author turned a real to-do list into a browser RPG quest log and shares seven rules that keep the penalty system from driving players away."
+ },
+ "https://dev.to/meshyai/moving-3d-assets-between-maya-3ds-max-zbrush-and-blender-pick-the-format-then-the-route-3m5f": {
+  "zh_title": "在 Maya、3ds Max、ZBrush 与 Blender 之间搬运 3D 资产：先选格式，再选路线",
+  "zh_oneliner": "文章梳理跨 DCC 软件搬运模型时材质变色、朝向错误、尺度失常和动画丢失等常见故障，并按格式选择给出对应的转移路线。",
+  "en_title": "Moving 3D Assets Between Maya, 3ds Max, ZBrush and Blender: Pick the Format, Then the Route",
+  "en_oneliner": "The article maps common cross-DCC transfer failures such as broken materials, wrong orientation, bad scale, and lost animation to the right format and route for each case."
+ },
+ "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america": {
+  "zh_title": "指南：假期值得入手的 50 多款 10 美元以下 Switch eShop 游戏（北美）",
+  "zh_oneliner": "这份北美区指南汇总了假期期间 10 美元以下的 Switch eShop 游戏，给想低价补库的玩家一份可直接照着挑的清单。",
+  "en_title": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
+  "en_oneliner": "This North American guide rounds up more than 50 Switch eShop games under $10 for the holidays, giving players a ready-made list for cheap backlog additions."
  }
 }
