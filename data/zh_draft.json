@@ -66130,5 +66130,35 @@
   "zh_oneliner": "讲如何用原生 JavaScript 为模拟与建造类游戏做配套计算工具，处理好预设、单位换算和默认值的取舍。",
   "en_title": "Building a Game Companion Calculator in Vanilla JS: Presets, Units and Honest Defaults",
   "en_oneliner": "How to build companion calculators for sim and builder games in vanilla JavaScript, covering presets, unit handling, and sensible defaults."
+ },
+ "https://dev.to/grindgauge/i-built-a-fan-site-for-new-roblox-games-where-every-number-has-to-cite-a-source-hk": {
+  "zh_title": "我做了一个 Roblox 新游粉丝站，要求每个数字都必须标注来源",
+  "zh_oneliner": "作者分享为爆火 Roblox 新游建数据站的经验，核心原则是所有数值都须可追溯到出处，以应对玩家首周密集查询玩法机制的需求。",
+  "en_title": "I built a fan site for new Roblox games where every number has to cite a source",
+  "en_oneliner": "The author shares building a data site for breakout Roblox games where every number must cite a source, to serve players' intense first-week searches for mechanics."
+ },
+ "https://dev.to/jollymango/building-a-sub-1mb-3d-webgl-game-in-threejs-with-procedural-web-audio-zero-mp3-files-1dnb": {
+  "zh_title": "用 Three.js 打造不到 1MB 的 3D WebGL 游戏，音频全靠程序化生成",
+  "zh_oneliner": "一篇极致瘦身实践，讲如何把浏览器 3D 游戏压到 1MB 以内并用 Web Audio 程序化合成音效，避免移动端玩家在加载阶段流失。",
+  "en_title": "Building a Sub-1MB 3D WebGL Game in Three.js with Procedural Web Audio (Zero MP3 Files)",
+  "en_oneliner": "A size-optimization walkthrough on squeezing a browser 3D game under 1MB and synthesizing audio with Web Audio to avoid losing mobile players during loading."
+ },
+ "https://dev.to/adolphchengdrgb/debugging-browser-word-games-on-iphone-safari-chrome-school-wi-fi-plus-spoiler-free-hint-design-1dhn": {
+  "zh_title": "在 iPhone Safari、Chrome 与校园 Wi-Fi 上调试浏览器文字游戏，兼谈无剧透提示设计",
+  "zh_oneliner": "作者复盘网页文字游戏在 iPhone Safari 白屏、校园网计时卡死等真实环境问题，并分享不剧透的提示系统设计思路。",
+  "en_title": "Debugging Browser Word Games on iPhone Safari, Chrome & School Wi-Fi (Plus Spoiler-Free Hint Design)",
+  "en_oneliner": "The author debugs real-world browser word-game issues like iPhone Safari blank screens and school Wi-Fi timer freezes, plus spoiler-free hint design."
+ },
+ "https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-lag-browser-memory-match-game-with-vanilla-js-12j1": {
+  "zh_title": "用原生 JS 打造零延迟的浏览器记忆配对游戏",
+  "zh_oneliner": "一篇轻量小游戏开发记录，展示如何只用原生 JavaScript 做出响应流畅、无卡顿的记忆配对玩法。",
+  "en_title": "Building a Zero-Lag Browser Memory Match Game with Vanilla JS",
+  "en_oneliner": "A lightweight build log showing how to make a responsive, lag-free memory match game using only vanilla JavaScript."
+ },
+ "https://dev.to/zhen_liu_fb8e6b298e45efce/why-a-swipe-can-look-like-a-tap-in-a-canvas-game-2b52": {
+  "zh_title": "为什么 Canvas 游戏里的滑动会被误判成点击",
+  "zh_oneliner": "一篇手势识别踩坑记录，指出只比较起止坐标的点击检测会把快速滑出又滑回的滑动误判为点击，并给出更稳妥的判断方法。",
+  "en_title": "Why a swipe can look like a tap in a canvas game",
+  "en_oneliner": "A gesture-detection pitfall note explaining how tap detectors comparing only start and end points misread fast out-and-back swipes, with a more robust approach."
  }
 }
