@@ -66832,5 +66832,47 @@
   "zh_oneliner": "文章区分两类常被混为一谈的提示，指出一种改变解题思路，另一种直接给出答案，混用会浪费关卡设计的用意。",
   "en_title": "A Hint and a Spoiler Are Not the Same Thing",
   "en_oneliner": "The piece distinguishes two kinds of hints often lumped together, noting that one changes how you approach a puzzle while the other hands you the answer."
+ },
+ "https://dev.to/flikgai/openais-72-hour-astra-worlds-challenge-calls-for-playable-worlds-built-with-gpt-63-astra-19fa": {
+  "zh_title": "OpenAI 72 小时 Astra Worlds 挑战：用 GPT-6.3 Astra 打造可玩的世界",
+  "zh_oneliner": "OpenAI 发起限时三天的创作挑战，邀请开发者借助 GPT-6.3 Astra 快速做出能实际游玩的虚拟世界。",
+  "en_title": "OpenAI's 72-Hour Astra Worlds Challenge Calls for Playable Worlds Built with GPT-6.3 Astra",
+  "en_oneliner": "OpenAI has launched a three-day challenge inviting developers to use GPT-6.3 Astra to quickly build virtual worlds that can actually be played."
+ },
+ "https://dev.to/chillislandgames/hello-from-chill-island-games-4n8o": {
+  "zh_title": "来自 Chill Island Games 的自我介绍",
+  "zh_oneliner": "一家专注增量游戏的独立小团队介绍自己如何从近乎一无所有起步、靠系统滚雪球撑起玩法。",
+  "en_title": "Hello from Chill Island Games",
+  "en_oneliner": "A small indie team focused on incremental games introduces how it builds gameplay around starting from almost nothing and letting systems snowball."
+ },
+ "https://dev.to/rileyfastdigital/hitstop-in-godot-4-pairing-a-freeze-frame-with-screen-shake-and-knockback-copy-paste-gdscript-2m9f": {
+  "zh_title": "Godot 4 顿帧打击感：定格、震屏与击退的组合实现（附可直接用的 GDScript）",
+  "zh_oneliner": "教程演示如何把短暂定格、屏幕震动和击退叠在同一帧，让动作游戏的命中反馈真正有分量。",
+  "en_title": "Hitstop in Godot 4: Pairing a Freeze-Frame with Screen Shake and Knockback (Copy-Paste GDScript)",
+  "en_oneliner": "This tutorial shows how to stack a brief freeze-frame, screen shake and knockback on the same frame so hits in an action game truly land."
+ },
+ "https://dev.to/hoko_games_02c7ae7ddd3db3/optimizing-image-transformations-and-category-pagination-for-a-nextjs-game-portal-2f2c": {
+  "zh_title": "优化 Next.js 游戏门户的图片变换与分类分页",
+  "zh_oneliner": "运营大型浏览器游戏目录的团队分享如何靠复用缓存图片尺寸等小改动同时压低加载耗时与云成本。",
+  "en_title": "Optimizing Image Transformations and Category Pagination for a Next.js Game Portal",
+  "en_oneliner": "A team running a large browser-game catalog shares how small changes such as reusing cached image sizes cut both load times and cloud costs."
+ },
+ "https://www.yystv.cn/p/14794": {
+  "zh_title": "影响了无数游戏的《双峰》，终于要出官方游戏了",
+  "zh_oneliner": "文章回顾大卫·林奇与《双峰》对众多游戏创作者的深远影响，并介绍这部剧集终于迎来官方游戏改编。",
+  "en_title": "Twin Peaks, Which Influenced Countless Games, Is Finally Getting an Official Game",
+  "en_oneliner": "The piece looks back at David Lynch and Twin Peaks' deep influence on many game creators and introduces the series' long-awaited official game adaptation."
+ },
+ "https://www.blendernation.com/2026/12/20/blenda-4d-1-0-released-free-motion-design-add-on-adds-particles-dynamics-and-volumes": {
+  "zh_title": "Blenda 4D 1.0 发布：免费动态设计插件新增粒子、动力学与体积",
+  "zh_oneliner": "这款免费开源插件为 Blender 5.2 及更新版本带来动态设计工作流，1.0 版是其首发以来最大的一次更新。",
+  "en_title": "Blenda 4D 1.0 Released: Free Motion Design Add-on Adds Particles, Dynamics and Volumes",
+  "en_oneliner": "This free open-source add-on brings a motion-design workflow to Blender 5.2 and later, with version 1.0 its biggest update since launch."
+ },
+ "https://gamedevjs.com/news/playcanvas-engine-v3-roadmap": {
+  "zh_title": "PlayCanvas 想在 Engine V3 里改什么",
+  "zh_oneliner": "PlayCanvas 公布 Engine V3 路线图，方向包括更小的打包体积、可选的资源加载器和可参与贡献的迁移示例。",
+  "en_title": "What PlayCanvas wants to change in Engine V3",
+  "en_oneliner": "PlayCanvas has shared its Engine V3 roadmap, covering smaller bundles, optional asset loaders and migration examples developers can contribute to."
  }
 }
