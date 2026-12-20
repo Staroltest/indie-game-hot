@@ -213,7 +213,7 @@
   ],
   "history_days": 30,
   "hot_days": 7,
-  "hot_per_source_max": 4,
+  "hot_per_source_max": 3,
   "hot_top": 20,
   "noise_keyword_floor": -25,
   "noise_keyword_penalty": -10,
@@ -300,7 +300,9 @@
    "holiday sale",
    "值得关注的游戏",
    "党委",
-   "global livestreams"
+   "global livestreams",
+   "一周游戏汇",
+   "witcher"
   ],
   "recency": [
    {
