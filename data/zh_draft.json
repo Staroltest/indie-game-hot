@@ -66106,5 +66106,29 @@
   "zh_oneliner": "开发者分享一款免费无广告的词汇自走棋游戏的移动端适配经验，涵盖 WKWebView 音频恢复、界面尺寸钳制和零后端家长汇总的设计。",
   "en_title": "Scaling a Phaser 3 + Capacitor Word Autobattler to 44 Lessons: WKWebView Audio Resume, 568dp Clamping, and a Zero-Backend Parent Summary",
   "en_oneliner": "A developer shares mobile adaptation lessons from a free, ad-free vocabulary autobattler, covering WKWebView audio resume, layout clamping, and a zero-backend parent summary."
+ },
+ "https://dev.to/chloe_helmcut/from-galatea-silent-interactive-stories-to-voiced-2-am-chapters-a-2026-reader-comparison-4jil": {
+  "zh_title": "从 Galatea 与无声互动故事到带配音的深夜章节：2026 年阅读体验对比",
+  "zh_oneliner": "对比 Galatea 等平台的暗黑言情互动阅读体验，讨论无声文本与配音章节在沉浸感上的差异。",
+  "en_title": "From Galatea & Silent Interactive Stories to Voiced 2 AM Chapters: A 2026 Reader Comparison",
+  "en_oneliner": "A comparison of dark-romance interactive reading on platforms like Galatea, weighing silent text against voiced chapters for immersion."
+ },
+ "https://dev.to/rileyfastdigital/building-a-clean-finite-state-machine-in-godot-4-no-spaghetti-player-scripts-3alp": {
+  "zh_title": "在 Godot 4 里构建干净的有限状态机（告别意大利面式玩家脚本）",
+  "zh_oneliner": "用节点式有限状态机拆分 Godot 玩家控制器的状态逻辑，避免 _physics_process 里布尔标记越堆越乱。",
+  "en_title": "Building a Clean Finite State Machine in Godot 4 (No Spaghetti Player Scripts)",
+  "en_oneliner": "A node-based finite state machine splits Godot player-controller states cleanly, avoiding a tangle of boolean flags in _physics_process."
+ },
+ "https://dev.to/rileyfastdigital/godot-4-save-system-in-40-lines-of-gdscript-json-encrypted-slots-auto-save-4676": {
+  "zh_title": "40 行 GDScript 实现 Godot 4 存档系统：JSON、加密槽位与自动存档",
+  "zh_oneliner": "用一个小型 SaveManager 自动加载单例实现多槽位存档，兼顾 JSON 存储、加密与文件损坏防护。",
+  "en_title": "Godot 4 Save System in 40 Lines of GDScript: JSON, Encrypted Slots & Auto-Save",
+  "en_oneliner": "A compact SaveManager autoload handles multi-slot Godot saves with JSON storage, encryption, and protection against corrupted files."
+ },
+ "https://dev.to/byte2046/building-a-game-companion-calculator-in-vanilla-js-presets-units-and-honest-defaults-42ai": {
+  "zh_title": "用原生 JS 构建游戏辅助计算器：预设、单位与诚实的默认值",
+  "zh_oneliner": "讲如何用原生 JavaScript 为模拟与建造类游戏做配套计算工具，处理好预设、单位换算和默认值的取舍。",
+  "en_title": "Building a Game Companion Calculator in Vanilla JS: Presets, Units and Honest Defaults",
+  "en_oneliner": "How to build companion calculators for sim and builder games in vanilla JavaScript, covering presets, unit handling, and sensible defaults."
  }
 }
