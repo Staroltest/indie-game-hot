@@ -66460,5 +66460,59 @@
   "zh_oneliner": "团队分享了为可长期离线使用的 Windows 编辑器添加可选版本检查的做法，让用户能得知新版本发布。",
   "en_title": "How we added optional update checks to an offline visual novel editor",
   "en_oneliner": "The team shares how they added an optional version check to a Windows editor that can be used offline indefinitely, so users can learn about new releases."
+ },
+ "https://www.rockpapershotgun.com/the-sunday-papers-841": {
+  "zh_title": "周日读报",
+  "zh_oneliner": "Rock Paper Shotgun 的周末荐读专栏，汇总本周值得一读的游戏相关文章，适合开发者快速扫一遍行业话题。",
+  "en_title": "The Sunday Papers",
+  "en_oneliner": "Rock Paper Shotgun's weekend reading column rounds up the week's worthwhile game-related articles, a quick scan of industry topics for developers."
+ },
+ "https://dev.to/lengxuehx/printing-a-daily-puzzle-without-leaking-tomorrows-answers-2f51": {
+  "zh_title": "打印每日谜题，又不泄露明天的答案",
+  "zh_oneliner": "作者介绍 Word Chain Daily 的设计：七词链条给出首尾、玩家补中间五词，并探讨纸质版如何避免提前暴露后续答案。",
+  "en_title": "Printing a daily puzzle without leaking tomorrow's answers",
+  "en_oneliner": "The author explains Word Chain Daily, a seven-word chain where players fill in the middle five, and how a print version can avoid exposing upcoming answers early."
+ },
+ "https://dev.to/motionclerk/we-had-gpt-63-astra-test-our-auto-face-rig-it-gave-us-35-stars-3e3j": {
+  "zh_title": "让 GPT-6.3 Astra 测我们的自动面部绑定，只给了 3.5 星",
+  "zh_oneliner": "Motion Clerk 团队用 GPT-6.3 Astra 检验其浏览器端人形 GLB 自动绑定（含面部）的特写效果，并分享评测结果与暴露的问题。",
+  "en_title": "We Had GPT-6.3 Astra Test Our Auto Face Rig. It Gave Us 3.5 Stars.",
+  "en_oneliner": "The Motion Clerk team used GPT-6.3 Astra to test close-ups of its browser-based auto-rigging for humanoid GLB characters, face included, and shares the verdict and the problems it exposed."
+ },
+ "https://dev.to/laconicleon/test-repeated-letter-feedback-with-a-finite-oracle-kfa": {
+  "zh_title": "用有限预言机测试重复字母的反馈逻辑",
+  "zh_oneliner": "文章指出猜词游戏里只判断字母是否出现会误导玩家，并给出用有限预言机验证重复字母反馈是否正确的测试方法。",
+  "en_title": "Test repeated-letter feedback with a finite oracle",
+  "en_oneliner": "The post argues that merely checking whether a guessed letter appears can mislead players in word games, and shows how to verify repeated-letter feedback with a finite oracle."
+ },
+ "https://dev.to/crawlslim_dev/tileforge-autotiles-47-tile-blob-e-normal-maps-2d-no-navegador-21dg": {
+  "zh_title": "TileForge：在浏览器里生成 47 格 Blob 自动图块与 2D 法线贴图",
+  "zh_oneliner": "作者演示如何在浏览器中生成 47 格 Blob 自动图块和 2D 法线贴图，并解释八邻居组合如何收敛到这套图块集。",
+  "en_title": "TileForge: autotiles 47-Tile Blob e normal maps 2D no navegador",
+  "en_oneliner": "The author shows how to generate 47-tile Blob autotiles and 2D normal maps in the browser, and how eight-neighbor combinations reduce to that tile set."
+ },
+ "https://dev.to/crawlslim_dev/tileforge-bitmasking-de-autotiles-47-tile-blob-y-generacion-en-el-navegador-5eie": {
+  "zh_title": "TileForge：47 格 Blob 自动图块的位掩码与浏览器生成",
+  "zh_oneliner": "文章讲解 2D 地形常用的 47 格 Blob 自动图块如何用八邻居位掩码判定，并演示在浏览器里直接生成。",
+  "en_title": "TileForge: bitmasking de autotiles 47-Tile Blob y generación en el navegador",
+  "en_oneliner": "The post explains how the 47-tile Blob autotile format common in 2D terrain uses eight-neighbor bitmasking, and demonstrates generating it directly in the browser."
+ },
+ "https://dev.to/treamz/a-detective-game-where-a-hunch-doesnt-count-how-tipline-scores-evidence-4enm": {
+  "zh_title": "一款直觉不算数的侦探游戏：Tipline 如何给证据打分",
+  "zh_oneliner": "Tipline 是 iPhone 侦探游戏，核心规则是没钉住的线索不算数，玩家在小镇举报热线当志愿者，靠把证据逐条钉实来推进推理。",
+  "en_title": "A detective game where a hunch doesn't count: how Tipline scores evidence",
+  "en_oneliner": "Tipline is an iPhone detective game built on one rule: a clue counts for nothing until you pin it down, as you volunteer on a small-town tip line and build your case evidence by evidence."
+ },
+ "https://www.nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best": {
+  "zh_title": "投票：哪款《洛克人 5》盒绘最好看？",
+  "zh_oneliner": "Nintendo Life 的盒绘对决专栏本期比较《洛克人 5》各地区盒绘，邀读者投票选出最佳版本。",
+  "en_title": "Poll: Which Mega Man 5 Box Art Is The Best?",
+  "en_oneliner": "Nintendo Life's Box Art Brawl compares the regional Mega Man 5 covers this round and invites readers to vote for the best one."
+ },
+ "https://www.yystv.cn/p/14791": {
+  "zh_title": "98%好评的“知识类银河城”，专治玩家思维惯性",
+  "zh_oneliner": "文章借《动物井》《Öoo》等作品拆解“知识类银河城”：进度锁从新能力变成对机制的理解，专破玩家的思维惯性。",
+  "en_title": "The 98%-rated 'knowledge Metroidvania' that cures players' mental ruts",
+  "en_oneliner": "Using Animal Well, Öoo and others, the piece breaks down the 'knowledge Metroidvania', where progress is locked not by new abilities but by understanding the mechanics, breaking players out of mental ruts."
  }
 }
