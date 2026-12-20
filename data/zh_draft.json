@@ -66232,5 +66232,23 @@
   "zh_oneliner": "文章拆解高奇幻策略 RPG《叙世沙》的三人混抽牌库、双天赋分支与商店选牌等肉鸽卡牌构筑系统。",
   "en_title": "Narrative Sands gameplay breakdown: three-character mixed draws and dual-talent builds",
   "en_oneliner": "The article breaks down the high-fantasy strategy RPG's roguelike deck-building systems, from three-character mixed draw piles to dual talent branches and shop card picks."
+ },
+ "https://dev.to/crawlslim_dev/3dmoderukara8fang-xiang-dotutohui-supuraitotofa-xian-matupuwoburauzadakedebeikusurushi-jian-wakuhurogodot-4-unitydui-ying--1146": {
+  "zh_title": "从3D模型在浏览器里烘焙8方向像素精灵与法线贴图的实战工作流（支持 Godot 4 / Unity）",
+  "zh_oneliner": "教程演示如何只用浏览器把3D模型烘焙成8方向像素精灵和法线贴图，省去逐帧手绘多方向动画的繁重工作，适用于俯视角与等距视角独立游戏。",
+  "en_title": "Practical workflow for baking 8-direction pixel-art sprites and normal maps from 3D models entirely in the browser (Godot 4 / Unity)",
+  "en_oneliner": "A tutorial showing how to bake 3D models into 8-direction pixel-art sprites and normal maps entirely in the browser, avoiding the heavy work of hand-drawing multi-direction animation frame by frame for top-down and isometric indie games."
+ },
+ "https://dev.to/peter_shi/how-i-built-a-cozy-no-gore-3d-clay-cat-puzzle-game-web-13-mb-android-twa-1432": {
+  "zh_title": "我如何做了一款温馨无血腥的3D黏土猫咪解谜游戏（网页版 + 1.3 MB Android TWA）",
+  "zh_oneliner": "开发者分享把热门切块解谜玩法改造成温馨黏土猫咪主题的过程，并将游戏打包为网页版和仅1.3 MB的 Android TWA 应用。",
+  "en_title": "How I Built a Cozy, No-Gore 3D Clay Cat Puzzle Game (Web + 1.3 MB Android TWA)",
+  "en_oneliner": "A developer shares how they reworked a viral block-cutting puzzle mechanic into a cozy clay-cat theme and packaged the game for the web and as a 1.3 MB Android TWA app."
+ },
+ "https://dev.to/ayush_sharma_80c92c9322d8/poker-face-a-poker-dealer-that-cant-see-your-card-so-it-reads-your-pulse-5blp": {
+  "zh_title": "Poker Face：看不见你的牌、改读你脉搏的扑克庄家",
+  "zh_oneliner": "这款单牌扑克游戏里的庄家看不到玩家的牌，转而通过 Presage SmartSpectra SDK 观察玩家的生理反应来判断虚张声势。",
+  "en_title": "Poker Face: a poker dealer that can't see your card, so it reads your pulse",
+  "en_oneliner": "In this one-card poker game, the dealer cannot see the player's card and instead uses the Presage SmartSpectra SDK to watch the player's physiological reactions for signs of bluffing."
  }
 }
