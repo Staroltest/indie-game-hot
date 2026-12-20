@@ -66580,5 +66580,47 @@
   "zh_oneliner": "RGG Studio 负责人横山昌义就此前关于女性玩家的言论致歉，同时重申系列的目标受众定位不变。",
   "en_title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
   "en_oneliner": "RGG Studio head Masayoshi Yokoyama apologised for his comments about female players while reaffirming the series' target audience."
+ },
+ "https://www.eurogamer.net/queens-domain-500000-copies-sold": {
+  "zh_title": "两人独立团队新作 Queen's Domain 不到两个月卖出 50 万份",
+  "zh_oneliner": "Freshly Baked Games 的复古奇幻动作 RPG 上市不到两个月销量突破 50 万份，小团队爆款的发行节奏值得独立开发者参考。",
+  "en_title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+  "en_oneliner": "Freshly Baked Games' retro-fantasy action RPG passed 500,000 copies in under two months, a launch pace worth studying for small indie teams."
+ },
+ "https://dev.to/jack_song_638b02c614b3d97/scaling-a-1004-prompt-consensus-survey-game-in-vanilla-js-length-guarded-typo-matching-2x-37jg": {
+  "zh_title": "用原生 JS 扩展 1004 道共识调查题游戏：容错匹配、双倍信心下注与双人异步同步",
+  "zh_oneliner": "作者复盘 CrowdGuess 在手机限时输入场景下的容错判定、计分公式与双人异步同步设计，适合做轻量多人答题玩法的开发者借鉴。",
+  "en_title": "Scaling a 1,004-Prompt Consensus Survey Game in Vanilla JS: Length-Guarded Typo Matching, 2x Confidence Bet Math, and Async 2-Player Mind-Meld Sync",
+  "en_oneliner": "The author breaks down CrowdGuess's typo-tolerant matching, scoring math, and async two-player sync for timed phone input, a useful reference for lightweight multiplayer quiz games."
+ },
+ "https://dev.to/0xaasis/deepkey-dungeon-a-game-that-keeps-your-agent-playing-45ej": {
+  "zh_title": "Deepkey Dungeon：一款让 AI 智能体持续游玩的游戏",
+  "zh_oneliner": "这篇 OpenClaw Challenge 参赛记录介绍了让智能体自主推进地牢探索的玩法与实现，并附有演示与开源仓库。",
+  "en_title": "Deepkey Dungeon: a game that keeps your agent playing",
+  "en_oneliner": "This OpenClaw Challenge entry shows how an agent keeps exploring a dungeon on its own, with a playable demo and open-source repo included."
+ },
+ "https://dev.to/gogashare/skirt-cloth-clipping-is-a-constraint-problem-not-a-push-out-problem-an-sdf-reproduction-plan-for-k71": {
+  "zh_title": "裙摆布料穿模是约束问题而非推出问题：UE5 的 SDF 复现方案",
+  "zh_oneliner": "文章提出用基于真实网格的有符号距离场约束布料粒子，避免裙摆穿过腿部，为 UE5 角色布料模拟提供另一条思路。",
+  "en_title": "Skirt cloth clipping is a constraint problem, not a push-out problem: an SDF reproduction plan for UE5",
+  "en_oneliner": "The post proposes constraining cloth particles with a signed distance field from the actual mesh to stop skirts clipping through legs in UE5."
+ },
+ "https://dev.to/gogashare/ai-pixel-art-isnt-pixel-art-yet-fixing-it-with-palette-quantization-and-grid-detection-29pn": {
+  "zh_title": "AI 生成的“像素画”还不算像素画：用调色板量化和网格检测来修复",
+  "zh_oneliner": "针对 AI 图像放大后像素边缘模糊、格子不等宽的问题，作者用调色板量化与网格检测把它整理成可直接进游戏的素材。",
+  "en_title": "AI 'Pixel Art' Isn't Pixel Art Yet — Fixing It with Palette Quantization and Grid Detection",
+  "en_oneliner": "For AI images whose pixel edges blur and grid cells vary in width, the author uses palette quantization and grid detection to turn them into game-ready assets."
+ },
+ "https://dev.to/instant_games/keeping-an-html5-canvas-sharp-on-high-dpi-phones-5pg": {
+  "zh_title": "让 HTML5 Canvas 在高 DPI 手机上保持清晰",
+  "zh_oneliner": "文章解释 Canvas 在高分屏手机上被拉伸变糊的原因，并给出保持画面锐利的尺寸与缩放处理方法。",
+  "en_title": "Keeping an HTML5 Canvas Sharp on High DPI Phones",
+  "en_oneliner": "The post explains why Canvas gets stretched and blurry on high-DPI phones and how to size and scale it to stay sharp."
+ },
+ "https://gamedev.net/blogs/entry/2298874-two-clues-one-click-too-close": {
+  "zh_title": "两条线索，一次点得太近的点击",
+  "zh_oneliner": "开发者以侦探游戏 Case 17 的红丝带与账本互动为例，记录线索触发距离过近带来的交互设计问题。",
+  "en_title": "Two clues, one click too close",
+  "en_oneliner": "Using a red ribbon and ledger interaction in the detective game Case 17, the developer notes the design problems when clue triggers sit too close together."
  }
 }
