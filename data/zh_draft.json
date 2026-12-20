@@ -67108,5 +67108,23 @@
   "zh_oneliner": "一位独立开发者坦言自己的竞速与解谜游戏至今只有自己玩过，并谈到在没有测试玩家基础时做游戏的处境。",
   "en_title": "Close, but no playtester",
   "en_oneliner": "An independent developer admits they are still the only person who has played their racing and puzzle games, and reflects on building without a playtester base."
+ },
+ "https://dev.to/maria_lise_c703a0ac28a32c/4-client-side-image-webgl-bugs-converting-photos-into-opengldirectx-normal-maps-49kg": {
+  "zh_title": "把照片转成 OpenGL/DirectX 法线贴图时遇到的 4 个客户端图像与 WebGL 问题",
+  "zh_oneliner": "作者复盘在浏览器端把高度图、材质照片和像素精灵转成切线空间法线贴图时踩到的四类坑，适合做 Web 图像工具或着色器管线时避雷。",
+  "en_title": "4 Client-Side Image & WebGL Bugs Converting Photos into OpenGL/DirectX Normal Maps",
+  "en_oneliner": "A post-mortem of four pitfalls hit while converting height maps, material photos, and pixel sprites into tangent-space normal maps in the browser, useful if you build web image tools or shader pipelines."
+ },
+ "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with": {
+  "zh_title": "《巫师4》总监谈 Ciri 与新角色 Zayin 并肩作战的画面：承诺背后是人们身上的光与希望",
+  "zh_oneliner": "《巫师4》总监解释了预告中 Ciri 与新人 Zayin 同框作战的意味，称那一幕寄托了对所处人群仍有光亮与希望的表达。",
+  "en_title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+  "en_oneliner": "The Witcher 4 director explains the trailer shot of Ciri fighting beside newcomer Zayin as a statement that there is still light and hope in the people around them."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-now-the-community-decides-what-we-build-next-2okl": {
+  "zh_title": "Flux Rec 现已上线——接下来做什么由社区决定",
+  "zh_oneliner": "免费的粉丝自制 Rec Room 复活项目 Flux Rec 已发布，团队表示后续开发方向将交给玩家社区来投票决定。",
+  "en_title": "Flux Rec is OUT NOW — now the community decides what we build next",
+  "en_oneliner": "Flux Rec, a free fan-made revival of Rec Room, is now out, and the team says the community will decide what gets built next."
  }
 }
