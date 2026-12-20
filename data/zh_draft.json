@@ -66712,5 +66712,17 @@
   "zh_oneliner": "这份北美区指南汇总了假期期间 10 美元以下的 Switch eShop 游戏，给想低价补库的玩家一份可直接照着挑的清单。",
   "en_title": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
   "en_oneliner": "This North American guide rounds up more than 50 Switch eShop games under $10 for the holidays, giving players a ready-made list for cheap backlog additions."
+ },
+ "https://dev.to/iv9_tk_lonestar_arena/commanding-6v6-titan-battles-in-real-time-with-an-llm-building-a-zero-client-mod-northstar-server-198o": {
+  "zh_title": "用 LLM 实时指挥 6v6 泰坦对战：打造零客户端模组的 Northstar 服务器",
+  "zh_oneliner": "一位开发者基于 Titanfall 2 的 Northstar 框架搭建专用服务器，让大模型实时读取战局并指挥泰坦小队推进、侧翼与撤退，玩家无需下载任何客户端模组即可加入。",
+  "en_title": "Commanding 6v6 Titan Battles in Real Time with an LLM — Building a Zero-Client-Mod Northstar Server",
+  "en_oneliner": "A developer built a dedicated server on Titanfall 2's Northstar framework where an LLM reads match state in real time and coordinates Titan squads through pushes, flanks and retreats, with no client mods required to join."
+ },
+ "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious": {
+  "zh_title": "《命令与征服：Renegade X》团队推出受《泰伯利亚之日》启发的免费续作，野心十足",
+  "zh_oneliner": "曾打造粉丝作品 Renegade X 的团队又免费发布了一款受《泰伯利亚之日》启发的新作，延续了把经典 RTS 世界做成第一人称对战的思路。",
+  "en_title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+  "en_oneliner": "The team behind the fan-made Renegade X has released a free follow-up inspired by Tiberian Sun, continuing its idea of turning a classic RTS world into first-person battles."
  }
 }
