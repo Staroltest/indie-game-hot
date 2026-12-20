@@ -66772,5 +66772,47 @@
   "zh_oneliner": "每日谜题 Fits or Hiss 的开发记录，把七只多格猫咪无缝塞进 5×5 纸箱，关卡生成与求解用了 MRV 位掩码算法。",
   "en_title": "Building a Daily 5x5 Cat-Packing Puzzle With an MRV Bitmask Solver and Cut-Edge Dividers",
   "en_oneliner": "A devlog for the daily puzzle Fits or Hiss, packing seven polyomino cats into a 5x5 box with an MRV bitmask solver generating and checking levels."
+ },
+ "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest": {
+  "zh_title": "《丝之歌》DLC“悲伤之海”不只是 Team Cherry 最好的 DLC，也是最容易的一部",
+  "zh_oneliner": "PC Gamer 评《空洞骑士：丝之歌》新 DLC“悲伤之海”，称其难度相对温和，是 Team Cherry 迄今完成度最高的追加内容，对独立开发者观察 DLC 难度曲线设计有参考价值。",
+  "en_title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
+  "en_oneliner": "PC Gamer reviews Silksong's new Sea of Sorrow DLC, calling it Team Cherry's most polished add-on yet with a gentler difficulty curve, a useful reference for indie developers designing DLC difficulty."
+ },
+ "https://dev.to/conflicters_370f6b7ea6f25/how-i-built-a-3d-porcelain-nose-charcoal-strip-peeler-in-threejs-0-kb-web-audio-30ka": {
+  "zh_title": "我如何用 Three.js 做了一个 3D 瓷鼻子与炭黑鼻贴撕拉小游戏，还加上 0 KB 的 Web Audio 音效",
+  "zh_oneliner": "作者复盘一款蹭热点短视频题材的网页小游戏实现：用 Three.js 做 3D 交互、不用音频文件直接合成声音，展示轻量网页游戏快速跟进流行梗的打法。",
+  "en_title": "How I Built a 3D Porcelain Nose & Charcoal Strip Peeler in Three.js + 0-KB Web Audio",
+  "en_oneliner": "A developer breaks down a lightweight web game riding a viral short-video trend, using Three.js for 3D interaction and synthesized Web Audio instead of audio files."
+ },
+ "https://dev.to/junksdriver/cheap-waving-flags-in-godot-4-one-mesh-one-shader-no-physics-bae": {
+  "zh_title": "Godot 4 里便宜的飘旗效果：一张网格、一个着色器、不用物理",
+  "zh_oneliner": "赛车游戏开发者分享低成本旗帜飘动方案，放弃布料模拟，改用单个网格加着色器实现，适合核显笔记本也能流畅运行的场景。",
+  "en_title": "Cheap waving flags in Godot 4: one mesh, one shader, no physics",
+  "en_oneliner": "A racing game developer shares a low-cost waving-flag approach that skips cloth simulation in favor of a single mesh and shader, keeping it smooth on integrated-graphics laptops."
+ },
+ "https://dev.to/yingyue/emberline-a-battletraining-bot-3o10": {
+  "zh_title": "Emberline——一个 battle.training 对战机器人",
+  "zh_oneliner": "作者介绍自己为 battle.training 竞技场写的坦克控制器 Emberline，该平台让 AI 编程代理编写 JavaScript 指挥官并在公开天梯上对战。",
+  "en_title": "Emberline — a battle.training bot",
+  "en_oneliner": "The author introduces Emberline, a tank controller for the battle.training arena where AI coding agents write JavaScript commanders and compete on a public ladder."
+ },
+ "https://dev.to/coddyrun/ailes-neuronales-507d": {
+  "zh_title": "神经之翼（Ailes Neuronales）",
+  "zh_oneliner": "一个法语小项目让 40 只小鸟在类 Flappy Bird 游戏中逐代进化，展示神经网络通过遗传演化学会玩游戏并成为对手的过程。",
+  "en_title": "Ailes Neuronales",
+  "en_oneliner": "A French project evolves 40 birds generation by generation in a Flappy Bird-like game, showing how neural networks can learn to play through genetic evolution."
+ },
+ "https://dev.to/_c2941cad89595900b11257/building-a-zero-hallucination-game-companion-web-app-before-launch-steam-api-diff-radar-ssr-data-3bc0": {
+  "zh_title": "上线前打造零幻觉游戏伴侣 Web 应用：Steam API 差异雷达、SSR 数据完整性与客户端交互地图",
+  "zh_oneliner": "AnantaTool 团队分享游戏上线前伴侣站点的工程经验，包括监控 Steam API 变更、保证服务端渲染数据准确，以及在浏览器端做交互地图。",
+  "en_title": "Building a Zero-Hallucination Game Companion Web App Before Launch: Steam API Diff Radar, SSR Data Integrity & Client-Side Interactive Maps",
+  "en_oneliner": "The AnantaTool team shares engineering notes on a pre-launch game companion site, covering Steam API change monitoring, SSR data integrity, and client-side interactive maps."
+ },
+ "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one": {
+  "zh_title": "观点：2026 年让我确信，实时昼夜循环可以滚蛋了",
+  "zh_oneliner": "Nintendo Life 作者以今年在 Switch 2 上玩生活模拟游戏的经历为例，吐槽实时昼夜循环让玩家被真实时间绑架，呼吁游戏别再把等待做成玩法。",
+  "en_title": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
+  "en_oneliner": "A Nintendo Life writer argues from a year of life sims on Switch 2 that real-time day and night cycles hold players hostage to the clock and should stop turning waiting into gameplay."
  }
 }
