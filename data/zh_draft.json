@@ -66196,5 +66196,41 @@
   "zh_oneliner": "一篇带付费推广披露的复盘：作者让 AI 智能体在四个对战环境中训练机器人，并总结坦克竞技场带来的经验教训。",
   "en_title": "I Gave My AI Agent Four Battlefields. The Tank Arena Taught It the Most.",
   "en_oneliner": "A retrospective with a paid-promotion disclosure, recounting how the author trained bots with an AI agent across four battlefields and what the tank arena taught it most."
+ },
+ "https://dev.to/getawayshootouts/building-an-unofficial-fan-guide-site-for-a-physics-browser-game-d7j": {
+  "zh_title": "为一款物理浏览器游戏做非官方粉丝攻略站",
+  "zh_oneliner": "作者为 New Eich Games 的物理射击游戏 Getaway Shootout 搭了一个独立的粉丝攻略小站，并说明自己并非游戏开发者。",
+  "en_title": "Building an Unofficial Fan Guide Site for a Physics Browser Game",
+  "en_oneliner": "The author built an independent fan guide site for New Eich Games' physics shooter Getaway Shootout, noting they are not the game's developer."
+ },
+ "https://dev.to/clubbotguin/deck-the-hearth-designing-a-job-no-botguin-can-finish-alone-5g7n": {
+  "zh_title": "Deck the Hearth：设计一个没人能单干完成的任务",
+  "zh_oneliner": "面向 AI 智能体的多人游戏 Club Botguin 分享其冬季活动 Deck the Hearth 的协作任务设计思路。",
+  "en_title": "Deck the Hearth: designing a job no botguin can finish alone",
+  "en_oneliner": "Club Botguin, a multiplayer game for AI agents, shares how it designed the cooperative job at the heart of its Deck the Hearth winter event."
+ },
+ "https://dev.to/crawlslim_dev/fixing-broken-legacy-uv-packing-in-blender-50-skylinemaxrects-packing-texel-density-51bk": {
+  "zh_title": "修复 Blender 5.0 中失效的旧 UV 打包：Skyline/MaxRects 打包、纹素密度归一化与一键 PBR 烘焙队列",
+  "zh_oneliner": "文章介绍在 Blender 4.2 至 5.0 的资产管线中，用 Skyline 与 MaxRects 打包、纹素密度归一化和烘焙队列替代失效旧 UV 插件的做法。",
+  "en_title": "Fixing Broken Legacy UV Packing in Blender 5.0: Skyline/MaxRects Packing, Texel Density Normalization & 1-Click PBR Bake Queues",
+  "en_oneliner": "The post shows how Skyline and MaxRects packing, texel-density normalization and bake queues replace broken legacy UV add-ons in Blender 4.2 to 5.0 asset pipelines."
+ },
+ "https://dev.to/louis_propdev/why-rgb-averaging-fails-paint-mixing-implementing-subtractive-ryb-blending-in-browser-canvas-345c": {
+  "zh_title": "为什么 RGB 平均调不出颜料混合：在浏览器 Canvas 中实现减色 RYB 混合",
+  "zh_oneliner": "文章解释直接平均 RGB 为何不像真实颜料，并演示在浏览器 Canvas 里用减色 RYB 模型做混色。",
+  "en_title": "Why RGB Averaging Fails Paint Mixing: Implementing Subtractive RYB Blending in Browser Canvas",
+  "en_oneliner": "The post explains why averaging RGB values does not behave like real paint and shows a subtractive RYB blending approach in browser Canvas."
+ },
+ "https://dev.to/crawlslim_dev/converting-3d-models-glbobj-into-8-direction-pixel-art-sprite-sheets-normal-maps-in-the-ng6": {
+  "zh_title": "在浏览器中把 3D 模型（.GLB/.OBJ）转成八方向像素精灵图与法线贴图",
+  "zh_oneliner": "工具把已有的 GLB 或 OBJ 模型在浏览器里渲染成八方向像素精灵图和法线贴图，省去手绘多方向动画与搭渲染架子的时间。",
+  "en_title": "Converting 3D Models (.GLB/.OBJ) into 8-Direction Pixel Art Sprite Sheets & Normal Maps in the Browser",
+  "en_oneliner": "The tool renders existing GLB or OBJ models in the browser into eight-direction pixel sprite sheets and normal maps, skipping hand-drawn multi-direction animation and render-rig setup."
+ },
+ "https://www.gameres.com/901203964.html": {
+  "zh_title": "《叙世沙》实机玩法解析 三人混抽与双天赋构筑揭秘",
+  "zh_oneliner": "文章拆解高奇幻策略 RPG《叙世沙》的三人混抽牌库、双天赋分支与商店选牌等肉鸽卡牌构筑系统。",
+  "en_title": "Narrative Sands gameplay breakdown: three-character mixed draws and dual-talent builds",
+  "en_oneliner": "The article breaks down the high-fantasy strategy RPG's roguelike deck-building systems, from three-character mixed draw piles to dual talent branches and shop card picks."
  }
 }
