@@ -66280,5 +66280,65 @@
   "zh_oneliner": "这篇开发记录用逐帧对比检验动作迁移效果：全速播放时女巫与剑客动作看似一致，定格末帧才暴露手部姿态的细微偏差。",
   "en_title": "A witch, a swordsman, and a frame-by-frame test for motion transfer",
   "en_oneliner": "This devlog uses frame-by-frame comparison to test motion transfer, showing how a witch and a swordsman look in sync at full speed until the final frozen frame reveals a subtle hand-pose drift."
+ },
+ "https://dev.to/_500c846b33d82f05e807d/fuzzy-matching-medical-answers-without-mixing-up-hypo-and-hyper-3gn7": {
+  "zh_title": "模糊匹配医疗答题，又不混淆 hypo 与 hyper",
+  "zh_oneliner": "作者分享一款限时医学答题小游戏如何处理打字容错，避免把只差一两个字母、含义却完全相反的术语判成正确答案。",
+  "en_title": "Fuzzy matching medical answers without mixing up hypo and hyper",
+  "en_oneliner": "The author explains how a timed medical quiz handles typed-answer typos without marking near-identical terms with opposite meanings as correct."
+ },
+ "https://dev.to/andystanly/origin-versus-adaptation-the-mistake-a-media-card-is-designed-to-catch-3975": {
+  "zh_title": "原作与改编之辨：一张媒体卡片专抓的认知误区",
+  "zh_oneliner": "这款解谜卡片利用人们容易把角色最出名的改编版本误认为其出身媒介的倾向，要求玩家按角色最初诞生的媒介来分类。",
+  "en_title": "Origin Versus Adaptation: The Mistake a Media Card Is Designed to Catch",
+  "en_oneliner": "This puzzle card plays on our tendency to mistake a character's best-known adaptation for their origin, asking players to classify characters by the medium they were created for."
+ },
+ "https://dev.to/klprism/a-practical-5-point-qa-checklist-for-indie-game-localization-strings-4788": {
+  "zh_title": "独立游戏本地化文本的五点实用 QA 检查清单",
+  "zh_oneliner": "清单聚焦占位符、标签与格式等最容易在文本重新导入引擎时引发崩溃的细节，帮助开发者在发布前逐项排查多语言字符串表。",
+  "en_title": "A Practical 5-Point QA Checklist for Indie Game Localization Strings",
+  "en_oneliner": "The checklist targets placeholders, tags and formatting details most likely to crash a game when localized string tables are re-imported into the engine, so developers can catch them before release."
+ },
+ "https://dev.to/crawlslim_dev/como-transformar-modelos-3d-em-sprite-sheets-pixel-art-de-8-direcoes-com-normal-maps-no-navegador-57jo": {
+  "zh_title": "在浏览器里把 3D 模型转成八方向像素精灵图并带法线贴图（Godot 4 与 Unity）",
+  "zh_oneliner": "文章介绍把简单 3D 模型烘焙成八方向像素动画的工作流，省去逐帧手绘的重复劳动，并兼顾法线贴图带来的 2D 动态光照。",
+  "en_title": "Como transformar modelos 3D em sprite sheets pixel art de 8 direções com normal maps no navegador (Godot 4 e Unity)",
+  "en_oneliner": "The post walks through baking simple 3D models into eight-direction pixel-art animation, avoiding repetitive hand-drawn frames while keeping normal maps for dynamic 2D lighting."
+ },
+ "https://dev.to/crawlslim_dev/blender-4250-shi-zhan-bi-ji-uv-da-bao-bian-ju-tie-tu-mi-du-texel-densityyu-pbr-hong-bei-qian-bi-cha-qing-dan-1pgo": {
+  "zh_title": "Blender 4.2 至 5.0+ 实战笔记：UV 打包边距、贴图密度与 PBR 烘焙前必查清单",
+  "zh_oneliner": "笔记梳理游戏模型资产在 UV 边距换算、贴图密度统一与烘焙前检查上的实用习惯，帮助开发者避免进引擎后才发现溢色或破图。",
+  "en_title": "Blender 4.2 to 5.0+ field notes: UV packing margins, texel density and a pre-bake PBR checklist",
+  "en_oneliner": "These notes cover practical habits for UV margin sizing, texel-density normalization and pre-bake checks so game assets do not reveal bleeding or broken textures only after reaching the engine."
+ },
+ "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter": {
+  "zh_title": "《Avatar Legends: The Fighting Game》新增 DLC 斗士扩充阵容",
+  "zh_oneliner": "该作 5.0 补丁将加入新角色 Tagah，并带来新 HUD 与配色，限时免费领取后转为付费 DLC。",
+  "en_title": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
+  "en_oneliner": "Patch 5.0 adds the new fighter Tagah along with a fresh HUD and alternate colours, free to claim for a limited window before becoming paid DLC."
+ },
+ "https://dev.to/jellyzap/what-i-learned-launching-a-browser-games-portal-with-600-games-and-zero-sign-ups-lic": {
+  "zh_title": "上线一个收录 600 多款游戏、免注册的浏览器游戏门户，我学到了什么",
+  "zh_oneliner": "作者复盘打造免下载、免账号的 HTML5 游戏门户的经验，核心是把玩家从打开页面到真正开玩的时间压到接近零。",
+  "en_title": "What I Learned Launching a Browser Games Portal With 600+ Games and Zero Sign-Ups",
+  "en_oneliner": "The author shares lessons from building a no-download, no-account HTML5 games portal designed to get players into a game almost instantly."
+ },
+ "https://dev.to/srtohyknwumx/my-balance-bots-fooled-me-four-times-5el3": {
+  "zh_title": "我的数值平衡机器人骗了我四次",
+  "zh_oneliner": "开发者用批量自动对局来定手游数值，却发现报表四次出错而游戏本身并无问题，逐一复盘了这些误报的成因。",
+  "en_title": "My balance bots fooled me four times",
+  "en_oneliner": "A developer who tuned a mobile game's numbers with batch-playing bots recounts four cases where the balance report was wrong even though the game itself was fine."
+ },
+ "https://dev.to/crawlslim_dev/generating-4k-seamless-pbr-textures-and-engine-ready-orm-packs-locally-in-the-browser-with-webgl2-42i3": {
+  "zh_title": "在浏览器本地用 WebGL2 生成 4K 无缝 PBR 贴图与引擎就绪的 ORM 打包",
+  "zh_oneliner": "指南讲解如何验证贴图真正无缝平铺、对齐各引擎的法线贴图约定并正确打包通道，再用浏览器本地的 WebGL2 工作流一次完成。",
+  "en_title": "Generating 4K Seamless PBR Textures and Engine-Ready ORM Packs Locally in the Browser with WebGL2",
+  "en_oneliner": "The guide covers verifying seamless tiling, matching each engine's normal-map convention and packing channels correctly, then shows a browser-local WebGL2 workflow that handles all three."
+ },
+ "https://dev.to/crawlslim_dev/du-li-you-xi-kai-fa-shi-zhan-yong-3d-mo-xing-zai-liu-lan-qi-ben-ji-zhi-chu-8-fang-xiang-xiang-su-jing-ling-tu-biao-yu-fa-xian-tie-tu-godot-4-unity-liu-cheng--2lfn": {
+  "zh_title": "独立游戏开发实战：用 3D 模型在浏览器本地直出八方向像素精灵图与法线贴图（Godot 4 / Unity 流程）",
+  "zh_oneliner": "文章详解把低面数 3D 模型烘焙成八方向像素精灵图的关键设置，包括格线分辨率、抖动调色与法线贴图同步输出，适配 Godot 4 与 Unity 的 2D 光照。",
+  "en_title": "Indie game development in practice: baking 8-direction pixel sprite sheets and normal maps from 3D models locally in the browser (Godot 4 / Unity workflow)",
+  "en_oneliner": "The post details the key settings for baking low-poly 3D models into eight-direction pixel sprite sheets, from grid resolution and dithered palettes to synced normal maps for 2D lighting in Godot 4 and Unity."
  }
 }
