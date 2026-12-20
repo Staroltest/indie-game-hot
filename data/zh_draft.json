@@ -66994,5 +66994,35 @@
   "zh_oneliner": "地图渲染架构系列收官篇，讲 GPU 实例化森林、批量生成的 3D 城市，以及由数据驱动的季节雪线表现。",
   "en_title": "Tech Dev Diary #03: 200,000 GPU-Instanced Forests, 1,860 Cultural 3D Cities & Data-Driven Seasonal Snowlines",
   "en_oneliner": "The closing part of the map rendering series covers GPU-instanced forests, batch-generated 3D cities, and data-driven seasonal snowlines."
+ },
+ "https://dev.to/inkandchoice/we-built-an-ai-game-for-horror-fans-romance-readers-showed-up-instead-2fcd": {
+  "zh_title": "我们为恐怖粉丝做了 AI 游戏，来的却是言情读者",
+  "zh_oneliner": "一款 LLM 驱动的文字游戏原本主打恐怖、奇幻与侦探题材，结果真正留住玩家的却是当初只当陪衬的言情内容，作者复盘了题材权重与真实受众错位的教训。",
+  "en_title": "We built an AI game for horror fans. Romance readers showed up instead",
+  "en_oneliner": "An LLM-driven text game weighted toward horror, fantasy, and detective stories found its real audience in the romance content that was originally an afterthought, prompting a rethink of genre weighting versus actual player demand."
+ },
+ "https://dev.to/youngjae_lee_8f1bb0f8ded9/five-days-to-christmas-the-gift-i-can-send-from-my-couch-3a0g": {
+  "zh_title": "圣诞前五天：坐在沙发上就能送出的礼物",
+  "zh_oneliner": "作者算了一笔家庭圣诞送礼的账，主机、年费会员与配件叠加后远超预算，并分享了自己更省心省钱的送礼选择。",
+  "en_title": "Five days to Christmas: the gift I can send from my couch",
+  "en_oneliner": "The author tallies how a discounted console plus a yearly pass and accessories blows past family gift budgets, and shares a simpler, cheaper alternative to send instead."
+ },
+ "https://dev.to/crawlslim_dev/du-li-kai-fa-de-su-cai-yu-wen-jian-liu-cheng-zheng-li-cong-you-xi-su-cai-sheng-cheng-dao-llm-wen-jian-jie-xi-ci-mai-duan-bu-bang-yue-fei-4mpm": {
+  "zh_title": "独立开发的素材与文件流程整理：从游戏素材生成到 LLM 文件解析，一次买断不绑月费",
+  "zh_oneliner": "作者整理了独立开发中素材转档、网页清洗、PDF 表格拆解等前置工序的工具流程，主打一次买断、不用订阅月费。",
+  "en_title": "Indie asset and document workflows: from game asset generation to LLM document parsing, one-time purchase with no subscription",
+  "en_oneliner": "A roundup of tools and workflows for the prep work around indie development, from asset conversion and web page cleanup to PDF table extraction, favoring one-time purchases over monthly subscriptions."
+ },
+ "https://dev.to/inkandchoice/we-measured-what-compression-does-to-story-memory-blind-frozen-audited-in-public-the-3nn9": {
+  "zh_title": "我们公开盲测了压缩对故事记忆的影响：最先死掉的是指令",
+  "zh_oneliner": "针对生成式小说依赖滚动摘要的做法，作者用盲测、冻结版本与公开审计的方式测量上下文压缩的损耗，发现指令类信息最先在压缩中丢失。",
+  "en_title": "We measured what compression does to story memory — blind, frozen, audited in public. The instructions die first.",
+  "en_oneliner": "Using blind tests, frozen versions, and a public audit, the author measures how context compression degrades the rolling summaries behind generative fiction, finding that instructions are the first thing lost."
+ },
+ "https://dev.to/mirai55721/building-name-dot-arena-a-browser-card-battler-where-names-become-cards-2lef": {
+  "zh_title": "开发 Name Dot Arena：名字变成卡牌的浏览器卡牌对战游戏",
+  "zh_oneliner": "开发者介绍了一款免费的日式像素风浏览器卡牌对战游戏 Name Dot Arena，玩家的名字本身会变成卡牌，无需安装或注册即可游玩。",
+  "en_title": "Building Name Dot Arena: a browser card battler where names become cards",
+  "en_oneliner": "A developer introduces Name Dot Arena, a free Japanese pixel-art browser card battler where player names become the cards, playable with no installation or account."
  }
 }
