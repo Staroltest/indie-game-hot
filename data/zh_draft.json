@@ -66184,5 +66184,17 @@
   "zh_oneliner": "作者复盘 UE5 交通系统的性能改造：放弃逐车用标准移动组件和频繁寻路，换更轻量的方案后三百多辆 AI 车也能稳定六十帧。",
   "en_title": "How I got 300+ AI cars running at 60 FPS in Unreal Engine 5",
   "en_oneliner": "A performance retrospective on a UE5 traffic system: dropping per-car standard movement components and frequent pathfinding for a lighter approach let over 300 AI cars hold a stable 60 FPS."
+ },
+ "https://dev.to/malbolged/i-built-audio-stories-you-play-with-your-body-turn-toward-a-sound-hold-your-breath-close-your-3fl8": {
+  "zh_title": "我做了用身体来玩的音频故事：转向声音、屏住呼吸、闭眼聆听",
+  "zh_oneliner": "开发者分享 Pulse Fiction：一款以身体为控制器的故事引擎，玩家靠转向声源、屏息等身体动作推进叙事，是 Presage SmartSpectra SDK 挑战赛的参赛作品。",
+  "en_title": "I built audio stories you play with your body. Turn toward a sound, hold your breath, close your eyes and listen",
+  "en_oneliner": "A developer shares Pulse Fiction, a story engine where your body is the controller and actions like turning toward a sound or holding your breath advance the narrative, built for the Presage SmartSpectra SDK Challenge."
+ },
+ "https://dev.to/ashuo-rose-26/i-gave-my-ai-agent-four-battlefields-the-tank-arena-taught-it-the-most-130": {
+  "zh_title": "我给 AI 智能体四个战场，坦克竞技场教会它的最多",
+  "zh_oneliner": "一篇带付费推广披露的复盘：作者让 AI 智能体在四个对战环境中训练机器人，并总结坦克竞技场带来的经验教训。",
+  "en_title": "I Gave My AI Agent Four Battlefields. The Tank Arena Taught It the Most.",
+  "en_oneliner": "A retrospective with a paid-promotion disclosure, recounting how the author trained bots with an AI agent across four battlefields and what the tank arena taught it most."
  }
 }
