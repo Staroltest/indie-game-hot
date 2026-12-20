@@ -66376,5 +66376,17 @@
   "zh_oneliner": "任天堂与 FromSoftware 公布了随《The Duskbloods》于 2027 年 3 月发售的限定版 Switch 2，本文以图集形式展示其外观。",
   "en_title": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
   "en_oneliner": "Nintendo and FromSoftware unveiled a limited-edition Switch 2 launching alongside The Duskbloods in March 2027, shown here in a gallery."
+ },
+ "https://dev.to/sohrabzia/building-highland-valley-a-3d-browser-game-with-threejs-and-ai-1k7k": {
+  "zh_title": "打造 Highland Valley：用 Three.js 和 AI 做一款 3D 浏览器游戏",
+  "zh_oneliner": "开发者分享用 Three.js 与 AI 辅助打造 3D 开放世界浏览器游戏 Highland Valley 的过程，探索即点即玩、无需安装的网页游戏形态。",
+  "en_title": "Building Highland Valley: A 3D Browser Game with Three.js and AI",
+  "en_oneliner": "A developer shares how Three.js and AI assistance shaped Highland Valley, a 3D open-world browser game built around instant, install-free play."
+ },
+ "https://dev.to/exorcaist/everyones-worried-ai-will-take-their-job-so-we-made-a-game-where-you-punch-it-hb5": {
+  "zh_title": "大家都怕 AI 抢饭碗，于是我们做了一款可以揍它的游戏",
+  "zh_oneliner": "一款把职场人对 AI 替代焦虑做成玩法的游戏，用夸张的出拳互动把不安变成笑点。",
+  "en_title": "Everyone's worried AI will take their job. So we made a game where you punch it.",
+  "en_oneliner": "A game turns workplace anxiety about AI replacement into comedy, letting players literally punch back at the thing they fear."
  }
 }
