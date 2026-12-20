@@ -66034,5 +66034,11 @@
   "zh_oneliner": "CD Projekt 与 BioWare 渊源深厚，《巫师4》总监谈到 BioWare 近年境遇时称这是行业的一大损失。",
   "en_title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
   "en_oneliner": "With CD Projekt and BioWare sharing much history, The Witcher 4's director calls BioWare's decline a major loss for the industry."
+ },
+ "https://dev.to/haseeb_mir91/i-open-sourced-project-igi-reversed-recovering-a-2000-pc-game-into-readable-c11-1d6m": {
+  "zh_title": "我开源了 Project I.G.I. Reversed：把 2000 年的 PC 游戏还原成可读的 C11 代码",
+  "zh_oneliner": "作者将 2000 年潜行射击游戏 Project I.G.I. 逆向还原为可读的 C11 源码并开源，借助 SDL2 与 OpenGL 实现跨平台运行，为老游戏保存与逆向工程提供了参考。",
+  "en_title": "I open-sourced Project I.G.I. Reversed: recovering a 2000 PC game into readable C11",
+  "en_oneliner": "The author open-sourced a reverse-engineered recovery of the 2000 stealth shooter Project I.G.I. as readable C11 code, using SDL2 and OpenGL for cross-platform play and offering a reference for game preservation and reverse engineering."
  }
 }
