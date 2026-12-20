@@ -66892,5 +66892,53 @@
   "zh_oneliner": "Noita中藏了多年的眼睛密文被AI破解引发玩家不满，这场争议也折射出硬核解谜社区对AI介入的复杂态度。",
   "en_title": "AI cracks a game cipher studied for seven years and 'takes the credit', enraging players",
   "en_oneliner": "The eye cipher hidden in Noita for years was cracked by AI, angering players and reflecting the hardcore puzzle community's complex feelings about AI involvement."
+ },
+ "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007": {
+  "zh_title": "《巫师》评测（2007）",
+  "zh_oneliner": "回顾 2007 年的《巫师》，看看这款 RPG 当年哪些设计至今仍显吃力、哪些仍值得借鉴。",
+  "en_title": "The Witcher review (2007)",
+  "en_oneliner": "A look back at the 2007 RPG The Witcher, weighing which of its design choices still feel cumbersome and which remain worth learning from."
+ },
+ "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026": {
+  "zh_title": "你心目中 2026 年的最佳游戏配乐是哪一首？",
+  "zh_oneliner": "年末盘点 2026 年的游戏音乐，邀读者选出这一年最难忘的一首曲子。",
+  "en_title": "What's your top videogame track of 2026?",
+  "en_oneliner": "A year-end look at 2026 in game music, inviting readers to pick the track that stuck with them most."
+ },
+ "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it": {
+  "zh_title": "Witch Beam 的 Wren Brier 谈《Unpacking》男友关卡的设计",
+  "zh_oneliner": "美术与游戏设计师 Wren Brier 复盘《Unpacking》里令人心碎的男友关卡，解释这个角色为何显得刻薄，以及玩法如何让玩家亲手感受到这一点。",
+  "en_title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+  "en_oneliner": "Artist and game designer Wren Brier breaks down the heartbreaking boyfriend level in Unpacking, explaining why the character comes across as a jerk and how the gameplay makes players feel it firsthand."
+ },
+ "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you": {
+  "zh_title": "《Nighthawks》：一款吸血鬼 RPG，懂得一个真正萦绕心头的任务有多珍贵",
+  "zh_oneliner": "这款吸血鬼 RPG 靠一个令人难忘的任务立住氛围，也提醒开发者支线叙事贵精不贵多。",
+  "en_title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+  "en_oneliner": "This vampire RPG builds its atmosphere around one unforgettable quest, a reminder to developers that side stories work best when quality beats quantity."
+ },
+ "https://dev.to/kaiserunix/from-a-mario-party-spark-to-a-60s-2-button-multiplayer-game-in-48h-codex-cli-threejs-canvas-53eh": {
+  "zh_title": "从《Mario Party》灵感到 48 小时做出 60 秒双键多人游戏：Codex CLI + Three.js + Canvas 性能复盘",
+  "zh_oneliner": "作者用 Codex CLI 贯穿 48 小时 AI 多人游戏 Jam 的全流程，复盘 Three.js 3D 物理与 Canvas 性能优化中的取舍。",
+  "en_title": "From a Mario Party Spark to a 60s 2-Button Multiplayer Game in 48h (Codex CLI + Three.js + Canvas Perf Postmortem)",
+  "en_oneliner": "The author used Codex CLI across a 48-hour AI multiplayer game jam, then postmortemed the trade-offs in Three.js 3D physics and Canvas performance work."
+ },
+ "https://dev.to/rileyfastdigital/godot-4-save-files-that-survive-a-crash-atomic-writes-checksums-and-backup-slots-26ni": {
+  "zh_title": "Godot 4 存档如何扛住崩溃：原子写入、校验和与备份槽",
+  "zh_oneliner": "针对写入中途崩溃导致存档损坏的问题，介绍原子写入、校验和与多备份槽组合起来的防护方案。",
+  "en_title": "Godot 4 Save Files That Survive a Crash: Atomic Writes, Checksums and Backup Slots",
+  "en_oneliner": "A practical scheme combining atomic writes, checksums and backup slots to keep Godot 4 save files intact when a crash hits mid-write."
+ },
+ "https://dev.to/flikgai/genie-4-world-model-native-audio-mid-run-steering-and-what-builders-can-try-1o7": {
+  "zh_title": "Genie 4 世界模型：原生音频、运行中转向，以及开发者能尝试什么",
+  "zh_oneliner": "Google DeepMind 的 Genie 4 能从文字或单张图片生成可实时行走的场景，本文梳理其音频与交互能力，以及开发者现在能动手尝试的方向。",
+  "en_title": "Genie 4 World Model: Native Audio, Mid-Run Steering, and What Builders Can Try",
+  "en_oneliner": "Google DeepMind's Genie 4 generates walkable scenes in real time from text or a single image; this piece covers its audio and steering features and what builders can try now."
+ },
+ "https://defold.com/2026/12/20/We-are-updating-our-Terms-of-Service-and-Privacy-Policy": {
+  "zh_title": "我们正在更新服务条款与隐私政策",
+  "zh_oneliner": "Defold 公告将更新服务条款与隐私政策以澄清含糊之处，新版将于 2027 年 1 月 19 日生效。",
+  "en_title": "We are updating our Terms of Service and Privacy Policy",
+  "en_oneliner": "Defold announces updates to its Terms of Service and Privacy Policy to clarify ambiguities, taking effect on 19 January 2027."
  }
 }
