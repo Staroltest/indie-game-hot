@@ -66160,5 +66160,29 @@
   "zh_oneliner": "一篇手势识别踩坑记录，指出只比较起止坐标的点击检测会把快速滑出又滑回的滑动误判为点击，并给出更稳妥的判断方法。",
   "en_title": "Why a swipe can look like a tap in a canvas game",
   "en_oneliner": "A gesture-detection pitfall note explaining how tap detectors comparing only start and end points misread fast out-and-back swipes, with a more robust approach."
+ },
+ "https://dev.to/supercodeide/how-we-built-a-120-fps-offline-python-turtle-engine-and-standalone-apk-exporter-on-android--1n5k": {
+  "zh_title": "在 Android 上打造 120 FPS 离线 Python turtle 引擎与独立 APK 导出器：无需 Termux 或 X11",
+  "zh_oneliner": "作者分享如何让 Python turtle 脚本在安卓手机上离线高速运行，并能直接打包成独立 APK，对做教学工具和轻量原型导出有参考价值。",
+  "en_title": "How We Built a 120 FPS Offline Python turtle Engine (and Standalone APK Exporter) on Android — Without Termux or X11",
+  "en_oneliner": "The author shares how to run Python turtle scripts offline at high frame rates on Android and package them directly as standalone APKs, a useful reference for teaching tools and lightweight prototype exporters."
+ },
+ "https://dev.to/alicia_lu/why-180-shadow-redraws-left-a-t-rex-tail-frozen-in-threejs-34nf": {
+  "zh_title": "为何 180 次阴影重绘仍让 Three.js 里的霸王龙尾巴冻住不动",
+  "zh_oneliner": "一次 Three.js 高斯泼溅场景的排障记录：旋转模型后画面只变了阴影区域，作者逐步排查深度与重绘为何没让尾巴真正动起来。",
+  "en_title": "Why 180 shadow redraws left a T-Rex tail frozen in Three.js",
+  "en_oneliner": "A debugging log from a Three.js Gaussian splatting scene where rotating the model only changed the shadow area, tracing why depth and redraws never actually moved the tail."
+ },
+ "https://dev.to/runelingo/translating-wow-forever-chat-without-alt-tabbing-building-an-in-game-chat-translator-25lj": {
+  "zh_title": "不用切窗口翻译 WoW Forever 聊天：做一个游戏内聊天翻译器",
+  "zh_oneliner": "作者为跨语言服务器的组队沟通做了一个游戏内聊天翻译工具，省去切出游戏查翻译的麻烦，思路可借鉴到联机游戏的本地化辅助功能。",
+  "en_title": "Translating WoW Forever chat without alt-tabbing: building an in-game chat translator",
+  "en_oneliner": "The author built an in-game chat translator for cross-language server play, removing the need to tab out for translations, an idea adaptable to localization aids in online games."
+ },
+ "https://dev.to/whitecubestudios/how-i-got-300-ai-cars-running-at-60-fps-in-unreal-engine-5-4e3j": {
+  "zh_title": "我如何在 Unreal Engine 5 里让 300 多辆 AI 汽车跑满 60 FPS",
+  "zh_oneliner": "作者复盘 UE5 交通系统的性能改造：放弃逐车用标准移动组件和频繁寻路，换更轻量的方案后三百多辆 AI 车也能稳定六十帧。",
+  "en_title": "How I got 300+ AI cars running at 60 FPS in Unreal Engine 5",
+  "en_oneliner": "A performance retrospective on a UE5 traffic system: dropping per-car standard movement components and frequent pathfinding for a lighter approach let over 300 AI cars hold a stable 60 FPS."
  }
 }
