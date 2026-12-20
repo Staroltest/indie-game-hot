@@ -66622,5 +66622,23 @@
   "zh_oneliner": "开发者以侦探游戏 Case 17 的红丝带与账本互动为例，记录线索触发距离过近带来的交互设计问题。",
   "en_title": "Two clues, one click too close",
   "en_oneliner": "Using a red ribbon and ledger interaction in the detective game Case 17, the developer notes the design problems when clue triggers sit too close together."
+ },
+ "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is": {
+  "zh_title": "《Megabonk》神秘作者身份揭晓：是 YouTuber DaniDev，做这款动作 roguelike 是想证明游戏走红并非靠自己的名气",
+  "zh_oneliner": "动作 roguelike《Megabonk》的匿名作者被证实为 DaniDev，为独立开发者讨论“作品本身与创作者自带流量谁更决定销量”提供了一个具体案例。",
+  "en_title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+  "en_oneliner": "The anonymous creator of action roguelike Megabonk has been confirmed as DaniDev, giving indie developers a concrete case for debating whether a game itself or its creator's existing audience drives sales."
+ },
+ "https://dev.to/copperjuniperaf8/tiny-bookshop-stocking-notes-matching-locations-to-book-genres-1p54": {
+  "zh_title": "《Tiny Bookshop》进货笔记：让经营地点与书籍类型相匹配",
+  "zh_oneliner": "一位玩家整理的非官方攻略笔记，记录在不同地点经营书店时如何按书籍类型选品，对做经营模拟与选品系统的开发者有参考价值。",
+  "en_title": "Tiny Bookshop stocking notes: matching locations to book genres",
+  "en_oneliner": "Unofficial player-compiled notes on matching book genres to shop locations in Tiny Bookshop, a useful reference for developers designing management-sim and stocking systems."
+ },
+ "https://dev.to/ashenvex/i-generated-an-82-second-game-menu-theme-from-one-prompt-the-checks-i-run-before-trusting-it-4629": {
+  "zh_title": "我用一句提示词生成了 82 秒游戏菜单主题曲：信任它之前我做的检查",
+  "zh_oneliner": "作者分享用单句提示词生成菜单主题曲后、正式采用前所做的一系列测量与检查，提醒开发者生成式音乐也需要可重复验证的质量把关。",
+  "en_title": "I generated an 82-second game menu theme from one prompt: the checks I run before trusting it",
+  "en_oneliner": "The author shares the measurements and checks run after generating a menu theme from a single prompt, a reminder that generative music still needs repeatable quality control before it ships."
  }
 }
