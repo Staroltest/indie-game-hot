@@ -67132,5 +67132,11 @@
   "zh_oneliner": "Ripo Team 推出免费的粉丝自制社交游戏 Flux Rec，主打多人房间、社交互动、内容创作与虚拟形象自定义，试图延续《Rec Room》的社区玩法。",
   "en_title": "Flux Rec is OUT NOW — a free fan-made Rec Room revival",
   "en_oneliner": "Ripo Team has launched Flux Rec, a free fan-made social game built around multiplayer rooms, socializing, creation and avatar customization, aiming to carry on the community spirit of Rec Room."
+ },
+ "https://gamedev.net/blogs/entry/2298875-designing-risk-reward-mechanics-in-a-pentomino-falling-block-game-inside-fiveblocksfall-v19": {
+  "zh_title": "在五格骨牌下落方块游戏中设计风险与回报机制：《FiveBlocksFall》v1.9 幕后",
+  "zh_oneliner": "一位独立开发者复盘其用 C++ 与 SFML 自研的五格骨牌下落方块游戏，重点拆解 v1.9 如何用风险与回报机制塑造玩家的决策张力。",
+  "en_title": "Designing Risk-Reward Mechanics in a Pentomino Falling-Block Game: Inside FiveBlocksFall v1.9",
+  "en_oneliner": "A solo developer looks back on a pentomino falling-block game built from scratch in C++ and SFML, focusing on how v1.9 uses risk-reward mechanics to shape player decisions."
  }
 }
