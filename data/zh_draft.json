@@ -66250,5 +66250,35 @@
   "zh_oneliner": "这款单牌扑克游戏里的庄家看不到玩家的牌，转而通过 Presage SmartSpectra SDK 观察玩家的生理反应来判断虚张声势。",
   "en_title": "Poker Face: a poker dealer that can't see your card, so it reads your pulse",
   "en_oneliner": "In this one-card poker game, the dealer cannot see the player's card and instead uses the Presage SmartSpectra SDK to watch the player's physiological reactions for signs of bluffing."
+ },
+ "https://dev.to/neosoulmini/wechat-mini-game-radar-dec-20-only-5-of-30-top-games-overlap-between-revenue-and-traffic-42o8": {
+  "zh_title": "微信小游戏雷达（12月20日）：畅销与流量前30仅5款重合",
+  "zh_oneliner": "数据显示微信小游戏的流量头部与收入头部高度错位，独立团队看中国小游戏生态时不能只盯榜首，要分清获客与变现是两套结构。",
+  "en_title": "WeChat Mini-Game Radar (Dec 20): Only 5 of 30 Top Games Overlap Between Revenue and Traffic",
+  "en_oneliner": "Data shows WeChat mini-games' traffic leaders and revenue leaders barely overlap, so indie teams studying China's mini-game ecosystem should treat user acquisition and monetization as two separate structures rather than watching only the top rank."
+ },
+ "https://dev.to/crawlslim_dev/como-generar-hojas-de-sprites-pixel-art-en-8-direcciones-y-mapas-normales-desde-modelos-3d-en-el-4oa2": {
+  "zh_title": "如何在浏览器里从3D模型生成8方向像素精灵表和法线贴图（Godot 4与Unity）",
+  "zh_oneliner": "针对俯视角RPG和等距战术游戏手绘多方向动画的高成本，这篇教程演示在浏览器中把3D模型转成八方向像素精灵表并附带法线贴图，适配Godot 4与Unity工作流。",
+  "en_title": "How to generate 8-direction pixel art sprite sheets and normal maps from 3D models in the browser (Godot 4 and Unity)",
+  "en_oneliner": "Aimed at the high cost of hand-drawing multi-direction animation for top-down RPGs and isometric tactics games, this tutorial shows how to convert 3D models into eight-direction pixel sprite sheets with normal maps in the browser for Godot 4 and Unity workflows."
+ },
+ "https://dev.to/crawlslim_dev/blender-42-50shi-dai-nouvpatukingutexel-densitypbrbeikuzhun-bei-noshi-wu-tietukurisuto-p2b": {
+  "zh_title": "Blender 4.2至5.0+时代UV打包、Texel Density与PBR烘焙准备实务清单",
+  "zh_oneliner": "随着Blender新扩展系统让旧UV插件陆续失效，这份清单梳理面向Unity、Unreal Engine 5和Godot 4的UV打包、纹素密度与PBR烘焙准备要点。",
+  "en_title": "A practical checklist for UV packing, texel density and PBR bake prep in the Blender 4.2 to 5.0+ era",
+  "en_oneliner": "As Blender's new extension system breaks older UV add-ons, this checklist covers UV packing, texel density and PBR bake preparation for assets headed to Unity, Unreal Engine 5 and Godot 4."
+ },
+ "https://dev.to/didacsandra/making-a-fantasy-game-without-energy-bars-or-timers-plus-free-2d-sprites-23li": {
+  "zh_title": "做一款没有体力条和计时器的奇幻游戏（附免费2D精灵素材）",
+  "zh_oneliner": "开发者介绍老派奇幻游戏《Nameless Realm》的立项原则：不设体力条、不设付费等待计时器，并分享可免费使用的2D精灵素材。",
+  "en_title": "Making a fantasy game without energy bars or timers (plus free 2D sprites)",
+  "en_oneliner": "A developer introduces the principles behind old-school fantasy game Nameless Realm — no energy bars and no pay-to-wait timers — and shares free 2D sprite assets."
+ },
+ "https://dev.to/framesprite-team/a-witch-a-swordsman-and-a-frame-by-frame-test-for-motion-transfer-4l0b": {
+  "zh_title": "女巫、剑客与一次逐帧动作迁移测试",
+  "zh_oneliner": "这篇开发记录用逐帧对比检验动作迁移效果：全速播放时女巫与剑客动作看似一致，定格末帧才暴露手部姿态的细微偏差。",
+  "en_title": "A witch, a swordsman, and a frame-by-frame test for motion transfer",
+  "en_oneliner": "This devlog uses frame-by-frame comparison to test motion transfer, showing how a witch and a swordsman look in sync at full speed until the final frozen frame reveals a subtle hand-pose drift."
  }
 }
