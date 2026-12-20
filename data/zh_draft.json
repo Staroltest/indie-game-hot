@@ -66640,5 +66640,35 @@
   "zh_oneliner": "作者分享用单句提示词生成菜单主题曲后、正式采用前所做的一系列测量与检查，提醒开发者生成式音乐也需要可重复验证的质量把关。",
   "en_title": "I generated an 82-second game menu theme from one prompt: the checks I run before trusting it",
   "en_oneliner": "The author shares the measurements and checks run after generating a menu theme from a single prompt, a reminder that generative music still needs repeatable quality control before it ships."
+ },
+ "https://dev.to/holtnews/a-week-after-scrapping-my-trading-game-the-version-i-like-has-no-trading-in-it-3jfj": {
+  "zh_title": "推翻交易游戏一周后，我喜欢的版本里已经没有交易了",
+  "zh_oneliner": "作者在350次提交后重构交易游戏，却发现去掉交易玩法后，留下的骨架反而更值得玩。",
+  "en_title": "A week after scrapping my trading game, the version I like has no trading in it",
+  "en_oneliner": "After 350 commits, the author rebuilt a trading game from its skeleton and found that removing trading made the remaining core more enjoyable."
+ },
+ "https://dev.to/sequence_team_35ae4eeb733/my-5x5-tile-grid-passed-a-bounds-check-and-lost-4364-pixels-33i6": {
+  "zh_title": "我的 5x5 瓦片网格通过了边界检查，却丢了 4,364 个像素",
+  "zh_oneliner": "一次往返测试发现，瓦片导出时每块裁切都在原图范围内，拼回去时地图却仍会缺失一部分像素。",
+  "en_title": "My 5x5 tile grid passed a bounds check and lost 4,364 pixels",
+  "en_oneliner": "A round-trip test showed that every exported tile crop can stay inside the source image while reassembling the map still loses some pixels."
+ },
+ "https://dev.to/crawlslim_dev/building-a-100-browser-local-indie-game-3d-webtoon-asset-pipeline-zero-subscriptions-4dh3": {
+  "zh_title": "打造 100% 浏览器本地运行的独立游戏、3D 与条漫素材流水线（零订阅）",
+  "zh_oneliner": "面向独立开发者与小团队，介绍一套完全在浏览器本地处理游戏、3D 环境和条漫素材、避免订阅费用的工作流。",
+  "en_title": "Building a 100% Browser-Local Indie Game, 3D & Webtoon Asset Pipeline (Zero Subscriptions)",
+  "en_oneliner": "A workflow for indie developers and small teams that handles game, 3D environment, and webtoon assets entirely in the browser without subscriptions."
+ },
+ "https://dev.to/dalgiskdev/orefall-building-a-vertical-916-procedural-idle-mining-game-with-canvas-2d-and-web-audio-2lpe": {
+  "zh_title": "Orefall：用 Canvas 2D 与 Web Audio 打造竖屏 9:16 程序生成放置挖矿游戏",
+  "zh_oneliner": "开发者分享了可在浏览器直接游玩的竖屏放置挖矿游戏 Orefall，关卡由程序生成，画面与音效分别基于 Canvas 2D 和 Web Audio。",
+  "en_title": "Orefall: Building a Vertical 9:16 Procedural Idle Mining Game with Canvas 2D and Web Audio",
+  "en_oneliner": "The developer shares Orefall, a browser-playable vertical idle mining game with procedurally generated levels, Canvas 2D visuals, and Web Audio sound."
+ },
+ "https://www.blendernation.com/2026/12/20/text-dissolve-effect-grow-a-snowy-title-with-volumes-in-geometry-nodes": {
+  "zh_title": "文字溶解特效：用 Geometry Nodes 体积生成积雪标题",
+  "zh_oneliner": "CG Boost 演示如何把文字转成体积，再用密度映射让积雪质感的标题在 Blender 中逐渐生长出来。",
+  "en_title": "Text Dissolve Effect: grow a snowy title with volumes in Geometry Nodes",
+  "en_oneliner": "CG Boost shows how to convert text into a volume and use density mapping to grow a snowy title gradually in Blender."
  }
 }
