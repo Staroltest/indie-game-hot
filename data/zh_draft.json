@@ -66340,5 +66340,41 @@
   "zh_oneliner": "文章详解把低面数 3D 模型烘焙成八方向像素精灵图的关键设置，包括格线分辨率、抖动调色与法线贴图同步输出，适配 Godot 4 与 Unity 的 2D 光照。",
   "en_title": "Indie game development in practice: baking 8-direction pixel sprite sheets and normal maps from 3D models locally in the browser (Godot 4 / Unity workflow)",
   "en_oneliner": "The post details the key settings for baking low-poly 3D models into eight-direction pixel sprite sheets, from grid resolution and dithered palettes to synced normal maps for 2D lighting in Godot 4 and Unity."
+ },
+ "https://dev.to/crawlslim_dev/dos-habitos-para-ahorrar-horas-en-cada-episodio-de-webtoon-lineart-transparente-y-corte-vertical-3lg8": {
+  "zh_title": "每集 Webtoon 省下数小时的两个习惯：透明线稿与不切开气泡的纵向分切",
+  "zh_oneliner": "作者分享了两个能减少漫画与 Webtoon 每集重复劳动的做法，涵盖把参考素材转成透明线稿，以及纵向切图时避开对话气泡。",
+  "en_title": "Two habits to save hours on every Webtoon episode: transparent lineart and vertical slicing without splitting speech bubbles",
+  "en_oneliner": "The author shares two ways to cut repetitive work on each comic or Webtoon episode, covering transparent lineart from reference material and vertical slicing that avoids speech bubbles."
+ },
+ "https://dev.to/crawlslim_dev/burauzadesimuresupbrmatupualbedonormalroughnessaotogodotunityunrealxiang-keormpatukingu-34lk": {
+  "zh_title": "在浏览器里做无缝 PBR 贴图（Albedo/Normal/Roughness/AO）与面向 Godot/Unity/Unreal 的 ORM 打包",
+  "zh_oneliner": "文章介绍如何只用浏览器完成无缝化、PBR 贴图生成与 ORM 通道打包，并说明本地处理可避免把素材上传到服务器。",
+  "en_title": "Seamless PBR maps (Albedo/Normal/Roughness/AO) in the browser and ORM packing for Godot/Unity/Unreal",
+  "en_oneliner": "The article explains how to handle seamless tiling, PBR map generation, and ORM channel packing entirely in the browser, with local processing keeping source images off servers."
+ },
+ "https://dev.to/ranedorizaldi/the-input-lock-is-the-game-building-a-fair-reskinnable-memory-match-template-3igb": {
+  "zh_title": "输入锁定就是游戏本身：做一个公平、可换皮的记忆配对模板",
+  "zh_oneliner": "作者用 Phaser 3 做了一个可换皮的记忆配对模板，重点在输入锁定时机如何决定游戏的公平性与可测试性。",
+  "en_title": "The input lock is the game: building a fair, reskinnable memory-match template",
+  "en_oneliner": "The author built a reskinnable memory-match template in Phaser 3, focusing on how input-lock timing shapes fairness and testability."
+ },
+ "https://dev.to/crawlslim_dev/csp-exnaside3dxie-zhen-wowebtoonyong-notou-guo-xian-hua-tonnibian-huan-si-zong-du-miyuan-gao-wochui-kichu-sihui-bi-desuraisusurufang-fa-57lg": {
+  "zh_title": "不用 CSP EX，把 3D 与照片转成 Webtoon 用透明线稿和网点，并避开气泡切分纵读原稿",
+  "zh_oneliner": "文章介绍如何把 3D 背景或实景照片拆成透明线稿与网点两层，并按平台尺寸切分长条纵读原稿时避开对话气泡。",
+  "en_title": "Converting 3D and photos into transparent Webtoon lineart and tones without CSP EX, and slicing vertical-scroll pages while avoiding speech bubbles",
+  "en_oneliner": "The article shows how to split 3D backgrounds or location photos into transparent lineart and tone layers, then slice long vertical-scroll pages to platform sizes while avoiding speech bubbles."
+ },
+ "https://dev.to/crawlslim_dev/pbr-seamless-no-navegador-albedo-normal-roughness-ao-e-orm-packing-para-godot-unity-e-unreal-5a57": {
+  "zh_title": "浏览器里的无缝 PBR：Albedo、Normal、Roughness、AO 与面向 Godot、Unity、Unreal 的 ORM 打包",
+  "zh_oneliner": "作者给出一条在浏览器里制作无缝 PBR 贴图并打包 ORM 通道的简短流程，面向不想为贴图工具付订阅费的独立开发者。",
+  "en_title": "Seamless PBR in the browser: Albedo, Normal, Roughness, AO, and ORM packing for Godot, Unity, and Unreal",
+  "en_oneliner": "The author outlines a short browser-based workflow for making seamless PBR maps and packing ORM channels, aimed at indie developers who would rather skip texture-tool subscriptions."
+ },
+ "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2": {
+  "zh_title": "图集：再看一眼《The Duskbloods》限定版 Switch 2",
+  "zh_oneliner": "任天堂与 FromSoftware 公布了随《The Duskbloods》于 2027 年 3 月发售的限定版 Switch 2，本文以图集形式展示其外观。",
+  "en_title": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+  "en_oneliner": "Nintendo and FromSoftware unveiled a limited-edition Switch 2 launching alongside The Duskbloods in March 2027, shown here in a gallery."
  }
 }
