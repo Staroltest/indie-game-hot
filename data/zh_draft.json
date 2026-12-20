@@ -67072,5 +67072,41 @@
   "zh_oneliner": "一名开发者分享如何让浏览器飞行游戏 Canyon of Glass 自动录制精彩片段、剪成竖屏短视频并发布，用游戏内系统替代手工制作宣发素材。",
   "en_title": "My browser game films, edits and uploads its own YouTube Shorts",
   "en_oneliner": "A developer shares how the browser flight game Canyon of Glass automatically records, edits, and posts vertical shorts, turning gameplay itself into a source of promotional material."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-out-now-free-fan-made-rec-room-revival-2ob3": {
+  "zh_title": "Flux Rec 正式推出：粉丝自制的免费 Rec Room 复活版",
+  "zh_oneliner": "Ripo Team 推出免费粉丝项目 Flux Rec，试图重现 Rec Room 的社交聚会、创作与多人游玩体验。",
+  "en_title": "Flux Rec — OUT NOW! Free fan-made Rec Room revival",
+  "en_oneliner": "Ripo Team has released Flux Rec, a free fan-made project aiming to revive Rec Room's social hangout, creation, and multiplayer experience."
+ },
+ "https://dev.to/fredconv/how-i-built-a-godot-updater-that-keeps-the-old-editor-2435": {
+  "zh_title": "我如何做了一个能保留旧版编辑器的 Godot 更新器",
+  "zh_oneliner": "一位独立开发者分享了自己制作 Godot 更新工具的思路，解决 Windows 上多版本并存时该用哪个版本打开项目的问题。",
+  "en_title": "How I built a Godot updater that keeps the old editor",
+  "en_oneliner": "An independent developer shares how they built a Godot updater that tackles which editor version should open a project when several versions coexist on Windows."
+ },
+ "https://dev.to/cx858888prog/exactly-one-true-claim-brute-forcing-a-truth-and-lies-lamp-puzzle-in-128-states-32a1": {
+  "zh_title": "只有一句真话：用 128 个状态暴力求解真假灯谜",
+  "zh_oneliner": "JumpBud 上的逻辑谜题 Moth Alibis 要求玩家根据每位证人两句声明中恰有一句为真的规则，推断一排灯的亮灭状态。",
+  "en_title": "Exactly one true claim: brute-forcing a truth-and-lies lamp puzzle in 128 states",
+  "en_oneliner": "Moth Alibis, a logic puzzle on JumpBud, asks players to deduce which lamps were lit from witnesses whose two claims contain exactly one truth."
+ },
+ "https://dev.to/erol4/a-coding-agent-can-build-the-lobby-i-still-have-to-fill-it-4bj7": {
+  "zh_title": "编程智能体能搭好大厅，但把人凑齐还得靠我",
+  "zh_oneliner": "一位拼贴式桌游开发者谈到，AI 可以帮忙搭建多人游戏大厅，但让玩家同时在线相聚仍是开发者自己的难题。",
+  "en_title": "A coding agent can build the lobby. I still have to fill it.",
+  "en_oneliner": "A tile-laying board game developer reflects that a coding agent can build a multiplayer lobby, but getting players to show up at the same time remains the developer's problem."
+ },
+ "https://dev.to/agolho/game-recall-is-a-data-problem-not-a-video-problem-2oke": {
+  "zh_title": "游戏回放是数据问题，不是视频问题",
+  "zh_oneliner": "开发者用约 600 行 C# 做了一个老虎机游戏，让任意历史局都能被精确重演并证明数据未被篡改。",
+  "en_title": "Game recall is a data problem, not a video problem",
+  "en_oneliner": "A developer built a slot game in about 600 lines of plain C# so any past round can be replayed exactly and proven untouched."
+ },
+ "https://dev.to/alkisyuv/close-but-no-playtester-4m99": {
+  "zh_title": "就差一点，但没有试玩者",
+  "zh_oneliner": "一位独立开发者坦言自己的竞速与解谜游戏至今只有自己玩过，并谈到在没有测试玩家基础时做游戏的处境。",
+  "en_title": "Close, but no playtester",
+  "en_oneliner": "An independent developer admits they are still the only person who has played their racing and puzzle games, and reflects on building without a playtester base."
  }
 }
