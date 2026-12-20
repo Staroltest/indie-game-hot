@@ -67060,5 +67060,17 @@
   "zh_oneliner": "这款浏览器第一人称射击游戏只用单个 HTML 文件和 Canvas 光线投射实现，不依赖 WebGL 也不下载素材，本次更新加入了新模式、私人对局与皮肤。",
   "en_title": "NULLPOINT update: Kill Rush, Last One Standing, private matches and skins, in one HTML file",
   "en_oneliner": "The browser FPS runs from a single HTML file using canvas raycasting with no WebGL or asset downloads, and its latest update adds new modes, private matches and skins."
+ },
+ "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals": {
+  "zh_title": "Hooded Horse 高管：小众品类的任何成功都会惠及所有人，我们并不把其他公司当对手",
+  "zh_oneliner": "Hooded Horse 高管谈独立发行时强调，细分品类里同行做成爆款反而会扩大受众，对专注小众题材的开发者是利好。",
+  "en_title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+  "en_oneliner": "Hooded Horse executives argue that a hit in a niche genre expands the audience for everyone, a useful outlook for developers focused on specialized titles."
+ },
+ "https://dev.to/ppolydoras/my-browser-game-films-edits-and-uploads-its-own-youtube-shorts-1l2c": {
+  "zh_title": "我的浏览器游戏会自己拍摄、剪辑并上传 YouTube Shorts",
+  "zh_oneliner": "一名开发者分享如何让浏览器飞行游戏 Canyon of Glass 自动录制精彩片段、剪成竖屏短视频并发布，用游戏内系统替代手工制作宣发素材。",
+  "en_title": "My browser game films, edits and uploads its own YouTube Shorts",
+  "en_oneliner": "A developer shares how the browser flight game Canyon of Glass automatically records, edits, and posts vertical shorts, turning gameplay itself into a source of promotional material."
  }
 }
