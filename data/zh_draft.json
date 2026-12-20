@@ -66436,5 +66436,29 @@
   "zh_oneliner": "初创团队 Pawphet 的高奇幻策略 RPG《叙世沙》首曝 PV 迅速走红，美术表现引发大量讨论。",
   "en_title": "A Real Card-Game Fan Emerges in the Year-End Anime-Game Finals",
   "en_oneliner": "Startup Pawphet's high-fantasy strategy RPG saw its debut trailer go viral within hours, sparking wide discussion of its art."
+ },
+ "https://dev.to/framesprite-team/my-last-sprite-frame-starts-at-115s-why-does-the-hit-last-120s-4e6o": {
+  "zh_title": "我的最后一帧精灵图从 1.15 秒开始，为什么命中效果持续到 1.20 秒？",
+  "zh_oneliner": "文章拆解循环动画与一次性命中特效共用播放逻辑时时长错位的原因，提醒开发者把持续旋转与单次闪光分开处理。",
+  "en_title": "My last sprite frame starts at 1.15s. Why does the hit last 1.20s?",
+  "en_oneliner": "The post explains why sharing playback logic between a looping animation and a one-shot hit flash causes timing drift, and why the two should be handled separately."
+ },
+ "https://www.blendernation.com/2026/12/20/free-blender-modeling-coach-adds-english-lessons-and-in-viewport-feedback": {
+  "zh_title": "免费 Blender 建模教练新增英文课程与视口内反馈",
+  "zh_oneliner": "开源扩展 Modeling Coach 为 Blender 新手提供免费课程，并按每节课的要求检查网格、在视口内给出具体反馈。",
+  "en_title": "Free Blender Modeling Coach adds English lessons and in-viewport feedback",
+  "en_oneliner": "The open-source Modeling Coach extension gives Blender beginners free lessons, checks their meshes against each lesson's requirements, and provides specific feedback inside the viewport."
+ },
+ "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates": {
+  "zh_title": "《Pokémon Champions》制作人谈后续游戏更新计划",
+  "zh_oneliner": "制作人介绍了这款免费竞技对战游戏在 1.3.0 版本上线后的后续更新安排。",
+  "en_title": "Pokémon Champions Producer Outlines Plans For Future Game Updates",
+  "en_oneliner": "The producer outlined future update plans for the free-to-play competitive battle game following the launch of Version 1.3.0."
+ },
+ "https://dev.to/pixelforgelabs/how-we-added-optional-update-checks-to-an-offline-visual-novel-editor-5doa": {
+  "zh_title": "我们如何为离线视觉小说编辑器加入可选的更新检查",
+  "zh_oneliner": "团队分享了为可长期离线使用的 Windows 编辑器添加可选版本检查的做法，让用户能得知新版本发布。",
+  "en_title": "How we added optional update checks to an offline visual novel editor",
+  "en_oneliner": "The team shares how they added an optional version check to a Windows editor that can be used offline indefinitely, so users can learn about new releases."
  }
 }
