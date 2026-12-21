@@ -68842,5 +68842,41 @@
   "zh_oneliner": "文章汇总当日仍可领取的免费游戏、课程与新工具，方便开发者低成本补充学习与创作资源。",
   "en_title": "Free Games, 100% Off Udemy Courses & AI Tools Worth Grabbing (Dec 21, 2026)",
   "en_oneliner": "A roundup of free games, courses and new tools still available today, offering developers low-cost learning and creative resources."
+ },
+ "https://dev.to/mujahidwork/free-classroom-games-for-students-short-browser-breaks-that-actually-work-36hj": {
+  "zh_title": "适合学生的免费课堂游戏：真正管用的短时浏览器休息",
+  "zh_oneliner": "文章讨论如何用无需安装的短时浏览器游戏填补课堂空档，并挑选适合学生快速放松又不打乱节奏的类型。",
+  "en_title": "Free Classroom Games for Students: Short Browser Breaks That Actually Work",
+  "en_oneliner": "The article looks at using no-install browser games to fill short classroom gaps, choosing types that let students unwind quickly without derailing the lesson."
+ },
+ "https://dev.to/mujahidwork/png-to-dds-in-practice-preparing-textures-for-directx-pipelines-51j7": {
+  "zh_title": "PNG 转 DDS 实战：为 DirectX 管线准备纹理",
+  "zh_oneliner": "文章讲解将 PNG 纹理转换为 DDS 的实际流程，以及 GPU 压缩与 mipmap 对 DirectX 渲染管线的作用。",
+  "en_title": "PNG to DDS in Practice: Preparing Textures for DirectX Pipelines",
+  "en_oneliner": "The article walks through converting PNG textures to DDS and explains how GPU compression and mipmaps help a DirectX rendering pipeline."
+ },
+ "https://dev.to/looplia/from-scripted-npcs-to-initiative-taking-companions-in-vr-1a14": {
+  "zh_title": "从脚本化 NPC 到能主动行动的 VR 伙伴",
+  "zh_oneliner": "文章探讨让 VR 角色摆脱预设分支、拥有稳定优先级并能拒绝或调整计划的设计思路。",
+  "en_title": "From Scripted NPCs to Initiative-Taking Companions in VR",
+  "en_oneliner": "The article explores designing VR characters that move beyond preset branches, keep consistent priorities, and can refuse or adjust a plan."
+ },
+ "https://dev.to/mujahidwork/when-your-story-needs-a-prop-let-chance-choose-efl": {
+  "zh_title": "当故事需要道具时，让随机来选",
+  "zh_oneliner": "文章提出用随机抽取道具来打破叙事套路，帮助写作者和游戏设计者找到不落俗套的场景物件。",
+  "en_title": "When Your Story Needs a Prop, Let Chance Choose",
+  "en_oneliner": "The article suggests picking props at random to break narrative cliches and help writers and game designers find less predictable scene objects."
+ },
+ "https://dev.to/mujahidwork/how-to-play-wavelength-online-with-friends-a-spectrum-guessing-game-guide-206": {
+  "zh_title": "如何和朋友在线玩 Wavelength：一款光谱猜测游戏指南",
+  "zh_oneliner": "文章介绍 Wavelength 的在线玩法，玩家根据线索猜测目标在光谱上的位置，适合朋友远程同玩。",
+  "en_title": "How to Play Wavelength Online With Friends: A Spectrum Guessing Game Guide",
+  "en_oneliner": "The article introduces playing Wavelength online, where players use a clue to guess a target position on a spectrum, making it easy for friends to play remotely."
+ },
+ "https://dev.to/mujahidwork/the-best-online-party-game-for-group-chats-is-a-spectrum-not-a-quiz-bb2": {
+  "zh_title": "群聊里最好的在线派对游戏是光谱猜测，不是答题",
+  "zh_oneliner": "文章认为无需安装和注册的光谱猜测游戏更适合群聊聚会，能让朋友快速开局、轻松互动。",
+  "en_title": "The Best Online Party Game for Group Chats Is a Spectrum, Not a Quiz",
+  "en_oneliner": "The article argues that a spectrum guessing game with no installs or sign-ups suits group chats best, letting friends start fast and interact casually."
  }
 }
