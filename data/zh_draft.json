@@ -67642,5 +67642,29 @@
   "zh_oneliner": "韩国独立开发者 ALOES 分享用 Godot 4.7.2 制作战术 Roguelike 的经验，核心是战前招募 30 名伙伴并布置六边形站位，战斗则自动进行。",
   "en_title": "Building a 30-companion tactical roguelike in Godot: ALOES Tactics 1.1",
   "en_oneliner": "South Korean solo developer ALOES shares lessons from building a tactical roguelike in Godot 4.7.2, centered on recruiting 30 companions and arranging hex-grid positioning before battles play out automatically."
+ },
+ "https://dev.to/mechafrontier/the-reply-got-lost-did-the-player-get-the-boxes-twice-3g73": {
+  "zh_title": "回复丢了，玩家会不会把箱子领两遍？",
+  "zh_oneliner": "Mecha Frontier 开发者用购买与开箱的幂等键设计，拆解断线重连后重试如何避免重复发放道具。",
+  "en_title": "The reply got lost. Did the player get the boxes twice?",
+  "en_oneliner": "A Mecha Frontier developer breaks down idempotency keys for purchases and box openings so reconnect retries do not grant items twice."
+ },
+ "https://www.gcores.com/articles/223792": {
+  "zh_title": "AVG文字冒险小说开发者会梦见汉武帝吗？《卫青传》的创作者们说",
+  "zh_oneliner": "机核访谈异美工作室，聊他们为何把卫青做成西汉题材 ARPG，以及小团队如何控制玩法规模。",
+  "en_title": "Do AVG Developers Dream of Emperor Wu? The Creators of Wei Qing Zhuan Speak",
+  "en_oneliner": "Gcores interviews Yimei Studio on turning Wei Qing into a Western Han ARPG and how a small team keeps its many systems in scope."
+ },
+ "https://dev.to/dillon9games/what-i-check-when-a-branching-godot-scene-resumes-18g3": {
+  "zh_title": "分支 Godot 场景恢复时，我会检查什么",
+  "zh_oneliner": "Dillon9 Games 分享分支叙事场景的存档测试思路，重点不只看游戏能否重开，更看恢复后的状态是否正确。",
+  "en_title": "What I check when a branching Godot scene resumes",
+  "en_oneliner": "Dillon9 Games shares save-testing checks for branching narrative scenes, focusing not just on whether the game reopens but whether its state resumes correctly."
+ },
+ "https://www.youxituoluo.com/535176.html": {
+  "zh_title": "游戏IP知识产权保护暨反私服外挂调研座谈会圆满举行",
+  "zh_oneliner": "深圳游戏产业协会牵头座谈游戏 IP 保护与反私服外挂，多家企业法务与技术人员交流维权做法。",
+  "en_title": "Symposium on Game IP Protection and Combating Private Servers and Cheats Held Successfully",
+  "en_oneliner": "A Shenzhen industry symposium brought game companies' legal and technical staff together to discuss IP protection and action against private servers and cheats."
  }
 }
