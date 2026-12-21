@@ -68458,5 +68458,65 @@
   "zh_oneliner": "评测称这款把女巫与面包房结合的作品制作精良，给作者留下了很好的印象。",
   "en_title": "‘The Witch’s Bakery’ is all about baking and healing",
   "en_oneliner": "The review calls this witch-and-bakery game fantastic and well made, leaving a strong impression on the author."
+ },
+ "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout": {
+  "zh_title": "8BitDo 预告高端手柄，ABXY 布局可互换",
+  "zh_oneliner": "8BitDo 预告一款高端手柄，ABXY 按键布局可按需互换，完整公布定在 1 月，是做手柄适配的开发者值得留意的硬件动向。",
+  "en_title": "8BitDo Teases Premium Controller With Interchangeable ABXY Layout",
+  "en_oneliner": "8BitDo has teased a premium controller whose ABXY layout can be swapped to suit the player, with a full reveal set for January, a hardware move worth noting for developers handling controller support."
+ },
+ "http://www.chuapp.com/article/291862.html": {
+  "zh_title": "创造全球销量纪录之后，《盛世天下》总制作人Demi频频 “走错片场”？",
+  "zh_oneliner": "《盛世天下》总制作人单米获《南风窗》首个“年度游戏制作人”荣誉，文章借此谈互动影视如何把命运选择与故事解释权交还玩家、持续吸引圈外受众。",
+  "en_title": "After Setting a Global Sales Record, Why Does Shengshi Tianxia Lead Producer Demi Keep Turning Up in Unexpected Places?",
+  "en_oneliner": "Shengshi Tianxia lead producer Dan Mi received Nanfengchuang's first-ever Game Producer of the Year honor, and the piece uses it to examine how interactive film hands fate and story interpretation back to players to keep drawing in audiences beyond gaming."
+ },
+ "http://www.chuapp.com/article/291861.html": {
+  "zh_title": "触乐夜话：精神病狼人杀",
+  "zh_oneliner": "触乐夜话聊融合认知障碍与本格推理的解谜游戏《异病侦探》，从断续通关的体验谈这类题材如何把感知错位做成推理机制。",
+  "en_title": "Chuapp Night Talk: Psychiatric Werewolf",
+  "en_oneliner": "Chuapp's night talk discusses Yibing Zhentan, a puzzle game blending cognitive disorders with classic deduction, and how its stop-and-start play turns distorted perception into a reasoning mechanic."
+ },
+ "https://www.pocketgamer.biz/destiny-rising-to-shut-down-in-february-2027": {
+  "zh_title": "《Destiny: Rising》将于 2027 年 2 月停运",
+  "zh_oneliner": "网易与 Bungie 的《Destiny: Rising》定于 2027 年 2 月 21 日关停服务器，12 月 20 日起已停止充值与新用户注册，是移动端大 IP 运营周期的一例样本。",
+  "en_title": "Destiny: Rising to shut down in February 2027",
+  "en_oneliner": "NetEase and Bungie's Destiny: Rising will shut its servers on February 21, 2027, having already halted top-ups and new registrations on December 20, a telling case of a big mobile IP's operating lifespan."
+ },
+ "https://dev.to/darrellbest/renpy-affection-and-relationship-system-stat-tracking-route-thresholds-relationship-hud-and-4jke": {
+  "zh_title": "Ren'Py 好感与关系系统：数值追踪、路线阈值、关系 HUD 与分支结局",
+  "zh_oneliner": "一篇 Ren'Py 教程，把视觉小说的好感系统从单个加分变量扩展为数值追踪、路线阈值、关系界面与分支结局的完整做法。",
+  "en_title": "Ren'Py Affection and Relationship System: Stat Tracking, Route Thresholds, Relationship HUD, and Branching Endings",
+  "en_oneliner": "A Ren'Py tutorial that grows a visual novel's affection system beyond a single points variable into stat tracking, route thresholds, a relationship HUD, and branching endings."
+ },
+ "https://dev.to/crawlslim_dev/free-2k-magic-circles-sword-slash-vfx-3d-weapons-sample-0-no-generative-ai-115-asset-pack-3hj7": {
+  "zh_title": "免费 2K 魔法阵、剑气特效与 3D 武器素材包（115 件，非 AI 生成）",
+  "zh_oneliner": "一个免费素材包提供 115 件 2K 魔法阵、剑气特效与 3D 武器参考，面向 Clip Studio Paint、Photoshop、Blender、Godot 与 Unity，强调非生成式 AI 制作。",
+  "en_title": "Free 2K Magic Circles, Sword Slash VFX & 3D Weapons Sample ($0 · No Generative AI) — 115-Asset Pack for Webtoon, Manga & Indie Games",
+  "en_oneliner": "A free pack of 115 assets covering 2K magic circles, sword slash effects, and 3D weapon references for Clip Studio Paint, Photoshop, Blender, Godot, and Unity, made without generative AI."
+ },
+ "https://dev.to/cloudwerx/earthbounds-trippiest-trick-is-one-sine-wave-and-a-number-that-overflows-17m": {
+  "zh_title": "《EarthBound》最迷幻的技巧：一道正弦波加一个溢出的数字",
+  "zh_oneliner": "一篇技术拆解，讲《EarthBound》如何只用一道正弦波和一个会溢出的数字，就做出它标志性的迷幻画面扭曲效果。",
+  "en_title": "EarthBound's trippiest trick is one sine wave and a number that overflows",
+  "en_oneliner": "A technical breakdown of how EarthBound builds its signature psychedelic screen distortion from just one sine wave and a number that overflows."
+ },
+ "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things": {
+  "zh_title": "IO Interactive 确认《First Light》续作与罗伯特·帕丁森的詹姆斯·邦德电影无关",
+  "zh_oneliner": "IO Interactive 表示《First Light》续作与罗伯特·帕丁森主演的詹姆斯·邦德电影是两回事，强调团队要在自家邦德宇宙里留下自己的印记。",
+  "en_title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
+  "en_oneliner": "IO Interactive says its First Light sequel is separate from Robert Pattinson's James Bond films, stressing that the team wants to put part of itself into its own Bond universe."
+ },
+ "https://dev.to/maxxai/vervolg-kies-een-gepubliceerd-assetpack-voor-je-prototype-bundel-eu999-2j19": {
+  "zh_title": "续篇：为原型挑选一个已发布的素材包（合集 9.99 欧元）",
+  "zh_oneliner": "一篇荷兰语教程的续篇，讲做原型前如何先按核心循环选一个主题素材包、只搭一个场景，避免一开始就被素材量压垮。",
+  "en_title": "Sequel: Pick One Published Asset Pack for Your Prototype (€9.99 Bundle)",
+  "en_oneliner": "A follow-up tutorial on choosing one themed asset pack around your core loop and building a single scene first, so a prototype does not drown in assets from the start."
+ },
+ "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027": {
+  "zh_title": "圣诞奇迹？AMD 今年最后一次 GPU 涨价取消，痛苦推迟到 2027 年",
+  "zh_oneliner": "据报 AMD 原定 12 月的 GPU 涨价被推迟，代价是新年可能迎来幅度更大的上调，做硬件预算的开发者需留意显卡成本走势。",
+  "en_title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
+  "en_oneliner": "AMD's planned December GPU price rise is reportedly postponed in favor of a potentially larger increase in the new year, a cost trend worth watching for developers budgeting hardware."
  }
 }
