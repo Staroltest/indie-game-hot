@@ -68770,5 +68770,23 @@
   "zh_oneliner": "《Spar：周末挑战》的校准章节，讲机器人强度如何按玩家评级选取、赛果又如何反过来调整评级，以及为什么这套数字需要校准。",
   "en_title": "Calibrating Spar’s bot",
   "en_oneliner": "The calibration chapter of Spar: A Weekend Challenge, explaining how bot strength is picked from your rating, how results adjust that rating, and why those numbers need calibrating."
+ },
+ "https://dev.to/charltonbornstudios/balancing-40-fighters-and-500-relics-in-godot-4-for-android-with-headless-gdscript-audits-5h22": {
+  "zh_title": "用无头 GDScript 审计在 Godot 4 安卓项目里平衡 40 名斗士与 500 多件遗物",
+  "zh_oneliner": "一位独立开发者分享如何为 Godot 4 安卓竞技场 Roguelike 做数值平衡，用无头 GDScript 审计批量校验大量角色与遗物的搭配。",
+  "en_title": "Balancing 40 Fighters and 500+ Relics in Godot 4 for Android with Headless GDScript Audits",
+  "en_oneliner": "A solo developer shares how they balance a Godot 4 Android arena roguelike, using headless GDScript audits to batch-check combinations across many fighters and relics."
+ },
+ "https://dev.to/idlecultivation/an-idle-cultivation-game-keeps-its-promises-under-bad-luck-43nk": {
+  "zh_title": "一款放置修仙游戏如何在坏运气下守住对玩家的承诺",
+  "zh_oneliner": "开发日志复盘了一天三十次提交背后的设计原则：玩家已经挣到的东西，游戏就该如数兑现，而不是被随机数吞掉。",
+  "en_title": "An idle cultivation game keeps its promises under bad luck",
+  "en_oneliner": "A devlog looks back on thirty commits in one day built around a single principle: what a player has earned, the game should deliver in full rather than let randomness swallow it."
+ },
+ "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark": {
+  "zh_title": "《毁灭战士》工作室负责人否认《辐射》FPS 传闻，证实 id Software 曾考虑新《完美黑暗》",
+  "zh_oneliner": "id Software 负责人回应了外界关于其接手《辐射》FPS 的猜测，并透露团队过去确实曾构思过一款新的《完美黑暗》游戏。",
+  "en_title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+  "en_oneliner": "The head of id Software pushed back on speculation about a Fallout FPS from the studio, while confirming the team once explored ideas for a new Perfect Dark game."
  }
 }
