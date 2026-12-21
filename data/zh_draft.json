@@ -67546,5 +67546,11 @@
   "zh_oneliner": "通过一个让编码智能体写 JavaScript 坦克控制器的全天候竞技场，观察 500 个机器人的表现与局限。",
   "en_title": "What 500 bots on battle.training reveal about coding agents (and what they don't)",
   "en_oneliner": "Observations from a 24/7 arena where coding agents write JavaScript tank controllers, and what 500 bots reveal about their limits."
+ },
+ "https://dev.to/lumiogames/shipping-a-playable-html5-game-with-claude-code-codex-or-deepseek-harness-cloud-saves-2gn4": {
+  "zh_title": "用 Claude Code、Codex 或 DeepSeek Harness 发布可玩的 HTML5 游戏：云存档、排行榜与免费托管",
+  "zh_oneliner": "文章梳理了把 AI 编程助手生成的网页小游戏原型做成可上线产品的完整流程，重点解决移动端界面、云存档与排行榜后端、打包校验和免费托管等常见卡点。",
+  "en_title": "Shipping a Playable HTML5 Game with Claude Code, Codex, or DeepSeek Harness: Cloud Saves, Leaderboards & Free Hosting",
+  "en_oneliner": "The post walks through turning an AI-generated web mini-game prototype into a shippable product, tackling mobile UI, cloud saves and leaderboard backends, packaging checks, and free hosting."
  }
 }
