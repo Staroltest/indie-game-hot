@@ -68206,5 +68206,59 @@
   "zh_oneliner": "NC 计划以 1.26 亿美元收购欧洲奖励平台 Scrambly 七成股份，借此扩大其全球手游休闲业务布局。",
   "en_title": "NC to acquire Scrambly for $126m to expand mobile casual business",
   "en_oneliner": "NC plans to buy a 70% stake in European rewards platform Scrambly for $126 million to expand its global mobile casual gaming business."
+ },
+ "https://80.lv/articles/software-updates-and-launches-that-caught-our-eye-in-2026": {
+  "zh_title": "2026 年值得关注的软件更新与新品发布",
+  "zh_oneliner": "回顾今年 3D、动画与实时渲染工具的新功能、集成与模型进展，方便开发者挑选值得升级或试用的工具。",
+  "en_title": "Software Updates and Launches That Caught Our Eye in 2026",
+  "en_oneliner": "A look back at this year's new features, integrations and models across 3D, animation and real-time tools, handy for deciding what to upgrade or try."
+ },
+ "https://www.nintendolife.com/news/2026/12/uk-charts-nintendos-dominating-with-6-games-in-the-top-10": {
+  "zh_title": "英国销量榜：Nintendo 包揽前十中的六席",
+  "zh_oneliner": "圣诞前最后一个完整周的英国销量榜显示 Nintendo 表现强势，对关注主机市场与发行窗口的开发者有参考价值。",
+  "en_title": "UK Charts: Nintendo's Dominating With 6 Games In The Top 10",
+  "en_oneliner": "Nintendo took six of the top ten spots in the UK charts for the final full week before Christmas, a useful signal for developers watching console demand and release timing."
+ },
+ "https://dev.to/vpgamers/how-to-play-the-game-solitaire-by-building-a-move-validator-5gj4": {
+  "zh_title": "用移动校验器建模纸牌接龙玩法",
+  "zh_oneliner": "把每次操作看作状态转移、用 TypeScript 引擎统一校验规则，可让接龙类游戏的逻辑更清晰也更易测试。",
+  "en_title": "How to Play the Game Solitaire by Building a Move Validator",
+  "en_oneliner": "Treating every move as a state transition and validating it in a TypeScript engine keeps solitaire rules clearer and easier to test than letting UI handlers change cards directly."
+ },
+ "https://gameworldobserver.com/2026/12/21/sony-avoided-a-lawsuit-over-tariffs-in-the-us-microsoft-as-well": {
+  "zh_title": "Sony 与 Microsoft 避开关税退款相关诉讼",
+  "zh_oneliner": "加州法院裁定 Sony 无需把美国当局退还的已取消关税款项分给玩家，Microsoft 也面临类似情形，硬件成本与定价仍值得开发者留意。",
+  "en_title": "Sony avoided a lawsuit over tariffs in the US — Microsoft as well",
+  "en_oneliner": "A California court ruled Sony does not have to share refunded tariff money with players, with Microsoft in a similar position, a reminder to watch hardware costs and pricing."
+ },
+ "https://dev.to/husband_sk/why-my-game-now-starts-with-a-fight-instead-of-a-name-prompt-1ega": {
+  "zh_title": "为什么我的游戏现在先打一场，而不是先起名",
+  "zh_oneliner": "独立开发者分享把武侠放置 RPG 的开局从起名改为直接战斗的调整思路，探讨如何更快把玩家带进核心玩法。",
+  "en_title": "Why my game now starts with a fight instead of a name prompt",
+  "en_oneliner": "A solo developer explains moving a wuxia idle RPG's opening from a name prompt to an immediate fight to get players into the core loop faster."
+ },
+ "https://dev.to/maxxai/waarom-ik-affiliates-50-geef-op-mijn-game-assets-en-hoe-je-meedoet-4jem": {
+  "zh_title": "为什么我给游戏素材联盟推广者 50% 分成（以及如何加入）",
+  "zh_oneliner": "一位小型游戏素材与模板作者分享用高分成联盟推广替代先付费广告的获客方式，适合预算有限的独立创作者参考。",
+  "en_title": "Waarom ik affiliates 50% geef op mijn game-assets (en hoe je meedoet)",
+  "en_oneliner": "A small maker of game assets and templates shares using a generous affiliate split instead of upfront ads to get discovered on a limited budget."
+ },
+ "https://gamedev.net/blogs/entry/2298876-killswitch": {
+  "zh_title": "KillSwitch",
+  "zh_oneliner": "独立开发者介绍用 Unreal Engine 5.7 开发的 KILLSWITCH 进展，目标 2027 年发布并刚推出首个预发布版本。",
+  "en_title": "KillSwitch",
+  "en_oneliner": "A solo developer shares progress on KILLSWITCH, built in Unreal Engine 5.7 under Null Brother Studios and targeting a 2027 release after a first pre-release build."
+ },
+ "https://80.lv/articles/the-witcher-4-director-says-the-new-trailer-has-clues-about-ciri-s-connection-to-the-new-lynx-school": {
+  "zh_title": "《巫师 4》导演称新预告藏有 Ciri 与新猞猁学派关系的线索",
+  "zh_oneliner": "导演 Sebastian Kalemba 暗示预告里埋了需要反复观看才能发现的象征细节，展示了大作如何用预告做世界观叙事与社区讨论。",
+  "en_title": "The Witcher 4 Director Says the New Trailer Has Clues About Ciri's Connection to the New Lynx School",
+  "en_oneliner": "Director Sebastian Kalemba hints the trailer hides symbolism that takes repeated viewing to spot, a look at how big productions use trailers for worldbuilding and community discussion."
+ },
+ "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december": {
+  "zh_title": "《塞尔达传说》电影将于 12 月 22 日举行 Nintendo Direct 专场",
+  "zh_oneliner": "Nintendo 将在 12 月 22 日为《塞尔达传说》电影办一场专场直面会，IP 影视化与跨媒体宣发的节奏值得开发者观察。",
+  "en_title": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December",
+  "en_oneliner": "Nintendo will hold a dedicated Direct for The Legend of Zelda movie on 22 December, a cross-media marketing beat worth watching for developers."
  }
 }
