@@ -68758,5 +68758,17 @@
   "zh_oneliner": "报道称 Dot Esports 的新东家删除了站内文章并填入博彩链接，前东家 Gamurs 未透露 2025 年把网站卖给了谁。",
   "en_title": "Report: Dot Esports' New Owner Deleted Stories, Filled Site With Gambling Links",
   "en_oneliner": "A report says Dot Esports' new owner deleted stories and filled the site with gambling links, while previous owner Gamurs would not say who bought it in 2025."
+ },
+ "https://dev.to/wiscale-fr/introducing-solotweak-a-free-companion-for-single-player-pc-games-3f87": {
+  "zh_title": "不注入 DLL，为单人游戏做无障碍微调",
+  "zh_oneliner": "作者介绍一款免费的单人 PC 游戏辅助工具，思路是在不注入 DLL 的前提下做无障碍调整，并说明文章由 AI 辅助起草、经作者审阅。",
+  "en_title": "Accessibility tweaks for single-player games, without DLL injection",
+  "en_oneliner": "The author introduces a free companion tool for single-player PC games that makes accessibility adjustments without DLL injection, noting the article was drafted with AI assistance and reviewed by the author."
+ },
+ "https://dev.to/jstephensdev/calibrating-spars-bot-1mi9": {
+  "zh_title": "校准 Spar 的机器人",
+  "zh_oneliner": "《Spar：周末挑战》的校准章节，讲机器人强度如何按玩家评级选取、赛果又如何反过来调整评级，以及为什么这套数字需要校准。",
+  "en_title": "Calibrating Spar’s bot",
+  "en_oneliner": "The calibration chapter of Spar: A Weekend Challenge, explaining how bot strength is picked from your rating, how results adjust that rating, and why those numbers need calibrating."
  }
 }
