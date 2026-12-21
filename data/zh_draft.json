@@ -67708,5 +67708,41 @@
   "zh_oneliner": "文章从通行证疲劳切入，分析每日任务与通行证等设计如何争夺玩家注意力，以及这种注意力为何越来越稀缺。",
   "en_title": "Games and Attention 02: Why Is Player Attention Becoming Scarcer?",
   "en_oneliner": "Starting from battle-pass fatigue, the article examines how daily quests and passes compete for player attention and why that attention keeps getting scarcer."
+ },
+ "https://www.gcores.com/articles/223803": {
+  "zh_title": "一起玩，一起造！首届星图游戏嘉年华在上海圆满收官",
+  "zh_oneliner": "首届星图游戏嘉年华在上海落幕，三天展出300余款国产、中小团队与高校作品，为独立团队提供了线下展示与交流的场合。",
+  "en_title": "Play Together, Build Together: First Star Map Game Carnival Wraps Up in Shanghai",
+  "en_oneliner": "The first Star Map Game Carnival closed in Shanghai after three days showcasing more than 300 domestic, small-team and student games, giving indie teams a venue for in-person demos and exchange."
+ },
+ "https://www.gcores.com/radios/223799": {
+  "zh_title": "读书与闲聊：特里·普拉切特短篇《死神与哲学家》，录音笔VOL.851",
+  "zh_oneliner": "机核会员节目本期聊特里·普拉切特短篇《死神与哲学家》，以读书闲聊形式分享阅读感受。",
+  "en_title": "Reading and Chat: Terry Pratchett's Short Story 'Death and the Philosopher', Recorder VOL.851",
+  "en_oneliner": "This episode of Gcores' members-only show discusses Terry Pratchett's short story 'Death and the Philosopher' in a casual reading-chat format."
+ },
+ "https://www.gameres.com/901203978.html": {
+  "zh_title": "金陵竞逐，荣誉落定！2026和平精英主播年度总决赛圆满收官",
+  "zh_oneliner": "2026和平精英主播年度总决赛在南京收官，三条赛道冠军揭晓，展现主播赛事生态的运营成果。",
+  "en_title": "2026 Peacekeeper Elite Streamer Grand Final Concludes in Nanjing",
+  "en_oneliner": "The 2026 Peacekeeper Elite streamer grand final concluded in Nanjing with champions crowned across three tracks, highlighting the streamer esports ecosystem."
+ },
+ "https://www.deconstructoroffun.com/blog/game-law-101-ai-trademarks-and-selling-your-studio": {
+  "zh_title": "扼杀游戏工作室的法律错误",
+  "zh_oneliner": "两位游戏法律师梳理独立团队常踩的坑，包括用聊天机器人问法律问题、发售后才定名以及把儿童安全规则当成一纸政策。",
+  "en_title": "Legal Mistakes That Kill Game Studios",
+  "en_oneliner": "Two game lawyers walk through common pitfalls for indie teams, from asking chatbots legal questions and naming a game after launch to treating child-safety rules as a mere policy document."
+ },
+ "https://dev.to/foolfishgames/why-the-penguin-you-tap-stays-put-in-stall-tactics-iid": {
+  "zh_title": "为什么你点的那只企鹅在《Stall Tactics》里原地不动",
+  "zh_oneliner": "浏览器解谜游戏《Stall Tactics》的开发者拆解开局谜面：五格摊位、三只企鹅、一步之内如何让谁都不挨着谁。",
+  "en_title": "Why the penguin you tap stays put in Stall Tactics",
+  "en_oneliner": "The developer of browser puzzle game Stall Tactics breaks down its opening board: five stalls, three penguins, and one move to leave nobody sitting next to anyone else."
+ },
+ "https://www.blendernation.com/2026/12/21/clayvoyant-open-source-blender-pipeline-for-procedural-sdf-clay-stop-motion-from-yaml": {
+  "zh_title": "Clayvoyant：用 YAML 生成程序化 SDF 黏土定格动画的开源 Blender 管线",
+  "zh_oneliner": "Ibrahim Sultan 发布开源工具 Clayvoyant，可把 YAML 场景文件在本地转成带配音与字幕的黏土定格短片，适合独立创作者低成本做过场动画。",
+  "en_title": "Clayvoyant: Open-Source Blender Pipeline for Procedural SDF Clay Stop-Motion from YAML",
+  "en_oneliner": "Ibrahim Sultan released Clayvoyant, an open-source tool that turns YAML scene files into voiced, subtitled clay stop-motion shorts locally, offering indie creators a low-cost way to make cutscenes."
  }
 }
