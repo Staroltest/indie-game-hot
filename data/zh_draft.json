@@ -67462,5 +67462,23 @@
   "zh_oneliner": "一位 Cocos 开发者吐槽厦门本地相关岗位稀少，折射出小城市游戏开发就业机会的收缩。",
   "en_title": "Only a Handful of Cocos Jobs Left in Xiamen on Boss Zhipin",
   "en_oneliner": "A Cocos developer notes how few local Cocos jobs remain in Xiamen, reflecting shrinking game development opportunities in smaller cities."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-we-shipped-a-free-fan-made-rec-room-revival-55d7": {
+  "zh_title": "Flux Rec 现已上线——粉丝自制的免费 Rec Room 复活版发布",
+  "zh_oneliner": "Ripo Team 发布了粉丝自制的免费非官方项目 Flux Rec，试图让玩家重温 Rec Room 的社交游玩体验。",
+  "en_title": "Flux Rec is OUT NOW — we shipped a free fan-made Rec Room revival",
+  "en_oneliner": "Ripo Team has released Flux Rec, a free unofficial fan-made project aiming to bring back the social play experience of Rec Room."
+ },
+ "https://dev.to/yang_rocky_2ac2041abd9a8c/bidirectional-bfs-wavefront-tracing-across-52068-english-words-in-sub-millisecond-browser-js-1bfc": {
+  "zh_title": "在浏览器 JS 中对 52,068 个英文单词做双向 BFS 与波前追踪，亚毫秒级完成",
+  "zh_oneliner": "作者分享了纯前端实现单词接龙最短路径搜索的做法，用紧凑图索引和有界前沿扩展把查询压到亚毫秒级。",
+  "en_title": "Bidirectional BFS & Wavefront Tracing Across 52,068 English Words in Sub-Millisecond Browser JS",
+  "en_oneliner": "A look at searching shortest word-ladder paths entirely in the browser, using compact graph indexing and bounded frontier expansion to reach sub-millisecond queries."
+ },
+ "https://dev.to/yang_rocky_2ac2041abd9a8c/lowest-common-ancestor-lca-clade-scoring-across-365-linnaean-taxa-in-browser-js-202i": {
+  "zh_title": "在浏览器 JS 中对 365 个林奈分类单元做最近共同祖先（LCA）支系评分",
+  "zh_oneliner": "作者为猜动物游戏设计了基于分类学亲缘关系的评分方式，让每次猜错都能给出有结构的方向提示，而非简单的对错反馈。",
+  "en_title": "Lowest Common Ancestor (LCA) Clade Scoring Across 365 Linnaean Taxa in Browser JS",
+  "en_oneliner": "Designing taxonomy-based scoring for an animal-guessing game so each wrong guess returns structured biological hints instead of plain right-or-wrong feedback."
  }
 }
