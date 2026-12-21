@@ -68374,5 +68374,89 @@
   "zh_oneliner": "《BioShock》创作者谈到 AAA 开发中创新的高昂成本，并肯定《Grand Theft Auto 6》在本世代中的突出表现。",
   "en_title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
   "en_oneliner": "The creator of BioShock discusses the high cost of innovation in AAA development and praises Grand Theft Auto 6 as a standout of this generation."
+ },
+ "https://dev.to/maxxai/met-ai-een-speelbare-game-maken-van-low-poly-assets-naar-een-eerste-level-1847": {
+  "zh_title": "用 AI 做一款可玩的游戏：从低多边形资产到第一个关卡",
+  "zh_oneliner": "作者分享不用大团队、靠清晰提示词和统一资产风格分小步测试，做出首个可玩关卡的教程。",
+  "en_title": "Met AI een speelbare game maken: van low-poly assets naar een eerste level",
+  "en_oneliner": "The author shares a tutorial on building a first playable level without a big team, using clear prompts, a consistent asset style, and small testable steps."
+ },
+ "https://dev.to/inkandchoice/our-community-storys-final-vote-got-zero-votes-we-shipped-the-default-ending-and-said-so-281e": {
+  "zh_title": "社区故事最终投票零票，我们上线了默认结局并坦白说明",
+  "zh_oneliner": "团队复盘三天 Telegram 群体游玩恐怖故事《The Cabin》后，因终局投票无人参与而采用默认结局的经历。",
+  "en_title": "Our community story's final vote got zero votes. We shipped the default ending — and said so.",
+  "en_oneliner": "The team recaps a three-day Telegram group playthrough of the horror story The Cabin, where a final vote with no participants led them to ship the default ending."
+ },
+ "https://www.rockpapershotgun.com/just-try-to-resist-pressing-the-button-in-seaside-physics-simulation-sandcastle-that-summons-up-a-tidal-wave-to-wipe-out-all-your-carefully-built-fortresses": {
+  "zh_title": "海边物理模拟游戏 Sandcastle：忍住别按召唤海啸冲垮城堡的按钮",
+  "zh_oneliner": "文章介绍一款在海边堆沙堡、又能一键引来巨浪摧毁自己作品的物理模拟游戏。",
+  "en_title": "Just try to resist pressing the button in seaside physics simulation Sandcastle that summons up a tidal wave to wipe out all your carefully built fortresses",
+  "en_oneliner": "The article introduces a seaside physics simulation where you build sandcastles and can summon a tidal wave to destroy your own work with one button."
+ },
+ "https://www.gcores.com/radios/223723": {
+  "zh_title": "AI 正在改变游戏，我们在清华和开发者们聊了聊",
+  "zh_oneliner": "机核记录腾讯互娱在清华分享 AI 用于游戏资产、引擎与智能 NPC 的实践及相关人才需求。",
+  "en_title": "AI Is Changing Games: We Talked With Developers at Tsinghua",
+  "en_oneliner": "Gcores records Tencent Games sharing at Tsinghua how AI is used in game assets, engines, and intelligent NPCs, and what talent those roles require."
+ },
+ "https://dev.to/itsevilduck/a-memory-search-cheat-finder-for-any-game-on-a-1-gb-linux-handheld-2pd": {
+  "zh_title": "为 1GB Linux 掌机上的任意游戏做内存搜索作弊查找器",
+  "zh_oneliner": "作者介绍如何扩展 Pocket Porter 的游戏内菜单，让掌机游戏不必逐引擎手写也能查找内存修改项。",
+  "en_title": "A memory-search cheat finder for any game on a 1 GB Linux handheld",
+  "en_oneliner": "The author explains how they extended Pocket Porter's in-game menu so handheld games can find memory modifications without hand-writing them per engine."
+ },
+ "https://aftermath.site/gta-vi-shoot-knees-legs": {
+  "zh_title": "我给 Leonida 的医疗系统和居民医保压上了不合理的负担",
+  "zh_oneliner": "作者以玩家视角调侃 GTA VI 虚构城市 Vice City 的医院将承受的混乱场面。",
+  "en_title": "I Have Placed An Unreasonable Burden On Leonida's Medical System, And The Health Insurance Of Its Residents",
+  "en_oneliner": "The author jokes from a player's perspective about the chaos Vice City's hospitals will face in GTA VI."
+ },
+ "https://dev.to/canad1an/sending-surplus-to-the-neediest-region-and-the-two-bugs-it-found-5a6k": {
+  "zh_title": "把盈余送往最匮乏地区，以及由此发现的两个 Bug",
+  "zh_oneliner": "浏览器策略游戏 Last Thaw 的作者复盘资源调配机制如何暴露出两个隐藏问题。",
+  "en_title": "Sending surplus to the neediest region, and the two bugs it found",
+  "en_oneliner": "The creator of the browser strategy game Last Thaw recounts how a resource redistribution mechanic exposed two hidden bugs."
+ },
+ "https://dev.to/maxxai/update-complete-asset-bundle-live-eu999-jam-code-lowpolyjam-en-gratis-demos-3f9p": {
+  "zh_title": "更新：完整资产包上线（9.99 欧元）、jam 代码 LOWPOLYJAM 与免费演示",
+  "zh_oneliner": "作者宣布包含 20 个 2D、3D、音频与代码包的资产合集在 Gumroad 上架，并附 jam 优惠与免费演示。",
+  "en_title": "Update: Complete Asset Bundle live (€9,99), jam-code LOWPOLYJAM en gratis demo's",
+  "en_oneliner": "The author announces a Gumroad asset bundle of 20 packs covering 2D, 3D, audio, and code, with a jam discount and free demos."
+ },
+ "https://80.lv/articles/megabonk-developer-turned-out-to-be-a-popular-youtuber-with-almost-3-8m-subscribers": {
+  "zh_title": "Megabonk 开发者原来是拥有近 380 万订阅者的热门 YouTuber",
+  "zh_oneliner": "报道指出这款走红的 roguelike 背后开发者 Vedinad 其实是知名视频创作者，名字倒读即见端倪。",
+  "en_title": "Megabonk Developer Turned Out to Be a Popular YouTuber with Almost 3.8M Subscribers",
+  "en_oneliner": "The report notes that Vedinad, developer of the viral roguelike, is actually a well-known video creator, as reading the name backward suggests."
+ },
+ "https://dev.to/_ed179994b6c24a61b5e3db/testing-a-game-replay-one-millisecond-on-either-side-of-the-deadline-46l9": {
+  "zh_title": "在截止时刻前后一毫秒测试游戏回放",
+  "zh_oneliner": "作者用门锁时序的临界案例说明，60fps 截图看似相同也可能掩盖回放结果的对错。",
+  "en_title": "Testing a game replay one millisecond on either side of the deadline",
+  "en_oneliner": "Using a door-lock timing edge case, the author shows how identical-looking 60fps screenshots can hide whether a replay produced the right result."
+ },
+ "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2": {
+  "zh_title": "2025 年最佳游戏之一可能登陆 Switch 2",
+  "zh_oneliner": "11 bit studios 的 The Alters 已获 USK 分级，暗示这款作品或将推出 Switch 2 版本。",
+  "en_title": "One Of 2025's Best Games Could Be Coming To Switch 2",
+  "en_oneliner": "11 bit studios' The Alters has received a USK rating, suggesting the game may be coming to Switch 2."
+ },
+ "https://80.lv/articles/how-deep-rock-galactic-survivor-s-levels-were-designed-around-mining": {
+  "zh_title": "《Deep Rock Galactic: Survivor》的关卡如何围绕采矿设计",
+  "zh_oneliner": "Funday Games 游戏总监讲解可破坏地形生成与敌人寻路如何适配不断变化的矿洞环境。",
+  "en_title": "How Deep Rock Galactic: Survivor's Levels Were Designed Around Mining",
+  "en_oneliner": "Funday Games' game director explains how destructible terrain generation and enemy pathfinding adapt to constantly changing mine environments."
+ },
+ "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today": {
+  "zh_title": "《S.T.A.L.K.E.R. 2》模组登陆 PS5，今天即可安装",
+  "zh_oneliner": "官方宣布 PS5 版已通过游戏内模组浏览器上线模组支持，并预告后续模组功能的下一步计划。",
+  "en_title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+  "en_oneliner": "Official mod support for the PS5 version has launched through the in-game Mod Browser, with a first look at what is next for modding."
+ },
+ "https://indiegamesplus.com/the-witchs-bakery-review": {
+  "zh_title": "《The Witch's Bakery》讲的是烘焙与治愈",
+  "zh_oneliner": "评测称这款把女巫与面包房结合的作品制作精良，给作者留下了很好的印象。",
+  "en_title": "‘The Witch’s Bakery’ is all about baking and healing",
+  "en_oneliner": "The review calls this witch-and-bakery game fantastic and well made, leaving a strong impression on the author."
  }
 }
