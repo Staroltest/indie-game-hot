@@ -68260,5 +68260,65 @@
   "zh_oneliner": "Nintendo 将在 12 月 22 日为《塞尔达传说》电影办一场专场直面会，IP 影视化与跨媒体宣发的节奏值得开发者观察。",
   "en_title": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December",
   "en_oneliner": "Nintendo will hold a dedicated Direct for The Legend of Zelda movie on 22 December, a cross-media marketing beat worth watching for developers."
+ },
+ "https://dev.to/rpscripts-dev/fivem-loading-screens-loadscreen-input-cursor-and-handover-data-1k1h": {
+  "zh_title": "FiveM 加载画面：loadscreen、输入光标与数据交接",
+  "zh_oneliner": "讲 FiveM 用 NUI 页面替换默认加载画面的做法，包括在资源清单中声明、接收服务器传来的数据，以及处理输入光标等细节。",
+  "en_title": "FiveM loading screens: loadscreen, input cursor and handover data",
+  "en_oneliner": "How FiveM replaces the default loading screen with an NUI page, covering the resource manifest declaration, receiving server data, and handling the input cursor."
+ },
+ "https://dev.to/tnaruto/why-shipping-a-file-format-alone-failed-spritestudios-7-16x-smaller-ssab-1482": {
+  "zh_title": "只发布文件格式为什么失败：SpriteStudio 体积小 7–16 倍的 .ssab",
+  "zh_oneliner": "复盘 SpriteStudio 紧凑二进制动画格式为何没人采用——只有配套播放器能读的格式推不动生态，第三次尝试换了打法。",
+  "en_title": "Why Shipping a File Format Alone Failed: SpriteStudio's 7–16x Smaller .ssab",
+  "en_oneliner": "A postmortem on why SpriteStudio's compact binary animation format saw no adoption when only its own player could read it, and what changed on the third attempt."
+ },
+ "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday": {
+  "zh_title": "四代 Xbox、一个 Game Pass 订阅，假期里无数种玩法",
+  "zh_oneliner": "Xbox 官方盘点假期期间用一份 Game Pass 订阅跨四代主机游玩的各种方式，偏玩家向的节日推荐。",
+  "en_title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+  "en_oneliner": "Xbox's official holiday roundup of ways to play across four console generations with a single Game Pass subscription, aimed mainly at players."
+ },
+ "https://www.pocketgamer.biz/burn-rate-tax-deadlines-and-ai-what-it-takes-to-get-a-games-studio-funded-in-2027": {
+  "zh_title": "烧钱速度、税收抵免与 AI：投资者 2027 年想从游戏工作室看到什么",
+  "zh_oneliner": "多位投资与融资从业者谈 2027 年游戏工作室想拿到钱要过哪些关，现金消耗、税收优惠和 AI 用法都是审查重点。",
+  "en_title": "Burn rate, tax credits and AI: What investors want from games studios in 2027",
+  "en_oneliner": "Investors and funding specialists explain what a games studio must show to get backed in 2027, with burn rate, tax credits and AI use under scrutiny."
+ },
+ "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk": {
+  "zh_title": "Capcom 想继续做《鬼武者》，若给《剑之道》出续作希望别再等六年",
+  "zh_oneliner": "Capcom 表示《鬼武者》系列沉寂二十年后回归不易，若再做续作希望开发周期能比这一作的六年短。",
+  "en_title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+  "en_oneliner": "Capcom says Onimusha's return after two dormant decades was hard won, and any sequel should ideally take less than this entry's six years."
+ },
+ "https://dev.to/danielenglish1996/c4530-in-an-unreal-plugin-why-trycatch-had-to-go-subtitleforge-v101-26jm": {
+  "zh_title": "Unreal 插件里的 C4530：为什么必须去掉 try/catch（SubtitleForge v1.0.1）",
+  "zh_oneliner": "字幕插件 SubtitleForge 过 Fab 审核时只卡在一个异常处理警告 C4530 上，作者记录了为何最终要移除 try/catch。",
+  "en_title": "C4530 in an Unreal Plugin: Why try/catch Had to Go (SubtitleForge v1.0.1)",
+  "en_oneliner": "The SubtitleForge subtitle plugin hit a single C4530 exception-handling warning in Fab review, and its author explains why try/catch had to be removed."
+ },
+ "https://dev.to/can_gl/how-a-browser-games-portal-organizes-thousands-of-games-for-search-546f": {
+  "zh_title": "浏览器游戏门户如何组织数千款游戏以便搜索",
+  "zh_oneliner": "拆解浏览器游戏站表面简单的缩略图网格背后，其实是一个数千个相似页面如何被搜索与区分的组织问题。",
+  "en_title": "How a Browser Games Portal Organizes Thousands of Games for Search",
+  "en_oneliner": "Behind a browser games portal's simple thumbnail grid sits a search problem: organizing thousands of similar pages so players can actually find games."
+ },
+ "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it": {
+  "zh_title": "《战争机器》之父 Cliff Bleszinski：绝大多数开发者都在用 AI，只是没人愿意承认",
+  "zh_oneliner": "Cliff Bleszinski 直言 AI 已被绝大多数开发者实际使用，只是公开承认的人很少，折射行业对 AI 的微妙态度。",
+  "en_title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
+  "en_oneliner": "Cliff Bleszinski argues AI is already used by the vast majority of developers, even if few will say so publicly, highlighting the industry's uneasy stance."
+ },
+ "https://dev.to/rpscripts-dev/fivem-server-ip-and-ports-what-30120-40120-and-cfxrejoin-mean-17ka": {
+  "zh_title": "FiveM 服务器 IP 与端口：30120、40120 和 cfx.re/join 分别是什么",
+  "zh_oneliner": "厘清 FiveM 服务器两个易混地址的区别：玩家连接的游戏端点与浏览器打开的 txAdmin 面板，各用不同端口、面向不同人群。",
+  "en_title": "FiveM server IP and ports: what 30120, 40120 and cfx.re/join mean",
+  "en_oneliner": "Clarifying the two easily confused FiveM server addresses: the game endpoint players connect to and the txAdmin panel opened in a browser, on different ports for different audiences."
+ },
+ "https://dev.to/rpscripts-dev/fivem-keybinds-registerkeymapping-f8-binds-and-the-key-names-that-work-4oin": {
+  "zh_title": "FiveM 按键绑定：RegisterKeyMapping、F8 绑定与真正有效的键名",
+  "zh_oneliner": "区分 FiveM 里 F8 控制台临时绑定与资源通过 RegisterKeyMapping 注册、可在设置里改的按键，并列出能用的键名。",
+  "en_title": "FiveM keybinds: RegisterKeyMapping, F8 binds and the key names that work",
+  "en_oneliner": "Distinguishing quick F8 console binds in FiveM from resource-registered key mappings players can change in Settings, plus which key names actually work."
  }
 }
