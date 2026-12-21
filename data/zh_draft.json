@@ -67384,5 +67384,35 @@
   "zh_oneliner": "国产乙女游戏代表作《恋与制作人》迎来九周年，回顾它如何带动这一品类的研发热潮并持续运营。",
   "en_title": "Nine Years in Love: Mr. Love: Queen's Choice Keeps Pushing the Boundaries of Love",
   "en_oneliner": "Mr. Love: Queen's Choice, a landmark of Chinese otome games, marks its ninth anniversary and its role in sparking the genre's development boom."
+ },
+ "http://www.gamelook.com.cn/2026/12/609090": {
+  "zh_title": "世纪华通总裁谢斐：AI 把游戏人挤到了什么位置？让我们关心人",
+  "zh_oneliner": "世纪华通总裁谢斐在中国游戏产业年会上谈 AI 冲击下游戏从业者的处境，呼吁行业在追逐技术时更关注人的价值。",
+  "en_title": "Century Huatong President Xie Fei: Where Has AI Pushed Game Makers? Let Us Care About People",
+  "en_oneliner": "Century Huatong president Xie Fei spoke at the China Game Industry Annual Conference about game workers' place under AI's impact, urging the industry to care more about people while chasing technology."
+ },
+ "https://dev.to/dumbgamelab/my-friend-invite-button-was-sharing-a-literal-s-across-nine-godot-games-1pog": {
+  "zh_title": "我的好友邀请按钮在九款 Godot 游戏里分享的都是字面量 %s",
+  "zh_oneliner": "开发者复盘九款 Godot 手游共用的好友邀请功能为何只发出未填充的 %s 占位符，提醒检查分享文案的格式化环节。",
+  "en_title": "My friend invite button was sharing a literal %s across nine Godot games",
+  "en_oneliner": "A developer traces why the shared friend-invite feature in nine Godot mobile games sent an unfilled %s placeholder, a reminder to check share-text formatting."
+ },
+ "https://www.youxituoluo.com/535175.html": {
+  "zh_title": "国内游戏市场突破3700亿，腾讯6000万预约新游上线，蔡浩宇AI游戏宣布停服｜陀螺周报",
+  "zh_oneliner": "陀螺周报盘点一周产业要点，包括国内游戏市场规模突破 3700 亿元、腾讯高预约新游上线与蔡浩宇旗下 AI 游戏宣布停服。",
+  "en_title": "China's game market tops 370 billion yuan, Tencent's 60-million-reservation title launches, Cai Haoyu's AI game to shut down | Tuoluo Weekly",
+  "en_oneliner": "Tuoluo Weekly rounds up the week's industry highlights, including China's game market passing 370 billion yuan, Tencent's highly reserved new title launching, and Cai Haoyu's AI game announcing its shutdown."
+ },
+ "http://www.gamelook.com.cn/2026/12/609092": {
+  "zh_title": "2026年中国游戏产业报告：国内产值3714亿元，小游戏破720亿、出海高增速",
+  "zh_oneliner": "2026 年中国游戏产业报告显示国内产值达 3714 亿元，小游戏规模突破 720 亿元，海外市场保持高速增长。",
+  "en_title": "2026 China Game Industry Report: domestic output reaches 371.4 billion yuan, mini-games pass 72 billion, overseas growth stays strong",
+  "en_oneliner": "The 2026 China Game Industry Report puts domestic output at 371.4 billion yuan, with mini-games passing 72 billion yuan and overseas markets still growing fast."
+ },
+ "https://dev.to/brian_darlianto/how-we-made-a-3d-multiplayer-browser-game-run-on-low-end-phones-2709": {
+  "zh_title": "我们如何让一款 3D 多人浏览器游戏在低端手机上跑起来",
+  "zh_oneliner": "开发者分享一款免下载 3D 多人浏览器游戏针对低端手机的性能优化经验，涵盖浏览器端运行的取舍。",
+  "en_title": "How we made a 3D multiplayer browser game run on low-end phones",
+  "en_oneliner": "A developer shares performance optimization lessons for running a no-download 3D multiplayer browser game on low-end phones."
  }
 }
