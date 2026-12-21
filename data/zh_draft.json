@@ -68920,5 +68920,11 @@
   "zh_oneliner": "作者介绍自己直播中毛绒猩猩 AI 搭档 Toby 的副驾玩法，聊它如何围绕通缉星级与导航线参与互动。",
   "en_title": "Co-driving with an AI: what a plush cohost does with wanted stars and a GPS line",
   "en_oneliner": "A streamer explains how Toby, a plush orangutan AI cohost, co-drives during GTA VI streams by reacting to wanted stars and the GPS line."
+ },
+ "https://dev.to/mujahidwork/drafting-a-cs2-major-simulator-brackets-rosters-and-randomness-aii": {
+  "zh_title": "做一个 CS2 Major 模拟器：选秀、对阵表与随机性",
+  "zh_oneliner": "拆解赛事模拟器的系统设计，如何让选秀有分量、对阵快速推进，同时用随机性制造爆冷又不抹掉队伍实力差距。",
+  "en_title": "Drafting a CS2 Major Simulator: Brackets, Rosters and Randomness",
+  "en_oneliner": "A systems-design breakdown of tournament simulators, balancing a meaningful draft and fast-resolving brackets with randomness that creates upsets without erasing team strength gaps."
  }
 }
