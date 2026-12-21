@@ -67744,5 +67744,65 @@
   "zh_oneliner": "Ibrahim Sultan 发布开源工具 Clayvoyant，可把 YAML 场景文件在本地转成带配音与字幕的黏土定格短片，适合独立创作者低成本做过场动画。",
   "en_title": "Clayvoyant: Open-Source Blender Pipeline for Procedural SDF Clay Stop-Motion from YAML",
   "en_oneliner": "Ibrahim Sultan released Clayvoyant, an open-source tool that turns YAML scene files into voiced, subtitled clay stop-motion shorts locally, offering indie creators a low-cost way to make cutscenes."
+ },
+ "https://forum.cocos.org/t/topic/178478": {
+  "zh_title": "Codex 6.3 的强大之处",
+  "zh_oneliner": "一位开发者分享用 Codex 6.3 做微信小游戏的体验，称新版在界面设计以及宣传图等物料生成上明显更好用。",
+  "en_title": "How powerful Codex 6.3 is",
+  "en_oneliner": "A developer shares using Codex 6.3 for a WeChat mini game, saying the new version is noticeably better for interface design and generating promotional artwork and other materials."
+ },
+ "https://www.pocketgamer.biz/voting-ends-soon-for-the-pocket-gamer-awards-2027": {
+  "zh_title": "Pocket Gamer Awards 2027 投票即将截止",
+  "zh_oneliner": "面向移动游戏行业的 Pocket Gamer Awards 2027 提醒业界尽快完成投票，评选由 PocketGamer.com 的出版团队主办。",
+  "en_title": "Voting ends soon for the Pocket Gamer Awards 2027",
+  "en_oneliner": "The Pocket Gamer Awards 2027, celebrating the mobile games business and run by the PocketGamer.com publishing team, is reminding the industry to vote before voting closes."
+ },
+ "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling": {
+  "zh_title": "法官裁定消费者无权要求美国关税退款，Sony 胜诉",
+  "zh_oneliner": "一名法官驳回消费者要求 Sony 转交其所获美国关税退款的诉讼，裁定消费者无权分得这笔退款。",
+  "en_title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+  "en_oneliner": "A judge dismissed a consumer lawsuit seeking a share of tariff refunds Sony received from the US government, ruling that consumers are not owed that money."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-a-free-fan-made-rec-room-revival-2j1f": {
+  "zh_title": "Flux Rec 现已上线：一款免费的粉丝自制 Rec Room 复活项目",
+  "zh_oneliner": "Ripo Team 推出免费公开的粉丝项目 Flux Rec，试图重现 Rec Room 的社交聚会、创作与多人玩法。",
+  "en_title": "Flux Rec is OUT NOW — a free fan-made Rec Room revival",
+  "en_oneliner": "Ripo Team has launched Flux Rec, a free public fan project aiming to revive Rec Room's social hangouts, creation tools, and multiplayer fun."
+ },
+ "https://dev.to/gemmahadi/i-ship-android-games-in-gdscript-heres-your-first-playable-system-in-20-minutes-1feo": {
+  "zh_title": "我用 GDScript 发布 Android 游戏：20 分钟做出第一个可玩系统",
+  "zh_oneliner": "这篇教程面向想用 GDScript 做 Android 游戏的开发者，目标是跳过空泛的入门示例，直接在 20 分钟内搭出可玩的系统。",
+  "en_title": "I Ship Android Games in GDScript. Here's Your First Playable System in 20 Minutes",
+  "en_oneliner": "This tutorial for developers shipping Android games in GDScript skips generic beginner examples and aims to build a playable system in 20 minutes."
+ },
+ "https://dev.to/crawlslim_dev/how-to-wire-seamless-8-bit-chiptune-loops-200-retro-sfx-in-godot-4-unity-free-lite-pack-bdd": {
+  "zh_title": "如何在 Godot 4 与 Unity 中接入无缝 8-bit 芯片音乐循环与 200 多个复古音效",
+  "zh_oneliner": "文章介绍零依赖地处理复古平台游戏背景音乐循环衔接的方法，避免循环点出现咔哒声或短暂静默，并附免费精简音效包。",
+  "en_title": "How to Wire Seamless 8-Bit Chiptune Loops & 200+ Retro SFX in Godot 4 & Unity (Free Lite Pack Included)",
+  "en_oneliner": "The post shows a zero-dependency way to loop retro platformer music in Godot 4 and Unity without clicks or brief silence at the loop point, with a free lite sound pack included."
+ },
+ "https://www.gcores.com/articles/223806": {
+  "zh_title": "《魔法气泡 特趣思 俄罗斯方块》系列全球累计销量达 400 万份",
+  "zh_oneliner": "世嘉宣布该动作益智系列全球累计销量突破 400 万份，并同步开启魔法气泡 35 周年纪念促销，多平台作品最高半价。",
+  "en_title": "Puyo Puyo Tetris series reaches 4 million copies sold worldwide",
+  "en_oneliner": "Sega says the action-puzzle series has passed 4 million copies worldwide and launched a Puyo Puyo 35th anniversary sale with up to half off across platforms."
+ },
+ "https://dev.to/hesilong/how-i-improved-the-mobile-experience-of-a-3d-browser-puzzle-game-18hm": {
+  "zh_title": "我如何改进一款 3D 浏览器益智游戏的移动端体验",
+  "zh_oneliner": "作者复盘发现，移动端玩家的首要问题不是关卡数量，而是能否顺利上手，因此把优化重点放在操作舒适度与理解成本上。",
+  "en_title": "How I Improved the Mobile Experience of a 3D Browser Puzzle Game",
+  "en_oneliner": "The author found that mobile players needed comfort and clarity more than more levels, so the work focused on making the 3D browser puzzle game easier to get into."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-we-launched-a-free-fan-made-rec-room-revival-4ja9": {
+  "zh_title": "Flux Rec 现已上线：我们推出了免费的粉丝自制 Rec Room 复活项目",
+  "zh_oneliner": "Ripo Team 宣布 Flux Rec 正式上线，玩家可在 PC 与 VR 上免费创作、游玩并与朋友聚会。",
+  "en_title": "Flux Rec Is Out Now: We Launched a Free Fan-Made Rec Room Revival",
+  "en_oneliner": "Ripo Team announced that Flux Rec is live, letting players create, play, and hang out with friends for free on PC and in VR."
+ },
+ "https://dev.to/globalteam1011/gdevelop-create-2d-and-3d-games-without-traditional-coding-597f": {
+  "zh_title": "GDevelop：无需传统编程即可创作 2D 与 3D 游戏",
+  "zh_oneliner": "文章介绍 GDevelop 这款面向低代码开发者的引擎，如何让创作者不写传统代码也能制作 2D 与 3D 游戏。",
+  "en_title": "GDevelop: Create 2D and 3D Games Without Traditional Coding",
+  "en_oneliner": "The post introduces GDevelop as a low-code engine that lets creators build 2D and 3D games without traditional programming."
  }
 }
