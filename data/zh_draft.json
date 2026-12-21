@@ -68728,5 +68728,35 @@
   "zh_oneliner": "PEEL 团队复盘试玩中惊吓桥段因玩家视线不在触发方向而落空的问题，指出吓空的体验比没有惊吓更伤氛围。",
   "en_title": "PEEL devlog #6: A scare that misses is worse than no scare",
   "en_oneliner": "The PEEL team examines playtests where scares fired while players were looking the wrong way, and why a missed scare hurts more than none at all."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/the-4-line-camera-lerp-formula-every-html5-ai-game-developer-needs-4mg4": {
+  "zh_title": "HTML5 与 AI 游戏开发者都该掌握的四行相机 Lerp 公式",
+  "zh_oneliner": "文章用四行线性插值代码替代相机硬锁玩家坐标的做法，让 2D 浏览器游戏的镜头跟随更平滑自然。",
+  "en_title": "The 4-Line Camera Lerp Formula Every HTML5 & AI Game Developer Needs",
+  "en_oneliner": "The post replaces rigidly locking the camera to the player's coordinates with four lines of linear interpolation, giving 2D browser games smoother, more natural camera follow."
+ },
+ "https://dev.to/signalforgelabs/pulsecadence-turning-presage-smartspectra-signals-into-a-zero-video-breathing-game-wcag-aaa-380b": {
+  "zh_title": "PulseCadence：把 Presage SmartSpectra 信号变成零视频呼吸游戏与 WCAG AAA 无障碍伙伴",
+  "zh_oneliner": "作者用 Presage SmartSpectra 的生理信号做了一款本地优先的呼吸节奏游戏，并兼顾 WCAG AAA 无障碍设计。",
+  "en_title": "PulseCadence: Turning Presage SmartSpectra Signals into a Zero-Video Breathing Game & WCAG AAA Accessibility Companion",
+  "en_oneliner": "The author builds a local-first breathing rhythm game from Presage SmartSpectra physiological signals, with WCAG AAA accessibility built in."
+ },
+ "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year": {
+  "zh_title": "去年提名 The Game Awards 的《命运2》手游将于明年关服",
+  "zh_oneliner": "网易宣布《命运：崛起》将于明年停运，尽管这款手游开局表现不错。",
+  "en_title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
+  "en_oneliner": "NetEase is shutting down Destiny: Rising next year despite the mobile game's strong start."
+ },
+ "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down": {
+  "zh_title": "《命运2》最终更新之后，这款 MMO FPS 的手游衍生作将于明年关服",
+  "zh_oneliner": "网易宣布《命运：崛起》新年停运，加上《命运2》的最终更新，命运系列的新内容可能就此画上句号。",
+  "en_title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+  "en_oneliner": "NetEase has announced Destiny: Rising will close in the new year, which together with Destiny 2's final update may mark the end of new Destiny content."
+ },
+ "https://aftermath.site/dotesports-owner-gambling": {
+  "zh_title": "报道：Dot Esports 新东家删稿并塞满博彩链接",
+  "zh_oneliner": "报道称 Dot Esports 的新东家删除了站内文章并填入博彩链接，前东家 Gamurs 未透露 2025 年把网站卖给了谁。",
+  "en_title": "Report: Dot Esports' New Owner Deleted Stories, Filled Site With Gambling Links",
+  "en_oneliner": "A report says Dot Esports' new owner deleted stories and filled the site with gambling links, while previous owner Gamurs would not say who bought it in 2025."
  }
 }
