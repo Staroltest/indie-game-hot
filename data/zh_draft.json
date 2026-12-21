@@ -68878,5 +68878,23 @@
   "zh_oneliner": "文章认为无需安装和注册的光谱猜测游戏更适合群聊聚会，能让朋友快速开局、轻松互动。",
   "en_title": "The Best Online Party Game for Group Chats Is a Spectrum, Not a Quiz",
   "en_oneliner": "The article argues that a spectrum guessing game with no installs or sign-ups suits group chats best, letting friends start fast and interact casually."
+ },
+ "https://dev.to/mthemoneyape/why-id-race-a-falling-token-building-gecko-dash-with-coingecko-and-solana-3p9n": {
+  "zh_title": "为什么我愿意追一个下跌的代币：用 CoinGecko 与 Solana 做 Gecko Dash",
+  "zh_oneliner": "作者复盘一款把代币涨跌变成赛道速度的休闲游戏，聊实时行情数据如何被做成可玩的竞速机制。",
+  "en_title": "Why I’d Race a Falling Token: Building Gecko Dash with CoinGecko and Solana",
+  "en_oneliner": "A developer looks back on turning live token price moves into racing speed in a casual game built with CoinGecko and Solana."
+ },
+ "https://dev.to/synthplaygames/kilo-spoon-free-casual-browser-game-built-with-canvas-2d-particles-4f53": {
+  "zh_title": "KILO SPOON：一款用 Canvas 2D 与粒子系统做的免费休闲浏览器游戏",
+  "zh_oneliner": "一款主题就是铲沙子的极简放置小游戏，分享其 Canvas 2D 渲染与粒子效果的浏览器实现。",
+  "en_title": "KILO SPOON: Free CASUAL Browser Game Built with Canvas 2D & Particles",
+  "en_oneliner": "A tiny idle browser game about shoveling sand, built with Canvas 2D rendering and a particle system."
+ },
+ "https://dev.to/cx858888prog/par-by-breadth-first-search-why-a-daily-pouring-puzzle-throws-away-13-deals-for-every-one-it-keeps-584k": {
+  "zh_title": "用广度优先搜索算最优步数：为什么一款每日倒水解谜每保留一局要丢掉十三局",
+  "zh_oneliner": "作者拆解一款每日分拣解谜的关卡生成：用广度优先搜索求最优解并筛选掉过易或无解的牌局。",
+  "en_title": "Par by breadth-first search: why a daily pouring puzzle throws away 13 deals for every one it keeps",
+  "en_oneliner": "How a daily pouring puzzle uses breadth-first search to compute par and filter out most generated deals before keeping one."
  }
 }
