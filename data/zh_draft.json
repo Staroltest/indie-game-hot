@@ -67672,5 +67672,41 @@
   "zh_oneliner": "一篇用 Rust 分析 8000 Hz 鼠标上报的文章，指出 USB 集线器与系统调度会把多次移动报告合并批处理，并用统计方法把这种合并效应与真实延迟区分开。",
   "en_title": "Why 8,000 Hz Mouse Testers Lie: Separating USB Coalescing with 2-Gaussian EM and Allan Deviation in Rust",
   "en_oneliner": "A Rust-based analysis of 8,000 Hz mouse reporting showing how USB hubs and OS scheduling batch movement reports, and how statistical methods can separate that coalescing from true latency."
+ },
+ "https://dev.to/durgeshalex/how-i-built-a-free-online-ludo-game-with-whatsapp-room-links-on-cloudflare-durable-objects-1h9e": {
+  "zh_title": "我如何用 Cloudflare Durable Objects 做一款带 WhatsApp 房间链接的免费在线飞行棋",
+  "zh_oneliner": "作者分享用 Cloudflare Durable Objects 实现免安装、免登录的多人飞行棋，让家人点开 WhatsApp 链接就能在各自手机上开局。",
+  "en_title": "How I built a free online Ludo game with WhatsApp room links on Cloudflare Durable Objects",
+  "en_oneliner": "The author shares how they built a no-install, no-login multiplayer Ludo game with Cloudflare Durable Objects, so family members can join from a WhatsApp link on their own phones."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-we-launched-a-free-fan-made-rec-room-revival-no5": {
+  "zh_title": "Flux Rec 现已上线：一款免费的粉丝自制 Rec Room 复刻版发布",
+  "zh_oneliner": "Ripo Team 发布免费粉丝项目 Flux Rec，试图复刻 Rec Room 的社交游玩体验，现已开放所有人进入体验。",
+  "en_title": "Flux Rec is OUT NOW: we launched a free fan-made Rec Room revival",
+  "en_oneliner": "Ripo Team has released Flux Rec, a free fan-made project aiming to revive the Rec Room social play experience, now open for anyone to jump in."
+ },
+ "https://80.lv/articles/skydance-xbox-announce-halo-movie-and-warcraft-tv-series": {
+  "zh_title": "Skydance 与 Xbox 宣布《光环》电影和《魔兽》电视剧",
+  "zh_oneliner": "《辐射》制作人 Jonathan Nolan 等人将参与《魔兽》剧集，《光环》电影的卡司与导演则留待后续公布。",
+  "en_title": "Skydance & Xbox Announce Halo Movie and Warcraft TV Series",
+  "en_oneliner": "Fallout producers including Jonathan Nolan will work on the Warcraft series, while the Halo film's cast and director will be revealed later."
+ },
+ "https://www.gcores.com/articles/223795": {
+  "zh_title": "万代南梦宫娱乐STEAM冬季特卖现已正式开始",
+  "zh_oneliner": "万代南梦宫娱乐在 Steam 开启冬季特卖，多款旗下游戏给出折扣，活动持续到 2027 年 1 月 4 日。",
+  "en_title": "Bandai Namco Entertainment's Steam Winter Sale Has Officially Begun",
+  "en_oneliner": "Bandai Namco Entertainment has kicked off its Steam winter sale with discounts across many of its titles, running until January 4, 2027."
+ },
+ "https://www.gcores.com/articles/223787": {
+  "zh_title": "Big Walk感悟——原来我们是灵魂相通的挚友啊~",
+  "zh_oneliner": "作者在与朋友两段共 40 多小时的 Big Walk 旅程后拿到全成就，称其带来的纯粹陪伴感让它成为自己的年度游戏。",
+  "en_title": "Big Walk Reflections: Turns Out We Are Soul-Connected Best Friends",
+  "en_oneliner": "After two journeys and over 40 hours with friends to earn every Big Walk achievement, the author calls its pure sense of companionship their game of the year."
+ },
+ "https://www.gcores.com/articles/223788": {
+  "zh_title": "游戏与注意力 02｜为什么玩家的注意力越来越稀缺？",
+  "zh_oneliner": "文章从通行证疲劳切入，分析每日任务与通行证等设计如何争夺玩家注意力，以及这种注意力为何越来越稀缺。",
+  "en_title": "Games and Attention 02: Why Is Player Attention Becoming Scarcer?",
+  "en_oneliner": "Starting from battle-pass fatigue, the article examines how daily quests and passes compete for player attention and why that attention keeps getting scarcer."
  }
 }
