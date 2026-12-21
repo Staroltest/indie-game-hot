@@ -67552,5 +67552,53 @@
   "zh_oneliner": "文章梳理了把 AI 编程助手生成的网页小游戏原型做成可上线产品的完整流程，重点解决移动端界面、云存档与排行榜后端、打包校验和免费托管等常见卡点。",
   "en_title": "Shipping a Playable HTML5 Game with Claude Code, Codex, or DeepSeek Harness: Cloud Saves, Leaderboards & Free Hosting",
   "en_oneliner": "The post walks through turning an AI-generated web mini-game prototype into a shippable product, tackling mobile UI, cloud saves and leaderboard backends, packaging checks, and free hosting."
+ },
+ "https://indienova.com/indie-game-review/from-invisible-hand-to-automated-factories-simulation-games-overview-part-2": {
+  "zh_title": "从“看不见的手”到自动化工厂：漫谈模拟经营游戏数十年演变（下）",
+  "zh_oneliner": "文章下篇梳理模拟经营游戏几十年的演变，探讨系统控制与资源调度为何如此让人上瘾。",
+  "en_title": "From the Invisible Hand to Automated Factories: Decades of Simulation and Management Games (Part 2)",
+  "en_oneliner": "Part two traces decades of simulation and management games and asks why controlling systems and squeezing resources feels so addictive."
+ },
+ "https://dev.to/gaurav_gangola/i-shipped-my-first-browser-game-on-playgama-orbit-post-and-now-i-need-100-qualifying-plays-1of9": {
+  "zh_title": "我在 Playgama 上线了首款浏览器游戏《Orbit Post》，还差 100 次有效游玩",
+  "zh_oneliner": "一位印度全栈开发者分享首款一键点击太空街机游戏的上线经历，并为达到平台门槛征集试玩。",
+  "en_title": "I shipped my first browser game on Playgama — Orbit Post, and now I need 100 qualifying plays",
+  "en_oneliner": "An Indian full-stack developer shares launching a first one-tap space arcade game and asks for plays to reach the platform threshold."
+ },
+ "https://dev.to/cliq_souq/how-i-built-a-3d-parking-jam-puzzle-game-with-expo-react-native-and-threejs-16mi": {
+  "zh_title": "我如何用 Expo、React Native 和 three.js 做了款 3D 停车解堵益智游戏",
+  "zh_oneliner": "作者复盘一款安卓 3D 益智游戏的开发，玩家要移出拥堵车辆并按颜色安排乘客限时上车。",
+  "en_title": "How I built a 3D parking-jam puzzle game with Expo, React Native and three.js",
+  "en_oneliner": "The author breaks down building an Android 3D puzzle game where players clear jammed vehicles and seat passengers by color against the clock."
+ },
+ "https://dev.to/porepopclinic/testing-a-canvas-palette-knife-on-mobile-why-a-drag-stopped-at-22-1kpe": {
+  "zh_title": "在手机上测试 canvas 调色刀：一次拖拽为何停在 22%",
+  "zh_oneliner": "一次移动端手势测试发现调色刀尖端大面积漏检，文章定位了画布交互判定与视觉位置不一致的问题。",
+  "en_title": "Testing a canvas palette knife on mobile: why a drag stopped at 22%",
+  "en_oneliner": "A mobile gesture test found the palette knife tip missing most of the paint, tracing the bug to a mismatch between hit detection and visuals."
+ },
+ "https://dev.to/biomefinderteam/how-a-seed-based-minecraft-biome-map-works-java-bedrock-and-cave-biomes-1j66": {
+  "zh_title": "基于种子的 Minecraft 生物群系地图如何工作（Java、基岩与洞穴群系）",
+  "zh_oneliner": "文章讲解 Minecraft 世界生成的确定性原理，以及如何仅凭种子在浏览器里还原地形与群系分布。",
+  "en_title": "How a seed-based Minecraft biome map works (Java, Bedrock and cave biomes)",
+  "en_oneliner": "The post explains the determinism behind Minecraft world generation and how a seed alone can reproduce terrain and biome layouts in the browser."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-we-shipped-a-free-fan-made-rec-room-revival-38od": {
+  "zh_title": "《Flux Rec》现已上线：我们做了一款免费的粉丝版 Rec Room 复活作",
+  "zh_oneliner": "粉丝团队的社交休闲游戏已在 Windows、Android 与 Quest 开启抢先体验，主打重游经典社交空间与自定义形象。",
+  "en_title": "Flux Rec is OUT NOW: we shipped a free fan-made Rec Room revival",
+  "en_oneliner": "A fan team's social hangout game has entered early access on Windows, Android and Quest, centered on revisiting a classic social space and customizing avatars."
+ },
+ "https://dev.to/jackwind/your-browser-gamepad-polling-test-is-probably-measuring-your-monitor-1ij3": {
+  "zh_title": "你的浏览器手柄轮询率测试测的可能只是显示器",
+  "zh_oneliner": "文章指出用 requestAnimationFrame 推算手柄轮询率会被显示刷新率误导，并说明 Gamepad API 的能力边界。",
+  "en_title": "Your Browser Gamepad Polling Test Is Probably Measuring Your Monitor",
+  "en_oneliner": "The post warns that deriving gamepad polling rates from requestAnimationFrame is skewed by display refresh, and outlines what the Gamepad API can actually tell you."
+ },
+ "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales": {
+  "zh_title": "Capcom 为庆祝《怪物猎人物语》系列销量破 500 万，开启《物语 3》折扣",
+  "zh_oneliner": "回合制衍生系列累计销量突破 500 万，Capcom 以新作折扣回馈玩家。",
+  "en_title": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
+  "en_oneliner": "The turn-based spin-off series has passed five million copies sold, and Capcom is marking the milestone with a discount on the newest entry."
  }
 }
