@@ -67138,5 +67138,53 @@
   "zh_oneliner": "一位独立开发者复盘其用 C++ 与 SFML 自研的五格骨牌下落方块游戏，重点拆解 v1.9 如何用风险与回报机制塑造玩家的决策张力。",
   "en_title": "Designing Risk-Reward Mechanics in a Pentomino Falling-Block Game: Inside FiveBlocksFall v1.9",
   "en_oneliner": "A solo developer looks back on a pentomino falling-block game built from scratch in C++ and SFML, focusing on how v1.9 uses risk-reward mechanics to shape player decisions."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1221-1227-part-1": {
+  "zh_title": "本周 Steam 值得关注的游戏 12.21 - 12.27（上）",
+  "zh_oneliner": "冬促期间新作节奏放缓，这份周榜整理了 12 月 21 日至 27 日值得独立开发者留意的 Steam 新游。",
+  "en_title": "Steam Games Worth Watching This Week, Dec 21-27 (Part 1)",
+  "en_oneliner": "With new releases slowing during the winter sale, this weekly list rounds up Steam titles worth an indie developer's attention from December 21 to 27."
+ },
+ "https://www.youtube.com/watch?v=vgLJN18-FWI": {
+  "zh_title": "我如何自研游戏引擎并发行了自己的首款独立游戏",
+  "zh_oneliner": "开发者复盘自研引擎做完并发行 Satelital 的全过程，分享为学透开发而踩过的坑与取舍。",
+  "en_title": "How I made a custom game engine and released my first indie game",
+  "en_oneliner": "A developer looks back on building a custom engine to finish and ship Satelital, sharing the pitfalls and trade-offs of learning development the hard way."
+ },
+ "https://indienova.com/indie-game-development/liangxie-beginners-guide-to-godot-and-gdscript-part-16": {
+  "zh_title": "Godot 4 入门教程：枚举&常量&静态、自动加载",
+  "zh_oneliner": "Godot 4 入门系列第 16 篇，跟着示例讲清枚举、常量、静态成员与自动加载的用法。",
+  "en_title": "Godot 4 Beginner Tutorial: Enums, Constants, Statics and Autoloads",
+  "en_oneliner": "Part 16 of a Godot 4 beginner series walks through enums, constants, static members and autoloads with worked examples."
+ },
+ "https://indienova.com/indie-game-development/gdc-lore-don-t-tell-a-guide-for-telling-culturally-rooted-stories-like-venba": {
+  "zh_title": "《薇妮巴一家》的文化叙事",
+  "zh_oneliner": "以《薇妮巴一家》为例谈文化叙事：与其刻意普及文化，不如先把故事和人物讲好。",
+  "en_title": "Cultural Storytelling in Venba",
+  "en_oneliner": "Using Venba as a case study, this piece argues cultural storytelling works better when the story and characters come before teaching the culture."
+ },
+ "https://blog.photonengine.com/kill-your-server-multiplayer-without-dedicated-server": {
+  "zh_title": "无需专用服务器的联机：Photon Fusion 3",
+  "zh_oneliner": "Photon 介绍用有状态中继替代专用服务器的联机方案，避开主机模式与自建服务器的实际痛点。",
+  "en_title": "Multiplayer Without a Dedicated Server: Photon Fusion 3",
+  "en_oneliner": "Photon explains how a stateful relay can replace dedicated servers for multiplayer, sidestepping the practical pain of host mode and running your own servers."
+ },
+ "https://blog.photonengine.com/photon-newsletter-december-2026": {
+  "zh_title": "Photon 2026 年 12 月通讯：Fusion Casual MMO 公开，Quantum 3.1 转正",
+  "zh_oneliner": "本期汇总 Fusion Casual MMO 示例免费开放、Quantum 3.1 稳定版等 Photon 联机产品动态。",
+  "en_title": "Photon Newsletter – December 2026: Fusion Casual MMO goes public, Quantum 3.1 goes stable",
+  "en_oneliner": "This issue rounds up Photon networking news, including the free Fusion Casual MMO sample and the Quantum 3.1 stable release."
+ },
+ "https://blog.photonengine.com/xreal-aura-photon-fusion-qr-code-colocalization": {
+  "zh_title": "Photon Fusion 登陆 XREAL AURA：与 Meta Quest、Galaxy XR 二维码同地定位",
+  "zh_oneliner": "Fusion、Voice 与 Video 已可在 XREAL AURA 上运行，靠打印二维码即可与 Quest、Galaxy XR 用户共享同一空间。",
+  "en_title": "Photon Fusion on XREAL AURA: QR Code Colocalization with Meta Quest and Galaxy XR",
+  "en_oneliner": "Fusion, Voice and Video now run on XREAL AURA, letting users share one space with Quest and Galaxy XR headsets via a printed QR code."
+ },
+ "https://blog.photonengine.com/quantum-3-1-stable-release": {
+  "zh_title": "Photon Quantum 3.1 稳定版发布：布娃娃、游戏时间缩放与模拟测试",
+  "zh_oneliner": "Quantum 3.1 转正，为回滚联机带来布娃娃与稳定堆叠、全员暂停或慢放，以及模拟单元测试工具。",
+  "en_title": "Photon Quantum 3.1 Is Stable: Ragdolls, Game Time Scaling and Simulation Tests",
+  "en_oneliner": "Quantum 3.1 goes stable, bringing ragdolls and stable stacking to rollback games, pause or slow-motion for every player, and simulation unit testing."
  }
 }
