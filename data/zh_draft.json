@@ -68926,5 +68926,35 @@
   "zh_oneliner": "拆解赛事模拟器的系统设计，如何让选秀有分量、对阵快速推进，同时用随机性制造爆冷又不抹掉队伍实力差距。",
   "en_title": "Drafting a CS2 Major Simulator: Brackets, Rosters and Randomness",
   "en_oneliner": "A systems-design breakdown of tournament simulators, balancing a meaningful draft and fast-resolving brackets with randomness that creates upsets without erasing team strength gaps."
+ },
+ "https://dev.to/framesprite-team/how-to-test-a-4x-pixel-art-export-one-rgba-block-at-a-time-311p": {
+  "zh_title": "如何逐个 RGBA 色块测试 4 倍像素画导出",
+  "zh_oneliner": "文章给出更严格的像素画放大导出检查法：逐个核对源像素对应的 4×4 色块是否完全一致，避免尺寸对了但细节发糊。",
+  "en_title": "How to test a 4x pixel art export, one RGBA block at a time",
+  "en_oneliner": "A stricter check for upscaled pixel-art exports: verify each source pixel's 4×4 block matches exactly, so correct dimensions don't hide blurry details."
+ },
+ "https://dev.to/haogamepm/game-project-management-from-the-first-demo-to-qa-handoff-8o5": {
+  "zh_title": "从首个 Demo 到 QA 交接的游戏项目管理",
+  "zh_oneliner": "作者尝试把游戏项目从 0 到 1 的管理流程整理成可重复执行的标准操作程序，覆盖首个 Demo 到 QA 交接的各环节。",
+  "en_title": "Game Project Management from the First Demo to QA Handoff",
+  "en_oneliner": "An attempt to turn managing a game project from zero to one into a repeatable standard operating procedure, from the first demo through QA handoff."
+ },
+ "https://dev.to/chakibbelgaid/the-server-restarted-halfway-through-a-turn-whose-move-is-it-3h32": {
+  "zh_title": "服务器在回合中途重启，该轮到谁行动？",
+  "zh_oneliner": "文章讨论联机卡牌游戏在回合中途服务器重启后，如何恢复待选状态并让双方清楚当前轮到谁行动。",
+  "en_title": "The server restarted halfway through a turn. Whose move is it?",
+  "en_oneliner": "How an online card game should recover pending choices after a mid-turn server restart so both players know whose move it is."
+ },
+ "https://www.gameres.com/901203981.html": {
+  "zh_title": "骰王争霸，屠龙合成！996盒子《乾瑞传奇》传奇手游元宝花在刀刃上",
+  "zh_oneliner": "GameRes 介绍 996 盒子上线的《乾瑞传奇》1.80 火龙单职业版本及其骰王争霸、合成等玩法与元宝使用建议。",
+  "en_title": "Dice King Showdown and Dragon-Slaying Synthesis: Spending Ingots Wisely in Qianrui Legend on the 996 Box",
+  "en_oneliner": "GameRes introduces Qianrui Legend, a 1.80 Fire Dragon single-class version on the 996 box, covering its dice-king mode, synthesis lines, and tips for spending ingots."
+ },
+ "https://dev.to/kelyx/ship-your-ai-made-browser-game-for-free-a-pre-upload-check-itchio-and-github-pages-2anh": {
+  "zh_title": "免费发布你的 AI 制作浏览器游戏：上传前检查、itch.io 与 GitHub Pages",
+  "zh_oneliner": "文章给出 AI 制作的浏览器游戏上传前的检查清单，帮助排查音频、关卡文件与压缩包在 itch.io 和 GitHub Pages 上常见的加载问题。",
+  "en_title": "Ship Your AI-Made Browser Game for Free: A Pre-Upload Check, itch.io and GitHub Pages",
+  "en_oneliner": "A pre-upload checklist for AI-made browser games, covering common audio, level-file, and zip loading pitfalls on itch.io and GitHub Pages."
  }
 }

@@ -61,7 +61,7 @@
    "category_hint": "engine",
    "id": "80level",
    "name": "80 Level",
-   "tier": "T2",
+   "tier": "T3",
    "url": "https://80.lv/feed"
   },
   {
@@ -507,6 +507,13 @@
    "name": "Photon 联机引擎博客",
    "tier": "T2",
    "url": "https://blog.photonengine.com/feed/"
+  },
+  {
+   "category_hint": "engine",
+   "id": "krita",
+   "name": "Krita 绘画工具博客",
+   "tier": "T2",
+   "url": "https://krita.org/en/feed/"
   }
  ]
 }
