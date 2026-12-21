@@ -68134,5 +68134,77 @@
   "zh_oneliner": "2026 年好消息与坏消息同时到来：《GTA VI》创下娱乐业发行纪录的同时行业裁员不断，工作室又争相拥抱新技术。",
   "en_title": "2026: A Year of Contradictions",
   "en_oneliner": "In 2026 good and bad news arrived together, as Grand Theft Auto VI became a record entertainment launch amid industry layoffs and studios rushing to adopt new technology."
+ },
+ "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why": {
+  "zh_title": "你在 Steam 冬季特卖买了什么？为什么买？",
+  "zh_oneliner": "Rock Paper Shotgun 借 Steam 冬季特卖聊玩家入手的游戏与购买理由，对独立开发者观察折扣期玩家心态有参考价值。",
+  "en_title": "What have you bought in the Steam Winter Sale? (And why?)",
+  "en_oneliner": "Rock Paper Shotgun asks what players picked up in the Steam Winter Sale and why, a useful window into discount-season buying behaviour for indie developers."
+ },
+ "https://www.gcores.com/radios/221866": {
+  "zh_title": "地下城主的魔物书丨第四页：龙，可是帝王之征",
+  "zh_oneliner": "机核这期播客追溯龙在流行文化中的源流与演变，适合给奇幻题材游戏做怪物设定时找灵感。",
+  "en_title": "The Dungeon Master's Bestiary, Page Four: Dragons as a Sign of Emperors",
+  "en_oneliner": "This Gcores podcast traces how dragons evolved through popular culture, handy inspiration for monster design in fantasy games."
+ },
+ "https://dev.to/mewrix15/who-is-mewrix15-founder-of-moonmc-network-and-creator-of-moon-client-48kf": {
+  "zh_title": "mewrix15 是谁？MoonMC Network 创始人与 Moon Client 作者",
+  "zh_oneliner": "斯里兰卡全栈开发者 mewrix15 自我介绍其 Minecraft 多人服务器网络 MoonMC 与客户端 Moon Client 的开发经历。",
+  "en_title": "Who is mewrix15? Founder of MoonMC Network and Creator of Moon Client",
+  "en_oneliner": "Sri Lankan full-stack developer mewrix15 introduces MoonMC Network, a Minecraft multiplayer server, and the Moon Client built for it."
+ },
+ "https://dev.to/felixmarlowe/modeling-radar-vs-photometric-launch-monitor-depth-in-a-3d-room-solver-typescript-3hi7": {
+  "zh_title": "在 3D 房间求解器中建模雷达与光度式击球监测仪的深度需求（TypeScript）",
+  "zh_oneliner": "文章拆解浏览器端室内高尔夫 3D 空间规划里，不同击球监测技术对房间深度的真实要求为何不能简单用布尔值判断。",
+  "en_title": "Modeling Radar vs Photometric Launch Monitor Depth in a 3D Room Solver (TypeScript)",
+  "en_oneliner": "A breakdown of why radar and photometric launch monitors impose different depth requirements in a browser-based 3D indoor golf room planner."
+ },
+ "https://www.pocketgamer.biz/zynga-reveals-2026-player-stats-across-its-games": {
+  "zh_title": "Toon Blast 玩家通关 128 亿关、Color Block Jam 清除 25.5 亿关：Zynga 公布 2026 游戏数据",
+  "zh_oneliner": "Zynga 公布旗下 17 款游戏的 2026 年度玩家数据，休闲手游的关卡消耗量与参与规模对做同类产品的开发者有参照意义。",
+  "en_title": "Toon Blast players won 12.8bn levels, Color Block Jam players clear 2.55bn: Zynga reveals 2026 game stats",
+  "en_oneliner": "Zynga shares 2026 player statistics across 17 of its games, a useful benchmark for level consumption and engagement in casual mobile titles."
+ },
+ "https://dev.to/polyforgeworks/best-free-anime-ghibli-spider-verse-shaders-for-blender-53-eevee-1-click-setup-guide-jj5": {
+  "zh_title": "Blender 5.3 EEVEE 免费动漫、吉卜力与蜘蛛侠宇宙着色器精选（一键设置指南）",
+  "zh_oneliner": "教程汇总可在 Blender EEVEE 中一键套用的免费风格化着色器，覆盖日式赛璐璐、吉卜力绘景与漫画网点三种画风。",
+  "en_title": "Best Free Anime, Ghibli & Spider-Verse Shaders for Blender 5.3 EEVEE (1-Click Setup Guide)",
+  "en_oneliner": "A roundup of free one-click stylised shaders for Blender EEVEE covering cel anime, Ghibli painterly and Spider-Verse halftone looks."
+ },
+ "https://www.blendernation.com/2026/12/21/abstract-eyes-that-build-themselves-out-of-a-single-curve-in-blender": {
+  "zh_title": "在 Blender 里用一条曲线自生成抽象眼睛",
+  "zh_oneliner": "Ducky 3D 用阵列复制一条带随机偏移的曲线，拼出虹膜纹理般的抽象眼球，是程序化建模的小技巧示范。",
+  "en_title": "Abstract eyes that build themselves out of a single curve in Blender",
+  "en_oneliner": "Ducky 3D arrays a single randomly offset curve in a circle to form an abstract eyeball, a neat procedural modelling trick."
+ },
+ "https://kenney.nl/assets/cube-pets": {
+  "zh_title": "Cube Pets 方块宠物 3D 素材包",
+  "zh_oneliner": "Kenney 发布包含 45 个文件的免费方块风宠物 3D 素材，涵盖猫狗等动物，可直接用于原型与独立游戏。",
+  "en_title": "Cube Pets",
+  "en_oneliner": "Kenney releases a free pack of 45 blocky 3D pet models including cats and dogs, ready to drop into prototypes and indie games."
+ },
+ "https://dev.to/atelier10e/godot-4-hit-flash-shader-a-white-flash-when-an-enemy-takes-damage-5357": {
+  "zh_title": "Godot 4 受击闪白着色器：敌人受伤时的白色闪光",
+  "zh_oneliner": "教程用一个小型 canvas_item 着色器加 Tween，在 Godot 4 的 2D 像素游戏中实现敌人受击同帧闪白的经典打击反馈。",
+  "en_title": "Godot 4 hit flash shader: a white flash when an enemy takes damage",
+  "en_oneliner": "A tiny canvas_item shader plus a Tween gives 2D pixel-art enemies in Godot 4 the classic same-frame white flash when they take damage."
+ },
+ "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien": {
+  "zh_title": "因《异形》Bishop 与《质量效应》闻名的演员 Lance Henriksen 去世",
+  "zh_oneliner": "曾在《异形》系列饰演 Bishop 并为多款游戏献声的演员 Lance Henriksen 去世，享年 86 岁。",
+  "en_title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+  "en_oneliner": "Actor Lance Henriksen, known as Bishop in the Alien films and for roles across many video games, has died aged 86."
+ },
+ "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21": {
+  "zh_title": "PlayStation Store 假日特卖促销 12 月 21 日开启",
+  "zh_oneliner": "PlayStation Store 假日促销开启，多款游戏限时折扣，独立开发者可留意主机平台年末档期的曝光与价格竞争。",
+  "en_title": "PlayStation Store’s Holiday Sale promotion starts December 21",
+  "en_oneliner": "The PlayStation Store Holiday Sale begins with limited-time discounts across many games, a year-end window indie developers on console will want to watch."
+ },
+ "https://www.pocketgamer.biz/nc-to-acquire-scrambly-for-126m-to-expand-mobile-casual-business": {
+  "zh_title": "NC 以 1.26 亿美元收购 Scrambly，扩张手游休闲业务",
+  "zh_oneliner": "NC 计划以 1.26 亿美元收购欧洲奖励平台 Scrambly 七成股份，借此扩大其全球手游休闲业务布局。",
+  "en_title": "NC to acquire Scrambly for $126m to expand mobile casual business",
+  "en_oneliner": "NC plans to buy a 70% stake in European rewards platform Scrambly for $126 million to expand its global mobile casual gaming business."
  }
 }
