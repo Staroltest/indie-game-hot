@@ -67414,5 +67414,53 @@
   "zh_oneliner": "开发者分享一款免下载 3D 多人浏览器游戏针对低端手机的性能优化经验，涵盖浏览器端运行的取舍。",
   "en_title": "How we made a 3D multiplayer browser game run on low-end phones",
   "en_oneliner": "A developer shares performance optimization lessons for running a no-download 3D multiplayer browser game on low-end phones."
+ },
+ "http://www.gamelook.com.cn/2026/12/609118": {
+  "zh_title": "米哈游殷春波：AI数智时代的变与不变，技术铸器，文化铸魂",
+  "zh_oneliner": "米哈游殷春波在中国游戏产业年会上谈 AI 时代的技术与文化，适合关注大厂 AI 落地与内容创作方向的开发者参考。",
+  "en_title": "miHoYo's Yin Chunbo: What Changes and What Endures in the AI Era — Technology as the Tool, Culture as the Soul",
+  "en_oneliner": "miHoYo's Yin Chunbo discusses technology and culture in the AI era at the China Game Industry Annual Conference, a useful reference for developers watching how large studios adopt AI in content creation."
+ },
+ "https://dev.to/_a3456f97de49baa579098/8-days-left-at-089-35-off-turn-1-static-png-into-12-godot-4-unity-animations-hitboxes-in-4c8": {
+  "zh_title": "还剩8天、0.89美元（35%折扣）：30秒把1张静态 PNG 变成12个 Godot 4 / Unity 动画与判定框",
+  "zh_oneliner": "一款面向独立开发者和 Game Jam 创作者的工具，宣称能把静态角色图快速转成带判定框的动画，省去逐帧手绘的时间。",
+  "en_title": "8 Days Left at $0.89 (35% OFF): Turn 1 Static PNG Into 12 Godot 4 / Unity Animations & Hitboxes in 30 Seconds",
+  "en_oneliner": "A tool aimed at solo indie developers and game jam creators that claims to turn a static character sprite into animations with hitboxes, saving hours of hand-drawn frames."
+ },
+ "https://dev.to/arcadefightnotes/6v6-heavy-mech-warfare-vs-snappy-2d-physics-robot-boxing-war-robots-and-mech-boxing-on-android-4f40": {
+  "zh_title": "6v6 重型机甲大战对比轻快 2D 物理机器人拳击：安卓上的 War Robots 与 Mech Boxing",
+  "zh_oneliner": "对比两款安卓机甲游戏的节奏与手感，一款偏重型团队对抗，一款偏轻快的物理拳击，适合做移动端战斗体验参考。",
+  "en_title": "6v6 Heavy Mech Warfare vs Snappy 2D Physics Robot Boxing: War Robots and Mech Boxing on Android",
+  "en_oneliner": "A comparison of two Android mech games' pacing and feel — one built around heavy team battles, the other around snappy physics boxing — useful as a reference for mobile combat design."
+ },
+ "https://dev.to/arcadefightnotes/hard-mode-tough-bosses-why-ragdoll-hit-and-mech-boxing-keep-me-saying-one-more-round-kho": {
+  "zh_title": "困难模式与强力 Boss：为何 Ragdoll Hit 和 Mech Boxing 总让人想再来一局",
+  "zh_oneliner": "从失败可修正、重试成本低的角度拆解两款物理格斗游戏的上瘾感，对难度曲线与重试设计有参考价值。",
+  "en_title": "Hard Mode & Tough Bosses: Why Ragdoll Hit and Mech Boxing Keep Me Saying \"One More Round\"",
+  "en_oneliner": "An analysis of why two physics brawlers stay addictive — failures feel fixable and retries are cheap — with lessons for difficulty curves and retry design."
+ },
+ "https://dev.to/crawlslim_dev/pipeline-100-local-en-navegador-blender-50-para-assets-en-godot-4-y-unity-5-demos-gratis--2p3p": {
+  "zh_title": "浏览器 100% 本地流水线 + Blender 5.0，为 Godot 4 与 Unity 准备资产（5 个免费演示 + 19 美元离线包）",
+  "zh_oneliner": "介绍一套在浏览器本地运行、结合 Blender 5.0 的资产准备流程，瞄准独立开发者导入引擎前重复处理素材的痛点。",
+  "en_title": "Pipeline 100% local en navegador + Blender 5.0 para assets en Godot 4 y Unity (5 demos gratis + pack offline $19)",
+  "en_oneliner": "A browser-local asset preparation workflow paired with Blender 5.0, targeting the repetitive pre-import processing that solo developers face before bringing assets into an engine."
+ },
+ "https://www.gameres.com/901203976.html": {
+  "zh_title": "MLBB首次登顶全球电竞年度收视峰值榜，M8世界总决赛16强揭晓",
+  "zh_oneliner": "这条电竞新闻汇总了 MLBB 的年度收视成绩与 M8 世界总决赛晋级名单，并提到正赛的举办地与奖金规模。",
+  "en_title": "MLBB Tops the Global Esports Annual Peak Viewership Chart for the First Time as M8 World Championship Top 16 Are Revealed",
+  "en_oneliner": "An esports news roundup covering MLBB's annual viewership milestone and the M8 World Championship top 16, along with the main event's host region and prize pool."
+ },
+ "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2": {
+  "zh_title": "来看看 Switch 2 版《塞尔达无双：灾厄启示录》的盒装封面",
+  "zh_oneliner": "展示 Switch 2 终极版的盒装封面，并确认该版本将采用 Game-Key Card 形式发行。",
+  "en_title": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
+  "en_oneliner": "A look at the Switch 2 Definitive Edition box art, confirming the release will use a Game-Key Card."
+ },
+ "https://forum.cocos.org/t/topic/178476": {
+  "zh_title": "boss 直聘厦门，cocos 岗位只剩零星几个",
+  "zh_oneliner": "一位 Cocos 开发者吐槽厦门本地相关岗位稀少，折射出小城市游戏开发就业机会的收缩。",
+  "en_title": "Only a Handful of Cocos Jobs Left in Xiamen on Boss Zhipin",
+  "en_oneliner": "A Cocos developer notes how few local Cocos jobs remain in Xiamen, reflecting shrinking game development opportunities in smaller cities."
  }
 }
