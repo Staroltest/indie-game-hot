@@ -67492,5 +67492,59 @@
   "zh_oneliner": "团队复盘一款免下载 HTML5 台球射击游戏的开发，重点是如何在浏览器里做到快速加载和流畅运行。",
   "en_title": "How We Built a Zero-Download HTML5 Pool Shooter Game with Instant Browser Performance",
   "en_oneliner": "The team looks back on building a download-free HTML5 pool shooter, focusing on fast loading and smooth performance in the browser."
+ },
+ "https://www.gcores.com/articles/223786": {
+  "zh_title": "回合制肉鸽游戏《角斗士血域》DLC“反抗之火”将于1月19日凌晨推出",
+  "zh_oneliner": "像素风角斗士肉鸽《角斗士血域》公布新DLC，将加入新地图挑战、专精树、19种新敌人与新武器消耗品。",
+  "en_title": "Turn-based roguelite Bloodgrounds DLC Flames of Rebellion launches early on January 19",
+  "en_oneliner": "The pixel-art gladiator roguelite Bloodgrounds gets a new DLC with new map challenges, a specialization tree, 19 new enemies, and new weapons and consumables."
+ },
+ "https://dev.to/uriv/separate-worlds-from-plots-1mjp": {
+  "zh_title": "将世界与剧情分离",
+  "zh_oneliner": "一篇关于叙事设计的短文，探讨把游戏世界设定与具体剧情拆开处理的好处。",
+  "en_title": "separate worlds from plots",
+  "en_oneliner": "A short piece on narrative design exploring the benefits of treating a game's world separately from its specific plot."
+ },
+ "https://www.gcores.com/articles/223785": {
+  "zh_title": "2026 PUBG黄金大奖赛开战",
+  "zh_oneliner": "2026斗鱼PUBG黄金大奖赛开赛，27支战队争夺线下晋级名额，并设有全明星娱乐对决。",
+  "en_title": "2026 PUBG Golden Grand Prix kicks off",
+  "en_oneliner": "The 2026 Douyu PUBG Golden Grand Prix begins, with 27 teams competing for offline spots alongside an all-star exhibition match."
+ },
+ "https://dev.to/toanlb_dev/graphic-raycaster-and-raycast-target-in-unity-ugui-hidden-cpu-overhead-and-clean-hit-testing-36hb": {
+  "zh_title": "Unity uGUI的Graphic Raycaster与Raycast Target：隐藏的CPU开销与干净的命中测试架构",
+  "zh_oneliner": "剖析Unity uGUI射线检测常被忽视的CPU成本，并给出更干净的命中测试架构做法。",
+  "en_title": "Graphic Raycaster and Raycast Target in Unity uGUI: Hidden CPU Overhead and Clean Hit-Testing Architecture",
+  "en_oneliner": "A look at the often-overlooked CPU cost of Unity uGUI raycasting, with a cleaner architecture for hit testing."
+ },
+ "https://dev.to/byte2046/building-a-game-achievement-tracker-from-steams-public-stats-six-gotchas-47hd": {
+  "zh_title": "用Steam公开数据做游戏成就追踪器：六个坑",
+  "zh_oneliner": "分享用Steam公开全局解锁率做成就追踪器时容易踩的六个坑。",
+  "en_title": "Building a Game Achievement Tracker from Steam's Public Stats: Six Gotchas",
+  "en_oneliner": "Six pitfalls to watch for when building an achievement tracker on Steam's public global unlock rates."
+ },
+ "https://www.gcores.com/radios/223784": {
+  "zh_title": "[299]杂谈回_给复联5洗地",
+  "zh_oneliner": "机核杂谈节目围绕《复仇者联盟5》展开，讨论评分分歧、叙事与角色塑造等争议。",
+  "en_title": "[299] Chat episode: defending Avengers 5",
+  "en_oneliner": "A Gcores chat episode discussing Avengers 5, its polarized ratings, and controversies over narrative and character work."
+ },
+ "https://www.gcores.com/radios/223783": {
+  "zh_title": "S.P.173.大奖得主被炸票炸死了.jpg——Ar Live评奖祭2026",
+  "zh_oneliner": "机核年末评奖节目回顾2026年Ar Live评奖祭，票数异常让多个奖项结果出现偏差。",
+  "en_title": "S.P.173. The grand prize winner got vote-bombed — Ar Live Awards 2026",
+  "en_oneliner": "A year-end Gcores awards episode recapping the 2026 Ar Live awards, where vote bombing skewed several results."
+ },
+ "https://dev.to/illeanavoviews/fantasy-portrait-generator-pfpmaker-vs-3-other-routes-10ep": {
+  "zh_title": "奇幻肖像生成器：PFPMaker 与另外三条路线对比",
+  "zh_oneliner": "对比四种奇幻肖像生成路线，重点看 PFPMaker 如何用个人照片训练模型保留本人面孔。",
+  "en_title": "Fantasy portrait generator: PFPMaker vs 3 other routes",
+  "en_oneliner": "A comparison of four fantasy portrait generation routes, focusing on how PFPMaker trains a personal model from photos to keep your face."
+ },
+ "https://dev.to/miprojt/what-500-bots-on-battletraining-reveal-about-coding-agents-and-what-they-dont-1p44": {
+  "zh_title": "battle.training 上 500 个机器人揭示了编码智能体的什么（以及没揭示什么）",
+  "zh_oneliner": "通过一个让编码智能体写 JavaScript 坦克控制器的全天候竞技场，观察 500 个机器人的表现与局限。",
+  "en_title": "What 500 bots on battle.training reveal about coding agents (and what they don't)",
+  "en_oneliner": "Observations from a 24/7 arena where coding agents write JavaScript tank controllers, and what 500 bots reveal about their limits."
  }
 }
