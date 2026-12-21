@@ -68518,5 +68518,41 @@
   "zh_oneliner": "据报 AMD 原定 12 月的 GPU 涨价被推迟，代价是新年可能迎来幅度更大的上调，做硬件预算的开发者需留意显卡成本走势。",
   "en_title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
   "en_oneliner": "AMD's planned December GPU price rise is reportedly postponed in favor of a potentially larger increase in the new year, a cost trend worth watching for developers budgeting hardware."
+ },
+ "https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change": {
+  "zh_title": "幸运顾客在 GameStop 只花五美元多就买到 16GB PNY 内存",
+  "zh_oneliner": "一名 GameStop 顾客以极低价格捡漏了一条 16GB PNY 内存，引发玩家对硬件促销与定价失误的讨论。",
+  "en_title": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
+  "en_oneliner": "A GameStop shopper snagged a 16GB stick of PNY RAM for barely over five dollars, sparking talk about hardware deals and pricing mistakes."
+ },
+ "https://dev.to/khushal_ambaliya/how-i-built-color-tube-sort-with-kotlin-compose-multiplatform-50-custom-tube-shapes-5doh": {
+  "zh_title": "我如何用 Kotlin 与 Compose Multiplatform 打造 Color Tube Sort（50 多种自定义试管造型）",
+  "zh_oneliner": "独立 Android 开发者分享用 Kotlin 与 Compose Multiplatform 制作休闲倒水益智游戏 Color Tube Sort 的过程，涵盖 50 多种试管造型与上架 Google Play 的经验。",
+  "en_title": "How I Built Color Tube Sort with Kotlin & Compose Multiplatform (50+ Custom Tube Shapes)",
+  "en_oneliner": "An indie Android developer shares how they built the relaxing water-sort puzzle Color Tube Sort with Kotlin and Compose Multiplatform, including 50-plus tube shapes and shipping on Google Play."
+ },
+ "https://dev.to/zzzpp/my-ai-agent-built-a-tank-bot-fixed-its-city-map-blindness-and-climbed-past-house-starter-on-5401": {
+  "zh_title": "我的 AI 代理造了个坦克机器人，修好城市地图盲区，在 battle.training 排名超越 house-starter",
+  "zh_oneliner": "作者让 AI 编程代理为 battle.training 坦克竞技场编写 JavaScript 控制器，修复其在城市地图上的感知盲区后，排名成功超越 house-starter。",
+  "en_title": "My AI agent built a tank bot, fixed its city-map blindness, and climbed past house-starter on battle.training",
+  "en_oneliner": "The author had an AI coding agent write a JavaScript controller for the battle.training tank arena, fixed its blindness on city maps, and climbed past house-starter on the ladder."
+ },
+ "https://80.lv/articles/hand-painted-stylized-fantasy-cat-girl-with-grumpy-expression-in-3d": {
+  "zh_title": "手绘风格化奇幻猫娘 3D 作品：带点小脾气的表情",
+  "zh_oneliner": "艺术家 Pavel Drabkin 使用自研的 iPad 纹理绘制应用，完成了这件手绘风格的奇幻猫娘 3D 角色作品。",
+  "en_title": "Hand-Painted Stylized Fantasy Cat Girl With Grumpy Expression In 3D",
+  "en_oneliner": "Artist Pavel Drabkin used his own iPad texturing app to create this hand-painted, stylized fantasy cat girl character in 3D."
+ },
+ "https://gamedevjs.com/guides/where-to-publish-your-browser-game": {
+  "zh_title": "浏览器游戏该发到哪里",
+  "zh_oneliner": "这篇指南对比 itch.io、自建站、CrazyGames 与 Poki 等浏览器游戏发布渠道，讲解测试版分享、审核提交与更新发布的要点。",
+  "en_title": "Where to publish your browser game",
+  "en_oneliner": "This guide compares itch.io, self-hosting, CrazyGames and Poki for browser games, covering test builds, review submission and releasing updates."
+ },
+ "https://www.aiandgames.com/p/bonus-goal-state-2026-update-ai-and": {
+  "zh_title": "加更：Goal State 2026 进展更新 | AI and Games 播客 #12.5",
+  "zh_oneliner": "AI and Games 推出一期加更播客，回顾 Goal State 的最新进展与相关动态。",
+  "en_title": "Bonus: Goal State 2026 Update | AI and Games Podcast #12.5",
+  "en_oneliner": "AI and Games releases a bonus podcast episode catching up on the latest progress and news around Goal State."
  }
 }
