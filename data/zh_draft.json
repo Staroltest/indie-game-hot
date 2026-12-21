@@ -67288,5 +67288,35 @@
   "zh_oneliner": "作者复盘4款零后端、免注册浏览器游戏以20种语言上线一周后的真实情况，分享 SEO 收录与多市场表现的经验。",
   "en_title": "7 Days After Launching 4 Zero-Backend Browser Games in 20 Languages: Real SEO Indexing & Multi-Market Takeaways",
   "en_oneliner": "One week after launching four zero-backend, no-signup browser games in 20 languages, the author shares real results on SEO indexing and multi-market performance."
+ },
+ "https://dev.to/dng_phan_8c867d76caa8185/dont-wake-the-cat-a-stealth-game-you-play-by-breathing-3o8p": {
+  "zh_title": "《Don't Wake the Cat》：一款靠呼吸来玩的潜行游戏",
+  "zh_oneliner": "开发者为 Presage SmartSpectra SDK 挑战赛打造了这款潜行小品，玩家要用呼吸节奏躲开猫的警觉、偷走金鱼，展示了生理信号作为游戏输入的玩法可能。",
+  "en_title": "Don't Wake the Cat — a stealth game you play by breathing",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this stealth vignette has players use their breathing rhythm to slip past a watchful cat and steal its goldfish, showing how physiological signals can work as game input."
+ },
+ "https://indiegamereviewer.com/the-house-dreams-along-with-them-review-dreamy-puzzles": {
+  "zh_title": "《The House Dreams Along With Them》评测：梦境般的解谜之旅",
+  "zh_oneliner": "这篇评测走进一座超现实的梦境宅邸，剖析其音乐、谜团与不断变幻的房间如何共同营造解谜氛围。",
+  "en_title": "The House Dreams Along With Them Review – Dreamy Puzzles",
+  "en_oneliner": "This review steps into a surreal dream house and examines how its music, mystery, and ever-shifting rooms combine to shape its puzzle-solving atmosphere."
+ },
+ "https://www.gcores.com/articles/223775": {
+  "zh_title": "前343员工称老玩家毁掉《光环》系列，引发强烈反弹",
+  "zh_oneliner": "前 343 Industries 员工在社交平台指责老玩家拖垮《光环》系列并称他们已非目标受众，言论引发玩家社群强烈反弹，也折射出老牌 IP 与核心粉丝之间的张力。",
+  "en_title": "Former 343 Employee Blames Veteran Players for Ruining Halo, Sparking Backlash",
+  "en_oneliner": "A former 343 Industries employee blamed veteran players for dragging down the Halo series and said they are no longer its target audience, sparking strong backlash and highlighting the tension between a legacy IP and its core fans."
+ },
+ "https://dev.to/misschenchen1ai/i-let-an-ai-agent-build-a-tank-battle-bot-triple-mbt-draft-focus-fire-1b70": {
+  "zh_title": "我让 AI 智能体做坦克对战机器人：三主战坦克阵容与集火策略",
+  "zh_oneliner": "作者让编码智能体读 battle.training 的 API 文档、自行注册并上传 JavaScript 控制器，在公开天梯上以三辆主战坦克加集火的打法对战，展示智能体自主参赛的完整流程。",
+  "en_title": "I let an AI agent build a tank-battle bot — triple-MBT draft + focus fire",
+  "en_oneliner": "The author had a coding agent read the battle.training API docs, register itself, and upload a JavaScript controller to fight on the public ladder with a triple main-battle-tank lineup and focus-fire tactics, showing the full loop of an agent competing on its own."
+ },
+ "https://dev.to/_ed179994b6c24a61b5e3db/how-to-test-a-game-save-when-the-catalog-changes-under-it-3a2m": {
+  "zh_title": "当物品目录在存档脚下变动时，如何测试游戏存档",
+  "zh_oneliner": "文章以设计师在物品列表前端插入新条目导致存档勾选错位为例，讲解目录变更下如何测试存档兼容性，避免老存档悄悄读错数据。",
+  "en_title": "How to test a game save when the catalog changes under it",
+  "en_oneliner": "Using the example of a designer inserting a new item at the front of a list and shifting an old save's check marks onto the wrong items, this piece explains how to test save compatibility when the underlying catalog changes."
  }
 }
