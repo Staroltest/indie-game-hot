@@ -67636,5 +67636,11 @@
   "zh_oneliner": "文章讨论当 AI 推荐的玩家分类与客服优先级被人工推翻时，如何留痕并审计这些改判。",
   "en_title": "How to Track and Audit Manual Overrides in AI-Assisted iGaming CRM Systems",
   "en_oneliner": "How to log and audit cases where staff override AI-recommended player classifications and support priorities in CRM workflows."
+ },
+ "https://dev.to/aloestactics/building-a-30-companion-tactical-roguelike-in-godot-aloes-tactics-11-3bcc": {
+  "zh_title": "用 Godot 打造有 30 名伙伴的战术 Roguelike：ALOES Tactics 1.1",
+  "zh_oneliner": "韩国独立开发者 ALOES 分享用 Godot 4.7.2 制作战术 Roguelike 的经验，核心是战前招募 30 名伙伴并布置六边形站位，战斗则自动进行。",
+  "en_title": "Building a 30-companion tactical roguelike in Godot: ALOES Tactics 1.1",
+  "en_oneliner": "South Korean solo developer ALOES shares lessons from building a tactical roguelike in Godot 4.7.2, centered on recruiting 30 companions and arranging hex-grid positioning before battles play out automatically."
  }
 }
