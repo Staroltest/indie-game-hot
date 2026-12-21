@@ -67600,5 +67600,41 @@
   "zh_oneliner": "回合制衍生系列累计销量突破 500 万，Capcom 以新作折扣回馈玩家。",
   "en_title": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
   "en_oneliner": "The turn-based spin-off series has passed five million copies sold, and Capcom is marking the milestone with a discount on the newest entry."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/lightening-a-dark-game-map-without-turning-it-to-grey-soup-ec3": {
+  "zh_title": "给暗色游戏地图提亮，又不糊成一片灰",
+  "zh_oneliner": "作者复盘如何调整暗部区域的明暗与图标对比，让夜晚工业区的底图图标重新可读，又不牺牲整体氛围。",
+  "en_title": "Lightening a dark game map without turning it to grey soup",
+  "en_oneliner": "A look at balancing brightness and icon contrast in shadowed districts so map markers stay readable at night without washing out the mood."
+ },
+ "https://dev.to/streamentry/building-236-local-first-browser-utilities-and-76-ad-free-mobile-puzzles-without-tracking-41da": {
+  "zh_title": "打造 236 款本地优先浏览器工具与 76 款无广告、无追踪的移动益智游戏",
+  "zh_oneliner": "RunLumi 团队介绍其轻量、注重隐私的软件矩阵，涵盖浏览器工具、移动益智游戏与离线 iOS 工具。",
+  "en_title": "Building 236 Local-First Browser Utilities and 76 Ad-Free Mobile Puzzles Without Tracking",
+  "en_oneliner": "The RunLumi team introduces its lightweight, privacy-first suite spanning browser utilities, mobile puzzle games, and offline iOS tools."
+ },
+ "https://dev.to/noseblackheadgames/building-a-60fps-3d-macro-elastic-skin-procedural-web-audio-asmr-game-in-threejs-4d19": {
+  "zh_title": "用 Three.js 打造 60fps 的 3D 宏观弹性皮肤与程序化 Web Audio ASMR 游戏",
+  "zh_oneliner": "开发者分享一款免安装的 Three.js 浏览器游戏如何兼顾桌面与移动端，并用程序化音频营造 ASMR 体验。",
+  "en_title": "Building a 60fps 3D Macro Elastic Skin & Procedural Web Audio ASMR Game in Three.js",
+  "en_oneliner": "The developer shares how a zero-install Three.js browser game runs across desktop and mobile while using procedural audio for an ASMR feel."
+ },
+ "https://forum.cocos.org/t/topic/178477": {
+  "zh_title": "微信打飞机小游戏《一局一个样》第一版，请各位体验反馈",
+  "zh_oneliner": "作者用 Cocos Creator 3.8.8 做出太空肉鸽弹幕射击小游戏，以随机卡牌与流派搭配为核心，现邀同行体验并反馈卡顿、手感与数值问题。",
+  "en_title": "WeChat Shoot-'Em-Up \"Every Run Is Different\" First Version — Feedback Welcome",
+  "en_oneliner": "Built with Cocos Creator 3.8.8, this space roguelite bullet-hell mini-game centers on random cards and build synergies, and its maker is asking peers for feedback on performance, controls, and balance."
+ },
+ "https://dev.to/crawlslim_dev/how-to-make-cozy-ui-clicks-never-sound-robotic-in-godot-4-audiostreamrandomizer-unity-c-25-2h9e": {
+  "zh_title": "如何让治愈系 UI 点击声不再机械：Godot 4 与 Unity 做法及 25 个免费 DSP 音效",
+  "zh_oneliner": "文章讲解用随机化播放避免 UI 音效重复带来的听觉疲劳，附 Godot 4 的 AudioStreamRandomizer 与 Unity C# 实现思路。",
+  "en_title": "How to Make Cozy UI Clicks Never Sound Robotic in Godot 4 (AudioStreamRandomizer) & Unity C# + 25 Free DSP SFX",
+  "en_oneliner": "How randomized playback prevents UI sound fatigue, with implementation ideas for Godot 4's AudioStreamRandomizer and Unity C#."
+ },
+ "https://dev.to/elvara22/how-to-track-and-audit-manual-overrides-in-ai-assisted-igaming-crm-systems-22p8": {
+  "zh_title": "如何追踪与审计 AI 辅助 iGaming CRM 系统中的人工改判",
+  "zh_oneliner": "文章讨论当 AI 推荐的玩家分类与客服优先级被人工推翻时，如何留痕并审计这些改判。",
+  "en_title": "How to Track and Audit Manual Overrides in AI-Assisted iGaming CRM Systems",
+  "en_oneliner": "How to log and audit cases where staff override AI-recommended player classifications and support priorities in CRM workflows."
  }
 }
