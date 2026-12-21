@@ -68674,5 +68674,59 @@
   "zh_oneliner": "PC Gamer 报道一位 YouTuber 将一台 Mac Classic 留在屋顶长达两年，任其经受加拿大风雨考验，这台老机器因此被戏称为“蟑螂电脑”。",
   "en_title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
   "en_oneliner": "PC Gamer reports on a YouTuber who left a Mac Classic on a roof for two years to brave the Canadian weather, earning the old machine the nickname of a cockroach computer."
+ },
+ "https://dev.to/aquabunnystudios/pocket-egg-implementing-a-whole-mini-game-with-three-buttons-26j0": {
+  "zh_title": "Pocket Egg：只用三个按钮实现一整个小游戏",
+  "zh_oneliner": "AquaBunny Studios 复盘在养兔游戏 Pocket Lop 内嵌小游戏 Pocket Egg 时，如何在只有三个按钮、没有菜单的严苛限制下完成完整玩法。",
+  "en_title": "Pocket Egg: implementing a whole mini-game with three buttons",
+  "en_oneliner": "AquaBunny Studios explains how Pocket Egg, a mini-game inside the bunny-care game Pocket Lop, was built around a strict three-button, no-menu constraint."
+ },
+ "https://www.eurogamer.net/mass-effect-universe-gameplay-leak": {
+  "zh_title": "BioWare 关闭两个月后，《Mass Effect Universe》实机画面仍在陆续流出",
+  "zh_oneliner": "已随 BioWare 突然关闭而疑似取消的 Mass Effect Universe，近日又曝光了未完成的玩法片段，让人得以窥见这款作品原本的模样。",
+  "en_title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+  "en_oneliner": "Unfinished gameplay from Mass Effect Universe, apparently cancelled when BioWare abruptly shut down, continues to surface two months later."
+ },
+ "https://dev.to/hvesuk/i-forgot-everything-from-my-first-driving-lesson-so-i-built-a-3d-driving-simulator-50gc": {
+  "zh_title": "我把第一节驾驶课全忘了，于是做了一个 3D 驾驶模拟器",
+  "zh_oneliner": "作者讲述自己毫无准备地上了手动挡试驾课后，动手做了一个 3D 驾驶模拟器来补课的经过。",
+  "en_title": "I Forgot Everything From My First Driving Lesson, So I Built a 3D Driving Simulator",
+  "en_oneliner": "After a manual-gearbox trial lesson taken with no preparation, the author built a 3D driving simulator to learn what the lesson failed to teach."
+ },
+ "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast": {
+  "zh_title": "2026 Xbox 主机体验年度回顾 | Official Xbox Podcast",
+  "zh_oneliner": "Official Xbox Podcast 请来 Xbox Experiences 团队的 Jason Beaumont，回顾过去一年 Xbox 主机体验的各项重大更新。",
+  "en_title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
+  "en_oneliner": "The Official Xbox Podcast talks with Jason Beaumont of the Xbox Experiences Team about the past year's major updates to the Xbox console experience."
+ },
+ "https://dev.to/andystanly/designing-a-deterministic-priority-stack-linter-for-polyomino-ai-grids-1bn6": {
+  "zh_title": "为多联骨牌 AI 网格设计确定性优先级栈检查器",
+  "zh_oneliner": "文章介绍如何为 Dungeon Automata 这类自动逻辑游戏的浏览器网格规划器设计检查工具，让玩家拖放节点时能即时得到布局反馈。",
+  "en_title": "Designing a Deterministic Priority-Stack Linter for Polyomino AI Grids",
+  "en_oneliner": "A look at designing a deterministic priority-stack linter that gives instant layout feedback in a browser-based grid planner for an autologic game like Dungeon Automata."
+ },
+ "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio": {
+  "zh_title": "2024 年被 Xbox 裁员后，《Portal》设计师 Kim Swift 创办了新工作室",
+  "zh_oneliner": "Kim Swift 创办了新工作室 Larkspur Interactive，其首款作品计划于明年公布。",
+  "en_title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+  "en_oneliner": "Kim Swift has founded Larkspur Interactive after her 2024 Xbox layoff, with the studio's debut title set to be announced next year."
+ },
+ "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions": {
+  "zh_title": "《Dune: Awakening》2027 年要靠同伴系统把玩家拉回来",
+  "zh_oneliner": "Dune: Awakening 将加入可招募、可培养成强力盟友的同伴系统，成为其 2027 年吸引玩家回归的新卖点。",
+  "en_title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
+  "en_oneliner": "Dune: Awakening is adding recruitable companions who can be leveled into powerful allies, a headline hook for bringing players back in 2027."
+ },
+ "https://dev.to/p_k_217/how-i-guarantee-zero-guess-detective-logic-puzzles-and-exactly-one-liar-in-typescript-3p8b": {
+  "zh_title": "我如何用 TypeScript 保证侦探逻辑谜题零猜测、且只有一个说谎者",
+  "zh_oneliner": "文章讲解如何证明每个生成的演绎逻辑网格谜题都有且只有一个有效解，玩家永远不必靠猜。",
+  "en_title": "How I Guarantee Zero-Guess Detective Logic Puzzles (and Exactly One Liar) in TypeScript",
+  "en_oneliner": "How to prove every generated deductive logic grid puzzle has exactly one valid solution, so players never have to guess."
+ },
+ "https://gamedev.net/blogs/entry/2298877-peel-devlog-6-a-scare-that-misses-is-worse-than-no-scare": {
+  "zh_title": "PEEL 开发日志 #6：吓空了比没吓到更糟",
+  "zh_oneliner": "PEEL 团队复盘试玩中惊吓桥段因玩家视线不在触发方向而落空的问题，指出吓空的体验比没有惊吓更伤氛围。",
+  "en_title": "PEEL devlog #6: A scare that misses is worse than no scare",
+  "en_oneliner": "The PEEL team examines playtests where scares fired while players were looking the wrong way, and why a missed scare hurts more than none at all."
  }
 }
