@@ -67186,5 +67186,29 @@
   "zh_oneliner": "Quantum 3.1 转正，为回滚联机带来布娃娃与稳定堆叠、全员暂停或慢放，以及模拟单元测试工具。",
   "en_title": "Photon Quantum 3.1 Is Stable: Ragdolls, Game Time Scaling and Simulation Tests",
   "en_oneliner": "Quantum 3.1 goes stable, bringing ragdolls and stable stacking to rollback games, pause or slow-motion for every player, and simulation unit testing."
+ },
+ "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal": {
+  "zh_title": "《Soulcalibur》30周年开启，官方Logo公布",
+  "zh_oneliner": "Bandai Namco 已为《Soulcalibur》30周年揭幕并公布纪念 Logo，后续庆祝活动的 IP 运营节奏值得留意。",
+  "en_title": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal",
+  "en_oneliner": "Bandai Namco has kicked off Soulcalibur's 30th anniversary with a commemorative logo, and the pacing of its IP celebration is worth watching."
+ },
+ "https://dev.to/sunlabsstudio/22-html5-games-one-file-each-the-tutorial-patch-that-taught-me-the-most-2k6e": {
+  "zh_title": "22款HTML5游戏各成单文件：最让我受益的教程补丁",
+  "zh_oneliner": "作者把22款免费浏览器游戏各做成单个 HTML 文件，并复盘其中一个教程补丁带来的关键经验。",
+  "en_title": "22 HTML5 games, one file each: the tutorial patch that taught me the most",
+  "en_oneliner": "The author built 22 free browser games as single HTML files and reflects on the key lesson from one tutorial patch."
+ },
+ "https://dev.to/cybermax/roblox-shop-system-kits-compared-tested-code-vs-ready-made-ui-753": {
+  "zh_title": "Roblox商店系统套件对比：实测代码与现成UI",
+  "zh_oneliner": "文章对比 Roblox 商店系统方案，重点看多货币钱包、商品校验、每日轮换与购买退款等逻辑实现。",
+  "en_title": "Roblox shop system kits compared: tested code vs ready-made UI",
+  "en_oneliner": "This comparison of Roblox shop system options focuses on multi-currency wallets, catalogue validation, daily rotation, and purchase refunds."
+ },
+ "https://dev.to/flikgai/how-kidul-used-codex-and-gpt-63-astra-to-build-a-3d-browser-game-f9d": {
+  "zh_title": "KIDUL如何用Codex与GPT-6.3 Astra打造3D浏览器游戏",
+  "zh_oneliner": "创作者分享用 Codex 配合 GPT-6.3 Astra 做出可在浏览器游玩的3D水下世界 KIDUL 的过程。",
+  "en_title": "How KIDUL Used Codex and GPT-6.3 Astra to Build a 3D Browser Game",
+  "en_oneliner": "The creator shares how Codex with GPT-6.3 Astra was used to build KIDUL, a playable 3D underwater world in the browser."
  }
 }
