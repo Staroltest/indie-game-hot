@@ -68818,5 +68818,29 @@
   "zh_oneliner": "法官驳回了要求索尼退还 PlayStation 涨价所涉关税成本的诉讼，但给原告 45 天修改后重新起诉的机会。",
   "en_title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
   "en_oneliner": "A judge dismissed the lawsuit seeking tariff refunds over PlayStation price increases, while giving the plaintiffs 45 days to amend and refile."
+ },
+ "https://dev.to/mujahidwork/gta-5-story-mode-modding-without-breaking-your-install-5gp2": {
+  "zh_title": "不弄坏游戏安装的 GTA 5 故事模式 Mod 指南",
+  "zh_oneliner": "文章梳理版本不匹配与残留文件等常见翻车原因，提醒逐个安装并测试 Mod，以保住故事模式与游戏本体。",
+  "en_title": "GTA 5 Story Mode Modding Without Breaking Your Install",
+  "en_oneliner": "A guide to common GTA 5 modding pitfalls such as version mismatches and leftover files, advising one-at-a-time installs to protect story mode and the game itself."
+ },
+ "https://dev.to/mujahidwork/setting-up-a-ps1-emulator-legally-bios-discs-and-first-boot-checks-4m42": {
+  "zh_title": "合法搭建 PS1 模拟器：BIOS、光盘与首次启动检查",
+  "zh_oneliner": "文章介绍如何用维护良好的模拟器、合法来源文件和清晰的目录结构，稳妥完成复古模拟的首次配置。",
+  "en_title": "Setting Up a PS1 Emulator Legally: BIOS, Discs, and First-Boot Checks",
+  "en_oneliner": "A walkthrough of using a maintained emulator, legally sourced files and a clear folder layout to set up retro emulation reliably."
+ },
+ "https://dev.to/hacksgr/they-copied-a-five-year-old-game-in-just-30-minutes-with-the-help-of-artificial-intelligence-g89": {
+  "zh_title": "借 AI 之手，30 分钟抄走一款做了五年的游戏",
+  "zh_oneliner": "一位独立开发者耗时五年打造的 SPGP Super Polygon Grand Prix 被他人用 ChatGPT 以极低成本快速复刻，引发对 AI 降低抄袭门槛的担忧。",
+  "en_title": "They copied a five-year-old game in just 30 minutes with the help of artificial intelligence",
+  "en_oneliner": "An indie game five years in the making, SPGP Super Polygon Grand Prix, was reportedly replicated with ChatGPT in 30 minutes at minimal cost, raising concerns about AI lowering the bar for copying."
+ },
+ "https://dev.to/sefa_doan_6601b9c2146889/free-games-100-off-udemy-courses-ai-tools-worth-grabbing-dec-21-2026-2b89": {
+  "zh_title": "免费游戏、Udemy 全免课程与值得一试的 AI 工具（2026 年 12 月 21 日）",
+  "zh_oneliner": "文章汇总当日仍可领取的免费游戏、课程与新工具，方便开发者低成本补充学习与创作资源。",
+  "en_title": "Free Games, 100% Off Udemy Courses & AI Tools Worth Grabbing (Dec 21, 2026)",
+  "en_oneliner": "A roundup of free games, courses and new tools still available today, offering developers low-cost learning and creative resources."
  }
 }
