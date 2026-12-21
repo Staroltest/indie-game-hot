@@ -68896,5 +68896,29 @@
   "zh_oneliner": "作者拆解一款每日分拣解谜的关卡生成：用广度优先搜索求最优解并筛选掉过易或无解的牌局。",
   "en_title": "Par by breadth-first search: why a daily pouring puzzle throws away 13 deals for every one it keeps",
   "en_oneliner": "How a daily pouring puzzle uses breadth-first search to compute par and filter out most generated deals before keeping one."
+ },
+ "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too": {
+  "zh_title": "Bungie 产品负责人：明年开启将《命运》未来变为现实的旅程，对 Marathon 也颇为乐观",
+  "zh_oneliner": "Bungie 产品负责人 Josh Deane 年末表态转趋积极，称明年将开始兑现《命运》的未来规划，并对 Marathon 的前景同样看好，可留意大厂如何安抚老玩家情绪。",
+  "en_title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+  "en_oneliner": "Bungie head of product Josh Deane ended the year on a more upbeat note, saying next year begins the work of delivering on Destiny's future and sounding optimistic about Marathon too, a case study in calming a frustrated player base."
+ },
+ "https://dev.to/mujahidwork/what-i-learned-shipping-a-daily-tightrope-trivia-game-58dk": {
+  "zh_title": "上线一款每日走钢丝答题游戏，我学到了什么",
+  "zh_oneliner": "作者复盘一款把答题与走钢丝平衡结合的每日小游戏，分享它在留存设计上比教程更直观的实战经验。",
+  "en_title": "What I Learned Shipping a Daily Tightrope Trivia Game",
+  "en_oneliner": "A developer looks back on shipping a daily trivia game built around tightrope balancing, and what it taught about player retention beyond any tutorial."
+ },
+ "https://dev.to/mujahidwork/turning-trivia-into-a-balance-game-daily-quiz-design-notes-18l4": {
+  "zh_title": "把答题变成平衡游戏：每日问答的设计笔记",
+  "zh_oneliner": "围绕三十秒一局的每日游戏循环，作者拆解如何用走钢丝的物理风险感给答题玩法加上紧张感。",
+  "en_title": "Turning Trivia Into a Balance Game: Daily Quiz Design Notes",
+  "en_oneliner": "Design notes on giving a daily quiz physical stakes, using a tightrope walk to add tension to a thirty-second daily game loop."
+ },
+ "https://dev.to/peter_newing_e0e7f60e3e49/co-driving-with-an-ai-what-a-plush-cohost-does-with-wanted-stars-and-a-gps-line-4b9a": {
+  "zh_title": "与 AI 共同驾驶：毛绒搭档如何处理通缉星级与 GPS 路线",
+  "zh_oneliner": "作者介绍自己直播中毛绒猩猩 AI 搭档 Toby 的副驾玩法，聊它如何围绕通缉星级与导航线参与互动。",
+  "en_title": "Co-driving with an AI: what a plush cohost does with wanted stars and a GPS line",
+  "en_oneliner": "A streamer explains how Toby, a plush orangutan AI cohost, co-drives during GTA VI streams by reacting to wanted stars and the GPS line."
  }
 }
