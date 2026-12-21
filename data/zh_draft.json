@@ -67318,5 +67318,71 @@
   "zh_oneliner": "文章以设计师在物品列表前端插入新条目导致存档勾选错位为例，讲解目录变更下如何测试存档兼容性，避免老存档悄悄读错数据。",
   "en_title": "How to test a game save when the catalog changes under it",
   "en_oneliner": "Using the example of a designer inserting a new item at the front of a list and shifting an old save's check marks onto the wrong items, this piece explains how to test save compatibility when the underlying catalog changes."
+ },
+ "https://www.gameres.com/901203972.html": {
+  "zh_title": "中国音数协游戏工委主任委员敖然在“游戏+”论坛上的致辞",
+  "zh_oneliner": "敖然在上海“游戏+”论坛致辞，谈游戏跨界融合的新机会与合作方向。",
+  "en_title": "Ao Ran Addresses the \"Game+\" Forum",
+  "en_oneliner": "Ao Ran spoke at the Game+ forum in Shanghai about new opportunities and directions for cross-industry collaboration around games."
+ },
+ "https://www.gameres.com/901203971.html": {
+  "zh_title": "中国音数协游戏工委主任委员敖然：守其魂 新其形 中国游戏IP长线发展之路",
+  "zh_oneliner": "中国游戏 IP 如何守住内核、更新形态以实现长线运营，是这场论坛致辞的核心议题。",
+  "en_title": "Ao Ran: Keeping the Soul, Renewing the Form — The Long-Term Path for Chinese Game IP",
+  "en_oneliner": "How Chinese game IP can sustain long-term growth by preserving its core while renewing its form was the focus of this forum address."
+ },
+ "http://www.gamelook.com.cn/2026/12/609070": {
+  "zh_title": "莉莉丝创始人带队开发AI原生游戏，员工用AIDemo获立项、一年后游戏上线",
+  "zh_oneliner": "莉莉丝联合创始人胡睿在产业年会上分享团队凭 AI Demo 立项、一年内把 AI 原生游戏做上线的经历。",
+  "en_title": "Lilith Founder Leads AI-Native Game Development, Employee AI Demo Greenlit and Shipped Within a Year",
+  "en_oneliner": "Lilith co-founder Hu Rui shared how an employee AI demo won greenlight and became a shipped AI-native game within a year."
+ },
+ "https://dev.to/jaw35/how-i-built-a-browser-gacha-with-83601-real-youtube-channel-cards-bg0": {
+  "zh_title": "我如何用 83,601 张真实 YouTube 频道卡做了一款浏览器抽卡游戏",
+  "zh_oneliner": "一款非官方粉丝向浏览器抽卡游戏的开发复盘，其卡池来自八万多个真实 YouTube 频道。",
+  "en_title": "How I Built a Browser Gacha with 83,601 Real YouTube Channel Cards",
+  "en_oneliner": "A devlog for an unofficial fan-made browser gacha game whose card pool is built from more than eighty thousand real YouTube channels."
+ },
+ "http://www.gamelook.com.cn/2026/12/609064": {
+  "zh_title": "AI 彻底占领2026游戏产业年会：满场都是“AI战士”，中国游戏行业翻篇！",
+  "zh_oneliner": "2026 中国游戏产业年会现场观察：AI 成为全场主角，行业议题明显转向。",
+  "en_title": "AI Takes Over the 2026 China Game Industry Conference",
+  "en_oneliner": "An on-site look at the 2026 China Game Industry Conference, where AI dominated the agenda and signalled a shift for the industry."
+ },
+ "https://dev.to/crawlslim_dev/game-jam-asset-pipeline-free-in-browser-pbr-textures-3d-to-2d-sprites-cel-shaded-art-tiles-sfx-27aj": {
+  "zh_title": "Game Jam 素材流水线：免费浏览器 PBR 纹理、3D 转 2D 精灵与音效工具",
+  "zh_oneliner": "面向限时开发的免费浏览器工具合集，覆盖纹理、精灵烘焙、图块、音效与 Blender UV 等素材环节。",
+  "en_title": "Game Jam Asset Pipeline: Free In-Browser PBR Textures, 3D-to-2D Sprites, Cel-Shaded Art, Tiles, SFX and Blender UVs",
+  "en_oneliner": "A roundup of free in-browser tools for time-boxed development, covering textures, sprite baking, tiles, sound effects and Blender UV work."
+ },
+ "http://www.gamelook.com.cn/2026/12/609043": {
+  "zh_title": "国漫雄起了！《异人之下》勇夺畅销榜第4，魔方工作室今年第二次胡牌",
+  "zh_oneliner": "《异人之下》冲上畅销榜前列，魔方工作室今年再次凭借国漫 IP 取得商业成绩。",
+  "en_title": "Chinese Comics Rise: The Outcast Hits No. 4 on the Top-Grossing Chart",
+  "en_oneliner": "The Outcast climbed near the top of the grossing chart, marking another commercial win this year for its studio with a Chinese comic IP."
+ },
+ "https://forum.cocos.org/t/topic/178475": {
+  "zh_title": "【免费】在洛杉矶，帮小游戏团队做一份「美国市场速评」，前 10 家",
+  "zh_oneliner": "洛杉矶从业者为国内小游戏团队提供十个免费名额，评估产品在美国市场的机会。",
+  "en_title": "Free U.S. Market Quick Reviews for Mini-Game Teams, First 10 in Los Angeles",
+  "en_oneliner": "A Los Angeles-based consultant is offering ten free slots to assess how Chinese mini-game teams' products might fare in the U.S. market."
+ },
+ "https://dev.to/imzegocloud/add-proximity-voice-chat-to-a-unity-multiplayer-game-range-audio-team-voice-and-3d-sound-oa3": {
+  "zh_title": "给 Unity 联机游戏加近距离语音聊天：范围音频、队伍语音与 3D 声音",
+  "zh_oneliner": "教程拆解 Unity 联机语音的两种模式：全图队伍频道与按距离衰减的近距离语音。",
+  "en_title": "Add Proximity Voice Chat to a Unity Multiplayer Game: Range Audio, Team Voice and 3D Sound",
+  "en_oneliner": "A tutorial breaking down two modes of Unity multiplayer voice: map-wide team channels and distance-based proximity audio."
+ },
+ "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game": {
+  "zh_title": "《Pragmata》制作人表示这款游戏完全有可能发展成系列",
+  "zh_oneliner": "《Pragmata》全球销量突破三百万后，制作人谈到这一新 IP 延续下去的可能性。",
+  "en_title": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
+  "en_oneliner": "After Pragmata passed three million copies sold worldwide, its producer discussed the possibility of continuing the new IP."
+ },
+ "https://www.youxituoluo.com/535174.html": {
+  "zh_title": "“相恋”九年，《恋与制作人》仍在拓宽爱的边界",
+  "zh_oneliner": "国产乙女游戏代表作《恋与制作人》迎来九周年，回顾它如何带动这一品类的研发热潮并持续运营。",
+  "en_title": "Nine Years in Love: Mr. Love: Queen's Choice Keeps Pushing the Boundaries of Love",
+  "en_oneliner": "Mr. Love: Queen's Choice, a landmark of Chinese otome games, marks its ninth anniversary and its role in sparking the genre's development boom."
  }
 }
