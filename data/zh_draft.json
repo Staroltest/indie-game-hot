@@ -68788,5 +68788,35 @@
   "zh_oneliner": "id Software 负责人回应了外界关于其接手《辐射》FPS 的猜测，并透露团队过去确实曾构思过一款新的《完美黑暗》游戏。",
   "en_title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
   "en_oneliner": "The head of id Software pushed back on speculation about a Fallout FPS from the studio, while confirming the team once explored ideas for a new Perfect Dark game."
+ },
+ "https://dev.to/mujahidwork/modeling-a-game-build-planner-stats-soft-caps-and-shareable-state-5949": {
+  "zh_title": "为游戏构筑规划器建模：属性、软上限与可分享状态",
+  "zh_oneliner": "以动作 RPG 角色构筑工具为例，拆解如何用状态建模处理职业、属性、武器补正与装备搭配。",
+  "en_title": "Modeling a Game Build Planner: Stats, Soft Caps, and Shareable State",
+  "en_oneliner": "Using an action RPG character-build tool as the example, this piece breaks down how to model classes, attributes, weapon scaling, and gear combinations as state."
+ },
+ "https://aftermath.site/xbox-playground-forza-union": {
+  "zh_title": "Xbox 被指在《极限竞速：地平线》工作室 Playground Games 引入“亲雇主工会”",
+  "zh_oneliner": "Playground Games 员工指控 Xbox 引入亲雇主工会，令原本应保障职场组织权的法规反而把他们挡在门外。",
+  "en_title": "Xbox Accused Of Bringing In ‘Employer-Friendly Union’ At Forza Horizon Studio Playground Games",
+  "en_oneliner": "Playground Games staff accuse Xbox of bringing in an employer-friendly union that uses workplace-organising legislation to lock them out instead."
+ },
+ "https://dev.to/samarth_kumble_a91ad88634/hu-tu-tu-kabaddi-on-one-real-breath-and-my-webcam-is-the-umpire-1p37": {
+  "zh_title": "《Hu-Tu-Tu》：一口真实气息打卡巴迪，网络摄像头来当裁判",
+  "zh_oneliner": "开发者把卡巴迪的屏息规则做成玩法，用网络摄像头监测玩家一口气的时长来判定回合。",
+  "en_title": "Hu-Tu-Tu: kabaddi on one real breath, and my webcam is the umpire",
+  "en_oneliner": "A developer turns kabaddi's breath-holding rule into gameplay, using a webcam to judge each raid by how long the player can hold one breath."
+ },
+ "https://dev.to/clibasednerd/building-toll-span-devlog-2-164": {
+  "zh_title": "开发《Toll Span》｜开发日志 #2",
+  "zh_oneliner": "《Toll Span》第二篇开发日志回顾了用脚本估算解锁全部桥梁与载具所需时间的进展。",
+  "en_title": "Building Toll Span | Devlog #2",
+  "en_oneliner": "The second Toll Span devlog revisits using a script to estimate how long unlocking every bridge and vehicle would take."
+ },
+ "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases": {
+  "zh_title": "索尼赢下 PlayStation 涨价关税退款诉讼",
+  "zh_oneliner": "法官驳回了要求索尼退还 PlayStation 涨价所涉关税成本的诉讼，但给原告 45 天修改后重新起诉的机会。",
+  "en_title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
+  "en_oneliner": "A judge dismissed the lawsuit seeking tariff refunds over PlayStation price increases, while giving the plaintiffs 45 days to amend and refile."
  }
 }
