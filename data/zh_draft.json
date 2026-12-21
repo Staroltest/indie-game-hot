@@ -68320,5 +68320,59 @@
   "zh_oneliner": "区分 FiveM 里 F8 控制台临时绑定与资源通过 RegisterKeyMapping 注册、可在设置里改的按键，并列出能用的键名。",
   "en_title": "FiveM keybinds: RegisterKeyMapping, F8 binds and the key names that work",
   "en_oneliner": "Distinguishing quick F8 console binds in FiveM from resource-registered key mappings players can change in Settings, plus which key names actually work."
+ },
+ "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now": {
+  "zh_title": "圣诞临近，正是现在玩《Skeal》的时候",
+  "zh_oneliner": "Rock Paper Shotgun 按惯例在圣诞前推荐这款只需几分钟的免费浏览器小游戏，称其幽默感难以用文字形容。",
+  "en_title": "Christmas is days away, but it's time to play Skeal right now",
+  "en_oneliner": "Rock Paper Shotgun follows its Christmas tradition of recommending this free browser game that takes only a few minutes, saying its humor is hard to describe in words."
+ },
+ "https://80.lv/articles/paint-modular-interiors-directly-in-blender-with-this-tool": {
+  "zh_title": "用这款工具直接在 Blender 里绘制模块化室内场景",
+  "zh_oneliner": "这款工具让用户画出平面图后实时生成室内环境，为场景搭建提供更直观的模块化工作流。",
+  "en_title": "Paint Modular Interiors Directly In Blender With This Tool",
+  "en_oneliner": "This tool lets users draw a floor plan and generate an interior environment in real time, offering a more intuitive modular workflow for scene building."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-we-shipped-a-free-fan-made-rec-room-revival-windows-iosquest-beta-11jh": {
+  "zh_title": "Flux Rec 现已上线：一款粉丝自制的免费 Rec Room 复活项目（Windows；iOS/Quest 测试版）",
+  "zh_oneliner": "Ripo Team 发布了非官方的社交 VR 项目 Flux Rec，包含语音聊天、迷你游戏、宿舍与房间建造等功能。",
+  "en_title": "Flux Rec is OUT NOW — we shipped a free fan-made Rec Room revival (Windows; iOS/Quest beta)",
+  "en_oneliner": "Ripo Team has released Flux Rec, an unofficial social VR project featuring voice chat, mini-games, dorm rooms, and room building."
+ },
+ "https://dev.to/rpscripts-dev/fivem-text-formatting-r-color-codes-s-reset-and-where-each-one-works-53g4": {
+  "zh_title": "FiveM 文本格式：~r~ 颜色代码、~s~ 重置及其适用位置",
+  "zh_oneliner": "本文梳理 FiveM 各类文本层中波浪号格式标签的适用范围，帮助开发者避免颜色代码在错误位置原样显示。",
+  "en_title": "FiveM text formatting: ~r~ color codes, ~s~ reset and where each one works",
+  "en_oneliner": "This guide maps where tilde formatting tags work across FiveM text layers, helping developers avoid color codes showing up literally in the wrong place."
+ },
+ "https://dev.to/sunarto_dmi/zeronom-logistic-game-tycoon-gudang-gratis-yang-bisa-dimainkan-di-browser-31hi": {
+  "zh_title": "《Zeronom Logistic》——可在浏览器免费游玩的仓库经营游戏",
+  "zh_oneliner": "这款免安装的免费物流经营游戏让玩家在浏览器中管理仓库与卡车，逐步扩张自己的配送业务。",
+  "en_title": "Zeronom Logistic — A Free Warehouse Tycoon Game Playable in the Browser",
+  "en_oneliner": "This free, no-install logistics management game lets players manage warehouses and trucks in the browser and gradually expand their delivery business."
+ },
+ "https://dev.to/hetianstudio/per-sprite-state-effects-in-godot-4-dissolve-freeze-stone-inner-glow-knockout-422k": {
+  "zh_title": "Godot 4 的逐精灵状态特效：溶解、冻结、石化、内发光与击晕",
+  "zh_oneliner": "本文介绍如何为单个 2D 精灵分别实现溶解、冻结与石化等状态特效，而不必依赖全屏效果或整套材质替换。",
+  "en_title": "Per-Sprite State Effects in Godot 4 — Dissolve, Freeze, Stone, Inner Glow, Knockout",
+  "en_oneliner": "This article shows how to apply state effects such as dissolve, freeze, and stone to individual 2D sprites without relying on screen-wide effects or full material swaps."
+ },
+ "https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026": {
+  "zh_title": "用 Xbox 配件迎接假期",
+  "zh_oneliner": "Xbox 发布假期礼物指南，汇总定制手柄、限量版配件以及耳机、存储与充电设备等选择。",
+  "en_title": "Gear Up For The Holidays With XBOX Accessories",
+  "en_oneliner": "Xbox has published a holiday gift guide covering custom controllers, limited-edition accessories, headsets, storage, and charging gear."
+ },
+ "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them": {
+  "zh_title": "独立开发者在赛车游戏遭 AI 粗制克隆后称将认真思考自己的未来",
+  "zh_oneliner": "一名独立开发者的赛车游戏被 AI 生成的克隆作品冲击，事件引发其对继续开发前景的重新考量。",
+  "en_title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
+  "en_oneliner": "An indie developer whose racing game was rattled by an AI-generated clone says the incident has prompted a serious rethink about their future."
+ },
+ "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen": {
+  "zh_title": "《BioShock》创作者称《Grand Theft Auto 6》明显大获成功，而本世代一直难以让人感到“次世代”",
+  "zh_oneliner": "《BioShock》创作者谈到 AAA 开发中创新的高昂成本，并肯定《Grand Theft Auto 6》在本世代中的突出表现。",
+  "en_title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
+  "en_oneliner": "The creator of BioShock discusses the high cost of innovation in AAA development and praises Grand Theft Auto 6 as a standout of this generation."
  }
 }
