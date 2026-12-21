@@ -68650,5 +68650,29 @@
   "zh_oneliner": "在 Patch 5.0 中，被封印五千年的 Tagah 正式参战，这也是他继大银幕亮相后首次进入格斗游戏阵容。",
   "en_title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
   "en_oneliner": "Tagah breaks free after 5,000 years to join the roster in Patch 5.0, making his fighting-game debut after first appearing on the big screen."
+ },
+ "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock": {
+  "zh_title": "Lo-fi 列车模拟《Retro Rail: Japan!》看似治愈，实则像用百吨巨石玩冰壶",
+  "zh_oneliner": "Rock Paper Shotgun 试玩这款低保真日本列车模拟游戏，指出它仅用加速、减速等四个按键，却因列车惯性十足，驾驶手感更像在操控一块难以停下的巨石。",
+  "en_title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
+  "en_oneliner": "Rock Paper Shotgun tries this lo-fi Japanese train simulator and finds that despite only four buttons for speeding up and slowing down, the train's sheer momentum makes driving feel like steering a rock that refuses to stop."
+ },
+ "https://dev.to/fernando_lizarraga/via-condor-a-mountain-railway-you-can-drive-with-a-smile-25l0": {
+  "zh_title": "《Vía Cóndor》——一款能笑着开的高山铁路游戏",
+  "zh_oneliner": "作者为 Presage SmartSpectra SDK 挑战赛第二轮开发了这款高山铁路游戏，玩家要驾驶列车跨越高架桥与岔道，把邮件送到等候的两只羊驼手中。",
+  "en_title": "Vía Cóndor — A mountain railway you can drive with a smile",
+  "en_oneliner": "Built for round two of the Presage SmartSpectra SDK Challenge, this mountain railway game has you drive a train across a viaduct and through a track fork to deliver mail to two waiting llamas."
+ },
+ "https://dev.to/flikgai/gpt-63-astra-dominates-ai-game-dev-87-adoption-overnight-agent-runs-unreal-overtakes-godot-3nlp": {
+  "zh_title": "GPT-6.3 Astra 主导 AI 游戏开发：采用率 87%、智能体通宵跑任务，Unreal 反超 Godot",
+  "zh_oneliner": "文章援引 GamerSheet 2026 年 12 月报告称，AI 构建游戏目录五天内从 106 款增至 168 款，其中 62 款新增作品有 54 款使用了 GPT-6.3 Astra，Unreal Engine 也成为最常用引擎。",
+  "en_title": "GPT-6.3 Astra Dominates AI Game Dev: 87% Adoption, Overnight Agent Runs, Unreal Overtakes Godot",
+  "en_oneliner": "Citing GamerSheet's December 2026 report, the article says the catalog of AI-built games grew from 106 to 168 in five days, with GPT-6.3 Astra used in 54 of the 62 new titles and Unreal Engine becoming the most-used engine."
+ },
+ "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather": {
+  "zh_title": "“你这台该死的蟑螂电脑”：一位 YouTuber 把 Mac Classic 放在屋顶两年，任它经受加拿大天气",
+  "zh_oneliner": "PC Gamer 报道一位 YouTuber 将一台 Mac Classic 留在屋顶长达两年，任其经受加拿大风雨考验，这台老机器因此被戏称为“蟑螂电脑”。",
+  "en_title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
+  "en_oneliner": "PC Gamer reports on a YouTuber who left a Mac Classic on a roof for two years to brave the Canadian weather, earning the old machine the nickname of a cockroach computer."
  }
 }
