@@ -67990,5 +67990,11 @@
   "zh_oneliner": "《Splitgate》开发商 1047 Games 决定告别服务型多人游戏，今后专注开发定价亲民的独立作品。",
   "en_title": "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies",
   "en_oneliner": "Splitgate studio 1047 Games is moving away from live-service multiplayer to make lower-priced indie games instead."
+ },
+ "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed": {
+  "zh_title": "今日得知：我的圣诞树可能曾遭网络攻击，波及 3700 万台 Govee 智能设备的安全漏洞被曝光",
+  "zh_oneliner": "一个波及约 3700 万台 Govee 智能设备的安全漏洞被曝光，连装点圣诞树的智能灯串也可能成为攻击入口，提醒开发者重视联网设备的默认安全。",
+  "en_title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
+  "en_oneliner": "A security flaw affecting some 37 million Govee smart devices has been exposed, meaning even smart Christmas-tree lights could become an attack entry point — a reminder for developers to take connected-device security defaults seriously."
  }
 }
