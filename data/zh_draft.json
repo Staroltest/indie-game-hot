@@ -67804,5 +67804,59 @@
   "zh_oneliner": "文章介绍 GDevelop 这款面向低代码开发者的引擎，如何让创作者不写传统代码也能制作 2D 与 3D 游戏。",
   "en_title": "GDevelop: Create 2D and 3D Games Without Traditional Coding",
   "en_oneliner": "The post introduces GDevelop as a low-code engine that lets creators build 2D and 3D games without traditional programming."
+ },
+ "https://www.gcores.com/articles/223805": {
+  "zh_title": "通知：全员无薪加班21天！肉鸽卡组构建游戏《神力有限公司》完整流程测试限时开启",
+  "zh_oneliner": "一寺游戏开发、机核发行的神明职场肉鸽卡牌《神力有限公司》在 Steam 开启限时公开测试，可体验约两小时的完整工作周期流程。",
+  "en_title": "Notice: 21 days of unpaid overtime for everyone! Roguelike deckbuilder Divine Power Co., Ltd. opens a limited full-run playtest",
+  "en_oneliner": "Divine Power Co., Ltd., a godly workplace roguelike card game by Yisi Games and published by GCORES, has opened a limited Steam playtest covering a full roughly two-hour work cycle."
+ },
+ "https://www.gcores.com/articles/223804": {
+  "zh_title": "通知：全员无薪加班21天！肉鸽卡组构建游戏《神力有限公司》完整流程测试限时开启",
+  "zh_oneliner": "一寺游戏开发、机核发行的神明职场肉鸽卡牌《神力有限公司》在 Steam 开启限时公开测试，可体验约两小时的完整工作周期流程。",
+  "en_title": "Notice: 21 days of unpaid overtime for everyone! Roguelike deckbuilder Divine Power Co., Ltd. opens a limited full-run playtest",
+  "en_oneliner": "Divine Power Co., Ltd., a godly workplace roguelike card game by Yisi Games and published by GCORES, has opened a limited Steam playtest covering a full roughly two-hour work cycle."
+ },
+ "https://www.eurogamer.net/big-walk-best-of-2026": {
+  "zh_title": "团队协作与欢乐的决心攻克了《Big Walk》中看似不可能的挑战，这是我玩得最开心的一次",
+  "zh_oneliner": "Eurogamer 在年终回顾中重温《Big Walk》带来的协作乐趣，称团队配合攻克难关的体验是今年最难忘的游戏时刻之一。",
+  "en_title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had",
+  "en_oneliner": "In its year-end retrospective, Eurogamer revisits the cooperative joy of Big Walk, calling teamwork through its toughest challenges one of the year's most memorable gaming moments."
+ },
+ "https://dev.to/crawlslim_dev/building-crisp-9-slice-pixel-inventory-uis-in-godot-4-ninepatchrect-unity-9-slice-sprite--158e": {
+  "zh_title": "在 Godot 4（NinePatchRect）与 Unity（9-Slice Sprite）中构建清晰的九宫格像素物品栏 UI，附免费 16×16 图标样例",
+  "zh_oneliner": "教程讲解如何用九宫格切片让像素风物品栏、对话框和 RPG 提示框在任意窗口尺寸下都保持边角锐利，并附免费图标素材。",
+  "en_title": "Building Crisp 9-Slice Pixel Inventory UIs in Godot 4 (NinePatchRect) & Unity (9-Slice Sprite) + Free 16x16 Icon Sampler",
+  "en_oneliner": "A tutorial on using 9-slice scaling to keep pixel-art inventory panels, dialogue boxes, and RPG tooltips sharp at any window size, with free icon assets included."
+ },
+ "https://80.lv/articles/bioshock-remake-surpasses-one-million-wishlists": {
+  "zh_title": "《BioShock》重制版愿望单突破一百万",
+  "zh_oneliner": "《BioShock》重制版在 Steam 上的愿望单数量已超过一百万，显示这款经典作品的回归仍有强劲的市场期待。",
+  "en_title": "BioShock Remake Surpasses One Million Wishlists",
+  "en_oneliner": "The BioShock remake has passed one million Steam wishlists, showing strong market anticipation for the classic's return."
+ },
+ "https://80.lv/articles/bioshock-creator-ken-levine-says-he-s-not-meaningfully-involved-in-remake": {
+  "zh_title": "《BioShock》创作者 Ken Levine 表示自己并未实质参与重制版",
+  "zh_oneliner": "Ken Levine 澄清自己没有实质参与《BioShock》重制版的开发，但表示很期待亲自体验成品。",
+  "en_title": "BioShock Creator Ken Levine Says He's Not \"Meaningfully Involved\" in Remake",
+  "en_oneliner": "Ken Levine clarifies that he is not meaningfully involved in developing the BioShock remake, but says he is excited to play the finished result."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-a-free-fan-made-rec-room-revival-feedback-welcome-eje": {
+  "zh_title": "Flux Rec 现已推出——一款免费的粉丝自制 Rec Room 复活项目（欢迎反馈）",
+  "zh_oneliner": "Ripo Team 用四个月打造的免费粉丝项目 Flux Rec 已上线 PC 与 Android，试图复活 Rec Room 式的多人社交空间并征集反馈。",
+  "en_title": "Flux Rec is OUT NOW — a free fan-made Rec Room revival (feedback welcome)",
+  "en_oneliner": "Ripo Team's free fan project Flux Rec, built over four months, is now out on PC and Android, reviving Rec Room-style multiplayer social spaces and inviting feedback."
+ },
+ "https://dev.to/crawlslim_dev/authentic-ps1psx-vertex-snapping-affine-texture-mapping-crt-post-process-in-godot-4-unity-6-4lgf": {
+  "zh_title": "在 Godot 4 与 Unity 6 URP 中实现正宗 PS1/PSX 顶点吸附、仿射纹理映射与 CRT 后处理（附免费着色器套件）",
+  "zh_oneliner": "教程拆解 PS1 恐怖与复古 3D 画面的三大硬件特征——整数顶点吸附、仿射纹理映射与 CRT 后处理——并给出 Godot 与 Unity 的实现和免费着色器。",
+  "en_title": "Authentic PS1/PSX Vertex Snapping, Affine Texture Mapping & CRT Post-Process in Godot 4 & Unity 6 URP (Free Shader Kit Included)",
+  "en_oneliner": "A tutorial breaking down the three hardware quirks behind the PS1 horror and retro 3D look — integer vertex snapping, affine texture mapping, and CRT post-processing — with Godot and Unity implementations and a free shader kit."
+ },
+ "https://www.pcgamer.com/games/towers-of-babble-impressions-2026": {
+  "zh_title": "原来“文字版星际争霸”这么好玩，我一个月玩了 109 小时",
+  "zh_oneliner": "PC Gamer 体验了把拼词与即时战略结合的《Towers of Babble》，称用词汇造成伤害的玩法令人上瘾，一个月累计游玩 109 小时。",
+  "en_title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
+  "en_oneliner": "PC Gamer tries Towers of Babble, which blends word-building with real-time strategy, and finds dealing damage with vocabulary so addictive that it logged 109 hours in a month."
  }
 }
