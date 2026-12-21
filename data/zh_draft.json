@@ -67996,5 +67996,65 @@
   "zh_oneliner": "一个波及约 3700 万台 Govee 智能设备的安全漏洞被曝光，连装点圣诞树的智能灯串也可能成为攻击入口，提醒开发者重视联网设备的默认安全。",
   "en_title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
   "en_oneliner": "A security flaw affecting some 37 million Govee smart devices has been exposed, meaning even smart Christmas-tree lights could become an attack entry point — a reminder for developers to take connected-device security defaults seriously."
+ },
+ "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar": {
+  "zh_title": "Zero Parades 是今年最棒的游戏集市",
+  "zh_oneliner": "Rock Paper Shotgun 回顾间谍 RPG《Zero Parades: For Dead Spies》，认为它虽背着与《极乐迪斯科》比较的包袱，却走出了自己独特而出色的路。",
+  "en_title": "Zero Parades is this year's best videogame bazaar",
+  "en_oneliner": "Rock Paper Shotgun looks back at the spy RPG Zero Parades: For Dead Spies, arguing that despite comparisons with Disco Elysium it became something distinctive and special."
+ },
+ "https://dev.to/sobosuba/two-new-ways-to-play-krillion-compass-and-an-mcu-deep-cut-mode-2ae3": {
+  "zh_title": "Krillion 新增两种玩法：Compass 与 MCU 冷门题模式",
+  "zh_oneliner": "冷门答案问答游戏 Krillion Unlimited 上线 Compass 等新模式，玩家要在最常见、最稀有或年份最极端的答案之间拿捏得分。",
+  "en_title": "Two new ways to play Krillion: Compass and an MCU deep-cut mode",
+  "en_oneliner": "The rare-answer trivia game Krillion Unlimited adds Compass and other modes that reward balancing common, rare, and year-based answers."
+ },
+ "https://dev.to/type33dev/how-to-build-a-lightweight-combat-tag-plugin-for-paper-1204-java-21-1826": {
+  "zh_title": "如何为 Paper 1.20.4 构建轻量战斗标记插件（Java 21）",
+  "zh_oneliner": "教程演示用 Paper API 与单个调度任务做零臃肿的战斗标记插件，避免为每位玩家单独开任务拖慢 Minecraft 服务器主线程。",
+  "en_title": "How to Build a Lightweight Combat Tag Plugin for Paper 1.20.4 (Java 21)",
+  "en_oneliner": "A tutorial builds a zero-bloat combat-tag plugin with the Paper API and one shared scheduler instead of a task per player."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-a-free-fan-made-rec-room-revival-for-vr-and-screen-mode-4n4b": {
+  "zh_title": "Flux Rec 现已上线：粉丝自制的免费 Rec Room 复刻，支持 VR 与平面模式",
+  "zh_oneliner": "RipoTeam 社区推出的非官方社交 VR 项目 Flux Rec 已免费上线，Windows 正式支持，Quest 与 iOS 处于测试阶段。",
+  "en_title": "Flux Rec is OUT NOW: a free fan-made Rec Room revival for VR and screen mode",
+  "en_oneliner": "The RipoTeam community's unofficial social VR revival Flux Rec is out free, with Windows supported and Quest and iOS in beta."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-is-out-now-we-shipped-a-free-fan-made-social-vr-revival-4fe": {
+  "zh_title": "Flux Rec 现已上线——我们做出了免费的粉丝自制社交 VR 复刻",
+  "zh_oneliner": "Flux Rec 带来语音聊天、派对游戏、房间建造与宿舍装饰，玩家既可用 VR 也可直接用普通屏幕游玩。",
+  "en_title": "Flux Rec is OUT NOW — we shipped a free, fan-made social VR revival",
+  "en_oneliner": "Flux Rec offers voice chat, party games, room building, and dorm decorating, playable in VR or on a regular screen."
+ },
+ "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died": {
+  "zh_title": "《异形》《终结者》与《质量效应》演员 Lance Henriksen 去世",
+  "zh_oneliner": "曾出演《异形》《终结者》并为《质量效应》配音的演员 Lance Henriksen 去世，享年 86 岁。",
+  "en_title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
+  "en_oneliner": "Lance Henriksen, known for Aliens, The Terminator, and Mass Effect, has died at the age of 86."
+ },
+ "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies": {
+  "zh_title": "IOI 表示新《007 First Light》游戏与 Robert Pattinson 的邦德电影无关",
+  "zh_oneliner": "IO Interactive 负责人 Hakan Abrak 强调邦德电影与游戏是完全不同的两条线，新作不会与新任电影邦德挂钩。",
+  "en_title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+  "en_oneliner": "IO Interactive boss Hakan Abrak stresses that the Bond films and games remain completely separate things."
+ },
+ "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox": {
+  "zh_title": "PlayStation 2027 年预订量最高的游戏中，有两款来自 Xbox",
+  "zh_oneliner": "Xbox 的《Fable》与《Forza Horizon 6》在 PS5 的 2027 年预订榜上排名靠前，显示索尼玩家对这两款跨平台大作热情不低。",
+  "en_title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+  "en_oneliner": "Xbox's Fable and Forza Horizon 6 rank highly among the most pre-ordered PS5 games for 2027."
+ },
+ "https://www.pocketgamer.biz/pgc-london-2027-better-business-for-game-makers": {
+  "zh_title": "PGC London 2027：为游戏从业者带来更好的生意机会",
+  "zh_oneliner": "英国大型游戏 B2B 活动 PG Connects London 将于 2027 年 1 月 18 至 19 日回归，汇集约 290 位行业嘉宾与近 70 小时议程。",
+  "en_title": "PGC London 2027: Better business for game makers",
+  "en_oneliner": "PG Connects London returns on January 18 and 19, 2027, with some 290 speakers and nearly 70 hours of sessions and matchmaking."
+ },
+ "https://www.pocketgamer.biz/asia-dominates-as-trkiye-breaks-into-mobiles-most-lucrative-new-games-in-2026": {
+  "zh_title": "亚洲主导 2026 年手游收入榜，土耳其新作跻身最赚钱行列",
+  "zh_oneliner": "AppMagic 数据显示 2026 年前 11 个月 Google Play 与 App Store 玩家消费约 421 亿美元、同比略降，亚洲厂商仍占主导，土耳其新作表现突出。",
+  "en_title": "Asia dominates as Türkiye breaks into mobile’s most lucrative new games in 2026",
+  "en_oneliner": "AppMagic data puts Google Play and App Store player spending at $42.1 billion in the first 11 months of 2026, with Asian publishers dominant and Türkiye breaking through."
  }
 }
