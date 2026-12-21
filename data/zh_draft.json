@@ -67480,5 +67480,17 @@
   "zh_oneliner": "作者为猜动物游戏设计了基于分类学亲缘关系的评分方式，让每次猜错都能给出有结构的方向提示，而非简单的对错反馈。",
   "en_title": "Lowest Common Ancestor (LCA) Clade Scoring Across 365 Linnaean Taxa in Browser JS",
   "en_oneliner": "Designing taxonomy-based scoring for an animal-guessing game so each wrong guess returns structured biological hints instead of plain right-or-wrong feedback."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/seven-prompts-twenty-seconds-how-a-daily-game-gets-everyone-onto-the-same-board-without-a-backend-1fci": {
+  "zh_title": "七条提示词、二十秒：每日小游戏如何不用后端让所有人玩同一张棋盘",
+  "zh_oneliner": "作者分享每日谜题游戏如何用确定性生成保证同一天所有玩家拿到同一道题，从而省掉后端服务。",
+  "en_title": "Seven prompts, twenty seconds: how a daily game gets everyone onto the same board without a backend",
+  "en_oneliner": "The author shares how a daily puzzle game uses deterministic generation to give every player the same puzzle each day, avoiding the need for a backend service."
+ },
+ "https://dev.to/axevora_0414a92c2b8f10a94/how-we-built-a-zero-download-html5-pool-shooter-game-with-instant-browser-performance-533d": {
+  "zh_title": "我们如何做了一款零下载、即开即玩的 HTML5 台球射击游戏",
+  "zh_oneliner": "团队复盘一款免下载 HTML5 台球射击游戏的开发，重点是如何在浏览器里做到快速加载和流畅运行。",
+  "en_title": "How We Built a Zero-Download HTML5 Pool Shooter Game with Instant Browser Performance",
+  "en_oneliner": "The team looks back on building a download-free HTML5 pool shooter, focusing on fast loading and smooth performance in the browser."
  }
 }
