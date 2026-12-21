@@ -67666,5 +67666,11 @@
   "zh_oneliner": "深圳游戏产业协会牵头座谈游戏 IP 保护与反私服外挂，多家企业法务与技术人员交流维权做法。",
   "en_title": "Symposium on Game IP Protection and Combating Private Servers and Cheats Held Successfully",
   "en_oneliner": "A Shenzhen industry symposium brought game companies' legal and technical staff together to discuss IP protection and action against private servers and cheats."
+ },
+ "https://dev.to/osukeaso/why-8000-hz-mouse-testers-lie-separating-usb-coalescing-with-2-gaussian-em-and-allan-deviation-in-386e": {
+  "zh_title": "为什么 8000 Hz 鼠标测试工具会说谎：用 Rust 以双高斯 EM 与 Allan 方差分离 USB 合并效应",
+  "zh_oneliner": "一篇用 Rust 分析 8000 Hz 鼠标上报的文章，指出 USB 集线器与系统调度会把多次移动报告合并批处理，并用统计方法把这种合并效应与真实延迟区分开。",
+  "en_title": "Why 8,000 Hz Mouse Testers Lie: Separating USB Coalescing with 2-Gaussian EM and Allan Deviation in Rust",
+  "en_oneliner": "A Rust-based analysis of 8,000 Hz mouse reporting showing how USB hubs and OS scheduling batch movement reports, and how statistical methods can separate that coalescing from true latency."
  }
 }
