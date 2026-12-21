@@ -68554,5 +68554,77 @@
   "zh_oneliner": "AI and Games 推出一期加更播客，回顾 Goal State 的最新进展与相关动态。",
   "en_title": "Bonus: Goal State 2026 Update | AI and Games Podcast #12.5",
   "en_oneliner": "AI and Games releases a bonus podcast episode catching up on the latest progress and news around Goal State."
+ },
+ "https://dev.to/nesimrazon/pishti-and-the-fishing-card-games-scopa-casino-basra-3196": {
+  "zh_title": "Pishti 与钓鱼类纸牌游戏：Scopa、Casino、Basra",
+  "zh_oneliner": "介绍土耳其纸牌游戏 Pishti 如何靠配对牌面收走牌堆，以及它与 Scopa、Casino、Basra 等同类玩法的渊源。",
+  "en_title": "Pishti and the Fishing Card Games: Scopa, Casino, Basra",
+  "en_oneliner": "A look at how the Turkish card game Pishti lets players capture a pile by matching the top card, and how it relates to Scopa, Casino and Basra."
+ },
+ "https://dev.to/nesimrazon/ludo-history-from-indian-pachisi-to-the-modern-board-game-440a": {
+  "zh_title": "Ludo 历史：从印度 Pachisi 到现代桌游",
+  "zh_oneliner": "梳理飞行棋类桌游 Ludo 从古印度 Pachisi 演变到今天家庭与手机版本的过程。",
+  "en_title": "Ludo History: From Indian Pachisi to the Modern Board Game",
+  "en_oneliner": "Tracing how the race board game Ludo evolved from ancient Indian Pachisi into today's tabletop and mobile versions."
+ },
+ "https://dev.to/nesimrazon/draughts-and-checkers-history-from-alquerque-to-turkish-dama-11hi": {
+  "zh_title": "跳棋历史：从 Alquerque 到土耳其 Dama",
+  "zh_oneliner": "追溯跳吃对方棋子这一核心玩法在各地跳棋变体中的演变脉络。",
+  "en_title": "Draughts and Checkers History: From Alquerque to Turkish Dama",
+  "en_oneliner": "Tracing how jumping over an opponent's piece became the shared core mechanic across draughts variants around the world."
+ },
+ "https://80.lv/articles/rgg-studio-head-addressed-his-previous-statement-about-women-in-the-yakuza-community": {
+  "zh_title": "RGG 工作室负责人回应此前关于《如龙》女性玩家的言论",
+  "zh_oneliner": "横山昌义在社交媒体上解释自己此前称不在意女性《如龙》玩家的说法。",
+  "en_title": "RGG Studio Head Addressed His Previous Statement About Women in the Yakuza Community",
+  "en_oneliner": "Masayoshi Yokoyama took to social media to explain his earlier remarks about not caring for female Yakuza players."
+ },
+ "https://dev.to/dynasturn/tech-dev-diary-08-offline-cartographic-baking-pipeline-compressing-vector-coastlines--1peb": {
+  "zh_title": "技术开发日志 #08：离线制图烘焙管线，把矢量海岸线与卫星高程压进 8K 贴图",
+  "zh_oneliner": "大战略游戏开发者分享如何把数 GB 的矢量与地形数据离线烘焙成引擎可用的紧凑制图资源。",
+  "en_title": "Tech Dev Diary #08: Offline Cartographic Baking Pipeline — Compressing Vector Coastlines & Satellite DEMs into an 8K...",
+  "en_oneliner": "A grand strategy developer shares how gigabytes of vector and terrain data are baked offline into compact map resources the engine can use."
+ },
+ "https://dev.to/quodline/hush-the-archive-heist-i-built-a-game-where-holding-my-breath-makes-me-harder-to-hear-50gd": {
+  "zh_title": "HUSH — 档案馆劫案：我做了一款憋气就能降低被听见概率的游戏",
+  "zh_oneliner": "开发者介绍为 SmartSpectra SDK 挑战赛制作的潜行游戏，玩家的真实呼吸会直接影响被敌人发现的风险。",
+  "en_title": "HUSH — The Archive Heist: I built a game where holding my breath makes me harder to hear",
+  "en_oneliner": "A developer introduces a stealth game built for the SmartSpectra SDK Challenge where the player's real breathing affects the risk of being detected."
+ },
+ "https://dev.to/thinh_tran_bf5e8e6b62b9f1/why-2d-pixel-vfx-sound-effects-cut-off-early-in-godot-4-and-unity-and-how-to-fix-it-32nc": {
+  "zh_title": "为什么 Godot 4 与 Unity 中 2D 像素特效音效会提前截断（及修复方法）",
+  "zh_oneliner": "剖析短像素特效搭配立体声音效时声音被截断的常见原因，并给出修复办法。",
+  "en_title": "Why 2D pixel VFX sound effects cut off early in Godot 4 and Unity (and how to fix it)",
+  "en_oneliner": "An analysis of why short pixel-art effects paired with stereo sounds get cut off, with fixes for Godot 4 and Unity."
+ },
+ "https://dev.to/arlo_zane/devastate-apk-download-for-android-latest-anime-simulation-game-52h4": {
+  "zh_title": "Devastate 安卓 APK 下载——最新动漫模拟游戏",
+  "zh_oneliner": "一篇推广动漫风格互动模拟游戏 Devastate 安卓安装包下载的文章。",
+  "en_title": "Devastate APK Download for Android – Latest Anime Simulation Game",
+  "en_oneliner": "A post promoting an Android APK download for Devastate, an anime-style interactive simulation game."
+ },
+ "https://dev.to/indiecoredev/why-my-lod-3-is-bigger-than-lod-0-12gf": {
+  "zh_title": "为什么我的 LOD 3 比 LOD 0 还大",
+  "zh_oneliner": "开发者复盘自动生成 LOD 时低精度模型体积反超高精度模型的测量结果与成因。",
+  "en_title": "Why my LOD 3 is bigger than LOD 0",
+  "en_oneliner": "A developer examines measurements showing automatically generated lower-detail LODs ending up larger than the original mesh."
+ },
+ "https://dev.to/crawlslim_dev/free-xianxia-wuxia-magic-circle-sword-aura-vfx-starter-pack-0-no-generative-ai-xian-xia-wu-xia-2cij": {
+  "zh_title": "免费仙侠武侠法阵与剑气特效入门包（0 美元 · 无生成式 AI）",
+  "zh_oneliner": "ForgeCraft Tools 发布免费东方奇幻特效素材包，可用于 Unity、Godot、Unreal 等工具中的仙侠武侠题材项目。",
+  "en_title": "Free Xianxia & Wuxia Magic Circle and Sword Aura VFX Starter Pack ($0 · No Generative AI)",
+  "en_oneliner": "ForgeCraft Tools released a free Eastern-fantasy VFX pack for xianxia and wuxia projects in Unity, Godot, Unreal and similar tools."
+ },
+ "https://www.blendernation.com/2026/12/21/theos-garden-turning-grease-pencil-art-into-a-3d-printed-shadow-box": {
+  "zh_title": "Theo 的花园：把 Grease Pencil 画作做成 3D 打印灯箱",
+  "zh_oneliner": "艺术家把六年前的 Grease Pencil 动画重绘成线稿，在 Blender 中设计并 3D 打印成发光灯箱。",
+  "en_title": "Theo’s Garden: turning Grease Pencil art into a 3D-printed shadow box",
+  "en_oneliner": "An artist redrew a six-year-old Grease Pencil animation as line art, designed it in Blender and 3D-printed it as an illuminated shadow box."
+ },
+ "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review": {
+  "zh_title": "罗技 G Pro X3 Superstrike 评测",
+  "zh_oneliner": "PC Gamer 评测罗技新款电竞鼠标，主打更快的点击响应，售价也随之水涨船高。",
+  "en_title": "Logitech G Pro X3 Superstrike review",
+  "en_oneliner": "PC Gamer reviews Logitech's new gaming mouse, which promises faster clicks at a higher price."
  }
 }
