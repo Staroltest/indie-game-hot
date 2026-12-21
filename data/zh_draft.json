@@ -68056,5 +68056,83 @@
   "zh_oneliner": "AppMagic 数据显示 2026 年前 11 个月 Google Play 与 App Store 玩家消费约 421 亿美元、同比略降，亚洲厂商仍占主导，土耳其新作表现突出。",
   "en_title": "Asia dominates as Türkiye breaks into mobile’s most lucrative new games in 2026",
   "en_oneliner": "AppMagic data puts Google Play and App Store player spending at $42.1 billion in the first 11 months of 2026, with Asian publishers dominant and Türkiye breaking through."
+ },
+ "https://dev.to/lumiogames/where-to-publish-and-play-vibe-coded-web-games-for-free-in-2026-itchio-alternatives-compared-454k": {
+  "zh_title": "2026 年免费发布和游玩 vibe coding 网页游戏去哪：itch.io 替代方案对比",
+  "zh_oneliner": "对比多个免费托管平台，帮用 AI 工具做出的 HTML5、Three.js 或 WebGPU 游戏找到能一键打开游玩的发布渠道。",
+  "en_title": "Where to Publish and Play Vibe-Coded Web Games for Free in 2026 (itch.io Alternatives Compared)",
+  "en_oneliner": "A comparison of free hosting platforms to help HTML5, Three.js, or WebGPU games built with AI tools find a one-click playable release channel."
+ },
+ "https://www.pocketgamer.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series": {
+  "zh_title": "Xbox 与 Skydance 合作开发《光环》电影和《魔兽》电视剧",
+  "zh_oneliner": "Xbox 扩大与 Skydance 的合作，把旗下两大游戏 IP 分别推向大银幕和电视剧，游戏改编影视的投入继续加码。",
+  "en_title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+  "en_oneliner": "Xbox is expanding its partnership with Skydance to bring two major game IPs to film and television, further increasing investment in game adaptations."
+ },
+ "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review": {
+  "zh_title": "2027 年游戏行业法律趋势：从未经授权的 AI 移植到虚拟货币压力",
+  "zh_oneliner": "回顾 2026 年的法律预测并展望 2027 年，重点关注 AI 移植侵权与虚拟货币监管等可能影响开发者的议题。",
+  "en_title": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies",
+  "en_oneliner": "A review of 2026 legal predictions and a look ahead to 2027, focusing on AI port infringement and virtual currency regulation that could affect developers."
+ },
+ "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning": {
+  "zh_title": "新 3D 打印机被远程控制量产圣诞小玩意儿",
+  "zh_oneliner": "一台 3D 打印机遭远程操控不停打印圣诞主题小物件，成了节日期间一则颇具喜感的安全事件。",
+  "en_title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
+  "en_oneliner": "A 3D printer was remotely controlled to churn out Christmas-themed trinkets, becoming a humorous holiday security incident."
+ },
+ "https://dev.to/joaopinho_solutions/running-a-ktor-server-on-an-iphone-so-30-phones-can-play-over-wi-fi-2nmk": {
+  "zh_title": "在 iPhone 上跑 Ktor 服务器，让 30 台手机通过 Wi-Fi 一起玩",
+  "zh_oneliner": "一款无后端派对答题游戏由一台手机当主机、其余玩家用浏览器加入，作者分享了 KMP 带来的便利与 iOS 上的难点。",
+  "en_title": "Running a Ktor server on an iPhone so 30 phones can play over Wi-Fi",
+  "en_oneliner": "A backend-free party quiz hosted on one phone with other players joining via browser, sharing what KMP made easy and where iOS was difficult."
+ },
+ "https://www.pocketgamer.biz/imirt-elects-denman-rooke-and-lorna-mcfall-to-its-board": {
+  "zh_title": "爱尔兰游戏开发者协会选出 Denman Rooke 与 Lorna McFall 进入董事会",
+  "zh_oneliner": "爱尔兰游戏开发者协会 IMIRT 完成董事会换届，两名新成员加入，Elaine Dowman 连任第二届。",
+  "en_title": "Irish Game Makers Association elects Denman Rooke and Lorna McFall to its board",
+  "en_oneliner": "The Irish Game Makers Association IMIRT has refreshed its board with two new members, while Elaine Dowman returns for a second term."
+ },
+ "https://dev.to/maxxai/gratis-low-poly-dungeon-props-importeren-in-unity-godot-en-unreal-3789": {
+  "zh_title": "把免费低多边形地牢道具导入 Unity、Godot 和 Unreal",
+  "zh_oneliner": "一篇简短导入指南，演示如何把免费的 Low Poly Dungeon Vol.1 道具包放进三大引擎的原型项目。",
+  "en_title": "Importing free low-poly dungeon props into Unity, Godot and Unreal",
+  "en_oneliner": "A short import guide showing how to bring the free Low Poly Dungeon Vol.1 prop pack into prototype projects in three major engines."
+ },
+ "https://dev.to/placidomakes/how-i-generated-4235-unique-solution-star-battle-puzzles-and-why-players-still-bounced-4ob1": {
+  "zh_title": "我如何生成 4235 道唯一解 Star Battle 谜题，玩家却还是流失了",
+  "zh_oneliner": "作者为浏览器谜题游戏 Regionle 批量生成唯一解棋盘，却发现技术达标并不等于玩家愿意留下来。",
+  "en_title": "How I Generated 4,235 Unique-Solution Star Battle Puzzles (And Why Players Still Bounced)",
+  "en_oneliner": "The author generated unique-solution boards at scale for the browser puzzle game Regionle, only to find that technical correctness does not keep players around."
+ },
+ "https://80.lv/articles/animators-behind-the-injustice-3-trailer-showed-the-mocap-filming-process-for-dc-characters": {
+  "zh_title": "《不义联盟 3》预告动画师展示 DC 角色动捕拍摄过程",
+  "zh_oneliner": "为《不义联盟》系列制作电影化预告的 Plastic Wax 分享了幕后视频，展示动作捕捉的拍摄流程。",
+  "en_title": "Animators Behind the Injustice 3 Trailer Showed the Mocap Filming Process for DC Characters",
+  "en_oneliner": "Plastic Wax, makers of cinematic trailers for the Injustice series, shared a behind-the-scenes video of their motion capture filming process."
+ },
+ "https://80.lv/articles/check-out-this-short-cozy-snow-cleaning-game-for-winter-holidays": {
+  "zh_title": "看看这款适合冬日假期的短篇治愈扫雪游戏",
+  "zh_oneliner": "Mango Leaf Games 的 Winter Whiskers 像一张节日明信片，是一款短小温暖的扫雪小游戏。",
+  "en_title": "Check Out This Short & Cozy Snow-Cleaning Game for Winter Holidays",
+  "en_oneliner": "Winter Whiskers from Mango Leaf Games looks like a festive postcard and offers a short, warm snow-cleaning experience."
+ },
+ "https://www.pocketgamer.biz/zyngas-scott-koenigsberg-to-speak-at-pgc-london": {
+  "zh_title": "Zynga 的 Scott Koenigsberg 将在 PGC London 发表演讲",
+  "zh_oneliner": "Zynga 首席产品官 Scott Koenigsberg 将加入 Pocket Gamer Connects London 的演讲阵容，会议于 1 月 18 日至 19 日举行。",
+  "en_title": "Zynga's Scott Koenigsberg to speak at PGC London",
+  "en_oneliner": "Zynga chief product officer Scott Koenigsberg will join the speaker line-up at Pocket Gamer Connects London on January 18th and 19th."
+ },
+ "https://dev.to/rolvira/designing-interactive-stories-that-remember-player-choices-3bmg": {
+  "zh_title": "设计能记住玩家选择的互动故事",
+  "zh_oneliner": "互动小说若只把选择当分叉会越写越难维护，作者提出用状态记录玩家选择来构建更持久的叙事结构。",
+  "en_title": "Designing Interactive Stories That Remember Player Choices",
+  "en_oneliner": "Interactive fiction that treats choices only as forks becomes hard to maintain, so the author proposes recording player choices as state for a more durable narrative structure."
+ },
+ "https://naavik.co/weekly-digest/2026-a-year-of-contradictions": {
+  "zh_title": "2026：充满矛盾的一年",
+  "zh_oneliner": "2026 年好消息与坏消息同时到来：《GTA VI》创下娱乐业发行纪录的同时行业裁员不断，工作室又争相拥抱新技术。",
+  "en_title": "2026: A Year of Contradictions",
+  "en_oneliner": "In 2026 good and bad news arrived together, as Grand Theft Auto VI became a record entertainment launch amid industry layoffs and studios rushing to adopt new technology."
  }
 }
