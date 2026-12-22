@@ -69556,5 +69556,29 @@
   "zh_oneliner": "全球短剧出海营销论坛在上海举办，嘉宾围绕短剧海外变现与 AI 内容生产分享实践，对关注内容出海增长的开发者有参考价值。",
   "en_title": "Global Short-Drama Overseas Marketing Forum Held in Shanghai, Exploring AI Content Production and New Paths to Overseas Growth",
   "en_oneliner": "A global short-drama overseas marketing forum in Shanghai brought speakers together to share practice on overseas monetization and AI content production, a useful reference for developers watching content going global."
+ },
+ "https://www.gameres.com/901203994.html": {
+  "zh_title": "移动营销：51%头部产品同时投App和小程序，但小程序广告占七成以上",
+  "zh_oneliner": "伽马数据报告显示，头部移动游戏过半同时投放 App 与小程序渠道，且小程序广告已占投放七成以上，为独立团队评估获客渠道提供参考。",
+  "en_title": "Mobile Marketing: 51% of Top Titles Advertise on Both Apps and Mini-Programs, With Mini-Program Ads Above 70%",
+  "en_oneliner": "A Gamma Data report finds that over half of top mobile games advertise on both app and mini-program channels, with mini-program ads now accounting for more than 70% of placements, offering indie teams a reference for evaluating user acquisition channels."
+ },
+ "https://dev.to/vipdiwagame/online-gaming-safety-checklist-avoid-fake-apps-otp-scams-and-account-theft-18-5d4m": {
+  "zh_title": "在线游戏安全清单：避开假冒应用、OTP 诈骗与账号盗窃（18+）",
+  "zh_oneliner": "一份面向玩家的账号安全清单，提醒警惕假冒游戏应用、一次性验证码诈骗和盗号风险，独立开发者也可借此审视自家产品的账号防护提示。",
+  "en_title": "Online Gaming Safety Checklist: Avoid Fake Apps, OTP Scams, and Account Theft (18+)",
+  "en_oneliner": "A player-facing account safety checklist warning against fake gaming apps, one-time passcode scams and account theft, which indie developers can also use to review the account protection prompts in their own products."
+ },
+ "https://www.blendernation.com/2026/12/22/behind-the-scenes-the-shattered-dominion": {
+  "zh_title": "幕后：破碎的领地（The Shattered Dominion）",
+  "zh_oneliner": "Zubin Sahney 一天内在白背景下拍摄十位模特，再用 Blender 围绕每人搭建王冠、盔甲、生物与完整世界，展示真人素材与三维场景结合的制作流程。",
+  "en_title": "Behind the Scenes: The Shattered Dominion",
+  "en_oneliner": "Zubin Sahney photographed ten models against a white background in a single studio day, then built crowns, armor, creatures and entire realms around each of them in Blender, showing a workflow that combines live-action plates with 3D scenes."
+ },
+ "https://www.gameres.com/901203995.html": {
+  "zh_title": "《星塔旅人》圣诞活动限时开启，限定5星旅人小禾（圣夜）登场",
+  "zh_oneliner": "《星塔旅人》上线圣诞限时活动，推出限定五星角色与秘纹并更新玩法，是一则面向玩家的节日运营公告。",
+  "en_title": "Stella Sora Christmas Event Opens for a Limited Time With 5-Star Character Xiaohe (Holy Night)",
+  "en_oneliner": "Stella Sora has launched a limited-time Christmas event featuring a limited five-star character and sigils alongside gameplay updates, in a player-facing holiday operations announcement."
  }
 }
