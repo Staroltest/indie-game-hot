@@ -70036,5 +70036,59 @@
   "zh_oneliner": "意大利竞争监管机构对微软展开调查，起因是 Xbox Game Pass 云游戏新增的每小时时长限制引发争议，这类平台规则变化也值得把游戏上架订阅服务的开发者留意。",
   "en_title": "Italy investigates Microsoft over Xbox Game Pass cloud gaming limits",
   "en_oneliner": "Italy's competition authority is investigating Microsoft over new hourly limits on Xbox Game Pass cloud gaming, a platform-policy change worth noting for devs whose games sit on subscription services."
+ },
+ "https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety": {
+  "zh_title": "FTC 起诉 Roblox，指其在儿童安全问题上涉嫌误导家长",
+  "zh_oneliner": "美国联邦贸易委员会起诉 Roblox 及其首席执行官，称该平台在儿童安全保障上误导了家长，对做未成年用户产品的开发者是合规警示。",
+  "en_title": "FTC sues Roblox over alleged deception about child safety",
+  "en_oneliner": "The US Federal Trade Commission is suing Roblox and its CEO, alleging the platform misled parents about child safety, a compliance warning for developers building for younger users."
+ },
+ "https://80.lv/articles/create-realistic-grass-in-unity-that-sways-gets-trampled": {
+  "zh_title": "在 Unity 里做会摇曳、能被踩踏的写实草地",
+  "zh_oneliner": "教程演示用 AA Foliage Studio Pro 的写实草地着色器在 Unity 中绘制蕨类、草甸与野花，并实现风吹摇曳与踩踏效果。",
+  "en_title": "Create Realistic Grass in Unity That Sways & Gets Trampled",
+  "en_oneliner": "A tutorial shows how to paint ferns, meadows and wildflowers in Unity with the AA Foliage Studio Pro grass shader, including wind sway and trampling."
+ },
+ "https://80.lv/articles/destiny-mobile-game-shutting-down-less-than-18-months-after-launch": {
+  "zh_title": "命运手游上线不到 18 个月便宣布关服",
+  "zh_oneliner": "曾获 The Game Awards 2025 最佳手游提名的《命运：崛起》将在上线不足一年半后停运，大 IP 手游的长线运营风险再次显现。",
+  "en_title": "Destiny Mobile Game Shutting Down Less Than 18 Months After Launch",
+  "en_oneliner": "Destiny: Rising, nominated for Best Mobile Game at The Game Awards 2025, is shutting down less than eighteen months after launch, underlining live-service risk even for big IP."
+ },
+ "https://dev.to/srtohyknwumx/pixel-fonts-in-8-languages-what-broke-in-thai-japanese-and-chinese-gho": {
+  "zh_title": "像素字体做 8 种语言：泰文、日文与中文踩了哪些坑",
+  "zh_oneliner": "一位像素风独立开发者复盘把字体统一到像素网格并本地化 8 种语言的经历，细说泰文、日文与中文排版时出的问题。",
+  "en_title": "Pixel fonts in 8 languages: what broke in Thai, Japanese and Chinese",
+  "en_oneliner": "A pixel-art indie developer recounts localizing a grid-based pixel font into eight languages and what broke in Thai, Japanese and Chinese typesetting."
+ },
+ "https://www.nintendolife.com/news/2026/12/watch-the-legend-of-zelda-movie-direct-live": {
+  "zh_title": "直播：塞尔达传说电影直面会",
+  "zh_oneliner": "任天堂为《塞尔达传说》电影举办专场直面会，公布预告片，IP 影视化又添新进展。",
+  "en_title": "Watch: The Legend Of Zelda Movie Direct - Live!",
+  "en_oneliner": "Nintendo is holding a dedicated Direct for The Legend of Zelda movie to reveal its trailer, another step in game IP moving to film."
+ },
+ "https://www.nintendolife.com/guides/here-are-100plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america": {
+  "zh_title": "指南：假期值得捡的 100 多款 10 美元以下 Switch eShop 游戏（北美）",
+  "zh_oneliner": "北美 eShop 假期促销中逾百款游戏降到 10 美元以下，对独立开发者是观察折扣深度与榜单曝光的参考。",
+  "en_title": "Guide: Here Are 100+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
+  "en_oneliner": "Over a hundred Switch eShop games are discounted under ten dollars for the holidays in North America, a useful reference for indie developers watching discount depth and chart visibility."
+ },
+ "https://www.pocketgamer.biz/openai-touts-game-making-tools-as-it-opens-access-to-voyager-programme-for-select-studios": {
+  "zh_title": "OpenAI 展示游戏制作工具，向部分工作室开放 Voyager 计划",
+  "zh_oneliner": "OpenAI 公布两款用新模型 GPT-Ada 制作的游戏，并通过 Voyager 计划向部分工作室开放早期访问，称其能生成可完整编辑的 3D 世界。",
+  "en_title": "OpenAI touts game-making tools as it opens access to Voyager programme for select studios",
+  "en_oneliner": "OpenAI has shown two games built with its GPT-Ada model and opened early access to select studios through its Voyager programme, claiming it can create fully editable 3D worlds."
+ },
+ "https://80.lv/articles/bark-bite-mark-your-territory-as-a-fearless-wolf-in-this-hollow-knight-like-adventure": {
+  "zh_title": "在这款类空洞骑士冒险里当无畏的狼，吠叫、撕咬、标记领地",
+  "zh_oneliner": "手绘解谜平台游戏《Crave》氛围浓厚，画面如会动的书本插图，玩家扮演一头狼探索世界。",
+  "en_title": "Bark, Bite & Mark Your Territory as a Fearless Wolf in This Hollow Knight-Like Adventure",
+  "en_oneliner": "Crave is an atmospheric hand-drawn puzzle-platformer that looks like a moving book illustration, with players exploring as a wolf."
+ },
+ "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too": {
+  "zh_title": "Reddit 用户自制 5 美元小板，只用 Steam 控制器就能唤醒电脑和电视",
+  "zh_oneliner": "一位玩家用约 5 美元的自制电路板实现了 Steam Machine 式的控制器唤醒功能，并公开了做法供他人复刻。",
+  "en_title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
+  "en_oneliner": "A player built a roughly five-dollar board that wakes their PC and TV from the Steam Controller, replicating a Steam Machine feature, and shared how to build it."
  }
 }
