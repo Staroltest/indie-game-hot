@@ -69796,5 +69796,65 @@
   "zh_oneliner": "任天堂博物馆商店推出新的塞尔达主题周边，被认为是该馆迄今最出色的商品系列之一。",
   "en_title": "The Nintendo Museum's New Zelda Merch Might Be Its Coolest Collection Yet",
   "en_oneliner": "The Nintendo Museum shop has a new Zelda merchandise line that may be its coolest collection yet."
+ },
+ "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless": {
+  "zh_title": "Parallels 独立游戏活动主办方就无根据的指控向《Unpacking》开发者致歉",
+  "zh_oneliner": "澳大利亚 Parallels 2026 主办方 Freeplay 董事会调查后公开向开发者 Wren Brier 致歉，承认此前撤销其参会资格所依据的指控站不住脚，这起风波给独立游戏活动的主办方敲了警钟。",
+  "en_title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
+  "en_oneliner": "The Freeplay board behind Australia's Parallels 2026 has publicly apologised to developer Wren Brier after an investigation found the allegations used to revoke her participation did not hold up, a cautionary tale for indie event organisers."
+ },
+ "https://dev.to/emiemiwritings/product-design-lessons-from-crypto-gaming-what-builders-can-learn-56n3": {
+  "zh_title": "加密游戏给产品设计的启示：开发者能学到什么",
+  "zh_oneliner": "作者复盘五周加密游戏体验，提炼十条关于产品设计、新手引导与游戏化机制的观察，指出简单直接往往比堆功能更能留住玩家。",
+  "en_title": "Product Design Lessons from Crypto Gaming: What Builders Can Learn",
+  "en_oneliner": "Drawing on five weeks in crypto gaming, the author distils ten observations on product design, onboarding and gamification, arguing that simplicity often retains players better than piling on features."
+ },
+ "https://dev.to/its2pawan/25-minecraft-plugins-on-modrinth-building-a-paper-and-purpur-plugin-ecosystem-194i": {
+  "zh_title": "我在 Modrinth 上做 25 个 Minecraft 插件，为什么都做得很小",
+  "zh_oneliner": "作者解释自己宁可维护一堆职责单一的小插件，也不做一个塞满四百个选项的大而全插件，小而专注更容易维护也更不容易出问题。",
+  "en_title": "I am building 25 Minecraft plugins on Modrinth. Here is why they are all small.",
+  "en_oneliner": "The author explains why a set of small, single-purpose plugins beats one all-in-one plugin with four hundred options: focused tools are easier to maintain and less likely to break."
+ },
+ "https://dev.to/burrak_leo_b0a6d3ad85bbe8/10-mobile-gaming-trends-that-will-shape-the-industry-in-2027-4oci": {
+  "zh_title": "将塑造 2027 年行业的十大手游趋势",
+  "zh_oneliner": "文章梳理手游行业正在发生的变化，探讨技术进步与玩家期待转变将如何影响独立团队未来的产品与发行选择。",
+  "en_title": "10 Mobile Gaming Trends That Will Shape the Industry in 2027",
+  "en_oneliner": "A look at how the mobile games industry is changing, and how shifting technology and player expectations may shape product and publishing choices for indie teams."
+ },
+ "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games": {
+  "zh_title": "Roblox 已悄悄上线五款独立手游",
+  "zh_oneliner": "Roblox 低调推出的五款独立手游已在 Google Play 上架，其中只有 Nemesis 同步登陆 App Store，显示其在平台之外也在试水自有游戏发行。",
+  "en_title": "Roblox has quietly published five standalone mobile games",
+  "en_oneliner": "Five standalone Roblox mobile games are now live on Google Play, with only Nemesis also on the App Store, suggesting the platform is quietly testing publishing its own games elsewhere."
+ },
+ "https://80.lv/articles/tyflow-2-5-adds-new-rigid-body-physics-engine-for-destruction-simulations": {
+  "zh_title": "tyFlow 2.5 新增刚体物理引擎，专攻破坏模拟",
+  "zh_oneliner": "Tyson Ibele 的 tyFlow 发布 2.5 版，为这款 3ds Max Particle Flow 的非官方替代工具加入新的刚体物理引擎，做碎裂与破坏效果的美术可以关注。",
+  "en_title": "tyFlow 2.5 Adds New Rigid Body Physics Engine For Destruction Simulations",
+  "en_oneliner": "tyFlow 2.5 brings a new rigid body physics engine to Tyson Ibele's unofficial Particle Flow replacement for 3ds Max, worth a look for artists doing fracture and destruction work."
+ },
+ "https://www.pocketgamer.biz/nitish-and-vikash-mittersain-leave-nazara-board": {
+  "zh_title": "Nitish Mittersain 离开 Nazara 董事会",
+  "zh_oneliner": "印度游戏公司 Nazara Technologies 创始人 Nitish Mittersain 与董事长 Vikash Mittersain 在领导层交接后双双退出董事会，辞任已于 12 月 18 日生效。",
+  "en_title": "Nitish Mittersain leaves Nazara board",
+  "en_oneliner": "Nazara Technologies founder Nitish Mittersain and chairman Vikash Mittersain have both stepped down from the board following a leadership transition, with the resignations effective December 18."
+ },
+ "https://dev.to/geogenius/halfturn-vs-tripo-3d-scene-assembly-vs-asset-generation-in-a-3d-pipeline-3l39": {
+  "zh_title": "Halfturn 与 Tripo 3D 对比：3D 流水线里拼场景还是生成资产",
+  "zh_oneliner": "文章认为比较这类 3D 工具时只看单个模型的输出质量是误区，真正该看的是工具提供的基本构建单元，以及它在整条流水线里扮演的角色。",
+  "en_title": "Halfturn vs Tripo 3D: Scene Assembly vs Asset Generation in a 3D Pipeline",
+  "en_oneliner": "The piece argues that judging 3D tools by single-model output quality misses the point; what matters is the building blocks each tool provides and its role in the wider pipeline."
+ },
+ "https://dev.to/its2pawan/minecraft-264-plugin-dev-notes-what-i-check-before-updating-my-paper-plugins-ic3": {
+  "zh_title": "Minecraft 26.4 插件开发笔记：更新 Paper 插件前我会检查什么",
+  "zh_oneliner": "作者分享每次 Minecraft 更新后维护 Paper 插件的实际检查清单，应对玩家第一时间追问新版本是否兼容的日常。",
+  "en_title": "Minecraft 26.4 plugin dev notes: what I check before updating my Paper plugins",
+  "en_oneliner": "A Paper plugin developer shares the actual checklist used after each Minecraft update, when players immediately ask whether everything works on the new version."
+ },
+ "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening": {
+  "zh_title": "《Doom》开发商证实曾研究制作《Perfect Dark》重启版",
+  "zh_oneliner": "id Software 方面证实团队确实探索过重启《Perfect Dark》的可能性，并表示这类内部尝试在工作室里是常事。",
+  "en_title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
+  "en_oneliner": "id Software has confirmed it explored a Perfect Dark reboot, noting that this kind of internal exploration happens at the studio all the time."
  }
 }
