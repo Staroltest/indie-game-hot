@@ -68956,5 +68956,59 @@
   "zh_oneliner": "文章给出 AI 制作的浏览器游戏上传前的检查清单，帮助排查音频、关卡文件与压缩包在 itch.io 和 GitHub Pages 上常见的加载问题。",
   "en_title": "Ship Your AI-Made Browser Game for Free: A Pre-Upload Check, itch.io and GitHub Pages",
   "en_oneliner": "A pre-upload checklist for AI-made browser games, covering common audio, level-file, and zip loading pitfalls on itch.io and GitHub Pages."
+ },
+ "https://dev.to/flikgai/how-a-builder-shipped-tianque-cloud-isles-a-playable-browser-game-with-63-astra-49j1": {
+  "zh_title": "一位开发者如何用 6.3 Astra 做出可玩的浏览器游戏《Tianque Cloud Isles》",
+  "zh_oneliner": "开发者 zan-n3n 分享了用 6.3 Astra 制作并发布浏览器游戏《Tianque Cloud Isles》的经历，游戏已可在线试玩。",
+  "en_title": "How a builder shipped Tianque Cloud Isles, a playable browser game, with 6.3 Astra",
+  "en_oneliner": "Developer zan-n3n shares how they built and released the browser game Tianque Cloud Isles with 6.3 Astra, which is now playable online."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1221-1227-part-2": {
+  "zh_title": "本周 Steam 值得关注的游戏 12.21 - 12.27（中）",
+  "zh_oneliner": "indienova 盘点 12 月 21 日至 27 日值得留意的 Steam 新作，正值冬季特卖期间。",
+  "en_title": "Steam Games to Watch This Week: December 21-27 (Part 2)",
+  "en_oneliner": "indienova highlights Steam releases worth watching from December 21 to 27, during the winter sale period."
+ },
+ "https://dev.to/loach2009/pc-engine-cd-bios-devlog-3081-dev-routines-and-a-connected-ipl-boot-path-nb8": {
+  "zh_title": "PC Engine CD BIOS 开发日志：DEV 例程达 30/81，IPL 启动路径已打通",
+  "zh_oneliner": "开源项目 oss-pce-cd-bios 本期把 DEV 例程推进到 30/81，并打通了从开机标志到加载 PUBLIC IPL 后调用 BIOS API 的可测试启动流程。",
+  "en_title": "PC Engine CD BIOS Devlog: 30/81 DEV Routines and a Connected IPL Boot Path",
+  "en_oneliner": "The open-source oss-pce-cd-bios project advances its DEV routines to 30 of 81 and connects a testable boot path from logo display through PUBLIC IPL loading to post-IPL BIOS API calls."
+ },
+ "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral": {
+  "zh_title": "《Half-Life 3》版块在 TGA 再次落空后彻底放飞",
+  "zh_oneliner": "The Game Awards 再次没有带来 Half-Life 新消息，r/HalfLife3 社区的讨论随之走向失控式玩梗。",
+  "en_title": "The Half-Life 3 subreddit has gone feral",
+  "en_oneliner": "After The Game Awards again brought no Half-Life news, discussion in the r/HalfLife3 community spiraled into unrestrained meme chaos."
+ },
+ "https://krita.org/en/posts/2026/krita-5.3.5-released": {
+  "zh_title": "Krita 5.3.5 发布",
+  "zh_oneliner": "Krita 5.3.5 作为修复版发布，重点解决重复启动导致画笔与菜单缺失等问题，并带来多项 Qt 6 与 Wayland 修复。",
+  "en_title": "Krita 5.3.5 Released!",
+  "en_oneliner": "Krita 5.3.5 is a bugfix release addressing issues such as brushes and menu items going missing on duplicate launches, plus multiple Qt 6 and Wayland fixes."
+ },
+ "https://krita.org/en/posts/2026/monthly-report-2612": {
+  "zh_title": "Krita 2026 年 12 月月报",
+  "zh_oneliner": "Krita 12 月月报汇总了偏心变换、灰度总览等开发进展，以及社区精选作品与 5.3.5 等版本动态。",
+  "en_title": "Monthly Report - December 2026",
+  "en_oneliner": "Krita's December monthly report rounds up development progress including off-center transforms and a grayscale overview, plus featured community artwork and release updates such as 5.3.5."
+ },
+ "https://dev.to/cybermax/roblox-games-like-adopt-me-4-free-pet-and-creature-games-compared-4a04": {
+  "zh_title": "类似《Adopt Me》的 Roblox 游戏：4 款免费宠物与生物游戏对比",
+  "zh_oneliner": "文章对比 Adopt Me!、Pet Simulator 99、Catch a Monster 与 Hatchlume 四款免费宠物养成类游戏的玩法差异。",
+  "en_title": "Roblox games like Adopt Me: 4 free pet and creature games compared",
+  "en_oneliner": "A comparison of four free pet and creature games, Adopt Me!, Pet Simulator 99, Catch a Monster and Hatchlume, and how their gameplay differs."
+ },
+ "https://dev.to/chromagrid/i-built-chroma-grid-a-free-color-matching-logic-puzzle-in-the-browser-14e2": {
+  "zh_title": "我做了一款免费浏览器配色逻辑谜题《Chroma Grid》",
+  "zh_oneliner": "Chroma Grid 是一款浏览器逻辑谜题，每个颜色区域及每行每列都恰好放一颗星且星星互不相邻，棋盘保证唯一解且可纯靠推理完成。",
+  "en_title": "I built Chroma Grid, a free color matching logic puzzle in the browser",
+  "en_oneliner": "Chroma Grid is a browser logic puzzle where each color region, row and column holds exactly one star with no two stars touching, and every board has a unique solution reachable by deduction alone."
+ },
+ "https://dev.to/ai_198385be87cdac7d162/zero-upload-25d-live-wallpaper-engine-in-107-kb-vanilla-webgl2js-hm8": {
+  "zh_title": "107 KB 原生 WebGL2/JS 打造零上传 2.5D 动态壁纸引擎",
+  "zh_oneliner": "Live Wallpaper Studio 用约 107 KB 原生 WebGL2 与 JavaScript 在浏览器本地把静态插画变成循环动态壁纸，全程不上传服务器且无运行时依赖。",
+  "en_title": "Zero-Upload 2.5D Live Wallpaper Engine in 107 KB Vanilla WebGL2/JS",
+  "en_oneliner": "Live Wallpaper Studio turns static illustrations into looping animated wallpapers entirely in the browser with about 107 KB of vanilla WebGL2 and JavaScript, with no server uploads or runtime dependencies."
  }
 }
