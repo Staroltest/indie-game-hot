@@ -70420,5 +70420,47 @@
   "zh_oneliner": "Lucent VR 让玩家潜入水下或欣赏外太空景色，主打舒缓放松的沉浸体验。",
   "en_title": "This Relaxing, Meditative VR Game Where You Explore Serene Scenes Is on Sale",
   "en_oneliner": "Lucent VR lets players dive underwater or take in views of outer space in a calm, meditative experience."
+ },
+ "https://dev.to/flikgai/how-one-prompt-built-a-3d-fps-fable-52-73-turns-1596-and-public-cache-billing-4a7a": {
+  "zh_title": "一条提示词做出 3D FPS：Fable 5.2、73 轮对话、15.96 美元与公开缓存计费",
+  "zh_oneliner": "作者公开了四次纯代码生成实验的仓库，记录如何用 Anthropic 的 Fable 5.2 从单条提示词生成单文件 HTML 版 3D 射击游戏，并拆解轮次与缓存计费成本。",
+  "en_title": "How One Prompt Built a 3D FPS: Fable 5.2, 73 Turns, $15.96, and Public Cache Billing",
+  "en_oneliner": "The author open-sourced four pure-code generation experiments showing how Anthropic's Fable 5.2 builds a single-file HTML 3D shooter from one prompt, with turns and cache-billing costs broken down."
+ },
+ "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order": {
+  "zh_title": "《巫师 4》Kovir 与 Cintra 两条故事线强调非线性：多数事情不必按固定顺序完成",
+  "zh_oneliner": "CD Projekt Red 谈到《巫师 4》两条区域故事线如何彼此交织，玩家可更自由地决定推进顺序，这对开放世界任务结构设计有参考价值。",
+  "en_title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
+  "en_oneliner": "CD Projekt Red explains how The Witcher 4's two regional story arcs interweave so players can choose their own order, a useful reference for open-world quest structure."
+ },
+ "https://dev.to/wolffe/rebuilding-a-2009-google-maps-driving-simulator-with-maplibre-gl-js-threejs-and-openstreetmap-129a": {
+  "zh_title": "用 MapLibre GL JS、Three.js 与 OpenStreetMap 重做 2009 年的 Google Maps 驾驶模拟器",
+  "zh_oneliner": "开发者把早年的浏览器驾驶模拟器从零重写，改用开源地图数据与 WebGL 渲染，分享了在网页上跑真实路网驾驶的技术路线。",
+  "en_title": "Rebuilding a 2009 Google Maps Driving Simulator with MapLibre GL JS, Three.js and OpenStreetMap",
+  "en_oneliner": "A developer rebuilt an old browser driving simulator from scratch with open map data and WebGL rendering, sharing the technical route to driving real road networks on the web."
+ },
+ "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000": {
+  "zh_title": "任务搞砸后逃离燃烧的森林：魔法感十足的 Roguelike《Dez Mil》",
+  "zh_oneliner": "一款以逃离不断蔓延的火海为核心的 Roguelike，靠粗粝的画面风格与紧张的撤离节奏营造独特的魔法氛围。",
+  "en_title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
+  "en_oneliner": "A roguelike built around escaping a spreading forest fire, using a crunchy visual style and tense evacuation pacing to create its magical mood."
+ },
+ "https://dev.to/inbo_scripts/a-server-authoritative-round-framework-in-luau-state-machine-session-locked-profiles-8-tests-1270": {
+  "zh_title": "Luau 服务器权威回合框架：状态机、会话锁定档案与 8 个测试",
+  "zh_oneliner": "针对 Roblox 回合系统里状态散乱、客户端可信度过高的问题，作者做了一个可直接套用的服务器权威框架，并用测试覆盖关键逻辑。",
+  "en_title": "A Server-Authoritative Round Framework in Luau (State Machine, Session-Locked Profiles, 8 Tests)",
+  "en_oneliner": "To fix scattered state and over-trusted clients in Roblox round systems, the author built a drop-in server-authoritative framework with tests covering the key logic."
+ },
+ "https://dev.to/lakhyajit/respivane-a-breathing-responsive-3d-art-studio-2am": {
+  "zh_title": "Respivane：一间会随呼吸响应的 3D 艺术工作室",
+  "zh_oneliner": "这件参赛作品在获得摄像头授权后读取实时呼吸信号，让 3D 艺术空间随玩家的呼吸节奏变化，探索生理信号作为交互输入的可能。",
+  "en_title": "Respivane — A Breathing-Responsive 3D Art Studio",
+  "en_oneliner": "This contest entry reads a live breathing signal with camera consent so a 3D art space shifts with the player's breath, exploring physiological signals as interaction input."
+ },
+ "https://dev.to/spryarcade/how-we-engineered-55-instant-play-threejs-canvas-2d-browser-games-under-a-1-mb-budget-2mkg": {
+  "zh_title": "如何把 55 款以上 Three.js 与 Canvas 2D 网页游戏压进 1 MB 并做到即开即玩",
+  "zh_oneliner": "团队分享了为低配设备与弱网环境优化网页游戏体积的工程经验，让玩家不必久等大型引擎下载就能立刻开玩。",
+  "en_title": "How We Engineered 55+ Instant-Play Three.js & Canvas 2D Browser Games Under a 1 MB Budget",
+  "en_oneliner": "The team shares how they slimmed browser games for low-end devices and weak networks so players can start instantly instead of waiting on a large engine download."
  }
 }
