@@ -69898,5 +69898,95 @@
   "zh_oneliner": "英国大型游戏 B2B 活动 PG Connects London 将于 2027 年 1 月 18 至 19 日举行，涵盖对接、路演与行业学习，适合寻找发行与合作机会的团队",
   "en_title": "PGC London 2027: The business of making games",
   "en_oneliner": "PG Connects London returns on January 18-19, 2027 across two venues with networking, pitching and learning for teams seeking publishing and partnership opportunities"
+ },
+ "https://mobilegamer.biz/your-2026-mobilegamer-biz-community-award-winners-revealed": {
+  "zh_title": "2026 年 mobilegamer.biz 社区奖获奖名单公布",
+  "zh_oneliner": "mobilegamer.biz 公布了今年社区奖的十位获奖者，涵盖移动游戏行业的从业者与贡献者。",
+  "en_title": "Your 2026 mobilegamer.biz community award winners revealed",
+  "en_oneliner": "mobilegamer.biz has named this year's ten community award winners from across the mobile games industry."
+ },
+ "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k": {
+  "zh_title": "《生化奇兵》主创 Ken Levine 曾短暂参与新重制版咨询，坦言重制始终有成败风险",
+  "zh_oneliner": "Ken Levine 透露自己曾被短暂咨询 BioShock 重制版，并提醒经典作品重制难免要面对能否奏效的不确定性。",
+  "en_title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+  "en_oneliner": "Ken Levine says he was briefly consulted on the BioShock remake and warns that remaking a classic always carries uncertainty over whether it will work."
+ },
+ "https://dev.to/roy_huang_deploy/dedicated-valheim-linux-servers-world-save-heap-spikes-crossplay-relay-threads-udp-socket-tuning-gga": {
+  "zh_title": "Valheim Linux 专用服务器：世界存档内存尖峰、跨平台中继线程与 UDP 套接字调优",
+  "zh_oneliner": "这篇运维指南拆解 Valheim 专用服务器在存档、跨平台联机与网络层面的内存和性能调优要点，提醒不要只按空世界占用估算配置。",
+  "en_title": "Dedicated Valheim Linux Servers: World-Save Heap Spikes, Crossplay Relay Threads & UDP Socket Tuning",
+  "en_oneliner": "This operations guide breaks down memory and performance tuning for Valheim dedicated servers across saves, crossplay, and networking, warning against sizing hosts from empty-world usage alone."
+ },
+ "https://dev.to/avadhesh_singh/from-my-first-neet-app-to-an-interactive-video-startup-what-ive-learned-building-as-a-student-3edi": {
+  "zh_title": "从第一个 NEET 应用到互动视频创业：一个学生开发者的实作心得",
+  "zh_oneliner": "一位计算机专业学生复盘自己连续做多个应用与游戏项目的经历，分享从练手作品走向创业尝试的经验。",
+  "en_title": "From my first NEET app to an interactive video startup: what I've learned building as a student",
+  "en_oneliner": "A computer science student looks back on building a string of apps and games and shares what he learned moving from practice projects toward a startup attempt."
+ },
+ "https://80.lv/articles/playstation-deleted-its-tone-deaf-post-about-physical-games-after-users-expressed-disapproval": {
+  "zh_title": "PlayStation 因用户不满删除了关于实体游戏的不当帖文",
+  "zh_oneliner": "PlayStation 德国账号一则谈实体游戏的帖文因措辞引发玩家反弹，最终被删除，成为品牌沟通翻车的又一案例。",
+  "en_title": "PlayStation Deleted Its Tone-Deaf Post About Physical Games After Users Expressed Disapproval",
+  "en_oneliner": "A PlayStation Germany post about physical games drew backlash over its wording and was deleted, another example of brand communication going wrong."
+ },
+ "https://dev.to/ignas_vilimas/we-audited-833-steam-indie-games-and-3528-negative-cjk-reviews-the-7-localization-bugs-in-the-158-o6l": {
+  "zh_title": "审计 833 款 Steam 独立游戏与 3528 条 CJK 差评：被标记评论里的 7 类本地化问题",
+  "zh_oneliner": "作者分析大量中日韩玩家差评，归纳出独立游戏本地化中最容易招致负面评价的七类典型问题，对做亚洲市场的团队很有参考价值。",
+  "en_title": "We Audited 833 Steam Indie Games and 3,528 Negative CJK Reviews: The 7 Localization Bugs in the 158 Flagged Reviews",
+  "en_oneliner": "An analysis of thousands of negative CJK reviews identifies seven recurring localization problems in indie games, a useful reference for teams targeting Asian markets."
+ },
+ "https://forum.cocos.org/t/topic/178488": {
+  "zh_title": "Cocos 真不更新了",
+  "zh_oneliner": "Cocos 论坛用户感慨引擎在微信小游戏等场景的存在感被 Laya 与 Unity 反超，担忧其更新节奏跟不上竞品。",
+  "en_title": "Is Cocos really not updating anymore?",
+  "en_oneliner": "A Cocos forum user worries the engine is being overtaken by Laya and Unity in areas like WeChat mini-games and that its update pace is falling behind rivals."
+ },
+ "https://dev.to/vidripapp/we-made-a-party-game-where-your-head-is-the-joystick-49i8": {
+  "zh_title": "我们做了一款用头当摇杆的派对游戏",
+  "zh_oneliner": "Vidrip Party 把头部动作当方向控制、张嘴当按键，塞进一百多个一分钟内结束的快速小游戏。",
+  "en_title": "We made a party game where your head is the joystick",
+  "en_oneliner": "Vidrip Party uses head movement for steering and an open mouth as the action button across more than a hundred quick minigames that finish within a minute."
+ },
+ "https://dev.to/aniq_52/interaction-design-notes-making-hidden-object-room-sorting-puzzles-readable-on-small-screens-279i": {
+  "zh_title": "交互设计笔记：让找物与房间整理类解谜在小屏幕上清晰可读",
+  "zh_oneliner": "这篇笔记讨论小屏手机上道具密集时如何保证找物与整理类解谜的可读性与操作准确性。",
+  "en_title": "Interaction Design Notes: Making Hidden-Object & Room-Sorting Puzzles Readable on Small Screens",
+  "en_oneliner": "These notes explore how to keep hidden-object and room-sorting puzzles readable and tappable when dozens of props crowd a small phone screen."
+ },
+ "https://dev.to/aimodelingdaily/top-5-ai-3d-tools-for-a-production-pipeline-41e0": {
+  "zh_title": "适合生产管线的五款 AI 3D 工具",
+  "zh_oneliner": "文章按管线契合度而非单纯效果评比五款 AI 3D 工具，强调状态保持、输出格式与可自动化程度。",
+  "en_title": "Top 5 AI 3D Tools for a Production Pipeline",
+  "en_oneliner": "This roundup ranks five AI 3D tools by pipeline fit rather than raw quality, focusing on state handling, output formats, and automation."
+ },
+ "https://dev.to/catstory/calopic110-sculpting-brushes-and-an-agent-that-knows-which-one-to-pick-1cmm": {
+  "zh_title": "Calopic：110 多支雕刻笔刷，还有一个知道该选哪支的智能体",
+  "zh_oneliner": "Calopic 把一百多支按类别组织的雕刻笔刷与 AI 辅助选笔结合，试图降低 3D 雕刻的工具选择成本。",
+  "en_title": "Calopic:110+ Sculpting Brushes, and an Agent That Knows Which One to Pick",
+  "en_oneliner": "Calopic pairs more than 110 categorized sculpting brushes with an AI assistant that helps pick the right one, aiming to cut tool-selection overhead in 3D sculpting."
+ },
+ "https://80.lv/articles/ubisoft-doesn-t-rule-out-ezio-s-return-in-future-assassin-s-creed": {
+  "zh_title": "育碧不排除 Ezio 在未来《刺客信条》中回归",
+  "zh_oneliner": "育碧方面表示经典主角 Ezio 未来仍有可能再次登场，为系列老角色回归留下了口子。",
+  "en_title": "Ubisoft Doesn't Rule Out Ezio's Return in Future Assassin's Creed",
+  "en_oneliner": "Ubisoft says classic protagonist Ezio could still appear again someday, leaving the door open for a returning series character."
+ },
+ "https://dev.to/avadhesh_singh/blender-for-developers-modeling-your-first-low-poly-game-asset-o2d": {
+  "zh_title": "给开发者的 Blender 入门：建模你的第一个低多边形游戏资产",
+  "zh_oneliner": "一位以写代码为主的学生开发者分享自己为游戏项目学 Blender 低多边形建模的入门过程。",
+  "en_title": "Blender for developers: modeling your first low-poly game asset",
+  "en_oneliner": "A code-focused student developer shares how he learned low-poly modeling in Blender for his own game project."
+ },
+ "https://dev.to/agnialto/wakeshaft-official-trailer-4d3j": {
+  "zh_title": "《Wakeshaft》官方预告片",
+  "zh_oneliner": "安卓第一人称生存恐怖游戏 Wakeshaft 发布预告，讲述电工重返废弃十一年设施恢复供电时被困求生的故事。",
+  "en_title": "Wakeshaft | Official Trailer",
+  "en_oneliner": "Android first-person survival horror game Wakeshaft gets a trailer about an electrician trapped in a facility abandoned for eleven years while restoring its power."
+ },
+ "https://www.yystv.cn/p/14799": {
+  "zh_title": "2027 开年首作！东方仙诡 MMO《七界梦谭》定档 1 月 8 日公测",
+  "zh_oneliner": "东方仙诡题材 MMO《七界梦谭》宣布 2027 年 1 月 8 日多平台公测，此前全平台预约量已突破两千万。",
+  "en_title": "First release of 2027: Eastern xian-gui MMO Seven Realms Dream Tale sets January 8 open beta",
+  "en_oneliner": "Eastern xian-gui themed MMO Seven Realms Dream Tale will enter open beta across platforms on January 8, 2027, after passing twenty million pre-registrations."
  }
 }
