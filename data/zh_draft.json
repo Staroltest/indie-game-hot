@@ -70090,5 +70090,47 @@
   "zh_oneliner": "一位玩家用约 5 美元的自制电路板实现了 Steam Machine 式的控制器唤醒功能，并公开了做法供他人复刻。",
   "en_title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
   "en_oneliner": "A player built a roughly five-dollar board that wakes their PC and TV from the Steam Controller, replicating a Steam Machine feature, and shared how to build it."
+ },
+ "https://gameworldobserver.com/2026/12/22/in-italy-an-investigation-has-been-launched-against-microsoft-over-cloud-gaming-limits": {
+  "zh_title": "意大利就云游戏限额对 Microsoft 展开调查",
+  "zh_oneliner": "Xbox Cloud Gaming 自 11 月起限制 Game Pass 订阅用户每月可用时长、超限需另付费，意大利监管方已就此对 Microsoft 启动调查，云游戏的定价与限额做法面临审查。",
+  "en_title": "In Italy, an investigation has been launched against Microsoft over cloud gaming limits",
+  "en_oneliner": "Xbox Cloud Gaming has capped monthly hours for Game Pass subscribers since November, with extra time costing more, and Italian regulators have now opened an investigation into Microsoft over the pricing and limits."
+ },
+ "https://dev.to/sunlabsstudio/office-worker-by-day-tiny-studio-by-night-what-i-learned-shipping-40-free-web-tools-and-20-14be": {
+  "zh_title": "白天上班、晚上开小工作室：交付 40 个免费网页工具和 20 款浏览器游戏的经验",
+  "zh_oneliner": "一位韩国一人工作室开发者白天有本职工作，晚上靠 AI 协作者公开做小产品，已交付数十个工具与浏览器游戏，并坚持关键决策由自己把关。",
+  "en_title": "Office worker by day, tiny studio by night: what I learned shipping 40 free web tools and 20 browser games",
+  "en_oneliner": "A Korean solo developer with a day job builds small products in public at night with AI collaborators, having shipped dozens of tools and browser games while keeping final decisions human."
+ },
+ "https://dev.to/learnerofworld/what-i-learned-shipping-my-first-html5-game-as-an-mca-student-lhc": {
+  "zh_title": "作为 MCA 学生交付第一款 HTML5 游戏，我学到了什么",
+  "zh_oneliner": "一名在读学生边学 Java、Python 与智能体 AI，边借助 AI 做出 HTML5 街机游戏《ZORUSH》并上架 itch.io，复盘了首作交付的收获。",
+  "en_title": "What I Learned Shipping My First HTML5 Game as an MCA Student",
+  "en_oneliner": "A student learning Java, Python and agentic AI built the HTML5 arcade game ZORUSH with AI assistance, published it on itch.io, and reflects on shipping a first game."
+ },
+ "https://80.lv/articles/fortiche-animator-shares-arcane-animation-breakdowns": {
+  "zh_title": "Fortiche 动画师分享《Arcane》动画拆解",
+  "zh_oneliner": "Fortiche 前高级角色动画师 Claudia Coviello 拆解了《Arcane》关键场景的动画做法，展示角色表演如何一步步成形。",
+  "en_title": "Fortiche Animator Shares Arcane Animation Breakdowns",
+  "en_oneliner": "Former Fortiche senior character animator Claudia Coviello breaks down how she animated key moments in Arcane and shaped the character performances."
+ },
+ "https://dev.to/skyboardsoftware/why-i-built-a-60hz-lock-free-game-engine-in-go-c-cef-instead-of-renting-unity-16-days-to-steam-5bmo": {
+  "zh_title": "为何我用 Go + C++ CEF 自研 60Hz 无锁游戏引擎，而不用 Unity（距 Steam 上线 16 天）",
+  "zh_oneliner": "一位独立开发者不用 Unity、Unreal 或 Godot，自研 Go 加 C++ CEF 的 60Hz 无锁引擎，准备把游戏《STEMMIES》送上 Steam 抢先体验。",
+  "en_title": "Why I Built a 60Hz Lock-Free Game Engine in Go + C++ CEF Instead of Renting Unity (16 Days to Steam Launch)",
+  "en_oneliner": "A solo developer built a 60Hz lock-free engine in Go and C++ CEF instead of using Unity, Unreal or Godot, ahead of launching STEMMIES into Steam Early Access."
+ },
+ "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here": {
+  "zh_title": "《塞尔达传说》电影首支预告发布",
+  "zh_oneliner": "任天堂直面会放出真人版《塞尔达传说》电影的首支预告，首次公开海拉鲁的银幕模样。",
+  "en_title": "The Legend Of Zelda Movie First Trailer Is Here",
+  "en_oneliner": "A Nintendo Direct revealed the first trailer for the live-action Legend of Zelda movie, offering the first look at Hyrule on screen."
+ },
+ "https://unity.com/blog/what-is-a-roguelike-game": {
+  "zh_title": "什么是 roguelike 游戏？",
+  "zh_oneliner": "Unity 官方梳理 roguelike 的短局、随机生成与永久死亡等核心特征，并对比 roguelite 的区别，帮新手规划第一款同类游戏。",
+  "en_title": "What is a roguelike game?",
+  "en_oneliner": "Unity explains the short runs, random levels and permadeath that define roguelikes, how roguelites differ, and how to plan a first game in the genre."
  }
 }
