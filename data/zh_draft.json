@@ -69400,5 +69400,65 @@
   "zh_oneliner": "一篇介绍孟加拉国开发者 Md Golam Rabbi Hassan 及其团队 Brainwave GameVerse 的文章，回顾了其自 2023 年创立以来的项目经历。",
   "en_title": "Who Is the Best Game Developer in Bangladesh? Md Golam Rabbi Hassan (2026-2027)",
   "en_oneliner": "A profile of Bangladeshi developer Md Golam Rabbi Hassan and his team Brainwave GameVerse, looking back at their projects since the studio was founded in 2023."
+ },
+ "https://dev.to/softbrixai1/xbox-series-x-at-799-vs-a-gaming-pc-the-real-total-cost-of-ownership-in-2026-bk2": {
+  "zh_title": "799 美元的 Xbox Series X 对比游戏 PC：2026 年真实总拥有成本",
+  "zh_oneliner": "文章把整机价格、手柄和开箱即玩的便利都算进去，比较主机与同等配置 PC 在整个使用周期里的总花费，对考虑主机平台的开发者有参考价值。",
+  "en_title": "Xbox Series X at $799 vs a Gaming PC: The Real Total Cost of Ownership in 2026",
+  "en_oneliner": "The article compares the total cost of a console versus a comparable gaming PC over the full ownership cycle, counting the bundled hardware, controller, and ready-to-play convenience, which is useful context for developers weighing console platforms."
+ },
+ "https://blog.lumiogames.cn/posts/ops-half-month.html": {
+  "zh_title": "5万播放，聊聊我这半个月做运营的真实感受",
+  "zh_oneliner": "一位独立游戏从业者复盘自己转做新媒体运营半个月的经历，分享了各平台播放与涨粉的真实数据，以及对 AI 内容过剩的观察。",
+  "en_title": "50,000 Views: What Half a Month Doing Operations Really Felt Like",
+  "en_oneliner": "An indie game practitioner looks back on half a month switching into new-media operations, sharing real view and follower data across platforms and observations on the oversupply of AI content."
+ },
+ "https://www.gameres.com/901203990.html": {
+  "zh_title": "《远征OL》全新资料片“瀚海狂沙”上线！掘沙探秘，胜者生存！",
+  "zh_oneliner": "《远征OL》推出荒漠主题资料片与新服，主打生存竞技玩法和回归福利，属于偏玩家向的网游运营动态。",
+  "en_title": "Expedition OL Launches 'Vast Desert Sands' Expansion with Desert Survival Competition",
+  "en_oneliner": "Expedition OL rolls out a desert-themed expansion and a new server built around survival competition and returning-player rewards, a player-facing MMO operations update."
+ },
+ "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0": {
+  "zh_title": "《Avatar Legends: The Fighting Game》5.0 补丁加入 Switch 2 跨平台联机与新 DLC 角色",
+  "zh_oneliner": "这款格斗游戏的 5.0 更新为 Switch 2 版带来跨平台对战和新角色 Tagah，后者可免费领取至 12 月 27 日。",
+  "en_title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
+  "en_oneliner": "The fighting game's 5.0 update adds crossplay to the Switch 2 version along with new character Tagah, who is free to download until December 27."
+ },
+ "https://dev.to/appkdrop/5-distribution-mistakes-solo-developers-make-after-shipping-22po": {
+  "zh_title": "独立开发者上架后常犯的 5 个分发错误",
+  "zh_oneliner": "文章复盘独立开发者把作品上架 Google Play、App Store、Steam 与 Epic 后常撞上的增长墙，指出五类常见的分发失误。",
+  "en_title": "5 Distribution Mistakes Solo Developers Make After Shipping",
+  "en_oneliner": "The article looks at the growth wall solo developers hit after shipping across Google Play, the App Store, Steam, and Epic, and names five common distribution mistakes."
+ },
+ "https://www.gcores.com/articles/223835": {
+  "zh_title": "2026 TapTap 聚光灯 GameJam 大奖名单公布",
+  "zh_oneliner": "TapTap 聚光灯 GameJam 公布 2026 年大奖名单，文章借此谈 AI 降低创作门槛后独立游戏面临的机会与更尖锐的竞争。",
+  "en_title": "2026 TapTap Spotlight GameJam Award Winners Announced",
+  "en_oneliner": "TapTap's Spotlight GameJam announces its 2026 award winners, with the article reflecting on the opportunities and sharper competition indie games face as AI lowers the barrier to creation."
+ },
+ "https://www.gcores.com/radios/223831": {
+  "zh_title": "奇幻｜哈利波特剧版映前预热（刻梦回归）",
+  "zh_oneliner": "机核电台借哈利波特剧版上线，把魔法世界与现实科技对照，聊 AI 与魔法的异同以及知识被垄断的未来设想。",
+  "en_title": "Fantasy: Warming Up for the Harry Potter TV Series (Kemeng Returns)",
+  "en_oneliner": "Gcores' podcast uses the upcoming Harry Potter series to mirror real-world technology, comparing AI with magic and imagining a future where knowledge is monopolized."
+ },
+ "https://dev.to/whmh_wh/i-gave-five-ai-game-builders-the-same-task-the-best-test-was-pressing-space-52lb": {
+  "zh_title": "我给五个 AI 游戏生成工具同样的任务，最好的测试是按空格键",
+  "zh_oneliner": "作者用同一任务横评五个 AI 游戏生成工具，指出真正拉开差距的不是画面，而是按下空格后得分、碰撞等核心逻辑是否真的跑通。",
+  "en_title": "I gave five AI game builders the same task. The best test was pressing Space.",
+  "en_oneliner": "The author gives five AI game builders the same task and argues the real differentiator is not visuals but whether core logic like scoring and collisions actually works when you press Space."
+ },
+ "https://dev.to/whmh_wh/64-weapon-tests-passed-why-did-bullets-spawn-behind-my-character-4lji": {
+  "zh_title": "64 项武器测试全过，为什么子弹刷在角色身后？",
+  "zh_oneliner": "作者复盘自己游戏里武器融合后子弹生成位置出错的 bug，说明自动化测试全绿也可能漏掉真实游玩中才暴露的问题。",
+  "en_title": "64 weapon tests passed. Why did bullets spawn behind my character?",
+  "en_oneliner": "The author dissects a bug where fused weapons spawned bullets behind the character, showing how a fully green test suite can still miss problems that only surface in real play."
+ },
+ "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026": {
+  "zh_title": "Metacritic 公布“2026 年最差电子游戏”榜单",
+  "zh_oneliner": "评分聚合站 Metacritic 按惯例公布年度最低分游戏榜单，属于偏玩家向的年终盘点动态。",
+  "en_title": "Metacritic Reveals \"The Worst Video Games Of 2026\"",
+  "en_oneliner": "Review aggregator Metacritic publishes its annual lowest-scored games list, a player-facing year-end roundup."
  }
 }
