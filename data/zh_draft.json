@@ -70216,5 +70216,53 @@
   "zh_oneliner": "这篇影评认为《Club Kid》避开了非此即彼的二分法，也因此跳出了许多“突然当上父母”题材的套路。",
   "en_title": "Club Kid Is A Nuanced Queer Take On Parenthood",
   "en_oneliner": "This review argues that by avoiding dichotomies, Club Kid sidesteps many tropes of the surprise-parenthood film."
+ },
+ "https://dev.to/inkandchoice/our-browser-demos-are-pre-written-miniatures-not-the-live-game-and-we-say-so-on-the-page-228h": {
+  "zh_title": "我们的浏览器试玩是预写的微缩版，不是游戏本体——页面上也明说了",
+  "zh_oneliner": "一支 Android 独立游戏团队坦言其浏览器试玩是预先写好的微缩场景而非实时游戏本体，并把这一做法的取舍公开写在页面上。",
+  "en_title": "Our browser demos are pre-written miniatures, not the live game — and we say so on the page",
+  "en_oneliner": "An Android indie team explains that its browser demos are pre-written miniature scenes rather than the live game itself, and lays out that trade-off openly on the page."
+ },
+ "https://dev.to/hiirokishi/synthesizing-150-click-free-retro-game-sfx-12-seamless-chiptune-loops-in-pure-python-numpy--5fmd": {
+  "zh_title": "用纯 Python 合成 150 个无爆音复古音效与 12 条无缝 Chiptune 循环",
+  "zh_oneliner": "作者用 numpy 与 wave 模块纯代码生成复古游戏音效和可无缝循环的芯片音乐，解决循环接缝爆音这类 solo 开发常见的音频问题。",
+  "en_title": "Synthesizing 150 Click-Free Retro Game SFX & 12 Seamless Chiptune Loops in Pure Python (numpy + wave)",
+  "en_oneliner": "The author generates retro game sound effects and seamlessly looping chiptune purely in code with numpy and the wave module, tackling loop-seam clicks that often plague solo development."
+ },
+ "https://dev.to/michail_peterlis_32e43145/i-vibe-coded-a-palette-editor-because-i-still-love-programming-5cge": {
+  "zh_title": "我用 vibe coding 做了个调色板编辑器，因为我依然热爱编程",
+  "zh_oneliner": "一位开发者借做调色板工具反思 AI 代理代写代码的得失，认为把亲手写 HTML 与 JavaScript 的乐趣让出去并不划算。",
+  "en_title": "I vibe coded a palette editor because I still love programming",
+  "en_oneliner": "A developer building a palette tool reflects on what AI agents really save, arguing that handing over an enjoyable evening of hand-written HTML and JavaScript is a poor trade."
+ },
+ "https://dev.to/idangibauto/cut-all-the-way-round-and-the-fur-falls-off-one-flood-fill-from-the-face-2b42": {
+  "zh_title": "沿一圈剪到底，毛就整片掉下来：从脸出发的一次洪水填充",
+  "zh_oneliner": "一款限时给毛茸茸顾客剪毛的游戏用洪水填充判定剪切闭环，环外毛发会整片脱落，作者拆解了这一机制的实现思路。",
+  "en_title": "Cut all the way round and the fur falls off: one flood fill from the face",
+  "en_oneliner": "A timed fur-trimming game uses flood fill to detect when a cut closes a loop so everything outside it drops away in one piece, and the author breaks down how that mechanic works."
+ },
+ "https://dev.to/darrellbest/godot-4-detective-clue-and-evidence-board-system-cluedata-resources-string-links-contradictions-1500": {
+  "zh_title": "Godot 4 侦探线索与证据板系统：ClueData 资源、红线连接、矛盾判定与 JSON 案件存档",
+  "zh_oneliner": "这篇教程在 Godot 4 里搭建侦探证据板，用资源数据管理线索、以字符串链接串联关系，并支持矛盾检测和 JSON 案件存档。",
+  "en_title": "Godot 4 Detective Clue and Evidence Board System: ClueData Resources, String Links, Contradictions, and JSON Case Saves",
+  "en_oneliner": "This tutorial builds a detective evidence board in Godot 4, managing clues as resource data, connecting them with string links, and supporting contradiction checks plus JSON case saves."
+ },
+ "https://www.nintendolife.com/features/talking-point-what-did-you-think-of-the-first-zelda-movie-trailer": {
+  "zh_title": "话题：你觉得《塞尔达传说》电影首支预告怎么样？",
+  "zh_oneliner": "《塞尔达传说》电影首支预告发布后，Nintendo Life 邀请读者聊聊对这部由 Wes Ball 执导、Benjamin Evan Ainsworth 饰演林克的改编作品的看法。",
+  "en_title": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?",
+  "en_oneliner": "After the first trailer for The Legend of Zelda film arrived, Nintendo Life asks readers what they make of the adaptation directed by Wes Ball and starring Benjamin Evan Ainsworth as Link."
+ },
+ "https://www.pocketgamer.biz/mobile-gamings-next-growth-era-why-acquisition-retention-and-ai-must-work-together": {
+  "zh_title": "手游的下一个增长时代：获客、留存与 AI 为何必须协同",
+  "zh_oneliner": "随着买量成本攀升、竞争加剧，文章主张手游团队重构增长逻辑，把获客、留存、长线运营与 AI 放在同一套策略里。",
+  "en_title": "Mobile gaming’s next growth era: Why acquisition, retention and AI must work together",
+  "en_oneliner": "As acquisition costs rise and competition intensifies, this piece argues mobile teams must rethink growth by treating acquisition, retention, live operations and AI as one combined strategy."
+ },
+ "https://www.pocketgamer.biz/redhill-games-katya-dolgova-overwatch-2-co-development": {
+  "zh_title": "从关停的射击游戏到《守望先锋 2》：Redhill Games 首席运营官谈联合开发工作室的生存之道",
+  "zh_oneliner": "Redhill Games 自研射击游戏 Nine to Five 上线五个月后关停，此后靠参与《守望先锋 2》等项目的联合开发站稳脚跟，其首席运营官分享了这段转型经历。",
+  "en_title": "From a shuttered shooter to Overwatch 2: Redhill Games COO Katya Dolgova on life as a co-development studio",
+  "en_oneliner": "Redhill Games shut its own shooter Nine to Five five months after launch and rebuilt itself through co-development work on titles including Overwatch 2, a transition its COO recounts here."
  }
 }
