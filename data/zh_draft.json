@@ -69988,5 +69988,53 @@
   "zh_oneliner": "东方仙诡题材 MMO《七界梦谭》宣布 2027 年 1 月 8 日多平台公测，此前全平台预约量已突破两千万。",
   "en_title": "First release of 2027: Eastern xian-gui MMO Seven Realms Dream Tale sets January 8 open beta",
   "en_oneliner": "Eastern xian-gui themed MMO Seven Realms Dream Tale will enter open beta across platforms on January 8, 2027, after passing twenty million pre-registrations."
+ },
+ "https://dev.to/keithwy1030/i-checked-591-unreleased-steam-games-mac-support-correlates-with-followers-linux-alone-doesnt-c3k": {
+  "zh_title": "我统计了 591 款未发售 Steam 游戏：支持 Mac 与愿望单关注数相关，只支持 Linux 则没有",
+  "zh_oneliner": "作者跟踪了 591 个未发售游戏的 Steam 页面数据，发现提供 Mac 版本的游戏关注数往往更高，而单独支持 Linux 并没有同样的关联，可为独立开发者决定要不要做多平台版本提供参考。",
+  "en_title": "I checked 591 unreleased Steam games: Mac support correlates with followers, Linux alone doesn't",
+  "en_oneliner": "Tracking 591 unreleased Steam pages, the author finds games offering a Mac build tend to have more followers, while Linux support alone shows no such link, a useful data point for indie devs weighing extra platform builds."
+ },
+ "https://80.lv/articles/create-foil-stamped-3d-cards-with-procreate-s-free-template": {
+  "zh_title": "用 Procreate 的免费模板制作烫金立体卡片",
+  "zh_oneliner": "这篇教程讲解如何借助 Procreate 提供的免费模板，画出带烫金光泽效果的立体卡片插画，适合想给游戏做宣传图或周边设计的开发者参考。",
+  "en_title": "Create Foil Stamped 3D Cards With Procreate's Free Template",
+  "en_oneliner": "A tutorial on using a free Procreate template to draw 3D cards with a shiny foil-stamped look, handy for promo art or merch design."
+ },
+ "https://www.blendernation.com/2026/12/22/frame-perfect-light-dark-3d-models-and-black-materials-in-blender": {
+  "zh_title": "Frame Perfect：在 Blender 里给深色 3D 模型和黑色材质打光",
+  "zh_oneliner": "Blender 插件 Frame Perfect 新增 19 套影棚灯光预设，专为深色模型和哑光、亮面黑色材质设计，解决这类材质在默认灯光下容易显得发平的问题。",
+  "en_title": "Frame Perfect: light dark 3D models and black materials in Blender",
+  "en_oneliner": "The Frame Perfect Blender add-on adds 19 studio lighting presets built for dark 3D models and matte or glossy black materials that tend to look flat under default lighting."
+ },
+ "https://dev.to/meshyai/meshy-75-getting-a-low-poly-mesh-clean-uvs-and-a-baked-normal-map-from-one-generation-193g": {
+  "zh_title": "Meshy 7.5：一次生成就得到低面数网格、干净 UV 和烘焙好的法线贴图",
+  "zh_oneliner": "Meshy 7.5 主打一次生成直接产出低面数网格、整洁的 UV 展开和烘焙法线贴图，省去手动减面等繁琐步骤，方便把 AI 生成的道具直接放进游戏场景。",
+  "en_title": "Meshy 7.5: Getting a Low-Poly Mesh, Clean UVs and a Baked Normal Map From One Generation",
+  "en_oneliner": "Meshy 7.5 aims to produce a low-poly mesh, clean UVs and a baked normal map in a single generation, skipping manual decimation so AI-made props can drop straight into a game scene."
+ },
+ "https://dev.to/elvara22/casino-withdrawal-approval-workflows-and-internal-controls-1nl0": {
+  "zh_title": "赌场提现审批流程与内部控制",
+  "zh_oneliner": "这篇文章讲在线赌场平台如何设计提现审批流程与内部控制，涉及玩家账户核验和钱包余额检查等环节，与独立游戏开发关系不大。",
+  "en_title": "Casino Withdrawal Approval Workflows and Internal Controls",
+  "en_oneliner": "An article on how online casino platforms design withdrawal approval workflows and internal controls, covering account verification and wallet balance checks, with little relevance to indie game development."
+ },
+ "https://dev.to/atelier10e/godot-4-dissolve-death-effect-for-2d-pixel-art-per-texel-noise-3-line-tween-1ah6": {
+  "zh_title": "Godot 4 二维像素风溶解死亡特效（逐像素噪声，三行补间）",
+  "zh_oneliner": "一个简短的 Godot 4 教程：用逐像素的随机噪声配合三行补间代码，实现 2D 像素角色溶解消失的死亡特效。",
+  "en_title": "Godot 4 dissolve death effect for 2D pixel art (per-texel noise, 3-line tween)",
+  "en_oneliner": "A short Godot 4 tutorial using per-texel random noise and a three-line tween to make 2D pixel-art characters dissolve away on death."
+ },
+ "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life": {
+  "zh_title": "治愈系宝石切割游戏 Abyssal Lapidary，让人想起 Hardspace: Shipbreaker",
+  "zh_oneliner": "Rock Paper Shotgun 介绍了一款节奏舒缓的宝石切割游戏 Abyssal Lapidary：挑原石、打磨宝石再转手卖出，那种在虚拟手艺里越练越熟的感觉与 Hardspace: Shipbreaker 如出一辙。",
+  "en_title": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life",
+  "en_oneliner": "Rock Paper Shotgun looks at Abyssal Lapidary, a relaxing gem-cutting game about picking rough stones, polishing gems and selling them on, with the same satisfying virtual-craft feel as Hardspace: Shipbreaker."
+ },
+ "https://www.pocketgamer.biz/italy-investigates-microsoft-over-xbox-game-pass-cloud-gaming-limits": {
+  "zh_title": "意大利调查微软 Xbox Game Pass 云游戏时长限制",
+  "zh_oneliner": "意大利竞争监管机构对微软展开调查，起因是 Xbox Game Pass 云游戏新增的每小时时长限制引发争议，这类平台规则变化也值得把游戏上架订阅服务的开发者留意。",
+  "en_title": "Italy investigates Microsoft over Xbox Game Pass cloud gaming limits",
+  "en_oneliner": "Italy's competition authority is investigating Microsoft over new hourly limits on Xbox Game Pass cloud gaming, a platform-policy change worth noting for devs whose games sit on subscription services."
  }
 }
