@@ -69580,5 +69580,47 @@
   "zh_oneliner": "《星塔旅人》上线圣诞限时活动，推出限定五星角色与秘纹并更新玩法，是一则面向玩家的节日运营公告。",
   "en_title": "Stella Sora Christmas Event Opens for a Limited Time With 5-Star Character Xiaohe (Holy Night)",
   "en_oneliner": "Stella Sora has launched a limited-time Christmas event featuring a limited five-star character and sigils alongside gameplay updates, in a player-facing holiday operations announcement."
+ },
+ "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review": {
+  "zh_title": "GamesIndustry.biz 呈现：2026 年度数字盘点｜年度回顾",
+  "zh_oneliner": "GamesIndustry.biz 发布年度数据盘点，汇总 2026 年游戏行业的关键数字与趋势，供开发者把握市场变化。",
+  "en_title": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review",
+  "en_oneliner": "GamesIndustry.biz publishes its annual numbers roundup, summarising the key figures and trends that shaped the games industry in 2026 for developers tracking the market."
+ },
+ "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works": {
+  "zh_title": "以 Bungie 开发《Halo》为题材的讽刺喜剧正在制作中",
+  "zh_oneliner": "一部名为 Halo'd 的讽刺喜剧电影已宣布，将把 Bungie 开发《Halo》的经历搬上银幕。",
+  "en_title": "New satirical comedy based on Bungie's development of Halo in the works",
+  "en_oneliner": "A satirical comedy film titled Halo'd has been announced, bringing Bungie's experience developing Halo to the big screen."
+ },
+ "https://www.gcores.com/radios/223844": {
+  "zh_title": "很有风险，录音笔VOL.852",
+  "zh_oneliner": "机核会员节目《录音笔》第 852 期，记录编辑部的日常闲谈与工作片段。",
+  "en_title": "Very Risky — Recorder VOL.852",
+  "en_oneliner": "Episode 852 of Gcores' members-only Recorder show captures everyday office chatter and work moments from the editorial team."
+ },
+ "https://dev.to/mango7777/amd-brings-open-source-fsr-412-to-unity-2022-lts-for-rx-6000-7000-and-9000-32ao": {
+  "zh_title": "AMD 为 Unity 2022 LTS 带来开源 FSR 4.1.2，支持 RX 6000、7000 与 9000 系列",
+  "zh_oneliner": "AMD 推出面向 Unity 2022 LTS 的开源 FSR 4.1.2 插件，让独立与中型团队也能在多代 Radeon 显卡上使用新一代超分辨率技术。",
+  "en_title": "AMD Brings Open-Source FSR 4.1.2 to Unity 2022 LTS for RX 6000, 7000, and 9000",
+  "en_oneliner": "AMD has released an open-source FSR 4.1.2 plugin for Unity 2022 LTS, letting indie and mid-sized teams use the latest upscaling across several Radeon generations."
+ },
+ "https://dev.to/freema/from-6-to-58-fps-on-a-budget-phone-what-actually-cost-the-time-1alh": {
+  "zh_title": "从 6 帧到 58 帧：廉价手机上真正耗时的环节",
+  "zh_oneliner": "作者复盘一款 3D 竞速游戏在入门手机上从个位数帧率优化到接近 60 帧的过程，指出真正的性能瓶颈所在。",
+  "en_title": "From 6 to 58 fps on a budget phone: what actually cost the time",
+  "en_oneliner": "The author breaks down how a 3D racing game went from single-digit frame rates to nearly 60 fps on a budget phone, and where the real bottleneck lay."
+ },
+ "https://dev.to/warriorsnamegenerator/naming-warriors-for-games-and-fiction-roots-epithets-and-pronunciation-9k8": {
+  "zh_title": "为游戏与小说中的战士起名：词根、称号与发音",
+  "zh_oneliner": "文章探讨如何用词根、绰号与发音为战士角色起名，让名字先于装备与对白传递出身与文化气质。",
+  "en_title": "Naming Warriors for Games and Fiction: Roots, Epithets and Pronunciation",
+  "en_oneliner": "This piece explores using roots, epithets and pronunciation to name warrior characters, so a name conveys origin and culture before armour or dialogue does."
+ },
+ "https://mcvuk.com/business-news/industry-news-entity-and-devolver-digital-sign-partnership-to-bring-titles-to-the-home-of-console-calibre-games-on-the-new-web": {
+  "zh_title": "【行业新闻】Entity 与 Devolver Digital 达成合作，将作品带上新一代网页游戏平台",
+  "zh_oneliner": "Devolver Digital 与 Entity 签署合作协议，计划把多款 PC 与主机游戏带到可一键游玩的 Entity 平台。",
+  "en_title": "[Industry news] Entity and Devolver Digital sign partnership to bring titles to the home of console-calibre games on the new web",
+  "en_oneliner": "Devolver Digital has signed a partnership with Entity to bring several PC and console games to the one-click Entity platform."
  }
 }
