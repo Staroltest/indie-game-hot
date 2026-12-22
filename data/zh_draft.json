@@ -69520,5 +69520,41 @@
   "zh_oneliner": "这篇推广文介绍《乾瑞传奇》的骰王与合成玩法及元宝消费建议，属于传奇类手游的运营宣传内容。",
   "en_title": "Dice King Battles and Dragon-Slaying Merges: Spending Ingots Wisely in Qianrui Legend on the 996 Legend Box",
   "en_oneliner": "This promotional post introduces the dice-king and merging features of Qianrui Legend along with tips for spending ingots, as marketing content for a Legend-style mobile game."
+ },
+ "https://www.gcores.com/articles/223842": {
+  "zh_title": "《星塔旅人》圣诞活动“雪夜对决·梦幻舞台的嫌疑人X”限时开启",
+  "zh_oneliner": "悠星网络的俯视角轻动作游戏《星塔旅人》开启圣诞限时活动，新增限定五星旅人并同步更新玩法内容与体验优化，可供开发者参考节日活动与限定角色的运营节奏。",
+  "en_title": "'Star Tower Traveler' Christmas Event 'Snowy Night Showdown: Suspect X of the Dream Stage' Now Live for a Limited Time",
+  "en_oneliner": "Yostar's top-down light action game 'Star Tower Traveler' has launched a limited-time Christmas event with a new limited five-star traveler alongside gameplay updates and experience improvements, a useful reference for developers on holiday event and limited-character pacing."
+ },
+ "https://www.gcores.com/articles/223841": {
+  "zh_title": "《乌龙派出所～阿两的商店街物语～》公布最新情报，原作者秋本治老师亲自设计的原创角色登场",
+  "zh_oneliner": "集英社游戏公布《乌龙派出所》50周年纪念游戏的最新情报，原作者秋本治亲自设计原创角色，展示了经典 IP 改编中让原作者参与角色创作的做法。",
+  "en_title": "'Kochikame: Ryo's Shopping Street Story' Reveals Latest Details, With an Original Character Designed by Creator Osamu Akimoto",
+  "en_oneliner": "Shueisha Games has revealed new details on the 50th-anniversary Kochikame game, including an original character designed by creator Osamu Akimoto himself, showing how a classic IP adaptation can bring the original author into character creation."
+ },
+ "https://dev.to/kanetools/deterministic-solvers-for-browser-logic-puzzles-arrow-puzzle-lights-out-peg-solitaire-p2b": {
+  "zh_title": "浏览器逻辑谜题的确定性求解器：箭头谜题、关灯游戏与孔明棋",
+  "zh_oneliner": "文章讲解如何为浏览器逻辑谜题构建确定性求解器，保证每一局生成的棋盘都可解，避免随机生成把玩家送进无解的死局。",
+  "en_title": "Deterministic Solvers for Browser Logic Puzzles: Arrow Puzzle, Lights Out & Peg Solitaire",
+  "en_oneliner": "This article explains how to build deterministic solvers for browser logic puzzles so every generated board is guaranteed solvable, instead of letting random generation hand players an impossible dead end."
+ },
+ "https://dev.to/manu786manish/ghaziabad-satta-and-household-debt-financial-warning-signs-and-early-help-8j0": {
+  "zh_title": "加济阿巴德的赌博与家庭债务：财务预警信号与早期求助",
+  "zh_oneliner": "文章介绍赌博相关支出如何推高家庭债务，并列出值得警惕的财务预警信号与早期求助途径。",
+  "en_title": "Ghaziabad Satta and Household Debt: Financial Warning Signs and Early Help",
+  "en_oneliner": "This article looks at how gambling-related spending can push household debt higher, and lists financial warning signs to watch for along with routes to early help."
+ },
+ "https://dev.to/z50234/modeling-weighted-prize-wheels-and-cooldown-buff-compounding-in-vanilla-javascript-1dhj": {
+  "zh_title": "用原生 JavaScript 建模加权奖盘与冷却增益叠加",
+  "zh_oneliner": "文章拆解浏览器端养成类游戏计算器里两个常见的估算错误，涉及定时奖盘的独立概率处理与增益倍率叠加的建模方法。",
+  "en_title": "Modeling Weighted Prize Wheels and Cooldown Buff Compounding in Vanilla JavaScript",
+  "en_oneliner": "This article breaks down two common estimation mistakes in browser-based progression-game calculators, covering how to model independent probabilities for timed prize wheels and compounding buff multipliers."
+ },
+ "https://www.gameres.com/901203992.html": {
+  "zh_title": "全球短剧出海营销论坛在沪圆满举办，共探AI内容生产与海外增长新路径",
+  "zh_oneliner": "全球短剧出海营销论坛在上海举办，嘉宾围绕短剧海外变现与 AI 内容生产分享实践，对关注内容出海增长的开发者有参考价值。",
+  "en_title": "Global Short-Drama Overseas Marketing Forum Held in Shanghai, Exploring AI Content Production and New Paths to Overseas Growth",
+  "en_oneliner": "A global short-drama overseas marketing forum in Shanghai brought speakers together to share practice on overseas monetization and AI content production, a useful reference for developers watching content going global."
  }
 }
