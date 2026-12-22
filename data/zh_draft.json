@@ -69304,5 +69304,29 @@
   "zh_oneliner": "一款受《火影忍者》启发的 2D 开放世界 PvP 生存粉丝项目正在招募测试者，并已开启跨平台联机。",
   "en_title": "Ever Seen Itachi Act Up?",
   "en_oneliner": "A Naruto-inspired 2D open-world PvP survival fan project is looking for testers, with crossplay already enabled."
+ },
+ "https://forum.cocos.org/t/topic/178485": {
+  "zh_title": "Cocos 4 在 Codex 云电脑打包 Web 失败该怎么解，还是坐等更新",
+  "zh_oneliner": "开发者在云端无图形界面环境用 Cocos 4 CLI 打包 Web 版时卡在 OpenGL 初始化，期待官方补齐 Linux 无头构建支持。",
+  "en_title": "Cocos 4 Web packaging fails on a Codex cloud PC: how to fix it, or wait for an update?",
+  "en_oneliner": "A developer packaging a Web build with the Cocos 4 CLI in a headless cloud environment is stuck on OpenGL initialization and hopes for official Linux headless build support."
+ },
+ "https://dev.to/sohrabzia/how-we-improved-our-threejs-game-graphics-one-waterfall-at-a-time-254o": {
+  "zh_title": "我们如何一步步改进 Three.js 游戏画面：从一条瀑布说起",
+  "zh_oneliner": "作者以 Highland Valley 的瀑布为例，复盘如何逐步修正 Three.js 场景中的图形瑕疵与视觉衔接。",
+  "en_title": "How we improved our Three.js game graphics, one waterfall at a time",
+  "en_oneliner": "Using a waterfall in Highland Valley as an example, the author walks through gradually fixing graphical flaws and visual seams in a Three.js scene."
+ },
+ "https://dev.to/alicia_lu/guan-jian-zheng-neng-dui-qi-wei-shi-yao-xie-jian-zai-zhong-jian-duan-liao-17-xiang-su--3on7": {
+  "zh_title": "关键帧能对齐，为什么叶尖在中间短了 17 像素？",
+  "zh_oneliner": "对比骨骼与形态键两种叶子摆动方案，解释中间帧叶尖缩短源于线性混合走弦而非圆弧。",
+  "en_title": "Why does the leaf tip fall 17 pixels short mid-animation if the keyframes align?",
+  "en_oneliner": "Comparing bone-based and shape-key leaf sway, this explains why the leaf tip shortens mid-animation when linear blending cuts across the chord instead of following the arc."
+ },
+ "https://dev.to/katanaworks/why-starting-game-dev-at-45-is-actually-a-superpower-4ij": {
+  "zh_title": "为什么 45 岁开始做游戏反而是一种优势",
+  "zh_oneliner": "文章反驳游戏开发必须趁早的观念，认为成年后积累的经验与判断力能成为入门者的独特长板。",
+  "en_title": "Why Starting Game Dev at 45 Is Actually a Superpower",
+  "en_oneliner": "The piece pushes back on the idea that game development must start young, arguing that adult experience and judgment can be a distinctive strength for newcomers."
  }
 }
