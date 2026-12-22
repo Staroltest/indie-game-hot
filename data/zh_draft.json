@@ -70174,5 +70174,47 @@
   "zh_oneliner": "任天堂直面会上公布了《塞尔达传说》电影的正式预告和更多演员阵容，宫本茂还特别悼念了参演的已故演员山姆·尼尔。",
   "en_title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to a late star",
   "en_oneliner": "A Nintendo Direct showed the full trailer and more cast for The Legend of Zelda film, with Miyamoto paying tribute to late cast member Sam Neill."
+ },
+ "https://80.lv/articles/cg-lounge-reveals-winners-of-its-production-vfx-challenge": {
+  "zh_title": "CG Lounge 公布其影视级 VFX 挑战赛获奖名单",
+  "zh_oneliner": "参赛者要做出一段能放进大片里的镜头，CG Lounge 公布了这次制作向 VFX 挑战的获奖作品，可作特效镜头构图与完成度的参考。",
+  "en_title": "CG Lounge Reveals Winners Of Its Production VFX Challenge",
+  "en_oneliner": "Artists had to create a shot that could sit inside a blockbuster, and CG Lounge has announced the winners of its production VFX challenge, a useful reference for shot composition and finish quality."
+ },
+ "https://dev.to/inkandchoice/moderating-a-game-that-writes-itself-what-nobody-tells-you-about-llm-content-safety-5dia": {
+  "zh_title": "审核一款会自己写内容的游戏：LLM 内容安全没人告诉你的事",
+  "zh_oneliner": "生成式游戏里内容由系统自己产出，审核的失败模式与过滤用户输入完全相反，文章拆解这类 LLM 内容安全该怎么做。",
+  "en_title": "Moderating a game that writes itself: what nobody tells you about LLM content safety",
+  "en_oneliner": "In a generative game the system writes the content itself, which inverts the usual moderation failure mode, and this piece breaks down how LLM content safety should work in that setting."
+ },
+ "https://dev.to/lumiscen/what-a-tank-ladder-can-and-cannot-tell-you-about-a-coding-agent-1jec": {
+  "zh_title": "一个坦克天梯能（和不能）告诉你关于编程智能体的什么",
+  "zh_oneliner": "作者用坦克对战天梯这类基准审视编程智能体的能力边界，并披露这是付费推广内容，结论需结合其公开简报自行判断。",
+  "en_title": "What a Tank Ladder Can (and Cannot) Tell You About a Coding Agent",
+  "en_oneliner": "The author uses a tank battle ladder benchmark to probe what it can and cannot reveal about a coding agent, with a disclosure that the piece is a paid promotion."
+ },
+ "https://dev.to/paullovelace/tencent-hy-world-3-text-to-editable-3d-worlds-8k-panoramas-no-weights-yet-4cej": {
+  "zh_title": "腾讯 Hy World 3：文本生成可编辑的 3D 世界与 8K 全景，权重尚未放出",
+  "zh_oneliner": "腾讯 Hy World 3 主打生成后还能走进去改的 3D 世界，而非只能看的演示场景，不过模型权重目前还没有公开。",
+  "en_title": "Tencent Hy World 3: Text to Editable 3D Worlds, 8K Panoramas, No Weights Yet",
+  "en_oneliner": "Tencent's Hy World 3 aims at 3D worlds you can walk through and edit rather than demos you can only look at, though the model weights are not out yet."
+ },
+ "https://dev.to/wesleypeng/why-i-cut-half-my-ai-apps-features-to-ship-a-better-character-turnaround-tool-5hi": {
+  "zh_title": "我为什么砍掉 AI 应用一半功能，换来更好的角色三视图工具",
+  "zh_oneliner": "独立开发者复盘把角色三视图工具的功能砍半的取舍，说明为什么少做反而让产品更容易交付和被付费使用。",
+  "en_title": "Why I Cut Half My AI App's Features to Ship a Better Character Turnaround Tool",
+  "en_oneliner": "A solo builder recounts cutting half the features from a character turnaround tool, and why doing less made the product easier to ship and worth paying for."
+ },
+ "https://80.lv/articles/how-to-create-a-matte-transparent-plastic-material-in-blender": {
+  "zh_title": "如何在 Blender 里做出哑光透明塑料材质",
+  "zh_oneliner": "PrimePoly 分享了一套在 Blender 里制作写实塑料道具材质的教程，适合给场景小道具补质感时照着调。",
+  "en_title": "How to Create a Matte, Transparent Plastic Material in Blender",
+  "en_oneliner": "PrimePoly shared a Blender tutorial on building a realistic matte transparent plastic material for 3D props."
+ },
+ "https://aftermath.site/club-kid-review": {
+  "zh_title": "《Club Kid》：一部细腻的酷儿视角育儿题材作品",
+  "zh_oneliner": "这篇影评认为《Club Kid》避开了非此即彼的二分法，也因此跳出了许多“突然当上父母”题材的套路。",
+  "en_title": "Club Kid Is A Nuanced Queer Take On Parenthood",
+  "en_oneliner": "This review argues that by avoiding dichotomies, Club Kid sidesteps many tropes of the surprise-parenthood film."
  }
 }
