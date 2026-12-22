@@ -69280,5 +69280,29 @@
   "zh_oneliner": "2026 年 11 月美国游戏销量榜出炉，GTA 6 以创纪录的发售成绩领跑，榜单其余名次也出现明显变动。",
   "en_title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns (US)",
   "en_oneliner": "The November 2026 US game sales chart is out, led by GTA 6's record-breaking launch, with notable movement elsewhere in the rankings."
+ },
+ "https://dev.to/sunlabsstudio/i-built-a-15-second-gothic-horror-short-with-an-ai-team-count-of-ashes-ep01-35ef": {
+  "zh_title": "我与 AI 团队做了一部 15 秒哥特恐怖短片——COUNT OF ASHES EP01",
+  "zh_oneliner": "一位独立开发者复盘如何用 15 秒的硬约束和分工明确的 AI 协作流程，做出一部靠声音营造恐惧、不露怪物的哥特恐怖短片。",
+  "en_title": "I Built a 15-Second Gothic Horror Short With an AI Team — COUNT OF ASHES EP01",
+  "en_oneliner": "An indie developer breaks down how a hard 15-second constraint and a role-based AI workflow produced a gothic horror short that builds fear through sound without ever showing the monster."
+ },
+ "https://dev.to/_ed179994b6c24a61b5e3db/a-quarterback-replay-with-an-editable-last-frame-5f9o": {
+  "zh_title": "一盘可改写最后一帧的四分卫回放",
+  "zh_oneliner": "浏览器橄榄球游戏 QBLevel.online 的开发者讲解如何保存传球前一瞬的完整模拟状态，让玩家在回放中重选目标而不额外消耗一次进攻机会。",
+  "en_title": "A quarterback replay with an editable last frame",
+  "en_oneliner": "The developer of browser football game QBLevel.online explains how saving the full simulation state just before a throw lets players pick a different target in replay without costing an extra down."
+ },
+ "https://dev.to/vishal_vigilante/the-scariest-monster-in-my-game-is-a-number-between-0-and-1-35cc": {
+  "zh_title": "我游戏里最可怕的怪物，是一个 0 到 1 之间的数字",
+  "zh_oneliner": "浏览器生存游戏 Vigilante 的开发者拆解如何用一个 0 到 1 的隐藏数值驱动整座城市的危险升级，而不是简单让夜晚的敌人变强。",
+  "en_title": "The scariest monster in my game is a number between 0 and 1",
+  "en_oneliner": "The developer of browser survival game Vigilante breaks down how a single hidden value between 0 and 1 drives escalating danger across the city, instead of simply making nighttime enemies stronger."
+ },
+ "https://gamedev.net/blogs/entry/2298879-ever-seen-itachi-act-up": {
+  "zh_title": "见过鼬发飙吗？",
+  "zh_oneliner": "一款受《火影忍者》启发的 2D 开放世界 PvP 生存粉丝项目正在招募测试者，并已开启跨平台联机。",
+  "en_title": "Ever Seen Itachi Act Up?",
+  "en_oneliner": "A Naruto-inspired 2D open-world PvP survival fan project is looking for testers, with crossplay already enabled."
  }
 }
