@@ -69856,5 +69856,47 @@
   "zh_oneliner": "id Software 方面证实团队确实探索过重启《Perfect Dark》的可能性，并表示这类内部尝试在工作室里是常事。",
   "en_title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
   "en_oneliner": "id Software has confirmed it explored a Perfect Dark reboot, noting that this kind of internal exploration happens at the studio all the time."
+ },
+ "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs": {
+  "zh_title": "《魔兽世界：Forever》开发者称近期高频平衡调整今后不会成为常态",
+  "zh_oneliner": "开发团队表示上线初期密集的平衡补丁只是特殊阶段，之后调整节奏会放缓，对运营型游戏的补丁节奏规划有参考价值",
+  "en_title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
+  "en_oneliner": "The developers say the dense balance patches around launch were a special phase and the cadence will slow down, a useful reference for planning patch rhythms in live games"
+ },
+ "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it": {
+  "zh_title": "《生化危机：安魂曲》的追踪者敌人被评为今年最吓人的恐怖设计",
+  "zh_oneliner": "文章拆解了新作中追踪型敌人的压迫感设计，认为 Capcom 在恐怖氛围营造上依然功力深厚，值得恐怖游戏开发者借鉴",
+  "en_title": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
+  "en_oneliner": "The piece breaks down the oppressive design of the new stalker enemy and argues Capcom remains masterful at horror atmosphere, worth studying for horror developers"
+ },
+ "https://dev.to/maptomodel/halfturn-vs-meshy-texturing-rigging-and-scene-assembly-in-one-3d-pipeline-39": {
+  "zh_title": "Halfturn 与 Meshy 对比：把贴图、绑定与场景组装放进同一条 3D 流水线",
+  "zh_oneliner": "对比两款 AI 3D 生成工具在资产状态管理上的差异，指出只比生成效果不够，贴图、骨骼绑定与场景组装的连贯性才是工程关键",
+  "en_title": "Halfturn vs Meshy: Texturing, Rigging and Scene Assembly in One 3D Pipeline",
+  "en_oneliner": "A comparison of two AI 3D tools on asset state management, arguing that continuity across texturing, rigging and scene assembly matters more than generation screenshots"
+ },
+ "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated": {
+  "zh_title": "Steam 粉丝把真阀门改成礼品卡送给弟弟当圣诞礼物",
+  "zh_oneliner": "一位玩家把实体阀门做成 Steam 礼品卡的创意礼物走红，是社区自发传播与品牌梗结合的轻松案例",
+  "en_title": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
+  "en_oneliner": "A player turned a real valve into a Steam gift card as a Christmas present, a light example of community-driven brand humor spreading on its own"
+ },
+ "https://www.eurogamer.net/world-of-warcraft-forever-review": {
+  "zh_title": "《魔兽世界：Forever》评测：上线不到两周冲到 60 级",
+  "zh_oneliner": "评测记录了新服上线后快速练级的体验与海加尔山等场景的表现，可用来观察经典怀旧服内容的留存设计",
+  "en_title": "World of Warcraft: Forever review",
+  "en_oneliner": "The review chronicles racing to level 60 within two weeks of launch, offering a look at how classic-style content holds players"
+ },
+ "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories": {
+  "zh_title": "PlayStation 因圣诞拆礼物话题帖被网友调侃后删帖",
+  "zh_oneliner": "PlayStation 德国账号邀玩家回忆圣诞拆游戏光盘的帖子，因品牌正逐步停产光盘而引发嘲讽并被删除，是社媒运营翻车的典型例子",
+  "en_title": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
+  "en_oneliner": "PlayStation Germany deleted a Christmas disc-memory post after mockery over the brand phasing out discs, a textbook social media misstep"
+ },
+ "https://www.pocketgamer.biz/pgc-london-2027-the-business-of-making-games": {
+  "zh_title": "PGC London 2027：聚焦游戏制作的商业面",
+  "zh_oneliner": "英国大型游戏 B2B 活动 PG Connects London 将于 2027 年 1 月 18 至 19 日举行，涵盖对接、路演与行业学习，适合寻找发行与合作机会的团队",
+  "en_title": "PGC London 2027: The business of making games",
+  "en_oneliner": "PG Connects London returns on January 18-19, 2027 across two venues with networking, pitching and learning for teams seeking publishing and partnership opportunities"
  }
 }
