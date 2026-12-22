@@ -69646,5 +69646,41 @@
   "zh_oneliner": "Photon 官方教程一步步演示如何结合 Photon Voice，为 Fusion 联机游戏加入带电台音效与开关指示的全局 2D 按键通话功能。",
   "en_title": "Push-to-Talk Walkie-Talkie Voice Chat with Photon Fusion",
   "en_oneliner": "A Photon tutorial walks through adding global 2D push-to-talk voice chat, complete with radio sounds and an on/off indicator, to a Fusion multiplayer game using Photon Voice."
+ },
+ "http://www.chuapp.com/article/291865.html": {
+  "zh_title": "UGA2026游戏大赏线上投票正式开启！投票即抽 PS5 等近千份好礼",
+  "zh_oneliner": "多家中国游戏媒体联合主办的 UGA2026 游戏大赏开启线上投票，21 个奖项分年度游戏、独立游戏与玩家之声三大赛道，独立游戏赛道的票选打法值得同行观察。",
+  "en_title": "UGA 2026 Game Awards online voting opens, with PS5 and nearly a thousand prizes for voters",
+  "en_oneliner": "The UGA 2026 Game Awards, co-hosted by several Chinese game media outlets, has opened online voting across 21 awards in Game of the Year, Indie Game and Player's Voice tracks, and its indie-track voting approach is worth watching for fellow developers."
+ },
+ "https://dev.to/lumiogames/55000-views-060follower-what-2-weeks-of-game-community-ops-taught-a-10-year-engine-dev-1e82": {
+  "zh_title": "5.5 万浏览、每个粉丝成本 0.60 美元：一位十年引擎开发者做两周社区运营的复盘",
+  "zh_oneliner": "一位写了十年引擎与渲染代码的开发者，12 月转去兼做运营、发行与美术，复盘两周社区运营换来 5.5 万浏览的真实成本与教训，对自己下场做宣发的独立开发者有参考价值。",
+  "en_title": "55,000 Views, $0.60/Follower: What 2 Weeks of Game Community Ops Taught a 10-Year Engine Dev",
+  "en_oneliner": "A developer with ten years of engine and rendering code spent December also handling operations, publishing and art, and breaks down what two weeks of community work that earned 55,000 views really cost, a useful reference for indie developers doing their own marketing."
+ },
+ "https://www.eurogamer.net/marathon-best-of-2026": {
+  "zh_title": "《Marathon》里陌生人的意外怜悯，成为 Bungie 残酷世界中的一次叛逆高光",
+  "zh_oneliner": "Eurogamer 回顾 2026 年最喜欢的游戏时刻，提到《Marathon》中一次陌生玩家手下留情的意外结盟，如何在高压的撤离玩法里制造出难忘的玩家故事。",
+  "en_title": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world",
+  "en_oneliner": "In its look back at favourite gaming moments of 2026, Eurogamer recalls an unexpected alliance in Marathon where a stranger showed mercy, showing how high-pressure extraction play can produce unforgettable player stories."
+ },
+ "https://www.pocketgamer.biz/sort-games-in-20242026-rapid-market-growth-and-the-changing-rules-of-competition": {
+  "zh_title": "2024—2026 年的 Sort 类游戏：市场快速增长，竞争规则正在改变",
+  "zh_oneliner": "PocketGamer.biz 拆解 Sort 这一拼图子品类近两年的快速增长，指出它与成熟的 merge-2 不同，内购格局和竞争打法正在被重新洗牌，做休闲手游的团队可借此判断品类窗口。",
+  "en_title": "Sort games in 2024 to 2026: Rapid market growth and the changing rules of competition",
+  "en_oneliner": "PocketGamer.biz breaks down two years of rapid growth in the Sort puzzle subgenre, noting that unlike the mature merge-2 space its in-app purchase landscape and competitive playbook are being reshuffled, a useful signal for casual mobile teams judging the category window."
+ },
+ "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies": {
+  "zh_title": "你打到《GTA 6》哪儿了？只有少数玩家通关，多数人还停在第三章",
+  "zh_oneliner": "《GTA 6》发售一个多月后，成就与奖杯数据显示只有一小部分玩家打完主线，多数人的进度还停在第三章，长流程作品的完成率对关卡与节奏设计是个参照。",
+  "en_title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+  "en_oneliner": "More than a month after GTA 6 launched, achievement and trophy data shows only a small fraction of players have finished the main story while most are still in Chapter 3, a useful reference point for pacing and level design in long games."
+ },
+ "https://www.gcores.com/articles/223847": {
+  "zh_title": "《无限机兵》角色人气对决开启，参与投票赢三重福利",
+  "zh_oneliner": "后启示录 ARPG《无限机兵》在杉果平台开启 16 名角色的人气淘汰投票，首轮 8 场已开票并持续到 12 月 28 日，是国产游戏用角色人气活动维持社区热度的一个例子。",
+  "en_title": "《无限机兵》 character popularity contest opens, vote to win triple rewards",
+  "en_oneliner": "Post-apocalyptic ARPG 《无限机兵》 has opened a 16-character popularity elimination vote on the Sonkwo platform, with the first eight matches running until December 28, an example of a Chinese game using character events to keep its community engaged."
  }
 }
