@@ -69100,5 +69100,59 @@
   "zh_oneliner": "Larian 为《神界：原罪2》加入 Switch 与 Switch 2 之间的跨世代多人联机。",
   "en_title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
   "en_oneliner": "Larian has added cross-generation multiplayer between Switch and Switch 2 to Divinity: Original Sin 2."
+ },
+ "https://dev.to/yue_40/how-i-built-a-98-lighthouse-static-wiki-for-fateextra-record-and-mapped-its-2027-deck-combat-1ih4": {
+  "zh_title": "我如何为《Fate/EXTRA Record》搭建 Lighthouse 98 分的静态 Wiki 并梳理其 2027 年卡组战斗改版",
+  "zh_oneliner": "作者分享为一款游戏搭建高性能静态 Wiki 的做法，并梳理其卡组战斗系统改版要点，对做游戏资料站与内容站的独立开发者有参考价值。",
+  "en_title": "How I Built a 98-Lighthouse Static Wiki for Fate/EXTRA Record (and Mapped Its 2027 Deck-Combat Overhaul)",
+  "en_oneliner": "The author shares how they built a high-performance static wiki for a game and mapped its deck-combat overhaul, a useful reference for indie developers building game guides or content sites."
+ },
+ "https://dev.to/yuzudaily/building-a-zero-flash-daily-browser-game-with-fnv-1a-mulberry32-utc-seeding-and-pre-hydration-ssg-115p": {
+  "zh_title": "用 FNV-1a 与 Mulberry32 UTC 种子和预水合 SSG 打造零闪烁的每日浏览器游戏",
+  "zh_oneliner": "文章讲解如何让全球玩家在 UTC 零点获得一致的每日关卡状态，同时避免页面加载闪烁，适合做每日挑战类网页游戏的开发者借鉴。",
+  "en_title": "Building a Zero-Flash Daily Browser Game with FNV-1a + Mulberry32 UTC Seeding and Pre-Hydration SSG",
+  "en_oneliner": "The article explains how to give players worldwide a consistent daily state at UTC midnight without page-load flashing, useful for developers of daily-challenge browser games."
+ },
+ "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit": {
+  "zh_title": "Capcom 正式公布《Pragmata》与合味道联动的 Diana 服装",
+  "zh_oneliner": "Capcom 展示了与合味道联动的角色服装，为独立开发者观察大厂跨界联名与周边营销提供了一个具体案例。",
+  "en_title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
+  "en_oneliner": "Capcom shows a character outfit from its Cup Noodle collaboration, offering indie developers a concrete example of cross-brand tie-ins and merchandising."
+ },
+ "https://forum.cocos.org/t/topic/178479": {
+  "zh_title": "cocos保存预制体时老是有一堆小数位",
+  "zh_oneliner": "有开发者反馈 Cocos Creator 3.8.8 保存预制体时数值出现大量小数位，帖中附图求助是否有同类问题。",
+  "en_title": "Cocos prefab saving keeps producing many decimal places",
+  "en_oneliner": "A developer reports that saving prefabs in Cocos Creator 3.8.8 produces values with many decimal places and asks whether others have hit the same issue."
+ },
+ "http://www.gamelook.com.cn/2026/12/609181": {
+  "zh_title": "爆卖近50万套，字节《不问凡尘》制作人昕玠：AI游戏，玩家为什么买单？",
+  "zh_oneliner": "《不问凡尘》制作人分享这款 AI 游戏卖出近五十万套的经验，探讨玩家愿意为 AI 玩法付费的原因，对探索 AI 机制的独立开发者有启发。",
+  "en_title": "Nearly 500,000 copies sold: ByteDance's Buwen Fanchen producer on why players pay for AI games",
+  "en_oneliner": "The producer of Buwen Fanchen discusses why players paid for its AI gameplay after nearly 500,000 copies sold, offering ideas for indie developers exploring AI mechanics."
+ },
+ "http://www.gamelook.com.cn/2026/12/609172": {
+  "zh_title": "《白银之城》首次大改：减负送30抽、承诺优化动作设计，玩家：“态度端正拥护”",
+  "zh_oneliner": "《白银之城》公布首次大改方案，包括减负福利与动作设计优化，展示运营期快速回应玩家反馈的做法。",
+  "en_title": "Silver City's first major overhaul cuts grind, gives 30 pulls and promises better action design",
+  "en_oneliner": "Silver City announces its first major overhaul with lighter grind and action-design improvements, showing how a live game can respond quickly to player feedback."
+ },
+ "http://www.gamelook.com.cn/2026/12/609141": {
+  "zh_title": "《哈利波特：魔法觉醒》停服，这次的善后方案算得上体面吗？",
+  "zh_oneliner": "文章检视《哈利波特：魔法觉醒》停服后的玩家补偿方案，讨论手游关停时如何处理充值与资产才算妥当。",
+  "en_title": "Harry Potter: Magic Awakened is shutting down — is its compensation plan decent?",
+  "en_oneliner": "The article examines the shutdown compensation for Harry Potter: Magic Awakened and how mobile games should handle player spending and assets when closing."
+ },
+ "http://www.gamelook.com.cn/2026/12/609144": {
+  "zh_title": "腾讯投资3D修仙独游《黄天逆途》，玩家许愿成真！曾穷到窝居城乡结合部",
+  "zh_oneliner": "3D 修仙独立游戏《黄天逆途》获得腾讯投资并取消众筹，其从拮据开发到拿到融资的经历对独立团队有参考价值。",
+  "en_title": "Tencent invests in 3D cultivation indie game Huangtian Nitu after its cash-strapped development",
+  "en_oneliner": "The 3D cultivation indie game Huangtian Nitu secured Tencent investment and cancelled its crowdfunding, a useful case for indie teams moving from bootstrapping to funding."
+ },
+ "http://www.gamelook.com.cn/2026/12/609140": {
+  "zh_title": "《光与夜之恋》3D脸模被玩家吐槽太丑！制作组紧急致歉、补偿200抽",
+  "zh_oneliner": "《光与夜之恋》新 3D 脸模引发玩家不满后制作组致歉并补偿，提醒开发者角色形象改动需谨慎测试玩家接受度。",
+  "en_title": "Light and Night's 3D face model draws player backlash, prompting apology and compensation",
+  "en_oneliner": "After players rejected a new 3D face model in Light and Night, the team apologized and offered compensation, a reminder to test character redesigns carefully."
  }
 }
