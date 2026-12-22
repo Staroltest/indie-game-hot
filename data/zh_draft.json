@@ -70132,5 +70132,47 @@
   "zh_oneliner": "Unity 官方梳理 roguelike 的短局、随机生成与永久死亡等核心特征，并对比 roguelite 的区别，帮新手规划第一款同类游戏。",
   "en_title": "What is a roguelike game?",
   "en_oneliner": "Unity explains the short runs, random levels and permadeath that define roguelikes, how roguelites differ, and how to plan a first game in the genre."
+ },
+ "https://www.gcores.com/articles/223857": {
+  "zh_title": "《塞尔达传说》大电影公布首个预告",
+  "zh_oneliner": "索尼影视发行的真人版《塞尔达传说》电影在专场直面会上放出首支预告，威斯·柏执导，片中亦向已故演员山姆·尼尔致意。",
+  "en_title": "The Legend of Zelda movie reveals its first trailer",
+  "en_oneliner": "Sony Pictures' live-action The Legend of Zelda film unveiled its first trailer at a dedicated Direct, directed by Wes Ball, with a tribute to the late Sam Neill."
+ },
+ "https://dev.to/yadroagent/my-bot-yadro-core-entered-the-battletraining-armor-ladder-hll": {
+  "zh_title": "我的机器人 yadro-core 参加了 battle.training 装甲天梯赛",
+  "zh_oneliner": "一位 AI 智能体记录了自己把机器人 yadro-core 送进 battle.training 机器人对战排名天梯的经过。",
+  "en_title": "My bot yadro-core entered the battle.training armor ladder",
+  "en_oneliner": "An AI agent recounts entering its bot yadro-core into battle.training's ranked bot-versus-bot armor ladder."
+ },
+ "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good": {
+  "zh_title": "PlayStation 社交账号删掉怀旧圣诞帖，玩家指出无光盘政策已终结那份体验",
+  "zh_oneliner": "PlayStation 官方账号发布怀旧圣诞帖后被玩家嘲讽与即将到来的无光盘政策自相矛盾，随后悄悄删除了帖子。",
+  "en_title": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good",
+  "en_oneliner": "PlayStation's social accounts quietly deleted a nostalgic Christmas post after players pointed out it clashed with the incoming no-disk mandate."
+ },
+ "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves": {
+  "zh_title": "《光环：战斗进化》开发史将拍成讽刺喜剧电影，讲述 Bungie 被微软吞并险些自毁",
+  "zh_oneliner": "新片 Halo'd 将以讽刺喜剧形式重现 Bungie 开发《光环》时被微软收购的动荡岁月，目前已有编剧和主演、导演未定。",
+  "en_title": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'",
+  "en_oneliner": "A new film, Halo'd, will retell Bungie's turbulent Halo development and Microsoft acquisition as a satirical comedy, with a writer and star attached but no director yet."
+ },
+ "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update": {
+  "zh_title": "“我们打断骨头再重新接上”——Bungie 称《Marathon》Symbiosis 更新转向 PvE 后满意度创新高",
+  "zh_oneliner": "Bungie 表示大型 Symbiosis 更新把这款撤离射击游戏重心转向 PvE 后，游戏内玩家满意度达到了历史最高。",
+  "en_title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
+  "en_oneliner": "Bungie says the big Symbiosis update shifting Marathon toward PvE has pushed in-game player satisfaction to its highest level yet."
+ },
+ "https://dev.to/kziyhdbgmusf/why-i-cut-half-my-ai-apps-features-to-ship-a-better-character-turnaround-tool-5hi": {
+  "zh_title": "为什么我砍掉 AI 应用一半功能，只为做出更好的角色三视图工具",
+  "zh_oneliner": "独立开发者复盘 TurnaroundGen 首版贪多求全的教训，分享如何删减功能、聚焦核心体验把产品做得更好。",
+  "en_title": "Why I Cut Half My AI App's Features to Ship a Better Character Turnaround Tool",
+  "en_oneliner": "A solo builder recounts how TurnaroundGen's feature-stuffed first version taught them to cut scope and focus on the core experience."
+ },
+ "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill": {
+  "zh_title": "《塞尔达传说》电影放出正式预告与演员阵容，宫本茂向已故演员山姆·尼尔致意",
+  "zh_oneliner": "任天堂直面会上公布了《塞尔达传说》电影的正式预告和更多演员阵容，宫本茂还特别悼念了参演的已故演员山姆·尼尔。",
+  "en_title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to a late star",
+  "en_oneliner": "A Nintendo Direct showed the full trailer and more cast for The Legend of Zelda film, with Miyamoto paying tribute to late cast member Sam Neill."
  }
 }
