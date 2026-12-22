@@ -69622,5 +69622,29 @@
   "zh_oneliner": "Devolver Digital 与 Entity 签署合作协议，计划把多款 PC 与主机游戏带到可一键游玩的 Entity 平台。",
   "en_title": "[Industry news] Entity and Devolver Digital sign partnership to bring titles to the home of console-calibre games on the new web",
   "en_oneliner": "Devolver Digital has signed a partnership with Entity to bring several PC and console games to the one-click Entity platform."
+ },
+ "https://dev.to/tapygames/discover-free-online-browser-games-play-explore-and-enjoy-2928": {
+  "zh_title": "发现免费在线浏览器游戏：直接开玩、探索",
+  "zh_oneliner": "一篇面向玩家的浏览器游戏推荐文，介绍可直接在网页中游玩的免费游戏，对独立开发者的参考价值有限。",
+  "en_title": "Discover Free Online Browser Games: Play, Explore and Enjoy",
+  "en_oneliner": "A player-facing roundup of free browser games playable directly on the web, with limited reference value for indie developers."
+ },
+ "https://80.lv/articles/epic-games-updates-its-terms-to-ban-generative-ai-training-on-its-products": {
+  "zh_title": "Epic 更新条款，禁止用其产品训练生成式 AI",
+  "zh_oneliner": "Epic 修订服务条款，明确禁止拿其产品内容训练生成式 AI，官方称此举是为保护 Fortnite 创作者与其他 IP 持有者的权益。",
+  "en_title": "Epic Games Updates Its Terms to Ban Generative AI Training on Its Products",
+  "en_oneliner": "Epic has revised its terms to explicitly ban training generative AI on its products, saying the move protects Fortnite creators and other IP holders."
+ },
+ "https://dev.to/zhzent/i-released-earth-manager-a-civilization-sandbox-for-android-that-runs-from-the-stone-age-to-giant-3436": {
+  "zh_title": "我发布了《Earth Manager》：一款从石器时代玩到巨型机器人的安卓文明沙盒",
+  "zh_oneliner": "独立开发者分享其单人开发的安卓文明沙盒经营游戏《Earth Manager》已在 Google Play 免费上线，玩家可选全球或区域地图，从石器时代一路经营发展。",
+  "en_title": "I released Earth Manager, a civilization sandbox for Android that runs from the Stone Age to giant robots",
+  "en_oneliner": "An indie developer shares Earth Manager, a solo-built Android civilization sandbox and management game now free on Google Play, where players pick a global or regional map and grow from the Stone Age onward."
+ },
+ "https://blog.photonengine.com/push-to-talk-walkie-talkie-voice-chat-with-photon-fusion": {
+  "zh_title": "用 Photon Fusion 实现按键通话的对讲机语音聊天",
+  "zh_oneliner": "Photon 官方教程一步步演示如何结合 Photon Voice，为 Fusion 联机游戏加入带电台音效与开关指示的全局 2D 按键通话功能。",
+  "en_title": "Push-to-Talk Walkie-Talkie Voice Chat with Photon Fusion",
+  "en_oneliner": "A Photon tutorial walks through adding global 2D push-to-talk voice chat, complete with radio sounds and an on/off indicator, to a Fusion multiplayer game using Photon Voice."
  }
 }
