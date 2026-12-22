@@ -70618,5 +70618,17 @@
   "zh_oneliner": "罗马角斗士游戏 Sand & Ludus 的团队分享了在 itch.io 浏览器端发布 3D 游戏的优化经验，把竞技场资源从 33 MB 压缩到 11.5 MB 以免玩家等加载流失。",
   "en_title": "Shipping a 3D Gladiator Arena Game in the Browser: Cutting 33 MB of Arenas Down to 11.5 MB",
   "en_oneliner": "The team behind Roman gladiator game Sand & Ludus shares how they shipped a 3D game in the browser on itch.io, cutting arena assets from 33 MB to 11.5 MB so players would not abandon the loading bar."
+ },
+ "https://dev.to/retro-coder64/taking-part-in-a-game-jam-was-the-most-important-step-in-the-unityaccess-development-process-127f": {
+  "zh_title": "参加 game jam 是 unity_access 开发中最重要的一步",
+  "zh_oneliner": "开发者在 itch.io 的 Mini Jam 226 圣诞主题赛中实测 unity_access，验证这套无障碍工具能支撑一款真实游戏的完整开发。",
+  "en_title": "taking part in a game jam was the most important step in the unity_access development process, hears why.",
+  "en_oneliner": "A developer tested unity_access in itch.io's Mini Jam 226 Christmas jam to prove the accessibility tool can support building a real game end to end."
+ },
+ "https://dev.to/sherifdd12/vault-breath-a-safecracking-game-you-play-with-your-breath-and-your-pulse-4639": {
+  "zh_title": "Vault Breath：一款用呼吸和脉搏玩的开保险箱游戏",
+  "zh_oneliner": "这款小型劫案游戏不用手柄，只靠摄像头读取玩家的呼吸与脉搏来完成开锁，是 Presage SmartSpectra SDK 挑战赛的参赛作品。",
+  "en_title": "Vault Breath: a safecracking game you play with your breath and your pulse",
+  "en_oneliner": "This small heist game uses no controller, reading the player's breath and pulse through a webcam to crack safes as an entry in the Presage SmartSpectra SDK Challenge."
  }
 }
