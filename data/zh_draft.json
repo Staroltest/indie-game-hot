@@ -70522,5 +70522,35 @@
   "zh_oneliner": "PC Gamer 观察到《Exodus》试玩版中玩家普遍选择友善路线，呼吁更多人尝试那些不那么正派的玩法选择。",
   "en_title": "You're all being too nice in Exodus' demo",
   "en_oneliner": "PC Gamer notes that players in the Exodus demo are overwhelmingly choosing the nice route and calls for more people to try less wholesome options."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/build-juicy-2d-screen-shake-hit-stop-with-vanilla-js-ai-prompts-gd2": {
+  "zh_title": "用原生 JS 加 AI 提示词，给 2D 游戏做屏幕震动与打击停顿",
+  "zh_oneliner": "教程演示如何不用引擎和第三方包，仅靠原生 JavaScript 与 AI 提示词实现屏幕震动、命中停顿等打击感效果，让平面战斗更有街机味。",
+  "en_title": "Build Juicy 2D Screen Shake & Hit-Stop with Vanilla JS + AI Prompts",
+  "en_oneliner": "A tutorial shows how to add screen shake, hit-stop and other game-feel effects with vanilla JavaScript and AI prompts alone, without an engine or extra packages."
+ },
+ "https://dev.to/playironrealms/the-tier-1-band-held-for-a-second-straight-close-9622153-troops-reconciled-exactly-254p": {
+  "zh_title": "Iron Realms 一级兵力带连续第二天守住，962 万兵力精确对账",
+  "zh_oneliner": "浏览器 3D 策略 MMO《Iron Realms》公开其兵力分层数据的对账结果，展示独立团队如何用精确统计验证游戏内经济与战力系统。",
+  "en_title": "The Tier-1 band held for a second straight close — 9,622,153 troops, reconciled exactly",
+  "en_oneliner": "Browser-based 3D strategy MMO Iron Realms shares an exact reconciliation of its tiered troop counts, showing how a small team validates in-game economy and power systems."
+ },
+ "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year": {
+  "zh_title": "日本业界 186 人投票，《塞尔达传说：时之笛》当选年度最爱游戏",
+  "zh_oneliner": "Famitsu 公布由 186 名开发者、制作人与配音演员参与的年度游戏投票，《时之笛》居首，可作观察日本业界口味与经典影响力的参考。",
+  "en_title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
+  "en_oneliner": "Famitsu revealed its Game of the Year vote by 186 developers, producers and voice actors, with Ocarina of Time on top — a useful read on Japanese industry tastes."
+ },
+ "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos": {
+  "zh_title": "主播 xQc 直播用 AI 克隆他人游戏，独立开发者称这正是他们不再发试玩版的原因",
+  "zh_oneliner": "一位同样使用 AI 的独立开发者表示，看着主播试图用 AI 复制自己的游戏令人沮丧，事件再次引发试玩版被克隆风险的讨论。",
+  "en_title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
+  "en_oneliner": "An indie developer who also uses AI called it discouraging to watch the streamer try to copy their game, reigniting debate over demo-cloning risks."
+ },
+ "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season": {
+  "zh_title": "《星际公民》Alpha 5.0 更新上线，赶在假期季抢占玩家时间",
+  "zh_oneliner": "Cloud Imperium Games 在假期前推出《星际公民》Alpha 5.0，文章梳理了这次大版本更新的时机与内容看点。",
+  "en_title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
+  "en_oneliner": "Cloud Imperium Games shipped Star Citizen Alpha 5.0 ahead of the holidays, and this piece looks at the timing and highlights of the major update."
  }
 }
