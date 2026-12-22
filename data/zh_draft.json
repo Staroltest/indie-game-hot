@@ -70330,5 +70330,41 @@
   "zh_oneliner": "2009 年登陆美国市场的老牌 MMORPG《永恒之塔》宣布将于明年关闭北美服务器，为其十余年的运营画上句号。",
   "en_title": "Long-running MMORPG Aion is shutting down in North America next year",
   "en_oneliner": "Aion, the veteran MMORPG that first launched in the US in 2009, will shut down its North American servers next year, ending a run of well over a decade."
+ },
+ "https://gamefromscratch.com/jasperengine-hands-on": {
+  "zh_title": "JasperEngine 上手体验：Unity 式工作流的开源 C++ 引擎",
+  "zh_oneliner": "GameFromScratch 实测了开源引擎 JasperEngine，它提供接近 Unity 的开发体验，玩法脚本则用 C++ 与 Lua 编写，完成度出人意料。",
+  "en_title": "JasperEngine Hands-On",
+  "en_oneliner": "GameFromScratch tried JasperEngine, a surprisingly complete open-source engine with a Unity-like workflow and C++ plus Lua gameplay scripting."
+ },
+ "https://dev.to/eschmechel/i-gave-an-ai-agent-the-ban-hammer-then-took-away-everything-else-3ko1": {
+  "zh_title": "我把封号锤交给 AI 代理，然后收走了它的一切其他权限",
+  "zh_oneliner": "作者为 OpenClaw 挑战做了个名为 Krampus 的 AI 审核代理，专门复核被标记作弊的玩家证据并给出从无罪到封号的裁决，权限被严格收窄到只做这一件事。",
+  "en_title": "I gave an AI agent the ban hammer, then took away everything else",
+  "en_oneliner": "For the OpenClaw Challenge, the author built Krampus, an AI agent that reviews evidence on players flagged for cheating and hands out verdicts, with its permissions stripped down to that single job."
+ },
+ "https://dev.to/kradenlabs/kraden-labs-first-game-is-out-tadc-sandbox-iol": {
+  "zh_title": "Kraden Labs 首款游戏已发布：TADC: Sandbox",
+  "zh_oneliner": "Kraden Labs 的处女作 TADC: Sandbox 已上线并迭代了十多个版本，这是一款受《神奇数字马戏团》启发的 PS1 风格 Windows 同人沙盒游戏。",
+  "en_title": "Kraden Labs’ first game is out: TADC: Sandbox",
+  "en_oneliner": "Kraden Labs has shipped its first game, TADC: Sandbox, an unofficial PS1-style Windows fan game inspired by The Amazing Digital Circus, already more than ten updates in."
+ },
+ "https://dev.to/woojinlim530/a-3x-roas-can-lose-money-model-one-order-before-buying-traffic-55gg": {
+  "zh_title": "3 倍 ROAS 也可能亏钱：买量前先算清一单的账",
+  "zh_oneliner": "文章提醒，广告收入除以投放花费只看得到营收，看不到扣除产品成本、平台抽成与退款后每单真正剩下的利润，买量前应先把单笔订单的账算清楚。",
+  "en_title": "A 3x ROAS can lose money: model one order before buying traffic",
+  "en_oneliner": "Revenue over ad spend hides what an order actually contributes after product costs, marketplace fees and refunds, so model a single order before buying traffic."
+ },
+ "https://dev.to/vanilla_pete/i-vibe-coded-a-palette-editor-because-i-still-love-programming-5cge": {
+  "zh_title": "我用 vibe coding 做了个调色板编辑器，因为我依然热爱编程",
+  "zh_oneliner": "作者反思把游戏逻辑交给 AI 代理到底省下了什么，并分享了自己动手写一个调色板编辑器的过程，享受亲手写 HTML 与 JavaScript 的乐趣。",
+  "en_title": "I vibe coded a palette editor because I still love programming",
+  "en_oneliner": "The author asks what handing game logic to an AI agent would actually save, and shares building a palette editor by hand for the sheer enjoyment of writing HTML and JavaScript."
+ },
+ "https://www.blendernation.com/2026/12/22/why-your-blender-textures-look-fake-and-how-to-fix-them": {
+  "zh_title": "为什么你的 Blender 纹理看起来很假，以及如何修复",
+  "zh_oneliner": "DECODED 演示了几个简单的节点技巧，解决户外场景加了 PBR 纹理后仍显 CG 感的问题，让外景材质彼此融合得更自然。",
+  "en_title": "Why your Blender textures look fake, and how to fix them",
+  "en_oneliner": "DECODED walks through a few simple node tricks that fix outdoor scenes still looking like CGI after adding PBR textures, helping exterior materials sit together better."
  }
 }
