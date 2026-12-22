@@ -69166,5 +69166,89 @@
   "zh_oneliner": "伽马数据出海报告显示中国自研游戏海外收入增长近16%，合成类品类份额升至两成，日韩市场承压而德国等欧洲市场增速亮眼，竞争重心正转向长线运营与全球化能力。",
   "en_title": "2027 Overseas Winds Are Shifting: Merge Games Grab 20% Share, Japan and Korea Shrink, Germany Jumps 68.4%",
   "en_oneliner": "Gamma Data's overseas report shows China's self-developed games earning nearly 16% more abroad, merge titles taking a fifth of the share, Japan and Korea under pressure while Germany and other European markets surge, and competition shifting toward live operations and global capability."
+ },
+ "https://www.gameres.com/901203987.html": {
+  "zh_title": "《花开时见你》12月22日公测：一起治愈种花，送真花真金真大牌！",
+  "zh_oneliner": "治愈种花手游《花开时见你》12月22日全平台公测，以花田经营玩法和实物福利活动吸引玩家参与。",
+  "en_title": "When Flowers Bloom, I See You launches open beta on December 22 with real flowers, gold and luxury gifts",
+  "en_oneliner": "The cozy flower-growing mobile game When Flowers Bloom, I See You enters open beta across platforms on December 22, pairing flower-field management with real-world prize promotions."
+ },
+ "https://www.youxituoluo.com/535178.html": {
+  "zh_title": "裁员1.37万、190家工作室受影响：2026年全球游戏人才大清洗",
+  "zh_oneliner": "文章盘点2026年全球游戏行业裁员潮，涉及约1.37万人与190家工作室，涵盖海外大厂与国内厂商的收缩案例。",
+  "en_title": "13,700 layoffs and 190 studios affected: the 2026 global game talent purge",
+  "en_oneliner": "A roundup of 2026 game-industry layoffs affecting some 13,700 people and 190 studios, covering cuts at overseas majors and Chinese companies alike."
+ },
+ "https://dev.to/husband_sk/an-idle-rpg-fight-that-runs-itself-except-for-one-moment-1ilc": {
+  "zh_title": "一场会自动打的放置 RPG 战斗，只留一个关键时刻给玩家",
+  "zh_oneliner": "独立开发者分享武侠放置 RPG《Murim Gaeup: Raise Your Sect》的设计思路，让战斗自动进行、只在关键一刻需要玩家介入。",
+  "en_title": "An idle RPG fight that runs itself, except for one moment",
+  "en_oneliner": "A solo developer shares the design thinking behind the wuxia idle RPG Murim Gaeup: Raise Your Sect, where battles run automatically and only one key moment needs the player."
+ },
+ "https://dev.to/crawlslim_dev/winter-2026-indie-game-solo-builder-bundles-no-generative-ai-zero-subscriptions-cozy-rpg-49i2": {
+  "zh_title": "2026 冬季独立游戏与独立开发者工具包：无生成式 AI、零订阅，含 Cozy RPG 套装与 VFX/自动化包",
+  "zh_oneliner": "ForgeCraft Tools 把面向独立开发者的离线生产工具打包成一次性买断的冬季组合，避开月度订阅成本。",
+  "en_title": "Winter 2026 Indie Game & Solo Builder Bundles (No Generative AI, Zero Subscriptions): Cozy RPG Suite ($9.99), All-6 Tools ($19) & VFX/Automation Packs",
+  "en_oneliner": "ForgeCraft Tools bundles its offline production tools for indie developers into one-time-purchase winter packs, avoiding monthly subscription costs."
+ },
+ "https://dev.to/fastshiplab/i-built-a-single-file-html5-2d-sprite-juice-animator-auto-normal-map-lighting-studio-zero-cdns-18ml": {
+  "zh_title": "我做了一个单文件 HTML5 2D 精灵动画与自动法线贴图光照工具（零 CDN、自写 GIF89a 编码器）",
+  "zh_oneliner": "作者把精灵打击感动画和法线、高光等贴图生成合并进一个单文件网页工具，减少在多个桌面软件间来回导出。",
+  "en_title": "I Built a Single-File HTML5 2D Sprite Juice Animator + Auto Normal-Map Lighting Studio (Zero CDNs, Scratch GIF89a Encoder)",
+  "en_oneliner": "The author merges sprite juice animation with normal and specular map generation into a single-file web tool, cutting round-trips between desktop apps."
+ },
+ "https://forum.cocos.org/t/topic/178481": {
+  "zh_title": "【学术访谈招募】西浦学生想找一些独立游戏开发者，聊聊你们做游戏的故事",
+  "zh_oneliner": "西交利物浦大学研究助理招募中国独立游戏开发者访谈，为中国电子游戏文化史研究记录创作者亲历故事。",
+  "en_title": "Academic interview call: XJTLU student seeks indie developers to share their game-making stories",
+  "en_oneliner": "A research assistant at Xi'an Jiaotong-Liverpool University is recruiting Chinese indie developers for interviews documenting creators' own stories for a cultural history of Chinese video games."
+ },
+ "https://forum.cocos.org/t/topic/178480": {
+  "zh_title": "激励视频明明已完播，为什么切后台会丢奖励，重开同一关却会串奖？",
+  "zh_oneliner": "一篇 Cocos Creator 3.8.8 排障记录，分析激励视频完播后切后台丢奖励与重开串奖的成因，指向奖励归属判断。",
+  "en_title": "Rewarded video finished playing, so why does backgrounding lose the reward and restarting mix rewards up?",
+  "en_oneliner": "A Cocos Creator 3.8.8 debugging write-up tracing lost and mixed-up rewarded-video payouts to how the client checks which run a reward belongs to."
+ },
+ "http://www.gamelook.com.cn/2026/12/609210": {
+  "zh_title": "育碧上海总经理杨志宏：《刺客信条》20年，从游戏品牌到全球流行文化符号",
+  "zh_oneliner": "育碧上海总经理杨志宏谈《刺客信条》20年的 IP 经营，讨论成熟品牌如何延伸为全球流行文化符号。",
+  "en_title": "Ubisoft Shanghai GM Yang Zhihong: Assassin's Creed at 20, from game brand to global pop-culture icon",
+  "en_oneliner": "Ubisoft Shanghai general manager Yang Zhihong discusses two decades of Assassin's Creed IP stewardship and how a mature brand extends into global pop culture."
+ },
+ "https://forum.cocos.org/t/topic/178484": {
+  "zh_title": "【重要通知】OpenPaaS 游戏备案功能上线｜无版号游戏需完成备案",
+  "zh_oneliner": "OpenPaaS 上线游戏备案功能，通过该平台在中国大陆分发的无版号游戏需完成备案，以免影响后续分发。",
+  "en_title": "Important notice: OpenPaaS game filing goes live; games without a licence number must file",
+  "en_oneliner": "OpenPaaS has launched game filing, and games without a licence number distributed in mainland China through the platform must complete filing to keep distributing."
+ },
+ "https://www.gameres.com/901203988.html": {
+  "zh_title": "2027游戏趋势报告：超半数受访者体验过AI角色，仅三成AI功能体验者认为整体体验不错",
+  "zh_oneliner": "伽马数据发布2027中国游戏产业趋势报告，调研覆盖 PC 游戏、小游戏与 AI 应用等维度，显示 AI 角色体验普及但满意度有限。",
+  "en_title": "2027 game trends report: over half of respondents have tried AI characters, only 30% of AI-feature users rate the experience good",
+  "en_oneliner": "Gamma Data's 2027 China game industry trends report surveys PC games, mini-games and AI applications, finding AI characters widely tried but satisfaction limited."
+ },
+ "https://dev.to/lumiogames/ai-game-development-skills-mcp-stack-in-2026-claude-code-codex-antigravity-opencode-73o": {
+  "zh_title": "2026 年 AI 游戏开发技能与 MCP 技术栈：Claude Code、Codex、Antigravity 与 OpenCode",
+  "zh_oneliner": "文章讨论用 Claude Code、Codex 等 AI 编程工具做游戏原型时，如何在大量提示词之后仍保持项目结构、UI 与资产管理有序。",
+  "en_title": "AI Game Development Skills & MCP Stack in 2026: Claude Code, Codex, Antigravity & OpenCode",
+  "en_oneliner": "A look at keeping a game project sane after dozens of prompts when prototyping with AI coding tools like Claude Code and Codex, from UI to asset management."
+ },
+ "https://dev.to/dragonsoft_devsecops/compatibility-testing-for-pc-games-a-full-guide-cnp": {
+  "zh_title": "PC 游戏兼容性测试完全指南",
+  "zh_oneliner": "转载自腾讯 WeTest 博客的指南，系统讲解 PC 游戏兼容性测试的范围、价值与落地方法，供开发与发行团队参考。",
+  "en_title": "Compatibility Testing for PC Games: A Full Guide",
+  "en_oneliner": "Reposted from Tencent's WeTest blog, this guide systematically covers the scope, value and implementation of PC game compatibility testing for development and publishing teams."
+ },
+ "https://dev.to/aladdinx/128-ai-coding-agents-on-one-game-what-xqcs-stream-shows-about-agent-costs-up-to-30x-swings-1nad": {
+  "zh_title": "128 个 AI 编程智能体做一款游戏：xQc 直播揭示智能体成本波动可达 30 倍",
+  "zh_oneliner": "文章借一场 128 个 AI 编程智能体协作做游戏的直播，分析智能体日常使用中的成本波动与效率问题。",
+  "en_title": "128 AI Coding Agents on One Game: What xQc's Stream Shows About Agent Costs (Up to 30x Swings)",
+  "en_oneliner": "Using a stream with 128 AI coding agents building one game, the article examines cost swings and efficiency in everyday agent-assisted development."
+ },
+ "https://www.gcores.com/articles/223828": {
+  "zh_title": "《天使之恋 Online 国际版》半周年改版「时光梦境」登场",
+  "zh_oneliner": "MMORPG《天使之恋 Online 国际版》推出半周年版本「时光梦境」，同步开启与台湾 IP《虎爷实习中》的联动活动。",
+  "en_title": "Angels Online international version half-anniversary update 'Time Dream' arrives",
+  "en_oneliner": "The MMORPG Angels Online international version launches its half-anniversary 'Time Dream' update alongside a collaboration with the Taiwanese IP Tiger Internship."
  }
 }
