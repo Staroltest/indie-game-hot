@@ -69460,5 +69460,35 @@
   "zh_oneliner": "评分聚合站 Metacritic 按惯例公布年度最低分游戏榜单，属于偏玩家向的年终盘点动态。",
   "en_title": "Metacritic Reveals \"The Worst Video Games Of 2026\"",
   "en_oneliner": "Review aggregator Metacritic publishes its annual lowest-scored games list, a player-facing year-end roundup."
+ },
+ "https://80.lv/articles/shaping-an-atmospheric-medieval-castle-village-in-the-mountains-using-a-mid-poly-workflow": {
+  "zh_title": "用中模工作流在山间塑造氛围感中世纪城堡村落",
+  "zh_oneliner": "Xinrun Liu 分享基于 Nanite 的中模场景搭建方法，用一套可平铺的木材材质覆盖所有房屋，让造景更快也更省力。",
+  "en_title": "Shaping an Atmospheric Medieval Castle Village in the Mountains Using a Mid-Poly Workflow",
+  "en_oneliner": "Xinrun Liu shares a Nanite-based mid-poly workflow for scene building, using a single tileable wood material across all houses to make creation faster and easier."
+ },
+ "https://dev.to/tepu_gamster/what-same-keyboard-multiplayer-teaches-web-developers-about-input-19kh": {
+  "zh_title": "同键盘多人游戏给 Web 开发者带来的输入设计启示",
+  "zh_oneliner": "本地双人游戏打破了单人、单指针、单焦点字段的表单假设，文章拆解两人同时按键时输入处理要避开哪些坑。",
+  "en_title": "What Same-Keyboard Multiplayer Teaches Web Developers About Input",
+  "en_oneliner": "Local two-player games break the one-person, one-pointer assumptions of web forms, and this post unpacks what input handling must handle when two people press keys at once."
+ },
+ "https://dev.to/yosmanalens/how-to-read-the-steamworks-utm-report-4d6e": {
+  "zh_title": "如何读懂 Steamworks 的 UTM 报告",
+  "zh_oneliner": "指南讲解 UTM 报告里的总访问、可信与可追踪访问，以及每个 UTM 组合带来的愿望单、购买与激活该怎么看。",
+  "en_title": "How to read the Steamworks UTM report",
+  "en_oneliner": "A guide to reading total, trusted and tracked visits in the Steamworks UTM report, plus the wishlists, purchases and activations for each UTM combination."
+ },
+ "https://dev.to/yosmanalens/steam-marketing-attribution-how-to-see-which-channels-drive-wishlists-3c15": {
+  "zh_title": "Steam 营销归因：看清哪些渠道真正带来了愿望单",
+  "zh_oneliner": "文章说明 Steam 只在特定条件下把愿望单等转化归到你的推广活动，并教你判断各渠道的真实效果。",
+  "en_title": "Steam marketing attribution: how to see which channels drive wishlists",
+  "en_oneliner": "Steam only credits a wishlist, purchase or activation to your campaign under specific conditions, and this post shows how to judge which channels really work."
+ },
+ "https://dev.to/yosmanalens/how-to-measure-which-short-drove-steam-wishlists-3ffg": {
+  "zh_title": "如何衡量哪条 Short 短视频带来了 Steam 愿望单",
+  "zh_oneliner": "给每条短视频的 Steam 链接打好 UTM 标签，就能分辨究竟是哪条内容在推动愿望单增长。",
+  "en_title": "How to measure which Short drove Steam wishlists",
+  "en_oneliner": "Tag each Short's Steam link with UTM parameters so you can tell exactly which video is driving wishlist growth."
  }
 }
