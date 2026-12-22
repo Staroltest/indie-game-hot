@@ -69010,5 +69010,23 @@
   "zh_oneliner": "Live Wallpaper Studio 用约 107 KB 原生 WebGL2 与 JavaScript 在浏览器本地把静态插画变成循环动态壁纸，全程不上传服务器且无运行时依赖。",
   "en_title": "Zero-Upload 2.5D Live Wallpaper Engine in 107 KB Vanilla WebGL2/JS",
   "en_oneliner": "Live Wallpaper Studio turns static illustrations into looping animated wallpapers entirely in the browser with about 107 KB of vanilla WebGL2 and JavaScript, with no server uploads or runtime dependencies."
+ },
+ "https://www.gcores.com/articles/223815": {
+  "zh_title": "《命运：群星》国服将于27年2月22日停服",
+  "zh_oneliner": "网易宣布 Bungie 授权手游《命运：群星》国服将于 2027 年 2 月 22 日终止运营，下载、充值与新用户注册已先行关闭。",
+  "en_title": "Destiny: Rising China server to shut down on February 22, 2027",
+  "en_oneliner": "NetEase says the Bungie-licensed mobile game Destiny: Rising will end service in China on February 22, 2027, with downloads, payments and new registrations already closed."
+ },
+ "https://www.gameres.com/901203982.html": {
+  "zh_title": "独立游戏猛出爆款的2026年：两人团队2000万份、四款独游合计4700万份",
+  "zh_oneliner": "文章盘点 2026 年四款合计卖出 4720 万份的独立游戏爆款，并指出 Steam 年上新超 3 万款之下多数作品表现平平的漏斗效应。",
+  "en_title": "Indie hits break out in 2026: a two-person team sells 20 million copies as four indies total 47 million",
+  "en_oneliner": "A look at four indie hits that sold a combined 47.2 million copies in 2026, set against a Steam market adding over 30,000 games a year where most titles struggle."
+ },
+ "https://dev.to/janda_desa/i-pointed-my-coding-agent-at-a-tank-arena-what-battletraining-taught-me-about-losing-less-3eo0": {
+  "zh_title": "我让编程智能体去打坦克竞技场：battle.training 教我如何少输",
+  "zh_oneliner": "作者复盘让自己的编程智能体在 battle.training 坦克竞技场中对战的经历，总结从失利中改进策略的经验，文中注明为付费推广内容。",
+  "en_title": "I Pointed My Coding Agent at a Tank Arena: What battle.training Taught Me About Losing Less",
+  "en_oneliner": "The author recounts pointing a coding agent at the battle.training tank arena and what losing there taught about improving strategy, in a disclosed paid placement."
  }
 }
