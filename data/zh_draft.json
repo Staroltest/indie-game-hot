@@ -70654,5 +70654,35 @@
   "zh_oneliner": "PC Gamer 报道 MMO《Lost Ark》将在数周后更换发行方，新发行方 Smilegate 已公布交接期间玩家需要注意的事项。",
   "en_title": "Lost Ark players, it's time to get ready for the big handover in January",
   "en_oneliner": "PC Gamer reports that MMO Lost Ark changes publishers in a few weeks, with incoming publisher Smilegate outlining what players should expect during the handover."
+ },
+ "https://dev.to/cx858888prog/flood-filling-a-year-of-daily-snake-boards-107-of-365-had-a-berry-trap-12gm": {
+  "zh_title": "用洪水填充检查一年的每日贪吃蛇棋盘：365 天中有 107 天存在浆果陷阱",
+  "zh_oneliner": "作者用洪水填充算法批量验证每日关卡布局，统计出有多少棋盘会把浆果困在玩家够不到的位置，为程序化关卡生成提供了可复用的校验思路。",
+  "en_title": "Flood-filling a year of daily snake boards: 107 of 365 had a berry trap",
+  "en_oneliner": "The author uses flood-fill checks to validate daily level layouts in bulk, counting how many boards trap berries out of reach and offering a reusable sanity check for procedural level generation."
+ },
+ "https://dev.to/tyrboai/why-ai-sprite-animations-wobble-and-what-we-measured-to-stop-it-433g": {
+  "zh_title": "AI 精灵动画为什么会抖，以及我们为消除抖动所做的测量",
+  "zh_oneliner": "文章拆解 AI 生成行走循环时帧与帧不一致导致的闪烁问题，并用实测数据说明如何让精灵动画在循环播放时保持稳定。",
+  "en_title": "Why AI sprite animations wobble, and what we measured to stop it",
+  "en_oneliner": "The piece breaks down why AI-generated walk cycles shimmer from frame-to-frame inconsistency and uses measurements to show how to keep sprite animation stable in a loop."
+ },
+ "https://dev.to/lucas_jr_87480f1c9840280c/4-math-geometry-traps-in-client-side-fps-mouse-sensitivity-calculators-typescript-2in8": {
+  "zh_title": "客户端 FPS 鼠标灵敏度计算器中的 4 个数学与几何陷阱（TypeScript）",
+  "zh_oneliner": "作者指出在不同射击游戏之间换算鼠标灵敏度远不止一次乘法，浏览器端计算器还要处理显示器尺寸等因素带来的几何误差。",
+  "en_title": "4 Math & Geometry Traps in Client-Side FPS Mouse Sensitivity Calculators (TypeScript)",
+  "en_oneliner": "The author shows that converting mouse sensitivity between shooters takes more than one multiplication, since browser-based calculators must also handle geometric factors such as monitor size."
+ },
+ "https://dev.to/gtaloversdispatch/building-a-gta-6-guide-hub-map-vehicles-and-weapons-data-51cb": {
+  "zh_title": "搭建 GTA 6 攻略站：地图、载具与武器数据",
+  "zh_oneliner": "文章介绍如何把大型开放世界游戏的攻略内容做成结构化数据，让玩家能在几秒内查到地图、载具和武器信息。",
+  "en_title": "Building a GTA 6 Guide Hub: Map, Vehicles and Weapons Data",
+  "en_oneliner": "The article explains how to structure guide content for a large open-world game so players can find map, vehicle, and weapon information within seconds."
+ },
+ "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail": {
+  "zh_title": "你什么都做对了，独立游戏依然可能失败",
+  "zh_oneliner": "一位有 12 年经验、从营销转做独立发行的从业者复盘发行失利，谈 Steam 愿望单为何没能转化成销量，以及什么样的游戏值得再给一次机会。",
+  "en_title": "You Can Do Everything Right and Your Indie Game Can Still Fail",
+  "en_oneliner": "A marketer turned indie publisher with 12 years in games reflects on launch flops, Steam wishlists that did not convert into sales, and what makes a game worth another shot."
  }
 }
