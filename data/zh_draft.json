@@ -70264,5 +70264,71 @@
   "zh_oneliner": "Redhill Games 自研射击游戏 Nine to Five 上线五个月后关停，此后靠参与《守望先锋 2》等项目的联合开发站稳脚跟，其首席运营官分享了这段转型经历。",
   "en_title": "From a shuttered shooter to Overwatch 2: Redhill Games COO Katya Dolgova on life as a co-development studio",
   "en_oneliner": "Redhill Games shut its own shooter Nine to Five five months after launch and rebuilt itself through co-development work on titles including Overwatch 2, a transition its COO recounts here."
+ },
+ "https://dev.to/jay_rerollmylife/how-i-built-life-simulator-achievements-that-survive-a-full-reroll-2oka": {
+  "zh_title": "我如何让人生模拟器的成就在整局重开后依然保留",
+  "zh_oneliner": "RerollMyLife 开发者拆解其成就系统的数据模型，说明如何以事件而非数值统计来跨多周目记录玩家的选择。",
+  "en_title": "How I built life simulator achievements that survive a full reroll",
+  "en_oneliner": "The developer of RerollMyLife breaks down the data model behind its achievements, using events rather than stats to record player choices across many lives."
+ },
+ "https://gamedevjs.com/guides/which-javascript-game-engine": {
+  "zh_title": "我该用哪款 JavaScript 游戏引擎？",
+  "zh_oneliner": "用同一款游戏构思分别在 Phaser、PlayCanvas、LittleJS、PixiJS 与原生 Canvas 中试做，帮助开发者为下一款浏览器游戏选对工具。",
+  "en_title": "Which JavaScript game engine should I use?",
+  "en_oneliner": "Trying the same game idea in Phaser, PlayCanvas, LittleJS, PixiJS and plain Canvas helps developers pick the right tools for their next browser game."
+ },
+ "https://dev.to/mcbuildingtools/a-round-tower-is-one-ring-repeated-22nj": {
+  "zh_title": "一座圆塔，就是一圈方块的重复",
+  "zh_oneliner": "以 21×21、21 层高的圆塔为例算清每层与整座墙体的方块用量，提醒规划时要另行扣除门窗等缺口并单独计算楼板。",
+  "en_title": "A round tower is one ring, repeated",
+  "en_oneliner": "Using a 21x21, 21-block-high round tower as an example, this counts blocks per layer and for the whole wall, noting that openings must be subtracted and floors counted separately."
+ },
+ "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use": {
+  "zh_title": "《十字军之王3》上古卷轴全转换模组团队宣布与本作分道，以抗议 Paradox 使用生成式 AI",
+  "zh_oneliner": "在 Paradox 承认开发中使用生成式 AI 后，Elden Kings 2 模组团队表示将停止跟进官方 DLC 做兼容补丁，转而走独立分支继续开发。",
+  "en_title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
+  "en_oneliner": "After Paradox acknowledged using generative AI in development, the Elden Kings 2 mod team says it will stop making compatibility patches for new DLC and fork down its own path instead."
+ },
+ "https://80.lv/articles/godot-tool-for-creating-stylized-grass-foliage": {
+  "zh_title": "一款在 Godot 里制作风格化草地与植被的工具",
+  "zh_oneliner": "这款 Godot 工具让开发者直接在 3D 视口中绘制草地，并按自己的喜好调整其外观。",
+  "en_title": "Godot Tool For Creating Stylized Grass & Foliage",
+  "en_oneliner": "This Godot tool lets developers paint grass directly in the 3D viewport and customize its look to their liking."
+ },
+ "https://dev.to/danh_c/deadlock-2026-technical-setup-live-source-2-convars-pro-dl-crosshairs-64hz-dem-replay-5gb3": {
+  "zh_title": "Deadlock 2026 技术设置：现行 Source 2 变量、职业准星与 64Hz 回放核查",
+  "zh_oneliner": "针对仍在套用过时 CS:GO 命令的优化指南，作者基于现行 Source 2 客户端文件整理了一套竞技设置与回放取证流程。",
+  "en_title": "Deadlock 2026 Technical Setup: Live Source 2 ConVars, Pro DL.* Crosshairs & 64Hz .DEM Replay Verification",
+  "en_oneliner": "Pushing back on optimization guides that recycle outdated CS:GO commands, this builds a competitive setup and replay forensics workflow from live Source 2 client files."
+ },
+ "https://dev.to/khang_28/breath-blink-a-hands-free-synthwave-bio-runner-powered-by-presage-smartspectra-sdk-1n75": {
+  "zh_title": "Breath & Blink：一款由 Presage SmartSpectra SDK 驱动的免手操作合成波生物跑酷",
+  "zh_oneliner": "这款以 Electron 与 Canvas 打造的霓虹跑酷用普通笔记本摄像头读取眨眼等生理信号，把身体本身变成控制器。",
+  "en_title": "Breath & Blink: A Hands-Free Synthwave Bio-Runner Powered by Presage SmartSpectra SDK",
+  "en_oneliner": "Built with Electron and Canvas, this neon runner uses a standard laptop webcam to read blinks and other physiological signals, turning the body itself into the controller."
+ },
+ "https://gamedev.net/blogs/entry/2298882-january-2027-desktop-companion-games-new-taskbar-idle-games-coming-to-steam": {
+  "zh_title": "2027 年 1 月的桌面陪伴游戏：即将登陆 Steam 的新任务栏放置游戏",
+  "zh_oneliner": "2027 年 1 月中旬将有五款栖居在任务栏或屏幕角落的桌面放置游戏在 Steam 发售，多为打怪刷宝的放置 RPG 与自走棋式战斗。",
+  "en_title": "January 2027 desktop companion games: new taskbar idle games coming to Steam",
+  "en_oneliner": "Five desktop idle games that live along the taskbar or in a screen corner are slated for Steam in mid-January 2027, mostly idle RPGs and auto-battlers about fighting and loot."
+ },
+ "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting": {
+  "zh_title": "2026 年加入 PS Plus 经典目录、值得重温的 10 款作品",
+  "zh_oneliner": "PlayStation 回顾 2026 年加入 PS Plus 经典目录的十款游戏，从大作到冷门佳作，看看哪些值得在年末重玩。",
+  "en_title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
+  "en_oneliner": "PlayStation looks back at ten games added to the PS Plus Classics Catalog in 2026, from big names to hidden gems worth revisiting at year's end."
+ },
+ "https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too": {
+  "zh_title": "微软推出两张致敬 Bliss 的新壁纸感谢 Windows 11 预览体验成员，也可下载为主题",
+  "zh_oneliner": "微软送上两张灵感源自经典 Bliss 壁纸的新作作为年末小礼物，Windows 11 用户也可将其下载为主题使用。",
+  "en_title": "Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too",
+  "en_oneliner": "Microsoft has released two new wallpapers inspired by the classic Bliss image as a small end-of-year gift, and Windows 11 users can download them as themes too."
+ },
+ "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year": {
+  "zh_title": "运营多年的 MMORPG《永恒之塔》将于明年在北美停服",
+  "zh_oneliner": "2009 年登陆美国市场的老牌 MMORPG《永恒之塔》宣布将于明年关闭北美服务器，为其十余年的运营画上句号。",
+  "en_title": "Long-running MMORPG Aion is shutting down in North America next year",
+  "en_oneliner": "Aion, the veteran MMORPG that first launched in the US in 2009, will shut down its North American servers next year, ending a run of well over a decade."
  }
 }
