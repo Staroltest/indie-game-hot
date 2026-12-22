@@ -70684,5 +70684,23 @@
   "zh_oneliner": "一位有 12 年经验、从营销转做独立发行的从业者复盘发行失利，谈 Steam 愿望单为何没能转化成销量，以及什么样的游戏值得再给一次机会。",
   "en_title": "You Can Do Everything Right and Your Indie Game Can Still Fail",
   "en_oneliner": "A marketer turned indie publisher with 12 years in games reflects on launch flops, Steam wishlists that did not convert into sales, and what makes a game worth another shot."
+ },
+ "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two": {
+  "zh_title": "《Ryn: And the Thread of Life》是披着 PS2 平台游戏外皮的类银河战士恶魔城，收尾打磨好后有望成为两者的佳作组合",
+  "zh_oneliner": "RPS 预览了这款独立新作：它把类银河战士恶魔城的结构装进 PS2 时代平台游戏的美术与手感里，作者认为只要把几处粗糙边角收拾干净，这种复古混搭就能成立，值得独立开发者参考其风格融合的做法。",
+  "en_title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
+  "en_oneliner": "RPS previews this indie title, which puts a metroidvania structure inside the look and feel of a PS2-era platformer; the writer reckons that once a few rough edges are tidied up, the retro mashup could really work, making it a useful reference for developers blending styles."
+ },
+ "https://aftermath.site/xqc-copies-game-ai-vibecoding-twitch-kick": {
+  "zh_title": "xQc 照抄开发者的游戏，坐实了人们对放出试玩版的担忧，他却不明白问题出在哪",
+  "zh_oneliner": "Aftermath 报道了主播 xQc 用 AI 编程复刻一款独立游戏的争议：这正印证了开发者对公开试玩版会被抄袭的恐惧，也给考虑放 demo 的独立团队提了个醒。",
+  "en_title": "xQc Copies Developer’s Game And Validates Fears About Demos, Doesn’t Understand Why That’s Bad",
+  "en_oneliner": "Aftermath covers the backlash after streamer xQc used AI coding tools to copy an indie game, a case that validates developers’ fears about releasing demos and serves as a warning for teams weighing a public demo."
+ },
+ "https://dev.to/studioashbell/pawnshop-noir-chapter-zero-opening-cutscene-teaser-free-web-demo-5gl6": {
+  "zh_title": "《Pawnshop Noir: Chapter Zero》开场过场预告与免费网页试玩发布",
+  "zh_oneliner": "开发者在 Dev.to 分享了这款黑色当铺题材短篇游戏的序章：开场过场预告加免费网页试玩，用一夜还债的钩子展示叙事氛围，是独立团队低成本验证概念的典型做法。",
+  "en_title": "Pawnshop Noir: Chapter Zero | Opening Cutscene Teaser & Free Web Demo",
+  "en_oneliner": "The developer shares the prologue chapter of this noir pawnshop game on Dev.to, pairing an opening cutscene teaser with a free web demo that uses a one-night debt hook to test the narrative concept at low cost."
  }
 }
