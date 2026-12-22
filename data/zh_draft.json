@@ -69490,5 +69490,35 @@
   "zh_oneliner": "给每条短视频的 Steam 链接打好 UTM 标签，就能分辨究竟是哪条内容在推动愿望单增长。",
   "en_title": "How to measure which Short drove Steam wishlists",
   "en_oneliner": "Tag each Short's Steam link with UTM parameters so you can tell exactly which video is driving wishlist growth."
+ },
+ "https://80.lv/articles/making-a-realistic-roman-wall-material-in-substance-3d-designer": {
+  "zh_title": "用 Substance 3D Designer 打造写实罗马墙面材质",
+  "zh_oneliner": "材质艺术家拆解如何用程序化节点做出风化石块、陶砖与鹅卵石砂浆的罗马砌体效果，为场景美术提供可复用的制作思路。",
+  "en_title": "Making a Realistic Roman Wall Material in Substance 3D Designer",
+  "en_oneliner": "A material artist breaks down how procedural nodes create weathered stones, clay bricks, and pebble-filled mortar for Roman masonry, offering a reusable approach for environment art."
+ },
+ "https://dev.to/whmh_wh/when-the-heroes-attack-automatically-whats-left-to-do-in-snake-55bm": {
+  "zh_title": "英雄自动攻击时，Snake 里还剩下什么可做？",
+  "zh_oneliner": "作者借一款自动战斗玩法反思，当攻击被系统接管后，玩家的决策、资源经营与走位如何继续构成游戏乐趣。",
+  "en_title": "When the heroes attack automatically, what’s left to do in Snake?",
+  "en_oneliner": "Through an auto-battling take on Snake, the author reflects on how player decisions, resource management, and positioning keep the game fun once attacks are handled by the system."
+ },
+ "https://dev.to/dope_games/sort-puzzles-grew-116-in-2025-here-is-what-the-genre-looks-like-up-close-4olk": {
+  "zh_title": "2025 年排序益智游戏增长 116%，近看这一品类的真实面貌",
+  "zh_oneliner": "基于 AppMagic 的移动市场数据，文章剖析排序益智游戏为何跻身收入增长最快的品类之列，以及其玩法结构有何特点。",
+  "en_title": "Sort puzzles grew 116% in 2025. Here is what the genre looks like up close",
+  "en_oneliner": "Drawing on AppMagic mobile market data, the article examines why sort puzzles rank among the fastest-growing genres by revenue and what defines their gameplay structure."
+ },
+ "https://dev.to/loklok5/building-zero-login-localstorage-first-game-trackers-for-fortnite-infinite-season-1-3b11": {
+  "zh_title": "为 Fortnite Infinite 第一赛季打造免登录、localStorage 优先的游戏追踪工具",
+  "zh_oneliner": "文章介绍如何用浏览器本地存储做免登录的轻量追踪工具，快速适配 Fortnite 新赛季带来的格式变化。",
+  "en_title": "Building Zero-Login, localStorage-First Game Trackers for Fortnite Infinite Season 1",
+  "en_oneliner": "The article shows how browser local storage powers lightweight, zero-login trackers that adapt quickly to the format changes in Fortnite's new season."
+ },
+ "https://www.gameres.com/901203991.html": {
+  "zh_title": "骰王争霸，屠龙合成！996传奇盒子《乾瑞传奇》传奇手游元宝花在刀刃上",
+  "zh_oneliner": "这篇推广文介绍《乾瑞传奇》的骰王与合成玩法及元宝消费建议，属于传奇类手游的运营宣传内容。",
+  "en_title": "Dice King Battles and Dragon-Slaying Merges: Spending Ingots Wisely in Qianrui Legend on the 996 Legend Box",
+  "en_oneliner": "This promotional post introduces the dice-king and merging features of Qianrui Legend along with tips for spending ingots, as marketing content for a Legend-style mobile game."
  }
 }
