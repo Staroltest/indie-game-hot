@@ -69250,5 +69250,11 @@
   "zh_oneliner": "MMORPG《天使之恋 Online 国际版》推出半周年版本「时光梦境」，同步开启与台湾 IP《虎爷实习中》的联动活动。",
   "en_title": "Angels Online international version half-anniversary update 'Time Dream' arrives",
   "en_oneliner": "The MMORPG Angels Online international version launches its half-anniversary 'Time Dream' update alongside a collaboration with the Taiwanese IP Tiger Internship."
+ },
+ "https://dev.to/cira_graham_1adeab423a75e/why-3-card-poker-teen-patti-flip-straight-vs-flush-proving-22100-vs-259m-combinatorics-in-plm": {
+  "zh_title": "为什么三张牌扑克与 Teen Patti 中顺子和同花的强弱会反转：用 Node.js 证明 22,100 与 259 万种组合的差异",
+  "zh_oneliner": "文章用组合计数说明，把五张牌的牌型排序逻辑直接套到三张牌玩法上会排错顺子与同花的稀有程度，并给出可写进单元测试的校验要点。",
+  "en_title": "Why 3-Card Poker & Teen Patti Flip Straight vs. Flush: Proving 22,100 vs. 2.59M Combinatorics in Node.js",
+  "en_oneliner": "The post uses combination counts to show why reusing five-card hand-ranking logic in three-card games misorders straights and flushes, with checks you can encode in unit tests."
  }
 }
