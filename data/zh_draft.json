@@ -70462,5 +70462,41 @@
   "zh_oneliner": "团队分享了为低配设备与弱网环境优化网页游戏体积的工程经验，让玩家不必久等大型引擎下载就能立刻开玩。",
   "en_title": "How We Engineered 55+ Instant-Play Three.js & Canvas 2D Browser Games Under a 1 MB Budget",
   "en_oneliner": "The team shares how they slimmed browser games for low-end devices and weak networks so players can start instantly instead of waiting on a large engine download."
+ },
+ "https://aftermath.site/gta-6-grand-theft-auto-vi-ending": {
+  "zh_title": "《GTA VI》最好的结局胜过它最差的章节",
+  "zh_oneliner": "文章认为《GTA VI》虽有明显短板，但其最佳结局的表现足以盖过最弱章节带来的失望。",
+  "en_title": "GTA VI’s Best Ending Is Better Than Its Worst Chapter",
+  "en_oneliner": "The piece argues that despite its clear flaws, GTA VI's best ending more than makes up for the disappointment of its weakest chapter."
+ },
+ "https://dev.to/andystanly/designing-fast-category-based-trivia-drills-without-client-side-data-bloat-4g54": {
+  "zh_title": "轻量设计按类别划分的快速问答练习，避免客户端数据臃肿",
+  "zh_oneliner": "文章介绍三种轻量工程做法，让题库扩到数千条后，浏览器每日问答与单词回忆游戏仍能快速加载并保持限时练习的节奏。",
+  "en_title": "Designing Fast Category-Based Trivia Drills Without Client-Side Data Bloat",
+  "en_oneliner": "The article shares three lightweight engineering patterns that keep browser trivia and word-recall games fast and responsive even after the question bank grows to thousands of entries."
+ },
+ "https://dev.to/trendzbetagames/sea-of-riders-pirate-legends-exploring-an-android-pirate-adventure-with-naval-combat-2oo1": {
+  "zh_title": "《Sea of Riders: Pirate Legends》：一款带海战的 Android 海盗冒险游戏解析",
+  "zh_oneliner": "文章介绍这款 Android 海盗冒险游戏如何把船只经营、海洋探索、寻宝与炮战结合在一起。",
+  "en_title": "Sea of Riders: Pirate Legends – Exploring an Android Pirate Adventure with Naval Combat",
+  "en_oneliner": "The article looks at how this Android pirate adventure combines ship management, ocean exploration, treasure hunting and cannon-based battles."
+ },
+ "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers": {
+  "zh_title": "法官裁定 Sony 无义务向消费者退还关税涨价款",
+  "zh_oneliner": "美国法官驳回了要求 Sony 退还 PS5 关税涨价款的诉讼，认定其没有向消费者退款的义务。",
+  "en_title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
+  "en_oneliner": "A US judge dismissed the lawsuit seeking tariff-price refunds from Sony for PS5 consoles, ruling the company has no obligation to repay customers."
+ },
+ "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks": {
+  "zh_title": "曾因怕被 AI 克隆取消试玩的《Drunken Goddess Reflux》，两周销量突破 300 万份",
+  "zh_oneliner": "这款曾因担心被 AI 克隆而取消计划中试玩版的游戏，上市两周便卖出超过 300 万份。",
+  "en_title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+  "en_oneliner": "The game that cancelled its planned demo over fears of AI cloning has sold more than 3 million copies within two weeks of launch."
+ },
+ "https://www.nintendolife.com/features/here-are-our-games-of-the-year-2026-nintendo-life-staff-picks": {
+  "zh_title": "专题：Nintendo Life 编辑团队的 2026 年度游戏之选",
+  "zh_oneliner": "Nintendo Life 编辑各自选出心目中今年最佳的 Switch 与 Switch 2 游戏，回顾这个新作丰收的年份。",
+  "en_title": "Feature: Here Are Our Games Of The Year 2026 - Nintendo Life Staff Picks",
+  "en_oneliner": "Nintendo Life staff share their personal picks for the best Switch and Switch 2 games of a bumper year for new releases."
  }
 }
