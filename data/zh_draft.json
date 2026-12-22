@@ -70366,5 +70366,59 @@
   "zh_oneliner": "DECODED 演示了几个简单的节点技巧，解决户外场景加了 PBR 纹理后仍显 CG 感的问题，让外景材质彼此融合得更自然。",
   "en_title": "Why your Blender textures look fake, and how to fix them",
   "en_oneliner": "DECODED walks through a few simple node tricks that fix outdoor scenes still looking like CGI after adding PBR textures, helping exterior materials sit together better."
+ },
+ "https://dev.to/flow_labatelier_09712dbf/drawing-one-space-in-three-views-unity-layers-and-per-camera-visibility-687": {
+  "zh_title": "一处空间画出三种视角：Unity 图层与逐相机可见性",
+  "zh_oneliner": "横版射击游戏 SPATHA 用 Unity 图层与逐相机可见性，让同一空间同时以座舱、侧面等三种视角呈现。",
+  "en_title": "Drawing One Space in Three Views: Unity Layers and Per-Camera Visibility",
+  "en_oneliner": "The side-scrolling shooter SPATHA uses Unity layers and per-camera visibility to show one space in cockpit, side and other views at the same time."
+ },
+ "https://dev.to/cs2brief/building-cs2brief-a-fast-counter-strike-2-news-and-tools-hub-17gb": {
+  "zh_title": "搭建 CS2Brief：一个快速的《反恐精英 2》新闻与工具站",
+  "zh_oneliner": "作者把赛事结果、阵容动态、排名与准星代码等分散信息整合到一个站点，并分享搭建过程。",
+  "en_title": "Building CS2Brief: A Fast Counter-Strike 2 News and Tools Hub",
+  "en_oneliner": "The author brings match results, roster news, rankings and crosshair codes together on one site and shares how it was built."
+ },
+ "https://dev.to/arjunaj7/the-hardest-thing-in-my-pool-game-was-the-aiming-line-i-refused-to-add-b2p": {
+  "zh_title": "我台球游戏最难的一点，是我拒绝加入的那条瞄准线",
+  "zh_oneliner": "开发者谈为何在台球游戏中故意不做常见的瞄准辅助线，以及这一取舍带来的设计难题。",
+  "en_title": "The hardest thing in my pool game was the aiming line I refused to add",
+  "en_oneliner": "A developer explains why they deliberately left the usual aiming guide out of their pool game and the design problems that choice created."
+ },
+ "https://dev.to/husband_sk/my-idle-rpg-prints-the-hint-on-the-team-screen-should-it-2bj5": {
+  "zh_title": "我的放置 RPG 把提示印在队伍界面上，该这样吗？",
+  "zh_oneliner": "独立开发者分享武侠放置 RPG 的界面提示设计困惑，探讨把玩法提示直接放在队伍界面是否合适。",
+  "en_title": "My idle RPG prints the hint on the team screen. Should it?",
+  "en_oneliner": "A solo developer weighs whether putting gameplay hints directly on the team screen is the right call for their wuxia idle RPG."
+ },
+ "https://www.nintendolife.com/features/25-details-you-might-have-missed-in-the-zelda-movie-trailer": {
+  "zh_title": "特写：塞尔达电影预告里你可能错过的 25 个细节",
+  "zh_oneliner": "任天堂公布《塞尔达传说》真人电影首支预告后，文章盘点了预告中容易被忽略的细节。",
+  "en_title": "Feature: 25 Details You Might Have Missed In The Zelda Movie Trailer",
+  "en_oneliner": "After Nintendo revealed the first trailer for The Legend of Zelda live-action movie, this feature rounds up details that are easy to miss."
+ },
+ "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations": {
+  "zh_title": "简单工具，不可能的创造",
+  "zh_oneliner": "Xbox 回顾旗下游戏中让玩家自制地图等内容的创作工具，以及玩家用它们做出的作品。",
+  "en_title": "Simple Tools, Impossible Creations",
+  "en_oneliner": "Xbox looks back at the creation tools in its games that let players build their own maps and more, and at what players made with them."
+ },
+ "https://www.pocketgamer.biz/the-legend-of-zelda-movie-gets-its-first-official-trailer": {
+  "zh_title": "《塞尔达传说》电影发布首支官方预告",
+  "zh_oneliner": "《塞尔达传说》真人电影首支预告公开，影片定于 2027 年 4 月 30 日上映。",
+  "en_title": "The Legend of Zelda movie gets its first official trailer",
+  "en_oneliner": "The first trailer for The Legend of Zelda live-action movie is out, ahead of its April 30, 2027 release."
+ },
+ "https://askagamedev.tumblr.com/post/836720618496999424": {
+  "zh_title": "关于“别接受挽留报价、之后多半会被裁”，还有哪些有用的职场数据？",
+  "zh_oneliner": "资深开发者汇总游戏行业职场经验，包括跳槽对晋升与薪资的影响等常见规律。",
+  "en_title": "On the topic of “don’t take the counter offer you will likely be laid off,” are other useful workplace related statistics you are aware of?",
+  "en_oneliner": "A veteran developer sums up workplace patterns in the game industry, including how changing jobs affects promotions and pay."
+ },
+ "https://80.lv/articles/this-relaxing-meditative-vr-game-where-you-explore-serene-scenes-is-on-sale": {
+  "zh_title": "这款探索宁静场景的放松冥想 VR 游戏正在促销",
+  "zh_oneliner": "Lucent VR 让玩家潜入水下或欣赏外太空景色，主打舒缓放松的沉浸体验。",
+  "en_title": "This Relaxing, Meditative VR Game Where You Explore Serene Scenes Is on Sale",
+  "en_oneliner": "Lucent VR lets players dive underwater or take in views of outer space in a calm, meditative experience."
  }
 }
