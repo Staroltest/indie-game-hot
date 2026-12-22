@@ -70564,5 +70564,29 @@
   "zh_oneliner": "Nintendo Life 汇总北美 eShop「Play the Hits」促销里评分 9 分以上的 Switch 1 与 Switch 2 游戏折扣清单，属于面向玩家的促销导购。",
   "en_title": "Guide: 60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America)",
   "en_oneliner": "Nintendo Life rounds up discounted Switch 1 and Switch 2 games rated 9/10 or higher in North America's eShop 'Play the Hits' sale, a player-facing deals guide."
+ },
+ "https://dev.to/mmontuori/building-a-21-floor-roblox-game-in-git-with-rojo-and-ascii-grid-levels-2ad0": {
+  "zh_title": "用 Rojo 和 ASCII 网格关卡在 Git 里搭建 21 层 Roblox 游戏",
+  "zh_oneliner": "作者跳出 Roblox Studio 的图形界面拖拽方式，改用 Rojo 与文本网格管理关卡，让整个项目能像普通代码一样进 Git 做版本控制。",
+  "en_title": "Building a 21-Floor Roblox Game in Git with Rojo and ASCII-Grid Levels",
+  "en_oneliner": "Instead of dragging parts around in Roblox Studio's GUI, the author manages levels with Rojo and text grids so the whole project can live in Git like ordinary code."
+ },
+ "https://dev.to/idlecultivation/the-first-ten-minutes-of-a-xianxia-idle-game-retimed-jio": {
+  "zh_title": "仙侠放置游戏的前十分钟，重新调了节奏",
+  "zh_oneliner": "开发者复盘了新手阶段的节奏调整，并用一个模拟陌生玩家的机器人从零跑流程，检查前十分钟到底卡在哪里。",
+  "en_title": "The first ten minutes of a xianxia idle game, retimed",
+  "en_oneliner": "The developer retimed the opening stretch and used a bot that plays like a stranger, starting from a fresh profile, to find where the first ten minutes actually snag."
+ },
+ "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety": {
+  "zh_title": "FTC 起诉 Roblox，指其儿童安全承诺落空",
+  "zh_oneliner": "美国联邦贸易委员会指控 Roblox 在儿童安全上言行不一，认为平台的设计选择更偏向互动与收入而非保护未成年用户。",
+  "en_title": "FTC sues Roblox over 'empty promises' about child safety",
+  "en_oneliner": "The US Federal Trade Commission alleges Roblox's design choices put user interaction and revenue ahead of protecting children, despite its safety promises."
+ },
+ "https://dev.to/aniq_52/designing-relaxing-lawn-care-patio-makeover-loops-for-mobile-players-gbb": {
+  "zh_title": "为手游玩家设计治愈系草坪护理与露台改造循环",
+  "zh_oneliner": "文章拆解了治愈修复类游戏如何让玩家一眼看清整个场景的改造进度，并靠这种可见的成就感维持放松的游玩循环。",
+  "en_title": "Designing Relaxing Lawn-Care & Patio Makeover Loops for Mobile Players",
+  "en_oneliner": "The piece breaks down how cozy restoration games let players read progress across a whole scene at a glance, using that visible payoff to sustain a relaxing loop."
  }
 }
