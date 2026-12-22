@@ -69256,5 +69256,29 @@
   "zh_oneliner": "文章用组合计数说明，把五张牌的牌型排序逻辑直接套到三张牌玩法上会排错顺子与同花的稀有程度，并给出可写进单元测试的校验要点。",
   "en_title": "Why 3-Card Poker & Teen Patti Flip Straight vs. Flush: Proving 22,100 vs. 2.59M Combinatorics in Node.js",
   "en_oneliner": "The post uses combination counts to show why reusing five-card hand-ranking logic in three-card games misorders straights and flushes, with checks you can encode in unit tests."
+ },
+ "https://dev.to/aiinnovationstudio/elevenlabs-sound-effects-charges-200-credits-flat-or-40-per-second-the-moment-you-set-g9": {
+  "zh_title": "ElevenLabs 音效计费暗藏门道：固定 200 点数，一旦设定 duration_seconds 就变成每秒 40 点，默认模型还将于 2027 年 3 月 1 日退役",
+  "zh_oneliner": "作者核对厂商文档后提醒，用 ElevenLabs 生成音效时是否填写时长参数会让计费方式完全不同，默认模型的退役时间也值得提前规划。",
+  "en_title": "ElevenLabs Sound Effects Charges 200 Credits Flat — or 40 per Second the Moment You Set duration_seconds. And the Default Model Retires March 1, 2027",
+  "en_oneliner": "The author checked the vendor documentation and warns that whether you set a duration parameter completely changes how ElevenLabs sound-effect generation is billed, and that the default model's retirement date is worth planning around."
+ },
+ "https://dev.to/mechafrontier/we-tested-all-523-ways-to-finish-a-boss-fight-the-safest-move-cant-set-the-record-24a8": {
+  "zh_title": "我们测遍了打完一场 Boss 战的全部 523 种打法，最稳妥的一招却破不了纪录",
+  "zh_oneliner": "开发者把四人团战的最后一回合做成可试玩的抉择实验，探讨玩家愿不愿意用生命值换取一次免费行动。",
+  "en_title": "We tested all 523 ways to finish a boss fight. The safest move can’t set the record",
+  "en_oneliner": "A developer turned the final round of a four-player raid into a playable decision experiment, asking whether players would trade hit points for a free turn."
+ },
+ "https://dev.to/cira_graham_1adeab423a75e/designing-pure-js-state-machines-deck-filters-for-indian-social-card-games-bluff-3-2-5-and-28-21gk": {
+  "zh_title": "为印度社交纸牌游戏设计纯 JS 状态机与牌组过滤器：Bluff、3-2-5 与 28",
+  "zh_oneliner": "文章拆解南亚传统纸牌游戏如何打破常规教程的假设，并给出用纯 JavaScript 实现状态机和牌组过滤的思路。",
+  "en_title": "Designing Pure-JS State Machines & Deck Filters for Indian Social Card Games: Bluff, 3-2-5, and 28",
+  "en_oneliner": "The post breaks down how traditional South Asian card games upend the assumptions of standard tutorials, and outlines a pure-JavaScript approach to state machines and deck filtering."
+ },
+ "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns-us": {
+  "zh_title": "GTA 6 创下美国史上最大游戏发售纪录，塞尔达首登榜单居第二，DK Bananza 重回榜单（美国）",
+  "zh_oneliner": "2026 年 11 月美国游戏销量榜出炉，GTA 6 以创纪录的发售成绩领跑，榜单其余名次也出现明显变动。",
+  "en_title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns (US)",
+  "en_oneliner": "The November 2026 US game sales chart is out, led by GTA 6's record-breaking launch, with notable movement elsewhere in the rankings."
  }
 }
