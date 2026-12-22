@@ -70588,5 +70588,35 @@
   "zh_oneliner": "文章拆解了治愈修复类游戏如何让玩家一眼看清整个场景的改造进度，并靠这种可见的成就感维持放松的游玩循环。",
   "en_title": "Designing Relaxing Lawn-Care & Patio Makeover Loops for Mobile Players",
   "en_oneliner": "The piece breaks down how cozy restoration games let players read progress across a whole scene at a glance, using that visible payoff to sustain a relaxing loop."
+ },
+ "https://dev.to/lahd/lull-same-breath-same-bow-only-the-timing-changed-50l5": {
+  "zh_title": "Lull：呼吸与弓都没变，只是时机变了",
+  "zh_oneliner": "作者为 Presage SmartSpectra SDK 挑战赛提交了一款射箭小游戏，玩家要配合呼吸节奏射出十支箭，无需摄像头和 API 密钥即可克隆运行。",
+  "en_title": "Lull: same breath, same bow — only the timing changed",
+  "en_oneliner": "The author built an archery mini-game for the Presage SmartSpectra SDK Challenge where players fire ten arrows in time with breathing, with no camera or API key needed to clone and run it."
+ },
+ "https://dev.to/rfoel/i-trained-a-goalkeeper-to-fail-like-the-ones-at-the-world-cup-2phf": {
+  "zh_title": "我训练了一个守门员，让他像世界杯门将那样失误",
+  "zh_oneliner": "浏览器足球游戏 Bola FC 的作者用神经网络替换了几乎扑出一切的门将，让他学会判断站位、也会像真人一样判断失误。",
+  "en_title": "I trained a goalkeeper to fail like the ones at the World Cup",
+  "en_oneliner": "The maker of browser football game Bola FC replaced a keeper who saved nearly everything with a neural network that learned where to stand and how to make human-like mistakes."
+ },
+ "https://dev.to/manadgertech/teaching-a-tank-squad-to-take-hills-a-bot-for-battletraining-20pk": {
+  "zh_title": "教坦克小队攻占高地：为 battle.training 写一个机器人",
+  "zh_oneliner": "作者为代码指挥坦克的竞技场 battle.training 编写了一个机器人，记录它攻占高地的策略、数据与犯下的错误。",
+  "en_title": "Teaching a tank squad to take hills: a bot for battle.training",
+  "en_oneliner": "The author wrote a bot for battle.training, an arena where you command tanks with code, documenting its hill-taking strategy, numbers and mistakes."
+ },
+ "https://gamedev.net/blogs/entry/2298883-rollnspot-is-out-on-iphone-and-android": {
+  "zh_title": "Roll'n'Spot 已登陆 iPhone 和 Android",
+  "zh_oneliner": "骰子 Roguelite 游戏 Roll'n'Spot 已在 iPhone 和 Android 上线，玩家掷出五颗带真实 3D 物理的骰子，落点格子会触发不同效果来构筑一局。",
+  "en_title": "Roll'n'Spot is out on iPhone and Android",
+  "en_oneliner": "Dice roguelite Roll'n'Spot is now out on iPhone and Android, where you throw five real 3D physics dice and every cell they land on triggers effects that build your run."
+ },
+ "https://dev.to/shortsolutions/shipping-a-3d-gladiator-arena-game-in-the-browser-cutting-33-mb-of-arenas-down-to-115-mb-2596": {
+  "zh_title": "在浏览器里发布 3D 角斗场游戏：把 33 MB 竞技场压到 11.5 MB",
+  "zh_oneliner": "罗马角斗士游戏 Sand & Ludus 的团队分享了在 itch.io 浏览器端发布 3D 游戏的优化经验，把竞技场资源从 33 MB 压缩到 11.5 MB 以免玩家等加载流失。",
+  "en_title": "Shipping a 3D Gladiator Arena Game in the Browser: Cutting 33 MB of Arenas Down to 11.5 MB",
+  "en_oneliner": "The team behind Roman gladiator game Sand & Ludus shares how they shipped a 3D game in the browser on itch.io, cutting arena assets from 33 MB to 11.5 MB so players would not abandon the loading bar."
  }
 }
