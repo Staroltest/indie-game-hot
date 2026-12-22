@@ -69724,5 +69724,77 @@
   "zh_oneliner": "加拿大非营利组织 ERA 举办免费的全球浏览器游戏竞赛，征集围绕回收、再利用与电子垃圾主题的原创作品。",
   "en_title": "ERA Launches Global Game Design Challenge to Tackle E-Waste",
   "en_oneliner": "Canadian non-profit ERA is running a free worldwide browser game competition for original entries about recycling, reuse, and e-waste."
+ },
+ "https://www.gcores.com/articles/223851": {
+  "zh_title": "《白色相簿2》视觉强化版正式公布，3月25日登陆Steam及NS",
+  "zh_oneliner": "AQUAPLUS 公布《白色相簿2》视觉强化版，计划 2027 年 3 月 25 日登陆 Steam 与 Nintendo Switch 并推出限定版，Steam 版将首次支持包括简体中文在内的多语言。",
+  "en_title": "White Album 2 Visual Enhancement Edition Announced, Coming to Steam and Nintendo Switch on March 25",
+  "en_oneliner": "AQUAPLUS has announced a visual enhancement edition of White Album 2 for Steam and Nintendo Switch on March 25, 2027, with a limited edition and the series' first multilingual Steam release, including Simplified Chinese."
+ },
+ "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027": {
+  "zh_title": "网易旗下 Destiny: Rising 将于 2027 年 2 月停运",
+  "zh_oneliner": "网易的 Destiny 衍生手游 Destiny: Rising 已宣布将于 2027 年 2 月 21 日停止运营，长线服务游戏的生命周期管理再成行业话题。",
+  "en_title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
+  "en_oneliner": "NetEase's Destiny spin-off mobile game Destiny: Rising will cease operations on February 21, 2027, putting live-service lifecycle management back in the industry spotlight."
+ },
+ "https://www.pocketgamer.biz/the-mobile-mavens-highlights-and-lowlights-of-2026-part-1": {
+  "zh_title": "2026 年手游行业高光与低谷：Mobile Mavens 回顾（上）",
+  "zh_oneliner": "PocketGamer.biz 年终系列邀请手游从业者复盘 2026 年各自经历的高光与低谷时刻。",
+  "en_title": "The Mobile Mavens' highlights and lowlights of 2026 | Part 1",
+  "en_oneliner": "PocketGamer.biz's year-end series asks mobile games professionals to look back on their personal highlights and lowlights of 2026."
+ },
+ "https://80.lv/articles/pok-mon-dream-world-fan-revival-launches-this-christmas": {
+  "zh_title": "《宝可梦梦世界》粉丝复刻项目将于圣诞节上线",
+  "zh_oneliner": "粉丝团队复活了 2014 年关闭的《宝可梦梦世界》，甚至能找回当年滞留在服务中的宝可梦，项目定于圣诞节推出。",
+  "en_title": "Pokémon Dream World Fan Revival Launches This Christmas",
+  "en_oneliner": "A fan team has revived Pokémon Dream World, shut down in 2014, and can even return Pokémon left behind in the service, with launch set for Christmas."
+ },
+ "https://dev.to/kradenlabs/tadc-ss-running-a-tadc-sandbox-server-on-render-or-at-home-45ff": {
+  "zh_title": "TADC-SS：在 Render 或家庭实验室运行 TADC 沙盒服务器",
+  "zh_oneliner": "开发者分享 TADC-SS 的双人世界服务器方案，提供 Render 与家庭实验室两种部署版本，共用同一套 C++ 世界引擎。",
+  "en_title": "TADC-SS: running a TADC Sandbox server on Render or at home",
+  "en_oneliner": "The developer shares TADC-SS, a two-player world server offered in Render and home-lab builds that share the same C++ world engine."
+ },
+ "https://dev.to/knightdarkera/i-shipped-a-mobile-nation-war-mmorpg-made-with-godot-knight-dark-era-5g6p": {
+  "zh_title": "我用 Godot 做了一款手机国战 MMORPG《Knight Dark Era》并已上架",
+  "zh_oneliner": "开发者介绍其用 Godot 打造的免费手机 MMORPG《Knight Dark Era》，已登陆 Android 与 iOS 双平台。",
+  "en_title": "I shipped a mobile nation-war MMORPG made with Godot: Knight Dark Era",
+  "en_oneliner": "A developer introduces Knight Dark Era, a free mobile MMORPG built with Godot and now live on both Android and iOS."
+ },
+ "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark": {
+  "zh_title": "Boyoung 如何用 Unity Spark 把童年记忆做成游戏",
+  "zh_oneliner": "Unity 亚太市场负责人 Boyoung 从未做过游戏，他借助 Unity Spark 把最喜欢的童年电影改编成了可玩的作品。",
+  "en_title": "How Boyoung turned a childhood memory into a game with Unity Spark",
+  "en_oneliner": "Boyoung, Unity's head of APAC marketing, had never made a game before using Unity Spark to turn his favorite childhood movie into one."
+ },
+ "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training": {
+  "zh_title": "Epic 禁止用 Fortnite 训练生成式 AI，尽管自身全面拥抱该技术",
+  "zh_oneliner": "Epic 更新服务条款，明确禁止用其发行的游戏训练生成式 AI 工具与语言模型，与其积极推广 AI 技术的立场形成对照。",
+  "en_title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+  "en_oneliner": "Epic has updated its terms to prohibit training generative AI tools and language models on games it publishes, even as it embraces the technology itself."
+ },
+ "https://www.gameres.com/901203997.html": {
+  "zh_title": "2027开年首作！东方仙诡MMO《七界梦谭》定档1月8日公测",
+  "zh_oneliner": "东方仙诡题材 MMO《七界梦谭》定档 2027 年 1 月 8 日多平台公测，全平台预约量已突破两千万。",
+  "en_title": "First Launch of 2027: Eastern Xian-Gui MMO Seven Realms Dream Tale Sets January 8 Open Beta",
+  "en_oneliner": "The Eastern xian-gui themed MMO Seven Realms Dream Tale will enter open beta across platforms on January 8, 2027, with over 20 million pre-registrations."
+ },
+ "http://www.chuapp.com/article/291864.html": {
+  "zh_title": "触乐夜话：遇见一只“小比噶”",
+  "zh_oneliner": "触乐夜话讲述作者在回家路上偶遇并收养一只小三花猫的日常故事。",
+  "en_title": "Chuapp Night Talk: Meeting a Little Biga",
+  "en_oneliner": "Chuapp's night talk recounts how the author met and adopted a small calico cat on the ride home."
+ },
+ "http://www.chuapp.com/article/291850.html": {
+  "zh_title": "不到40人、3000万成本，当一家AVG团队偏要挑战3D RPG",
+  "zh_oneliner": "触乐专访成都异美科技：不到 40 人的 AVG 团队投入 3000 万成本，跨界挑战 3D RPG《卫青传》。",
+  "en_title": "Under 40 People and a 30-Million-Yuan Budget: An AVG Team Insists on Making a 3D RPG",
+  "en_oneliner": "Chuapp profiles Chengdu Yimei Technology, an AVG team of under 40 people spending 30 million yuan to take on a 3D RPG, Wei Qing Zhuan."
+ },
+ "https://www.nintendolife.com/news/2026/12/the-nintendo-museums-new-zelda-merch-might-be-its-coolest-collection-yet": {
+  "zh_title": "任天堂博物馆新的塞尔达周边或许是其迄今最酷的系列",
+  "zh_oneliner": "任天堂博物馆商店推出新的塞尔达主题周边，被认为是该馆迄今最出色的商品系列之一。",
+  "en_title": "The Nintendo Museum's New Zelda Merch Might Be Its Coolest Collection Yet",
+  "en_oneliner": "The Nintendo Museum shop has a new Zelda merchandise line that may be its coolest collection yet."
  }
 }
