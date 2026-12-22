@@ -69328,5 +69328,65 @@
   "zh_oneliner": "文章反驳游戏开发必须趁早的观念，认为成年后积累的经验与判断力能成为入门者的独特长板。",
   "en_title": "Why Starting Game Dev at 45 Is Actually a Superpower",
   "en_oneliner": "The piece pushes back on the idea that game development must start young, arguing that adult experience and judgment can be a distinctive strength for newcomers."
+ },
+ "https://dev.to/david_gao_04307f5e5d33650/deterministic-no-guess-board-solvers-and-zero-cls-layout-engineering-in-vanilla-js-1bol": {
+  "zh_title": "用原生 JS 做确定性免猜棋盘求解与零 CLS 布局工程",
+  "zh_oneliner": "分享每日浏览器解谜游戏在低端手机与学校 Chromebook 上如何保证棋盘可解、生成够快且布局不抖动。",
+  "en_title": "Deterministic No-Guess Board Solvers and Zero-CLS Layout Engineering in Vanilla JS",
+  "en_oneliner": "How daily browser puzzles can guarantee solvable boards, fast generation, and shift-free layouts on low-end phones and school Chromebooks."
+ },
+ "https://www.gameres.com/901203989.html": {
+  "zh_title": "《叙世沙》核心角色与实机情报公开，海瑟安、赫卡蒂亚等角色亮相",
+  "zh_oneliner": "《叙世沙》首次公开主要角色、世界观美术与策略构筑战斗玩法，并透露后续测试安排。",
+  "en_title": "《叙世沙》 Unveils Its Core Cast and Gameplay Details",
+  "en_oneliner": "The high-fantasy anime-style deck-building RPG 《叙世沙》 makes its debut with its main characters, world art, combat systems, and plans for an upcoming test."
+ },
+ "https://dev.to/shkrelitech/ashborn-scene-foundry-ready-made-3d-scenes-you-can-restyle-instead-of-rebuilding-999-3p7n": {
+  "zh_title": "Ashborn Scene Foundry：可直接换风格的现成 3D 场景包（9.99 美元）",
+  "zh_oneliner": "一套在 Payhip 售卖的预制 3D 环境场景，主打省去从零搭建场景的时间、调整风格就能投入使用。",
+  "en_title": "Ashborn Scene Foundry: ready-made 3D scenes you can restyle instead of rebuilding ($9.99)",
+  "en_oneliner": "A Payhip pack of ready-made 3D environment scenes meant to save days of building from scratch by restyling instead."
+ },
+ "https://dev.to/shkrelitech/spriteframe-animate-a-2d-pixel-character-without-building-the-rig-yourself-119-3jf8": {
+  "zh_title": "Spriteframe：免自建骨骼的 2D 像素角色动画包（1.19 美元）",
+  "zh_oneliner": "面向 2D 项目的像素角色动画素材，让开发者不必逐帧手绘行走循环就能先让角色动起来。",
+  "en_title": "Spriteframe: animate a 2D pixel character without building the rig yourself ($1.19)",
+  "en_oneliner": "Pixel character animation assets for 2D projects, so developers can get a character moving without hand-drawing every walk-cycle frame."
+ },
+ "https://dev.to/frank_manvideo_6288cb2f1/tired-of-3gb-mobile-football-games-play-these-5-free-browser-soccer-games-no-download-4m8h": {
+  "zh_title": "受够 3GB 的手机足球游戏？5 款免下载的免费浏览器足球游戏",
+  "zh_oneliner": "盘点五款无需安装、打开浏览器就能玩的免费足球游戏，避开大体积与付费墙。",
+  "en_title": "Tired of 3GB Mobile Football Games? Play These 5 Free Browser Soccer Games (No Download)",
+  "en_oneliner": "Five free soccer games that run in the browser with no install, avoiding huge downloads and paywalls."
+ },
+ "https://dev.to/shkrelitech/game-jam-toolbox-2d-and-3d-starter-assets-that-skip-week-one-of-your-jam-project-29o6": {
+  "zh_title": "Game Jam Toolbox：跳过 Jam 第一周的 2D 与 3D 起步素材",
+  "zh_oneliner": "一套为游戏 Jam 准备的起步素材包，减少找占位精灵和粗模的时间，把工夫花在玩法本身。",
+  "en_title": "Game Jam Toolbox: 2D and 3D starter assets that skip week one of your jam project",
+  "en_oneliner": "A starter asset pack for game jams that cuts time spent hunting placeholder sprites and blockout meshes so the focus stays on the game idea."
+ },
+ "https://dev.to/vannonart/die-queue-bekommt-keinen-gluhwein-77l": {
+  "zh_title": "队列喝不到热红酒了",
+  "zh_oneliner": "一篇圣诞前夕的开发日志：节日临近，工厂题材项目仍在赶 Alpha 0.0.1 版本。",
+  "en_title": "The Queue Gets No Mulled Wine",
+  "en_oneliner": "A pre-Christmas devlog on pushing a factory game's Alpha 0.0.1 build while the holidays approach."
+ },
+ "https://dev.to/puzzlepost/constraint-puzzles-are-just-logic-with-better-costumes-4ic2": {
+  "zh_title": "约束类解谜，不过是穿了更好看外衣的逻辑",
+  "zh_oneliner": "从一款放猫解谜谈起，作者认为这类游戏的真髓在于每一步放置都在删减可能性。",
+  "en_title": "Constraint Puzzles Are Just Logic With Better Costumes",
+  "en_oneliner": "Using a cat-placement puzzle as an example, the author argues constraint puzzles are really about how each placement eliminates possibilities."
+ },
+ "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns": {
+  "zh_title": "GTA 6 创下美国史上最大游戏发售纪录，Zelda 新作居第二、DK Bananza 回榜",
+  "zh_oneliner": "美国 11 月游戏销量榜出炉，GTA 6 登顶并刷新发售纪录，任天堂两款作品紧随其后。",
+  "en_title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+  "en_oneliner": "US November sales charts put GTA 6 on top with a record launch, followed by the new Zelda and Donkey Kong Bananza returning to the chart."
+ },
+ "https://gamedev.net/blogs/entry/2298880-casecraft-building-a-browser-detective-game-mystery-story-studio": {
+  "zh_title": "CaseCraft——打造浏览器侦探游戏与悬疑故事创作工具",
+  "zh_oneliner": "一款可在浏览器里直接玩的侦探审讯游戏，附带悬疑故事创作工作室，跳出了静态分支叙事的做法。",
+  "en_title": "CaseCraft — Building a Browser Detective Game & Mystery Story Studio",
+  "en_oneliner": "A browser-based detective interrogation game with a mystery story authoring studio, moving beyond static branching narratives."
  }
 }
