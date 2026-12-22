@@ -69028,5 +69028,77 @@
   "zh_oneliner": "作者复盘让自己的编程智能体在 battle.training 坦克竞技场中对战的经历，总结从失利中改进策略的经验，文中注明为付费推广内容。",
   "en_title": "I Pointed My Coding Agent at a Tank Arena: What battle.training Taught Me About Losing Less",
   "en_oneliner": "The author recounts pointing a coding agent at the battle.training tank arena and what losing there taught about improving strategy, in a disclosed paid placement."
+ },
+ "https://www.gcores.com/articles/223817": {
+  "zh_title": "双人联机卡牌游戏《友尽大冒险》免费更新「冬日闹翻天」即将上线",
+  "zh_oneliner": "合作卡组构筑游戏《友尽大冒险》推出免费冬季更新，支持线上、本地与远程同乐联机。",
+  "en_title": "Two-player card game Friendship-Ending Adventure gets free Winter update",
+  "en_oneliner": "The co-op deckbuilder Friendship-Ending Adventure adds a free winter update with online, local and Remote Play Together support."
+ },
+ "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0": {
+  "zh_title": "《Avatar Legends》格斗游戏 5.0 补丁加入 Switch 2 跨平台联机",
+  "zh_oneliner": "该格斗游戏的 5.0 更新为 Switch 2 版带来跨平台对战等内容，Tagah 限时免费领取。",
+  "en_title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
+  "en_oneliner": "Patch 5.0 brings crossplay and more to the Switch 2 version of the Avatar Legends fighting game, with Tagah free for a limited time."
+ },
+ "https://www.gcores.com/articles/223820": {
+  "zh_title": "独立开发者称遭AI“20分钟克隆”五年心血，宣布将离开游戏行业",
+  "zh_oneliner": "开发者 Rozz Games 称其五年打造的赛车游戏被用 ChatGPT 快速克隆并公开，决定退出行业。",
+  "en_title": "Indie developer quits after AI allegedly clones five years of work in 20 minutes",
+  "en_oneliner": "Rozz Games says its five-year racing project was quickly cloned with ChatGPT and posted publicly, prompting the developer to leave the industry."
+ },
+ "http://www.gamelook.com.cn/2026/12/609132": {
+  "zh_title": "游戏大厂招聘数据：新人岗减20%，程序员仅增4%，美术策划减2%，HR岗减29%",
+  "zh_oneliner": "大厂招聘数据显示新人岗位明显收缩，程序岗位小幅增长，美术策划与 HR 岗位减少。",
+  "en_title": "Major game studios hiring data: entry roles down 20%, programmers up 4%, art and design down 2%, HR down 29%",
+  "en_oneliner": "Hiring data from major studios shows entry-level roles shrinking sharply, programming up slightly, and art, design and HR roles declining."
+ },
+ "https://dev.to/_ed179994b6c24a61b5e3db/how-to-test-a-puzzle-hint-when-the-player-takes-a-different-route-80l": {
+  "zh_title": "玩家走了另一条解法时，谜题提示该怎么测",
+  "zh_oneliner": "文章以单词阶梯为例，讨论提示系统如何适配玩家选择的不同解题路径。",
+  "en_title": "How to test a puzzle hint when the player takes a different route",
+  "en_oneliner": "Using a word-ladder example, the post examines how hint systems should adapt when players choose a different solution path."
+ },
+ "https://blog.lumiogames.cn/posts/gpt-ada-opus-56.html": {
+  "zh_title": "GPT-Ada 和 Claude Opus 5.6 同一天发了，附官方中文纯享版视频",
+  "zh_oneliner": "文章对比同日发布的 GPT-Ada 与 Claude Opus 5.6 等模型的跑分、定价与相关活动规则。",
+  "en_title": "GPT-Ada and Claude Opus 5.6 launched on the same day, with official Chinese videos",
+  "en_oneliner": "A roundup comparing the same-day GPT-Ada and Claude Opus 5.6 releases, covering benchmarks, pricing and related offers."
+ },
+ "https://www.gameres.com/901203984.html": {
+  "zh_title": "登顶全球畅销榜背后，暴雪老兵都没做成的事，让旁人摘了果子？",
+  "zh_oneliner": "拟真 RTS《Defilade》抢先体验首日登顶 Steam 全球畅销榜，也暴露出攻防平衡等问题。",
+  "en_title": "Behind a global bestseller chart-topper: what Blizzard veterans could not pull off, someone else did",
+  "en_oneliner": "Realistic RTS Defilade topped Steam's global chart on its Early Access launch day, while raising questions about attack-defense balance."
+ },
+ "https://dev.to/dalgiskdev/sketchbump-a-draw-a-line-physics-puzzle-in-plain-javascript-3j44": {
+  "zh_title": "Sketchbump：一款用原生 JavaScript 做的画线物理谜题",
+  "zh_oneliner": "这款浏览器小游戏让玩家用有限墨水画线，帮助两个小球相遇。",
+  "en_title": "Sketchbump: a draw-a-line physics puzzle in plain JavaScript",
+  "en_oneliner": "This small browser game asks players to draw with limited ink to bring two balls together."
+ },
+ "https://www.gcores.com/articles/223816": {
+  "zh_title": "《拉莱耶的重生》将于27年1月14日发售",
+  "zh_oneliner": "第一人称生存恐怖游戏《拉莱耶的重生》定档 2027 年 1 月 14 日，主打钩爪移动与洛夫克拉夫特式深海都市。",
+  "en_title": "Rebirth of R'lyeh launches on January 14, 2027",
+  "en_oneliner": "The first-person survival horror game Rebirth of R'lyeh is set for January 14, 2027, featuring grappling traversal and a Lovecraftian undersea city."
+ },
+ "https://dev.to/metadream/i-bundled-6-idle-games-into-one-offline-app-with-no-ads-heres-why-57le": {
+  "zh_title": "我把 6 款放置游戏打包成一个无广告离线应用，原因在这里",
+  "zh_oneliner": "开发者尝试把六款放置游戏做成一次性付费、完全离线且无广告内购的合集应用。",
+  "en_title": "I bundled 6 idle games into one offline app with no ads. Here's why.",
+  "en_oneliner": "A developer experiments with bundling six idle games into a single premium, fully offline app with no ads or in-app purchases."
+ },
+ "https://dev.to/fiftytrip/building-a-zero-login-daily-us-trivia-game-with-pointless-style-rarity-scoring-1kpg": {
+  "zh_title": "做一款免登录的每日美国冷知识游戏，带 Pointless 式稀有度计分",
+  "zh_oneliner": "Fifty 是一款免注册的每日问答游戏，每天七题限时作答，进度保存在本地。",
+  "en_title": "Building a zero-login daily US trivia game with Pointless-style rarity scoring",
+  "en_oneliner": "Fifty is a no-signup daily trivia game with seven timed questions a day and progress saved locally."
+ },
+ "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update": {
+  "zh_title": "《神界：原罪2》惊喜更新加入跨世代联机",
+  "zh_oneliner": "Larian 为《神界：原罪2》加入 Switch 与 Switch 2 之间的跨世代多人联机。",
+  "en_title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
+  "en_oneliner": "Larian has added cross-generation multiplayer between Switch and Switch 2 to Divinity: Original Sin 2."
  }
 }
