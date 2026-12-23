@@ -71644,5 +71644,59 @@
   "zh_oneliner": "Dardo Studios 收购老牌游戏美术社区 Polycount 并以 Discourse 平台重新上线，交易金额未披露。",
   "en_title": "Dardo Studios acquires game art community Polycount",
   "en_oneliner": "Dardo Studios has acquired veteran game art community Polycount and relaunched it on Discourse, with financial terms undisclosed."
+ },
+ "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs": {
+  "zh_title": "《The Blood of Dawnwalker》动荡而精巧的吸血鬼世界，让它成为 2026 年最具可塑性的 RPG 之一",
+  "zh_oneliner": "文章回顾这款吸血鬼 RPG 如何靠昼夜状态与抉择牵动的世界设计，给玩家留下大量改写局势的空间。",
+  "en_title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
+  "en_oneliner": "A look at how this vampire RPG uses day-night states and choice-driven world design to give players wide room to reshape events."
+ },
+ "https://dev.to/snugpoly/why-does-my-roblox-fade-loop-stop-at-095-instead-of-1-e9c": {
+  "zh_title": "为什么我的 Roblox 淡出循环停在 0.95 而不是 1？",
+  "zh_oneliner": "一次浮点步进排查：透明度循环少走最后一步却不报错，问题出在增量累积的精度上。",
+  "en_title": "Why does my Roblox fade loop stop at 0.95 instead of 1?",
+  "en_oneliner": "A floating-point step-size debugging case: the transparency loop stops one step early with no error, thanks to accumulated increment precision."
+ },
+ "https://dev.to/testers_hub/game-performance-testing-fps-frame-time-and-heat-5cpg": {
+  "zh_title": "游戏性能测试：FPS、帧时间与发热",
+  "zh_oneliner": "一套可在每个版本重复执行的真机测试流程，用帧时间和温度变化判断手机端表现是否稳定。",
+  "en_title": "Game Performance Testing: FPS, Frame Time and Heat",
+  "en_oneliner": "A repeatable real-device testing routine for every build, using frame time and temperature changes to judge mobile stability."
+ },
+ "https://dev.to/kielltampubolon/signal-weave-a-two-player-memory-relay-where-learning-the-deck-doesnt-help-234e": {
+  "zh_title": "Signal Weave：一款背下牌面也没用的双人记忆接力游戏",
+  "zh_oneliner": "作者介绍黑客松作品 Signal Weave: Twin Tails，两名玩家共用一块屏幕轮流记忆与传递信号。",
+  "en_title": "Signal Weave: a two-player memory relay where learning the deck doesn't help",
+  "en_oneliner": "The author introduces hackathon entry Signal Weave: Twin Tails, where two players share one screen taking turns remembering and relaying signals."
+ },
+ "https://www.pocketgamer.biz/pgc-london-2027-the-ai-gamechangers-summit-seminars": {
+  "zh_title": "PGC London 2027：AI Gamechangers Summit 专题议程公布",
+  "zh_oneliner": "Pocket Gamer Connects London 将于 2027 年 1 月 18 至 19 日举行，其中 AI 专题峰会聚焦 AI 在游戏业的实际应用。",
+  "en_title": "PGC London 2027: The AI Gamechangers Summit seminars",
+  "en_oneliner": "Pocket Gamer Connects London returns on January 18-19, 2027, with an AI summit track focused on practical AI use in games."
+ },
+ "https://dev.to/type33dev/configuring-worldguard-regions-luckperms-ranks-for-paper-1204-pvp-servers-2i3a": {
+  "zh_title": "为 Paper 1.20.4 PvP 服务器配置 WorldGuard 区域与 LuckPerms 权限组",
+  "zh_oneliner": "教程梳理 Minecraft PvP 服务器的区域旗标与权限树配置，避免出生点受伤、安全区掉物等开服事故。",
+  "en_title": "Configuring WorldGuard Regions & LuckPerms Ranks for Paper 1.20.4 PvP Servers",
+  "en_oneliner": "A guide to region flags and permission trees for Minecraft PvP servers, avoiding launch-day issues like spawn damage and item drops in safe zones."
+ },
+ "https://80.lv/articles/creating-stylized-3d-fan-art-of-mystique-in-blender": {
+  "zh_title": "用 Blender 制作风格化 3D 版魔形女同人作品",
+  "zh_oneliner": "Paulina Perez 分享把漫画版魔形女做成 3D 的全过程，并演示她在 Blender 里搭建的程序化描边系统。",
+  "en_title": "Creating Stylized 3D Fan Art Of Mystique In Blender",
+  "en_oneliner": "Paulina Perez walks through turning the comic-book Mystique into 3D, including the procedural outline system she built in Blender."
+ },
+ "https://dev.to/ufooai/you-edit-a-game-by-drawing-on-it-and-that-changes-the-prompt-1ikm": {
+  "zh_title": "在游戏画面上直接涂改，提示词也随之改变",
+  "zh_oneliner": "Google Labs 的实验工具 Pillowfort 让你从一句话、草图或他人作品出发，用 AI 生成可玩的 2D 与 3D 游戏并涂改迭代。",
+  "en_title": "You edit a game by drawing on it, and that changes the prompt",
+  "en_oneliner": "Google Labs' experimental Pillowfort lets you generate playable 2D and 3D games with AI from a sentence, a sketch, or someone else's work, then iterate by drawing on them."
+ },
+ "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027": {
+  "zh_title": "《Mortal Shell 2》销量突破一百万，发行商称这一里程碑令人倍感回报",
+  "zh_oneliner": "Playstack 宣布这款 8 月登陆 PC 与主机平台的硬派动作 RPG 已卖出一百万份。",
+  "en_title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
+  "en_oneliner": "Playstack announced that the punishing action RPG, released in August on PC and consoles, has sold one million copies."
  }
 }
