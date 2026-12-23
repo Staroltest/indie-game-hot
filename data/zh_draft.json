@@ -72160,5 +72160,47 @@
   "zh_oneliner": "Ryan King Art 演示用 Blender 建模三辆低多边形载具的流程，适合想快速补齐游戏载具资产的开发者参考。",
   "en_title": "Create Low Poly Vehicles",
   "en_oneliner": "Ryan King Art demonstrates modelling three low-poly vehicles in Blender, a handy reference for developers who need vehicle assets fast."
+ },
+ "https://dev.to/dlecentral/building-a-1v1-world-trivia-game-with-weighted-country-elo-so-big-countries-dont-win-3eb4": {
+  "zh_title": "用加权国家 Elo 做 1v1 世界问答游戏，避免大国靠人口自动获胜",
+  "zh_oneliner": "作者分享如何用加权 Elo 修正国家对战排行榜，让小国玩家也能靠答题实力竞争，而不是被总分和游玩量淹没。",
+  "en_title": "Building a 1v1 World Trivia Game with Weighted Country Elo (So Big Countries Don't Win Automatically)",
+  "en_oneliner": "The author shows how weighted Elo can fix country-versus-country leaderboards so smaller nations compete on quiz skill instead of total points and play volume."
+ },
+ "https://80.lv/articles/generate-procedural-fractures-in-blender-with-this-free-tool": {
+  "zh_title": "用这款免费工具在 Blender 里生成程序化裂纹",
+  "zh_oneliner": "Jolan Huijskes 的程序化裂纹工具正式发布，可在 Blender 中快速生成破碎效果，适合做环境破坏与资产细节。",
+  "en_title": "Generate Procedural Fractures In Blender With This Free Tool",
+  "en_oneliner": "Jolan Huijskes has released a free Blender tool for generating procedural fractures, handy for destruction effects and asset detail."
+ },
+ "https://dev.to/andystanly/modeling-spec-comparison-matrices-for-unreleased-aaa-games-without-stale-benchmarks-4l37": {
+  "zh_title": "为未发售 AAA 游戏建模配置对比矩阵，避免基准数据过期",
+  "zh_oneliner": "文章讨论在官方 PC 配置尚未公布时，如何设计硬件需求对比工具的数据模型，避免把未确认规格写死导致信息失效。",
+  "en_title": "Modeling Spec Comparison Matrices for Unreleased AAA Games Without Stale Benchmarks",
+  "en_oneliner": "This post explores how to model hardware-requirement comparisons for unreleased AAA games without hard-coding unconfirmed specs that quickly go stale."
+ },
+ "https://dev.to/husband_sk/the-offline-reward-is-the-first-screen-a-returning-player-reads-what-should-it-say-1pn": {
+  "zh_title": "离线奖励是回归玩家看到的第一屏，它该说什么？",
+  "zh_oneliner": "一位独立开发者复盘放置游戏的回归界面设计，思考如何用一屏清楚交代玩家离线期间的收益与进展。",
+  "en_title": "The offline reward is the first screen a returning player reads. What should it say?",
+  "en_oneliner": "A solo developer reflects on designing an idle game's return screen so it clearly sums up offline earnings and progress at a glance."
+ },
+ "https://dev.to/claravance/why-standard-anagram-solver-algorithms-fail-in-real-projects-8en": {
+  "zh_title": "为什么标准字谜求解算法在真实项目里会失效",
+  "zh_oneliner": "文章剖析带通配符的字谜求解为何会让 JavaScript 主线程卡顿，并给出更适合真实应用的优化思路。",
+  "en_title": "Why Standard Anagram Solver Algorithms Fail in Real Projects",
+  "en_oneliner": "This article explains why anagram solvers with wildcards can lock up a JavaScript main thread and how to make them practical in real projects."
+ },
+ "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at": {
+  "zh_title": "马斯克说今年年底前要做出一款“出色的 AI 生成游戏”，现在到哪一步了？",
+  "zh_oneliner": "PC Gamer 追问马斯克此前关于 AI 生成游戏的承诺，盘点今年 AI 游戏的实际进展与落差。",
+  "en_title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+  "en_oneliner": "PC Gamer checks in on Elon Musk's promise of a great AI-generated game by year's end and weighs the hype against actual progress."
+ },
+ "https://dev.to/flikgai/how-bad-wolf-ai-built-a-village-in-a-day-claude-writes-code-tools-and-docs-29mn": {
+  "zh_title": "Bad Wolf AI 如何一天建起一座村庄：Claude 写代码、工具与文档",
+  "zh_oneliner": "Bad Wolf AI 分享其 Prompt to Play 参赛作品的开发记录，展示如何借助 Claude 在一天内搭建村庄场景及配套工具文档。",
+  "en_title": "How Bad Wolf AI built a village in a day: Claude writes code, tools, and docs",
+  "en_oneliner": "Bad Wolf AI shares a day-one build log for its Prompt to Play jam entry, showing how Claude helped create a village plus its tools and docs."
  }
 }
