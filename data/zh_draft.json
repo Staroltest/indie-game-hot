@@ -72400,5 +72400,23 @@
   "zh_oneliner": "AI and Games 公布其 2026 年度喜爱游戏榜单的上半部分，从游戏 AI 视角盘点今年值得关注的作品。",
   "en_title": "AI and Games GOTY 2026: Part I",
   "en_oneliner": "AI and Games shares the first half of its favourite games of 2026, looking at the year's notable titles through a game AI lens."
+ },
+ "https://castle-engine.io/wp/2026/12/23/recording-coderage-editor-improvements": {
+  "zh_title": "CodeRage 2026 演讲录像《不用 AI 也能用 Castle Game Engine 做酷东西》与编辑器改进：深色模式、文件列表排序与图标、Niri 修复",
+  "zh_oneliner": "Castle Game Engine 发布 CodeRage 2026 演讲录像，并为编辑器带来深色模式、文件列表排序与图标以及 Niri 环境下的修复。",
+  "en_title": "Recording from our CodeRage 2026 presentation “Doing cool things with Castle Game Engine without AI”, editor improvements: dark mode, files list sorting/icons, Niri fix",
+  "en_oneliner": "Castle Game Engine shares its CodeRage 2026 talk recording alongside editor updates including dark mode, file list sorting and icons, and a fix for Niri."
+ },
+ "https://aftermath.site/warframe-game-of-the-year-2026": {
+  "zh_title": "我 2026 年的年度游戏是《Warframe》，因为这基本是我今年唯一玩的游戏",
+  "zh_oneliner": "作者讲述《Warframe》与生活如何让自己变成只玩一款游戏的玩家，并把它选为 2026 年的年度游戏。",
+  "en_title": "My 2026 GOTY Is Warframe, Because It's Pretty Much The Only Thing I Played This Year",
+  "en_oneliner": "The author explains how Warframe and life turned them into a single-game player, making it their game of the year for 2026."
+ },
+ "https://dev.to/kocodex/building-a-sub-2ms-unique-solution-number-sums-generator-solver-in-pure-typescript-zero-backend-1bl6": {
+  "zh_title": "用纯 TypeScript 构建 2 毫秒内生成唯一解的 Number Sums 生成器与求解器（零后端）",
+  "zh_oneliner": "本文介绍如何用纯 TypeScript 在浏览器端快速生成并求解唯一解的 Number Sums 逻辑谜题，避免随机棋盘带来的多解问题。",
+  "en_title": "Building a Sub-2ms Unique-Solution Number Sums Generator & Solver in Pure TypeScript (Zero Backend)",
+  "en_oneliner": "A walkthrough of building a pure TypeScript Number Sums generator and solver that produces unique-solution puzzles in the browser without a backend."
  }
 }
