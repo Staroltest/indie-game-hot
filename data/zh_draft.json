@@ -71938,5 +71938,59 @@
   "zh_oneliner": "前《守望先锋》职业选手、现人气主播 xQc 在直播中当众用 AI 复刻一款独立游戏，招致玩家与开发者批评。",
   "en_title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
   "en_oneliner": "Former Overwatch pro turned popular streamer xQc drew criticism from players and developers after AI-cloning an indie game live on camera."
+ },
+ "https://dev.to/inkandchoice/what-a-year-of-model-price-drops-did-to-our-games-unit-economics-4a4n": {
+  "zh_title": "一年模型降价，如何改变了我们游戏的单位经济模型",
+  "zh_oneliner": "开发者复盘互动小说应用的成本账：每个玩家回合都要实时调用大模型，模型降价后，原本算不过来的单用户成本开始变得可行。",
+  "en_title": "What a year of model price drops did to our game's unit economics",
+  "en_oneliner": "A developer revisits the cost math of an interactive fiction app where every player turn is a live LLM call, and finds falling model prices have made previously impossible per-user costs viable."
+ },
+ "https://80.lv/articles/civilization-meets-slay-the-spire-in-deckterra-now-in-early-access": {
+  "zh_title": "文明遇上杀戮尖塔，DeckTerra 已开启抢先体验",
+  "zh_oneliner": "独立开发者 Murray Smith 的新作把帝国建造与卡牌构筑拼在一起，现已在 Steam 开启抢先体验。",
+  "en_title": "Civilization Meets Slay the Spire in DeckTerra, Now in Early Access",
+  "en_oneliner": "Solo developer Murray Smith's new game combines empire building with deckbuilding and is now in Early Access on Steam."
+ },
+ "https://dev.to/godbasin/i-built-two-ios-games-about-my-cat-what-happens-when-you-lift-a-finger-1ia4": {
+  "zh_title": "我做了两款关于自家猫的 iOS 游戏：手指一抬会发生什么",
+  "zh_oneliner": "开发者以自家猫为灵感做了两款小游戏，一款讲下班前偷偷溜过老板，一款能花五分钟捏猫尾巴的形状。",
+  "en_title": "I built two iOS games about my cat. What happens when you lift a finger?",
+  "en_oneliner": "Inspired by their own cat, a developer made two small games: one about sneaking past the boss before clocking out, and one where you can spend five minutes shaping a cat's tail."
+ },
+ "https://80.lv/articles/battle-ancient-horrors-in-a-cursed-castle-in-this-elden-ring-like-atmospheric-jrpg": {
+  "zh_title": "在受诅咒的城堡里迎战远古恐怖：一款类艾尔登法环氛围的 JRPG",
+  "zh_oneliner": "Dark Petition 把舞台设在生与死之间的阴郁世界，玩家要在受诅咒的城堡中对抗古老的恐怖。",
+  "en_title": "Battle Ancient Horrors in a Cursed Castle in This Elden Ring-Like Atmospheric JRPG",
+  "en_oneliner": "Dark Petition is set in a gloomy world between life and death, where players face ancient horrors inside a cursed castle."
+ },
+ "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now": {
+  "zh_title": "Steam 现在就像一座条形购物中心了",
+  "zh_oneliner": "一篇观点文吐槽如今的 Steam 商店体验，称它越来越像一排千篇一律的临街商铺。",
+  "en_title": "Steam is a strip mall now",
+  "en_oneliner": "An opinion piece argues that browsing the Steam store today feels increasingly like walking past a row of generic storefronts."
+ },
+ "https://dev.to/wsceqjfrmiyb/why-global-bloom-ruins-2d-pixel-art-explosions-in-godot-4-and-how-separated-emission-sheets-beat-1egf": {
+  "zh_title": "为什么全局泛光会毁掉 Godot 4 的 2D 像素爆炸效果，以及分离式发光贴图如何修复",
+  "zh_oneliner": "教程拆解 Godot 4 中 WorldEnvironment Glow 让像素画面发糊的原因，并给出用分离式发光贴图配合节拍信号的修复做法。",
+  "en_title": "Why Global Bloom Ruins 2D Pixel Art Explosions in Godot 4 (and How Separated Emission Sheets + Beat Signals Fix It)",
+  "en_oneliner": "A tutorial explains why Godot 4's WorldEnvironment Glow muddies pixel art and shows how separated emission sheets with beat signals fix it."
+ },
+ "https://dev.to/darrellbest/godot-4-stealth-and-guard-detection-system-vision-cones-sound-radii-alert-state-machines-and-eh1": {
+  "zh_title": "Godot 4 潜行与守卫感知系统：视野锥、声音半径、警戒状态机与安保激光",
+  "zh_oneliner": "教程搭建一套守卫感知系统，让潜行游戏的发现判定更公平，避免守卫隔墙识人或无条件锁定玩家位置。",
+  "en_title": "Godot 4 Stealth and Guard Detection System: Vision Cones, Sound Radii, Alert State Machines, and Security Lasers",
+  "en_oneliner": "A tutorial builds a guard detection system that makes stealth feel fair, avoiding guards who spot players through walls or always know where they ran."
+ },
+ "https://dev.to/husband_sk/one-tap-on-max-can-spend-every-coin-on-attack-should-the-game-warn-you-50o6": {
+  "zh_title": "点一下 Max 就能把所有金币砸在攻击上，游戏该不该给出警告",
+  "zh_oneliner": "独立开发者复盘武侠放置 RPG 的属性加点界面，讨论一键拉满可能花光资源时是否需要二次确认。",
+  "en_title": "One tap on Max can spend every coin on attack. Should the game warn you?",
+  "en_oneliner": "A solo developer revisits the stat allocation screen of a martial arts idle RPG and asks whether a Max button that can spend every coin needs a warning."
+ },
+ "https://80.lv/articles/understanding-2d-3d-storyboarding-workflow-in-blender": {
+  "zh_title": "理解 Blender 中的 2D 与 3D 分镜工作流",
+  "zh_oneliner": "文章梳理 Blender 分镜工具的现状与艺术家实际用法，并展望其后续规划。",
+  "en_title": "Understanding 2D & 3D Storyboarding Workflow In Blender",
+  "en_oneliner": "A look at the current state of Blender's storyboarding tools, how artists use them, and what is planned next."
  }
 }
