@@ -71290,5 +71290,23 @@
   "zh_oneliner": "文章梳理 Android 游戏 Mod 改变外观、操作与玩法的原理，并讨论兼容性、性能影响和安全测试的基本方法。",
   "en_title": "How Android Game Mods Work: Compatibility, Performance, and Safe Testing",
   "en_oneliner": "The article explains how Android game mods change looks, controls and gameplay, and covers the basics of compatibility, performance impact and safe testing."
+ },
+ "https://80.lv/articles/decorate-cars-in-this-upcoming-indie-wrapping-shop-sim": {
+  "zh_title": "独立贴膜店模拟游戏《Wrap It Up》让你亲手给汽车做装饰",
+  "zh_oneliner": "比利时工作室 AlterEyes 的汽车贴膜店模拟游戏计划 2027 年登陆 PC，玩法围绕为车辆设计和施工装饰贴膜展开。",
+  "en_title": "Decorate Cars in This Upcoming Indie Wrapping Shop Sim",
+  "en_oneliner": "Belgian studio AlterEyes plans to bring its car-wrapping shop simulator to PC in 2027, built around designing and applying vehicle wraps."
+ },
+ "https://dev.to/olivia_emma_6783dd247faa1/porting-a-game-the-late-build-failures-you-can-catch-early-5gei": {
+  "zh_title": "移植游戏时，哪些后期构建失败其实可以提前发现",
+  "zh_oneliner": "文章从工程角度提醒，移植不是简单复制，而是要面对新的 SDK 版本、内存上限、输入方式、存档规则与平台认证要求，越早验证越能避免临近交付才爆雷。",
+  "en_title": "Porting a Game? The Late Build Failures You Can Catch Early",
+  "en_oneliner": "From an engineering perspective, a port is not a copy job but a new target with its own SDK versions, memory limits, input model, save rules and certification demands, so validating early prevents late-stage build failures."
+ },
+ "https://dev.to/copyscreentext/copying-text-from-game-engines-shader-logs-and-3d-viewport-overlays-on-macos-15-and-windows-11-4bba": {
+  "zh_title": "在 macOS 15 与 Windows 11 上复制游戏引擎、着色器日志和 3D 视口浮层里的文字",
+  "zh_oneliner": "文章讨论游戏与实时图形开发中大量关键文字只存在于无法选中的像素里，包括 Unity、Unreal 视口浮层中的着色器报错，并介绍如何把这些文字提取出来。",
+  "en_title": "Copying Text from Game Engines, Shader Logs, and 3D Viewport Overlays on macOS 15 and Windows 11",
+  "en_oneliner": "The post looks at how much critical text in game and real-time graphics work lives only in unselectable pixels, such as shader errors in Unity or Unreal viewport overlays, and how to extract it."
  }
 }
