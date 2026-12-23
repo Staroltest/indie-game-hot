@@ -71260,5 +71260,35 @@
   "zh_oneliner": "作者介绍 BuildCraft 的免费种子地图如何用 Web Workers 在浏览器端生成真实的 Minecraft 地形、村庄与纹理，全程无需服务器。",
   "en_title": "I made Minecraft's world generation run in the browser",
   "en_oneliner": "How BuildCraft's free seed map generates real Minecraft terrain, villages, and textures in Web Workers in the browser, with no server."
+ },
+ "https://dev.to/karan_pandey/teaching-minecraft-redstone-with-a-tiny-simulator-instead-of-text-3cnb": {
+  "zh_title": "用微型模拟器代替文字来教 Minecraft 红石",
+  "zh_oneliner": "作者做了一个小型交互模拟器，让玩家动手摆红石电路来理解其电子逻辑，而不是只看图文教程。",
+  "en_title": "Teaching Minecraft redstone with a tiny simulator instead of text",
+  "en_oneliner": "The author built a small interactive simulator so players can learn redstone's electronics logic by placing circuits themselves instead of only reading text guides."
+ },
+ "https://dev.to/junhaitools/building-fast-zero-signup-browser-planners-and-audio-tools-with-vanilla-web-apis-1ael": {
+  "zh_title": "用原生 Web API 打造快速、免注册的浏览器计划与音频工具",
+  "zh_oneliner": "作者分享用原生 Web API 做一系列单功能浏览器工具的经验，主打即开即用、无需登录、计算都在本地完成。",
+  "en_title": "Building Fast, Zero-Signup Browser Planners and Audio Tools with Vanilla Web APIs",
+  "en_oneliner": "The author shares how they built a set of single-purpose browser tools with vanilla Web APIs that load instantly, need no login, and compute everything client-side."
+ },
+ "https://dev.to/nabendu82/how-i-got-a-4500-stone-castle-to-collapse-in-the-browser-with-threejs-and-rapier-939": {
+  "zh_title": "如何让一座 4500 块石头的城堡在浏览器里倒塌：Three.js 与 Rapier 实践",
+  "zh_oneliner": "一款浏览器攻城游戏让城墙的每块石头都成为独立物理体，作者复盘了用 Three.js 与 Rapier 让大城堡可被投石机轰塌的做法。",
+  "en_title": "How I got a 4,500-stone castle to collapse in the browser with Three.js and Rapier",
+  "en_oneliner": "In a browser siege game where every wall stone is its own physics body, the author recounts using Three.js and Rapier to make a huge castle collapsible by catapult."
+ },
+ "https://dev.to/gta_sa/why-gta-vi-has-no-pc-announcement-yet-a-developer-minded-reading-nop": {
+  "zh_title": "GTA VI 为何迟迟没有 PC 版消息：从开发者角度看",
+  "zh_oneliner": "文章从开发角度分析 Rockstar 先发主机版的考量，认为缩小测试矩阵是 PC 版暂未公布的合理解释之一。",
+  "en_title": "Why GTA VI Has No PC Announcement Yet: A Developer-Minded Reading",
+  "en_oneliner": "The article looks at Rockstar's console-first approach from a developer's perspective, suggesting a smaller test matrix helps explain the missing PC announcement."
+ },
+ "https://dev.to/superbearadvapk/how-android-game-mods-work-compatibility-performance-and-safe-testing-1cfd": {
+  "zh_title": "Android 游戏 Mod 是如何工作的：兼容性、性能与安全测试",
+  "zh_oneliner": "文章梳理 Android 游戏 Mod 改变外观、操作与玩法的原理，并讨论兼容性、性能影响和安全测试的基本方法。",
+  "en_title": "How Android Game Mods Work: Compatibility, Performance, and Safe Testing",
+  "en_oneliner": "The article explains how Android game mods change looks, controls and gameplay, and covers the basics of compatibility, performance impact and safe testing."
  }
 }
