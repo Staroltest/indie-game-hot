@@ -71476,5 +71476,41 @@
   "zh_oneliner": "开发者 Corey 记录用 Codex 与 AI 协作开发 Unity 科幻 Roguelite《Zero Attrition》的过程，是 AI 辅助独立开发的实操复盘。",
   "en_title": "Building Zero Attrition: My Journey with Codex and AI",
   "en_oneliner": "Developer Corey documents building the Unity sci-fi roguelite Zero Attrition with Codex and AI assistance, a practical log of AI-assisted indie development."
+ },
+ "https://dev.to/bacchusor/ysmerra-3d-devlog-14-december-to-20-december-2026-j1o": {
+  "zh_title": "Ysmerra 3D 开发日志：2026 年 12 月 14 日至 20 日",
+  "zh_oneliner": "本周日志记录了四个职业的天赋树、角色面板与履历系统，以及会跟随并协同作战的伙伴 AI 的进展。",
+  "en_title": "Ysmerra 3D devlog: 14 December to 20 December 2026",
+  "en_oneliner": "This week's log covers talent trees for four classes, a character sheet and history record, and a companion that follows its owner and fights alongside them."
+ },
+ "https://dev.to/ancer/designing-for-64-mb-building-a-game-launcher-for-a-2008-handheld-d9b": {
+  "zh_title": "为 64 MB 内存而设计：给 2008 年掌机做游戏启动器",
+  "zh_oneliner": "作者分享在 PSP 有限内存下开发免费启动器 RetroAncer 的取舍，用统一游戏库管理 PSP、PS1 与经典主机游戏。",
+  "en_title": "Designing for 64 MB: Building a Game Launcher for a 2008 Handheld",
+  "en_oneliner": "The author shares the trade-offs of building the free RetroAncer launcher within the PSP's tight memory, unifying PSP, PS1 and classic-console games in one library."
+ },
+ "https://www.eurogamer.net/village-in-the-shade-best-of-2026": {
+  "zh_title": "午夜敲门声让《Village in the Shade》的田园农耕变成惊悚夜晚冒险",
+  "zh_oneliner": "Eurogamer 年末回顾点名这款种田游戏如何用夜晚的恐怖转折打破白天的宁静，制造出意料之外的紧张感。",
+  "en_title": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure",
+  "en_oneliner": "Eurogamer's year-end look highlights how this farming game breaks its daytime calm with a nighttime horror turn that creates unexpected tension."
+ },
+ "https://www.pocketgamer.biz/the-mobile-mavens-highlights-and-lowlights-of-2026-part-2": {
+  "zh_title": "Mobile Mavens 的 2026 年高光与低谷 | 第二部分",
+  "zh_oneliner": "PocketGamer.biz 请多位移动游戏行业人士复盘 2026 年的得失，可作年末行业情绪与趋势的参考。",
+  "en_title": "The Mobile Mavens' highlights and lowlights of 2026 | Part 2",
+  "en_oneliner": "PocketGamer.biz asks mobile industry figures to look back on their 2026 highs and lows, a useful read on year-end sentiment and trends."
+ },
+ "https://www.eurogamer.net/platinum-games-project-gg-suspended-development": {
+  "zh_title": "PlatinumGames 暂停超级英雄游戏 Project G.G，称对做游戏的方式做了根本反思",
+  "zh_oneliner": "2020 年公布后长期沉寂的 Project G.G 被确认暂停开发，工作室表示正在重新思考自身的开发方式。",
+  "en_title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
+  "en_oneliner": "Project G.G, announced in 2020 and long silent since, is confirmed suspended as the studio rethinks how it makes games."
+ },
+ "https://dev.to/zeroattrition/building-zero-attrition-my-journey-with-codex-and-ai-7km": {
+  "zh_title": "开发《Zero Attrition》：我与 Codex 和 AI 协作的历程",
+  "zh_oneliner": "开发者 Corey 记录首次借助 Codex 与 AI 在 Unity 中开发单人科幻 Roguelite 的过程与体会。",
+  "en_title": "Building Zero Attrition: My Journey with Codex and AI",
+  "en_oneliner": "Developer Corey documents a first journey building a single-player sci-fi roguelite in Unity with help from Codex and AI."
  }
 }
