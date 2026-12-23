@@ -71056,5 +71056,29 @@
   "zh_oneliner": "Sega 公布该作的 Evangelion 联动包将于 2027 年 1 月 12 日上线，是观察长线运营节奏的一个案例。",
   "en_title": "Sonic Racing: CrossWorlds X Evangelion Year Two DLC Launches Next Month",
   "en_oneliner": "Sega has dated the Evangelion pack for January 12, 2027, a useful case study in long-term live content pacing."
+ },
+ "http://www.gamelook.com.cn/2026/12/609347": {
+  "zh_title": "游戏开发终结者？OpenAI发布GPT-Ada，Demo效果极其惊人",
+  "zh_oneliner": "OpenAI 新模型 GPT-Ada 的演示引发热议，生成式 AI 在 3D 建模与场景预测上的进展让传统游戏引擎的地位再次成为话题。",
+  "en_title": "Game Development Terminator? OpenAI Releases GPT-Ada With a Stunning Demo",
+  "en_oneliner": "A demo of OpenAI's new GPT-Ada model has reignited debate over whether generative AI advances in 3D modeling and scene prediction threaten traditional game engines."
+ },
+ "https://dev.to/signaldeck/importing-psx-low-poly-3d-models-into-godot-4-and-unity-glb-vs-obj-fixing-blurry-textures-1a0k": {
+  "zh_title": "把 PSX 低多边形 3D 模型导入 Godot 4 与 Unity：GLB 与 OBJ 对比及模糊贴图修复",
+  "zh_oneliner": "教程对比 GLB 与 OBJ 在 Godot 4 和 Unity 中的取舍，并给出导入低多边形模型时处理白模、贴图模糊与比例不对的实操步骤。",
+  "en_title": "Importing PSX Low-Poly 3D Models into Godot 4 and Unity: GLB vs OBJ & Fixing Blurry Textures",
+  "en_oneliner": "This tutorial compares GLB and OBJ for Godot 4 and Unity and walks through fixing white models, blurry textures, and wrong scale when importing low-poly assets."
+ },
+ "https://dev.to/puzzlepost/your-queue-is-the-real-boss-fight-4d3b": {
+  "zh_title": "你的队列才是真正的 Boss 战",
+  "zh_oneliner": "以益智游戏 Colony Flow 为例，作者拆解五格队列如何制造堵塞，并把这种在制上限的压力类比到线程池与看板管理。",
+  "en_title": "Your Queue Is the Real Boss Fight",
+  "en_oneliner": "Using the puzzle game Colony Flow as an example, the author breaks down how a five-slot queue creates gridlock and likens that work-in-progress pressure to thread pools and kanban boards."
+ },
+ "https://dev.to/whitecubestudios/architecting-release-gates-when-is-your-game-ready-to-ship-aai": {
+  "zh_title": "设计发布门禁：你的游戏什么时候才算能上线？",
+  "zh_oneliner": "文章把判断游戏可发布当作工程纪律来拆解，涵盖定义完成标准、砍掉非核心机制、隔离关键路径缺陷与上线前验证。",
+  "en_title": "Architecting Release Gates: When Is Your Game Ready to Ship?",
+  "en_oneliner": "This piece treats deciding when a game is shippable as an engineering discipline, covering how to define done, prune non-essential mechanics, isolate critical-path bugs, and run pre-flight verification."
  }
 }
