@@ -72238,5 +72238,23 @@
   "zh_oneliner": "作者分享了自己的第一个小问答游戏 Stanillion，面向 K-pop 与 BTS 粉丝，适合在休息间隙快速玩上一局。",
   "en_title": "Any K-pop or BTS fans here? 💜 I built a small trivia game for your break time!",
   "en_oneliner": "The author shares Stanillion, their first small trivia game aimed at K-pop and BTS fans and sized for a quick round during a break."
+ },
+ "https://dev.to/adhxr/zero-impact-mixed-reality-sports-how-we-built-color-passthrough-dodgeball-mr-for-schools-events-234g": {
+  "zh_title": "零冲击混合现实体育：为学校与活动打造彩色透视躲避球 MR",
+  "zh_oneliner": "开发者分享如何用彩色透视让多名学生在同一场地安全玩躲避球，避免传统 VR 遮挡视野带来的碰撞风险。",
+  "en_title": "Zero-Impact Mixed Reality Sports: How We Built Color-Passthrough Dodgeball MR for Schools & Events",
+  "en_oneliner": "A developer shares how color passthrough lets many students play dodgeball safely on one court, avoiding the collision risks of view-blocking VR."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/60-fps-2d-particle-explosions-in-10-lines-of-vanilla-js-ai-prompts-4e0l": {
+  "zh_title": "10 行原生 JS 实现 60 FPS 的 2D 粒子爆炸（附 AI 提示词）",
+  "zh_oneliner": "一篇轻量教程演示仅用 HTML5 Canvas 与向量技巧做出流畅的粒子爆炸效果，无需引入物理引擎或动画库。",
+  "en_title": "60 FPS 2D Particle Explosions in 10 Lines of Vanilla JS (+ AI Prompts)",
+  "en_oneliner": "A lightweight tutorial shows how to build smooth particle explosions with just HTML5 Canvas and vector tricks, no physics engine or animation library needed."
+ },
+ "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer": {
+  "zh_title": "《空洞骑士：丝之歌》第二款免费扩展 Steelslayer 将于明年推出，带来新的致命 Boss 战与工具",
+  "zh_oneliner": "Team Cherry 公布了《丝之歌》的第二款免费扩展，计划明年上线，内容包括新的高难度 Boss 战和新工具。",
+  "en_title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+  "en_oneliner": "Team Cherry has announced a second free expansion for Hollow Knight: Silksong due next year, adding new punishing boss fights and tools."
  }
 }
