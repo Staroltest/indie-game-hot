@@ -72202,5 +72202,41 @@
   "zh_oneliner": "Bad Wolf AI 分享其 Prompt to Play 参赛作品的开发记录，展示如何借助 Claude 在一天内搭建村庄场景及配套工具文档。",
   "en_title": "How Bad Wolf AI built a village in a day: Claude writes code, tools, and docs",
   "en_oneliner": "Bad Wolf AI shares a day-one build log for its Prompt to Play jam entry, showing how Claude helped create a village plus its tools and docs."
+ },
+ "https://dev.to/jarod1820glitch/why-wet-cloth-stops-drying-at-45255-in-a-90-hz-webgl2-simulation-l26": {
+  "zh_title": "为什么 90 Hz WebGL2 模拟中湿布干到 45/255 就停住了",
+  "zh_oneliner": "作者用吹风机烘湿布的实验拆解数值精度问题，指出中心区域湿度值卡在 45/255 不再下降、气流减半处同样停滞，适合做布料或流体模拟时排查量化误差。",
+  "en_title": "Why Wet Cloth Stops Drying at 45/255 in a 90 Hz WebGL2 Simulation",
+  "en_oneliner": "Using a hair-dryer-on-wet-cloth experiment, the author breaks down a numerical precision issue where the center's moisture value stalls at 45/255 and half-strength airflow areas stall too, a useful check for quantization error in cloth or fluid simulation."
+ },
+ "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year": {
+  "zh_title": "Team Cherry 送上节日礼物：《空洞骑士：丝之歌》新扩展明年推出",
+  "zh_oneliner": "Team Cherry 宣布《丝之歌》新扩展将于明年推出，并与此前的免费内容一样对所有玩家免费开放，独立团队持续免费更新的节奏值得同行参考。",
+  "en_title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+  "en_oneliner": "Team Cherry has announced a new Silksong expansion for next year that, like its previous free content, will be free for all players, a continued free-update cadence worth noting for fellow indie teams."
+ },
+ "https://dev.to/jorge_danielrojasgutier/fogwatch-keep-a-lighthouse-with-your-breath-3mla": {
+  "zh_title": "Fogwatch：用呼吸守住一座灯塔",
+  "zh_oneliner": "这是一款为 Presage SmartSpectra SDK 挑战赛第二轮制作的两分钟小游戏，玩家靠呼吸节奏在雾夜里维持灯塔运转，展示了生理信号作为输入方式的玩法可能。",
+  "en_title": "Fogwatch: keep a lighthouse with your breath",
+  "en_oneliner": "Built for round two of the Presage SmartSpectra SDK Challenge, this calm two-minute game has you keep a lighthouse running on a foggy night with your breathing rhythm, showing what physiological signals can do as input."
+ },
+ "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely": {
+  "zh_title": "Saber CEO：等了多年后，《星球大战：旧共和国武士 2》复刻“极有可能”",
+  "zh_oneliner": "Saber Interactive 负责人表示，在首部《旧共和国武士》重制久等未果之后，第二部作品推出复刻版的可能性很高。",
+  "en_title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
+  "en_oneliner": "Saber Interactive's CEO says that after years of waiting on the first Knights of the Old Republic remake, a revival of the second game is now much more likely than not."
+ },
+ "https://dev.to/yang_rocky_2ac2041abd9a8c/reverse-bfs-exact-step-pruning-no-spoiler-hint-engines-for-browser-word-ladders-em7": {
+  "zh_title": "浏览器单词梯子游戏的反向 BFS 精确步数剪枝与无剧透提示引擎",
+  "zh_oneliner": "作者为 GetWordLadder 讲解如何用反向广度优先搜索做精确步数剪枝，并构建不剧透答案的提示系统，回应玩家与课堂教师提出的约束。",
+  "en_title": "Reverse-BFS Exact-Step Pruning & No-Spoiler Hint Engines for Browser Word Ladders",
+  "en_oneliner": "The GetWordLadder author explains how reverse breadth-first search enables exact-step pruning and a hint system that never spoils the answer, addressing constraints raised by players and classroom teachers."
+ },
+ "https://dev.to/samar_bose_b84e24b5087998/any-k-pop-or-bts-fans-here-i-built-a-small-trivia-game-for-your-break-time-2ind": {
+  "zh_title": "有 K-pop 或 BTS 粉丝吗？我做了一个休息时间玩的小问答游戏",
+  "zh_oneliner": "作者分享了自己的第一个小问答游戏 Stanillion，面向 K-pop 与 BTS 粉丝，适合在休息间隙快速玩上一局。",
+  "en_title": "Any K-pop or BTS fans here? 💜 I built a small trivia game for your break time!",
+  "en_oneliner": "The author shares Stanillion, their first small trivia game aimed at K-pop and BTS fans and sized for a quick round during a break."
  }
 }
