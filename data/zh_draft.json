@@ -71830,5 +71830,83 @@
   "zh_oneliner": "GamesIndustry.biz 团队在 2026 年收官休假前，分享了本站今年的一些具体数据，作为年度数字盘点的补充。",
   "en_title": "Happy holidays from GamesIndustry.biz",
   "en_oneliner": "Before signing off for the rest of 2026, the GamesIndustry.biz team shares some specific numbers from its year as a follow-up to its annual Year In Numbers."
+ },
+ "https://80.lv/articles/how-to-build-hidden-chinese-fishing-village-in-unreal-engine-with-unique-texture-workflow": {
+  "zh_title": "用独特纹理工作流在 Unreal Engine 里搭建隐秘的中国渔村",
+  "zh_oneliner": "环境美术师拆解云海漂浮渔村的制作过程，说明为何放弃 trim sheet、改用独特纹理来塑造山间渔村。",
+  "en_title": "How to Build Hidden Chinese Fishing Village in Unreal Engine with Unique-Texture Workflow",
+  "en_oneliner": "An environment artist breaks down the floating village of Yunhai and explains why a unique-texture workflow beat trim sheets for this mountain fishing village."
+ },
+ "https://80.lv/articles/this-blender-animated-smoking-girl-looks-like-real-life-bratz-doll": {
+  "zh_title": "这个 Blender 动画里的抽烟女孩像极了真人 Bratz 娃娃",
+  "zh_oneliner": "创作者分享其即将推出的动画短片制作细节，角色造型走真人版时尚娃娃路线。",
+  "en_title": "This Blender-Animated Smoking Girl Looks Like Real-Life Bratz Doll",
+  "en_oneliner": "The creator shares details of an upcoming animated short whose character design leans into a real-life fashion-doll look."
+ },
+ "https://80.lv/articles/defend-your-bunker-from-zombies-in-this-claymation-inspired-ww1-tactical-shooter": {
+  "zh_title": "在这款黏土动画风一战战术射击游戏里守住地堡、抵御僵尸",
+  "zh_oneliner": "玩家深入战壕搜集补给，并用火焰喷射器对付逼近的僵尸。",
+  "en_title": "Defend Your Bunker from Zombies in This Claymation-Inspired WW1 Tactical Shooter",
+  "en_oneliner": "Players delve into the trenches to gather supplies and turn flamethrowers on the approaching zombies."
+ },
+ "https://gamedev.net/blogs/entry/2298885-split-songs-into-vocals-and-instrumentals-online": {
+  "zh_title": "在线把歌曲拆成人声与伴奏",
+  "zh_oneliner": "一款在线工具可上传常见音频文件，免费预览分离出的人声与伴奏两条轨道。",
+  "en_title": "Split Songs Into Vocals and Instrumentals Online",
+  "en_oneliner": "An online tool lets you upload common audio files and preview the separated vocal and instrumental stems for free."
+ },
+ "https://gamedev.net/blogs/entry/2298887-overcoming-technical-challenges-in-cross-platform-play-for-battle-royale-games": {
+  "zh_title": "大逃杀游戏跨平台联机的技术挑战与应对",
+  "zh_oneliner": "文章梳理让 PC、主机与移动端玩家同场对局时要跨过的同步与适配难题。",
+  "en_title": "Overcoming Technical Challenges in Cross-Platform Play for Battle Royale Games",
+  "en_oneliner": "The article walks through the synchronization and adaptation hurdles of putting PC, console and mobile players in the same match."
+ },
+ "https://gamedev.net/blogs/entry/2298886-a-studio-field-guide-to-porting-devkits-certification-and-the-checks-to-run-before-you-start": {
+  "zh_title": "工作室移植实战指南：开发机、认证与开工前的检查清单",
+  "zh_oneliner": "Juego Studios 总结移植项目最容易卡住的环节，提醒开发机到货与平台认证要提前排期。",
+  "en_title": "A Studio Field Guide to Porting: Devkits, Certification, and the Checks to Run Before You Start",
+  "en_oneliner": "Juego Studios sums up where porting projects usually get stuck and why devkit delivery and platform certification need scheduling early."
+ },
+ "https://dev.to/tnaruto/naive-flatbuffers-is-slow-and-large-9-byte-keys-and-26x-faster-c-reads-kgi": {
+  "zh_title": "朴素用法的 FlatBuffers 又慢又大：9 字节键让 C# 读取快 26 倍",
+  "zh_oneliner": "作者为跨六种语言零解析读取同一份二进制数据而选 FlatBuffers，并优化了键的编码方式。",
+  "en_title": "Naive FlatBuffers Is Slow and Large: 9-Byte Keys and 26x Faster C# Reads",
+  "en_oneliner": "The author chose FlatBuffers for zero-parsing reads of the same binary data across six languages and optimized how keys are encoded."
+ },
+ "https://dev.to/keota/i-ran-godot-inside-an-ai-agents-cloud-vm-no-gpu-and-both-the-editor-and-the-game-worked-1ng0": {
+  "zh_title": "我在 AI 智能体的云虚拟机里跑起了 Godot——没有 GPU，编辑器和游戏都能用",
+  "zh_oneliner": "一次无显卡云环境实测显示，Godot 编辑器与示例游戏都能在虚拟机里正常运行。",
+  "en_title": "I Ran Godot Inside an AI Agent's Cloud VM — No GPU, and Both the Editor and the Game Worked",
+  "en_oneliner": "A test in a GPU-less cloud environment shows both the Godot editor and a sample game running fine inside a virtual machine."
+ },
+ "https://dev.to/hasibulmawla/what-i-check-before-adding-a-free-html5-game-with-no-download-to-tongport-1f0n": {
+  "zh_title": "把免下载的免费 HTML5 游戏收进 Tongport 之前，我会先检查这些",
+  "zh_oneliner": "小型浏览器游戏站站长分享收录游戏前的审核标准，站点主打即开即玩与随机推荐。",
+  "en_title": "What I check before adding a free HTML5 game with no download to Tongport",
+  "en_oneliner": "The owner of a small browser-games site shares the checks applied before listing a game, on a site built around instant play and random picks."
+ },
+ "https://dev.to/sicksect/how-i-tested-11-dinners-in-godot-so-players-could-get-to-day-two-a0f": {
+  "zh_title": "我如何在 Godot 里测了 11 顿晚饭，好让玩家能活到第二天",
+  "zh_oneliner": "心理恐怖游戏 MILLENNIUM 的开发者讲述如何打磨日常互动细节，支撑 1999 年最后九天的叙事。",
+  "en_title": "How I tested 11 dinners in Godot so players could get to day two",
+  "en_oneliner": "The developer of psychological horror game MILLENNIUM explains how everyday interactions were polished to carry a story set in the last nine days of 1999."
+ },
+ "https://www.nintendolife.com/news/2026/12/limitations-breed-creativity-eiji-aonuma-on-why-zelda-majoras-mask-positively-influenced-his-later-work": {
+  "zh_title": "“限制催生创造力”——青沼英二谈《塞尔达传说：姆吉拉的假面》如何影响其后续作品",
+  "zh_oneliner": "青沼英二在新访谈中回顾一年赶工《姆吉拉的假面》的经历，以及这段限制如何塑造他之后的创作。",
+  "en_title": "\"Limitations Breed Creativity\" - Eiji Aonuma On Why Zelda: Majora's Mask Positively Influenced His Later Work",
+  "en_oneliner": "Eiji Aonuma looks back in a new interview on making Majora's Mask in a single year and how those constraints shaped his later work."
+ },
+ "https://www.pocketgamer.biz/google-deepmind-ai-research-lab": {
+  "zh_title": "Google DeepMind 的 Rob Davis 将在 PGC 伦敦站演讲",
+  "zh_oneliner": "DeepMind 高级设计师 Rob Davis 将于 1 月 18 日至 19 日在 Pocket Gamer Connects 伦敦站分享。",
+  "en_title": "Google DeepMind's Rob Davis to speak at PGC London",
+  "en_oneliner": "DeepMind senior designer Rob Davis will speak at Pocket Gamer Connects London on January 18th and 19th."
+ },
+ "https://forum.cocos.org/t/topic/178498": {
+  "zh_title": "AI 小游戏大赏",
+  "zh_oneliner": "Cocos 论坛开设专帖汇总用 AI 做小游戏的作品，邀请开发者集中发帖交流。",
+  "en_title": "AI Mini-Game Showcase",
+  "en_oneliner": "The Cocos forum has opened a dedicated thread collecting AI-made mini-games and inviting developers to share their work there."
  }
 }
