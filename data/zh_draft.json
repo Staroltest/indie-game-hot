@@ -71098,5 +71098,23 @@
   "zh_oneliner": "米哈游与 HoYoverse 联合开发的 UE5 都市开放世界预研产品《Varsapura》中文名定为《雨之城》，并发布角色纱雪的中文配音 Vlog。",
   "en_title": "Varsapura Gets Official Chinese Name Rain City, Shaxue Character Vlog Released",
   "en_oneliner": "The UE5 urban open-world prototype Varsapura, co-developed by miHoYo and HoYoverse, has confirmed Rain City as its Chinese name and released a Chinese voice vlog for the character Shaxue."
+ },
+ "https://dev.to/trayhop/a-friend-built-this-quirky-free-card-collecting-mobile-game-manmulkang-1p52": {
+  "zh_title": "朋友做的免费集卡手游 Manmulkang，怪得有点意思",
+  "zh_oneliner": "一位开发者分享朋友制作的免费 iOS 集卡游戏 Manmulkang，主打收集一切的古怪玩法，可作为轻量手游创意参考。",
+  "en_title": "A friend built this quirky free card-collecting mobile game — Manmulkang",
+  "en_oneliner": "A developer shares a friend's free iOS card-collecting game, Manmulkang, built around the quirky idea of collecting everything, as a lightweight mobile game concept reference."
+ },
+ "https://dev.to/_b6ef77a7baf3d547d914d6/i-built-a-bible-trivia-game-where-the-obvious-answer-is-the-worst-answer-ikh": {
+  "zh_title": "我做了一款圣经问答游戏，最显而易见的答案反而最吃亏",
+  "zh_oneliner": "作者复盘一款每日圣经问答游戏的设计：限时作答且稀有的正确答案得分更高，逼玩家避开人人都会选的答案。",
+  "en_title": "I built a Bible trivia game where the obvious answer is the worst answer",
+  "en_oneliner": "The author breaks down a daily Bible trivia game where timed answers and rarer correct choices score higher, pushing players away from the answer everyone would pick."
+ },
+ "https://dev.to/ricco020/scoring-darts-cricket-in-40-lines-of-python-and-what-mpr-really-counts-2k7k": {
+  "zh_title": "用 40 行 Python 实现飞镖 Cricket 计分，并讲清 MPR 到底在算什么",
+  "zh_oneliner": "一篇短教程用 Python 拆解飞镖 Cricket 的关号计分逻辑，并解释 MPR 指标实际统计的是什么。",
+  "en_title": "Scoring darts Cricket in 40 lines of Python (and what MPR really counts)",
+  "en_oneliner": "A short tutorial uses Python to break down the number-closing scoring logic of darts Cricket and explain what the MPR metric actually measures."
  }
 }
