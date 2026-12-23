@@ -71602,5 +71602,47 @@
   "zh_oneliner": "一篇玩家向的试玩感受，作者被新作的飞行体验打动，直言只想继续留在驾驶舱里。",
   "en_title": "After Ace Combat 8, all I want is more time in the cockpit",
   "en_oneliner": "A player-facing hands-on impression from an author won over by the new game's flying, wanting only to stay in the cockpit longer."
+ },
+ "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals": {
+  "zh_title": "最值得入手的平价 PC 手柄优惠",
+  "zh_oneliner": "盘点当前平价 PC 手柄的优惠选择，适合想摆脱键鼠、改用手柄游玩的玩家参考。",
+  "en_title": "Best cheap PC controller deals",
+  "en_oneliner": "A roundup of current budget PC controller deals for players who want to ditch mouse and keyboard for a gamepad."
+ },
+ "https://dev.to/yqinahua/update-84100-qualified-plays-001-earned-16-plays-short-of-playgamas-catalog-1ni3": {
+  "zh_title": "进展更新：84/100 次合格游玩、收入 0.01 美元，离 Playgama 目录收录还差 16 次",
+  "zh_oneliner": "作者复盘合成类游戏 Nova Merge 在 Playgama 的真实数据：游玩时长与广告指标达标，但合格游玩量还差 16 次、收入仅 0.01 美元，卡在流量不足。",
+  "en_title": "Update: 84/100 qualified plays, $0.01 earned — 16 plays short of Playgama's catalog",
+  "en_oneliner": "The author reviews real numbers for the merge game Nova Merge on Playgama: play time and ad metrics pass, but qualified plays fall 16 short and revenue is just $0.01, held back by lack of traffic."
+ },
+ "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky": {
+  "zh_title": "游戏键盘优惠精选",
+  "zh_oneliner": "汇总多款经实测的游戏键盘优惠，帮助玩家按手感与预算挑选合适的型号。",
+  "en_title": "Gaming keyboard deals",
+  "en_oneliner": "A selection of tested gaming keyboard deals to help players choose by feel and budget."
+ },
+ "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins": {
+  "zh_title": "《空洞骑士：丝之歌》下一款扩展 Steelslayer 公布，大黄蜂将遭神秘刺客追猎",
+  "zh_oneliner": "Team Cherry 公布免费扩展 Steelslayer，主打高难度 Boss 战、新工具与 Chris Larkin 的新配乐，计划明年推出。",
+  "en_title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
+  "en_oneliner": "Team Cherry has announced Steelslayer, a free expansion promising tough boss fights, new tools and fresh music from Chris Larkin, due next year."
+ },
+ "https://www.pocketgamer.biz/devolver-digital-partners-with-entity-to-bring-games-to-web-browsers": {
+  "zh_title": "Devolver Digital 与 Entity 合作，把游戏带到网页浏览器",
+  "zh_oneliner": "Devolver Digital 将部分 PC 与主机作品带上 Entity 网页平台，玩家无需下载或串流即可在浏览器中点击开玩并分享链接。",
+  "en_title": "Devolver Digital partners with Entity to bring games to web browsers",
+  "en_oneliner": "Devolver Digital is bringing some PC and console titles to Entity's web platform, playable in a browser with no downloads or streaming and shareable by link."
+ },
+ "https://dev.to/halfandhalfgames/building-a-zero-login-30-second-blind-split-canvas-game-on-the-web-1c94": {
+  "zh_title": "在网页上打造一款免登录、30 秒盲绘拼图的游戏",
+  "zh_oneliner": "作者拆解免登录约束如何重塑多人绘画游戏的架构，涵盖触控优先的画布输入、双同步房间机制与 30 秒限时流程。",
+  "en_title": "Building a Zero-Login 30-Second Blind Split-Canvas Game on the Web",
+  "en_oneliner": "The author explains how a zero-login constraint reshaped a multiplayer drawing game's architecture, from touch-first canvas input and dual sync rooms to a 30-second timed flow."
+ },
+ "https://www.pocketgamer.biz/dardo-studios-acquires-game-art-community-polycount": {
+  "zh_title": "Dardo Studios 收购游戏美术社区 Polycount",
+  "zh_oneliner": "Dardo Studios 收购老牌游戏美术社区 Polycount 并以 Discourse 平台重新上线，交易金额未披露。",
+  "en_title": "Dardo Studios acquires game art community Polycount",
+  "en_oneliner": "Dardo Studios has acquired veteran game art community Polycount and relaunched it on Discourse, with financial terms undisclosed."
  }
 }
