@@ -70702,5 +70702,53 @@
   "zh_oneliner": "开发者在 Dev.to 分享了这款黑色当铺题材短篇游戏的序章：开场过场预告加免费网页试玩，用一夜还债的钩子展示叙事氛围，是独立团队低成本验证概念的典型做法。",
   "en_title": "Pawnshop Noir: Chapter Zero | Opening Cutscene Teaser & Free Web Demo",
   "en_oneliner": "The developer shares the prologue chapter of this noir pawnshop game on Dev.to, pairing an opening cutscene teaser with a free web demo that uses a one-night debt hook to test the narrative concept at low cost."
+ },
+ "https://dev.to/flikgai/how-standing-rain-was-built-with-claude-opus-56-in-48-minutes-5gpj": {
+  "zh_title": "48 分钟用 Claude Opus 5.6 做出《Standing Rain》全过程",
+  "zh_oneliner": "开发者复盘如何借助 AI 在不到一小时内搭起一款以冻结雨滴为核心机制的第一人称射击游戏。",
+  "en_title": "How Standing Rain Was Built with Claude Opus 5.6 in 48 Minutes",
+  "en_oneliner": "A developer recounts using AI to build a first-person shooter around freezing raindrops in mid-air in under an hour."
+ },
+ "https://indienova.com/indie-game-news/nova-post-2026-51": {
+  "zh_title": "诺娃独立游戏通讯 2026-#51",
+  "zh_oneliner": "indienova 本期通讯汇总近期值得独立开发者留意的站内内容与动态。",
+  "en_title": "Nova Indie Game Newsletter 2026-#51",
+  "en_oneliner": "indienova's latest newsletter rounds up recent on-site picks and updates worth indie developers' attention."
+ },
+ "https://dev.to/kanetools/building-fast-static-first-game-wikis-recipe-calculators-on-edge-workers-notes-from-3-live-builds-bf9": {
+  "zh_title": "用 Edge Workers 打造快速的静态优先游戏 Wiki 与配方计算器：三个上线案例笔记",
+  "zh_oneliner": "作者分享把游戏资料站做成轻量静态页面并部署到边缘节点的实作经验，解决移动端加载慢的问题。",
+  "en_title": "Building Fast Static-First Game Wikis & Recipe Calculators on Edge Workers: Notes from 3 Live Builds",
+  "en_oneliner": "Notes from three live builds on making game reference sites lightweight and static-first on edge workers to fix slow mobile loading."
+ },
+ "https://dev.to/husband_sk/when-the-same-fight-keeps-beating-the-player-what-should-the-defeat-screen-say-52j0": {
+  "zh_title": "同一场战斗反复卡住玩家时，失败界面该说什么？",
+  "zh_oneliner": "一位武侠放置 RPG 开发者探讨玩家屡战屡败时，结算界面文案如何给出有用的引导而非挫败感。",
+  "en_title": "When the same fight keeps beating the player, what should the defeat screen say?",
+  "en_oneliner": "A wuxia idle RPG developer explores how defeat-screen copy can guide players who keep losing the same fight instead of just frustrating them."
+ },
+ "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements": {
+  "zh_title": "Steam 收紧第三方活动规则，不再允许替代 Next Fest 的活动",
+  "zh_oneliner": "Valve 明确表示，取消下一届 Steam Next Fest 并不意味着第三方可以自行举办同类试玩活动来填补空缺。",
+  "en_title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
+  "en_oneliner": "Valve says cancelling the next Steam Next Fest does not open the door for third parties to run their own replacement demo events."
+ },
+ "https://dev.to/kanetools/building-deterministic-browser-logic-puzzles-arrow-puzzle-lights-out-peg-solitaire-in-vanilla-2c6f": {
+  "zh_title": "用原生 JS 打造确定性浏览器逻辑谜题（Arrow Puzzle、Lights Out 与 Peg Solitaire）",
+  "zh_oneliner": "文章以三款经典网格谜题为例，讲解如何用纯前端状态逻辑实现可复现的浏览器益智游戏。",
+  "en_title": "Building Deterministic Browser Logic Puzzles (Arrow Puzzle, Lights Out & Peg Solitaire) in Vanilla JS",
+  "en_oneliner": "A walkthrough of three classic grid puzzles showing how plain front-end state logic can power reproducible browser puzzle games."
+ },
+ "https://dev.to/aliaygor/android-closed-test-feedback-wanted-for-robot-chef-tycoon-2e6a": {
+  "zh_title": "《Robot Chef Tycoon》开启 Android 封闭测试，征求反馈",
+  "zh_oneliner": "一款机器人厨师经营游戏开放封闭测试，玩家从接单做菜起步，逐步雇人扩店、解锁更多岛屿。",
+  "en_title": "Android closed test: feedback wanted for Robot Chef Tycoon",
+  "en_oneliner": "A robot-chef restaurant management game opens its Android closed test, growing from cooking orders to hiring staff and unlocking new islands."
+ },
+ "https://gamedev.net/blogs/entry/2298884-actin-up-pt-2-extended": {
+  "zh_title": "《Actin Up Pt 2 Extended》开发日志",
+  "zh_oneliner": "一款受火影启发的 2D 开放世界生存 PvP 粉丝项目正在招募测试玩家，并已支持跨平台联机。",
+  "en_title": "Actin Up Pt 2 Extended",
+  "en_oneliner": "A Naruto-inspired 2D open-world survival PvP fan project is looking for testers and now supports crossplay."
  }
 }
