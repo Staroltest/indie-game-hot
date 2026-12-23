@@ -72364,5 +72364,41 @@
   "zh_oneliner": "纪念演员兼导演克林特·伊斯特伍德，回顾他横跨西部片与导演生涯的银幕形象。",
   "en_title": "The Last Gunslinger: Clint Eastwood Dies at 96",
   "en_oneliner": "A tribute to actor and director Clint Eastwood, looking back at a screen career spanning westerns and acclaimed directing work."
+ },
+ "https://gamedev.net/blogs/entry/2298892-practical-ai-audio-tools-for-game-developers-speech-music-and-sound-effects-from-one-prompt": {
+  "zh_title": "面向游戏开发者的实用 AI 音频工具：一条提示词生成语音、音乐与音效",
+  "zh_oneliner": "文章介绍如何用 AI 工具快速补齐原型阶段的对白、环境音乐和界面音效，适合没有专职音频人员的小团队先把声音占位做完整。",
+  "en_title": "Practical AI Audio Tools for Game Developers: Speech, Music and Sound Effects from One Prompt",
+  "en_oneliner": "A look at using AI tools to quickly fill in dialogue, ambient music and interface effects during prototyping, handy for small teams without a dedicated audio person."
+ },
+ "https://dev.to/timahpolov/why-rolling-summaries-kill-ai-stories-and-how-a-deterministic-canon-graph-fixes-memory-compression-224l": {
+  "zh_title": "为什么滚动摘要会毁掉 AI 故事——以及确定性正典图如何修复记忆压缩",
+  "zh_oneliner": "作者延续 Canon Guard 的讨论，提出用确定性的正典图谱替代滚动摘要，让互动小说的 AI 叙事在压缩记忆时不丢失关键设定。",
+  "en_title": "Why Rolling Summaries Kill AI Stories — And How a Deterministic Canon Graph Fixes Memory Compression",
+  "en_oneliner": "The author extends the Canon Guard discussion, proposing a deterministic canon graph instead of rolling summaries so AI interactive fiction keeps its key facts when memory is compressed."
+ },
+ "https://dev.to/husband_sk/the-to-do-list-in-my-idle-rpg-is-a-row-of-broken-buildings-12go": {
+  "zh_title": "我那款放置 RPG 的待办清单，是一排破败的建筑",
+  "zh_oneliner": "独立开发者分享武侠放置 RPG《Murim Gaeup》的设计：玩家继承只剩地皮的门派，城镇画面上倒塌的医馆与练武场本身就成了待修复的任务清单。",
+  "en_title": "The to-do list in my idle RPG is a row of broken buildings",
+  "en_oneliner": "A solo developer shares the design of wuxia idle RPG Murim Gaeup, where the collapsed infirmary and training yard on the town screen double as the list of things to rebuild."
+ },
+ "https://dev.to/entrenas/i-gave-claude-code-a-link-to-a-rally-game-half-an-hour-later-it-was-1-of-thousands-of-drivers-2139": {
+  "zh_title": "我把一个拉力赛游戏的链接给了 Claude Code，半小时后它冲到了数千名车手中的第一",
+  "zh_oneliner": "作者记录让 Claude Code 分析浏览器拉力游戏 RallyBench 后登顶全球排行榜的过程，这款游戏包含 3D 模型、自研引擎和一条 1.5 公里赛段。",
+  "en_title": "I gave Claude Code a link to a rally game. Half an hour later it was #1 of thousands of drivers",
+  "en_oneliner": "The author recounts giving Claude Code the browser rally game RallyBench and reaching the top of its global leaderboard, in a game with 3D models, a custom engine and one 1.5 km stage."
+ },
+ "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance": {
+  "zh_title": "熬过两部 RPG 的 Chadley 之后，《最终幻想7 Revelation》终于让玩家选择“接收指引的频率”",
+  "zh_oneliner": "报道称新作将允许玩家调节向导角色 Chadley 的提示频率，回应此前重制三部曲中玩家对频繁打扰式指引的不满。",
+  "en_title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+  "en_oneliner": "The report says the new entry will let players adjust how often guide character Chadley chimes in, answering complaints about intrusive hints in the remake trilogy."
+ },
+ "https://www.aiandgames.com/p/ai-and-games-goty-2026-part-i": {
+  "zh_title": "AI and Games 2026 年度游戏（上篇）",
+  "zh_oneliner": "AI and Games 公布其 2026 年度喜爱游戏榜单的上半部分，从游戏 AI 视角盘点今年值得关注的作品。",
+  "en_title": "AI and Games GOTY 2026: Part I",
+  "en_oneliner": "AI and Games shares the first half of its favourite games of 2026, looking at the year's notable titles through a game AI lens."
  }
 }
