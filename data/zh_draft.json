@@ -72106,5 +72106,59 @@
   "zh_oneliner": "这篇影评认为，讲述 OpenAI 创立到 Sam Altman 短暂被解雇的电影虽然令人恼火，仍值得观众去看。",
   "en_title": "Artificial Will Make You Mad, But You Should See It Anyway",
   "en_oneliner": "The review argues that the film dramatizing OpenAI's founding through Sam Altman's brief firing is infuriating yet still worth watching."
+ },
+ "https://dev.to/easyfreegames/playing-12-canvas-games-with-playwright-showed-us-3-wrong-facts-on-our-own-site-3ffh": {
+  "zh_title": "用 Playwright 玩了 12 款 Canvas 游戏，结果发现自家站点写错了 3 处事实",
+  "zh_oneliner": "浏览器游戏站团队用自动化工具实际游玩自家游戏核对页面信息，揪出了三处与实测不符的描述，提醒开发者别只信文案、要真跑一遍。",
+  "en_title": "Playing 12 canvas games with Playwright showed us 3 wrong facts on our own site",
+  "en_oneliner": "A browser-games site team used automation to actually play its own games and check its pages, uncovering three claims that did not match reality, a reminder to test rather than trust copy."
+ },
+ "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good": {
+  "zh_title": "PlatinumGames 终于公布神谷英树 Project GG 的官方进展，消息并不乐观",
+  "zh_oneliner": "这款公布近七年后才迎来首次官方更新的作品前景被泼了冷水，长期沉默的项目如何收尾值得同行警惕。",
+  "en_title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+  "en_oneliner": "Nearly seven years after its announcement, this project finally received an official update that casts doubt on its future, a cautionary tale about how long-silent projects end."
+ },
+ "https://dev.to/ki_taits/setting-up-dlss-and-frame-generation-for-an-open-world-or-role-playing-game-20dm": {
+  "zh_title": "为开放世界或角色扮演游戏配置 DLSS 与帧生成",
+  "zh_oneliner": "针对大地图、城镇与人群带来的显卡压力，文章讲解如何接入超分与帧生成来换取更流畅的画面表现。",
+  "en_title": "Setting up DLSS and frame generation for an open-world or role-playing game",
+  "en_oneliner": "For the GPU strain of large maps, towns and crowds, this guide explains how to add upscaling and frame generation for smoother performance."
+ },
+ "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch": {
+  "zh_title": "曾意外成为 Final Fantasy 14 英雄的已删除怪物，如今被做成了周边纪念",
+  "zh_oneliner": "一只因 bug 走红的无名怪物在被移除后反而获得官方周边，玩家社区的自发传播有时比宣发更长寿。",
+  "en_title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
+  "en_oneliner": "A nameless monster that went viral because of a bug got official merchandise after being removed, showing how community stories can outlive marketing."
+ },
+ "https://dev.to/quietcog_publishing_ff0ac/royalty-free-sound-licenses-explained-for-app-and-game-developers-3nh": {
+  "zh_title": "给应用与游戏开发者讲清免版税音效授权",
+  "zh_oneliner": "文章拆解常见音频授权类型，澄清免版税既不等于免费也不等于无版权，帮开发者避开音效素材的授权坑。",
+  "en_title": "Royalty-free sound licenses explained for app and game developers",
+  "en_oneliner": "This explainer breaks down common audio licence types and clarifies that royalty-free means neither free of charge nor free of copyright, helping developers avoid licensing traps."
+ },
+ "https://dev.to/gamedevhero/msc-final-project-devlog-6-debugging-34em": {
+  "zh_title": "硕士毕业项目开发日志 #6：调试",
+  "zh_oneliner": "一名学生开发者复盘毕业项目提交后的调试过程，记录了评分期间无法更新时如何处理遗留问题。",
+  "en_title": "MSc Final Project DevLog #6: Debugging",
+  "en_oneliner": "A student developer recaps debugging a final project after submission, including how leftover issues were handled while updates were frozen during grading."
+ },
+ "https://askagamedev.tumblr.com/post/836811259331674112": {
+  "zh_title": "沟通很重要",
+  "zh_oneliner": "Ask a Game Dev 汇集上一篇谈沟通技巧的读者反馈，继续讨论开发者为什么要把表达能力当成硬技能练。",
+  "en_title": "Communication is Important",
+  "en_oneliner": "Ask a Game Dev rounds up reader feedback on an earlier post about communication skills and keeps arguing that developers should treat expression as a hard skill."
+ },
+ "https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026": {
+  "zh_title": "2026 年收入最高的手游盘点",
+  "zh_oneliner": "PocketGamer.biz 梳理今年手游收入头部产品与背后的热点事件，为关注移动市场的开发者提供一份年度参照。",
+  "en_title": "The top grossing mobile games of 2026",
+  "en_oneliner": "PocketGamer.biz reviews this year's top-earning mobile games and the stories behind them, giving developers watching the mobile market an annual reference point."
+ },
+ "https://www.blendernation.com/2026/12/23/create-low-poly-vehicles": {
+  "zh_title": "在 Blender 中制作低多边形载具",
+  "zh_oneliner": "Ryan King Art 演示用 Blender 建模三辆低多边形载具的流程，适合想快速补齐游戏载具资产的开发者参考。",
+  "en_title": "Create Low Poly Vehicles",
+  "en_oneliner": "Ryan King Art demonstrates modelling three low-poly vehicles in Blender, a handy reference for developers who need vehicle assets fast."
  }
 }
