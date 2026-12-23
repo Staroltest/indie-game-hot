@@ -71080,5 +71080,23 @@
   "zh_oneliner": "文章把判断游戏可发布当作工程纪律来拆解，涵盖定义完成标准、砍掉非核心机制、隔离关键路径缺陷与上线前验证。",
   "en_title": "Architecting Release Gates: When Is Your Game Ready to Ship?",
   "en_oneliner": "This piece treats deciding when a game is shippable as an engineering discipline, covering how to define done, prune non-essential mechanics, isolate critical-path bugs, and run pre-flight verification."
+ },
+ "https://dev.to/husband_sk/24-skills-4-slots-letting-players-see-whether-their-build-links-501p": {
+  "zh_title": "24 个技能、4 个槽位：让玩家看懂自己的构筑是否连得起来",
+  "zh_oneliner": "武侠放置 RPG《Murim Gaeup: Raise Your Sect》作者拆解构筑系统，24 门武功只能装备 4 门，靠技能间的相互铺垫让玩家判断搭配是否成链。",
+  "en_title": "24 skills, 4 slots: letting players see whether their build links",
+  "en_oneliner": "The developer of wuxia idle RPG Murim Gaeup: Raise Your Sect breaks down a build system where only 4 of 24 martial arts can be equipped, with arts setting each other up so players can judge whether a build chains together."
+ },
+ "http://www.gamelook.com.cn/2026/12/609361": {
+  "zh_title": "腾讯光子：LAP拉普，AI×3D 场景全链路资产生成实践",
+  "zh_oneliner": "腾讯光子分享 LAP 拉普的 AI×3D 场景资产全链路生成实践，强调真正的难点不在能否生成，而在可控性、下游接管与规模化治理。",
+  "en_title": "Tencent LightSpeed's LAP: AI × 3D Scene Asset Generation Across the Full Pipeline",
+  "en_oneliner": "Tencent LightSpeed shares its LAP practice for AI-driven 3D scene asset generation across the full pipeline, stressing that controllability, downstream handoff and scaled governance matter more than generation alone."
+ },
+ "https://www.gameres.com/901204004.html": {
+  "zh_title": "《Varsapura》官方中文名确认为《雨之城》，角色纱雪 Vlog 上线",
+  "zh_oneliner": "米哈游与 HoYoverse 联合开发的 UE5 都市开放世界预研产品《Varsapura》中文名定为《雨之城》，并发布角色纱雪的中文配音 Vlog。",
+  "en_title": "Varsapura Gets Official Chinese Name Rain City, Shaxue Character Vlog Released",
+  "en_oneliner": "The UE5 urban open-world prototype Varsapura, co-developed by miHoYo and HoYoverse, has confirmed Rain City as its Chinese name and released a Chinese voice vlog for the character Shaxue."
  }
 }
