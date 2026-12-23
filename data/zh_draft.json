@@ -71908,5 +71908,35 @@
   "zh_oneliner": "Cocos 论坛开设专帖汇总用 AI 做小游戏的作品，邀请开发者集中发帖交流。",
   "en_title": "AI Mini-Game Showcase",
   "en_oneliner": "The Cocos forum has opened a dedicated thread collecting AI-made mini-games and inviting developers to share their work there."
+ },
+ "https://dev.to/baojie05641/bountyscout-an-openclaw-agent-that-hunts-free-game-contests-every-morning-344o": {
+  "zh_title": "BountyScout：每天早上自动搜免费游戏竞赛的 OpenClaw 智能体",
+  "zh_oneliner": "一名独立开发者分享了自己用 OpenClaw 搭建的智能体，专门替他盯免费游戏悬赏与 Game Jam，免得热门赛事一开就被海量参赛者淹没。",
+  "en_title": "BountyScout: an OpenClaw agent that hunts free game contests every morning",
+  "en_oneliner": "A solo indie developer shares an OpenClaw agent built to track free game bounties and game jams for him, so popular contests do not get buried under thousands of entries before he sees them."
+ },
+ "https://gameworldobserver.com/2026/12/23/the-gaming-industry-in-2026-by-the-numbers-an-overview-by-gamesindustry": {
+  "zh_title": "用数字看 2026 年游戏行业：GamesIndustry 年度盘点",
+  "zh_oneliner": "GamesIndustry 发布年度信息图盘点 2026 年游戏业关键数据，Game World Observer 摘出了其中最值得关注的几项。",
+  "en_title": "The Gaming Industry in 2026 by the Numbers — An Overview by GamesIndustry",
+  "en_oneliner": "GamesIndustry has published its annual infographic of key 2026 gaming figures, and Game World Observer highlights the numbers most worth noting."
+ },
+ "https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager": {
+  "zh_title": "腾讯将关停《英雄联盟电竞经理》",
+  "zh_oneliner": "腾讯宣布手游《英雄联盟电竞经理》将于 2027 年 1 月 26 日停运，这款在中国运营四年多的产品即将结束服务。",
+  "en_title": "Tencent to shut down League of Legends Esports Manager",
+  "en_oneliner": "Tencent will shut down the mobile game League of Legends Esports Manager on January 26, 2027, ending a run of more than four years in China."
+ },
+ "https://80.lv/articles/sparseal-makes-its-3d-modeling-texturing-app-uniform-free": {
+  "zh_title": "Sparseal 将 3D 建模与贴图应用 Uniform 免费开放",
+  "zh_oneliner": "Sparseal 把旗下 3D 建模与贴图工具 Uniform 改为免费，独立开发者又多了一个零成本做资产的选择。",
+  "en_title": "Sparseal Makes Its 3D Modeling & Texturing App Uniform Free",
+  "en_oneliner": "Sparseal has made its 3D modeling and texturing tool Uniform free, giving indie developers another zero-cost option for creating assets."
+ },
+ "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky": {
+  "zh_title": "主播 xQc 直播用 AI 克隆独立游戏，引发争议",
+  "zh_oneliner": "前《守望先锋》职业选手、现人气主播 xQc 在直播中当众用 AI 复刻一款独立游戏，招致玩家与开发者批评。",
+  "en_title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
+  "en_oneliner": "Former Overwatch pro turned popular streamer xQc drew criticism from players and developers after AI-cloning an indie game live on camera."
  }
 }
