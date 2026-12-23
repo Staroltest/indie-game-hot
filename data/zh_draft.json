@@ -70780,5 +70780,23 @@
   "zh_oneliner": "Capcom 品牌营销团队专访制作人 Masato Kumazawa，谈即将推出的剧情 DLC、新主角 Canine 以及重返浣熊市废墟的看点。",
   "en_title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
   "en_oneliner": "Capcom's brand marketing team interviews producer Masato Kumazawa about the upcoming story DLC, new protagonist Canine, and what awaits in the ruins of Raccoon City."
+ },
+ "https://www.gcores.com/articles/223870": {
+  "zh_title": "Xbox 持续中断数小时后恢复，官方深表歉意",
+  "zh_oneliner": "Xbox Live 账号与个人资料服务故障数小时后已恢复，期间登录及需联网的功能受影响，官方已公开致歉。",
+  "en_title": "Xbox service restored after hours-long outage, company apologizes",
+  "en_oneliner": "Xbox Live account and profile services are back after an outage lasting several hours that disrupted sign-ins and online features, with the company issuing a public apology."
+ },
+ "https://www.gcores.com/articles/223867": {
+  "zh_title": "《超时空战士2》独立版正式公布",
+  "zh_oneliner": "横版射击游戏《Sad Burst 2》独立版定于 2027 年第一季度登陆 Steam，包含主线战役、多人对战与合作模式，并支持用地图编辑器制作和分享社区关卡。",
+  "en_title": "Sad Burst 2 standalone edition officially announced",
+  "en_oneliner": "Side-scrolling shooter Sad Burst 2 will launch as a standalone edition on Steam in Q1 2027 with a campaign, multiplayer and co-op modes, plus a map editor for creating and sharing community levels."
+ },
+ "https://dev.to/debatora/i-pre-registered-three-attacks-on-my-own-ai-judge-heres-what-survived-53d2": {
+  "zh_title": "我预先登记了对自家 AI 评审的三次攻击，这是最终留下的结论",
+  "zh_oneliner": "作者在运行实验前先公开登记了三项旨在攻破其产品所依赖的 AI 评审的测试，并复盘了哪些防御在攻击下依然成立。",
+  "en_title": "I pre-registered three attacks on my own AI judge. Here's what survived.",
+  "en_oneliner": "The author pre-registered three experiments designed to break the AI judge their product depends on, then reported which defenses survived the attacks."
  }
 }
