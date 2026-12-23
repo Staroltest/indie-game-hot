@@ -71146,5 +71146,59 @@
   "zh_oneliner": "Team Cherry 放出《丝之歌》新扩展预告，确认这款免费 DLC 计划在 2027 年上线。",
   "en_title": "Hollow Knight: Silksong - Steelslayer Expansion Teased, Free DLC Arriving In 2027",
   "en_oneliner": "Team Cherry has teased a new Silksong expansion, confirming the free DLC is planned to arrive in 2027."
+ },
+ "https://dev.to/lunct/731m-parameters-200ms-first-motion-mugen-morph-audio-driven-facial-animation-api-guide-486a": {
+  "zh_title": "7310 万参数、首帧动作不到 200 毫秒：Mugen Morph 音频驱动面部动画 API 指南",
+  "zh_oneliner": "介绍一款由音频驱动面部动画的 API，涵盖 2D、ARKit 与 3DGS 方案，并提供 Unity 和 Unreal 插件及 2D 开源预览。",
+  "en_title": "73.1M Parameters, <200ms First Motion: Mugen Morph Audio-Driven Facial Animation API Guide",
+  "en_oneliner": "An introduction to an audio-driven facial animation API covering 2D, ARKit and 3DGS approaches, with Unity and Unreal plugins and a 2D open-source preview."
+ },
+ "https://dev.to/cindyoswald17/your-coding-agent-can-write-a-tank-bot-battletraining-will-rank-it-2ckn": {
+  "zh_title": "你的编程智能体能写坦克机器人，battle.training 会给它排名",
+  "zh_oneliner": "一篇赞助介绍，讲述开发者可让编程智能体编写坦克对战机器人，再到 battle.training 的天梯上检验排名。",
+  "en_title": "Your Coding Agent Can Write a Tank Bot. battle.training Will Rank It.",
+  "en_oneliner": "A sponsored introduction to having a coding agent write a tank battle bot and testing its ranking on the battle.training ladder."
+ },
+ "https://forum.cocos.org/t/topic/178493": {
+  "zh_title": "AI 这样发展，程序员还有必要存在吗：2 天一个游戏上线",
+  "zh_oneliner": "一名开发者分享用 AI 在两天内完成美术、音效、程序与数值的游戏上线经历，并讨论程序员角色的变化。",
+  "en_title": "If AI Keeps Advancing Like This, Are Programmers Still Needed? A Game Shipped in Two Days",
+  "en_oneliner": "A developer shares shipping a game in two days with AI handling art, audio, code and balancing, and discusses how the programmer's role is changing."
+ },
+ "http://www.chuapp.com/article/291866.html": {
+  "zh_title": "在拉斯维加斯，千人公开赛成了一场玩家的嘉年华",
+  "zh_oneliner": "触乐记者受拳头邀请赴拉斯维加斯，现场记录《云顶之弈》千人公开赛如何办成一场玩家嘉年华。",
+  "en_title": "In Las Vegas, a Thousand-Player Open Became a Carnival for Players",
+  "en_oneliner": "A ChuApp reporter invited by Riot travels to Las Vegas to cover how a thousand-player Teamfight Tactics open turned into a carnival for players."
+ },
+ "https://dev.to/playpuzzle/building-an-educational-pentomino-puzzle-engine-with-javascript-geometry-algorithms-and-spatial-4g7m": {
+  "zh_title": "用 JavaScript 构建教育型五格拼板谜题引擎：几何、算法与空间推理",
+  "zh_oneliner": "探讨把数学、计算思维与教育心理学结合，用 JavaScript 打造互动式五格拼板谜题引擎的做法。",
+  "en_title": "Building an Educational Pentomino Puzzle Engine with JavaScript: Geometry, Algorithms and Spatial Reasoning",
+  "en_oneliner": "Exploring how to combine mathematics, computational thinking and educational psychology to build an interactive pentomino puzzle engine in JavaScript."
+ },
+ "https://www.youxituoluo.com/535181.html": {
+  "zh_title": "定名《雨之城》！米哈游旗舰新作发布首支角色 Vlog 短片",
+  "zh_oneliner": "米哈游新作《雨之城》（Varsapura）发布首支角色 Vlog 短片，以中文配音展示都市街景，并向观众征集后续拍摄建议。",
+  "en_title": "Named Varsapura: miHoYo's Flagship New Title Releases Its First Character Vlog Short",
+  "en_oneliner": "miHoYo's new title Varsapura releases its first character Vlog short, showing its city streets with Chinese voice acting and asking viewers for ideas for future videos."
+ },
+ "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027": {
+  "zh_title": "《空洞骑士：丝之歌》第二个免费扩展已预告，2027 年到来",
+  "zh_oneliner": "Team Cherry 在《丝之歌》“悲伤之海”DLC 之后又预告了第二个免费扩展，计划于 2027 年推出。",
+  "en_title": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
+  "en_oneliner": "Team Cherry has teased a second free expansion for Silksong following the Sea of Sorrow DLC, planned for release in 2027."
+ },
+ "https://forum.cocos.org/t/topic/178494": {
+  "zh_title": "【作品分享】AI 做的小游戏，求大佬帮忙提意见",
+  "zh_oneliner": "一名开发者分享自己用 AI 做的小游戏，邀请论坛同行体验并指出问题、提出改进意见。",
+  "en_title": "[Work Showcase] A Small Game Made with AI — Feedback Welcome",
+  "en_oneliner": "A developer shares a small game made with AI and invites fellow forum members to try it and point out problems and improvements."
+ },
+ "https://www.gameres.com/901204005.html": {
+  "zh_title": "从并肩作战到登上更高舞台！AQ 晋级 VCT 启点赛，技嘉 AORUS 硬核护航",
+  "zh_oneliner": "《无畏契约》AQ 战队晋级 VCT CN 2027 启点赛，合作伙伴技嘉 AORUS 以硬件保障与联名产品支持其征程。",
+  "en_title": "From Fighting Side by Side to a Bigger Stage: AQ Advances to the VCT Kickoff with GIGABYTE AORUS Support",
+  "en_oneliner": "Valorant team AQ has advanced to the VCT CN 2027 Kickoff, backed by partner GIGABYTE AORUS with hardware support and co-branded products."
  }
 }
