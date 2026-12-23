@@ -72328,5 +72328,41 @@
   "zh_oneliner": "文章点评《鸣潮》新版本 PV 把机甲载具与美式西部牛仔风混搭出的反差感，以及酸性爵士配乐带来的氛围。",
   "en_title": "Mechs Plus Cowboys: Wuthering Waves' Latest Contrast Is Oddly Addictive",
   "en_oneliner": "The article reviews how Wuthering Waves' new version PV mixes mech vehicles with American western cowboy style, set to an acid-jazz track."
+ },
+ "https://store.steampowered.com/news/300785": {
+  "zh_title": "《军团要塞 2》更新发布",
+  "zh_oneliner": "Valve 推送了一次自动更新，修复了部分地图脚本无法读取特定数据的问题。",
+  "en_title": "Team Fortress 2 Update Released",
+  "en_oneliner": "Valve shipped an automatic update fixing an issue where some map scripts could not read certain data."
+ },
+ "https://dev.to/rafael_rmayer/bia-e-lume-o-caminho-das-tintas-um-mundo-para-explorar-nao-para-conquistar-1mm9": {
+  "zh_title": "《Bia e Lume — 颜料之路》：一个用来探索而非征服的世界",
+  "zh_oneliner": "开发日志第一章，作者谈自己为何想做一款弱化目标感、鼓励玩家自在漫游的游戏。",
+  "en_title": "Bia e Lume — O Caminho das Tintas: um mundo para explorar, não para conquistar",
+  "en_oneliner": "The first dev diary entry, where the author explains wanting to make a game that downplays objectives and invites free wandering."
+ },
+ "https://dev.to/sefa_doan_6601b9c2146889/free-epic-game-24h-100-off-ccnagithub-udemy-coupons-new-local-llm-tools-dec-23-2026-19mm": {
+  "zh_title": "限时免费 Epic 游戏、CCNA/GitHub Udemy 优惠券与本地 LLM 工具汇总（12 月 23 日）",
+  "zh_oneliner": "汇总当日限时免费的 PC 游戏、编程课程优惠，以及新发布的本地大模型开发工具。",
+  "en_title": "Free Epic Game (24h), 100% Off CCNA/GitHub Udemy Coupons & New Local LLM Tools (Dec 23, 2026)",
+  "en_oneliner": "A roundup of the day's limited-time free PC game, programming course deals, and newly released local LLM tools."
+ },
+ "https://www.yystv.cn/p/14805": {
+  "zh_title": "为什么说中式恐怖的最高殿堂，是农村的菜地？",
+  "zh_oneliner": "从民俗恐怖的创作现场切入，讨论为何乡土日常场景比常见的荒村古宅更能营造中式恐怖感。",
+  "en_title": "Why Is a Rural Vegetable Plot the Highest Temple of Chinese Horror?",
+  "en_oneliner": "A look at folk-horror creation, arguing that everyday rural scenes evoke Chinese horror more powerfully than familiar haunted-house tropes."
+ },
+ "https://www.yystv.cn/p/14807": {
+  "zh_title": "AI能把鬼变成人，即便这个人是xQc",
+  "zh_oneliner": "讲述头部主播 xQc 近期用 AI 工具做游戏的走红经历，以及氛围编程在直播圈引发的讨论。",
+  "en_title": "AI Can Turn a Ghost into a Human, Even If That Human Is xQc",
+  "en_oneliner": "How top streamer xQc went viral building a game with AI tools, and the vibe-coding debate it sparked in streaming circles."
+ },
+ "https://www.yystv.cn/p/14806": {
+  "zh_title": "最后的大镖客：克林特·伊斯特伍德逝世，享年96岁",
+  "zh_oneliner": "纪念演员兼导演克林特·伊斯特伍德，回顾他横跨西部片与导演生涯的银幕形象。",
+  "en_title": "The Last Gunslinger: Clint Eastwood Dies at 96",
+  "en_oneliner": "A tribute to actor and director Clint Eastwood, looking back at a screen career spanning westerns and acclaimed directing work."
  }
 }
