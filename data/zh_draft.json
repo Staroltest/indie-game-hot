@@ -71206,5 +71206,59 @@
   "zh_oneliner": "武侠放置RPG《Murim Gaeup: Raise Your Sect》开发者分享远征地图如何迫使玩家在强化战力与保住收益之间做抉择，为自动运行的玩法加入关键决策点。",
   "en_title": "Plus 60% attack or half your loot: the expedition map in my idle RPG",
   "en_oneliner": "The developer of the wuxia idle RPG Murim Gaeup: Raise Your Sect explains how its expedition map forces players to choose between stronger attacks and keeping their loot, adding a key decision point to an otherwise automated loop."
+ },
+ "https://80.lv/articles/fable-lets-you-marry-multiple-people-but-divorce-costs-your-gold": {
+  "zh_title": "《Fable》可以娶多个人，但离婚要花金币",
+  "zh_oneliner": "Playground Games 介绍新作的关系系统设计，多配偶与离婚代价如何成为玩法的一部分，对做生活模拟与角色关系的开发者有参考价值。",
+  "en_title": "Fable Lets You Marry Multiple People, but Divorce Costs Your Gold",
+  "en_oneliner": "Playground Games explains how Fable's relationship system turns multiple marriages and costly divorces into gameplay, a useful reference for developers designing character relationships."
+ },
+ "https://dev.to/kathines_garcia/how-i-built-a-zero-backend-4-letter-word-ladder-game-and-instant-bfs-solver-in-19-kb-3a9": {
+  "zh_title": "我如何用 19 KB 做了一个零后端四字母单词梯游戏和即时 BFS 求解器",
+  "zh_oneliner": "作者复盘一款可无限练习的四字母单词梯游戏如何做到零后端、体积仅 19 KB，并内置即时 BFS 求解器。",
+  "en_title": "How I Built a Zero-Backend 4-Letter Word Ladder Game and Instant BFS Solver in 19 KB",
+  "en_oneliner": "A build log on making an endless four-letter word ladder game with no backend, a 19 KB footprint, and an instant BFS solver."
+ },
+ "https://dev.to/king_of_kings_24/i-built-a-3d-light-and-shadow-webgl-puzzle-platformer-shadow-lantern-in-threejs-looking-for-40mg": {
+  "zh_title": "我用 Three.js 做了一个 3D 光影 WebGL 解谜平台游戏《Shadow Lantern》，求反馈",
+  "zh_oneliner": "开发者分享其浏览器端 3D 光影解谜平台游戏的冬季更新，游戏基于 HTML5 与 Three.js、无需下载即可在桌面和移动端游玩。",
+  "en_title": "I built a 3D light-and-shadow WebGL puzzle platformer (Shadow Lantern) in Three.js — looking for feedback!",
+  "en_oneliner": "A developer shares the winter update for a browser-based 3D light-and-shadow puzzle platformer built with HTML5 and Three.js, playable on desktop and mobile with no download."
+ },
+ "https://dev.to/sameer_ahmad/measuring-stick-drift-with-javascript-resting-offset-deadzones-and-circularity-1i2p": {
+  "zh_title": "用 JavaScript 测量摇杆漂移：静止偏移、死区与圆度",
+  "zh_oneliner": "文章讲解如何用浏览器 Gamepad API 的原始数据量化手柄摇杆漂移，涵盖静止偏移、死区设置与圆度检测。",
+  "en_title": "Measuring Stick Drift with JavaScript: Resting Offset, Deadzones, and Circularity",
+  "en_oneliner": "A guide to quantifying controller stick drift with raw browser Gamepad API data, covering resting offset, deadzones, and circularity checks."
+ },
+ "https://dev.to/liqiorg/building-a-zero-deadzone-browser-gamepad-diagnostics-sdk-in-typescript-drift-72-sector-56em": {
+  "zh_title": "用 TypeScript 构建零死区浏览器手柄诊断 SDK（漂移、72 扇区圆度与 WebHID）",
+  "zh_oneliner": "作者介绍一款浏览器手柄诊断 SDK，超越简单的轴值打印，能检测静止漂移并做 72 扇区圆度分析，还接入了 WebHID。",
+  "en_title": "Building a Zero-Deadzone Browser Gamepad Diagnostics SDK in TypeScript (Drift, 72-Sector Circularity & WebHID)",
+  "en_oneliner": "A browser gamepad diagnostics SDK that goes beyond printing axis values to detect resting drift, run 72-sector circularity analysis, and use WebHID."
+ },
+ "https://dev.to/zoomygames/wasd-did-nothing-until-you-clicked-keyboard-focus-and-iframe-games-3l7b": {
+  "zh_title": "点一下之前 WASD 毫无反应：键盘焦点与 iframe 游戏",
+  "zh_oneliner": "开发者复盘移除标题画面后键盘失灵的问题，根源在 iframe 内游戏的键盘焦点，适合做网页嵌入游戏的人避坑。",
+  "en_title": "WASD did nothing until you clicked: keyboard focus and iframe games",
+  "en_oneliner": "A postmortem on keyboard input breaking after removing a title screen, tracing the cause to keyboard focus inside iframe-embedded games."
+ },
+ "https://dev.to/byte2046/a-browser-side-junk-value-calculator-in-plain-javascript-state-persistence-and-sourced-data-agl": {
+  "zh_title": "用原生 JavaScript 做一个浏览器端废品价值计算器：状态、持久化与数据来源",
+  "zh_oneliner": "一篇教程式开发记录，讲如何用原生 JavaScript 实现带状态管理、本地持久化和可溯源数据的浏览器端计算器工具。",
+  "en_title": "A Browser-Side Junk Value Calculator in Plain JavaScript: State, Persistence and Sourced Data",
+  "en_oneliner": "A tutorial-style build log on a plain-JavaScript browser calculator with state management, local persistence, and sourced data."
+ },
+ "https://dev.to/ashbornlabs/a-pixel-art-sprite-pipeline-that-starts-in-blender-16j2": {
+  "zh_title": "一条从 Blender 开始的像素风精灵流水线",
+  "zh_oneliner": "文章提出小体量 2D 游戏的像素角色生产流程：先在 Blender 里建模绑骨，再产出多方向多动画的精灵帧，避免逐帧手绘。",
+  "en_title": "A pixel-art sprite pipeline that starts in Blender",
+  "en_oneliner": "A pixel-art character pipeline for small 2D games that starts with modeling and rigging in Blender to produce multi-direction, multi-animation sprite frames without hand-drawing every frame."
+ },
+ "https://dev.to/karan_pandey/i-made-minecrafts-world-generation-run-in-the-browser-46a0": {
+  "zh_title": "我让 Minecraft 的世界生成在浏览器里跑了起来",
+  "zh_oneliner": "作者介绍 BuildCraft 的免费种子地图如何用 Web Workers 在浏览器端生成真实的 Minecraft 地形、村庄与纹理，全程无需服务器。",
+  "en_title": "I made Minecraft's world generation run in the browser",
+  "en_oneliner": "How BuildCraft's free seed map generates real Minecraft terrain, villages, and textures in Web Workers in the browser, with no server."
  }
 }
