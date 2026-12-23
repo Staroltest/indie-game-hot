@@ -71398,5 +71398,83 @@
   "zh_oneliner": "一篇实操文章，盘点把短视频抽帧拼成透明精灵表时容易悄悄出错的几个环节。",
   "en_title": "MP4 to transparent sprite sheet in the browser: the pitfalls that ruin your frames",
   "en_oneliner": "A practical piece on the places where turning a short clip into a transparent sprite sheet quietly goes wrong."
+ },
+ "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one": {
+  "zh_title": "《星球大战：旧共和国武士》重制版首发不会进 Game Pass，Saber 对泄露预告里的标志也不明所以",
+  "zh_oneliner": "Saber 表示重制版首发不在 Game Pass，泄露的 Xbox 预告中出现该标志的原因连开发方也说不清，提醒开发者宣发素材与平台页面需严防提前曝光。",
+  "en_title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
+  "en_oneliner": "Saber says the remake will not launch on Game Pass and cannot explain why the logo appeared in a leaked Xbox trailer, a reminder to guard marketing assets and store pages against early exposure."
+ },
+ "https://dev.to/robert_grkikyan/i-built-a-browser-game-with-claude-code-claudemd-test-bots-and-one-build-for-every-game-portal-4e8e": {
+  "zh_title": "用 Claude Code 做了一款浏览器游戏：CLAUDE.md、测试机器人与一套构建适配所有游戏门户",
+  "zh_oneliner": "作者让 Claude Code 包揽全部代码、自己只做把关，并分享用 CLAUDE.md 约束上下文、测试机器人验玩法、一份构建投放多个游戏门户的做法。",
+  "en_title": "I built a browser game with Claude Code: CLAUDE.md, test bots and one build for every game portal",
+  "en_oneliner": "The author let Claude Code write all the code while acting as reviewer, sharing how a CLAUDE.md file, test bots and a single build can serve every game portal."
+ },
+ "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million": {
+  "zh_title": "《Story of Seasons: Grand Bazaar》全球出货量突破 100 万份",
+  "zh_oneliner": "Marvelous 宣布该作全球累计出货含数字版已破百万，可作中型 IP 在主机平台长线销售表现的参考。",
+  "en_title": "Story Of Seasons: Grand Bazaar Sales Surpass 1 Million",
+  "en_oneliner": "Marvelous announced the game has passed one million units shipped worldwide including digital sales, a useful reference for mid-sized IP performance on consoles."
+ },
+ "https://dev.to/shen_david_c3b516b7a40aae/how-i-built-a-python-solver-to-verify-takuzu-puzzle-guides-187l": {
+  "zh_title": "我如何用 Python 求解器验证 Takuzu 谜题攻略",
+  "zh_oneliner": "作者为攻略站 Play455 写了 Python 求解器自动核验 Takuzu 谜题解法，兼顾玩家不卡关与开发者可复现验证。",
+  "en_title": "How I Built a Python Solver to Verify Takuzu Puzzle Guides",
+  "en_oneliner": "The author built a Python solver for the Play455 guide site to automatically verify Takuzu puzzle solutions, keeping players unstuck and checks reproducible for developers."
+ },
+ "https://dev.to/blade_long/automating-2d-game-asset-generation-with-mcp-servers-in-claude-code-cursor-ch7": {
+  "zh_title": "用 MCP 服务器在 Claude Code 与 Cursor 里自动化生成 2D 游戏素材",
+  "zh_oneliner": "作者指出没有 MCP 时让编程代理生成行走动画只会得到一张散落的 PNG，接入 MCP 服务器才能拿到可直接进引擎的精灵图流程。",
+  "en_title": "Automating 2D Game Asset Generation with MCP Servers in Claude Code & Cursor",
+  "en_oneliner": "Without MCP, asking a coding agent for a walk cycle yields a stray PNG; MCP servers turn that into an engine-ready sprite workflow in Claude Code and Cursor."
+ },
+ "https://dev.to/blade_long/godot-4-vs-unity-2d-vs-phaser-3-coordinate-systems-pivots-atlas-json-compared-28a0": {
+  "zh_title": "Godot 4、Unity 2D 与 Phaser 3 对比：坐标系、锚点与图集 JSON 的差异",
+  "zh_oneliner": "同一张精灵图在三个引擎里对帧的理解并不一致，作者逐项对比坐标系、锚点与图集 JSON，帮开发者判断导出物是否真的引擎就绪。",
+  "en_title": "Godot 4 vs Unity 2D vs Phaser 3: Coordinate Systems, Pivots & Atlas JSON Compared",
+  "en_oneliner": "The same sprite sheet means different things in each engine, so the author compares coordinate systems, pivots and atlas JSON to judge whether exports are truly engine-ready."
+ },
+ "https://dev.to/pierre_9cc21c575d5e066c8f/treating-ai-game-prompts-like-source-code-versioning-diffs-and-playtests-26m3": {
+  "zh_title": "把 AI 游戏提示词当源码管：版本、差异与试玩测试",
+  "zh_oneliner": "一位没做过游戏的开发者分享把提示词纳入版本管理、用差异追踪改动并靠真人试玩发现第一关卡点的工作流。",
+  "en_title": "Treating AI Game Prompts Like Source Code: Versioning, Diffs and Playtests",
+  "en_oneliner": "A developer who had never shipped a game shares versioning prompts like code, tracking diffs and using playtests to find where players get stuck."
+ },
+ "https://dev.to/maxxai/31-game-asset-packs-for-eu999-the-math-behind-my-complete-asset-bundle-12nd": {
+  "zh_title": "31 个游戏素材包卖 9.99 欧元：我的完整素材捆绑包定价算账",
+  "zh_oneliner": "作者公开自家素材捆绑包的定价逻辑与免费包引流打法，可作独立开发者卖素材包时定价与转化设计的参考。",
+  "en_title": "31 game asset packs for €9.99: the math behind my Complete Asset Bundle",
+  "en_oneliner": "The author breaks down the pricing math and free-pack funnel behind their asset bundle, a reference for indie developers selling asset packs."
+ },
+ "https://www.gameres.com/901204009.html": {
+  "zh_title": "对话 Unity 首席人工智能官：Vector 上线 18 个月，AI 获客算法演进背后的取舍",
+  "zh_oneliner": "Unity 首席人工智能官 Felix Thé 复盘 Vector 上线 18 个月的算法取舍、长周期回收表现与数据壁垒，关乎买量团队的投放判断。",
+  "en_title": "Talking with Unity's Chief AI Officer: 18 months of Vector and the trade-offs behind its AI user-acquisition algorithms",
+  "en_oneliner": "Unity's chief AI officer Felix Thé reviews 18 months of Vector, its algorithm trade-offs, long-window returns and data moat, relevant to teams buying installs."
+ },
+ "https://www.gameres.com/901204008.html": {
+  "zh_title": "共话流量突破，国产 3A 如何走向世界：全球游戏出海营销论坛在沪举办",
+  "zh_oneliner": "上海全球游戏出海营销论坛汇集行业嘉宾讨论获客增长、AI 应用与国产 3A 全球化，对计划出海的团队有借鉴意义。",
+  "en_title": "Breaking through on traffic: how Chinese AAA games go global, from a Shanghai overseas-marketing forum",
+  "en_oneliner": "A Shanghai forum on overseas game marketing gathered speakers on user acquisition, AI and taking Chinese AAA titles global, useful for teams planning to go abroad."
+ },
+ "https://www.gameres.com/901204007.html": {
+  "zh_title": "谁能拿到今年游戏圈大结果？TapTap 年度游戏大赏玩家奖投票开启",
+  "zh_oneliner": "2026 TapTap 年度游戏大赏玩家奖投票开启，9 项奖项全由玩家票选，专业奖入围名单同步公布。",
+  "en_title": "TapTap's annual game awards open player voting for this year's big winners",
+  "en_oneliner": "Voting has opened for the 2026 TapTap annual awards, with nine player-voted categories and the professional award shortlist announced alongside."
+ },
+ "https://80.lv/articles/grotesque-breathing-animation-made-with-blender-s-shape-keys": {
+  "zh_title": "用 Blender 形态键做的怪诞呼吸动画",
+  "zh_oneliner": "Tomasz Woźniakowski 分享新作，用 Blender 形态键做出令人不安又迷人的呼吸动画效果，可参考角色形变动画的思路。",
+  "en_title": "Grotesque Breathing Animation Made with Blender's Shape Keys",
+  "en_oneliner": "Tomasz Woźniakowski shared a new piece using Blender shape keys for a disturbing yet attractive breathing animation, a reference for character deformation work."
+ },
+ "https://dev.to/zero_attrition/building-zero-attrition-my-journey-with-codex-and-ai-7km": {
+  "zh_title": "开发《Zero Attrition》：我与 Codex 和 AI 协作的历程",
+  "zh_oneliner": "开发者 Corey 记录用 Codex 与 AI 协作开发 Unity 科幻 Roguelite《Zero Attrition》的过程，是 AI 辅助独立开发的实操复盘。",
+  "en_title": "Building Zero Attrition: My Journey with Codex and AI",
+  "en_oneliner": "Developer Corey documents building the Unity sci-fi roguelite Zero Attrition with Codex and AI assistance, a practical log of AI-assisted indie development."
  }
 }
