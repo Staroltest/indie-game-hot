@@ -72022,5 +72022,53 @@
   "zh_oneliner": "Cliff Bleszinski 谈游戏业对 AI 的隐秘依赖，认为从业者普遍在使用却不愿公开承认，并预言随之而来的乱象。",
   "en_title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
   "en_oneliner": "Cliff Bleszinski discusses the game industry's secret reliance on AI, arguing that developers widely use it without admitting it and predicting the mess to come."
+ },
+ "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026": {
+  "zh_title": "指南：2026 年最佳 Nintendo Switch 1 与 2 游戏",
+  "zh_oneliner": "Nintendo Life 盘点 2026 年 Switch 与 Switch 2 平台的 50 款年度佳作，可供独立团队观察主机市场格局与同类作品定位。",
+  "en_title": "Guide: Best Nintendo Switch 1 & 2 Games Of 2026",
+  "en_oneliner": "Nintendo Life rounds up 50 standout Switch and Switch 2 games of 2026, a useful reference for indie teams watching the console market and comparable titles."
+ },
+ "https://indiegamereviewer.com/hell-maiden-preview-ascend-to-bullet-paradiso-early-access": {
+  "zh_title": "《Hell Maiden》抢先体验预览：升向弹幕天堂",
+  "zh_oneliner": "这篇预览介绍了融合类吸血鬼幸存者玩法、《神曲》意象与魔法少女题材的弹幕天堂游戏《Hell Maiden》，并评价其抢先体验版本的表现。",
+  "en_title": "Hell Maiden Preview – Ascend to Bullet Paradiso (Early Access)",
+  "en_oneliner": "This preview looks at Hell Maiden, a bullet-heaven game blending Vampire Survivors-style play with Dante's Inferno imagery and magical girls, and assesses its Early Access build."
+ },
+ "https://gamefromscratch.com/create-shaders-using-c-with-yotsuba-shader": {
+  "zh_title": "用 Yotsuba Shader 以 C# 编写着色器",
+  "zh_oneliner": "Yotsuba Shader 让开发者能用写游戏逻辑的 C# 来编写着色器，为熟悉 C# 的团队降低了图形编程的入门门槛。",
+  "en_title": "Create Shaders using C# with Yotsuba Shader",
+  "en_oneliner": "Yotsuba Shader lets developers write shaders in C#, the same language as their game logic, lowering the barrier to graphics programming for C# teams."
+ },
+ "https://dev.to/cubemastery_team_92aa9d99/building-a-small-guide-site-that-separates-confirmed-dlc-clues-from-speculation-e89": {
+  "zh_title": "搭建一个区分已确认 DLC 线索与猜测的小型攻略站",
+  "zh_oneliner": "作者分享了如何搭建攻略站，把官方确认的 DLC 信息与玩家猜测分开呈现，避免传闻被误读成更新说明。",
+  "en_title": "Building a small guide site that separates confirmed DLC clues from speculation",
+  "en_oneliner": "The author shares how to build a guide site that keeps confirmed DLC information separate from player speculation, so rumors are not mistaken for patch notes."
+ },
+ "https://dev.to/statementdrop/unpacking-grr-grr-gnomes-demo-v137-exact-sell-multipliers-fuel-math-and-the-krakens-2000-hp-33mk": {
+  "zh_title": "拆解《Grr Grr Gnomes》Demo v1.3.7：售价倍率、燃料计算与海怪的 2000 点生命",
+  "zh_oneliner": "作者从 Unity 客户端数据出发，拆解该 Demo 的售价倍率、燃料消耗公式与海怪生命值等具体数值设计。",
+  "en_title": "Unpacking Grr Grr Gnomes Demo v1.3.7: Exact Sell Multipliers, Fuel Math and the Kraken's 2,000 HP",
+  "en_oneliner": "Working from the Unity client data, the author breaks down the demo's sell multipliers, fuel consumption math, and the kraken's health as concrete examples of systems tuning."
+ },
+ "https://dev.to/hosting_vibe/a-minecraft-server-that-sleeps-when-nobody-plays-and-wakes-up-when-someone-joins-f0h": {
+  "zh_title": "无人游玩时休眠、有人加入时唤醒的 Minecraft 服务器",
+  "zh_oneliner": "文章介绍了一种让小型 Minecraft 服务器在空闲时休眠、玩家加入时自动唤醒的方案，以减少长期空转的资源占用。",
+  "en_title": "A Minecraft server that sleeps when nobody plays, and wakes up when someone joins",
+  "en_oneliner": "This post describes a setup that lets a small Minecraft server sleep while empty and wake automatically when a player joins, cutting idle resource use."
+ },
+ "https://dev.to/nhanlequy12/why-i-hold-the-hit-frame-twice-as-long-in-pixel-art-effects-godot-4-366j": {
+  "zh_title": "为什么我在像素特效中把打击帧延长一倍（Godot 4）",
+  "zh_oneliner": "作者在 Godot 4 中通过延长打击帧停留时间并调整伤害判定帧，让 64×64 像素特效的打击感明显增强，且无需重绘素材。",
+  "en_title": "Why I hold the hit frame twice as long in pixel art effects (Godot 4)",
+  "en_oneliner": "In Godot 4, the author strengthened 64x64 pixel-art effects by holding the hit frame longer and retiming which frame deals damage, without redrawing any art."
+ },
+ "https://dev.to/zdbh119/copper-compass-100-ranked-sets-on-battletraining-rating-953-4ko6": {
+  "zh_title": "copper-compass：在 battle.training 完成 100 场排位，评分 953",
+  "zh_oneliner": "作者分享了自研对战机器人 copper-compass 在 battle.training 打满 100 场排位后的成绩与开源仓库，可供对战 AI 开发者参考。",
+  "en_title": "copper-compass: 100 ranked sets on battle.training, rating 953",
+  "en_oneliner": "The author shares results and the open-source repository for copper-compass, a battle bot that completed 100 ranked sets on battle.training, as a reference for combat AI developers."
  }
 }
