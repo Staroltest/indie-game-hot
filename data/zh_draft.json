@@ -70918,5 +70918,35 @@
   "zh_oneliner": "该作在 Switch 2 上推出 1.1.1 版更新，修复了多个已知问题，是节假日前的一轮常规维护。",
   "en_title": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)",
   "en_oneliner": "The Switch 2 release has received its 1.1.1 update ahead of the holidays, fixing a number of known issues in a routine maintenance pass."
+ },
+ "https://www.gcores.com/articles/223883": {
+  "zh_title": "好莱坞传奇演员、导演克林特·伊斯特伍德去世",
+  "zh_oneliner": "传奇影人克林特·伊斯特伍德以96岁高龄离世，他横跨演员与导演的漫长生涯为影史留下了多部经典作品。",
+  "en_title": "Hollywood legend Clint Eastwood dies at 96",
+  "en_oneliner": "Legendary filmmaker Clint Eastwood has died at 96, closing a decades-long career as both actor and director that left behind many cinema classics."
+ },
+ "https://www.youxituoluo.com/535180.html": {
+  "zh_title": "2026游戏政策年度复盘：监管划线、补贴加码、出海定调",
+  "zh_oneliner": "文章梳理2026年游戏与电竞领域的政策变化，指出监管细化、地方扶持加码，以及人工智能与出海成为贯穿全年的两条主线，对关注扶持政策的团队有参考价值。",
+  "en_title": "2026 game policy in review: tighter regulation, bigger subsidies, and a clear push overseas",
+  "en_oneliner": "A review of 2026 game and esports policy in China, highlighting finer-grained regulation, stronger local support, and AI plus going global as the year's two main threads, useful for teams tracking support policies."
+ },
+ "https://dev.to/jiglib/how-a-photo-becomes-a-playable-jigsaw-puzzle-in-the-browser-3alf": {
+  "zh_title": "一张照片如何在浏览器里变成可玩的拼图游戏",
+  "zh_oneliner": "作者拆解浏览器拼图游戏的开发难点，重点讲拼块吸附、旋转与防丢失等移动端交互细节如何决定手感。",
+  "en_title": "How a Photo Becomes a Playable Jigsaw Puzzle in the Browser",
+  "en_oneliner": "The author breaks down the hard parts of a browser jigsaw game, focusing on how mobile interaction details like piece snapping, rotation, and preventing lost pieces decide the feel."
+ },
+ "https://dev.to/bill_king_d4cd78085ee37d2/at-90-match-both-correct-moves-lowered-the-score-in-my-paint-game-3p6p": {
+  "zh_title": "匹配度已达90%，我的绘画游戏却给两个正确操作都扣了分",
+  "zh_oneliner": "开发者复盘混色游戏的评分逻辑缺陷，说明看似正确的加色操作为何反而拉低匹配分数，以及这类规则设计容易踩的坑。",
+  "en_title": "At 90% match, both correct moves lowered the score in my paint game",
+  "en_oneliner": "A developer postmortem on a color-mixing game's scoring flaw, explaining why seemingly correct additions lowered the match score and what pitfalls this kind of rule design invites."
+ },
+ "https://dev.to/ricco020/brute-forcing-every-darts-checkout-in-python-and-why-169-is-impossible-449i": {
+  "zh_title": "用 Python 穷举飞镖所有结镖路线，以及为什么169分无解",
+  "zh_oneliner": "作者用 Python 穷举飞镖的全部结镖组合，解释哪些分数在一次投掷内根本无法清零，是一次有趣的算法与规则验证练习。",
+  "en_title": "Brute-forcing every darts checkout in Python (and why 169 is impossible)",
+  "en_oneliner": "The author brute-forces every darts checkout combination in Python to show which scores can never be finished in one visit, a fun exercise in algorithms and rule verification."
  }
 }
