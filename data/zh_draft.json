@@ -72070,5 +72070,41 @@
   "zh_oneliner": "作者分享了自研对战机器人 copper-compass 在 battle.training 打满 100 场排位后的成绩与开源仓库，可供对战 AI 开发者参考。",
   "en_title": "copper-compass: 100 ranked sets on battle.training, rating 953",
   "en_oneliner": "The author shares results and the open-source repository for copper-compass, a battle bot that completed 100 ranked sets on battle.training, as a reference for combat AI developers."
+ },
+ "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1": {
+  "zh_title": "开发快照：Godot 4.9 dev 1 发布",
+  "zh_oneliner": "Godot 4.8 发布一周多后，团队已把势头投入 4.9 的首个开发快照，独立开发者可以提前试用并反馈问题。",
+  "en_title": "Dev snapshot: Godot 4.9 dev 1",
+  "en_oneliner": "Just over a week after Godot 4.8 shipped, the team has channeled that momentum into the first Godot 4.9 development snapshot for early testing and feedback."
+ },
+ "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years": {
+  "zh_title": "回看英伟达二十年显卡销售史，更能理解它如今的政治风波",
+  "zh_oneliner": "文章从 2010 年前后与黄仁勋的圆桌聊起，梳理英伟达长期卖显卡的方式，为理解它近期的舆论争议提供背景。",
+  "en_title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
+  "en_oneliner": "Starting from a roundtable with Jensen Huang around 2010, the piece traces how Nvidia has sold graphics cards over two decades to contextualize its recent political controversies."
+ },
+ "https://dev.to/papajams/plotwist-livewire-a-30-second-sales-game-where-the-lamp-listens-52m": {
+  "zh_title": "plotwist Livewire：一款灯会倾听的 30 秒销售小游戏",
+  "zh_oneliner": "这款为 Presage SmartSpectra SDK 挑战赛制作的作品让玩家在 30 秒内推销一件普通物品，并用感知技术让场景中的灯作出回应。",
+  "en_title": "plotwist Livewire — a 30-second sales game where the lamp listens",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this game gives a seller 30 seconds to pitch an ordinary object while sensing technology lets a lamp in the scene respond."
+ },
+ "https://dev.to/_a3456f97de49baa579098/i-built-a-106kb-offline-game-ui-video-sfx-studio-pure-js-3-layer-dsp-6-variation-wav-packs--2o87": {
+  "zh_title": "我做了一个 106KB 的离线游戏、UI 与视频音效工作室",
+  "zh_oneliner": "作者用纯 JavaScript 三层 DSP 合成音效并生成六种变体的 WAV 包，还附带 Godot 与 Unity 接入代码，瞄准原型和 Game Jam 的临时音效需求。",
+  "en_title": "I Built a 106KB Offline Game, UI & Video SFX Studio (Pure-JS 3-Layer DSP + 6-Variation WAV Packs + Godot/Unity Code)",
+  "en_oneliner": "The author built a pure-JavaScript three-layer DSP tool that synthesizes sound effects into six-variation WAV packs with Godot and Unity integration code for prototypes and game jams."
+ },
+ "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes": {
+  "zh_title": "《空洞骑士：丝之歌》最新更新已上线，完整补丁说明公布",
+  "zh_oneliner": "Team Cherry 在公布下一部扩展内容后又推送了本体更新，为后续内容做准备，报道整理了这次更新的完整改动清单。",
+  "en_title": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes",
+  "en_oneliner": "Team Cherry has released a new update for Silksong ahead of its next expansion, and the report rounds up the full list of changes."
+ },
+ "https://aftermath.site/artificial-movie-review-sam-altman": {
+  "zh_title": "《Artificial》会让你生气，但仍然值得一看",
+  "zh_oneliner": "这篇影评认为，讲述 OpenAI 创立到 Sam Altman 短暂被解雇的电影虽然令人恼火，仍值得观众去看。",
+  "en_title": "Artificial Will Make You Mad, But You Should See It Anyway",
+  "en_oneliner": "The review argues that the film dramatizing OpenAI's founding through Sam Altman's brief firing is infuriating yet still worth watching."
  }
 }
