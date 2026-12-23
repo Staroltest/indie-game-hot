@@ -71308,5 +71308,95 @@
   "zh_oneliner": "文章讨论游戏与实时图形开发中大量关键文字只存在于无法选中的像素里，包括 Unity、Unreal 视口浮层中的着色器报错，并介绍如何把这些文字提取出来。",
   "en_title": "Copying Text from Game Engines, Shader Logs, and 3D Viewport Overlays on macOS 15 and Windows 11",
   "en_oneliner": "The post looks at how much critical text in game and real-time graphics work lives only in unselectable pixels, such as shader errors in Unity or Unreal viewport overlays, and how to extract it."
+ },
+ "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion": {
+  "zh_title": "游戏订阅平台是否应该给开发者更多回报？| 观点",
+  "zh_oneliner": "一篇观点文章，讨论 PC Game Pass、PlayStation 与 Apple Arcade 等订阅服务的影响力，以及平台对开发者的分成与支持是否足够。",
+  "en_title": "Do game subscription platforms owe developers more? | Opinion",
+  "en_oneliner": "An opinion piece on the growing influence of services like PC Game Pass, PlayStation and Apple Arcade, and whether platforms give developers enough in return."
+ },
+ "https://www.gcores.com/radios/223900": {
+  "zh_title": "【全剧透！】你让我画地为牢啊，漫威！录音笔VOL.853",
+  "zh_oneliner": "机核会员节目《录音笔》新一期，办公室成员闲聊漫威作品，含全剧透讨论。",
+  "en_title": "[Full spoilers] Marvel, you trapped me! Gcores Recorder VOL.853",
+  "en_oneliner": "A new episode of Gcores' members-only Recorder podcast, with office chat about Marvel and full spoilers."
+ },
+ "https://forum.cocos.org/t/topic/178497": {
+  "zh_title": "【Cocos 4.0】2D 物理系统能力增强：复合碰撞体、独立碰撞体旋转、固定步更新与求解器配置",
+  "zh_oneliner": "Cocos 4.0 的 2D 物理更新：复合碰撞体可独立旋转，并加入固定步回调与求解器参数配置，附可动手试的示例场景。",
+  "en_title": "[Cocos 4.0] Stronger 2D physics: compound colliders, independent collider rotation, fixed-step updates and solver settings",
+  "en_oneliner": "Cocos 4.0 upgrades 2D physics with independently rotatable compound colliders, fixed-step callbacks and solver tuning, plus hands-on example scenes."
+ },
+ "https://dev.to/aweray_en_46c827a12190bf9/how-to-use-your-gpu-workstation-remotely-from-a-laptop-for-3d-rendering-and-video-work-2j3p": {
+  "zh_title": "如何用笔记本远程使用 GPU 工作站做 3D、渲染与视频工作",
+  "zh_oneliner": "一篇实操分享，讲如何从轻便笔记本远程调用家里或办公室里带强 GPU 的工作站，完成建模、渲染等重活。",
+  "en_title": "How to Use Your GPU Workstation Remotely From a Laptop for 3D, Rendering, and Video Work",
+  "en_oneliner": "A practical guide to remotely using a GPU workstation from a lightweight laptop for modeling, rendering and other heavy work."
+ },
+ "https://dev.to/massimiliano_giannini/city-run-vr-ultimate-full-unlocked-no-drm-quest-running-app-20-launch-sale-until-dec-29-nhp": {
+  "zh_title": "City Run VR Ultimate——Quest 跑步应用完整解锁版（12 月 29 日前首发八折）",
+  "zh_oneliner": "一款 Meta Quest 上的 VR 跑步健身应用发售信息，主打一次性买断、无订阅，首发期间有折扣。",
+  "en_title": "City Run VR Ultimate — Full Unlocked No-DRM Quest Running App (20% Launch Sale until Dec 29)",
+  "en_oneliner": "A VR running fitness app for Meta Quest launches with a one-time purchase instead of a subscription, discounted for its launch period."
+ },
+ "https://dev.to/blade_long/ludo-vs-pixellab-vs-spritesheetgen-three-2d-sprite-workflows-compared-for-indie-developers-51n1": {
+  "zh_title": "Ludo vs PixelLab vs SpriteSheetGen：三条 2D 精灵图工作流对比（面向独立开发者）",
+  "zh_oneliner": "对比三款 AI 精灵图工具的定位差异：像素画专精、综合游戏素材平台与精灵表生成，帮独立开发者按需求选型。",
+  "en_title": "Ludo vs PixelLab vs SpriteSheetGen: three 2D sprite workflows compared for indie developers",
+  "en_oneliner": "A comparison of three AI sprite tools — a pixel-art specialist, a broad game-asset platform and a sprite-sheet generator — to help indie developers pick by need."
+ },
+ "https://dev.to/blade_long/one-atlas-many-animations-feeding-phaser-3-from-texturepacker-aseprite-and-spritesheetgen-json-1n91": {
+  "zh_title": "一张图集、许多动画：把 TexturePacker、Aseprite 与 SpriteSheetGen 的 JSON 喂给 Phaser 3",
+  "zh_oneliner": "一篇 Phaser 3 教程，讲如何把不同工具导出的图集 JSON 统一处理，让动画数据顺利进引擎。",
+  "en_title": "One Atlas, Many Animations: Feeding Phaser 3 from TexturePacker, Aseprite and SpriteSheetGen JSON",
+  "en_oneliner": "A Phaser 3 tutorial on handling atlas JSON from different export tools so animation data loads cleanly into the engine."
+ },
+ "https://www.blendernation.com/2026/12/23/the-escapini-brothers-3": {
+  "zh_title": "《Escapini 兄弟》第三集",
+  "zh_oneliner": "BlenderNation 分享的动画短片，全程用 Blender 的 Grease Pencil 制作，主打速度感与幽默动作。",
+  "en_title": "The Escapini Brothers 3",
+  "en_oneliner": "An animated short shared by BlenderNation, made entirely with Blender's Grease Pencil and built around speed, humor and action."
+ },
+ "https://www.gcores.com/radios/223887": {
+  "zh_title": "SP.14 帮罗素兄弟爆改《复联5：毁灭日》的剧本",
+  "zh_oneliner": "机核一期播客，嘉宾一起吐槽并脑洞改写《复仇者联盟5：毁灭日》的剧本走向。",
+  "en_title": "SP.14 Rewriting the Russo brothers' Avengers: Doomsday script",
+  "en_oneliner": "A Gcores podcast episode riffing on and reimagining the plot of Avengers: Doomsday."
+ },
+ "https://nordicgame.com/the-polar-darkness-wins-the-nordic-game-trailer-park-christmas-vote": {
+  "zh_title": "《The Polar Darkness》赢得 Nordic Game Trailer Park 圣诞投票",
+  "zh_oneliner": "芬兰 Horsefly Games 的《The Polar Darkness》在 Nordic Game 的 Trailer Park 圣诞投票中胜出。",
+  "en_title": "The Polar Darkness Wins the Nordic Game Trailer Park Christmas Vote",
+  "en_oneliner": "The Polar Darkness by Finland's Horsefly Games won the Nordic Game Trailer Park Christmas vote."
+ },
+ "https://www.gameres.com/901204006.html": {
+  "zh_title": "从3D场景到人物细节：Claude Opus 5.6 与 N4D 3.0各自擅长什么？",
+  "zh_oneliner": "对比两款 AI 3D 创作工具的强项：一款偏场景搭建与空间理解，另一款偏人物细节与高精度建模贴图。",
+  "en_title": "From 3D scenes to character detail: what Claude Opus 5.6 and N4D 3.0 each do best",
+  "en_oneliner": "A comparison of two AI 3D creation tools: one stronger at scene building and spatial understanding, the other at character detail and high-precision modeling and texturing."
+ },
+ "https://dev.to/blade_long/slicing-a-unity-2d-sprite-sheet-from-json-with-ispriteeditordataprovider-45mp": {
+  "zh_title": "用 ISpriteEditorDataProvider 按 JSON 切分 Unity 2D 精灵表",
+  "zh_oneliner": "一篇 Unity 教程，讲如何用代码读取帧位置 JSON 自动切分精灵表，免去手动或网格切分处理不了修剪帧的问题。",
+  "en_title": "Slicing a Unity 2D sprite sheet from JSON with ISpriteEditorDataProvider",
+  "en_oneliner": "A Unity tutorial on slicing a sprite sheet automatically from frame-position JSON, avoiding manual or grid slicing that mishandles trimmed frames."
+ },
+ "https://dev.to/byte2046/designing-an-achievement-tracker-for-a-game-with-44-achievements-19-of-them-hidden-2bmh": {
+  "zh_title": "为一款有 44 个成就（19 个隐藏）的游戏设计成就追踪器",
+  "zh_oneliner": "一篇开发记录，分享为成就数量多、隐藏成就占比高的游戏设计追踪页面的思路。",
+  "en_title": "Designing an Achievement Tracker for a Game with 44 Achievements (19 of Them Hidden)",
+  "en_oneliner": "A dev log on designing an achievement tracker page for a game with many achievements, a large share of them hidden."
+ },
+ "https://dev.to/wilxondosm/blender-vs-maya-for-3d-work-cost-modelling-animation-and-rendering-compared-k94": {
+  "zh_title": "Blender vs Maya：成本、建模、动画与渲染对比",
+  "zh_oneliner": "从成本、建模、动画和渲染几方面对比 Blender 与 Maya，帮团队按项目与预算选 3D 软件。",
+  "en_title": "Blender vs Maya for 3D Work: Cost, Modelling, Animation and Rendering Compared",
+  "en_oneliner": "A comparison of Blender and Maya on cost, modeling, animation and rendering to help teams choose by project and budget."
+ },
+ "https://dev.to/blade_long/mp4-to-transparent-sprite-sheet-in-the-browser-the-pitfalls-that-ruin-your-frames-5c45": {
+  "zh_title": "在浏览器里把 MP4 做成透明精灵表：那些毁掉帧的坑",
+  "zh_oneliner": "一篇实操文章，盘点把短视频抽帧拼成透明精灵表时容易悄悄出错的几个环节。",
+  "en_title": "MP4 to transparent sprite sheet in the browser: the pitfalls that ruin your frames",
+  "en_oneliner": "A practical piece on the places where turning a short clip into a transparent sprite sheet quietly goes wrong."
  }
 }
