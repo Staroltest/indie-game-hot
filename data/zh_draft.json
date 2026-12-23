@@ -70906,5 +70906,17 @@
   "zh_oneliner": "作者复盘如何用静态页面与结构化游戏数据，为治愈系生活模拟游戏打造免登录、多语言的互动规划工具站。",
   "en_title": "Building Fast, Zero-Login Interactive Game Planners for a Cozy Life-Sim (Lessons From Petit Planet Guide)",
   "en_oneliner": "The author looks back on building a zero-login, multilingual interactive planner site for a cozy life-sim using static pages and structured game data."
+ },
+ "https://dev.to/goukihh/i-built-a-free-2d-3d-virtual-tabletop-in-the-browser-with-threejs-and-colyseus-orun-3ofc": {
+  "zh_title": "用 Three.js 和 Colyseus 在浏览器里做了一个免费的 2D/3D 虚拟桌面 Orun",
+  "zh_oneliner": "作者分享了自研的免费浏览器虚拟桌面 Orun，面向桌游跑团场景，现已开放免费测试，可参考其 Three.js 与 Colyseus 的联机实现思路。",
+  "en_title": "I built a free 2D & 3D virtual tabletop in the browser with Three.js and Colyseus (Orun)",
+  "en_oneliner": "The author shares Orun, a free browser-based virtual tabletop for tabletop RPG sessions now in open beta, a useful reference for building multiplayer play with Three.js and Colyseus."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1": {
+  "zh_title": "《Nintendo Switch Sports Resort》Switch 2 版 1.1.1 更新已上线",
+  "zh_oneliner": "该作在 Switch 2 上推出 1.1.1 版更新，修复了多个已知问题，是节假日前的一轮常规维护。",
+  "en_title": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)",
+  "en_oneliner": "The Switch 2 release has received its 1.1.1 update ahead of the holidays, fixing a number of known issues in a routine maintenance pass."
  }
 }
