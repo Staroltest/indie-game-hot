@@ -71116,5 +71116,35 @@
   "zh_oneliner": "一篇短教程用 Python 拆解飞镖 Cricket 的关号计分逻辑，并解释 MPR 指标实际统计的是什么。",
   "en_title": "Scoring darts Cricket in 40 lines of Python (and what MPR really counts)",
   "en_oneliner": "A short tutorial uses Python to break down the number-closing scoring logic of darts Cricket and explain what the MPR metric actually measures."
+ },
+ "https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-166": {
+  "zh_title": "NOVA海外独立游戏见闻 Vol.166",
+  "zh_oneliner": "indienova 汇总海外独立游戏与行业动态的第 166 期见闻，帮助开发者快速扫一遍近期值得关注的消息。",
+  "en_title": "NOVA Overseas Indie Game Roundup Vol.166",
+  "en_oneliner": "Issue 166 of indienova's roundup of overseas indie games and industry news, a quick scan of recent items worth a developer's attention."
+ },
+ "https://dev.to/conflicters_370f6b7ea6f25/how-we-built-zangeki-tofu-real-time-2d-polygon-slicing-blender-pbr-shaders-in-threejs-5ac4": {
+  "zh_title": "我们如何打造《Zangeki Tofu》：Three.js 中的实时 2D 多边形切割与 Blender PBR 着色器",
+  "zh_oneliner": "开发者复盘一款 58 秒浏览器生存游戏的技术实现，重点拆解实时多边形切割和 PBR 材质在 Three.js 中的做法。",
+  "en_title": "How We Built Zangeki Tofu: Real-Time 2D Polygon Slicing + Blender PBR Shaders in Three.js",
+  "en_oneliner": "A developer breaks down a 58-second browser survival game, focusing on real-time polygon slicing and PBR materials in Three.js."
+ },
+ "https://dev.to/sunlabsstudio/the-tap-wasnt-late-a-state-flag-that-never-reset-left-only-v113-31ea": {
+  "zh_title": "点击并不迟：一个从未重置的状态标志（LEFT ONLY v1.1.3）",
+  "zh_oneliner": "一次浏览器小游戏的排障记录，问题不在输入延迟，而在转向后没有复位的状态标志。",
+  "en_title": "The tap wasn't late: a state flag that never reset (LEFT ONLY v1.1.3)",
+  "en_oneliner": "A debugging note from a small browser game where the culprit was not input lag but a state flag that never reset after turning."
+ },
+ "https://dev.to/dynasturn/tech-dev-diary-12-120-fps-in-4k-with-159-nations-at-war-in-pure-gdscript-frame-budgeted-46lk": {
+  "zh_title": "技术开发日志 #12：纯 GDScript 实现 159 国交战、4K 下 120+ FPS——帧预算分片与 WorkerThreadPool",
+  "zh_oneliner": "开发者分享用纯 GDScript 撑起大规模战争模拟的性能优化思路，包括按帧预算拆分计算和多线程调度。",
+  "en_title": "Tech Dev Diary #12: 120+ FPS in 4K with 159 Nations at War in Pure GDScript — Frame-Budgeted Slicing, WorkerThreadPool",
+  "en_oneliner": "A developer shares how pure GDScript sustains a large-scale war simulation, using frame-budgeted work slicing and multithreaded scheduling."
+ },
+ "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-steelslayer-expansion-teased-free-dlc-arriving-in-2027": {
+  "zh_title": "《空洞骑士：丝之歌》预告 Steelslayer 扩展，免费 DLC 将于 2027 年推出",
+  "zh_oneliner": "Team Cherry 放出《丝之歌》新扩展预告，确认这款免费 DLC 计划在 2027 年上线。",
+  "en_title": "Hollow Knight: Silksong - Steelslayer Expansion Teased, Free DLC Arriving In 2027",
+  "en_oneliner": "Team Cherry has teased a new Silksong expansion, confirming the free DLC is planned to arrive in 2027."
  }
 }
