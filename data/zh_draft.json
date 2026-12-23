@@ -70876,5 +70876,35 @@
   "zh_oneliner": "网易贪腐案一审宣判，11 人获刑、最高刑期 11 年，报道同时提及旗下 PVE 射击手游《命运：群星》宣布停运。",
   "en_title": "NetEase Corruption Case Verdict: 11 Sentenced, Up to 11 Years",
   "en_oneliner": "Eleven people were sentenced in the NetEase corruption case with terms up to 11 years, as the company also announced the shutdown of its PvE shooter Destiny: Rising in China."
+ },
+ "http://www.gamelook.com.cn/2026/12/609269": {
+  "zh_title": "《太古绘卷》制作人茄子：如何用制作人思维与AI协作",
+  "zh_oneliner": "《太古绘卷》制作人茄子分享如何以制作人思维与 AI 协作，把 AI 用进游戏创作流程。",
+  "en_title": "Taigu Huijuan producer Qiezi on collaborating with AI with a producer's mindset",
+  "en_oneliner": "The producer of Taigu Huijuan shares how to bring AI into the game creation process while thinking like a producer."
+ },
+ "http://www.gamelook.com.cn/2026/12/609239": {
+  "zh_title": "黄一孟官宣海外AI游戏平台TapTap Play，心动单日股价暴涨近10%",
+  "zh_oneliner": "心动 CEO 黄一孟宣布海外 AI 游戏平台 TapTap Play 上线，消息带动心动股价单日大涨近一成。",
+  "en_title": "XD Inc. CEO Huang Yimeng announces overseas AI game platform TapTap Play as shares jump nearly 10%",
+  "en_oneliner": "XD Inc. CEO Huang Yimeng announced the overseas AI game platform TapTap Play, and the news lifted the company's shares by nearly ten percent in a day."
+ },
+ "http://www.gamelook.com.cn/2026/12/609288": {
+  "zh_title": "道心破碎！耗时5年做的游戏被嘲“AI 20分钟搞定”，开发者退出游戏圈",
+  "zh_oneliner": "一名开发者耗时五年打磨的游戏被嘲讽称 AI 二十分钟就能做出来，事件引发其宣布退出游戏圈，也再次挑起 AI 时代做游戏价值的讨论。",
+  "en_title": "Developer quits games after five-year project is mocked as something AI could make in 20 minutes",
+  "en_oneliner": "A developer announced they are leaving the games industry after a project that took five years was mocked as something AI could produce in twenty minutes, reigniting debate over the value of making games in the AI era."
+ },
+ "http://www.gamelook.com.cn/2026/12/609234": {
+  "zh_title": "欧洲游戏就业报告：30%同行被裁员，做手游工资最高，买量岗收入暴涨",
+  "zh_oneliner": "欧洲游戏行业就业调查显示三成从业者经历裁员，手游岗位薪资领先，买量岗位收入涨幅突出。",
+  "en_title": "European games jobs report: 30% laid off, mobile pays best, user acquisition salaries surge",
+  "en_oneliner": "A European games industry employment survey found thirty percent of respondents had been laid off, with mobile roles paying the most and user acquisition salaries rising sharply."
+ },
+ "https://dev.to/kiya_9f522edbda6056a89237/building-fast-zero-login-interactive-game-planners-for-a-cozy-life-sim-lessons-from-petit-planet-a2p": {
+  "zh_title": "为治愈系生活模拟游戏打造快速、免登录的互动规划工具：Petit Planet Guide 的经验",
+  "zh_oneliner": "作者复盘如何用静态页面与结构化游戏数据，为治愈系生活模拟游戏打造免登录、多语言的互动规划工具站。",
+  "en_title": "Building Fast, Zero-Login Interactive Game Planners for a Cozy Life-Sim (Lessons From Petit Planet Guide)",
+  "en_oneliner": "The author looks back on building a zero-login, multilingual interactive planner site for a cozy life-sim using static pages and structured game data."
  }
 }
