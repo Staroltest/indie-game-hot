@@ -71698,5 +71698,83 @@
   "zh_oneliner": "Playstack 宣布这款 8 月登陆 PC 与主机平台的硬派动作 RPG 已卖出一百万份。",
   "en_title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
   "en_oneliner": "Playstack announced that the punishing action RPG, released in August on PC and consoles, has sold one million copies."
+ },
+ "https://www.pocketgamer.biz/roblox-ceo-david-baszucki-hits-back-at-ftc-lawsuit": {
+  "zh_title": "Roblox CEO David Baszucki 回应 FTC 诉讼",
+  "zh_oneliner": "Roblox 首席执行官 David Baszucki 公开反驳美国联邦贸易委员会的起诉，主张应由全行业共同制定儿童安全标准，而非只针对单一平台追责。",
+  "en_title": "Roblox CEO David Baszucki hits back at FTC lawsuit",
+  "en_oneliner": "Roblox CEO David Baszucki has pushed back against the FTC lawsuit, arguing the industry as a whole should adopt shared child-safety standards rather than singling out one platform."
+ },
+ "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators": {
+  "zh_title": "美国联邦贸易委员会起诉 Roblox，称其让儿童面临网络性侵害风险",
+  "zh_oneliner": "美国联邦贸易委员会联合犹他州与宾夕法尼亚州起诉 Roblox，指控该平台在儿童安全与消费者告知方面存在问题，值得做 UGC 与面向未成年用户产品的开发者关注合规走向。",
+  "en_title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
+  "en_oneliner": "The FTC, joined by Utah and Pennsylvania, is suing Roblox over child-safety and disclosure concerns, a case worth watching for developers building UGC or youth-facing products."
+ },
+ "https://80.lv/articles/twitch-streamer-copied-someone-else-s-indie-game-using-ai-live": {
+  "zh_title": "Twitch 主播直播用 AI 复制他人的独立游戏",
+  "zh_oneliner": "一名 Twitch 主播在直播中用 AI 仿制了尚未发售的独立游戏 Basement to the Sky，引发关于 AI 复刻未发布作品与版权边界的讨论。",
+  "en_title": "Twitch Streamer Copied Someone Else's Indie Game Using AI Live",
+  "en_oneliner": "A Twitch streamer used AI on stream to recreate the unreleased indie game Basement to the Sky, sparking debate over AI copies of unpublished work and where copyright lines fall."
+ },
+ "https://80.lv/articles/explore-escher-style-isometric-dungeons-in-this-zelda-like-rpg": {
+  "zh_title": "在这款类 Zelda RPG 里探索埃舍尔风格的等距地牢",
+  "zh_oneliner": "Mazestalker: The Veil of Silenos 让玩家扮演寻宝者，在一个看似已被探索殆尽的世界里，靠不可能几何的等距地牢设计制造新鲜感。",
+  "en_title": "Explore Escher-Style Isometric Dungeons in This Zelda-Like RPG",
+  "en_oneliner": "Mazestalker: The Veil of Silenos casts you as a treasure hunter in a world that seems fully discovered, using impossible-geometry isometric dungeons to keep exploration fresh."
+ },
+ "https://80.lv/articles/bet-your-health-on-every-attack-in-this-pok-mon-inspired-turn-based-jrpg-roguelite": {
+  "zh_title": "在这款受 Pokémon 启发的回合制 JRPG Roguelite 里，每次攻击都拿生命下注",
+  "zh_oneliner": "Coinflict 的战斗让你决定每次攻击抛出多少硬币：抛得越少越难命中，但成功时能偷到的收益也越高。",
+  "en_title": "Bet Your Health on Every Attack in This Pokémon-Inspired Turn-Based JRPG Roguelite",
+  "en_oneliner": "In Coinflict you choose how many coins to toss on each attack: fewer coins make hits harder to land but let you steal more when you succeed."
+ },
+ "https://www.blendernation.com/2026/12/23/smear-lab-one-frame-motion-smears-without-stretching-the-face": {
+  "zh_title": "Smear Lab：不拉伸面部的一帧运动拖影",
+  "zh_oneliner": "Smear Lab 是免费开源的 Blender 插件，能生成可编辑的一帧运动拖影，同时保住角色关键部位的可读性，适合做夸张的动画表现。",
+  "en_title": "Smear Lab: One-frame motion smears without stretching the face",
+  "en_oneliner": "Smear Lab is a free, open-source Blender add-on for editable one-frame motion smears that keep key parts of a character readable, handy for exaggerated animation."
+ },
+ "https://80.lv/articles/the-halo-movie-will-be-a-satirical-comedy-about-how-bungie-got-swallowed-whole-by-microsoft": {
+  "zh_title": "Halo 电影将拍成讽刺喜剧，讲 Bungie 如何被 Microsoft 整个吞下",
+  "zh_oneliner": "这部以 Bungie 被 Microsoft 收购为题材的讽刺喜剧电影将由《Severance》演员 Ólafur Darri Ólafsson 主演，把游戏行业并购史搬上银幕。",
+  "en_title": "The Halo Movie Will Be a Satirical Comedy About how Bungie \"Got Swallowed Whole by Microsoft\"",
+  "en_oneliner": "The satirical comedy about Bungie's acquisition by Microsoft will star Severance actor Ólafur Darri Ólafsson, turning a piece of games-industry M&A history into a film."
+ },
+ "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed": {
+  "zh_title": "Level-5 的《闪电十一人》重制版延期",
+  "zh_oneliner": "Level-5 再次宣布延期，这次轮到《闪电十一人 RE》，该作将赶不上原定的 2026 年发售窗口。",
+  "en_title": "Level-5's Inazuma Eleven Remake Has Been Delayed",
+  "en_oneliner": "Level-5 has announced another delay, this time for Inazuma Eleven RE, which will miss its planned 2026 release window."
+ },
+ "https://dev.to/clearhop/ad-mediation-for-app-developers-waterfall-vs-bidding-2026-platforms-and-a-setup-checklist-3j0j": {
+  "zh_title": "应用开发者的广告聚合：瀑布流与竞价对比、2026 年平台与接入清单",
+  "zh_oneliner": "广告聚合层会把每一次广告机会同时提供给多个广告网络并展示出价最高者，本文对比瀑布流与竞价两种模式，并给出 2026 年的平台选择与接入检查清单。",
+  "en_title": "Ad Mediation for App Developers: Waterfall vs. Bidding, 2026 Platforms, and a Setup Checklist",
+  "en_oneliner": "Ad mediation offers each ad opportunity to several networks and shows the best-priced ad; this guide compares waterfall and bidding, with 2026 platform picks and a setup checklist."
+ },
+ "https://www.pocketgamer.biz/the-angry-birds-movie-3-lands-in-cinemas-this-week": {
+  "zh_title": "《愤怒的小鸟大电影 3》本周登陆影院",
+  "zh_oneliner": "Rovio 的手游 IP 时隔七年多重返大银幕，《愤怒的小鸟大电影 3》本周由 Paramount Pictures 发行上映。",
+  "en_title": "The Angry Birds Movie 3 lands in cinemas this week",
+  "en_oneliner": "Rovio's mobile franchise returns to the big screen more than seven years after the second film, with The Angry Birds Movie 3 released by Paramount Pictures this week."
+ },
+ "https://dev.to/lizhan/how-i-built-a-160-line-bigint-exact-cover-cut-search-solver-for-180-3d-block-puzzles-32fa": {
+  "zh_title": "我如何用 160 行 BigInt 精确覆盖与切割搜索求解器解 180 道 3D 积木谜题",
+  "zh_oneliner": "作者为治愈系 3D 拼块游戏 Bento Blocks 写了一个仅 160 行的求解器，用 BigInt 精确覆盖与切割搜索验证 180 道谜题的可解性，而非靠随机生成碰运气。",
+  "en_title": "How I Built a 160-Line BigInt Exact-Cover & Cut-Search Solver for 180 3D Block Puzzles",
+  "en_oneliner": "For the cozy 3D polyomino game Bento Blocks, the author built a 160-line solver using BigInt exact cover and cut search to verify 180 puzzles instead of relying on random generation."
+ },
+ "https://dev.to/leghari_balouch/testing-a-game-controller-in-the-browser-with-the-gamepad-api-41mj": {
+  "zh_title": "用 Gamepad API 在浏览器里测试游戏手柄",
+  "zh_oneliner": "手柄看起来正常也可能已经坏了：摇杆漂移、扳机压不满、按键时灵时不灵，这些问题大多能直接在浏览器里用 Gamepad API 读出来检测。",
+  "en_title": "Testing a Game Controller in the Browser With the Gamepad API",
+  "en_oneliner": "A controller can look fine and still be broken, with stick drift, triggers that no longer fully press, or intermittent buttons, and most of that can be detected directly in the browser via the Gamepad API."
+ },
+ "https://dev.to/zoomygames/our-game-kept-lowering-its-graphics-on-slow-devices-they-never-got-faster-39c1": {
+  "zh_title": "我们的游戏在慢设备上不停降画质，它们却从没变快",
+  "zh_oneliner": "多数浏览器 3D 游戏都有帧率低就少画像素的规则，但作者复盘真实玩家数据后发现，这套自动降画质在不少 Mac 上并没能换来更流畅的体验。",
+  "en_title": "Our game kept lowering its graphics on slow devices. They never got faster.",
+  "en_oneliner": "Most browser 3D games draw fewer pixels when frame rates drop, but reviewing real player data showed this auto-degrading did not actually make things smoother on many Macs."
  }
 }
