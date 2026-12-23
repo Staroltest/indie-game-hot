@@ -71992,5 +71992,17 @@
   "zh_oneliner": "文章梳理 Blender 分镜工具的现状与艺术家实际用法，并展望其后续规划。",
   "en_title": "Understanding 2D & 3D Storyboarding Workflow In Blender",
   "en_oneliner": "A look at the current state of Blender's storyboarding tools, how artists use them, and what is planned next."
+ },
+ "https://dev.to/andronaft/one-3d-scene-five-engines-one-cheap-phone-how-2000-flowers-fooled-us-lfl": {
+  "zh_title": "一个3D场景、五款引擎、一台廉价手机：2000朵花如何骗过了我们",
+  "zh_oneliner": "作者把同一场景移植到五款引擎并在低端手机上对比，发现部分引擎在绘制行星背面本不可见的花朵，提醒开发者先检查遮挡剔除再谈引擎性能。",
+  "en_title": "One 3D scene, five engines, one cheap phone. How 2,000 flowers fooled us",
+  "en_oneliner": "The author ported one scene to five engines and compared them on a cheap phone, finding some engines drawing flowers hidden on the far side of the planet — a reminder to check occlusion culling before blaming engine performance."
+ },
+ "https://dev.to/inkandchoice/transparency-is-punishable-disguise-is-unpunishable-the-bad-math-of-open-ai-content-2gno": {
+  "zh_title": "“透明受罚、伪装免罚”：开放 AI 内容的糟糕算计",
+  "zh_oneliner": "作者借一次 AI 内容举报讨论平台的激励扭曲，指出如实标注 AI 反而更容易受罚，伪装成真人发布却难以被追责。",
+  "en_title": "\"Transparency is punishable, disguise is unpunishable: the bad math of open AI content\"",
+  "en_oneliner": "Prompted by a report over AI content, the author argues that platform incentives are skewed: openly labeling AI work invites punishment, while disguising it as human-made is hard to hold accountable."
  }
 }
