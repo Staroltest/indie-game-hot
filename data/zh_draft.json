@@ -72256,5 +72256,11 @@
   "zh_oneliner": "Team Cherry 公布了《丝之歌》的第二款免费扩展，计划明年上线，内容包括新的高难度 Boss 战和新工具。",
   "en_title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
   "en_oneliner": "Team Cherry has announced a second free expansion for Hollow Knight: Silksong due next year, adding new punishing boss fights and tools."
+ },
+ "https://dev.to/siamak_freydoonnejad_bf1c/interstitial-ads-what-they-are-formats-examples-and-googles-rules-3921": {
+  "zh_title": "插屏广告是什么：形式、示例与 Google 的规则",
+  "zh_oneliner": "介绍插屏广告在关卡或流程间隙全屏展示的常见形式，并梳理 Google 对这类广告的投放规范，供考虑变现的独立开发者参考。",
+  "en_title": "Interstitial Ads: What They Are, Formats, Examples and Google's Rules",
+  "en_oneliner": "An overview of common full-screen interstitial ad formats shown between levels or flows, plus Google's placement rules, for indie developers weighing monetization."
  }
 }
