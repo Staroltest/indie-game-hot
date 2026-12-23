@@ -72436,5 +72436,17 @@
   "zh_oneliner": "文章把每个 RemoteEvent 都视为公开接口，给出在 Luau 服务端校验异常数值、超长字符串和高频请求的检查顺序。",
   "en_title": "Stop Trusting Roblox RemoteEvents: A Server-Side Validation Checklist in Luau",
   "en_oneliner": "Treating every RemoteEvent as a public API, this checklist sets out a server-side validation order in Luau for abnormal values, oversized strings, and request floods."
+ },
+ "https://dev.to/rungvocab/show-dev-rung-a-free-daily-word-ladder-you-can-finish-in-two-minutes-3083": {
+  "zh_title": "Show DEV：Rung——两分钟能玩完的免费每日单词阶梯游戏",
+  "zh_oneliner": "开发团队介绍其免费每日单词阶梯小游戏 Rung，玩家每天从一个五字母单词出发、每次改一个字母，在两分钟内完成当天的阶梯挑战。",
+  "en_title": "Show DEV: Rung — a free daily word ladder you can finish in two minutes",
+  "en_oneliner": "The team introduces Rung, its free daily word-ladder game where players start from a five-letter word, change one letter at a time, and finish the day’s ladder in two minutes."
+ },
+ "https://aftermath.site/aftermath-holidays-2026": {
+  "zh_title": "节日快乐，明年见",
+  "zh_oneliner": "Aftermath 发布节日休刊告别，表示团队将去休息过节，明年再回来更新。",
+  "en_title": "Happy Holidays, See You Next Year",
+  "en_oneliner": "Aftermath posts a holiday farewell, saying the team is taking a break for the holidays and will be back next year."
  }
 }
