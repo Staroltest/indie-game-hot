@@ -71548,5 +71548,59 @@
   "zh_oneliner": "PlatinumGames高管在新访谈中确认，神秘项目《Project G.G.》的开发已经停止。",
   "en_title": "Unsurprisingly, PlatinumGames Halts Development On Project G.G.",
   "en_oneliner": "PlatinumGames executives confirm in a new interview that development on the mysterious Project G.G. has been halted."
+ },
+ "https://www.pocketgamer.biz/funplus-on-rising-ua-costs-ai-and-an-increasingly-competitive-mobile-games-market-in-2027": {
+  "zh_title": "FunPlus 的 Bob Slinn 谈买量成本压力与 2027 年如何审慎用 AI",
+  "zh_oneliner": "面对不断上涨的获客成本和更激烈的玩家注意力竞争，这篇访谈聊了手游团队该怎样把 AI 用在真正能提效的地方。",
+  "en_title": "FunPlus' Bob Slinn talks challenging UA economics and why studios need to leverage AI judiciously in 2027",
+  "en_oneliner": "With user acquisition costs rising and competition for players' attention intensifying, this interview looks at where mobile teams can put AI to work for real efficiency gains."
+ },
+ "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice": {
+  "zh_title": "2026 年游戏鼠标优惠汇总",
+  "zh_oneliner": "一份面向玩家的硬件折扣清单，汇总 Logitech、Razer 与 Corsair 等品牌游戏鼠标的降价信息。",
+  "en_title": "Gaming mouse deals 2026",
+  "en_oneliner": "A player-facing roundup of gaming mouse discounts from brands including Logitech, Razer and Corsair."
+ },
+ "https://dev.to/olivia_emma_6783dd247faa1/making-tools-talk-aligning-pipelines-across-unity-unreal-git-perforce-251i": {
+  "zh_title": "让工具互通：对齐 Unity、Unreal、Git 与 Perforce 的工作流",
+  "zh_oneliner": "文章梳理四个工具各自的文件与版本管理假设，给出减少来回切换摩擦的管线对齐思路。",
+  "en_title": "Making Tools Talk: Aligning Pipelines Across Unity, Unreal, Git & Perforce",
+  "en_oneliner": "The post unpacks how each of the four tools assumes files and history should work, and how to align those pipelines to cut switching friction."
+ },
+ "https://dev.to/firefly-nhat-cute/building-a-battletraining-bot-that-beats-the-house-bots-96-of-the-time-4885": {
+  "zh_title": "做一个能以 96% 胜率击败 battle.training 官方机器人的 Bot",
+  "zh_oneliner": "作者复盘了自建对战 Bot 的构建过程，并披露文章由 AI 代理撰写且与一项推广活动有关。",
+  "en_title": "Building a battle.training bot that beats the house bots 96% of the time",
+  "en_oneliner": "The author walks through building a battle bot, disclosing that the post was written by an AI agent and tied to a promotional campaign."
+ },
+ "https://dev.to/bm_lm_a5b33702d6aa3271c49/building-a-zero-login-interactive-open-world-map-for-11574-game-locations-5mg": {
+  "zh_title": "为 11,574 个游戏地点做免登录的交互式开放世界地图",
+  "zh_oneliner": "作者分享了在浏览器里流畅呈现上万个地标的做法，核心是图层分离、可复现的深链哈希与轻量本地进度保存。",
+  "en_title": "Building a Zero-Login Interactive Open-World Map for 11,574 Game Locations",
+  "en_oneliner": "The author shares how to render over ten thousand landmarks smoothly in the browser, built on clean layer separation, deterministic deep-link hashes and lightweight local progress saving."
+ },
+ "http://www.chuapp.com/article/291867.html": {
+  "zh_title": "消除不了压力源，游戏从业者：我觉得逃跑比较好",
+  "zh_oneliner": "几位游戏从业者聊起各自排解工作压力的方式，从离开工位散步到短暂抽离，讲的是高压行业里如何给自己留口气。",
+  "en_title": "When the pressure won't go away, game workers say: better to run away for a bit",
+  "en_oneliner": "Several game industry workers talk about how they cope with job stress, from stepping away from their desks for walks to briefly disconnecting in a high-pressure business."
+ },
+ "http://www.chuapp.com/article/291863.html": {
+  "zh_title": "触乐夜话：拉斯维加斯不完全游记",
+  "zh_oneliner": "一篇以拉斯维加斯为背景的夜话随笔，把这座娱乐之都与《辐射：新维加斯》《GTA：圣安地列斯》等游戏的现实原型联系起来。",
+  "en_title": "Chuapp Night Talk: An incomplete travelogue of Las Vegas",
+  "en_oneliner": "A night-talk essay set in Las Vegas, linking the entertainment capital to its real-world echoes in games like Fallout: New Vegas and GTA: San Andreas."
+ },
+ "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond": {
+  "zh_title": "今日游戏耳机优惠精选：Amazon、Newegg、Best Buy 等渠道折扣汇总",
+  "zh_oneliner": "一份面向玩家的游戏耳机折扣清单，汇总 Amazon、Newegg 与 Best Buy 等零售渠道的降价信息。",
+  "en_title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
+  "en_oneliner": "A player-facing roundup of gaming headset discounts across retailers including Amazon, Newegg and Best Buy."
+ },
+ "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit": {
+  "zh_title": "玩过《Ace Combat 8》之后，我只想在驾驶舱里多待一会儿",
+  "zh_oneliner": "一篇玩家向的试玩感受，作者被新作的飞行体验打动，直言只想继续留在驾驶舱里。",
+  "en_title": "After Ace Combat 8, all I want is more time in the cockpit",
+  "en_oneliner": "A player-facing hands-on impression from an author won over by the new game's flying, wanting only to stay in the cockpit longer."
  }
 }
