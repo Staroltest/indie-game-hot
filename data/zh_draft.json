@@ -72418,5 +72418,23 @@
   "zh_oneliner": "本文介绍如何用纯 TypeScript 在浏览器端快速生成并求解唯一解的 Number Sums 逻辑谜题，避免随机棋盘带来的多解问题。",
   "en_title": "Building a Sub-2ms Unique-Solution Number Sums Generator & Solver in Pure TypeScript (Zero Backend)",
   "en_oneliner": "A walkthrough of building a pure TypeScript Number Sums generator and solver that produces unique-solution puzzles in the browser without a backend."
+ },
+ "https://dev.to/ajaywalia/i-built-a-phone-game-about-hanuman-in-ten-days-with-ai-doing-the-typing-1i0p": {
+  "zh_title": "我用十天做了一款哈努曼题材手机游戏，代码主要靠 AI 写",
+  "zh_oneliner": "作者复盘用 AI 辅助在十天内完成个人项目 Sanjeevani Flight 的过程，游戏取材于《罗摩衍那》中哈努曼的故事。",
+  "en_title": "I Built a Phone Game About Hanuman in Ten Days, With AI Doing the Typing",
+  "en_oneliner": "The author recounts using AI assistance to finish the personal project Sanjeevani Flight in ten days, a game drawn from Hanuman's story in the Ramayana."
+ },
+ "https://dev.to/cx858888prog/parking-early-is-a-trap-checking-a-sliding-block-puzzles-par-with-breadth-first-search-8hh": {
+  "zh_title": "提早停车是陷阱：用广度优先搜索校验滑块谜题的最优步数",
+  "zh_oneliner": "作者以滑块谜题 Bramble Sidings 为例，讲解如何用广度优先搜索核对关卡的最优解步数，避免提早停车带来的误判。",
+  "en_title": "Parking early is a trap: checking a sliding block puzzle's par with breadth-first search",
+  "en_oneliner": "Using the sliding block puzzle Bramble Sidings as an example, the author explains how breadth-first search can verify a level's par and avoid miscounts from parking early."
+ },
+ "https://dev.to/inbo_scripts/stop-trusting-roblox-remoteevents-a-server-side-validation-checklist-in-luau-30ln": {
+  "zh_title": "别再信任 Roblox RemoteEvents：Luau 服务端校验清单",
+  "zh_oneliner": "文章把每个 RemoteEvent 都视为公开接口，给出在 Luau 服务端校验异常数值、超长字符串和高频请求的检查顺序。",
+  "en_title": "Stop Trusting Roblox RemoteEvents: A Server-Side Validation Checklist in Luau",
+  "en_oneliner": "Treating every RemoteEvent as a public API, this checklist sets out a server-side validation order in Luau for abnormal values, oversized strings, and request floods."
  }
 }
