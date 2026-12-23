@@ -72004,5 +72004,23 @@
   "zh_oneliner": "作者借一次 AI 内容举报讨论平台的激励扭曲，指出如实标注 AI 反而更容易受罚，伪装成真人发布却难以被追责。",
   "en_title": "\"Transparency is punishable, disguise is unpunishable: the bad math of open AI content\"",
   "en_oneliner": "Prompted by a report over AI content, the author argues that platform incentives are skewed: openly labeling AI work invites punishment, while disguising it as human-made is hard to hold accountable."
+ },
+ "https://dev.to/jay_rerollmylife/how-i-built-career-progression-in-a-browser-life-simulator-life-simulator-careers-under-the-hood-4nhf": {
+  "zh_title": "我如何在浏览器人生模拟器里做职业晋升系统（人生模拟器职业系统幕后）",
+  "zh_oneliner": "RerollMyLife 开发者拆解其免费浏览器文字人生模拟器的职业晋升设计，分享一年一次的选择如何驱动整段人生叙事。",
+  "en_title": "How I built career progression in a browser life simulator (life simulator careers under the hood)",
+  "en_oneliner": "The developer of RerollMyLife breaks down the career progression design in their free browser-based text life simulator, showing how one choice a year drives a whole life story."
+ },
+ "https://wikimile.com": {
+  "zh_title": "Wikimile：你身边的街道里藏着维基百科卡片",
+  "zh_oneliner": "一款把维基百科条目做成卡片、藏进玩家周边街道的探索游戏，鼓励边走边发现附近地点的知识。",
+  "en_title": "Wikimile: Street around you hides Wikipedia cards",
+  "en_oneliner": "An exploration game that turns Wikipedia entries into cards hidden in the streets around you, encouraging players to discover knowledge about nearby places as they walk."
+ },
+ "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it": {
+  "zh_title": "Cliff Bleszinski：AI 之于电子游戏，就像 Ozempic 之于好莱坞明星——“人人都在用，没人承认”",
+  "zh_oneliner": "Cliff Bleszinski 谈游戏业对 AI 的隐秘依赖，认为从业者普遍在使用却不愿公开承认，并预言随之而来的乱象。",
+  "en_title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
+  "en_oneliner": "Cliff Bleszinski discusses the game industry's secret reliance on AI, arguing that developers widely use it without admitting it and predicting the mess to come."
  }
 }
