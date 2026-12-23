@@ -71512,5 +71512,41 @@
   "zh_oneliner": "开发者 Corey 记录首次借助 Codex 与 AI 在 Unity 中开发单人科幻 Roguelite 的过程与体会。",
   "en_title": "Building Zero Attrition: My Journey with Codex and AI",
   "en_oneliner": "Developer Corey documents a first journey building a single-player sci-fi roguelite in Unity with help from Codex and AI."
+ },
+ "https://www.gcores.com/articles/223901": {
+  "zh_title": "《影之刃零》音乐会12月25日开票，官方旗舰店同步开启！",
+  "zh_oneliner": "灵游坊与保利演艺合作的《影之刃零》音乐会将于2027年在广州、上海、北京巡演，广州站12月25日开票。",
+  "en_title": "Phantom Blade Zero concert tickets go on sale December 25, with the official flagship store opening at the same time",
+  "en_oneliner": "S-GAME and Poly Performing Arts will tour the Phantom Blade Zero concert through Guangzhou, Shanghai and Beijing in 2027, with Guangzhou tickets on sale December 25."
+ },
+ "https://dev.to/_40a4cbaa0496166bf58827/big-walk-pin-puzzle-breakdown-36-colored-pegs-no-pattern-needed-jik": {
+  "zh_title": "《Big Walk》彩色钉子谜题拆解：36颗彩钉，无需找规律",
+  "zh_oneliner": "一篇玩家攻略指出该谜题并不存在隐藏的颜色顺序，实际解法比多数人尝试的硬解更简单。",
+  "en_title": "Big Walk Pin Puzzle Breakdown: 36 Colored Pegs, No Pattern Needed",
+  "en_oneliner": "A player guide argues the puzzle hides no secret color order, and the actual solution is simpler than the brute-force approach most players try."
+ },
+ "https://dev.to/_40a4cbaa0496166bf58827/mapping-sort-them-ducks-mega-store-9-new-shelves-mini-ducks-and-the-20-egg-golden-duck-tracker-382m": {
+  "zh_title": "《Sort Them Ducks》Mega Store地图梳理：9个新货架、迷你鸭与20蛋金鸭追踪",
+  "zh_oneliner": "文章梳理多人更新新增的Mega Store关卡布局与收集要素，帮助玩家定位货架与隐藏的金鸭。",
+  "en_title": "Mapping Sort Them Ducks Mega Store: 9 New Shelves, Mini Ducks, and the 20-Egg Golden Duck Tracker",
+  "en_oneliner": "The post maps the Mega Store level added in the multiplayer update, covering its shelves and collectibles so players can track down the hidden golden duck."
+ },
+ "https://dev.to/blade_long/the-zero-upload-browser-sprite-sheet-toolkit-for-48-hour-game-jams-342o": {
+  "zh_title": "零上传的浏览器精灵图工具包，专为48小时Game Jam打造",
+  "zh_oneliner": "作者介绍一套完全在浏览器本地运行的精灵图处理工具，避免在Jam现场把受限素材上传到外部服务。",
+  "en_title": "The Zero-Upload Browser Sprite Sheet Toolkit for 48-Hour Game Jams",
+  "en_oneliner": "The author presents a sprite sheet toolkit that runs entirely in the browser, so restricted jam assets never have to be uploaded to an external service."
+ },
+ "https://dev.to/blade_long/loading-texturepacker-aseprite-sprite-sheets-in-pygame-including-rotated-frames-4cff": {
+  "zh_title": "在Pygame中加载TexturePacker与Aseprite精灵图（含旋转帧）",
+  "zh_oneliner": "教程讲解如何正确解析精灵图图集中的旋转帧与动画标签，避免切图错位与帧时长不一致。",
+  "en_title": "Loading TexturePacker & Aseprite Sprite Sheets in Pygame (Including Rotated Frames)",
+  "en_oneliner": "The tutorial explains how to parse rotated frames and animation tags in sprite sheet atlases correctly, avoiding misaligned slices and inconsistent frame durations."
+ },
+ "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g": {
+  "zh_title": "不出所料，PlatinumGames已叫停《Project G.G.》的开发",
+  "zh_oneliner": "PlatinumGames高管在新访谈中确认，神秘项目《Project G.G.》的开发已经停止。",
+  "en_title": "Unsurprisingly, PlatinumGames Halts Development On Project G.G.",
+  "en_oneliner": "PlatinumGames executives confirm in a new interview that development on the mysterious Project G.G. has been halted."
  }
 }
