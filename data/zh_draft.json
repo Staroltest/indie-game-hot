@@ -70798,5 +70798,83 @@
   "zh_oneliner": "作者在运行实验前先公开登记了三项旨在攻破其产品所依赖的 AI 评审的测试，并复盘了哪些防御在攻击下依然成立。",
   "en_title": "I pre-registered three attacks on my own AI judge. Here's what survived.",
   "en_oneliner": "The author pre-registered three experiments designed to break the AI judge their product depends on, then reported which defenses survived the attacks."
+ },
+ "https://www.gameres.com/901203998.html": {
+  "zh_title": "从生活化入手，这个抓宠赛道它能走得通吗？",
+  "zh_oneliner": "以《崩坏：因缘精灵》为例，文章从美术与玩法两方面拆解抓宠游戏走生活化路线能否形成差异化。",
+  "en_title": "Can a Slice-of-Life Approach Work for Creature-Collecting Games?",
+  "en_oneliner": "Using Honkai: Nexus Anima as a case study, this piece examines whether a slice-of-life direction in art and gameplay can differentiate a creature-collecting game."
+ },
+ "https://www.gcores.com/articles/223868": {
+  "zh_title": "《彩虹六号：围攻》X《毁灭战士》联动现已实装",
+  "zh_oneliner": "《彩虹六号：围攻》上线与《毁灭战士》的联动，为 Tachanka 推出毁灭战士主题精英套装并已上架商店。",
+  "en_title": "Rainbow Six Siege × Doom Crossover Is Now Live",
+  "en_oneliner": "Rainbow Six Siege has launched its Doom crossover, adding a Doom-inspired Elite set for Tachanka to the in-game store."
+ },
+ "https://dev.to/lumiogames/gpt-image-2-api-transparent-background-for-2d-game-assets-no-more-green-screen-keying-45f1": {
+  "zh_title": "GPT-Image-2 API 支持透明背景生成 2D 游戏素材，告别绿幕抠图",
+  "zh_oneliner": "文章介绍如何利用 GPT-Image-2 API 的原生透明背景功能直接生成可用于游戏的 2D 素材，省去绿幕抠图的麻烦步骤。",
+  "en_title": "GPT-Image-2 API Transparent Background for 2D Game Assets: No More Green-Screen Keying",
+  "en_oneliner": "This post shows how the GPT-Image-2 API's native transparent-background support can generate game-ready 2D assets directly, skipping the messy green-screen keying step."
+ },
+ "https://www.gcores.com/articles/223866": {
+  "zh_title": "《Risen Isles》正式公布，将于27年3月发售",
+  "zh_oneliner": "Next Visuals 公布城市建造游戏《Risen Isles》，玩家亲手升起岛屿、点建小镇并走进街巷完成居民心愿，计划 2027 年 3 月发售。",
+  "en_title": "Risen Isles Officially Announced, Launching in March 2027",
+  "en_oneliner": "Next Visuals has announced city-builder Risen Isles, where players raise an island, build a cozy town click by click, and walk its streets helping residents, launching in March 2027."
+ },
+ "https://dev.to/gussform/zero-slop-tactical-minimalist-crosshairs-radar-telemetry-hud-for-godot-4-unity-urp-unreal-1a41": {
+  "zh_title": "为 Godot 4、Unity URP 与 Unreal Engine 5 打造的极简战术 HUD：准星、雷达与遥测界面",
+  "zh_oneliner": "一套面向 Godot 4、Unity URP 和 Unreal Engine 5 的极简战术 HUD 资源，包含准星、雷达与遥测界面，并提供浏览器试玩和免费样品下载。",
+  "en_title": "Zero-Slop Tactical Minimalist Crosshairs, Radar & Telemetry HUD for Godot 4, Unity URP & Unreal Engine 5",
+  "en_oneliner": "A minimalist tactical HUD pack for Godot 4, Unity URP, and Unreal Engine 5 with crosshairs, radar, and telemetry, available to try in the browser with a free sample download."
+ },
+ "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally": {
+  "zh_title": "《塞尔达传说》系列全球累计销量突破 1.63 亿份",
+  "zh_oneliner": "任天堂公布《塞尔达传说》系列全球累计销量已超过 1.63 亿份，这一数字随真人电影预告一同引发关注。",
+  "en_title": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally",
+  "en_oneliner": "Nintendo has revealed the Zelda series has sold over 163 million copies worldwide, a milestone surfacing alongside the live-action movie trailer."
+ },
+ "https://www.gameres.com/901203999.html": {
+  "zh_title": "腾讯游戏安全ACE携手游游多启动游戏安全共建计划",
+  "zh_oneliner": "腾讯游戏安全 ACE 与游游多在深圳启动游戏安全共建计划，围绕网吧反作弊与账号安全合作，首批 12 家合作网吧获颁证书。",
+  "en_title": "Tencent Games Security ACE and Youyouduo Launch Game Security Co-Building Program",
+  "en_oneliner": "Tencent Games Security ACE and Youyouduo launched a game security co-building program in Shenzhen covering anti-cheat and account security in internet cafés, certifying the first 12 partner cafés."
+ },
+ "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes": {
+  "zh_title": "《宝可梦 Pokopia》更新至 3.0.1 版，完整补丁说明公布",
+  "zh_oneliner": "Switch 2 独占游戏《宝可梦 Pokopia》在月初大更新后又推出 3.0.1 版补丁，官方公布了完整更新说明。",
+  "en_title": "Pokémon Pokopia Updated To Version 3.0.1, Here Are The Full Patch Notes",
+  "en_oneliner": "Switch 2 exclusive Pokémon Pokopia has received a version 3.0.1 patch weeks after its major update, with full patch notes now available."
+ },
+ "https://dev.to/statementdrop/santa-doesnt-knock-verified-controller-prompts-and-the-exact-11-ingredient-kitchen-route-50cd": {
+  "zh_title": "《Santa Doesn't Knock》：经验证的手柄按键提示与 11 种食材厨房路线的精确攻略",
+  "zh_oneliner": "作者维护了一个非官方的《Santa Doesn't Knock》截图验证维基，本篇梳理经核实的手柄按键提示和集齐 11 种厨房食材的精确路线。",
+  "en_title": "Santa Doesn't Knock: Verified Controller Prompts and the Exact 11-Ingredient Kitchen Route",
+  "en_oneliner": "The author maintains an unofficial screenshot-verified wiki for Santa Doesn't Knock, documenting verified controller prompts and the exact route for collecting all 11 kitchen ingredients."
+ },
+ "https://dev.to/shandian_feng/building-a-zero-login-24-contender-browser-survival-game-seeded-arena-simulator-in-vanilla-1gc1": {
+  "zh_title": "用原生 JavaScript 打造免登录的 24 人浏览器生存游戏与种子竞技场模拟器",
+  "zh_oneliner": "文章分享如何只用原生 JavaScript 做出免登录的 24 名选手浏览器生存游戏，并加入可复现的种子竞技场模拟。",
+  "en_title": "Building a Zero-Login 24-Contender Browser Survival Game & Seeded Arena Simulator in Vanilla JavaScript",
+  "en_oneliner": "This post shares how to build a zero-login 24-contender browser survival game in vanilla JavaScript, complete with a seeded arena simulator."
+ },
+ "https://dev.to/statementdrop/scavland-update-090-the-descent-what-the-shadow-engine-migration-actually-changes-4pbg": {
+  "zh_title": "《Scavland》0.9.0 更新“深渊降临”：Shadow Engine 迁移究竟改变了什么",
+  "zh_oneliner": "基于官方 Steam 公告与游戏内验证的社区维基，梳理《Scavland》0.9.0 更新中 Shadow Engine 迁移带来的实际变化。",
+  "en_title": "Scavland Update 0.9.0 \"The Descent\": What the Shadow Engine Migration Actually Changes",
+  "en_oneliner": "A community Scavland wiki built from official Steam announcements and in-game verification breaks down what the Shadow Engine migration in update 0.9.0 actually changes."
+ },
+ "https://www.gameres.com/901204000.html": {
+  "zh_title": "《坦克世界》“灵珠降世”上线：VIII级轮式金币轻坦“烽轮凌霄”登场",
+  "zh_oneliner": "《坦克世界》开启持续至 2027 年 1 月 11 日的“灵珠降世”冬季活动，核心奖励为 VIII 级金币轻坦“烽轮凌霄”，文章介绍其性能与抽奖获取方式。",
+  "en_title": "World of Tanks \"Spirit Pearl Descent\" Event Launches with Tier VIII Wheeled Premium Light Tank",
+  "en_oneliner": "World of Tanks has launched its winter event running until January 11, 2027, headlined by a Tier VIII premium wheeled light tank, with details on its performance and how to obtain it."
+ },
+ "http://www.gamelook.com.cn/2026/12/609245": {
+  "zh_title": "网易贪腐案一审宣判：11人获刑，最高被判11年",
+  "zh_oneliner": "网易贪腐案一审宣判，11 人获刑、最高刑期 11 年，报道同时提及旗下 PVE 射击手游《命运：群星》宣布停运。",
+  "en_title": "NetEase Corruption Case Verdict: 11 Sentenced, Up to 11 Years",
+  "en_oneliner": "Eleven people were sentenced in the NetEase corruption case with terms up to 11 years, as the company also announced the shutdown of its PvE shooter Destiny: Rising in China."
  }
 }
