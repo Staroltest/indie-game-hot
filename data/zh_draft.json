@@ -73282,5 +73282,143 @@
   "zh_oneliner": "Nintendo Life 为刚入手 Switch 2 的玩家整理了上手新主机后应优先完成的设置与事项。",
   "en_title": "Guide: Got Yourself A New Nintendo Switch 2? Here's What To Do First",
   "en_oneliner": "Nintendo Life rounds up the setup steps and first tasks new Switch 2 owners should tackle after getting the console."
+ },
+ "https://dev.to/gameoptim/how-can-lua-cpu-cost-analysis-locate-bottlenecks-257g": {
+  "zh_title": "Lua CPU 成本分析如何定位性能瓶颈？",
+  "zh_oneliner": "文章介绍用 CPU 成本视图排出累计耗时最高的 Lua 入口函数，并从整体、场景和单帧层面查看调用栈来定位瓶颈。",
+  "en_title": "How Can Lua CPU Cost Analysis Locate Bottlenecks?",
+  "en_oneliner": "The post shows how a CPU cost view ranks the Lua entry functions with the highest cumulative time and lets you inspect their stacks at overall, scene, and single-frame levels to find bottlenecks."
+ },
+ "https://www.pocketgamer.biz/block-blast-lite-arrives-on-ios-after-google-play-debut": {
+  "zh_title": "Block Blast Lite 登陆 iOS，此前已在 Google Play 首发",
+  "zh_oneliner": "Hungry Studio 的轻量版益智游戏在 Google Play 下载量超过 1750 万后，现已上架 App Store。",
+  "en_title": "Block Blast Lite arrives on iOS after Google Play debut",
+  "en_oneliner": "Hungry Studio's lightweight puzzle game has reached the App Store after passing 17.5 million downloads on Google Play."
+ },
+ "https://forum.cocos.org/t/topic/178515": {
+  "zh_title": "编辑了一个捕鱼游戏鱼路线编辑器",
+  "zh_oneliner": "作者分享了一个可视化工具，可拖动控制点设计鱼的游动路线、组合鱼群队形与出场节奏，并导出可接入项目的数据。",
+  "en_title": "Built a fish-route editor for a fishing game",
+  "en_oneliner": "The author shares a visual tool for designing fish swimming routes with draggable control points, arranging schools and spawn timing, and exporting data ready to plug into a project."
+ },
+ "https://forum.cocos.org/t/topic/178514": {
+  "zh_title": "让 AI 真正懂 Cocos：从自动编写游戏到自主试玩与修复",
+  "zh_oneliner": "文章讨论 AI 用自然语言开发 Cocos 游戏时常见的 API、节点挂载与材质等问题，以及让 AI 自主试玩和修复的思路。",
+  "en_title": "Making AI truly understand Cocos: from auto-writing games to autonomous playtesting and fixing",
+  "en_oneliner": "The post discusses common problems when AI builds Cocos games from natural language, from APIs and node mounting to materials, and explores letting AI playtest and fix games on its own."
+ },
+ "https://dev.to/trigves/more-terrain-work-and-shading-2k": {
+  "zh_title": "地形工作的后续与着色",
+  "zh_oneliner": "开发者继续推进地形系统，这次聚焦网格分块，并分享着色方面的进展。",
+  "en_title": "More terrain work and shading",
+  "en_oneliner": "The developer continues work on the terrain system, this time focusing on mesh chunking alongside shading progress."
+ },
+ "https://dev.to/trigves/terrain-updates-27e3": {
+  "zh_title": "地形更新",
+  "zh_oneliner": "开发者重构地形编辑代码，处理此前基于图块操作带来的高度重复等问题。",
+  "en_title": "Terrain updates",
+  "en_oneliner": "The developer reworks the terrain editing code to address issues such as duplicated heights from the earlier tile-based approach."
+ },
+ "https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027": {
+  "zh_title": "Gangstar Mirage City 将于 2027 年 2 月停运",
+  "zh_oneliner": "Level Infinite 与 Gameloft 宣布该游戏将于 2027 年 2 月 22 日关闭服务器，运营时间不足一年。",
+  "en_title": "Gangstar Mirage City to shut down in February 2027",
+  "en_oneliner": "Level Infinite and Gameloft will shut down the game on February 22, 2027, less than a year after its launch."
+ },
+ "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit": {
+  "zh_title": "Roblox 同意向得克萨斯州支付 7500 万美元以和解儿童安全诉讼",
+  "zh_oneliner": "Roblox 将分五期每年支付 1500 万美元，以达成关于其平台儿童安全诉讼的最终判决和解。",
+  "en_title": "Roblox agrees to pay Texas $75m to settle child safety lawsuit",
+  "en_oneliner": "Roblox will pay the settlement in five annual instalments of $15 million under the agreed final judgment over child safety on its platform."
+ },
+ "https://dev.to/critic_play_a3ac069719c5f/designing-spoiler-light-hints-for-the-freak-circus-with-native-html-36ed": {
+  "zh_title": "用原生 HTML 为 The Freak Circus 设计轻剧透提示",
+  "zh_oneliner": "文章探讨如何用原生 HTML 区分玩家卡关的不同原因，并给出不剧透的提示设计。",
+  "en_title": "Designing Spoiler-Light Hints for The Freak Circus with Native HTML",
+  "en_oneliner": "The post explores using native HTML to tell apart different reasons a player may be stuck and to design hints that avoid spoilers."
+ },
+ "https://dev.to/annehathway/build-a-free-ipl-cricket-game-online-a-developers-guide-1h61": {
+  "zh_title": "打造免费在线 IPL 板球游戏：开发者指南",
+  "zh_oneliner": "指南介绍如何构建带计分引擎、API 与排行榜的在线板球游戏，并谈及在印度 2026 年游戏法下保持合法的设计规则。",
+  "en_title": "Build a Free IPL Cricket Game Online: A Developer's Guide",
+  "en_oneliner": "The guide covers building an online cricket game with a scoring engine, API, and leaderboard, plus design rules for staying legal under India's 2026 gaming law."
+ },
+ "https://dev.to/wr_shen_29238730d1f0cc34d/how-i-built-a-zero-framework-25d-horror-elevator-game-and-a-shelter-defense-mode-in-pure-vanilla-jjn": {
+  "zh_title": "我如何用纯原生 JS 打造零框架 2.5D 恐怖电梯游戏（及避难所防御模式）",
+  "zh_oneliner": "开发者复盘用原生 JavaScript 构建电梯观察类恐怖游戏的过程，玩家需决定谁能从 50 楼乘梯下行、谁被留在门外。",
+  "en_title": "How I Built a Zero-Framework 2.5D Horror Elevator Game (and a Shelter Defense Mode) in Pure Vanilla JS",
+  "en_oneliner": "The developer recounts building an elevator-observation horror game in vanilla JavaScript, where players decide who rides down from the 50th floor and who is locked outside."
+ },
+ "https://80.lv/articles/google-has-released-a-preview-of-its-3d-parametric-model-gnm-body": {
+  "zh_title": "Google 发布 3D 参数化模型 GNM Body 预览版",
+  "zh_oneliner": "该模型包含 61 个骨骼维度和 100 个混合形状维度，用于塑造角色身份特征。",
+  "en_title": "Google Has Released a Preview of Its 3D Parametric Model GNM Body",
+  "en_oneliner": "The model includes 61 skeletal and 100 blendshape dimensions for shaping identity."
+ },
+ "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect": {
+  "zh_title": "Moon Active 以 Sort Perfect 进军分类益智品类",
+  "zh_oneliner": "Moon Active 推出新手游 Sort Perfect，玩家需把物品归入类别并清空每个场景。",
+  "en_title": "Moon Active enters sort puzzle genre with Sort Perfect",
+  "en_oneliner": "Moon Active's new mobile game Sort Perfect challenges players to organise objects into categories and clear each scene."
+ },
+ "https://gamedev.net/blogs/entry/2298896-setting-up-a-dedicated-server-test-plan-for-a-small-pc-multiplayer-game": {
+  "zh_title": "为小型 PC 多人游戏制定专用服务器测试计划",
+  "zh_oneliner": "文章提醒小型独立团队不要只在局域网或两台开发机上测联网，并给出面向 Steam Playtest 与抢先体验的专用服务器测试思路。",
+  "en_title": "Setting Up a Dedicated Server Test Plan for a Small PC Multiplayer Game",
+  "en_oneliner": "The post warns small indie teams against only testing networking on a LAN or two dev machines, and outlines a dedicated-server test plan for Steam Playtests and Early Access."
+ },
+ "https://dev.to/hello2sherlei/hypergeometric-draw-odds-snecko-eye-ev-math-client-side-png-tier-lists-on-cloudflare-workers-17dg": {
+  "zh_title": "超几何抽牌概率、Snecko Eye 期望值数学与 Cloudflare Workers 上的客户端 PNG 梯队表",
+  "zh_oneliner": "作者用组合数学拆解类《杀戮尖塔 2》roguelike 卡组构筑的抓牌决策，并分享在 Cloudflare Workers 上生成 PNG 梯队表的做法。",
+  "en_title": "Hypergeometric Draw Odds, Snecko Eye EV Math & Client-Side PNG Tier Lists on Cloudflare Workers",
+  "en_oneliner": "The author uses combinatorics to break down drafting decisions in roguelike deckbuilders like Slay the Spire 2 and shares generating PNG tier lists on Cloudflare Workers."
+ },
+ "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items": {
+  "zh_title": "Valve 正在用破坏平衡的道具折腾自家 MOBA",
+  "zh_oneliner": "Deadlock 里调皮的精灵们失控了，Valve 加入了足以打破游戏平衡的道具。",
+  "en_title": "Valve is terrorising its own MOBA with game-breaking items",
+  "en_oneliner": "The naughty elves have run amok in Deadlock as Valve adds game-breaking items."
+ },
+ "https://80.lv/articles/pick-your-favorite-shoes-try-them-on-this-girl-in-real-time": {
+  "zh_title": "挑你喜欢的鞋，实时给这个女孩试穿",
+  "zh_oneliner": "Sakura Rabbit 继续探索物理效果，这次是实时试鞋。",
+  "en_title": "Pick Your Favorite Shoes & Try Them On This Girl In Real-Time",
+  "en_oneliner": "Sakura Rabbit continues exploring physics, this time with real-time shoe try-on."
+ },
+ "https://dev.to/stella_bai/building-a-zero-login-sub-second-gta-6-leonida-map-open-verification-dataset-cloudflare-workers-507p": {
+  "zh_title": "打造零登录、亚秒响应的 GTA 6 Leonida 地图与开放验证数据集（Cloudflare Workers + 原生 JS）",
+  "zh_oneliner": "作者用 Cloudflare Workers 与原生 JS 构建无需登录、响应迅速的 GTA 6 地图，避开常见游戏地图站的广告、账号与付费墙模式。",
+  "en_title": "Building a Zero-Login, Sub-Second GTA 6 Leonida Map & Open Verification Dataset (Cloudflare Workers + Vanilla JS)",
+  "en_oneliner": "The author builds a login-free, fast GTA 6 map with Cloudflare Workers and vanilla JS, avoiding the ads, accounts, and paywalls of typical game map portals."
+ },
+ "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition": {
+  "zh_title": "《使命召唤》在激烈竞争中挣扎，Activision 发表声明",
+  "zh_oneliner": "Circana 数据显示《使命召唤：现代战争 4》目前是 2026 年销量第五的游戏，Activision 就此发表声明回应竞争压力。",
+  "en_title": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
+  "en_oneliner": "Circana figures put Call of Duty: Modern Warfare 4 as the fifth best-selling game of 2026 so far, and Activision has issued a statement amid tough competition."
+ },
+ "https://dev.to/ntty/how-to-keep-your-indie-game-project-moving-when-the-momentum-slips-25fm": {
+  "zh_title": "当势头下滑时，如何让独立游戏项目继续推进",
+  "zh_oneliner": "文章谈独立开发者在项目初期热情退去后，如何保持推进节奏。",
+  "en_title": "How to Keep Your Indie Game Project Moving When the Momentum Slips",
+  "en_oneliner": "The post looks at how indie developers can keep a project moving after the early excitement fades."
+ },
+ "https://dev.to/seed_map_0edb4c28effd76e5/how-minecraft-picks-trial-chamber-positions-region-seeds-in-30-lines-of-python-1n0f": {
+  "zh_title": "Minecraft 如何挑选试炼密室位置：30 行 Python 讲清区域种子",
+  "zh_oneliner": "文章解释 Minecraft 如何把地图划分为区域、用带种子的随机生成器为每个区域挑候选区块来放置结构。",
+  "en_title": "How Minecraft Picks Trial Chamber Positions: Region Seeds in 30 Lines of Python",
+  "en_oneliner": "The post explains how Minecraft divides the map into regions and uses a seeded random generator to pick a candidate chunk per region for structures."
+ },
+ "https://dev.to/joaopinho_solutions/my-quiz-app-has-15200-questions-and-no-backend-fixing-a-wrong-answer-takes-an-app-update-4b7": {
+  "zh_title": "我的答题应用有 15200 道题且没有后端，改一道错题就得发一次应用更新",
+  "zh_oneliner": "作者分享如何排查过期事实、重复题目，并统计题目重复出现的间隔。",
+  "en_title": "My quiz app has 15,200 questions and no backend. Fixing a wrong answer takes an app update",
+  "en_oneliner": "The author shares how they hunt for expiring facts, duplicate questions, and count games until a question repeats."
+ },
+ "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai": {
+  "zh_title": "2026 年 MENA 关键趋势：沙特所有权时代、发行商之争、Roblox 与 AI 的角色",
+  "zh_oneliner": "回顾 MENA 游戏业 2026 年如何把合作与承诺转化为股权与主机发行，同时更倚重 AI 与网络。",
+  "en_title": "Key MENA trends 2026: Saudi ownership era, the publisher debate, Roblox and the role of AI",
+  "en_oneliner": "A look at how the MENA games industry turned partnerships into ownership stakes and console releases in 2026 while leaning more on AI and the web."
  }
 }
