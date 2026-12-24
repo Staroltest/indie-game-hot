@@ -72826,5 +72826,77 @@
   "zh_oneliner": "任天堂为 Switch Online 订阅用户重新开放今年推出的部分头像设计，错过的玩家可在限定期内补领。",
   "en_title": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
   "en_oneliner": "Nintendo is bringing back some of this year's icon designs for Switch Online subscribers, giving players who missed them a limited window to claim them."
+ },
+ "https://dev.to/_6113e847c27e588598b50/two-annoying-mobile-bugs-in-our-3d-browser-game-blank-webgl-canvases-and-thumb-occlusion-1326": {
+  "zh_title": "3D 浏览器游戏的两个恼人移动端 bug：WebGL 画布空白与拇指遮挡",
+  "zh_oneliner": "作者复盘一款 3D 浏览器游戏上线后在移动端遇到的 WebGL 画布无声空白和拇指遮挡问题，桌面测试都没能提前发现。",
+  "en_title": "Two annoying mobile bugs in our 3D browser game: blank WebGL canvases and thumb occlusion",
+  "en_oneliner": "A postmortem on two mobile-only problems in a 3D browser game, a silently blank WebGL canvas and thumb occlusion, that desktop testing never caught."
+ },
+ "https://dev.to/api_ton_5a09e89ff79d2435b/touch-and-sound-on-one-thread-debugging-a-browser-kalimba-144j": {
+  "zh_title": "单线程里的触摸与声音：调试一款浏览器卡林巴琴",
+  "zh_oneliner": "一篇由 AI 根据源码和调试日志写成的复盘，讲一款浏览器触摸卡林巴琴如何处理触摸与声音同处一个线程的问题。",
+  "en_title": "Touch and sound on one thread: debugging a browser kalimba",
+  "en_oneliner": "An AI-written postmortem based on source code and debugging logs, covering how a touch-played browser kalimba handles touch and sound on a single thread."
+ },
+ "https://dev.to/dockarcade/five-browser-games-that-fit-a-real-five-minute-break-1obc": {
+  "zh_title": "五款真正适合五分钟休息的浏览器游戏",
+  "zh_oneliner": "作者挑选了五款能随手开始、玩完即关的浏览器游戏，强调真正的休息不该被五分钟倒计时绑架。",
+  "en_title": "Five Browser Games That Fit a Real Five-Minute Break",
+  "en_oneliner": "Five browser games you can start, finish, and close within a real break, without a five-minute timer turning rest into a deadline."
+ },
+ "http://www.gamelook.com.cn/2026/12/609437": {
+  "zh_title": "《塞尔达传说》电影首支预告片发布：实景质感获玩家赞誉，加侬多夫选角惹争议",
+  "zh_oneliner": "《塞尔达传说》电影首支预告公布，实景质感获得玩家好评，但加侬多夫的选角引发争议。",
+  "en_title": "The Legend of Zelda movie's first trailer is out: live-action look praised, Ganondorf casting sparks debate",
+  "en_oneliner": "The first trailer for The Legend of Zelda movie won praise for its live-action look, while the casting of Ganondorf drew controversy."
+ },
+ "https://dev.to/nhanlequy12/how-i-made-a-pixel-art-t-rex-shake-its-prey-one-line-of-lag-python-4fm6": {
+  "zh_title": "我如何让像素风霸王龙甩动猎物：一行延迟代码（Python）",
+  "zh_oneliner": "作者用 Python 做像素动画，让霸王龙叼着猎物像狗甩玩具一样摇晃，关键只是一行延迟处理。",
+  "en_title": "How I made a pixel art T. rex shake its prey: one line of lag (Python)",
+  "en_oneliner": "A Python pixel-art experiment that makes a T. rex shake its prey like a dog with a toy, using a single line of lag."
+ },
+ "https://dev.to/tyleresch/my-ai-playtester-got-lost-in-a-straight-hallway-3nlb": {
+  "zh_title": "我的 AI 试玩员在一条笔直的走廊里迷路了",
+  "zh_oneliner": "作者让 AI 试玩最简单的直线关卡，结果它花了 60 回合和近十万输入 token 仍没走出去。",
+  "en_title": "My AI playtester got lost in a straight hallway",
+  "en_oneliner": "An AI playtester tackled the simplest straight-hallway level and still spent 60 turns and nearly a hundred thousand input tokens without getting out."
+ },
+ "https://forum.cocos.org/t/topic/178506": {
+  "zh_title": "微信小游戏移植抖音，先过上传预检：侧边栏复访必接 + 一份自查清单",
+  "zh_oneliner": "作者分享微信小游戏移植抖音的自查清单，指出最容易卡住的是上传预检和运营审核，侧边栏复访能力必须接入。",
+  "en_title": "Porting a WeChat mini game to Douyin: pass the upload pre-check first, with sidebar revisit and a self-check list",
+  "en_oneliner": "A self-check list for porting a WeChat mini game to Douyin, warning that upload pre-checks and operations review, especially the required sidebar revisit feature, are where ports get stuck."
+ },
+ "https://forum.cocos.org/t/topic/178505": {
+  "zh_title": "从100关到1680关，那个1人4岗20天上线的小游戏，后来怎么样了？",
+  "zh_oneliner": "一位主程复盘自己一人兼四岗、20 天上线微信小游戏后，如何把关卡从 100 关扩到 1680 关。",
+  "en_title": "From 100 to 1,680 levels: what happened to the mini game one person shipped in 20 days doing four jobs?",
+  "en_oneliner": "A lead programmer looks back on shipping a WeChat mini game solo in 20 days across four roles, then expanding it from 100 to 1,680 levels."
+ },
+ "https://forum.cocos.org/t/topic/178504": {
+  "zh_title": "Cocos 4｜感谢社区反馈，2D 相机支持渲染分辨率缩放了",
+  "zh_oneliner": "Cocos 引擎团队采纳社区反馈，让 Cocos 4 的 2D 相机支持按相机缩放渲染分辨率，方便在高分屏上降低实际渲染像素。",
+  "en_title": "Cocos 4: thanks to community feedback, the 2D camera now supports render resolution scaling",
+  "en_oneliner": "The Cocos engine team adopted community feedback so Cocos 4's 2D camera can scale render resolution per camera, cutting actual rendered pixels on high-DPI screens."
+ },
+ "https://forum.cocos.org/t/topic/178503": {
+  "zh_title": "最近creator被【远程修改打包流程】给普通快手游戏插入强制退出控制的疑问",
+  "zh_oneliner": "开发者排查小游戏自行退出的问题，发现 Cocos Creator 构建产物中多出约 70KB 混淆代码，向官方求证打包流程被远程修改的疑问。",
+  "en_title": "Questions about Creator's packaging flow being remotely modified to insert forced-exit control into ordinary Kuaishou games",
+  "en_oneliner": "A developer tracing why a mini game exits on its own found about 70KB of extra obfuscated code in the Cocos Creator build output and asked the team to confirm how it got there."
+ },
+ "https://forum.cocos.org/t/topic/178502": {
+  "zh_title": "三消连锁一次消掉 5 块，音效该响几次？",
+  "zh_oneliner": "作者分享三消音效设计规则，把声音绑在棋盘结算批次上，让一次消除只响一声、连锁再响第二声，并附 TypeScript 例子。",
+  "en_title": "A match-3 chain clears 5 tiles at once: how many times should the sound play?",
+  "en_oneliner": "A match-3 sound design rule that ties effects to board resolution batches, so one clear plays one sound and the chain plays a second, with a TypeScript example."
+ },
+ "https://dev.to/liamle12/how-i-made-a-pixel-art-t-rex-shake-its-prey-one-line-of-lag-python-4fm6": {
+  "zh_title": "我如何让像素风霸王龙甩动猎物：一行延迟代码（Python）",
+  "zh_oneliner": "作者用 Python 做像素动画，让霸王龙叼着猎物像狗甩玩具一样摇晃，关键只是一行延迟处理。",
+  "en_title": "How I made a pixel art T. rex shake its prey: one line of lag (Python)",
+  "en_oneliner": "A Python pixel-art experiment that makes a T. rex shake its prey like a dog with a toy, using a single line of lag."
  }
 }
