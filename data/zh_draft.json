@@ -74056,5 +74056,29 @@
   "zh_oneliner": "这个在研项目把作弊检测放在游戏服务器端而非玩家客户端，并为每次标记附上可核查的证据。",
   "en_title": "Nightward – server-side anti-cheat for FiveM and Minecraft, in development",
   "en_oneliner": "This in-development project runs cheat detection on the game server rather than the player's client, attaching checkable evidence to every flag."
+ },
+ "https://80.lv/articles/80-level-contest-win-steam-keys-for-olga-spooky-cozy-mystery-game": {
+  "zh_title": "80 Level 抽奖：赢取温馨悬疑游戏《Olga》的 Steam 激活码",
+  "zh_oneliner": "80 Level 举办抽奖，送出悬疑解谜游戏《Olga》第一章的 Steam 激活码，适合想零成本体验其氛围叙事的开发者参考其宣发玩法。",
+  "en_title": "80 Level Contest: Win Steam Keys for Olga, Spooky Cozy Mystery Game",
+  "en_oneliner": "80 Level is giving away Steam keys for the first episode of the cozy mystery game Olga, a small example of key giveaways as indie promotion."
+ },
+ "https://dev.to/idlecultivation/a-xianxia-cultivation-game-designs-the-wait-between-quests-2ofl": {
+  "zh_title": "一款仙侠修仙游戏如何设计任务之间的等待期",
+  "zh_oneliner": "开发者复盘修仙游戏开局中首批任务与高潮任务之间的死区，分享如何填补这段容易让玩家流失的等待。",
+  "en_title": "A xianxia cultivation game designs the wait between quests",
+  "en_oneliner": "A developer breaks down the dead zone between the first quest batch and the pinnacle quest in a xianxia cultivation game, and how to keep players engaged through the wait."
+ },
+ "https://dev.to/divyesh_makawana/why-your-unity-xr-world-space-ui-stops-responding-to-poke-interactions-5b20": {
+  "zh_title": "为什么你的 Unity XR 世界空间 UI 不再响应戳碰交互",
+  "zh_oneliner": "文章排查 Unity XR 中重叠 Canvas 干扰戳碰交互的问题，说明哪些 XRI 版本已修复，并给出分层 VR 界面的调试方法。",
+  "en_title": "Why Your Unity XR World-Space UI Stops Responding to Poke Interactions",
+  "en_oneliner": "A troubleshooting guide to overlapping Canvases breaking Unity XR poke interactions, which XRI versions fix it, and how to debug layered VR interfaces."
+ },
+ "https://dev.to/synthplaygames/ink-yard-free-simulator-browser-game-built-with-inkline-town-apache-20-55jk": {
+  "zh_title": "INK YARD：用 Inkline Town 打造的免费浏览器模拟游戏（Apache-2.0）",
+  "zh_oneliner": "这款线条画风的小镇模拟游戏可直接在浏览器运行、无需安装注册，其静态构建以 Apache-2.0 开源，适合参考轻量 Web 游戏的发布方式。",
+  "en_title": "INK YARD: Free SIMULATOR Browser Game Built with Inkline Town (Apache-2.0)",
+  "en_oneliner": "INK YARD is a free line-art town simulator that runs straight in the browser with no install or sign-up, released as an Apache-2.0 static build of Inkline Town."
  }
 }
