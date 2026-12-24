@@ -74110,5 +74110,11 @@
   "zh_oneliner": "文章拆解浏览器增量游戏的托管难点，涵盖 iframe 沙箱隔离、跨站存档迁移与后台标签页计时节流的应对办法。",
   "en_title": "Hosting Long-Form Open-Source Incremental Games Safely: Iframe Sandboxes, Portable Save Bridges, and Background Tab Throttling",
   "en_oneliner": "A breakdown of the hosting challenges behind browser incremental games, covering iframe sandboxing, portable save migration, and handling background-tab timer throttling."
+ },
+ "https://dev.to/wallandavid/building-atlasguard03-a-defensive-deterministic-tank-commander-on-battletraining-4g4": {
+  "zh_title": "构建 atlas_guard_03：在 battle.training 上打造防御型确定性坦克指挥官",
+  "zh_oneliner": "作者复盘了为 battle.training 竞技场编写确定性 JavaScript 坦克控制器的经验，重点是在严格的单 tick CPU 预算内做防御型决策，并用可复现的对局验证表现。",
+  "en_title": "Building atlas_guard_03: A Defensive Deterministic Tank Commander on battle.training",
+  "en_oneliner": "A postmortem on writing a deterministic JavaScript tank controller for the battle.training arena, focused on defensive decision-making within a strict per-tick CPU budget and verifying performance through reproducible matches."
  }
 }
