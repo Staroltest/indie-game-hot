@@ -73204,5 +73204,47 @@
   "zh_oneliner": "开发者分享免费浏览器小游戏 WordJump：每天一道单词阶梯题，每次改一个字母，用最少步数从起始词爬到目标词。",
   "en_title": "I built WordJump, a free daily word ladder game",
   "en_oneliner": "A developer shares WordJump, a free browser game where each day you change one letter at a time to climb from a start word to the target in as few steps as possible."
+ },
+ "https://dev.to/moojungmakes/translating-a-finished-javascript-game-to-english-without-an-i18n-refactor-2mo7": {
+  "zh_title": "不做 i18n 重构，把已完成的 JavaScript 游戏译成英文",
+  "zh_oneliner": "作者分享如何在文本散布于多个数据与逻辑文件时，绕开全面国际化改造，为一款韩语速读游戏补上英文版。",
+  "en_title": "Translating a finished JavaScript game to English without an i18n refactor",
+  "en_oneliner": "The author shares how they added an English version to a Korean speed-reading game without a full internationalization overhaul, even though its text was spread across multiple data and logic files."
+ },
+ "https://dev.to/mphyt101_d5ead108cad638b6/rap-krillion-a-daily-rare-answer-hip-hop-trivia-game-you-can-play-in-the-browser-39b3": {
+  "zh_title": "Rap Krillion：一款可在浏览器游玩的每日嘻哈冷门答案问答游戏",
+  "zh_oneliner": "开发者介绍这款免费网页游戏的每日挑战玩法，玩家需在限时内根据提示给出尽可能冷门的嘻哈相关答案。",
+  "en_title": "Rap Krillion: a daily rare-answer hip-hop trivia game you can play in the browser",
+  "en_oneliner": "The developer introduces this free browser game's daily challenge, where players race the clock to give the most obscure hip-hop answers they can to each prompt."
+ },
+ "https://forum.cocos.org/t/topic/178511": {
+  "zh_title": "【Bug？】iOS backgroundURLSession 下载触发 nsurlsessiond 节流的问题",
+  "zh_oneliner": "一位 Cocos 开发者反馈 iOS 上通过后台会话下载 CDN 素材时偶发严重限速，并排查了网络与引擎下载方式等可能原因。",
+  "en_title": "[Bug?] iOS backgroundURLSession downloads triggering nsurlsessiond throttling",
+  "en_oneliner": "A Cocos developer reports severe intermittent throttling when downloading CDN assets through a background session on iOS, and walks through the network and engine download paths they ruled out."
+ },
+ "https://dev.to/ahmadovh/threshold-how-we-built-an-ai-game-won-in-malaysia-and-earned-a-merit-award-in-shenzhen-3927": {
+  "zh_title": "THRESHOLD：我们如何做出一款 AI 游戏，在马来西亚夺冠并在深圳获得优秀奖",
+  "zh_oneliner": "团队复盘为腾讯云与 UTM 黑客松开发 AI 驱动 3D 社交模拟游戏的经历，以及它在两地赛事中获奖的过程。",
+  "en_title": "THRESHOLD: How We Built an AI Game, Won in Malaysia, and Earned a Merit Award in Shenzhen",
+  "en_oneliner": "The team looks back on building an AI-driven 3D social simulation game for the Tencent Cloud and UTM hackathon, and how it went on to win awards at events in both places."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development": {
+  "zh_title": "任天堂将收购新子公司以强化游戏开发能力",
+  "zh_oneliner": "任天堂计划增持 PUX Corporation 股份并将其纳入子公司，以加强自身游戏开发相关技术实力。",
+  "en_title": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
+  "en_oneliner": "Nintendo plans to acquire additional shares in PUX Corporation and make it a subsidiary to strengthen the technology behind its game development."
+ },
+ "https://dev.to/lee_2d3041c2e69589a/why-most-ps1-filter-prompts-fail-and-how-to-get-authentic-early-2000s-console-cutscenes-1pf3": {
+  "zh_title": "为什么多数“PS1 滤镜”提示词会失败，以及如何做出地道的 2000 年代初主机过场画面",
+  "zh_oneliner": "文章分析用通用 AI 图像工具复刻 PS1 时代画面时常见的翻车原因，并给出更贴近早期主机过场质感的提示思路。",
+  "en_title": "Why Most 'PS1 Filter' Prompts Fail — And How to Get Authentic Early-2000s Console Cutscenes",
+  "en_oneliner": "The article looks at why general AI image tools usually miss the PS1-era look, and how to prompt for cutscenes that feel closer to early-2000s console visuals."
+ },
+ "https://blog.uwa4d.com/archives/TechSharing_506.html": {
+  "zh_title": "图集打包时，如何兼顾 DrawCall 与内存占用",
+  "zh_oneliner": "UWA 第 506 期技术分享讨论图集打包时在 DrawCall 与内存之间取舍，以及如何降低 RenderTexture 的常驻内存占用。",
+  "en_title": "Balancing Draw Calls and Memory When Packing Texture Atlases",
+  "en_oneliner": "UWA's 506th tech sharing post covers the trade-off between draw calls and memory in atlas packing, and how to reduce the resident memory of RenderTextures."
  }
 }
