@@ -72718,5 +72718,59 @@
   "zh_oneliner": "这是 OpenClaw 挑战赛第二轮的参赛作品，玩家要在四个回合内阻止雪人 Pip 点亮河对岸的圣诞树。",
   "en_title": "I beat an OpenClaw snowman with a backflip",
   "en_oneliner": "An entry for Round 2 of the OpenClaw Challenge, where you have four turns to stop Pip the snowman from lighting the Christmas tree across the river."
+ },
+ "https://forum.cocos.org/t/topic/178499": {
+  "zh_title": "去技术化正在上演",
+  "zh_oneliner": "论坛帖子讨论 AI 流程让产品策划凭文档就能产出可交付成果，技术深度与底层壁垒的价值正在被重新审视。",
+  "en_title": "De-technicalization Is Underway",
+  "en_oneliner": "A forum post argues that AI-driven workflows let product planners turn documents into deliverable work, prompting a rethink of how much deep technical expertise and underlying barriers still matter."
+ },
+ "https://dev.to/conflicters_370f6b7ea6f25/synthesizing-0-kb-tactile-asmr-real-time-eyelash-physics-in-threejs-95ms-cloudflare-ssr-f51": {
+  "zh_title": "用 Three.js 合成零体积触感 ASMR 与实时睫毛物理（Cloudflare SSR 95 毫秒）",
+  "zh_oneliner": "作者复盘一款浏览器休闲游戏，指出真正的技术难点不在皮肤质感着色器，而在音频延迟与移动端触控手感的打磨。",
+  "en_title": "Synthesizing 0-KB Tactile ASMR & Real-Time Eyelash Physics in Three.js (95ms Cloudflare SSR)",
+  "en_oneliner": "The author looks back on a casual browser game and notes the real technical challenge was not the skin shader but polishing audio latency and mobile touch feel."
+ },
+ "https://dev.to/pudir/9-slice-frames-to-133-icons-building-a-cozy-pixel-rpg-inventory-screen-from-a-40-part-ui-kit-2409": {
+  "zh_title": "从 9 切片边框到 133 个图标：用 40 件 UI 素材拼出温馨像素 RPG 背包界面",
+  "zh_oneliner": "文章拆解背包界面如何用可拉伸边框、五种格子状态、提示框与血蓝条等元素，把像素 RPG 的完成感做出来。",
+  "en_title": "9-Slice Frames to 133 Icons: Building a Cozy Pixel RPG Inventory Screen From a 40-Part UI Kit",
+  "en_oneliner": "The post breaks down how an inventory screen uses stretchable frames, five slot states, tooltips, and health and mana bars to give a pixel RPG a finished feel."
+ },
+ "https://www.youxituoluo.com/535182.html": {
+  "zh_title": "GPT-6.3Astra+Ada双重暴击，游戏公司再不改革就活不下去了？",
+  "zh_oneliner": "文章借新一代 AI 模型发布讨论游戏从业者的焦虑，认为不主动改革流程与组织的公司将难以应对冲击。",
+  "en_title": "GPT-6.3 Astra and Ada Deliver a Double Blow — Can Game Companies Survive Without Reform?",
+  "en_oneliner": "The article uses a new generation of AI models to discuss anxiety among game developers, arguing that companies unwilling to reform their workflows and organization will struggle to withstand the impact."
+ },
+ "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster": {
+  "zh_title": "补看：《塞尔达传说》真人电影海报公布",
+  "zh_oneliner": "任天堂与索尼在首支预告之外又放出真人版《塞尔达传说》电影的首张宣传海报。",
+  "en_title": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster",
+  "en_oneliner": "Alongside the first trailer, Nintendo and Sony have released the first promotional poster for the live-action The Legend of Zelda movie."
+ },
+ "https://dev.to/kone_li/designing-2g8e": {
+  "zh_title": "设计",
+  "zh_oneliner": "文章指出高对比霓虹画面在截图里抢眼，但玩家一上手就会因全屏发光而难以分辨重点，给设计与工程带来可读性难题。",
+  "en_title": "Designing",
+  "en_oneliner": "The post notes that high-contrast neon visuals look striking in screenshots, yet once a player picks up a controller everything glows and nothing stands out, creating a readability problem for design and engineering."
+ },
+ "https://dev.to/lamdltb_studio/android-2d-platformers-test-multi-touch-jump-inputs-independently-of-fps-1pek": {
+  "zh_title": "Android 2D 平台游戏：让多点触控跳跃输入独立于帧率进行测试",
+  "zh_oneliner": "文章讲解精准平台游戏里移动拇指抢占跳跃输入的经典问题，以及如何把多点触控跳跃的测试与帧率解耦。",
+  "en_title": "Android 2D platformers: test multi-touch jump inputs independently of FPS",
+  "en_oneliner": "The post explains the classic precision-platformer problem of the movement thumb stealing the jump input, and how to test multi-touch jumping independently of frame rate."
+ },
+ "https://dev.to/lamdltb_studio/android-2d-platformers-make-level-exits-deterministic-with-a-tiny-state-machine-56k1": {
+  "zh_title": "Android 2D 平台游戏：用一个小状态机让关卡出口行为确定可控",
+  "zh_oneliner": "文章以自家游戏画面为例，讲解如何用一个小巧的状态机让 2D 平台游戏的关卡出口判定稳定、可复现。",
+  "en_title": "Android 2D platformers: make level exits deterministic with a tiny state machine",
+  "en_oneliner": "Using footage from its own game, the post shows how a small state machine makes level-exit behavior in a 2D platformer stable and reproducible."
+ },
+ "https://www.gameres.com/901204017.html": {
+  "zh_title": "光荣正版授权！全新策略旗舰SLG《三国志：王道天下》今日公测",
+  "zh_oneliner": "光荣特库摩授权、哔哩哔哩游戏发行的三国题材策略手游今日开启全平台公测，主打 3D 战场表现与开服活动。",
+  "en_title": "Koei Tecmo-Licensed Strategy Flagship SLG Romance of the Three Kingdoms: Path of Kings Launches Open Beta Today",
+  "en_oneliner": "The Koei Tecmo-licensed, Bilibili-published Three Kingdoms strategy mobile game begins its all-platform open beta today, highlighting 3D battlefields and launch events."
  }
 }
