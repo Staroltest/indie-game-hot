@@ -73870,5 +73870,65 @@
   "zh_oneliner": "PC Gamer 盘点其 2026 年度游戏榜单，特别强调榜单中包含三款策略游戏，并以此调侃去年的评选。",
   "en_title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
   "en_oneliner": "PC Gamer presents its 2026 game of the year list, highlighting the inclusion of three strategy games and jokingly framing it as an apology for 2025."
+ },
+ "https://dev.to/jay_rerollmylife/measuring-life-simulator-challenges-1000-bot-lives-per-goal-and-how-far-to-trust-the-numbers-g23": {
+  "zh_title": "量化人生模拟挑战难度：每个目标跑 1000 次机器人人生，数据该信到什么程度",
+  "zh_oneliner": "作者用每个目标 1000 次机器人模拟来实测人生模拟游戏挑战的真实达成率，讨论这类蒙特卡洛难度标定能信到什么程度。",
+  "en_title": "Measuring Life Simulator Challenges: 1,000 Bot Lives per Goal, and How Far to Trust the Numbers",
+  "en_oneliner": "The author runs 1,000 simulated bot lives per goal to measure how often life-simulator challenges are actually achieved, and discusses how far such Monte Carlo difficulty ratings can be trusted."
+ },
+ "https://dev.to/programmerofdeath/how-i-built-a-godot-game-with-an-ai-agent-team-713-tests-and-51-adrs-5dl1": {
+  "zh_title": "我如何用 AI 代理团队做一款 Godot 游戏：713 个测试与 51 份架构决策记录",
+  "zh_oneliner": "开发者复盘用九个分工的 AI 代理协作开发 Godot 游戏的流程，靠 713 个测试和 51 份架构决策记录约束代理产出。",
+  "en_title": "How I Built a Godot Game with an AI Agent Team: 713 Tests and 51 ADRs",
+  "en_oneliner": "A developer recounts building a Godot game with nine specialized AI agents, using 713 tests and 51 architecture decision records to keep agent output in check."
+ },
+ "https://www.yystv.cn/p/14811": {
+  "zh_title": "专访《博德之门》设计总监：拖到最后一刻才动手，是创作者的天性",
+  "zh_oneliner": "《博德之门》设计总监 James Ohlen 分享创作经验，坦言拖到最后一刻才动手是许多创作者的共同天性。",
+  "en_title": "Interview with Baldur's Gate design director: leaving it to the last minute is a creator's nature",
+  "en_oneliner": "Baldur's Gate design director James Ohlen shares lessons from his career and admits that leaving work to the last minute is a common trait among creators."
+ },
+ "https://www.yystv.cn/p/14810": {
+  "zh_title": "初代网恋神游，把最温暖的开放世界MMO，带回了这个平安夜",
+  "zh_oneliner": "回顾《仙境传说RO》二十余年的国服历程与社交记忆，看这款老牌 MMO 如何在平安夜再度回到玩家视野。",
+  "en_title": "The original online-romance MMO brings its warm open world back this Christmas Eve",
+  "en_oneliner": "A look back at more than two decades of Ragnarok Online in China and the social memories it created, as the veteran MMO returns to players this Christmas Eve."
+ },
+ "https://www.yystv.cn/p/14809": {
+  "zh_title": "神秘人做的400万销量Steam爆款，原来是“满级大佬开小号”",
+  "zh_oneliner": "销量突破 400 万的 Steam 爆款《Megabonk》作者身份揭晓，原来是停更四年多的油管游戏博主 Dani 匿名开发。",
+  "en_title": "The mystery maker of a 4-million-selling Steam hit turns out to be a veteran in disguise",
+  "en_oneliner": "The anonymous creator behind Megabonk, which has sold over four million copies on Steam, is revealed to be YouTube game creator Dani after a four-year hiatus."
+ },
+ "https://fleon.com/blog/2026-year-in-review": {
+  "zh_title": "我的游戏收入突破 2000 美元：2026 年度复盘",
+  "zh_oneliner": "独立开发者复盘 2026 年：复活旧作、推出两款新游戏、打赏罐尝试失败，以及 Google Play 带来的意外收获。",
+  "en_title": "I crossed $2,000 in revenue from games: 2026 year in review",
+  "en_oneliner": "An indie developer reviews 2026: reviving old games, shipping two new ones, a tip jar that did not work, and a surprise from Google Play."
+ },
+ "https://dev.to/pebblebrooktown/how-we-run-a-real-person-ai-town-in-the-browser-42d3": {
+  "zh_title": "我们如何在浏览器里运营一座真人 AI 小镇",
+  "zh_oneliner": "Pebblebrook 是一座在浏览器运行的温馨小镇，每位居民都属于真实玩家，脑中还有一个可对话的 AI 声音，作者分享其运营方式。",
+  "en_title": "How we run a real-person AI town in the browser",
+  "en_oneliner": "Pebblebrook is a cozy browser town where every citizen belongs to a real player and carries an AI voice they can talk to, and the team explains how they run it."
+ },
+ "https://dev.to/helloabduljabbar/delta-patching-explained-applying-xdelta-patches-without-corrupting-your-files-38": {
+  "zh_title": "增量补丁详解：如何应用 XDelta 补丁而不损坏文件",
+  "zh_oneliner": "增量补丁只分发原文件与修改版之间的差异，本文讲解游戏 ROM 常用 XDelta 格式的安全应用方法。",
+  "en_title": "Delta Patching Explained: Applying XDelta Patches Without Corrupting Your Files",
+  "en_oneliner": "Delta patching ships only the difference between original and modified files, and this guide explains how to apply the XDelta format safely."
+ },
+ "https://dev.to/kxpbuilds/designing-a-zero-p2w-browser-idle-tcg-with-122-original-species-and-text-only-mode-4oa8": {
+  "zh_title": "设计一款零氪金浏览器放置 TCG：122 个原创物种与纯文本模式",
+  "zh_oneliner": "作者设计一款完全不卖战力的浏览器放置集换式卡牌游戏，包含 122 个原创物种和纯文本模式，避开内购与臃肿资源包两大陷阱。",
+  "en_title": "Designing a Zero-P2W Browser Idle TCG with 122 Original Species and Text-Only Mode",
+  "en_oneliner": "The author designs a browser idle trading card game with no pay-to-win mechanics, 122 original species and a text-only mode, avoiding microtransactions and bloated asset bundles."
+ },
+ "https://askagamedev.tumblr.com/post/836899927098556416": {
+  "zh_title": "同事说我活在自己的世界里、不懂社交，我会错过职场生存信息吗",
+  "zh_oneliner": "资深开发者答疑：专注本职固然好，但职场终究是社交环境，完全脱离人际动态可能错过对生存重要的信息。",
+  "en_title": "A colleague says I live in my own world and miss social dynamics — should I worry about missing office survival information?",
+  "en_oneliner": "A veteran developer advises that focusing on your work is fine, but offices are social environments and ignoring interpersonal dynamics can mean missing information that matters."
  }
 }
