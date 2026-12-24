@@ -72790,5 +72790,41 @@
   "zh_oneliner": "文章解释每秒点击次数怎样才算好成绩，以及点击速度测试背后的测量方式。",
   "en_title": "What Is a Good CPS Score? How Click-Speed Testing Actually Works",
   "en_oneliner": "The article explains what counts as a good clicks-per-second score and how click-speed testing actually measures it."
+ },
+ "https://forum.cocos.org/t/topic/178501": {
+  "zh_title": "dashboard2.2.3更新了啥？",
+  "zh_oneliner": "一位 Cocos 用户吐槽 Dashboard 2.2.3 未经提示便自动更新，担心它再次擅自升级引擎版本。",
+  "en_title": "What changed in Dashboard 2.2.3?",
+  "en_oneliner": "A Cocos user complains that Dashboard 2.2.3 updated itself without any prompt, worrying it may again upgrade the engine version on its own."
+ },
+ "https://blog.lumiogames.cn/posts/gpt-sound.html": {
+  "zh_title": "ChatGPT 和 Codex 能原生生成音效和配乐了，游戏开发省大事了",
+  "zh_oneliner": "文章实测 ChatGPT 与 Codex 新开放的原生音频生成能力，展示用中文提示词制作游戏音效与 Boss 战配乐的效果，并梳理其使用边界。",
+  "en_title": "ChatGPT and Codex can now natively generate sound effects and music, a big time-saver for game development",
+  "en_oneliner": "The post tests the newly available native audio generation in ChatGPT and Codex, showing game sound effects and a boss-battle score made from Chinese prompts and outlining the usage limits."
+ },
+ "https://www.gcores.com/articles/223932": {
+  "zh_title": "《007 初露锋芒》开发幕后纪录片正式公布",
+  "zh_oneliner": "开发团队发布幕后纪录片，回顾这款邦德新作六年来的制作历程，并由各部门负责人讲述设计思路。",
+  "en_title": "Behind-the-scenes documentary for 007 First Light officially revealed",
+  "en_oneliner": "The development team has released a behind-the-scenes documentary looking back on six years of making the new Bond game, with department leads explaining their design thinking."
+ },
+ "http://www.gamelook.com.cn/2026/12/609438": {
+  "zh_title": "轰动游戏圈！超级主播隐姓埋名4年做游戏，爆卖400万套、还拒绝TGA提名？",
+  "zh_oneliner": "报道讲述一位头部主播匿名开发四年、作品卖出四百万套却婉拒 TGA 提名的经过，探讨主播跨界做游戏的现象。",
+  "en_title": "A sensation in gaming: a superstar streamer secretly made a game for four years, sold four million copies, and turned down a TGA nomination",
+  "en_oneliner": "The report tells how a top streamer developed a game anonymously for four years, sold four million copies yet declined a TGA nomination, and explores streamers crossing into game development."
+ },
+ "https://indiegamereviewer.com/i-am-milk-review-radio-drama-meets-narrative-game": {
+  "zh_title": "《I Am Milk》评测：广播剧遇上叙事游戏",
+  "zh_oneliner": "评测介绍这款以广播剧形式展开的分支音频冒险，分析其怪诞故事、二选一抉择与多结局设计。",
+  "en_title": "I Am Milk Review – Radio Drama Meets Narrative Game",
+  "en_oneliner": "The review introduces this branching audio adventure presented as a radio drama, examining its strange story, binary choices, and multiple endings."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time": {
+  "zh_title": "任天堂 Switch Online 2026 年头像限时返场",
+  "zh_oneliner": "任天堂为 Switch Online 订阅用户重新开放今年推出的部分头像设计，错过的玩家可在限定期内补领。",
+  "en_title": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
+  "en_oneliner": "Nintendo is bringing back some of this year's icon designs for Switch Online subscribers, giving players who missed them a limited window to claim them."
  }
 }
