@@ -72958,5 +72958,29 @@
   "zh_oneliner": "本期播客访谈内容创作者厚望，聊他十年深耕个人品牌后面对 AI 时代的忐忑与抗拒，以及一人公司如何保持稳定产出。",
   "en_title": "EP38 AI in Use: A Content Creator's Anxiety and Stability · Case",
   "en_oneliner": "This podcast episode talks with content creator Houwang about his anxiety and resistance in the AI era after a decade building his personal brand, and how a one-person company keeps output steady."
+ },
+ "https://dev.to/riverbuilds/structuring-daily-astronomy-trivia-hints-and-launchpad-practice-for-cosmillion-4l73": {
+  "zh_title": "为 Cosmillion 构建每日天文知识问答的分层提示与 Launchpad 练习模式",
+  "zh_oneliner": "作者分享如何为每日天文谜题设计不剧透的分层线索，并用可反复练习的 Launchpad 模式延长玩家停留。",
+  "en_title": "Structuring Daily Astronomy Trivia Hints and Launchpad Practice for Cosmillion",
+  "en_oneliner": "The author shares how to design spoiler-safe tiered clues for a daily astronomy puzzle and extend play with a repeatable Launchpad practice mode."
+ },
+ "https://dev.to/riverbuilds/building-a-181-dish-world-culinary-geography-game-in-the-browser-562a": {
+  "zh_title": "在浏览器里打造一款包含 181 道菜的世界美食地理游戏",
+  "zh_oneliner": "作者介绍如何用菜品外观、汤底与餐具等视觉线索做地理推断，并以五道菜一轮的地图落点玩法组织每日与练习模式。",
+  "en_title": "Building a 181-Dish World Culinary Geography Game in the Browser",
+  "en_oneliner": "The author explains how visual clues from dishes, broths, and cookware support geographic deduction in five-course map-pinning rounds with daily and practice modes."
+ },
+ "https://dev.to/riverbuilds/designing-spoiler-tiered-daily-puzzle-companions-and-sounding-seven-dae": {
+  "zh_title": "设计防剧透分层的每日谜题助手，并推出 Sounding Seven",
+  "zh_oneliner": "作者分享每日浏览器谜题如何用渐进式提示帮助卡关玩家而不直接揭晓答案，并介绍一款免登录的航海钓鱼词汇小游戏。",
+  "en_title": "Designing Spoiler-Tiered Daily Puzzle Companions and Sounding Seven",
+  "en_oneliner": "The author shares how progressive hints can help stuck daily-puzzle players without revealing answers, alongside a no-login nautical and fishing word game."
+ },
+ "https://dev.to/olivia_emma_6783dd247faa1/10-proven-strategies-for-optimizing-multiplayer-games-in-unity-2jff": {
+  "zh_title": "优化 Unity 多人游戏的 10 个实用策略",
+  "zh_oneliner": "文章按先测量、再处理内存与脚本、最后优化渲染的顺序，梳理 Unity 多人游戏避免卡顿、不同步与断线的优化方法。",
+  "en_title": "10 Proven Strategies for Optimizing Multiplayer Games in Unity",
+  "en_oneliner": "A practical walkthrough of Unity multiplayer optimization, from measuring first to fixing memory, scripting, and rendering to avoid lag, desync, and disconnects."
  }
 }
