@@ -72772,5 +72772,23 @@
   "zh_oneliner": "光荣特库摩授权、哔哩哔哩游戏发行的三国题材策略手游今日开启全平台公测，主打 3D 战场表现与开服活动。",
   "en_title": "Koei Tecmo-Licensed Strategy Flagship SLG Romance of the Three Kingdoms: Path of Kings Launches Open Beta Today",
   "en_oneliner": "The Koei Tecmo-licensed, Bilibili-published Three Kingdoms strategy mobile game begins its all-platform open beta today, highlighting 3D battlefields and launch events."
+ },
+ "https://forum.cocos.org/t/topic/178500": {
+  "zh_title": "来场辩论赛，派各自AI出战",
+  "zh_oneliner": "Cocos 论坛用户提议办一场由各自 AI 代为出战的辩论赛，并邀请大家来出辩题。",
+  "en_title": "Let's Hold a Debate and Send Our AIs to Fight It Out",
+  "en_oneliner": "A Cocos forum user proposes a debate contest where everyone's AI argues on their behalf and invites topic suggestions."
+ },
+ "https://dev.to/lizhan/how-i-built-a-full-retina-webgl2-paint-mixing-engine-with-zero-dependencies-1col": {
+  "zh_title": "如何用零依赖打造全 Retina 分辨率的 WebGL2 颜料混色引擎",
+  "zh_oneliner": "作者分享零依赖 WebGL2 颜料混色引擎的实现，重点解决 RGB 简单平均会让蓝黄混色发灰的问题。",
+  "en_title": "How I Built a Full-Retina WebGL2 Paint Mixing Engine with Zero Dependencies",
+  "en_oneliner": "The author shares a zero-dependency WebGL2 paint mixing engine that tackles how simple RGB averaging turns blue and yellow into dull gray."
+ },
+ "https://dev.to/stevemicheal55123/what-is-a-good-cps-score-how-click-speed-testing-actually-works-jb6": {
+  "zh_title": "CPS 分数多少才算好？点击速度测试的原理详解",
+  "zh_oneliner": "文章解释每秒点击次数怎样才算好成绩，以及点击速度测试背后的测量方式。",
+  "en_title": "What Is a Good CPS Score? How Click-Speed Testing Actually Works",
+  "en_oneliner": "The article explains what counts as a good clicks-per-second score and how click-speed testing actually measures it."
  }
 }
