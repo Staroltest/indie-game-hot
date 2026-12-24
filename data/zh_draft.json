@@ -74140,5 +74140,23 @@
   "zh_oneliner": "开发团队表示会给喜欢在游戏里胡闹整活的玩家留足空间，认为这种混乱正是乐趣的一部分。",
   "en_title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
   "en_oneliner": "The developers say they want to leave plenty of room for players who enjoy causing chaos, treating that mischief as part of the fun."
+ },
+ "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes": {
+  "zh_title": "周六《Path of Exile 2》的 Karui 阵营将向敌人释放“大规模腐化武器”",
+  "zh_oneliner": "《Path of Exile 2》中 Karui 阵营计划在周六动用一种被戏称为“大规模腐化武器”的手段对付敌人，活动走向充满变数。",
+  "en_title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+  "en_oneliner": "Path of Exile 2's Karui faction plans to unleash what is jokingly called a weapon of mass corruption on its foes this Saturday, with the outcome very much up in the air."
+ },
+ "https://dev.to/cero_notes/the-three-second-loop-making-a-background-clip-that-does-not-look-like-it-is-repeating-487m": {
+  "zh_title": "三秒循环：如何制作看不出在重复的背景片段",
+  "zh_oneliner": "文章指出背景循环片段最常见的失败是接缝太明显，解法不是把片段做长，而是选本身能回到起点的周期性运动，并把首尾衔接藏进已有动作里。",
+  "en_title": "The three-second loop: making a background clip that does not look like it is repeating",
+  "en_oneliner": "The post argues that background loops usually fail at a visible seam, and the fix is not a longer clip but cyclic motion that returns to its start, with the join hidden inside movement already under way."
+ },
+ "https://dev.to/dylannewlearner/i-shipped-a-chinese-text-roguelike-to-the-microsoft-store-as-a-solo-dev-here-is-what-the-listing-nmo": {
+  "zh_title": "我作为独立开发者把一款中文文字 Roguelike 上架了 Microsoft Store——上架流程实际是什么样",
+  "zh_oneliner": "作者复盘了独立把中文文字 Roguelike《一签一世》以 4.99 美元上架 Microsoft Store 的过程，提醒 ESRB 描述来自内容问卷、包标识创建后不可改、隐私政策链接须可公开访问等实操要点。",
+  "en_title": "I shipped a Chinese text roguelike to the Microsoft Store as a solo dev — here is what the listing process actually looked like",
+  "en_oneliner": "A solo developer recounts listing the Chinese text roguelike Draw a Life: Four Acts on the Microsoft Store for $4.99, noting that ESRB descriptors come from the content questionnaire, package identity is fixed at creation, and the privacy policy URL must be publicly reachable."
  }
 }
