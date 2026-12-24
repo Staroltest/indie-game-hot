@@ -72922,5 +72922,41 @@
   "zh_oneliner": "《乐高超人总动员》在未提前公告的情况下从 Switch eShop 及其他数字商店下架，再次提醒开发者注意授权到期对数字版游戏存续的影响。",
   "en_title": "LEGO The Incredibles Disappears From The Switch eShop",
   "en_oneliner": "LEGO The Incredibles has vanished from the Switch eShop and other digital storefronts without the usual advance notice, a reminder of how expiring licences can end a digital game's availability."
+ },
+ "https://dev.to/manootech_apps/what-makes-a-match-3-level-feel-fair-8hf": {
+  "zh_title": "什么让三消关卡玩起来觉得公平",
+  "zh_oneliner": "文章拆解三消棋盘为何看似完成却手感不对，指出让玩家觉得结果任意的细节最容易被立刻察觉。",
+  "en_title": "What makes a match-3 level feel fair",
+  "en_oneliner": "The post breaks down why a match-3 board can look finished yet feel wrong, noting that anything making outcomes feel arbitrary is noticed immediately."
+ },
+ "https://dev.to/toanlb_dev/layout-group-and-contentsizefitter-in-unity-ugui-recursive-2-pass-overhead-and-4-production-4e91": {
+  "zh_title": "Unity uGUI 中 Layout Group 与 ContentSizeFitter：递归两遍布局的开销与四种生产环境替代方案",
+  "zh_oneliner": "文章分析 Unity uGUI 自动布局组件在原型阶段省事、到生产环境却带来递归重算开销的问题，并给出四种更可控的替代做法。",
+  "en_title": "Layout Group and ContentSizeFitter in Unity uGUI: Recursive 2-Pass Overhead and 4 Production Alternatives",
+  "en_oneliner": "The post examines how Unity uGUI auto-layout components that feel effortless in prototypes create recursive recalculation overhead in production, and offers four more controllable alternatives."
+ },
+ "http://www.gamelook.com.cn/2026/12/609494": {
+  "zh_title": "Steam 2026官方报告：玩家仅10%时间玩新游戏，两年下降33%；老游戏上升24%",
+  "zh_oneliner": "Steam 2026 年官方回顾显示玩家只有约一成时间玩新游戏、两年下降三成多，老游戏游玩时长则上升约四分之一，提示新作争夺玩家时间更难。",
+  "en_title": "Steam's official 2026 report: players spent just 10% of their time on new games, down 33% in two years, while older games rose 24%",
+  "en_oneliner": "Steam's official 2026 recap shows players spent only about a tenth of their time on new games, down by more than a third in two years, while time in older games rose by about a quarter, signalling a tougher fight for player attention."
+ },
+ "https://dev.to/puzzlepost/five-slots-one-brain-designing-around-a-tiny-queue-39mo": {
+  "zh_title": "五个槽位，一个大脑：围绕极小队列做设计",
+  "zh_oneliner": "文章以只有五个等待槽位的解谜设计为例，说明极小的队列如何把每一步都变成需要权衡的调度决策。",
+  "en_title": "Five Slots, One Brain: Designing Around a Tiny Queue",
+  "en_oneliner": "Using a puzzle design with only five waiting slots as an example, the post shows how a tiny queue turns every move into a scheduling decision to weigh."
+ },
+ "https://www.gcores.com/articles/223938": {
+  "zh_title": "ATLUS《女神异闻录４ Revival》心愿单数量已突破200万",
+  "zh_oneliner": "世嘉宣布 ATLUS 新作《女神异闻录4 Revival》全球心愿单突破 200 万并公开纪念插画，游戏将于 2027 年 2 月起陆续登陆主机与 PC 平台。",
+  "en_title": "ATLUS's Persona 4 Revival passes 2 million wishlists",
+  "en_oneliner": "Sega announced that ATLUS's Persona 4 Revival has passed 2 million wishlists worldwide with new commemorative artwork, ahead of its console and PC releases starting in February 2027."
+ },
+ "https://www.gcores.com/radios/223935": {
+  "zh_title": "EP38 AI 在用：内容创作者的惶恐与稳定 · Case",
+  "zh_oneliner": "本期播客访谈内容创作者厚望，聊他十年深耕个人品牌后面对 AI 时代的忐忑与抗拒，以及一人公司如何保持稳定产出。",
+  "en_title": "EP38 AI in Use: A Content Creator's Anxiety and Stability · Case",
+  "en_oneliner": "This podcast episode talks with content creator Houwang about his anxiety and resistance in the AI era after a decade building his personal brand, and how a one-person company keeps output steady."
  }
 }
