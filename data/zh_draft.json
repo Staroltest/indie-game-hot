@@ -73438,5 +73438,29 @@
   "zh_oneliner": "Cocos 官方说明近期打包入口与渠道适配调整源于平台商业授权治理，强调引擎开源政策不变，正常开发、构建及已授权渠道发布不受影响。",
   "en_title": "Official note on packaging entry changes and channel adaptation adjustments",
   "en_oneliner": "Cocos explains that recent packaging and channel adaptation changes stem from platform commercial licensing enforcement, stressing that its open-source policy is unchanged and normal development, builds, and authorized-channel releases are unaffected."
+ },
+ "https://80.lv/articles/project-gg-is-on-hold-platinumgames-says-6-years-after-the-latest-update-on-the-game": {
+  "zh_title": "PlatinumGames 称 Project GG 已暂停，距上次更新已过六年",
+  "zh_oneliner": "这款 2020 年公布、原计划 2023 年推出的作品前景不妙，官方已确认项目目前处于搁置状态。",
+  "en_title": "Project GG \"Is on Hold,\" PlatinumGames Says 6 Years After the Latest Update on the Game",
+  "en_oneliner": "The title announced in 2020 and once expected in 2023 is now officially on hold, leaving its future in doubt."
+ },
+ "https://80.lv/articles/hollow-knight-silksong-s-next-free-dlc-features-a-boss-teased-nearly-10-years-ago": {
+  "zh_title": "《空洞骑士：丝之歌》下一款免费 DLC 将登场近十年前埋下伏笔的 Boss",
+  "zh_oneliner": "免费扩展 Steelslayer 将让 Hornet 迎战三名刺客，其中一位 Boss 早在 2017 年就被 Team Cherry 暗示过。",
+  "en_title": "Hollow Knight: Silksong's Next Free DLC Features a Boss Teased Nearly 10 Years Ago",
+  "en_oneliner": "The free Steelslayer expansion will pit Hornet against three assassins, including a boss Team Cherry first hinted at back in 2017."
+ },
+ "https://80.lv/articles/saber-ceo-on-taking-over-the-star-wars-kotor-remake-from-aspyr": {
+  "zh_title": "Saber CEO 谈从 Aspyr 手中接过《星球大战：旧共和国武士》重制版",
+  "zh_oneliner": "Matt Karch 表示，这款重制版是 Saber 迄今制作成本最高的游戏。",
+  "en_title": "Saber CEO on Taking Over the Star Wars: KOTOR Remake from Aspyr",
+  "en_oneliner": "Matt Karch says the remake is the most expensive game Saber has ever made."
+ },
+ "https://dev.to/playgeometrydashlite/what-rhythm-games-teach-us-about-timing-feedback-and-practice-loops-p4c": {
+  "zh_title": "节奏游戏能教会我们什么：时机、反馈与练习循环",
+  "zh_oneliner": "节奏平台游戏表面只是点按、跳跃与落地的重复，内里却是人机交互的生动教材，玩家的反应对象远不止单个障碍。",
+  "en_title": "What rhythm games teach us about timing, feedback, and practice loops",
+  "en_oneliner": "Rhythm platformers look like simple cycles of tapping, jumping and landing, but underneath they are a neat lesson in human-computer interaction where players respond to far more than a single obstacle."
  }
 }
