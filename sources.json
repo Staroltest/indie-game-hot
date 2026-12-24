@@ -54,7 +54,7 @@
    "category_hint": "devlog",
    "id": "indiegamesplus",
    "name": "Indie Games Plus",
-   "tier": "T2",
+   "tier": "T3",
    "url": "https://indiegamesplus.com/feed"
   },
   {
@@ -232,7 +232,7 @@
    "category_hint": "industry",
    "id": "pocketgamer-biz",
    "name": "PocketGamer.biz",
-   "tier": "T2",
+   "tier": "T3",
    "url": "https://www.pocketgamer.biz/rss"
   },
   {
@@ -514,6 +514,13 @@
    "name": "Krita 绘画工具博客",
    "tier": "T2",
    "url": "https://krita.org/en/feed/"
+  },
+  {
+   "category_hint": "events",
+   "id": "tiga",
+   "name": "TIGA 英国游戏行业协会",
+   "tier": "T3",
+   "url": "https://tiga.org/feed/"
   }
  ]
 }
