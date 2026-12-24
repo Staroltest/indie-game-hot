@@ -73030,5 +73030,35 @@
   "zh_oneliner": "作者为 Presage SmartSpectra SDK 挑战赛做了一个不用手腕设备的读心魔术演示，仅靠笔记本摄像头就能说出玩家写在纸上的牌。",
   "en_title": "Wristless: I wrote down a card, and my webcam named it",
   "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, Wristless is a mind-reading trick that names the card a player wrote on paper using only a laptop webcam, no wrist device needed."
+ },
+ "https://dev.to/edwin777/teaching-five-3d-skills-in-a-container-loading-game-without-a-single-line-of-tutorial-text-47cg": {
+  "zh_title": "在装箱游戏中不用一句教程文字，教会玩家五种 3D 操作",
+  "zh_oneliner": "作者把 Full Container 的装载流程拆成放置、旋转、支撑、平衡与卸货顺序五项技能，用关卡约束和视觉提示逐关教学，让休闲玩家不读说明也能上手 3D 操作。",
+  "en_title": "Teaching five 3D skills in a container-loading game without a single line of tutorial text",
+  "en_oneliner": "The author breaks loading in Full Container into five skills — placing, rotating, support, balance, and unload order — teaching one per level through constraints and visual cues so casual players can learn 3D controls without reading instructions."
+ },
+ "https://dev.to/juegostudiosofficial/setting-up-crash-reporting-for-a-cross-platform-game-symbols-breadcrumbs-and-triage-rules-14l0": {
+  "zh_title": "为跨平台游戏搭建崩溃上报：符号、面包屑与分诊规则",
+  "zh_oneliner": "文章主张在首个跨平台里程碑前统一构建标识、符号表、面包屑和分诊规则，避免 Steam、主机与移动端崩溃堆成无法定位的十六进制地址墙。",
+  "en_title": "Setting Up Crash Reporting for a Cross-Platform Game: Symbols, Breadcrumbs, and Triage Rules",
+  "en_oneliner": "The piece argues for standardizing build IDs, symbols, breadcrumbs, and triage rules before the first cross-platform milestone, so crashes across Steam, consoles, and mobile stay actionable instead of piling up as unreadable hex addresses."
+ },
+ "https://dev.to/phanquyen/live-25d-slice-stacking-vs-baked-16-direction-sheets-in-godot-4-a-magicavoxel-vox-draw-call-n0c": {
+  "zh_title": "Godot 4 中实时 2.5D 切片堆叠与烘焙 16 方向图集对比：MagicaVoxel .vox 绘制调用基准",
+  "zh_oneliner": "作者在 Godot 4.3 里用相同 .vox 资产对比实时切片堆叠、烘焙方向图集等渲染路线，实测不同切片高度下的帧时与绘制调用压力。",
+  "en_title": "Live 2.5D Slice Stacking vs. Baked 16-Direction Sheets in Godot 4: A MagicaVoxel .vox Draw-Call Benchmark",
+  "en_oneliner": "Using identical .vox assets in Godot 4.3, the author benchmarks live slice stacking against baked directional sheets and other rendering paths, measuring frame time and draw-call pressure at different slice heights."
+ },
+ "https://dev.to/aigamewall/safari-touch-selection-web-audio-and-tab-saves-across-83-html5-and-webgl-browser-games-1oln": {
+  "zh_title": "83 款 HTML5 与 WebGL 浏览器游戏的 Safari 触摸选区、Web Audio 与多标签存档问题",
+  "zh_oneliner": "团队复盘 iPhone Safari 上长按触发复制菜单、切标签后音频暂停、多标签存档互相覆盖等问题，并给出已在多款网页游戏中落地的修复办法。",
+  "en_title": "Safari touch selection, Web Audio, and tab saves across 83 HTML5 and WebGL browser games",
+  "en_oneliner": "The team reviews iPhone Safari issues such as long-press copy menus, audio staying paused after tab switches, and multi-tab saves overwriting each other, along with fixes already shipped across many of its browser games."
+ },
+ "https://gamedev.net/blogs/entry/2298895-optimizing-multiplayer-games-in-unity-profiling-netcode-frame-rate-budgets": {
+  "zh_title": "优化 Unity 多人游戏：性能剖析、网络代码与帧率预算",
+  "zh_oneliner": "文章梳理多人会话里网络对象、状态复制和硬件差异如何放大帧率问题，并给出用性能剖析、网络代码取舍和帧率预算守住流畅度的思路。",
+  "en_title": "Optimizing Multiplayer Games in Unity: Profiling, Netcode & Frame-Rate Budgets",
+  "en_oneliner": "The article explains how networked objects, replicated state, and varied hardware amplify frame-rate problems in multiplayer sessions, and how profiling, netcode choices, and frame-rate budgets keep play smooth."
  }
 }
