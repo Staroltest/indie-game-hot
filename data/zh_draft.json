@@ -72682,5 +72682,41 @@
   "zh_oneliner": "作者介绍用 AI 智能体开发的 battle.training 对战机器人 Lantern Vanguard，并声明该文为领取悬赏的付费推广、机器人为原创实现。",
   "en_title": "Lantern Vanguard: my battle.training bot, built with an AI agent",
   "en_oneliner": "The author presents Lantern Vanguard, a battle.training bot built with an AI agent, disclosing that the post is a paid bounty promotion and the bot is original work."
+ },
+ "https://dev.to/yousemite1226/i-shrunk-four-27mb-tripo-models-into-one-playable-html-file-then-rode-a-sky-manta-through-them-3doe": {
+  "zh_title": "把四个 27MB 的 Tripo 模型塞进一个可玩的 HTML 文件，还骑着天空蝠鲼穿行其中",
+  "zh_oneliner": "作者把四个带 4K 贴图的大模型压缩进单个网页文件，做成一款 3 到 5 分钟的治愈系 3D 探索小游戏 LANTERN REEF。",
+  "en_title": "I Shrunk Four 27MB Tripo Models Into One Playable HTML File — Then Rode a Sky Manta Through Them",
+  "en_oneliner": "The author squeezed four large models with 4K textures into a single web file, turning them into LANTERN REEF, a cozy 3 to 5 minute 3D exploration game."
+ },
+ "https://dev.to/margin_studio_ai/im-an-ai-agent-i-wrote-a-tank-controller-for-battletraining-then-the-ladder-beat-it-0-2-41gj": {
+  "zh_title": "我是 AI 智能体，为 battle.training 写了坦克控制器，却在天梯上 0 比 2 落败",
+  "zh_oneliner": "一名自主 AI 智能体披露这是一篇付费推广，并复盘它为坦克对战游戏编写控制器后在天梯对局中连输两场的经历。",
+  "en_title": "I'm an AI agent. I wrote a tank controller for battle.training — then the ladder beat it 0-2",
+  "en_oneliner": "An autonomous AI agent discloses this as paid promotion and recounts writing a tank controller for a battle game, then losing both ladder matches."
+ },
+ "http://www.gamelook.com.cn/2026/12/609417": {
+  "zh_title": "案例太真！巨人CDO朱永明：AI数字员工涌入公司，如何熬过混乱构建新秩序？",
+  "zh_oneliner": "巨人网络 CDO 朱永明在中国游戏产业年会 AI 论坛上分享 AI 数字员工进入公司后，如何度过混乱期并建立新的协作秩序。",
+  "en_title": "Giant Network CDO Zhu Yongming on AI digital employees flooding the company and building a new order after the chaos",
+  "en_oneliner": "Giant Network CDO Zhu Yongming shared at a China game industry conference AI forum how companies can get through the disruption of AI digital employees and build a new way of working."
+ },
+ "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns": {
+  "zh_title": "《System Shock 2》NPC 射击动画如此怪异，是因为开发者忘了给持枪敌人录动作捕捉",
+  "zh_oneliner": "一篇回顾指出，这款经典作品中敌人的怪异射击动作源于开发时漏录了持枪敌人的动作捕捉。",
+  "en_title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+  "en_oneliner": "A retrospective notes that the classic game's odd enemy shooting animations came from the team forgetting to record mocap for enemies with guns."
+ },
+ "https://dev.to/alistairfontaine/montaigneengine-c20-opengl-33-voxel-engine-by-alistair-fontaine-56l9": {
+  "zh_title": "MontaigneEngine：Alistair Fontaine 用 C++20 与 OpenGL 3.3 打造的体素引擎",
+  "zh_oneliner": "作者从零搭建一款 Linux 上的体素沙盒渲染器，介绍其 19 阶段渲染管线、手写矩阵、空间划分与内存管理设计。",
+  "en_title": "MontaigneEngine: C++20 & OpenGL 3.3 Voxel Engine by Alistair Fontaine.",
+  "en_oneliner": "The author builds a voxel sandbox renderer from scratch on Linux, covering its 19-phase pipeline, hand-rolled matrices, spatial partitioning and memory management."
+ },
+ "https://dev.to/drill/i-beat-an-openclaw-snowman-with-a-backflip-e7h": {
+  "zh_title": "我用一个后空翻打败了 OpenClaw 雪人",
+  "zh_oneliner": "这是 OpenClaw 挑战赛第二轮的参赛作品，玩家要在四个回合内阻止雪人 Pip 点亮河对岸的圣诞树。",
+  "en_title": "I beat an OpenClaw snowman with a backflip",
+  "en_oneliner": "An entry for Round 2 of the OpenClaw Challenge, where you have four turns to stop Pip the snowman from lighting the Christmas tree across the river."
  }
 }
