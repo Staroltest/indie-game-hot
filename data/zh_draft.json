@@ -73750,5 +73750,41 @@
   "zh_oneliner": "这款 MIT 许可的桌面工具用节点图加 GPU 解算做实时烟雾与火焰，可导出序列帧、GIF、MP4 与 VDB，支持 Windows、macOS 和 Linux。",
   "en_title": "OpenEmber: a free, open-source real-time smoke and fire simulator in Rust",
   "en_oneliner": "This MIT-licensed desktop tool uses a node graph and a GPU solver for real-time smoke and fire, exports image sequences, GIF, MP4 and VDB, and runs on Windows, macOS and Linux."
+ },
+ "https://www.gcores.com/radios/223720": {
+  "zh_title": "背弃本性吧，每个人都想统治世界：读书《虚拟偶像爱朵露》Vol.2",
+  "zh_oneliner": "机核读书节目继续拆解《虚拟偶像爱朵露》第三、四章，追踪莱尼与琪雅两条线里逐渐浮现的谜团。",
+  "en_title": "Abandon Your Nature, Everyone Wants to Rule the World: Reading Idoru Vol. 2",
+  "en_oneliner": "Gcores' reading show continues through chapters three and four of Idoru, tracing the mysteries emerging around Laney and Chia."
+ },
+ "https://dev.to/inkandchoice/only-45-of-players-finish-our-ai-generated-stories-we-publish-this-number-on-purpose-4h2p": {
+  "zh_title": "只有 4.5% 的玩家打完我们的 AI 生成故事，我们特意公开这个数字",
+  "zh_oneliner": "一款 AI 叙事应用公开了低得惊人的故事完成率，并解释为何把这个难看的数据摊开来讲对开发者更有价值。",
+  "en_title": "Only 4.5% of players finish our AI-generated stories. We publish this number on purpose.",
+  "en_oneliner": "An AI narrative app shares its strikingly low story completion rate and explains why publishing the uncomfortable number helps developers."
+ },
+ "https://dev.to/sergheipogor/why-your-promotion-feels-like-more-work-the-wider-box-412g": {
+  "zh_title": "为什么升职反而更累：更大的盒子",
+  "zh_oneliner": "一位独立开发者借升职后变忙的感受，谈如何看清职责边界的变化并填满新空间而不把自己耗尽。",
+  "en_title": "Why Your Promotion Feels Like More Work: The Wider Box",
+  "en_oneliner": "An indie developer uses the busyness that follows a promotion to explore how responsibilities expand and how to fill the new space without burning out."
+ },
+ "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches": {
+  "zh_title": "日本销量榜：临近年末，任天堂依旧占据主导",
+  "zh_oneliner": "Famitsu 最新日本实体销量榜显示任天堂游戏继续领跑，《节奏天国》重回榜首。",
+  "en_title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
+  "en_oneliner": "Famitsu's latest Japanese boxed charts show Nintendo titles still leading, with Rhythm Heaven Groove back on top."
+ },
+ "https://80.lv/articles/baldur-s-gate-3-actor-thinks-craig-mazin-is-an-excellent-choice-as-the-live-action-sequel-creator": {
+  "zh_title": "《博德之门3》演员认为 Craig Mazin 是真人续作创作者的绝佳人选",
+  "zh_oneliner": "《博德之门3》一位演员称赞 Craig Mazin 执掌真人续集，并提到剧集团队正与 Larian Studios 保持联系。",
+  "en_title": "Baldur's Gate 3 Actor Thinks \"Craig Mazin Is an Excellent Choice\" as the Live-Action Sequel Creator",
+  "en_oneliner": "A Baldur's Gate 3 actor praised Craig Mazin as the live-action sequel's creator and noted the series team is in contact with Larian Studios."
+ },
+ "https://www.pocketgamer.biz/company-spotlight-photon-engine": {
+  "zh_title": "公司聚焦：Photon",
+  "zh_oneliner": "PocketGamer.biz 介绍 Exit Games 旗下的 Photon 联机引擎及其为游戏开发者提供的服务。",
+  "en_title": "Company Spotlight: Photon",
+  "en_oneliner": "PocketGamer.biz profiles Exit Games' Photon multiplayer engine and the services it offers game developers."
  }
 }
