@@ -73624,5 +73624,83 @@
   "zh_oneliner": "画面统一的小游戏往往只用五到八种颜色，作者分享自己从主色出发、用浏览器配色工具起手搭色板的方法。",
   "en_title": "How I Build a 5–8 Colour Indie Game Palette with a Color Palette Generator (Hero Colour First)",
   "en_oneliner": "Cohesive-looking small games often run on five to eight colours, and the author shares a hero-colour-first method for building such a palette."
+ },
+ "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026": {
+  "zh_title": "John 与 Brenda Romero 谈游戏行业危机｜2026 精选回顾",
+  "zh_oneliner": "GamesIndustry.biz 年末重温今年与 Romero 夫妇的访谈，聚焦行业低谷期里老牌开发者的判断与建议。",
+  "en_title": "John and Brenda Romero on the games industry crisis | Best of 2026",
+  "en_oneliner": "GamesIndustry.biz revisits its interview with John and Brenda Romero, highlighting veteran developers' read on the industry downturn and their advice for weathering it."
+ },
+ "https://80.lv/articles/this-creepy-eyeball-is-feeling-christmas-spirit": {
+  "zh_title": "这颗诡异的眼球也过起了圣诞",
+  "zh_oneliner": "Alex Samorodov 用软体与组织模拟做了一颗带节日氛围的眼球，展示实时形变效果的玩法空间。",
+  "en_title": "This Creepy Eyeball Is Feeling Christmas Spirit",
+  "en_oneliner": "Alex Samorodov built a festive eyeball with soft-body and tissue simulation, showing what real-time deformation can do."
+ },
+ "https://dev.to/lovneo/five-weeks-2958-installs-what-launching-a-free-quest-3-app-taught-me-4p7l": {
+  "zh_title": "五周 2958 次安装：免费 Quest 3 应用上线教会我的事",
+  "zh_oneliner": "开发者复盘免费应用 Rekha 上线五周的数据与教训，这款应用把线稿钉在真实墙面或地面上供人描摹作画。",
+  "en_title": "Five weeks, 2,958 installs: what launching a free Quest 3 app taught me",
+  "en_oneliner": "A developer breaks down five weeks of data and lessons from Rekha, a free app that pins line drawings to real walls or floors for tracing."
+ },
+ "https://mgba.io/2026/12/23/mgba-0.11.0": {
+  "zh_title": "mGBA 0.11.0 发布",
+  "zh_oneliner": "GBA 模拟器 mGBA 更新到 0.11.0 版，开发者可关注其兼容性与调试功能的最新变化。",
+  "en_title": "mGBA 0.11.0",
+  "en_oneliner": "The GBA emulator mGBA reaches version 0.11.0, worth a look for developers tracking compatibility and debugging changes."
+ },
+ "https://dev.to/lihong397/arquitetura-de-json-atlas-em-jogos-2d-loaders-de-sprite-sheet-no-unity-6-c-godot-43-e-phaser-3cfn": {
+  "zh_title": "2D 游戏的 JSON 图集架构：在 Unity 6、Godot 4.3 与 Phaser 3.80 中加载精灵表",
+  "zh_oneliner": "文章讲解如何统一 JSON 图集格式，让独立团队在 Phaser、Godot 与 Unity 之间共享和迁移 2D 美术资源。",
+  "en_title": "JSON Atlas Architecture for 2D Games: Sprite Sheet Loaders in Unity 6, Godot 4.3 and Phaser 3.80",
+  "en_oneliner": "How a shared JSON atlas format lets indie teams move 2D art assets between Phaser, Godot and Unity without rework."
+ },
+ "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument": {
+  "zh_title": "特稿：在《时之笛》里用游戏、Zelda 应用与真乐器做音乐",
+  "zh_oneliner": "Nintendo Life 回顾玩家如何围绕《时之笛》的陶笛玩法，用游戏本体、官方应用和真实乐器一起演奏。",
+  "en_title": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
+  "en_oneliner": "Nintendo Life looks at how players make music around Ocarina of Time's instrument, combining the game, the Zelda app and a real instrument."
+ },
+ "http://www.chuapp.com/article/291870.html": {
+  "zh_title": "腾讯“神游”今日开测，真能拯救V圈吗？",
+  "zh_oneliner": "触乐试玩腾讯《虚环》第二轮测试，这款以真实虚拟主播为角色原型的二次元游戏引发编辑对 V 圈现状的复杂感慨。",
+  "en_title": "Tencent's VTuber game opens testing today — can it save the VTuber scene?",
+  "en_oneliner": "Chuapp tried the second test of Tencent's game built around real virtual streamers, and reflects on what it means for the VTuber scene."
+ },
+ "http://www.chuapp.com/article/291868.html": {
+  "zh_title": "触乐夜话：玩了一些老游戏",
+  "zh_oneliner": "触乐夜话聊起重玩《异星工厂》等老游戏的感受，从流水线基建谈到旧作带来的新鲜感。",
+  "en_title": "Chuapp Night Talk: Playing Some Old Games",
+  "en_oneliner": "Chuapp's nightly column revisits Factorio and other older games, from factory-building loops to the fresh feeling of returning to classics."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/a-guide-site-is-a-database-that-patches-keep-trying-to-break-3abk": {
+  "zh_title": "攻略站就是个数据库，而补丁总想把它搞坏",
+  "zh_oneliner": "作者谈游戏攻略页的维护难题：每次平衡补丁都会悄悄让旧内容失效，攻略站本质上需要按数据库来治理。",
+  "en_title": "A guide site is a database that patches keep trying to break",
+  "en_oneliner": "Why guide pages quietly go stale with every balance patch, and why a guide site really needs to be run like a database."
+ },
+ "https://dev.to/appkdrop/how-to-promote-your-app-for-free-in-2026-without-paid-ads-or-60-day-queues-og9": {
+  "zh_title": "2026 年如何免费推广你的应用（不用付费广告，也不用排 60 天队）",
+  "zh_oneliner": "面向独立开发者的免费推广清单，覆盖 Google Play、App Store、Steam 等平台上线后的获客渠道。",
+  "en_title": "How to Promote Your App for Free in 2026 (Without Paid Ads or 60-Day Queues)",
+  "en_oneliner": "A free promotion playbook for solo builders launching on Google Play, the App Store, Steam and other stores."
+ },
+ "https://dev.to/dylan_zhang/gta-6-safe-codes-100-completion-math-all-15-fixed-codes-3-randomized-banks-and-the-35-task-1n6a": {
+  "zh_title": "GTA 6 保险箱密码与 100% 完成度计算：15 个固定密码、3 家随机银行与 35 项任务权重公式",
+  "zh_oneliner": "文章拆解 GTA 6 保险箱密码的随机机制与全收集完成度的权重算法，供玩家规划流程参考。",
+  "en_title": "GTA 6 Safe Codes & 100% Completion Math: All 15 Fixed Codes, 3 Randomized Banks, and the 35-Task Weight Formula",
+  "en_oneliner": "A breakdown of GTA 6 safe-code randomization and the weighting math behind 100% completion."
+ },
+ "https://dev.to/tensorust/we-counted-the-mechanics-in-256983-games-duels-are-full-1408": {
+  "zh_title": "我们数了 256983 款游戏的机制：决斗类已经挤满了",
+  "zh_oneliner": "团队统计了近 26 万款游戏的机制分布，用数据指出哪些玩法赛道已经饱和、哪些还留有空间。",
+  "en_title": "We counted the mechanics in 256,983 games. Duels are full.",
+  "en_oneliner": "Counting mechanics across nearly 257,000 games to see which design spaces are saturated and which still have room."
+ },
+ "https://dev.to/fancy39_9841cbc02f99f729c/how-many-columns-should-a-sprite-sheet-have-a-two-term-scoring-function-412k": {
+  "zh_title": "精灵表该排几列？一个双项评分函数",
+  "zh_oneliner": "文章用一个双项评分函数来决定动画帧在精灵表中的排布列数，平衡尺寸与利用率。",
+  "en_title": "How Many Columns Should a Sprite Sheet Have? (A Two-Term Scoring Function)",
+  "en_oneliner": "Using a two-term scoring function to choose sprite sheet columns, balancing dimensions against wasted space."
  }
 }
