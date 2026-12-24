@@ -73702,5 +73702,41 @@
   "zh_oneliner": "文章用一个双项评分函数来决定动画帧在精灵表中的排布列数，平衡尺寸与利用率。",
   "en_title": "How Many Columns Should a Sprite Sheet Have? (A Two-Term Scoring Function)",
   "en_oneliner": "Using a two-term scoring function to choose sprite sheet columns, balancing dimensions against wasted space."
+ },
+ "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year": {
+  "zh_title": "我曾天真以为 Valve 的全套生态今年就能补齐 PC 游戏",
+  "zh_oneliner": "作者回顾 Valve 软硬件生态的期待与落差，指出目前能买到的新硬件反而未必值得入手。",
+  "en_title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
+  "en_oneliner": "A look back at hopes for Valve's combined hardware and software ecosystem, and why the pieces available to buy today may not be worth it."
+ },
+ "https://gameworldobserver.com/2026/12/24/the-owners-of-naughty-dog-made-peace-with-naughty-cat-they-were-disputing-over-a-trademark": {
+  "zh_title": "Naughty Dog 所有方与 Naughty Cat 和解，此前曾就商标起争议",
+  "zh_oneliner": "Sony 与香港公司 Naughty Cat 持续一年半的商标冲突接近解决，双方已达成和解。",
+  "en_title": "The owners of Naughty Dog made peace with Naughty Cat — they were disputing over a trademark",
+  "en_oneliner": "Sony and Hong Kong company Naughty Cat have nearly resolved their year-and-a-half trademark dispute after reaching a settlement."
+ },
+ "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool": {
+  "zh_title": "《古墓丽影》新实机演示评价两极，但观感不错",
+  "zh_oneliner": "《古墓丽影：亚特兰蒂斯遗产》新实机视频引发褒贬不一的反响，游戏预计 2027 年 2 月 12 日发售。",
+  "en_title": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
+  "en_oneliner": "A new gameplay video for Tomb Raider: Legacy of Atlantis drew mixed reactions ahead of its expected February 12, 2027 release."
+ },
+ "https://dev.to/aamish_491ea6f03bb3294c06/crawl-a-horror-game-where-your-heartbeat-gives-you-away-32i5": {
+  "zh_title": "Crawl：一款心跳会暴露你的恐怖游戏",
+  "zh_oneliner": "开发者为 Presage SmartSpectra SDK 挑战赛打造第一人称洞穴恐怖游戏，玩家自身的恐惧与心跳会成为致命破绽。",
+  "en_title": "Crawl: A Horror Game Where Your Heartbeat Gives You Away",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this first-person cave horror game turns the player's own fear and heartbeat into a deadly tell."
+ },
+ "http://www.chuapp.com/article/291869.html": {
+  "zh_title": "这个可爱的新开放世界，成就了一场跨越十年的老友重逢",
+  "zh_oneliner": "触乐讲述《仙境传说 RO》老玩家借新开放世界重聚的故事，公会情谊跨越十年仍在延续。",
+  "en_title": "A Cute New Open World Reunites Old Friends After a Decade",
+  "en_oneliner": "Chuapp tells how veteran Ragnarok RO players reunited through a new open world, reviving guild friendships formed a decade ago."
+ },
+ "https://dev.to/saviapeakstudio/chess-without-forced-video-ads-testing-a-knight-fork-against-all-7-replies-3j66": {
+  "zh_title": "没有强制视频广告的国际象棋：测试马叉对全部 7 种应招",
+  "zh_oneliner": "开发者拆解一款 30 秒象棋谜题的设计，区分赢得车与赢下对局两种结果，激励视频保持可选。",
+  "en_title": "Chess Without Forced Video Ads | Testing a Knight Fork Against All 7 Replies",
+  "en_oneliner": "A developer breaks down a 30-second chess puzzle with separate outcomes for winning the rook and winning the game, keeping rewarded videos optional."
  }
 }
