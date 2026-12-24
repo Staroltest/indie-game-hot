@@ -73186,5 +73186,23 @@
   "zh_oneliner": "PromptKettle 放出机场地面支援车辆套件的免费样本，含电动行李牵引车、带篷行李推车、安全锥与轮挡。",
   "en_title": "Free Model Download: Airport Ground Support Vehicles – Baggage Tractor, Cart, Cone and Chocks",
   "en_oneliner": "PromptKettle released a free sample from its Airport Ground Support Vehicle Kit, including an electric baggage tractor, covered cart, safety cone and wheel chocks."
+ },
+ "https://www.gcores.com/radios/223952": {
+  "zh_title": "以后办公室里多了一种名叫神圣石的通货，录音笔VOL.854",
+  "zh_oneliner": "机核会员节目《录音笔》第854期，十几分钟的办公室日常碎碎念，本期聊到办公室里多了一种叫“神圣石”的通货。",
+  "en_title": "A new office currency called Divine Stone: Voice Memo VOL.854",
+  "en_oneliner": "Episode 854 of Gcores' members-only Voice Memo, a short slice of office life about a new in-office currency nicknamed the Divine Stone."
+ },
+ "https://dev.to/gaurav_gangola/orbit-post-v11-is-live-easier-early-levels-free-revive-and-what-i-learned-from-21-qualifying-kme": {
+  "zh_title": "Orbit Post v1.1 上线：前期关卡更简单、免费复活，以及21次有效游玩教会我的事",
+  "zh_oneliner": "独立开发者发布一键轨道游戏 Orbit Post v1.1，降低前期难度并加入免费复活，还复盘了21次有效游玩数据带来的调整思路。",
+  "en_title": "Orbit Post v1.1 is live — easier early levels, free revive, and what I learned from 21 qualifying plays",
+  "en_oneliner": "The developer ships Orbit Post v1.1 with gentler early levels and a free revive, and shares what 21 qualifying plays taught them about tuning the one-tap orbit game."
+ },
+ "https://dev.to/wordjumpfun/i-built-wordjump-a-free-daily-word-ladder-game-4jc8": {
+  "zh_title": "我做了一个免费的每日单词阶梯游戏 WordJump",
+  "zh_oneliner": "开发者分享免费浏览器小游戏 WordJump：每天一道单词阶梯题，每次改一个字母，用最少步数从起始词爬到目标词。",
+  "en_title": "I built WordJump, a free daily word ladder game",
+  "en_oneliner": "A developer shares WordJump, a free browser game where each day you change one letter at a time to climb from a start word to the target in as few steps as possible."
  }
 }
