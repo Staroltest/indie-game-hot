@@ -72580,5 +72580,107 @@
   "zh_oneliner": "文章拆解日本独立开发者 Hirako 的免费一键浏览器恐怖游戏如何在数小时内走红，分析其设计钩子与社交平台上的分发路径。",
   "en_title": "How a One-Button Browser Horror Game Hit 2.37M Views Overnight: Design & Distribution Teardown",
   "en_oneliner": "This teardown examines how Japanese solo developer Hirako's free one-button browser horror game went viral within hours, breaking down its design hook and social distribution path."
+ },
+ "https://www.gcores.com/articles/223920": {
+  "zh_title": "《空洞骑士：丝之歌》“钢铁杀手”DLC将于2027年推出",
+  "zh_oneliner": "Team Cherry 公布《空洞骑士：丝之歌》新扩展“钢铁杀手”，计划 2027 年推出，加入刺客头目战、新工具与 Christopher Larkin 的新配乐。",
+  "en_title": "Hollow Knight: Silksong \"Steel Killer\" DLC coming in 2027",
+  "en_oneliner": "Team Cherry has announced a new Hollow Knight: Silksong expansion, \"Steel Killer,\" planned for 2027 with assassin boss fights, new tools, and fresh music by Christopher Larkin."
+ },
+ "https://www.gcores.com/articles/223919": {
+  "zh_title": "怪物旅馆经营游戏《Monsterest》将于2月16日发售",
+  "zh_oneliner": "怪物旅馆经营游戏《Monsterest》定档 2027 年 2 月 16 日，玩家经营旅馆、制作家具、钓鱼狩猎备餐，并能与怪物客人结伴冒险。",
+  "en_title": "Monster inn management game Monsterest launches February 16",
+  "en_oneliner": "Monster inn management game Monsterest is set for February 16, 2027, letting players run an inn, craft furniture, fish, hunt, cook, and adventure alongside monster guests."
+ },
+ "https://dev.to/mods/i-built-modsms-a-marketplace-for-discord-bot-rust-fivem-developers-10-flat-fee-3d-map-2emj": {
+  "zh_title": "我做了 MODS.MS——面向 Discord Bot、Rust 与 FiveM 开发者的市场（10% 统一抽成 + 3D 地图查看器 + Creator API）",
+  "zh_oneliner": "作者介绍自建的数字市场 MODS.MS，面向 Discord Bot、Rust 与 FiveM 插件开发者，提供统一抽成、3D 地图预览与创作者 API，可作独立工具变现参考。",
+  "en_title": "I built MODS.MS — a marketplace for Discord Bot, Rust & FiveM developers (10% flat fee + 3D Map Viewer + Creator API)",
+  "en_oneliner": "The author introduces MODS.MS, a self-built digital marketplace for Discord Bot, Rust, and FiveM plugin developers with a flat fee, 3D map previews, and a creator API, a useful reference for monetizing indie tools."
+ },
+ "https://dev.to/its2pawan/latest-minecraft-plugin-tools-in-2026-the-stack-i-actually-use-1h1h": {
+  "zh_title": "2026 年 Minecraft 插件开发工具盘点：我实际在用的那套组合",
+  "zh_oneliner": "一名后端与插件开发者分享其 2026 年 Minecraft 插件工具链与版本选择经验，并提醒锁定依赖前先核对最新构建。",
+  "en_title": "Latest Minecraft Plugin Tools in 2026: The Stack I Actually Use",
+  "en_oneliner": "A backend and plugin developer shares the Minecraft plugin toolchain and version choices they use in 2026, with a reminder to verify the newest builds before pinning dependencies."
+ },
+ "https://dev.to/loach2009/building-a-3do-emulator-in-rust-tracing-replay3dos-operator-startup-failure-bcn": {
+  "zh_title": "用 Rust 构建 3DO 模拟器：追踪 RePlay3DO 的 Operator 启动失败",
+  "zh_oneliner": "RePlay3DO 实验项目复盘纯 Rust 模拟 3DO 时的启动故障，涉及 CPU 执行、CD-ROM 传输与 MADAM、CLIO 等硬件模块的配合。",
+  "en_title": "Building a 3DO Emulator in Rust: Tracing RePlay3DO's Operator Startup Failure",
+  "en_oneliner": "The experimental RePlay3DO project traces a startup failure in its pure-Rust 3DO emulation, covering CPU execution, CD-ROM transport, and coordination between hardware modules such as MADAM and CLIO."
+ },
+ "https://dev.to/loach2009/building-an-independent-3do-boot-rom-disc-os-and-game-video-on-5do-and-opera-5fp2": {
+  "zh_title": "构建独立的 3DO Boot ROM：在 5DO 与 Opera 上跑通 Disc OS 与游戏视频",
+  "zh_oneliner": "oss-3do-bios 尝试在不分发原厂固件的前提下自研 3DO 启动 ROM，其 1 MiB ARM60 ROM 已让 5DO 与 Opera 取得阶段性进展。",
+  "en_title": "Building an Independent 3DO Boot ROM: Disc OS and Game Video on 5DO and Opera",
+  "en_oneliner": "oss-3do-bios is building a clean-room 3DO boot ROM without redistributing the original firmware, and its 1 MiB ARM60 ROM has reached a working milestone on 5DO and Opera."
+ },
+ "https://dev.to/choicetale/building-choicetale-why-we-turned-27-webnovels-into-branching-ab-stories-4h0i": {
+  "zh_title": "打造 ChoiceTale：我们为何把 27 部网络小说改成分支 A/B 故事",
+  "zh_oneliner": "ChoiceTale 团队讲述将网络小说改造成可分支互动故事的动因与做法，聚焦读者对关键剧情抉择的参与感。",
+  "en_title": "Building ChoiceTale: Why We Turned 27 Webnovels Into Branching A/B Stories",
+  "en_oneliner": "The ChoiceTale team explains why and how they turned webnovels into branching interactive stories, centered on giving readers a say in pivotal plot choices."
+ },
+ "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2": {
+  "zh_title": "THQ Nordic 将在 Switch 2 上再推出两款《海绵宝宝》游戏",
+  "zh_oneliner": "THQ Nordic 计划于 2027 年把两款已登陆 Switch 的《海绵宝宝》游戏带到 Switch 2，包括《比奇堡的冒险 Rehydrated》与《宇宙摇摆》。",
+  "en_title": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
+  "en_oneliner": "THQ Nordic plans to bring two existing Switch SpongeBob SquarePants games to Switch 2 in 2027, including Battle for Bikini Bottom - Rehydrated and Cosmic Shake."
+ },
+ "https://www.gcores.com/articles/223918": {
+  "zh_title": "《深空当铺：可能是偷的》现已实装圣诞节更新",
+  "zh_oneliner": "《深空当铺：可能是偷的》上线圣诞小更新，加入节日装饰与自动存档，并修复了把货物高价卖回原卖家的倒卖漏洞。",
+  "en_title": "Deep Space Pawn Shop: Probably Stolen gets a Christmas update",
+  "en_oneliner": "Deep Space Pawn Shop: Probably Stolen has received a Christmas update with festive decorations, autosave, and a fix for the exploit of selling goods back to their original seller at a markup."
+ },
+ "https://dev.to/codelong888/i-let-bots-play-2048-the-corner-rule-never-won-but-imagining-one-random-tile-did-1e3j": {
+  "zh_title": "我让机器人玩 2048：守角策略从未获胜，想象一个随机方块却做到了",
+  "zh_oneliner": "作者用机器人对局验证 2048 的经典守角策略，发现单纯守角难以获胜，而预想随机方块落点的搜索策略表现更好。",
+  "en_title": "I let bots play 2048. The corner rule never won, but imagining one random tile did",
+  "en_oneliner": "The author tested the classic corner strategy in 2048 with bots and found that simply holding the corner rarely wins, while a search strategy that imagines random tile spawns performs better."
+ },
+ "https://dev.to/daviddeng/how-tall-are-the-freak-circus-characters-every-listed-height-and-whats-actually-official-48m0": {
+  "zh_title": "《The Freak Circus》角色有多高？所有流传的身高数据与官方说法",
+  "zh_oneliner": "文章梳理《The Freak Circus》各角色在网络上流传的身高数据，并区分哪些有官方依据、哪些只是粉丝推测。",
+  "en_title": "How tall are The Freak Circus characters? Every listed height, and what's actually official",
+  "en_oneliner": "This article rounds up the character heights circulating online for The Freak Circus and separates figures with official backing from fan speculation."
+ },
+ "https://www.gameres.com/901204011.html": {
+  "zh_title": "角色小小能力超多，从鼠鼠奇旅看题材更多可行性",
+  "zh_oneliner": "文章拆解《Hela：鼠鼠奇旅》的玩法设计、多人模式与市场口碑，并梳理鼠鼠题材游戏的四类创作路径。",
+  "en_title": "Small character, many abilities: what Hela suggests for mouse-themed games",
+  "en_oneliner": "This piece breaks down the gameplay design, multiplayer mode, and market reception of Hela, and maps out four creative directions for mouse-themed games."
+ },
+ "https://www.gameres.com/901204010.html": {
+  "zh_title": "从生存恐怖到动作潜行，一家成立10年的意大利工作室寻求突破",
+  "zh_oneliner": "成立 10 年的意大利独立工作室 Stormind Games 在完结生存恐怖系列后推出动作潜行新作，尝试抢先体验并布局多条研发线。",
+  "en_title": "From survival horror to action stealth: a 10-year-old Italian studio seeks a breakthrough",
+  "en_oneliner": "Ten-year-old Italian indie studio Stormind Games is moving from survival horror to an action-stealth title, trying early access while running several projects in parallel."
+ },
+ "http://www.gamelook.com.cn/2026/12/609400": {
+  "zh_title": "米哈游UE5旗舰定名《雨之城》，都市开放世界“压轴之作”挑战有多大？",
+  "zh_oneliner": "米哈游 UE5 都市开放世界新作《Varsapura》中文名定为《雨之城》，文章分析这款旗舰级项目面临的研发与市场挑战。",
+  "en_title": "miHoYo's UE5 flagship gets Chinese name \"City of Rain\": how big is the urban open-world challenge?",
+  "en_oneliner": "miHoYo's UE5 urban open-world game Varsapura has been given the Chinese name \"City of Rain,\" and this piece examines the development and market challenges facing the flagship project."
+ },
+ "https://dev.to/zaydmulani09/i-trained-a-53m-model-to-sword-fight-in-minecraft-one-tick-decided-everything-28kl": {
+  "zh_title": "我训练了一个 53M 模型在 Minecraft 里拼剑，一个 tick 决定了一切",
+  "zh_oneliner": "作者训练小型 Transformer 模型 Parry 进行 Minecraft 1v1 剑斗 PvP，模型不看画面、只凭位置与血量等状态数据逐 tick 决策。",
+  "en_title": "I trained a 53M model to sword fight in Minecraft. One tick decided everything.",
+  "en_oneliner": "The author trained Parry, a small transformer, for Minecraft 1v1 sword PvP, deciding tick by tick from position, health, and timing data without ever seeing the screen."
+ },
+ "http://www.gamelook.com.cn/2026/12/609412": {
+  "zh_title": "鹰角开拓芯投资总监：每年看上千项目，AI时代“厉害的人会更厉害”！",
+  "zh_oneliner": "鹰角开拓芯投资总监分享每年筛选上千个项目的经验，并谈 AI 时代下强者愈强的行业判断与游戏文化价值。",
+  "en_title": "Hypergryph investment director: reviewing thousands of projects a year, in the AI era \"the strong get stronger\"",
+  "en_oneliner": "Hypergryph's investment director shares experience screening thousands of projects a year and discusses how the AI era favors already-strong creators, alongside the cultural value of games."
+ },
+ "https://dev.to/dickzzc/lantern-vanguard-my-battletraining-bot-built-with-an-ai-agent-3p4d": {
+  "zh_title": "Lantern Vanguard：我用 AI 智能体做的 battle.training 机器人",
+  "zh_oneliner": "作者介绍用 AI 智能体开发的 battle.training 对战机器人 Lantern Vanguard，并声明该文为领取悬赏的付费推广、机器人为原创实现。",
+  "en_title": "Lantern Vanguard: my battle.training bot, built with an AI agent",
+  "en_oneliner": "The author presents Lantern Vanguard, a battle.training bot built with an AI agent, disclosing that the post is a paid bounty promotion and the bot is original work."
  }
 }
