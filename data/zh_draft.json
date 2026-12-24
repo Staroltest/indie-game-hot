@@ -73738,5 +73738,17 @@
   "zh_oneliner": "开发者拆解一款 30 秒象棋谜题的设计，区分赢得车与赢下对局两种结果，激励视频保持可选。",
   "en_title": "Chess Without Forced Video Ads | Testing a Knight Fork Against All 7 Replies",
   "en_oneliner": "A developer breaks down a 30-second chess puzzle with separate outcomes for winning the rook and winning the game, keeping rewarded videos optional."
+ },
+ "https://dev.to/yk445kauodcoder/helios-a-mission-control-app-with-no-javascript-application-code-1in": {
+  "zh_title": "HELIOS：一款不用 JavaScript 应用代码的任务控制应用",
+  "zh_oneliner": "作者用自研语言做了个本地优先的火星栖息地模拟器，含资源预算、船员状态与随机事件，界面与逻辑都编译到 WebAssembly，全程不写 JavaScript 应用代码。",
+  "en_title": "HELIOS: a mission-control app with no JavaScript application code",
+  "en_oneliner": "The author built a local-first Mars habitat simulator in a home-grown language, with resource budgets, crew status and random events, compiling both UI and logic to WebAssembly without writing any JavaScript application code."
+ },
+ "https://dev.to/creagonlabs/openember-a-free-open-source-real-time-smoke-and-fire-simulator-in-rust-3h9": {
+  "zh_title": "OpenEmber：用 Rust 写的免费开源实时烟火模拟器",
+  "zh_oneliner": "这款 MIT 许可的桌面工具用节点图加 GPU 解算做实时烟雾与火焰，可导出序列帧、GIF、MP4 与 VDB，支持 Windows、macOS 和 Linux。",
+  "en_title": "OpenEmber: a free, open-source real-time smoke and fire simulator in Rust",
+  "en_oneliner": "This MIT-licensed desktop tool uses a node graph and a GPU solver for real-time smoke and fire, exports image sequences, GIF, MP4 and VDB, and runs on Windows, macOS and Linux."
  }
 }
