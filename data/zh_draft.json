@@ -74158,5 +74158,17 @@
   "zh_oneliner": "作者复盘了独立把中文文字 Roguelike《一签一世》以 4.99 美元上架 Microsoft Store 的过程，提醒 ESRB 描述来自内容问卷、包标识创建后不可改、隐私政策链接须可公开访问等实操要点。",
   "en_title": "I shipped a Chinese text roguelike to the Microsoft Store as a solo dev — here is what the listing process actually looked like",
   "en_oneliner": "A solo developer recounts listing the Chinese text roguelike Draw a Life: Four Acts on the Microsoft Store for $4.99, noting that ESRB descriptors come from the content questionnaire, package identity is fixed at creation, and the privacy policy URL must be publicly reachable."
+ },
+ "https://forum.cocos.org/t/topic/178518": {
+  "zh_title": "TikTok 小游戏想上美区？送审前先对照这 5 条",
+  "zh_oneliner": "梳理 TikTok 小游戏进入美国区需单独过审的关键门槛，提醒开发者在提交前先核对公司注册地与股东等合规要求。",
+  "en_title": "Want Your TikTok Mini Game in the US? Check These 5 Points Before Submitting",
+  "en_oneliner": "A rundown of the separate US review TikTok mini games must pass, urging developers to check company registration and shareholder compliance before submitting."
+ },
+ "https://dev.to/maxxai/3-days-to-a-low-poly-game-jam-a-free-asset-prep-checklist-16a7": {
+  "zh_title": "低多边形 Game Jam 倒计时 3 天：免费素材准备清单",
+  "zh_oneliner": "Maxxai Low Poly Jam 即将开赛，作者整理了赛前可用免费素材的准备清单，并说明投稿与投票的时间安排。",
+  "en_title": "3 Days to a Low Poly Game Jam: A Free-Asset Prep Checklist",
+  "en_oneliner": "With the Maxxai Low Poly Jam about to start, the organizer shares a checklist of free assets to prepare and outlines the submission and voting schedule."
  }
 }
