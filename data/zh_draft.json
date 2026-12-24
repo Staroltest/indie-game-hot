@@ -72448,5 +72448,107 @@
   "zh_oneliner": "Aftermath 发布节日休刊告别，表示团队将去休息过节，明年再回来更新。",
   "en_title": "Happy Holidays, See You Next Year",
   "en_oneliner": "Aftermath posts a holiday farewell, saying the team is taking a break for the holidays and will be back next year."
+ },
+ "https://dev.to/slime_scout/can-you-beat-1850-in-a-six-pick-draft-game-615": {
+  "zh_title": "六选轮抽小游戏，你能打出 1850 分吗？",
+  "zh_oneliner": "作者用穷举验算了全部 720 种选角顺序，拆解这款浏览器轮抽小游戏的搭配计分与最高分打法。",
+  "en_title": "Can you beat 1,850 in a six-pick draft game?",
+  "en_oneliner": "The author brute-forced all 720 pick orders to break down how this browser draft game scores synergies and where its top score comes from."
+ },
+ "https://dev.to/saashwat_fintech/what-we-learned-building-a-stock-market-learning-game-i6i": {
+  "zh_title": "做一款股市学习游戏，我们学到了什么",
+  "zh_oneliner": "一位印度股市交易与教学者复盘把新手教育做成游戏的经验，想让玩家先在模拟里亏钱、再学会真正入门。",
+  "en_title": "What We Learned Building a Stock Market Learning Game",
+  "en_oneliner": "An Indian stock-market trader and teacher recaps building a learning game so beginners can lose simulated money before risking real savings."
+ },
+ "https://dev.to/flikgai/one-shot-game-generation-3-models-4-genres-12-playable-builds-4ehl": {
+  "zh_title": "一次提示生成游戏：3 个模型、4 种类型、12 个可玩版本",
+  "zh_oneliner": "一项不加修改的横向对比让三个模型各凭一条提示做四款游戏，检验 AI 一次生成可玩游戏的真实水平。",
+  "en_title": "One-Shot Game Generation: 3 Models, 4 Genres, 12 Playable Builds",
+  "en_oneliner": "A raw, no-revision comparison has three models each build four games from a single prompt to test how playable one-shot AI generation really is."
+ },
+ "https://indienova.com/indie-game-news/guide-2026-1221-1227-part-3": {
+  "zh_title": "本周 Steam 值得关注的游戏 12.21 - 12.27（下）",
+  "zh_oneliner": "indienova 的本周 Steam 新游盘点下篇，冬季特卖期间新发售减少，仍挑出几款值得独立开发者留意的作品。",
+  "en_title": "Steam Games Worth Watching This Week, Dec 21-27 (Part 3)",
+  "en_oneliner": "The final part of indienova's weekly Steam roundup picks out notable new releases even as launches slow down during the winter sale."
+ },
+ "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale": {
+  "zh_title": "《乐高超人总动员》在 Steam 95% 折扣促销中途下架",
+  "zh_oneliner": "这款口碑不错的乐高授权游戏在深度折扣进行到一半时突然从 Steam 下架，再次提醒开发者授权到期对在售游戏的影响。",
+  "en_title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+  "en_oneliner": "The well-reviewed Lego tie-in vanished from Steam mid-sale, another reminder of what expiring licences do to games still on sale."
+ },
+ "https://dev.to/husband_sk/four-characters-fight-what-should-the-ones-on-the-bench-do-54hj": {
+  "zh_title": "四个人上场战斗，替补席上的角色该做什么？",
+  "zh_oneliner": "一位独立开发者复盘武侠放置 RPG 的替补设计难题：阵容远多于上场四人时，如何让没上场的人也有存在感。",
+  "en_title": "Four characters fight. What should the ones on the bench do?",
+  "en_oneliner": "A solo developer works through a bench-design problem in a wuxia idle RPG: how to keep roster members meaningful when only four can fight."
+ },
+ "https://dev.to/marcos_lourido/mixamo-y-unreal-engine-5-en-los-dos-sentidos-mixamo-converter-e-ik-retargeter-3ib2": {
+  "zh_title": "Mixamo 与 Unreal Engine 5 双向互通：Mixamo Converter 与 IK Retargeter",
+  "zh_oneliner": "教程讲解 Mixamo 动画与 UE5 骨骼互转时的骨架、根骨骼与姿势差异，以及用转换工具和 IK 重定向双向打通的方法。",
+  "en_title": "Mixamo y Unreal Engine 5 en los dos sentidos: Mixamo Converter e IK Retargeter",
+  "en_oneliner": "A tutorial on moving animations both ways between Mixamo and UE5, covering skeleton, root-bone and rest-pose mismatches and the converter and IK retargeting fixes."
+ },
+ "https://tiga.org/news/global-games-incentives-underline-importance-of-a-competitive-uk-tax-regime": {
+  "zh_title": "全球游戏激励政策凸显英国保持税收竞争力的重要性",
+  "zh_oneliner": "一份新的全球游戏开发激励指数显示各国争夺游戏投资日趋激烈，TIGA 借此呼吁英国维持具竞争力的税收制度。",
+  "en_title": "Global games incentives underline importance of a competitive UK tax regime",
+  "en_oneliner": "A new global index of games development incentives shows how fiercely countries compete for investment, prompting TIGA to press for a competitive UK tax regime."
+ },
+ "https://tiga.org/news/bbc-charter-review-white-paper-highlights-role-for-uk-video-games-sector": {
+  "zh_title": "BBC 皇家宪章审查白皮书肯定英国游戏产业的角色",
+  "zh_oneliner": "英国政府在 BBC 皇家宪章审查白皮书中明确承认电子游戏在 BBC 未来的作用，对英国游戏从业者是个政策信号。",
+  "en_title": "BBC Charter Review White Paper highlights role for UK video games sector",
+  "en_oneliner": "The UK government's BBC Charter Review White Paper explicitly recognises video games in the BBC's future, a notable policy signal for UK developers."
+ },
+ "https://tiga.org/news/save-the-date-tiga-games-education-conference-2027": {
+  "zh_title": "预告：TIGA 游戏教育大会 2027",
+  "zh_oneliner": "TIGA 游戏教育大会将于 2027 年 7 月 2 日在曼彻斯特回归，继续把行业与教育界聚到一起分享经验。",
+  "en_title": "SAVE THE DATE: TIGA Games Education Conference 2027",
+  "en_oneliner": "The TIGA Games Education Conference returns to Manchester on 2 July 2027, bringing industry and educators together to share best practice."
+ },
+ "https://tiga.org/news/save-the-date-tigas-finance-money-and-investment-conference-2027": {
+  "zh_title": "预告：TIGA 2027 金融、资金与投资大会",
+  "zh_oneliner": "TIGA 宣布 2027 年新增一场金融与投资大会，帮助工作室补强融资与财务方面的知识。",
+  "en_title": "SAVE THE DATE: TIGA’s Finance, Money and Investment Conference 2027",
+  "en_oneliner": "TIGA announces a new 2027 finance and investment conference aimed at helping studios strengthen their funding and financial know-how."
+ },
+ "https://tiga.org/news/tiga-skills-training-education-survey-2026-help-shape-the-future-of-the-video-games-industry": {
+  "zh_title": "TIGA 2026 技能、培训与教育调查：一起塑造游戏产业的未来",
+  "zh_oneliner": "TIGA 呼吁从业者填写 2026 年技能与培训调查，用数据支撑能帮助游戏企业成长的政策倡议。",
+  "en_title": "TIGA Skills, Training & Education Survey 2026: Help shape the future of the video games industry",
+  "en_oneliner": "TIGA asks the industry to complete its 2026 skills and training survey so policy advocacy rests on real workforce data."
+ },
+ "https://tiga.org/news/norwich-university-of-the-arts-games-courses-achieve-tiga-accreditation": {
+  "zh_title": "诺里奇艺术大学的游戏课程获得 TIGA 认证",
+  "zh_oneliner": "诺里奇艺术大学两门游戏本科课程通过 TIGA 认证，英国游戏教育与行业标准对接再进一步。",
+  "en_title": "Norwich University of the Arts’ games courses achieve TIGA Accreditation",
+  "en_oneliner": "Two games degrees at Norwich University of the Arts have earned TIGA accreditation, tightening the link between UK games education and industry standards."
+ },
+ "https://tiga.org/news/creative-industries-jobs-plan-what-game-developers-need-to-know": {
+  "zh_title": "创意产业就业计划：游戏开发者需要知道什么",
+  "zh_oneliner": "英国政府发布创意产业就业计划，规划未来三年政府、企业、工会与地区如何协作，TIGA 梳理了与游戏开发者的关系。",
+  "en_title": "Creative Industries Jobs Plan: What game developers need to know",
+  "en_oneliner": "TIGA unpacks the government's Creative Industries Jobs Plan and what its three-year collaboration agenda means for game developers."
+ },
+ "https://tiga.org/news/east-of-england-creative-industries-receive-6-75m-skills-boost": {
+  "zh_title": "英格兰东部创意产业获得 675 万英镑技能扶持",
+  "zh_oneliner": "东安格利亚大学牵头的新项目将惠及 250 多家创意企业，目标在英格兰东部创造多达 500 个技能岗位。",
+  "en_title": "East of England creative industries receive £6.75m skills boost",
+  "en_oneliner": "A University of East Anglia-led programme will support over 250 creative businesses and aims to create up to 500 skilled jobs across the East of England."
+ },
+ "https://tiga.org/news/take-part-in-the-tiga-skills-training-education-survey-2026": {
+  "zh_title": "参与 TIGA 2026 技能、培训与教育调查",
+  "zh_oneliner": "TIGA 说明其技能调查如何支撑向政府争取政策的游说工作，邀请英国游戏企业参与填写。",
+  "en_title": "Take part in the TIGA Skills, Training & Education Survey 2026",
+  "en_oneliner": "TIGA explains how its skills survey underpins its lobbying of government and invites UK games businesses to take part."
+ },
+ "https://tiga.org/news/women-in-games-celebrates-10-years-of-its-global-ambassador-programme": {
+  "zh_title": "Women in Games 庆祝全球大使计划十周年",
+  "zh_oneliner": "Women in Games 的个人大使计划走过十年，从英国与欧洲的 43 人起步，成长为全球性的行业倡导网络。",
+  "en_title": "Women in Games celebrates 10 years of its global Ambassador Programme",
+  "en_oneliner": "Women in Games marks ten years of its Individual Ambassador Programme, which grew from 43 people in the UK and Europe into a global advocacy network."
  }
 }
