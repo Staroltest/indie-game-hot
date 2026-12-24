@@ -73012,5 +73012,23 @@
   "zh_oneliner": "2026中国移动校园电竞联赛年度总决赛12月24日在南京开赛，80支队伍竞逐七大赛项，并配套电竞嘉年华等活动。",
   "en_title": "2026 China Mobile Campus Esports League Annual Finals Kick Off in Nanjing",
   "en_oneliner": "The 2026 China Mobile Campus Esports League annual finals opened in Nanjing on December 24, with 80 teams competing across seven titles alongside an esports carnival."
+ },
+ "https://dev.to/studioashbell/scales-of-the-swindler-rigging-the-scales-30s-gameplay-teaser-28pe": {
+  "zh_title": "《Scales of the Swindler》玩法预告：在天平上动手脚",
+  "zh_oneliner": "Studio Ashbell 公布了 Steam 解谜新作《Scales of the Swindler》的 30 秒玩法预告，玩家要在与放贷者的交易中靠天平作弊凑够金条。",
+  "en_title": "Scales of the Swindler - Rigging the Scales (30s Gameplay Teaser)",
+  "en_oneliner": "Studio Ashbell shared a 30-second gameplay teaser for its upcoming Steam puzzle game Scales of the Swindler, where players cheat the scales to make up gold bars in a deal with a loan shark."
+ },
+ "https://dev.to/_21fd064819ff1707b8060/i-added-a-ring-to-my-puzzle-and-it-took-fewer-moves-to-solve-2i1g": {
+  "zh_title": "我给解谜游戏加了个圆环，通关步数反而变少了",
+  "zh_oneliner": "开发者复盘了 Party Picker 单人小游戏 Donut Vault 的设计，探讨多加一层圆环结构后为何反而能用更少步数把小球送出保险库。",
+  "en_title": "I added a ring to my puzzle and it took fewer moves to solve",
+  "en_oneliner": "A developer breaks down Donut Vault, a solo game in Party Picker, and why adding an extra ring layer lets players get the ball out of the vault in fewer moves."
+ },
+ "https://dev.to/jonathansolvesstuff/wristless-i-wrote-down-a-card-and-my-webcam-named-it-26d0": {
+  "zh_title": "Wristless：我写下一张牌，摄像头就猜出了它",
+  "zh_oneliner": "作者为 Presage SmartSpectra SDK 挑战赛做了一个不用手腕设备的读心魔术演示，仅靠笔记本摄像头就能说出玩家写在纸上的牌。",
+  "en_title": "Wristless: I wrote down a card, and my webcam named it",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, Wristless is a mind-reading trick that names the card a player wrote on paper using only a laptop webcam, no wrist device needed."
  }
 }
