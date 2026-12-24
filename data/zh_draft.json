@@ -73462,5 +73462,41 @@
   "zh_oneliner": "节奏平台游戏表面只是点按、跳跃与落地的重复，内里却是人机交互的生动教材，玩家的反应对象远不止单个障碍。",
   "en_title": "What rhythm games teach us about timing, feedback, and practice loops",
   "en_oneliner": "Rhythm platformers look like simple cycles of tapping, jumping and landing, but underneath they are a neat lesson in human-computer interaction where players respond to far more than a single obstacle."
+ },
+ "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026": {
+  "zh_title": "《Mortal Shell 2》成 Rock Paper Shotgun 2026 年度最爱游戏",
+  "zh_oneliner": "Rock Paper Shotgun 编辑部经多轮投票，把这款硬派动作角色扮演游戏选为今年的年度最佳 PC 游戏。",
+  "en_title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
+  "en_oneliner": "After rounds of voting, the Rock Paper Shotgun team picked this punishing action RPG as its PC game of the year."
+ },
+ "https://dev.to/trantanhau/i-ported-a-webgl-water-demo-to-unity-with-claude-in-about-an-hour-heres-what-mattered-2m5j": {
+  "zh_title": "用 Claude 一小时把 WebGL 水面演示移植到 Unity，关键在哪",
+  "zh_oneliner": "作者复盘把现成浅水效果搬进 Unity 湖面场景的过程，指出真正决定成败的是移植中的取舍而非生成速度。",
+  "en_title": "I ported a WebGL water demo to Unity with Claude in about an hour. Here's what mattered.",
+  "en_oneliner": "A developer recounts moving an existing shallow-water effect into a Unity lake scene, arguing the porting trade-offs mattered more than generation speed."
+ },
+ "https://dev.to/felix-helleckes/the-callback-that-stopped-being-late-an-endless-redraw-loop-i-found-before-the-patch-5dbb": {
+  "zh_title": "那个不再迟到的回调：补丁前发现的无限重绘循环",
+  "zh_oneliner": "作者拆解魔兽世界新补丁如何改变事件回调时机，让原本靠稍后到达假设运行的插件陷入反复重绘。",
+  "en_title": "The callback that stopped being late: an endless redraw loop I found before the patch",
+  "en_oneliner": "The author explains how a World of Warcraft patch changes event callback timing, sending an addon built on a later-arrival assumption into repeated redraws."
+ },
+ "https://80.lv/articles/how-to-create-low-poly-3d-character-with-just-222-polygons": {
+  "zh_title": "只用 222 个多边形做低多边形 3D 角色",
+  "zh_oneliner": "教程展示 Vivini 如何在极低面数预算下塑造出完整的低多边形角色造型。",
+  "en_title": "How To Create Low-Poly 3D Character With Just 222 Polygons",
+  "en_oneliner": "A tutorial shows how Vivini built a complete low-poly character within an extremely tight polygon budget."
+ },
+ "https://80.lv/articles/how-untold-studios-built-ebenezer-s-cg-raven-fog-filled-victorian-london": {
+  "zh_title": "Untold Studios 如何打造《Ebenezer》的 CG 渡鸦与雾气弥漫的维多利亚伦敦",
+  "zh_oneliner": "工作室分享为圣诞题材影片制作数字替身、渡鸦特效与雾中伦敦场景的技术做法。",
+  "en_title": "How Untold Studios Built Ebenezer's CG Raven & Fog-Filled Victorian London",
+  "en_oneliner": "The studio shares how it created a digital double, a CG raven, and a foggy London setting for the Christmas film."
+ },
+ "https://80.lv/articles/saber-ceo-on-kotor-remake-a-possible-kotor-ii-mass-effect": {
+  "zh_title": "Saber CEO 谈《KOTOR》重制版、可能的续作与《Mass Effect》",
+  "zh_oneliner": "Matt Karch 在访谈中谈到重制版的投入规模，并回应了系列后续作品的可能性。",
+  "en_title": "Saber CEO on KOTOR Remake, a Possible KOTOR II, & Mass Effect",
+  "en_oneliner": "Matt Karch discusses the scale of investment behind the remake and responds to questions about possible follow-ups."
  }
 }
