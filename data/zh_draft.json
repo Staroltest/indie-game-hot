@@ -74116,5 +74116,29 @@
   "zh_oneliner": "作者复盘了为 battle.training 竞技场编写确定性 JavaScript 坦克控制器的经验，重点是在严格的单 tick CPU 预算内做防御型决策，并用可复现的对局验证表现。",
   "en_title": "Building atlas_guard_03: A Defensive Deterministic Tank Commander on battle.training",
   "en_oneliner": "A postmortem on writing a deterministic JavaScript tank controller for the battle.training arena, focused on defensive decision-making within a strict per-tick CPU budget and verifying performance through reproducible matches."
+ },
+ "https://dev.to/cx858888prog/counting-dead-ends-generating-365-one-solution-number-tile-puzzles-with-a-7-ms-solver-3he8": {
+  "zh_title": "数清死胡同：用 7 毫秒求解器生成 365 道唯一解数字瓷砖谜题",
+  "zh_oneliner": "作者分享了为每日数字谜题批量生成关卡的方法，靠快速求解器筛掉多解和无解布局，只留下答案唯一的题目。",
+  "en_title": "Counting dead ends: generating 365 one-solution number tile puzzles with a 7 ms solver",
+  "en_oneliner": "The author shares how a fast solver filters out ambiguous or unsolvable layouts to batch-generate daily number puzzles with exactly one answer."
+ },
+ "https://dev.to/tyrboai/how-to-animate-a-painted-2d-character-with-ai-without-losing-its-design-7fc": {
+  "zh_title": "如何用 AI 给手绘 2D 角色做动画，又不丢掉原设计",
+  "zh_oneliner": "文章讨论手绘风角色在 AI 逐帧重绘时容易走样的问题，并给出保持造型与配色一致的实用流程。",
+  "en_title": "How to animate a painted 2D character with AI without losing its design",
+  "en_oneliner": "The article looks at why painted characters drift when AI redraws them frame by frame, and offers a workflow for keeping shape and color consistent."
+ },
+ "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says": {
+  "zh_title": "Saber CEO 称《星球大战：旧共和国武士》重制版沉寂五年，是因为规模超出原团队承受范围",
+  "zh_oneliner": "Saber 负责人解释这款经典 RPG 重制版长期没消息的原因，称项目体量对最初的开发团队来说实在太大。",
+  "en_title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+  "en_oneliner": "Saber's chief explains the long silence around the classic RPG remake, saying the project was simply too large for its original team."
+ },
+ "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims": {
+  "zh_title": "《神鬼寓言 4》开发者力挺爱搞破坏的玩家：这本身就很好笑",
+  "zh_oneliner": "开发团队表示会给喜欢在游戏里胡闹整活的玩家留足空间，认为这种混乱正是乐趣的一部分。",
+  "en_title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+  "en_oneliner": "The developers say they want to leave plenty of room for players who enjoy causing chaos, treating that mischief as part of the fun."
  }
 }
