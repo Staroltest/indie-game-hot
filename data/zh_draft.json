@@ -72982,5 +72982,35 @@
   "zh_oneliner": "文章按先测量、再处理内存与脚本、最后优化渲染的顺序，梳理 Unity 多人游戏避免卡顿、不同步与断线的优化方法。",
   "en_title": "10 Proven Strategies for Optimizing Multiplayer Games in Unity",
   "en_oneliner": "A practical walkthrough of Unity multiplayer optimization, from measuring first to fixing memory, scripting, and rendering to avoid lag, desync, and disconnects."
+ },
+ "https://indienova.com/indie-game-news/sunset-sway-peter-lido-moondust-the-unexpected-forefather-of-music-games": {
+  "zh_title": "Peter Lido《月尘 Moondust》音乐游戏意想不到的祖先",
+  "zh_oneliner": "回顾 Jason Lanier 在成为 VR 先驱之前于雅达利制作的《Moondust》，剖析这款早期艺术游戏背后的游戏与音乐设计理念。",
+  "en_title": "Peter Lido: Moondust, the Unexpected Forefather of Music Games",
+  "en_oneliner": "A look back at Moondust, made by Jason Lanier at Atari before he became a VR pioneer, and the game and music design ideas behind this early art game."
+ },
+ "https://dev.to/neosoulmini/wechat-mini-game-radar-dec-24-only-3-of-30-top-games-overlap-as-slg-leaders-rebound-2p1a": {
+  "zh_title": "微信小游戏雷达（12月24日）：双榜前30仅3款重合，SLG头部回暖",
+  "zh_oneliner": "对比12月24日微信小游戏收入与流量双榜，指出两类榜单重合度很低、SLG头部产品正在反弹，为关注中国市场的海外独立团队提供参考。",
+  "en_title": "WeChat Mini-Game Radar (Dec 24): Only 3 of 30 Top Games Overlap as SLG Leaders Rebound",
+  "en_oneliner": "Comparing the December 24 WeChat mini-game revenue and traffic charts, this piece notes how little the two rankings overlap and how leading SLG titles are rebounding, as a reference for overseas indie teams watching the Chinese market."
+ },
+ "https://dev.to/naman_mahajan/how-to-hire-a-freelance-game-developer-for-a-small-game-1che": {
+  "zh_title": "如何为小型游戏聘请自由职业游戏开发者",
+  "zh_oneliner": "从先说清核心循环等步骤入手，帮助小团队控制外包开发的范围，让小型游戏项目保持聚焦并能顺利做完。",
+  "en_title": "How to Hire a Freelance Game Developer for a Small Game",
+  "en_oneliner": "Starting with steps such as describing the core loop first, this guide helps small teams keep freelance development in scope so a small game stays focused and finishable."
+ },
+ "https://dev.to/nonozone/how-to-host-publish-html5-ai-made-games-for-free-chatgpt-google-ai-studio-claude-zero-auth-320l": {
+  "zh_title": "如何免费托管与发布 HTML5 / AI 制作的游戏（ChatGPT、Google AI Studio、Claude + 零认证 MCP）",
+  "zh_oneliner": "针对用 AI 编程工具或 Godot、Unity WebGL 做完浏览器游戏却卡在发布环节的开发者，介绍免费托管与上线的路径。",
+  "en_title": "How to Host & Publish HTML5 / AI-Made Games for Free (ChatGPT, Google AI Studio, Claude + Zero-Auth MCP)",
+  "en_oneliner": "For developers who built a browser game with AI coding tools or Godot and Unity WebGL but got stuck at publishing, this guide walks through free hosting and release options."
+ },
+ "https://www.gameres.com/901204019.html": {
+  "zh_title": "金陵竞逐，青春当燃：2026中国移动校园电竞联赛年度总决赛启幕",
+  "zh_oneliner": "2026中国移动校园电竞联赛年度总决赛12月24日在南京开赛，80支队伍竞逐七大赛项，并配套电竞嘉年华等活动。",
+  "en_title": "2026 China Mobile Campus Esports League Annual Finals Kick Off in Nanjing",
+  "en_oneliner": "The 2026 China Mobile Campus Esports League annual finals opened in Nanjing on December 24, with 80 teams competing across seven titles alongside an esports carnival."
  }
 }
