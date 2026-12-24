@@ -74080,5 +74080,23 @@
   "zh_oneliner": "这款线条画风的小镇模拟游戏可直接在浏览器运行、无需安装注册，其静态构建以 Apache-2.0 开源，适合参考轻量 Web 游戏的发布方式。",
   "en_title": "INK YARD: Free SIMULATOR Browser Game Built with Inkline Town (Apache-2.0)",
   "en_oneliner": "INK YARD is a free line-art town simulator that runs straight in the browser with no install or sign-up, released as an Apache-2.0 static build of Inkline Town."
+ },
+ "https://dev.to/member_ecae9f8e/reverse-pixel-art-tower-defense-why-we-let-the-dark-lord-shoot-arrows-out-of-midair-5c8a": {
+  "zh_title": "反向像素塔防：为何让魔王能凭空射出箭矢",
+  "zh_oneliner": "开发者复盘如何用主动射击打破塔防要么干等、要么忙于点冷却的两个极端，让玩家全程参与防守。",
+  "en_title": "Reverse Pixel-Art Tower Defense: Why We Let the Dark Lord Shoot Arrows Out of Midair",
+  "en_oneliner": "A developer explains how active shooting avoids tower defense extremes of passive waiting or cooldown micromanagement, keeping players engaged throughout each defense."
+ },
+ "https://dev.to/x111-download/x111-game-features-account-registration-login-process-and-important-things-pakistani-users-1lko": {
+  "zh_title": "X111 Game：功能、账号注册与登录流程及巴基斯坦用户须知",
+  "zh_oneliner": "文章介绍一款面向巴基斯坦用户的在线手游平台，梳理其功能、注册登录步骤与涉及账户余额时的注意事项。",
+  "en_title": "X111 Game: Features, Account Registration, Login Process and Important Things Pakistani Users Should Know",
+  "en_oneliner": "An overview of an online mobile gaming platform aimed at users in Pakistan, covering its features, sign-up and login steps, and cautions around account balances."
+ },
+ "https://dev.to/member_ecae9f8e/designing-a-20-coin-opening-economy-in-monster-mart-why-tight-starting-gold-makes-better-roguelites-4dmn": {
+  "zh_title": "为 Monster Mart 设计 20 金币开局经济：为何起始金币紧巴巴反而让 Roguelite 更好玩",
+  "zh_oneliner": "开发者拆解离线 Roguelite 自走棋首夜的平衡难题，说明紧缩的开局金币如何避免每局都走同一套最稳妥的购买路线。",
+  "en_title": "Designing a 20-Coin Opening Economy in Monster Mart: Why Tight Starting Gold Makes Better Roguelites",
+  "en_oneliner": "A developer breaks down first-night balance in an offline roguelite auto-battler, showing how tight starting gold prevents every run from following the same safest opening buys."
  }
 }
