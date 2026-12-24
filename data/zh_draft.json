@@ -73060,5 +73060,23 @@
   "zh_oneliner": "文章梳理多人会话里网络对象、状态复制和硬件差异如何放大帧率问题，并给出用性能剖析、网络代码取舍和帧率预算守住流畅度的思路。",
   "en_title": "Optimizing Multiplayer Games in Unity: Profiling, Netcode & Frame-Rate Budgets",
   "en_oneliner": "The article explains how networked objects, replicated state, and varied hardware amplify frame-rate problems in multiplayer sessions, and how profiling, netcode choices, and frame-rate budgets keep play smooth."
+ },
+ "https://80.lv/articles/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-use-ai": {
+  "zh_title": "《战争机器》创作者 Cliff Bleszinski 称“绝大多数”开发者都在用 AI",
+  "zh_oneliner": "Cliff Bleszinski 表示，绝大多数游戏开发者其实已经在工作中使用 AI，只是很多人不愿公开承认。",
+  "en_title": "Gears of War Creator Cliff Bleszinski Says \"Vast Majority\" of Devs Use AI",
+  "en_oneliner": "Cliff Bleszinski says the vast majority of game developers already use AI in their work, even if many are unwilling to admit it publicly."
+ },
+ "https://dev.to/truedraftcad/topology-preserving-room-dragging-collinear-wall-merging-and-dual-axis-snapping-in-browser-cad-42co": {
+  "zh_title": "浏览器 CAD 中的拓扑保持房间拖拽、共线墙体合并与双轴吸附（TypeScript）",
+  "zh_oneliner": "这篇开发记录拆解了在浏览器户型 CAD 中拖动房间时如何保持拓扑、合并共线墙体并实现双轴吸附，难点远超普通图形工具的简单位移。",
+  "en_title": "Topology-Preserving Room Dragging, Collinear Wall Merging, and Dual-Axis Snapping in Browser CAD (TypeScript)",
+  "en_oneliner": "This devlog breaks down how dragging a room in a browser floor-plan CAD editor can preserve topology, merge collinear walls, and snap on both axes, a far harder problem than simply offsetting a shape in a diagram tool."
+ },
+ "https://dev.to/bui_thanh_chien/blink-safari-blink-for-the-duck-dont-blink-for-the-owl-2pg2": {
+  "zh_title": "Blink Safari：为鸭子眨眼，别为猫头鹰眨眼",
+  "zh_oneliner": "这款为 Presage SmartSpectra SDK 挑战赛制作的小游戏把眨眼检测做成核心玩法，玩家拍照后需要睁眼坚持数秒才能过关。",
+  "en_title": "Blink Safari: Blink for the Duck. Don't Blink for the Owl.",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this small game turns blink detection into its core mechanic, asking players to keep their eyes open for several seconds after taking a photo."
  }
 }
