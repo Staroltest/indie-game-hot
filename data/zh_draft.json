@@ -74170,5 +74170,23 @@
   "zh_oneliner": "Maxxai Low Poly Jam 即将开赛，作者整理了赛前可用免费素材的准备清单，并说明投稿与投票的时间安排。",
   "en_title": "3 Days to a Low Poly Game Jam: A Free-Asset Prep Checklist",
   "en_oneliner": "With the Maxxai Low Poly Jam about to start, the organizer shares a checklist of free assets to prepare and outlines the submission and voting schedule."
+ },
+ "https://dev.to/_9848c5582063b42abecb7/rimworld-makes-an-interruption-change-the-players-plan-3d82": {
+  "zh_title": "RimWorld 如何用突发事件打乱玩家的既定计划",
+  "zh_oneliner": "文章拆解殖民模拟如何靠叙事者抛出的意外事件，迫使玩家重新权衡原本已经排好的工作与优先级。",
+  "en_title": "RimWorld Makes an Interruption Change the Player's Plan",
+  "en_oneliner": "A breakdown of how a colony sim uses storyteller-driven incidents to force players to rethink work and priorities they had already settled."
+ },
+ "https://dev.to/olimpio-focus/olimpio-focus-a-battletraining-bot-2lgl": {
+  "zh_title": "olimpio-focus——一个 battle.training 机器人",
+  "zh_oneliner": "作者介绍一个由 AI 代理搭建的 battle.training 集火型机器人，并分享其 JavaScript 控制器的组队与指挥思路。",
+  "en_title": "olimpio-focus — a battle.training bot",
+  "en_oneliner": "The author introduces an AI-built, focus-fire bot for battle.training and shares how its JavaScript controller drafts and commands a squad."
+ },
+ "https://dev.to/nilebracket/cutting-trap-damage-to-5-8-flat-per-hit-what-broke-and-what-fixed-it-4p9a": {
+  "zh_title": "把陷阱伤害改为每次固定 5–8 点：出了什么问题，又如何修复",
+  "zh_oneliner": "一位独立开发者复盘战术 RPG 中百分比陷阱伤害的调校问题，说明改成固定数值后解决了哪些平衡难题。",
+  "en_title": "Cutting trap damage to 5-8 flat per hit: what broke, and what fixed it",
+  "en_oneliner": "An indie developer recounts the tuning problems caused by percentage-based trap damage in a tactical RPG and what switching to flat values fixed."
  }
 }
