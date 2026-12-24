@@ -73420,5 +73420,23 @@
   "zh_oneliner": "回顾 MENA 游戏业 2026 年如何把合作与承诺转化为股权与主机发行，同时更倚重 AI 与网络。",
   "en_title": "Key MENA trends 2026: Saudi ownership era, the publisher debate, Roblox and the role of AI",
   "en_oneliner": "A look at how the MENA games industry turned partnerships into ownership stakes and console releases in 2026 while leaning more on AI and the web."
+ },
+ "https://dev.to/idle_hale_f34869eef773354/photo-to-glb-watertight-stl-in-the-browser-3d-mesh-hygiene-checklist-for-web-print-5pl": {
+  "zh_title": "在浏览器里把照片转成 GLB 与水密 STL：面向 Web 与 3D 打印的网格清理清单",
+  "zh_oneliner": "文章梳理单张照片重建 3D 模型时常见的光照与几何问题，并给出导出前检查网格、避免打印和网页预览出错的实用清单。",
+  "en_title": "Photo to GLB & Watertight STL in the Browser: 3D Mesh Hygiene Checklist for Web & Print",
+  "en_oneliner": "A practical checklist for the lighting and geometry problems that crop up when rebuilding a 3D model from a single photo, with mesh checks to run before export for printing or web previews."
+ },
+ "https://dev.to/barrcreations3d/rusts-new-ferrite-server-wouldnt-boot-the-dec-18-build-ships-a-steam-dll-too-old-for-itself-1pmp": {
+  "zh_title": "Rust 新 Ferrite 服务器无法启动——12 月 18 日构建自带的 Steam DLL 版本太旧",
+  "zh_oneliner": "一位服务器管理员复盘 Ferrite 测试服因 Steamworks 组件版本不匹配而初始化失败的排查过程，为提前适配新引擎的插件开发者提供参考。",
+  "en_title": "Rust's new Ferrite server wouldn't boot — the Dec 18 build ships a Steam DLL too old for itself",
+  "en_oneliner": "A server admin retraces how a Ferrite test server failed to initialize over a Steamworks component version mismatch, a useful heads-up for plugin developers preparing for the new engine."
+ },
+ "https://forum.cocos.org/t/topic/178517": {
+  "zh_title": "【官方】关于打包入口变化与渠道适配调整的说明",
+  "zh_oneliner": "Cocos 官方说明近期打包入口与渠道适配调整源于平台商业授权治理，强调引擎开源政策不变，正常开发、构建及已授权渠道发布不受影响。",
+  "en_title": "Official note on packaging entry changes and channel adaptation adjustments",
+  "en_oneliner": "Cocos explains that recent packaging and channel adaptation changes stem from platform commercial licensing enforcement, stressing that its open-source policy is unchanged and normal development, builds, and authorized-channel releases are unaffected."
  }
 }
