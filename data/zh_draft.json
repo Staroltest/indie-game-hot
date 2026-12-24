@@ -74098,5 +74098,17 @@
   "zh_oneliner": "开发者拆解离线 Roguelite 自走棋首夜的平衡难题，说明紧缩的开局金币如何避免每局都走同一套最稳妥的购买路线。",
   "en_title": "Designing a 20-Coin Opening Economy in Monster Mart: Why Tight Starting Gold Makes Better Roguelites",
   "en_oneliner": "A developer breaks down first-night balance in an offline roguelite auto-battler, showing how tight starting gold prevents every run from following the same safest opening buys."
+ },
+ "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward": {
+  "zh_title": "神秘魔法师加入《Starward》，与《魔法少女奈叶 EXGV》联动今日开启",
+  "zh_oneliner": "《Starward》与《魔法少女奈叶 EXGV》的联动活动开启，四名联动角色登场，可供独立开发者参考跨 IP 联动的角色引入与活动节奏。",
+  "en_title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
+  "en_oneliner": "The Starward and Magical Girl Lyrical Nanoha EXGV collaboration is live with four collaboration characters, a useful reference for indie developers planning cross-IP character introductions and event pacing."
+ },
+ "https://dev.to/hl_93140715eed7c83a782f/hosting-long-form-open-source-incremental-games-safely-iframe-sandboxes-portable-save-bridges-4k43": {
+  "zh_title": "安全托管长线开源增量游戏：iframe 沙箱、可移植存档桥与后台标签页节流",
+  "zh_oneliner": "文章拆解浏览器增量游戏的托管难点，涵盖 iframe 沙箱隔离、跨站存档迁移与后台标签页计时节流的应对办法。",
+  "en_title": "Hosting Long-Form Open-Source Incremental Games Safely: Iframe Sandboxes, Portable Save Bridges, and Background Tab Throttling",
+  "en_oneliner": "A breakdown of the hosting challenges behind browser incremental games, covering iframe sandboxing, portable save migration, and handling background-tab timer throttling."
  }
 }
