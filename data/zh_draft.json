@@ -73114,5 +73114,77 @@
   "zh_oneliner": "微信小游戏 2027 年起实行新版 IAA 广告变现激励：回流用户认定门槛降至 30 天以上，新增互动玩法激励，符合要求的游戏最高可享 40% 广告金。",
   "en_title": "2027 IAA policy announced: up to 40% extra incentive for interactive gameplay, upgraded returning-user scheme",
   "en_oneliner": "WeChat mini-games will adopt a new IAA ad-monetization incentive scheme from 2027, lowering the returning-user threshold to over 30 days and adding an interactive-gameplay incentive worth up to 40% in ad credits for qualifying games."
+ },
+ "https://dev.to/saeediphone/optimizing-cross-platform-performance-lessons-from-wuthering-waves-40-1mk4": {
+  "zh_title": "跨平台性能优化：《鸣潮》4.0 的经验",
+  "zh_oneliner": "从《鸣潮》4.0 在苹果生态统一 iOS、iPadOS 与 macOS 开发管线的实践中，提炼跨平台性能优化的取舍。",
+  "en_title": "Optimizing Cross-Platform Performance: Lessons from Wuthering Waves 4.0",
+  "en_oneliner": "Lessons from Wuthering Waves 4.0 on unifying the iOS, iPadOS and macOS pipeline in Apple's ecosystem, and what that means for cross-platform performance trade-offs."
+ },
+ "https://dev.to/datalaria/chess-kingdom-building-a-zero-cdn-offline-pwa-to-teach-kids-5-12-chess-tactics-3oeb": {
+  "zh_title": "Chess Kingdom：打造零 CDN 离线 PWA，教 5–12 岁孩子下棋战术",
+  "zh_oneliner": "一个完全免费、无广告、离线优先的项目，用 PWA 形式向 5 至 12 岁儿童教授国际象棋战术。",
+  "en_title": "Chess Kingdom: Building a Zero-CDN Offline PWA to Teach Kids (5–12) Chess Tactics",
+  "en_oneliner": "A fully free, ad-free, offline-first PWA project that teaches chess tactics to children aged 5 to 12."
+ },
+ "https://80.lv/articles/netflix-artist-compares-storyboards-to-final-frames-in-steps": {
+  "zh_title": "Netflix 美术师分步对比故事板与最终画面",
+  "zh_oneliner": "拆解一部暖心影片的场景如何从故事板一步步落到最终成片画面。",
+  "en_title": "Netflix Artist Compares Storyboards to Final Frames in Steps",
+  "en_oneliner": "A step-by-step look at how a heartwarming film's scenes moved from storyboards to final frames."
+ },
+ "https://dev.to/neosoulmini/building-a-97-kb-zero-dependency-bullet-hell-arcade-game-with-canvas-2d-procedural-webaudio-1ecm": {
+  "zh_title": "用 Canvas 2D 与程序化 WebAudio 打造 97 KB 零依赖弹幕街机游戏",
+  "zh_oneliner": "《弹幕修仙传》已登陆 itch.io，这篇复盘它如何以极小体积和零依赖实现竖屏单指弹幕玩法。",
+  "en_title": "Building a 97 KB Zero-Dependency Bullet-Hell Arcade Game with Canvas 2D & Procedural WebAudio",
+  "en_oneliner": "Danmu Xiuxian Zhuan is now on itch.io, and this post breaks down how its vertical one-finger bullet-hell gameplay fits into a tiny zero-dependency package."
+ },
+ "https://80.lv/articles/shaping-a-peaceful-arcane-style-scene-with-witches-in-a-water-lily-pond": {
+  "zh_title": "打造宁静的 Arcane 风格场景：睡莲池中的女巫",
+  "zh_oneliner": "Léa Béraud 分享受《Arcane》视觉风格启发的场景创作，以及为概念效果打破水体物理与人体结构常规的做法。",
+  "en_title": "Shaping a Peaceful, Arcane-Style Scene with Witches in a Water Lily Pond",
+  "en_oneliner": "Léa Béraud explains how Arcane's visual style shaped a witch-and-water-lily scene, including where she bent water physics and anatomy to serve the concept."
+ },
+ "https://dev.to/benkemp/can-amazon-ergo-help-build-a-commercial-3d-horror-game-introducing-the-hollow-residence-3g01": {
+  "zh_title": "Amazon Ergo 能帮做商业 3D 恐怖游戏吗？《The Hollow Residence》登场",
+  "zh_oneliner": "一位独立开发者试用开放权重 AI 模型，探索它能否协助完成一款完整的第一人称心理恐怖游戏。",
+  "en_title": "Can Amazon Ergo Help Build a Commercial 3D Horror Game? Introducing The Hollow Residence",
+  "en_oneliner": "An independent developer tests whether an open-weight AI model can help build a complete first-person psychological horror game."
+ },
+ "https://dev.to/luckfisher/building-a-static-collectible-map-zero-bloat-guide-index-for-scrapscrap-in-vite-14no": {
+  "zh_title": "为 SCRAPSCRAP 用 Vite 打造静态收藏地图与零臃肿攻略索引",
+  "zh_oneliner": "围绕物理驱动回收游戏 SCRAPSCRAP 的隐藏收藏品与谜题，作者分享静态玩家攻略站的构建难点。",
+  "en_title": "Building a Static Collectible Map & Zero-Bloat Guide Index for SCRAPSCRAP in Vite",
+  "en_oneliner": "The author shares the challenges of building a static player guide for the physics-driven recycling game SCRAPSCRAP and its hidden collectibles."
+ },
+ "https://forum.cocos.org/t/topic/178510": {
+  "zh_title": "Cocos 4.0 渲染层减负｜清理每帧冗余拷贝与空容器操作，GC优化",
+  "zh_oneliner": "Cocos 引擎团队清理 4.0 渲染主循环中四处每帧冗余操作，在小游戏与 Web 端降低 CPU 耗时与 GC 负担。",
+  "en_title": "Cocos 4.0 rendering layer slimming: removing per-frame redundant copies and empty-container work for GC optimization",
+  "en_oneliner": "The Cocos engine team removed four per-frame redundancies from the 4.0 render loop to cut CPU cost and GC pressure on mini-game and Web builds."
+ },
+ "https://dev.to/neosoulmini/shipping-a-3-mib-portrait-3d-webgl-roguelite-with-threejs-slingshot-ricochets-deterministic-1bij": {
+  "zh_title": "用 Three.js 交付 3 MiB 竖屏 3D WebGL Roguelite：弹弓反弹与确定性胃部炼金",
+  "zh_oneliner": "《封印洞窟：黏液吞析》以免登录即玩的形式发布，这篇介绍其极小体积与确定性玩法的实现。",
+  "en_title": "Shipping a 3 MiB Portrait 3D WebGL Roguelite with Three.js: Slingshot Ricochets & Deterministic Stomach Alchemy",
+  "en_oneliner": "Slime: Sealed Cavern ships as an instant-play, zero-login WebGL roguelite, and this post covers how it stays tiny while keeping its systems deterministic."
+ },
+ "https://dev.to/sergheipogor/why-one-more-round-never-means-one-and-how-to-stop-3gm4": {
+  "zh_title": "为什么“再来一局”从不止一局，以及如何停下来",
+  "zh_oneliner": "从深夜连看数集的熟悉场景出发，剖析“再来一次”的心理模式并给出夺回选择权的方法。",
+  "en_title": "Why One More Round Never Means One, and How to Stop",
+  "en_oneliner": "Starting from late-night binge-watching, this piece names the one-more-round pattern and offers a simple way to take the choice back."
+ },
+ "https://dev.to/nguyn_anh/unitylab-open-source-unity-mcp-server-with-015s-live-c-hot-reload-3ajm": {
+  "zh_title": "UnityLab：开源 Unity MCP 服务器，C# 实时热重载约 0.15 秒",
+  "zh_oneliner": "针对 AI 编码代理在 Unity 项目中等待重编译的痛点，这个开源 MCP 服务器把 C# 热重载压到约 0.15 秒。",
+  "en_title": "UnityLab: Open-source Unity MCP server with ~0.15s live C# hot reload",
+  "en_oneliner": "Built for AI coding agents working in Unity, this open-source MCP server cuts C# hot reload to about 0.15 seconds instead of waiting on recompilation."
+ },
+ "https://www.blendernation.com/2026/12/24/free-model-download-airport-ground-support-vehicles-baggage-tractor-cart-cone-and-chocks": {
+  "zh_title": "免费模型下载：机场地面支援车辆——行李牵引车、推车、锥桶与轮挡",
+  "zh_oneliner": "PromptKettle 放出机场地面支援车辆套件的免费样本，含电动行李牵引车、带篷行李推车、安全锥与轮挡。",
+  "en_title": "Free Model Download: Airport Ground Support Vehicles – Baggage Tractor, Cart, Cone and Chocks",
+  "en_oneliner": "PromptKettle released a free sample from its Airport Ground Support Vehicle Kit, including an electric baggage tractor, covered cart, safety cone and wheel chocks."
  }
 }
