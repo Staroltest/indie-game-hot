@@ -73930,5 +73930,23 @@
   "zh_oneliner": "资深开发者答疑：专注本职固然好，但职场终究是社交环境，完全脱离人际动态可能错过对生存重要的信息。",
   "en_title": "A colleague says I live in my own world and miss social dynamics — should I worry about missing office survival information?",
   "en_oneliner": "A veteran developer advises that focusing on your work is fine, but offices are social environments and ignoring interpersonal dynamics can mean missing information that matters."
+ },
+ "https://dev.to/flow_labatelier_09712dbf/drawing-three-views-from-one-space-with-layers-beacon-drones-and-the-cockpit-eye-151e": {
+  "zh_title": "用图层从同一空间绘制三重视角：信标无人机与座舱之眼",
+  "zh_oneliner": "横版射击游戏 SPATHA 在单屏模式下同屏呈现座舱、侧面等三种视角，作者拆解了用多台相机与图层实现这一画面的做法。",
+  "en_title": "Drawing Three Views from One Space with Layers: Beacon Drones and the Cockpit Eye",
+  "en_oneliner": "The side-scrolling shooter SPATHA shows cockpit, side and other views on one screen in single-monitor mode, and the author breaks down how multiple cameras and layers make that picture work."
+ },
+ "https://dev.to/abid_hussain/hexa-word-how-a-hex-grid-changes-word-game-design-6hi": {
+  "zh_title": "Hexa Word：六边形网格如何改变文字游戏设计",
+  "zh_oneliner": "文字游戏 Hexa Word 用蜂窝状六边形网格替代方形棋盘，每个格子有六个邻居，让单词路径可以弯折，玩家的搜索方式随之改变。",
+  "en_title": "Hexa Word: How a Hex Grid Changes Word-Game Design",
+  "en_oneliner": "Hexa Word replaces the square board with a honeycomb hex grid where each cell has six neighbours, letting word paths bend and changing how players search."
+ },
+ "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick": {
+  "zh_title": "2026年我入坑了 MOBA，但只有一款让我留了下来",
+  "zh_oneliner": "作者回顾自己这一年尝试 MOBA 的经历，称 Deadlock 虽然复杂又令人困惑，却是唯一一款真正让他玩下去的作品。",
+  "en_title": "2026 was the year I got into MOBAs, but only one managed to stick",
+  "en_oneliner": "Looking back on a year of trying MOBAs, the author calls Deadlock overcomplicated and confusing, yet the only one that truly kept them playing."
  }
 }
