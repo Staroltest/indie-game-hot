@@ -74002,5 +74002,59 @@
   "zh_oneliner": "PC Gamer 的试玩印象是这款星战竞速游戏乐趣十足，甚至玩到拇指磨出水泡。",
   "en_title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
   "en_oneliner": "PC Gamer found this Star Wars racing game so much fun in hands-on play that it literally raised a blister on the writer’s thumb."
+ },
+ "https://dev.to/streamentry/building-76-deterministic-offline-puzzle-card-games-without-servers-ads-or-energy-timers-49dk": {
+  "zh_title": "不用服务器、广告和体力计时，做 76 款确定性离线益智与卡牌游戏",
+  "zh_oneliner": "作者分享了一套轻量离线架构思路，用确定性玩法替代常见的广告变现、体力限制和远程内容服务。",
+  "en_title": "Building 76 Deterministic Offline Puzzle & Card Games Without Servers, Ads, or Energy Timers",
+  "en_oneliner": "The author shares a lightweight offline architecture that replaces common ad monetization, energy limits, and remote content services with deterministic gameplay."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/how-to-build-60-fps-2d-particle-explosions-in-10-lines-of-vanilla-js-with-ai-prompt-29c1": {
+  "zh_title": "用 10 行原生 JS 做 60 FPS 的 2D 粒子爆炸（含 AI 提示词）",
+  "zh_oneliner": "这篇教程主张用扁平数组管理粒子，避免臃肿类带来的垃圾回收卡顿，并给出可直接套用的 AI 提示词。",
+  "en_title": "How to Build 60 FPS 2D Particle Explosions in 10 Lines of Vanilla JS (With AI Prompt)",
+  "en_oneliner": "This tutorial uses a flat array to manage particles, avoiding garbage-collection hitches from bloated classes, and includes a ready-to-use AI prompt."
+ },
+ "https://dev.to/foundplayio/instant-play-lifts-45-second-retention-by-74-points-live-data-from-6326-browser-games-pp7": {
+  "zh_title": "即点即玩让 45 秒留存提升 7.4 个百分点：6326 款浏览器游戏的实测数据",
+  "zh_oneliner": "基于数千款在线浏览器游戏的基准数据，文章指出玩家点下开始后的最初几十秒体验对留存影响显著。",
+  "en_title": "Instant Play Lifts 45-Second Retention by 7.4 Points: Live Data From 6,326 Browser Games",
+  "en_oneliner": "Benchmark data from thousands of live browser games shows the first tens of seconds after pressing Play strongly affect retention."
+ },
+ "https://dev.to/hl_93140715eed7c83a782f/measuring-browser-input-latency-mouse-polling-rate-hz-and-right-click-cps-accurately-in-vanilla-2f02": {
+  "zh_title": "用原生 JS 准确测量浏览器输入延迟、鼠标回报率与右键 CPS",
+  "zh_oneliner": "作者拆解了在浏览器里做输入基准测试的难点，包括高回报率鼠标与低刷新率显示器之间的测量偏差。",
+  "en_title": "Measuring Browser Input Latency, Mouse Polling Rate (Hz), and Right-Click CPS Accurately in Vanilla JS",
+  "en_oneliner": "The author breaks down the pitfalls of browser input benchmarks, including measurement bias between high-polling mice and low-refresh displays."
+ },
+ "https://gamedev.net/blogs/entry/2298899-deck-06-overhaul-drone-foundry-holdout-in-my-top-down-sci-fi-roguelite-shooter": {
+  "zh_title": "Deck 06 大改：俯视角科幻 Roguelite 射击游戏里的无人机铸造厂坚守战",
+  "zh_oneliner": "这篇开发日志记录了关卡 Deck 06 的推倒重做，用封闭的防御竞技场和坚守战取代原有的对话护送流程。",
+  "en_title": "Deck 06 Overhaul: Drone Foundry Holdout in My Top-Down Sci-Fi Roguelite Shooter",
+  "en_oneliner": "This devlog covers rebuilding Deck 06 from scratch, replacing the old dialogue-and-escort sequence with a closed defensive arena and holdout fight."
+ },
+ "https://gamedev.net/blogs/entry/2298898-questionable-vending-machines-gamble-hp-weapons-perks-in-a-twin-stick-sci-fi-roguelite-shooter": {
+  "zh_title": "可疑的自动售货机：在双摇杆科幻 Roguelite 射击游戏里赌生命、武器与增益",
+  "zh_oneliner": "Hull Purge 新增了带赌博性质的自动售货机，玩家可以拿生命值去换武器和增益，为每局流程添一层风险抉择。",
+  "en_title": "Questionable Vending Machines: Gamble HP, Weapons & Perks in a Twin-Stick Sci-Fi Roguelite Shooter",
+  "en_oneliner": "Hull Purge adds gambling-style vending machines where players can wager health for weapons and perks, adding a layer of risk to each run."
+ },
+ "https://80.lv/articles/evercade-nexus-review-a-new-kind-of-handheld-for-dedicated-retro-gaming": {
+  "zh_title": "Evercade Nexus 评测：一款专为复古游戏打造的新型掌机",
+  "zh_oneliner": "评测认为这台 200 美元的掌机给街机经典提供了更高的游玩区域和更好的摇杆操控，是入坑该平台的好时机。",
+  "en_title": "Evercade Nexus Review: A New Kind of Handheld for Dedicated Retro Gaming",
+  "en_oneliner": "The review finds this $200 handheld gives arcade classics a taller playfield and better stick controls, making it a good entry point to the platform."
+ },
+ "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government": {
+  "zh_title": "Fortnite 玩家再获美国政府 4800 万美元退款",
+  "zh_oneliner": "这笔款项源于 Epic 与美国联邦贸易委员会就儿童隐私违规和暗黑模式达成的和解，是又一轮面向玩家的退款。",
+  "en_title": "Fortnite players get another $48 million in refunds from the US government",
+  "en_oneliner": "The payout is another round of player refunds stemming from Epic's FTC settlement over children's privacy violations and dark patterns."
+ },
+ "https://dev.to/nightward/nightward-server-side-anti-cheat-for-fivem-and-minecraft-in-development-kn4": {
+  "zh_title": "Nightward：面向 FiveM 与 Minecraft 的服务端反作弊，开发中",
+  "zh_oneliner": "这个在研项目把作弊检测放在游戏服务器端而非玩家客户端，并为每次标记附上可核查的证据。",
+  "en_title": "Nightward – server-side anti-cheat for FiveM and Minecraft, in development",
+  "en_oneliner": "This in-development project runs cheat detection on the game server rather than the player's client, attaching checkable evidence to every flag."
  }
 }
