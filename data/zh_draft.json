@@ -72550,5 +72550,11 @@
   "zh_oneliner": "Women in Games 的个人大使计划走过十年，从英国与欧洲的 43 人起步，成长为全球性的行业倡导网络。",
   "en_title": "Women in Games celebrates 10 years of its global Ambassador Programme",
   "en_oneliner": "Women in Games marks ten years of its Individual Ambassador Programme, which grew from 43 people in the UK and Europe into a global advocacy network."
+ },
+ "https://dev.to/fastshiplab/24-drop-in-godot-42-44-2d-pixel-shaders-6-free-mit-shaders-live-browser-gallery-1f29": {
+  "zh_title": "24 款可直接套用的 Godot 4.2–4.4 2D 像素着色器（另含 6 款免费 MIT 着色器与在线浏览器画廊）",
+  "zh_oneliner": "作者把 2D 像素原型里反复重写的画布着色器整理成 24 款即插即用版本，涵盖受击闪白、像素描边、溶解燃烧与全息等常见效果，并附 6 款免费 MIT 授权着色器和可在浏览器里直接预览的画廊，适合 Godot 开发者快速试效果、省下重复造轮子的时间。",
+  "en_title": "24 Drop-In Godot 4.2–4.4 2D Pixel Shaders (+ 6 Free MIT Shaders & Live Browser Gallery)",
+  "en_oneliner": "The author packages the canvas shaders they kept rewriting for 2D pixel-art prototypes into 24 drop-in versions covering hit flashes, pixel outlines, dissolve burns and holograms, plus 6 free MIT-licensed shaders and a live browser gallery so Godot developers can preview effects quickly instead of reinventing them."
  }
 }
