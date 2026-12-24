@@ -73858,5 +73858,17 @@
   "zh_oneliner": "Jon Zohar 在 zStudio 中搭建可滚动的背包界面，再用几行 TypeScript 把同一场景与装备按钮复用到 PixiJS 和 Phaser 两个引擎中。",
   "en_title": "Build one inventory in zStudio for PixiJS and Phaser",
   "en_oneliner": "Jon Zohar builds a scrolling inventory in zStudio, then reuses the same scene and Equip button in both PixiJS and Phaser with a few lines of TypeScript."
+ },
+ "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty": {
+  "zh_title": "特稿：2026 年的黑马——一款恐怖农场模拟游戏如何成了我的年度游戏",
+  "zh_oneliner": "Nintendo Life 作者回顾恐怖农场模拟游戏《Village in the Shade》，讲述它如何凭借午夜氛围与日常经营的反差成为其 2026 年度游戏。",
+  "en_title": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY",
+  "en_oneliner": "A Nintendo Life writer looks back at the horror farm sim Village in the Shade and explains how its contrast between midnight dread and everyday farming made it their 2026 game of the year."
+ },
+ "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games": {
+  "zh_title": "我们的 2026 年度游戏榜单最好，因为塞进了整整 3 款策略游戏",
+  "zh_oneliner": "PC Gamer 盘点其 2026 年度游戏榜单，特别强调榜单中包含三款策略游戏，并以此调侃去年的评选。",
+  "en_title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+  "en_oneliner": "PC Gamer presents its 2026 game of the year list, highlighting the inclusion of three strategy games and jokingly framing it as an apology for 2025."
  }
 }
