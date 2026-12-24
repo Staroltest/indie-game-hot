@@ -72898,5 +72898,29 @@
   "zh_oneliner": "作者用 Python 做像素动画，让霸王龙叼着猎物像狗甩玩具一样摇晃，关键只是一行延迟处理。",
   "en_title": "How I made a pixel art T. rex shake its prey: one line of lag (Python)",
   "en_oneliner": "A Python pixel-art experiment that makes a T. rex shake its prey like a dog with a toy, using a single line of lag."
+ },
+ "https://dev.to/riverbuilds/handling-timezone-rollovers-and-spoiler-safe-hints-in-daily-browser-puzzle-hubs-4aec": {
+  "zh_title": "每日浏览器解谜游戏聚合站如何处理时区跨天与防剧透提示",
+  "zh_oneliner": "作者分享聚合数十款每日浏览器解谜游戏时，如何统一各游戏不同的午夜重置时区，并设计不泄露答案的提示机制。",
+  "en_title": "Handling Timezone Rollovers and Spoiler-Safe Hints in Daily Browser Puzzle Hubs",
+  "en_oneliner": "The author shares how to unify differing midnight reset timezones across dozens of daily browser puzzle games in one hub, and how to design hints that never spoil the answer."
+ },
+ "https://dev.to/david_gao_04307f5e5d33650/building-a-deterministic-football-career-engine-8-language-canvas-honor-cards-in-zero-framework-js-12kd": {
+  "zh_title": "用零框架 JS 打造确定性足球生涯引擎与八语言 Canvas 荣誉卡",
+  "zh_oneliner": "作者不用任何框架，用确定性随机替代 Math.random() 让玩家成绩可公平比较，并以 Canvas 生成支持八种语言的荣誉卡片。",
+  "en_title": "Building a Deterministic Football Career Engine & 8-Language Canvas Honor Cards in Zero-Framework JS",
+  "en_oneliner": "With no framework at all, the author replaces Math.random() with deterministic randomness so runs can be compared fairly, and generates honor cards in eight languages with Canvas."
+ },
+ "http://www.gamelook.com.cn/2026/12/609481": {
+  "zh_title": "Cygames欲哭无泪：《赛马娘》《碧蓝幻想》停服半个月后恢复服务器",
+  "zh_oneliner": "Cygames 日本托管商 NHN 的管理服务器遭入侵，旗下游戏停服约半个月后才逐步恢复，凸显托管与灾备对运营型游戏的风险。",
+  "en_title": "Cygames in Tears: Uma Musume and Granblue Fantasy Servers Restored After Half-Month Outage",
+  "en_oneliner": "After its Japanese host NHN's management servers were breached, Cygames' live games were down for about half a month before gradually coming back, highlighting hosting and disaster-recovery risks for live-service titles."
+ },
+ "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop": {
+  "zh_title": "《乐高超人总动员》从 Switch eShop 下架消失",
+  "zh_oneliner": "《乐高超人总动员》在未提前公告的情况下从 Switch eShop 及其他数字商店下架，再次提醒开发者注意授权到期对数字版游戏存续的影响。",
+  "en_title": "LEGO The Incredibles Disappears From The Switch eShop",
+  "en_oneliner": "LEGO The Incredibles has vanished from the Switch eShop and other digital storefronts without the usual advance notice, a reminder of how expiring licences can end a digital game's availability."
  }
 }
