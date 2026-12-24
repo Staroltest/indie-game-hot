@@ -73984,5 +73984,23 @@
   "zh_oneliner": "开发日志记录了测试者频繁卡关的反馈，团队通过一份存档定位到钥匙的可见性问题并据此改进引导。",
   "en_title": "PEEL devlog #7: \"Where's the key?\"",
   "en_oneliner": "The devlog covers repeated tester reports of getting stuck, and how examining one save helped the team pinpoint a key visibility problem and improve guidance."
+ },
+ "https://dev.to/sreevatsarajesh/santaexe-i-built-a-christmas-platformer-that-feels-like-2003-3af8": {
+  "zh_title": "SANTA.EXE：我做了一款有 2003 年感觉的圣诞平台游戏",
+  "zh_oneliner": "作者用单个 HTML 文件做了一款浏览器即开即玩的圣诞平台游戏，横跨五个雪原世界收集礼物，刻意复刻童年坐在 CRT 电脑前的怀旧感。",
+  "en_title": "SANTA.EXE: I Built a Christmas Platformer That Feels Like 2003",
+  "en_oneliner": "The author built a single-file HTML Christmas platformer that plays instantly in the browser, collecting presents across five snowy worlds to recapture the nostalgia of childhood gaming in front of a CRT."
+ },
+ "https://www.pcgamer.com/games/rpg/path-of-exile-2-review": {
+  "zh_title": "《流放之路 2》评测：现代动作 RPG 的巅峰已经到来",
+  "zh_oneliner": "PC Gamer 认为这款刷宝驱动的动作 RPG 完成度惊人，感觉领先同类作品好几年。",
+  "en_title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+  "en_oneliner": "PC Gamer calls this loot-driven action RPG a staggering achievement that feels years ahead of its contemporaries."
+ },
+ "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb": {
+  "zh_title": "《星球大战：银河赛车手》太好玩，玩到拇指起泡",
+  "zh_oneliner": "PC Gamer 的试玩印象是这款星战竞速游戏乐趣十足，甚至玩到拇指磨出水泡。",
+  "en_title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
+  "en_oneliner": "PC Gamer found this Star Wars racing game so much fun in hands-on play that it literally raised a blister on the writer’s thumb."
  }
 }
