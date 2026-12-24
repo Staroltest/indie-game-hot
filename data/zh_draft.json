@@ -73078,5 +73078,41 @@
   "zh_oneliner": "这款为 Presage SmartSpectra SDK 挑战赛制作的小游戏把眨眼检测做成核心玩法，玩家拍照后需要睁眼坚持数秒才能过关。",
   "en_title": "Blink Safari: Blink for the Duck. Don't Blink for the Owl.",
   "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this small game turns blink detection into its core mechanic, asking players to keep their eyes open for several seconds after taking a photo."
+ },
+ "https://dev.to/christopher_shen_590282f0/making-a-muted-friendly-html5-canvas-horror-game-run-smoothly-on-mobile-252p": {
+  "zh_title": "让静音友好的 HTML5 Canvas 恐怖游戏在移动端流畅运行",
+  "zh_oneliner": "作者发现浏览器恐怖游戏 Last Elevator 约七成搜索点击来自手机，于是分享了两个让游戏在移动端顺畅游玩的工程优化做法。",
+  "en_title": "Making a Muted-Friendly HTML5 Canvas Horror Game Run Smoothly on Mobile",
+  "en_oneliner": "The author found that about 70% of search clicks for the browser horror game Last Elevator came from phones, and shares two engineering fixes that made it play smoothly on mobile."
+ },
+ "https://dev.to/ruslanower/engineering-high-energy-charades-fixing-dead-rooms-in-5-minutes-4mdk": {
+  "zh_title": "打造高能量你画我猜：5 分钟救活冷场房间",
+  "zh_oneliner": "文章探讨如何用快速的物理互动机制打破陌生人聚会时的尴尬沉默，让派对猜词游戏迅速热起来。",
+  "en_title": "Engineering High-Energy Charades: Fixing Dead Rooms in 5 Minutes",
+  "en_oneliner": "The article explores how fast physical interaction mechanics can break the awkward silence among strangers and get a party charades game going quickly."
+ },
+ "https://dev.to/clubbotguin/deck-the-hearth-i-gave-my-openclaw-agent-one-sentence-and-it-went-to-a-party-1185": {
+  "zh_title": "装点炉边：我给 OpenClaw 智能体一句话，它就去参加了派对",
+  "zh_oneliner": "这是 OpenClaw Challenge 的参赛作品，展示一个智能体进入多智能体场所并协助完成一项工作的过程。",
+  "en_title": "Deck the Hearth: I gave my OpenClaw agent one sentence and it went to a party",
+  "en_oneliner": "This OpenClaw Challenge entry shows an agent entering a place full of other agents and helping with a job."
+ },
+ "https://forum.cocos.org/t/topic/178509": {
+  "zh_title": "小游戏发布，凑个访客数，谢谢各位",
+  "zh_oneliner": "开发者在 Cocos 论坛分享了自己用 AI 快速复刻 Steam 游戏《卡包英雄》的小游戏，并坦言普通开发者只能靠速度竞争。",
+  "en_title": "Small game released — just hoping for some visitors, thanks everyone",
+  "en_oneliner": "A developer shares on the Cocos forum a small game quickly recreated with AI from a Steam card-pack hero title, noting that ordinary developers now have to compete on speed."
+ },
+ "https://forum.cocos.org/t/topic/178508": {
+  "zh_title": "《归零禁区》3D多人FPS-搜打撤-团队死斗-合作生存",
+  "zh_oneliner": "团队基于深度定制的 Cocos 3.8.3 重写渲染管线并用 WebAssembly 重做动画系统，打造了支持搜打撤、团队死斗与合作生存的 3D 多人 FPS《归零禁区》。",
+  "en_title": "Zero Forbidden Zone: a 3D multiplayer FPS with extraction, team deathmatch and co-op survival",
+  "en_oneliner": "Built on a deeply customized Cocos 3.8.3 with a rewritten rendering pipeline and a WebAssembly animation system, this 3D multiplayer FPS supports extraction raids, team deathmatch and co-op survival."
+ },
+ "https://www.gameres.com/901204020.html": {
+  "zh_title": "2027年IAA新政发布！互动玩法额外激励40%、回流方案升级",
+  "zh_oneliner": "微信小游戏 2027 年起实行新版 IAA 广告变现激励：回流用户认定门槛降至 30 天以上，新增互动玩法激励，符合要求的游戏最高可享 40% 广告金。",
+  "en_title": "2027 IAA policy announced: up to 40% extra incentive for interactive gameplay, upgraded returning-user scheme",
+  "en_oneliner": "WeChat mini-games will adopt a new IAA ad-monetization incentive scheme from 2027, lowering the returning-user threshold to over 30 days and adding an interactive-gameplay incentive worth up to 40% in ad credits for qualifying games."
  }
 }
