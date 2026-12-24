@@ -73948,5 +73948,41 @@
   "zh_oneliner": "作者回顾自己这一年尝试 MOBA 的经历，称 Deadlock 虽然复杂又令人困惑，却是唯一一款真正让他玩下去的作品。",
   "en_title": "2026 was the year I got into MOBAs, but only one managed to stick",
   "en_oneliner": "Looking back on a year of trying MOBAs, the author calls Deadlock overcomplicated and confusing, yet the only one that truly kept them playing."
+ },
+ "https://dev.to/claravance/can-daily-sudoku-help-apple-news-compete-in-gamedev-3i0e": {
+  "zh_title": "每日数独能帮 Apple News+ 在游戏领域竞争吗？",
+  "zh_oneliner": "文章分析每日数独对 Apple News+ 留存的帮助，指出单靠谜题难以撼动专业谜题应用，响应速度与习惯养成才是关键。",
+  "en_title": "Can Daily Sudoku Help Apple News+ Compete in Gamedev?",
+  "en_oneliner": "The piece examines how daily Sudoku could improve Apple News+ retention, arguing puzzles alone will not dethrone dedicated apps and that responsiveness and habit formation matter most."
+ },
+ "https://dev.to/k_ki/i-built-a-puzzle-game-where-the-whole-world-plays-the-same-level-every-day-39g2": {
+  "zh_title": "我做了一款全世界每天玩同一关的谜题游戏",
+  "zh_oneliner": "作者分享了刚上线的每日谜题游戏构想，让全球玩家在同一天挑战完全相同的关卡，并征集反馈。",
+  "en_title": "I built a puzzle game where the whole world plays the same level every day",
+  "en_oneliner": "The author shares a newly launched daily puzzle game built around everyone worldwide tackling the exact same level each day, and asks for feedback."
+ },
+ "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns": {
+  "zh_title": "荷兰法院以大规模隐私问题为由禁售 Meta 智能眼镜",
+  "zh_oneliner": "荷兰法院裁定禁售 Meta 智能眼镜，并禁止其使用该国公民的录音训练 AI，理由是存在大规模结构性隐私问题。",
+  "en_title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+  "en_oneliner": "A Dutch court has banned sales of Meta smart glasses and barred the company from using recordings of citizens there to train AI over large-scale structural privacy concerns."
+ },
+ "https://dev.to/antonioprosperi2svg/beeladybug-discovered-by-an-ai-2iaa": {
+  "zh_title": "BeeLadybug：一个被 AI 发现的项目",
+  "zh_oneliner": "作者在圣诞前夕介绍 BeeLadybug 项目，讲述它如何被 AI 发现以及背后的创作故事。",
+  "en_title": "BeeLadybug, Discovered by an AI 🐞",
+  "en_oneliner": "The author introduces the BeeLadybug project on Christmas Eve and recounts how it came to be discovered by an AI."
+ },
+ "https://dev.to/flikgai/building-yeti-delivery-a-3d-runner-with-meshy-and-claude-8oe": {
+  "zh_title": "用 Meshy 和 Claude 打造 3D 跑酷游戏《Yeti Delivery》",
+  "zh_oneliner": "开发者复盘了用 Meshy 与 Claude 制作网页 3D 冬季跑酷游戏的过程，玩家扮演雪人快递员收集礼物并逐户派送，共三关。",
+  "en_title": "Building Yeti Delivery: A 3D Runner with Meshy and Claude",
+  "en_oneliner": "A developer recaps building a browser-based 3D winter runner with Meshy and Claude, where a yeti courier collects gifts and delivers orders across three levels."
+ },
+ "https://gamedev.net/blogs/entry/2298897-peel-devlog-7-wheres-the-key": {
+  "zh_title": "《PEEL》开发日志 #7：钥匙在哪儿？",
+  "zh_oneliner": "开发日志记录了测试者频繁卡关的反馈，团队通过一份存档定位到钥匙的可见性问题并据此改进引导。",
+  "en_title": "PEEL devlog #7: \"Where's the key?\"",
+  "en_oneliner": "The devlog covers repeated tester reports of getting stuck, and how examining one save helped the team pinpoint a key visibility problem and improve guidance."
  }
 }
