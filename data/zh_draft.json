@@ -73546,5 +73546,83 @@
   "zh_oneliner": "一位印度独立开发者复盘公开开发的近况：扫描应用已招到测试者，抓娃娃小游戏仍在等待反馈，并分享过程中的体会。",
   "en_title": "Building in public in India: my scanner got testers, my little claw game is still waiting (and what I'm learning)",
   "en_oneliner": "An Indian solo developer recaps building in public: a scanner app has found testers, a small claw game still awaits feedback, and lessons are emerging along the way."
+ },
+ "https://80.lv/articles/2026-recap-the-biggest-3d-software-releases-new-tools": {
+  "zh_title": "2026 回顾：今年最重要的 3D 软件发布与新工具",
+  "zh_oneliner": "盘点 2026 年建模、动画、特效与游戏引擎领域值得回看的重大更新，方便开发者查漏补缺。",
+  "en_title": "2026 Recap: The Biggest 3D Software Releases & New Tools",
+  "en_oneliner": "A look back at the year's major updates across modeling, animation, VFX and game engines, handy for catching up on what you may have missed."
+ },
+ "https://www.pocketgamer.biz/the-most-downloaded-mobile-games-of-2026": {
+  "zh_title": "2026 年下载量最高的手游",
+  "zh_oneliner": "梳理今年手游下载榜单与头部产品背后的关键故事，适合关注移动市场的开发者参考。",
+  "en_title": "The most downloaded mobile games of 2026",
+  "en_oneliner": "A rundown of this year's mobile download charts and the key stories behind the top titles, useful for developers watching the mobile market."
+ },
+ "https://dev.to/gghere/walking-a-real-city-in-the-browser-what-goes-into-ggheres-3d-hong-kong-2ehg": {
+  "zh_title": "在浏览器里走真实城市：gghere 的 3D 香港是怎么做的",
+  "zh_oneliner": "开发者分享把真实城市做成可在浏览器直接行走的 3D 小星球的技术思路，以香港为例拆解实现过程。",
+  "en_title": "Walking a real city in the browser: what goes into gghere's 3D Hong Kong",
+  "en_oneliner": "A developer shares how real cities become small 3D planets you can walk in the browser with no download, using Hong Kong as the example."
+ },
+ "https://dev.to/yuridevat/hey-listen-five-notes-twelve-songs-and-a-nintendo-64-controller-2242": {
+  "zh_title": "“Hey! Listen!”：五个音符、十二首曲子与一只 N64 手柄",
+  "zh_oneliner": "拆解《时之笛》如何用手柄对应的五个音符拼出全部陶笛曲目，聊聊限制如何造就令人难忘的音乐设计。",
+  "en_title": "\"Hey! Listen!\" Five Notes, Twelve Songs and a Nintendo 64 Controller",
+  "en_oneliner": "An analysis of how Ocarina of Time built every ocarina song from five button-mapped notes, and how that constraint made the music so memorable."
+ },
+ "https://dev.to/kylemercer/median-not-mean-estimating-how-long-a-game-takes-to-finish-in-javascript-mjg": {
+  "zh_title": "用中位数而非平均数：用 JavaScript 估算游戏通关时长",
+  "zh_oneliner": "商店页、朋友和众包时长站给出的数字各不相同，作者分享自己计算通关时长估算时为何选择中位数。",
+  "en_title": "Median, Not Mean: Estimating How Long a Game Takes to Finish in JavaScript",
+  "en_oneliner": "Store pages, friends and crowd-sourced playtime sites all disagree, so the author explains why the median works better for estimating completion time."
+ },
+ "https://80.lv/articles/global-games-market-value-stands-at-usd216-9b-gta-6-is-the-biggest-title-of-2026-more": {
+  "zh_title": "全球游戏市场规模达 2169 亿美元，GTA 6 是 2026 年最大作品等",
+  "zh_oneliner": "GamesIndustry.biz 发布年度信息图，汇总 2026 年游戏行业最重要的销售数据与市场规模。",
+  "en_title": "Global Games Market Value Stands at $216.9B, GTA 6 Is the Biggest Title of 2026 & More",
+  "en_oneliner": "GamesIndustry.biz shares its annual infographic summarizing the biggest sales figures and market size of the games industry in 2026."
+ },
+ "https://dev.to/opptunist/three-tanks-one-hill-building-a-competitive-battletraining-controller-in-plain-javascript-4mc0": {
+  "zh_title": "三辆坦克一座山：用原生 JavaScript 写 battle.training 竞技控制器",
+  "zh_oneliner": "battle.training 是个写 JavaScript 坦克控制器全天候打公开天梯的竞技场，作者分享自己的控制器构建过程。",
+  "en_title": "Three Tanks, One Hill: Building a Competitive battle.training Controller in Plain JavaScript",
+  "en_oneliner": "battle.training is an arena where your JavaScript tank controller fights around the clock on a public ladder, and the author walks through building one."
+ },
+ "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success": {
+  "zh_title": "Capcom 近年成功的秘诀是什么？公司说：好的 QA",
+  "zh_oneliner": "Capcom 制作人公开称赞 QA 团队是公司能持续推出打磨精良作品的关键因素，值得重视测试环节的团队一看。",
+  "en_title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+  "en_oneliner": "A Capcom producer credits the QA team as a huge factor behind the company's run of polished, well-received releases."
+ },
+ "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods": {
+  "zh_title": "生成式 AI 恶意软件攻击再添两个受害者，包括热门 ROM 网站与一款独立游戏的 Steam 创意工坊页",
+  "zh_oneliner": "独立游戏 Brotato 的 Steam 创意工坊页面与 ROM 网站 Vimm's Lair 遭 AI 驱动的恶意软件攻击，提醒开发者注意账号与页面安全。",
+  "en_title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+  "en_oneliner": "AI-powered malware hit Brotato's Steam Workshop page and the ROM site Vimm's Lair, a reminder for developers to watch account and page security."
+ },
+ "https://80.lv/articles/handy-blender-tool-for-better-surface-decals": {
+  "zh_title": "让表面贴花更好用的 Blender 小工具",
+  "zh_oneliner": "Jesse Miettinen 发布新工具，改善 Blender 里的表面贴花工作流，适合做场景与道具细节的开发者。",
+  "en_title": "Handy Blender Tool For Better Surface Decals",
+  "en_oneliner": "A new release from Jesse Miettinen that improves the surface decal workflow in Blender for environment and prop detail work."
+ },
+ "https://dev.to/dynasturn/tech-dev-diary-09-4k-pbr-terrain-splatmaps-mountain-relief-normals-giving-an-8k-flat-mesh-2e3o": {
+  "zh_title": "技术开发日志 #09：4K PBR 地形混合贴图与山体浮雕法线",
+  "zh_oneliner": "继上一期烘焙海岸线与卫星高程数据后，本期讲表面材质管线如何让 8K 平面网格呈现桌面微缩模型般的地形质感。",
+  "en_title": "Tech Dev Diary #09: 4K PBR Terrain Splatmaps & Mountain Relief Normals — Giving an 8K Flat Mesh Real Tabletop Diorama...",
+  "en_oneliner": "Following the coastline and satellite elevation bake, this entry covers the surface material pipeline that gives an 8K flat mesh a tabletop diorama feel."
+ },
+ "https://gamedev.net/blogs/entry/2298893-28-episode-ai-vibe-coding-series-building-marketing-designing-a-solo-html5-rpg-open-source": {
+  "zh_title": "28 集 AI 氛围编程系列：独立开发、宣发与设计一款 HTML5 RPG（开源）",
+  "zh_oneliner": "独立开发者把一款 HTML5 RPG 从故事、动画过场、配乐到开发与宣发的全过程做成 28 集视频系列并开源。",
+  "en_title": "28-Episode AI Vibe Coding Series: Building, Marketing & Designing a Solo HTML5 RPG (Open-Source)",
+  "en_oneliner": "A solo developer documents building, designing and marketing an HTML5 RPG across a 28-episode open-source video series."
+ },
+ "https://gamedev.net/blogs/entry/2298894-how-i-build-a-58-colour-indie-game-palette-with-a-color-palette-generator-hero-colour-first": {
+  "zh_title": "我如何用配色生成器搭 5–8 色独立游戏色板（先定主色）",
+  "zh_oneliner": "画面统一的小游戏往往只用五到八种颜色，作者分享自己从主色出发、用浏览器配色工具起手搭色板的方法。",
+  "en_title": "How I Build a 5–8 Colour Indie Game Palette with a Color Palette Generator (Hero Colour First)",
+  "en_oneliner": "Cohesive-looking small games often run on five to eight colours, and the author shares a hero-colour-first method for building such a palette."
  }
 }
