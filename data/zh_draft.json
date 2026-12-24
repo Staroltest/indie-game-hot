@@ -73786,5 +73786,77 @@
   "zh_oneliner": "PocketGamer.biz 介绍 Exit Games 旗下的 Photon 联机引擎及其为游戏开发者提供的服务。",
   "en_title": "Company Spotlight: Photon",
   "en_oneliner": "PocketGamer.biz profiles Exit Games' Photon multiplayer engine and the services it offers game developers."
+ },
+ "https://dev.to/huutrandev/i-built-suneater-a-3d-webgl-browser-arcade-game-with-claude-opus-56-2086": {
+  "zh_title": "我用 Claude Opus 5.6 做了一款 3D WebGL 浏览器街机游戏 SUNEATER",
+  "zh_oneliner": "作者分享用 Claude Opus 5.6 打造快节奏 3D 浏览器街机游戏 SUNEATER 的经历，玩家要在日落前甩开并击退巨型机械沙虫，游戏可在桌面与移动端免费试玩。",
+  "en_title": "I built SUNEATER, a 3D WebGL browser arcade game, with Claude Opus 5.6",
+  "en_oneliner": "The author shares building SUNEATER, a fast-paced 3D browser arcade game made with Claude Opus 5.6, where players outrun and shoot giant mechanical sandworms before sundown, free to play on desktop and mobile."
+ },
+ "https://dev.to/rand0m0204/show-dev-building-a-multiplayer-math-puzzle-game-for-the-browser-3hf7": {
+  "zh_title": "Show DEV：为浏览器打造一款多人数学解谜游戏",
+  "zh_oneliner": "作者介绍免费浏览器游戏 SuMthing 如何把算术与寻路结合，让玩家在网格上划出成立的等式而非输入答案，并谈多人模式带来的设计挑战。",
+  "en_title": "Show DEV: Building a multiplayer math puzzle game for the browser",
+  "en_oneliner": "The author introduces SuMthing, a free browser game combining arithmetic with pathfinding where players trace valid equations across a grid instead of typing answers, and discusses the design challenges of its multiplayer modes."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/every-number-on-a-game-guide-page-should-carry-the-date-it-was-checked-4422": {
+  "zh_title": "游戏攻略页上的每个数字都应标注核查日期",
+  "zh_oneliner": "作者认为攻略页上的兑换码等数字本质是会悄悄过期的时效性断言，主张为每个数字标注最后核查的日期，并以自己运营的攻略站为例说明。",
+  "en_title": "Every number on a game guide page should carry the date it was checked",
+  "en_oneliner": "The author argues that numbers on game guide pages, such as codes, are time-sensitive claims that quietly go stale, and that each should carry the date it was last checked, drawing on guide sites they run."
+ },
+ "https://dev.to/markjeff/how-to-play-poki-games-with-your-webcam-no-controller-4dpj": {
+  "zh_title": "如何用摄像头玩 Poki 游戏（无需手柄）",
+  "zh_oneliner": "作者分享用摄像头代替手柄游玩 Poki 浏览器游戏的尝试，起因是厌倦了弓着身子在键盘前玩休闲游戏的姿势。",
+  "en_title": "How to Play Poki Games With Your Webcam (No Controller)",
+  "en_oneliner": "The author shares an attempt to play Poki browser games with a webcam instead of a controller, prompted by tiring of hunching over a keyboard for casual games."
+ },
+ "https://dev.to/stella_bai/how-we-built-an-18kb-zero-lcp-2d-drag-racing-game-in-vanilla-html5-canvas-ko7": {
+  "zh_title": "我们如何用原生 HTML5 Canvas 做一款 18KB、零 LCP 的 2D 直线加速赛车游戏",
+  "zh_oneliner": "作者对比多数浏览器赛车游戏动辄 20 到 50MB 的 Unity WebGL 包，分享为南非街头直线加速社区站用原生 HTML5 Canvas 把游戏压到 18KB、实现零 LCP 的做法。",
+  "en_title": "How We Built an 18KB Zero-LCP 2D Drag Racing Game in Vanilla HTML5 Canvas",
+  "en_oneliner": "Contrasting typical 20 to 50 MB Unity WebGL browser racing bundles, the author shares building an 18KB zero-LCP drag racing game in vanilla HTML5 Canvas for a South African street drag racing community hub."
+ },
+ "https://dev.to/wsceqjfrmiyb/pairing-godot-mcp-with-an-animated-pixel-art-vfx-mcp-server-in-claude-code-and-codex-2g2": {
+  "zh_title": "在 Claude Code 与 Codex 中把 Godot MCP 和像素风动画特效 MCP 服务器搭配使用",
+  "zh_oneliner": "作者分享在 Claude Code、OpenAI Codex 或 Cursor 里搭建 Godot MCP 工作流的体验，编码代理能读取 project.godot、查看场景树并挂载脚本，并尝试再接入一个像素风动画特效 MCP 服务器。",
+  "en_title": "Pairing Godot MCP with an Animated Pixel Art VFX MCP Server in Claude Code and Codex",
+  "en_oneliner": "The author shares wiring up a Godot MCP workflow in Claude Code, OpenAI Codex, or Cursor, where the coding agent reads project.godot, inspects the scene tree, and attaches scripts, paired with an animated pixel art VFX MCP server."
+ },
+ "https://dev.to/stayyym/the-ace-was-worth-10-a-cribbage-scoring-bug-my-test-suite-missed-50f7": {
+  "zh_title": "A 牌被算成了 10 点：一个我的测试套件漏掉的克里比奇计分 bug",
+  "zh_oneliner": "作者为浏览器游戏小站 Tappzo 做免费克里比奇手牌计分器时，发现游戏代码里每张 A 都被当作 10 点的计分 bug，而原有测试套件一直没有测出来。",
+  "en_title": "The Ace was worth 10: a cribbage scoring bug my test suite missed",
+  "en_oneliner": "While building a free cribbage hand scorer for the browser-games hub Tappzo, the author found a scoring bug in the game code that treated every Ace as a 10, which the existing test suite had missed."
+ },
+ "https://dev.to/inkandchoice/we-froze-our-experiment-before-it-started-and-the-freeze-caught-a-bug-in-the-first-hour-2d16": {
+  "zh_title": "我们在实验开始前就冻结了它——冻结在第一个小时就抓到了一个 bug",
+  "zh_oneliner": "作者主张在数据到来之前而非写论文时冻结实验设计，并分享这次提前冻结如何在第一个小时内就暴露出一个 bug。",
+  "en_title": "We froze our experiment before it started — and the freeze caught a bug in the first hour",
+  "en_oneliner": "The author argues for freezing an experiment's design before data arrives rather than at paper-writing time, and shares how doing so caught a bug within the first hour."
+ },
+ "https://dev.to/evanlin/ai-in-action-hosting-a-qrcode-monster-online-game-on-google-cloud-platform-one-cloud-run-service-1bbe": {
+  "zh_title": "【AI 实战】在 Google Cloud Platform 上托管 QRCode Monster 联机游戏：一个 Cloud Run 服务加一个 Firestore",
+  "zh_oneliner": "作者受童年一款拖入任意两个应用图标就能让它们对决的 Windows 小游戏启发，分享用 AI 编程重做同类玩法，并以单个 Cloud Run 服务加 Firestore 在 Google Cloud Platform 上托管联机版的经验。",
+  "en_title": "[AI in Action] Hosting a QRCode Monster Online Game on Google Cloud Platform: One Cloud Run Service and One Firestore",
+  "en_oneliner": "Inspired by a childhood Windows game where any two dragged-in app icons would duel, the author shares recreating the idea with AI coding and hosting the online version on Google Cloud Platform with one Cloud Run service and one Firestore."
+ },
+ "https://www.pocketgamer.biz/company-spotlight-tebex": {
+  "zh_title": "公司聚焦：Tebex",
+  "zh_oneliner": "PocketGamer.biz 的公司聚焦栏目本期介绍 Tebex，梳理这家公司在游戏行业中的业务与定位。",
+  "en_title": "Company Spotlight: Tebex",
+  "en_oneliner": "PocketGamer.biz's Company Spotlight series profiles Tebex, looking at the company's business and position in the games industry."
+ },
+ "https://80.lv/articles/eternal-strands-character-artist-shared-a-behind-the-scenes-look-at-oria": {
+  "zh_title": "《Eternal Strands》角色美术分享 Oria 的幕后制作",
+  "zh_oneliner": "角色美术 Sandra Soh 展示了《Eternal Strands》中睿智的羽毛导师兼伙伴 Oria 是如何建模与绘制贴图的。",
+  "en_title": "Eternal Strands Character Artist Shared a Behind-the-Scenes Look at Oria",
+  "en_oneliner": "Character artist Sandra Soh shows how Oria, the wise feathery mentor and companion in Eternal Strands, was modeled and textured."
+ },
+ "https://gamedevjs.com/tutorials/zstudio-inventory-pixijs-phaser": {
+  "zh_title": "在 zStudio 中做一套背包系统，同时用于 PixiJS 与 Phaser",
+  "zh_oneliner": "Jon Zohar 在 zStudio 中搭建可滚动的背包界面，再用几行 TypeScript 把同一场景与装备按钮复用到 PixiJS 和 Phaser 两个引擎中。",
+  "en_title": "Build one inventory in zStudio for PixiJS and Phaser",
+  "en_oneliner": "Jon Zohar builds a scrolling inventory in zStudio, then reuses the same scene and Equip button in both PixiJS and Phaser with a few lines of TypeScript."
  }
 }
