@@ -72556,5 +72556,29 @@
   "zh_oneliner": "作者把 2D 像素原型里反复重写的画布着色器整理成 24 款即插即用版本，涵盖受击闪白、像素描边、溶解燃烧与全息等常见效果，并附 6 款免费 MIT 授权着色器和可在浏览器里直接预览的画廊，适合 Godot 开发者快速试效果、省下重复造轮子的时间。",
   "en_title": "24 Drop-In Godot 4.2–4.4 2D Pixel Shaders (+ 6 Free MIT Shaders & Live Browser Gallery)",
   "en_oneliner": "The author packages the canvas shaders they kept rewriting for 2D pixel-art prototypes into 24 drop-in versions covering hit flashes, pixel outlines, dissolve burns and holograms, plus 6 free MIT-licensed shaders and a live browser gallery so Godot developers can preview effects quickly instead of reinventing them."
+ },
+ "https://www.gcores.com/articles/223872": {
+  "zh_title": "Steam周销量排行榜:《艾尔登法环》登顶|2026年12月第3周",
+  "zh_oneliner": "Steam 2026年12月第3周全球销量榜公布，《艾尔登法环》登顶，《Defilade》与《EA SPORTS FC 27》紧随其后，可作近期市场热度参考。",
+  "en_title": "Steam Weekly Sales Chart: Elden Ring Tops the List | Week 3 of December 2026",
+  "en_oneliner": "Steam's global sales chart for the third week of December 2026 puts Elden Ring on top, followed by Defilade and EA SPORTS FC 27, offering a snapshot of current market demand."
+ },
+ "https://dev.to/panjinrun_dev0137/zero-voice-co-op-heist-physics-5e-7-parity-across-roblox-luau-python-godot-4-cc0-asset-pack-3o5j": {
+  "zh_title": "零语音合作劫案物理：Roblox Luau、Python 与 Godot 4 间误差小于 5e-7（附 CC0 素材包）",
+  "zh_oneliner": "作者介绍合作搬运游戏 ROPE RIOT 如何摆脱对近距离语音聊天的依赖，并在 Roblox Luau、Python 与 Godot 4 三套实现间保持极小的物理一致性误差，还附带 CC0 素材包。",
+  "en_title": "Zero-Voice Co-op Heist Physics: <5e-7 Parity Across Roblox Luau, Python & Godot 4 (+ CC0 Asset Pack)",
+  "en_oneliner": "The author explains how co-op hauling game ROPE RIOT drops the reliance on proximity voice chat while keeping physics parity within a tiny error across Roblox Luau, Python, and Godot 4 implementations, with a CC0 asset pack included."
+ },
+ "https://dev.to/day_young_you/28-episode-ai-vibe-coding-series-building-marketing-designing-a-solo-html5-rpg-open-source-12ie": {
+  "zh_title": "28集 AI 氛围编程系列：独立开发 HTML5 RPG 的制作、宣发与设计（开源）",
+  "zh_oneliner": "独立开发者 SNSHero 的作者汇总了 28 集视频，记录这款 HTML5 RPG 从故事、网络小说与条漫、BGM 制作到开发全过程的 AI 辅助创作与宣发经验。",
+  "en_title": "28-Episode AI Vibe Coding Series: Building, Marketing & Designing a Solo HTML5 RPG (Open-Source)",
+  "en_oneliner": "The solo developer behind SNSHero collects a 28-episode video series documenting AI-assisted creation and marketing for an HTML5 RPG, spanning story, web novel and webtoon, BGM production, and development."
+ },
+ "https://dev.to/lumiogames/how-a-one-button-browser-horror-game-hit-237m-views-overnight-design-distribution-teardown-dhd": {
+  "zh_title": "一键浏览器恐怖游戏一夜收获 237 万浏览：设计与分发拆解",
+  "zh_oneliner": "文章拆解日本独立开发者 Hirako 的免费一键浏览器恐怖游戏如何在数小时内走红，分析其设计钩子与社交平台上的分发路径。",
+  "en_title": "How a One-Button Browser Horror Game Hit 2.37M Views Overnight: Design & Distribution Teardown",
+  "en_oneliner": "This teardown examines how Japanese solo developer Hirako's free one-button browser horror game went viral within hours, breaking down its design hook and social distribution path."
  }
 }
