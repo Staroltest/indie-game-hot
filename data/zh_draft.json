@@ -73498,5 +73498,53 @@
   "zh_oneliner": "Matt Karch 在访谈中谈到重制版的投入规模，并回应了系列后续作品的可能性。",
   "en_title": "Saber CEO on KOTOR Remake, a Possible KOTOR II, & Mass Effect",
   "en_oneliner": "Matt Karch discusses the scale of investment behind the remake and responds to questions about possible follow-ups."
+ },
+ "https://80.lv/articles/how-to-create-low-poly-3d-character-with-just-222-triangles": {
+  "zh_title": "只用 222 个三角面做低多边形 3D 角色",
+  "zh_oneliner": "艺术家 Vivini 演示了如何用极少的面数塑造出有辨识度的低多边形角色，适合想压减模型预算的独立开发者参考。",
+  "en_title": "How To Create Low-Poly 3D Character With Just 222 Triangles",
+  "en_oneliner": "Artist Vivini shows how a recognizable low-poly character can be built from an extremely small triangle budget, a useful reference for indie developers trimming model costs."
+ },
+ "https://80.lv/articles/this-open-world-farming-sim-looks-a-bit-like-arc-raiders": {
+  "zh_title": "这款开放世界农场模拟游戏有点像 ARC Raiders",
+  "zh_oneliner": "Echoranch 把种田养成与打机器人、猎变异体结合，玩家还能用猎物的基因培育自己的生物。",
+  "en_title": "This Open-World Farming Sim Looks a Bit Like ARC Raiders",
+  "en_oneliner": "Echoranch mixes farming with fighting patrolling robots and hunting mutants, letting players use their genes to raise creatures of their own."
+ },
+ "https://dev.to/nickkeepkind/gamedev-is-dead-long-live-gamedev-1gmn": {
+  "zh_title": "游戏开发已死，游戏开发万岁！",
+  "zh_oneliner": "作者借“游戏开发已死”的老调侃复盘行业现状，指出真正消失的并非开发本身，而是人们想象中的旧模式。",
+  "en_title": "Gamedev Is Dead, Long Live Gamedev!",
+  "en_oneliner": "The author revisits the perennial \"gamedev is dead\" refrain and argues that what vanished is an old model of development, not development itself."
+ },
+ "https://dev.to/gussform/free-multi-engine-cel-shading-sobel-outline-shader-pack-for-godot-4-unity-urp-ue5-webgl-368o": {
+  "zh_title": "免费多引擎卡通渲染与 Sobel 描边着色器包，支持 Godot 4、Unity URP、UE5 与 WebGL",
+  "zh_oneliner": "这套免费着色器包为多个引擎提供卡通明暗与 Sobel 描边效果，并附浏览器在线演示和可下载样例。",
+  "en_title": "Free + Multi-Engine Cel-Shading & Sobel Outline Shader Pack for Godot 4, Unity URP, UE5 & WebGL",
+  "en_oneliner": "This free shader pack brings cel shading and Sobel outlines to several engines, with a browser demo and a downloadable sample to try."
+ },
+ "https://dev.to/faraznk/i-wrote-a-tank-bot-for-battletraining-and-tested-it-against-the-house-bots-4np8": {
+  "zh_title": "我为 battle.training 写了个坦克机器人，并与官方机器人对打测试",
+  "zh_oneliner": "作者记录了为战术竞技场 battle.training 编写坦克 AI 并与内置机器人实测的过程，文中披露该文为付费推广委托。",
+  "en_title": "I wrote a tank bot for battle.training and tested it against the house bots",
+  "en_oneliner": "The author documents building a tank AI for the tactical arena battle.training and testing it against the built-in bots, disclosing that the post was a paid placement."
+ },
+ "https://dev.to/barrcreations3d/ferrite-rust-server-part-2-oxide-was-loaded-but-never-switched-on-waking-it-with-ferrite-cli-297j": {
+  "zh_title": "Ferrite Rust 服务器第二篇：Oxide 已加载却未启用，用 ferrite-cli 将其唤醒",
+  "zh_oneliner": "续篇记录 Ferrite 专用服务器在 Steam 初始化问题后如何排查 Oxide 未真正启用的原因，并用 ferrite-cli 完成激活。",
+  "en_title": "Ferrite Rust server, part 2: Oxide was loaded but never switched on — waking it with ferrite-cli",
+  "en_oneliner": "This follow-up traces why Oxide loaded but never activated on a Ferrite dedicated server after its Steam initialization trouble, and how ferrite-cli switched it on."
+ },
+ "https://dev.to/placidomakes/handling-browser-timing-edge-cases-in-a-13-kb-reaction-time-game-pointerdown-two-frame-gates-and-2h73": {
+  "zh_title": "处理 13 KB 反应速度游戏中的浏览器计时边界情况：pointerdown、双帧门控与九点遮挡检测",
+  "zh_oneliner": "作者拆解浏览器反应测试里点击事件、帧时序与遮挡判断带来的计时误差，并给出在极小体积内处理这些边界情况的做法。",
+  "en_title": "Handling Browser Timing Edge Cases in a 13 KB Reaction Time Game: pointerdown, Two-Frame Gates, and 9-Point Occlusion",
+  "en_oneliner": "The author breaks down timing errors from click events, frame scheduling, and occlusion checks in browser reaction tests, and how to handle them within a tiny footprint."
+ },
+ "https://dev.to/faixalbuilds/building-in-public-from-hyderabad-my-scanner-got-testers-my-little-claw-game-is-still-waiting-519j": {
+  "zh_title": "在印度公开开发：我的扫描应用有了测试者，小爪子游戏还在等待（以及我学到的东西）",
+  "zh_oneliner": "一位印度独立开发者复盘公开开发的近况：扫描应用已招到测试者，抓娃娃小游戏仍在等待反馈，并分享过程中的体会。",
+  "en_title": "Building in public in India: my scanner got testers, my little claw game is still waiting (and what I'm learning)",
+  "en_oneliner": "An Indian solo developer recaps building in public: a scanner app has found testers, a small claw game still awaits feedback, and lessons are emerging along the way."
  }
 }
