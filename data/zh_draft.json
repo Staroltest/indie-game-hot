@@ -74770,5 +74770,77 @@
   "zh_oneliner": "BlenderNation 汇总了 Blender Artists、ArtStation 等平台近期发布的 Blender 相关职位信息。",
   "en_title": "Blender Jobs for December 25, 2026",
   "en_oneliner": "BlenderNation rounds up recent Blender job listings from platforms including Blender Artists and ArtStation."
+ },
+ "http://www.chuapp.com/article/291872.html": {
+  "zh_title": "IGN播放超500万，黄金矿工上架Steam后，原作者：原来我们有这么多中国粉丝",
+  "zh_oneliner": "经典小游戏《黄金矿工》上架 Steam 后在中国玩家中再度走红，原作者谈到意外发现庞大的中国粉丝群体。",
+  "en_title": "Over 5 Million Views on IGN: After Gold Miner Launched on Steam, Its Creator Says They Had No Idea They Had So Many Chinese Fans",
+  "en_oneliner": "Classic mini-game Gold Miner has found a new audience in China after launching on Steam, and its creator discusses discovering that unexpectedly large fan base."
+ },
+ "http://www.chuapp.com/article/291871.html": {
+  "zh_title": "12周年的尝试：一款国民休闲游戏也开始做竞技了",
+  "zh_oneliner": "《开心消消乐》在12周年之际尝试线下竞技与城市打卡玩法，把国民级休闲三消带进现实场景。",
+  "en_title": "A 12th-Anniversary Experiment: A Mass-Market Casual Game Tries Competition",
+  "en_oneliner": "For its 12th anniversary, Happy Match 3 is trying offline competition and city check-in events that bring the mass-market casual puzzler into real-world spaces."
+ },
+ "https://dev.to/dynasturn/tech-dev-diary-10-2-cultural-tracks-x-6-evolution-tiers-12-glb-archetypes-70-harbors--2n8c": {
+  "zh_title": "技术开发日志 #10：2 条文化路线、6 个进化层级、70 个港口与近景立体模型流式加载",
+  "zh_oneliner": "开发者分享近景立体场景的流式加载做法，并介绍文化路线、进化层级与港口系统的最新进展。",
+  "en_title": "Tech Dev Diary #10: 2 Cultural Tracks 6 Evolution Tiers (12 GLB Archetypes), 70 Harbors & Close-Up Diorama Streaming",
+  "en_oneliner": "The developer shares how close-up diorama scenes are streamed in, alongside updates on cultural tracks, evolution tiers, and the harbor system."
+ },
+ "https://dev.to/touchcounter/touch-speed-test-a-complete-guide-to-measuring-your-tap-speed-27dc": {
+  "zh_title": "触控速度测试：测量点按速度的完整指南",
+  "zh_oneliner": "一篇讲如何测量点按速度的指南，借此观察反应时间、手指协调与设备响应对交互体验的影响。",
+  "en_title": "Touch Speed Test: A Complete Guide to Measuring Your Tap Speed",
+  "en_oneliner": "A guide to measuring tap speed, using it to look at how reaction time, finger coordination, and device responsiveness shape interaction."
+ },
+ "https://dev.to/nesmy/levyekit-v060-beyond-the-desktop-iga": {
+  "zh_title": "LevyeKit v0.6.0——走出桌面",
+  "zh_oneliner": "LevyeKit 发布 v0.6.0，作者回顾这套为新游戏省去重复搭建基础框架而做的工具如何扩展到桌面之外。",
+  "en_title": "LevyeKit v0.6.0 — Beyond the Desktop",
+  "en_oneliner": "LevyeKit reaches v0.6.0 as its author looks back on expanding a toolkit built to avoid rewriting the same foundation for every new game."
+ },
+ "https://dev.to/huutrandev/i-built-voidtalon-a-free-3d-webgl-aerial-dogfight-game-in-your-browser-1kk8": {
+  "zh_title": "我做了 VOIDTALON——一款免费的浏览器 3D WebGL 空战游戏",
+  "zh_oneliner": "开发者发布免费 3D 空战街机游戏 VOIDTALON，可在桌面与移动浏览器直接游玩，无需下载或注册。",
+  "en_title": "I built VOIDTALON — a free 3D WebGL aerial dogfight game in your browser",
+  "en_oneliner": "A developer has released VOIDTALON, a free 3D aerial dogfight arcade game playable directly in desktop and mobile browsers with no download or signup."
+ },
+ "https://dev.to/astromc/planning-a-minecraft-network-what-to-decide-before-the-first-world-is-generated-3mi7": {
+  "zh_title": "规划 Minecraft 服务器网络：生成第一个世界前要决定什么",
+  "zh_oneliner": "文章梳理搭建 Minecraft 服务器网络前需先定的结构决策，以及它们如何影响玩家流动与后续维护。",
+  "en_title": "Planning a Minecraft network: what to decide before the first world is generated",
+  "en_oneliner": "The post lays out the structural decisions to make before building a Minecraft server network, and how they affect player flow and later maintenance."
+ },
+ "https://dev.to/armedrz/designing-fair-play-pvp-why-equal-loadouts-change-how-a-fight-plays-out-2ph8": {
+  "zh_title": "设计公平竞技 PvP：统一配装如何改变战斗体验",
+  "zh_oneliner": "探讨 PvP 服务器取消时长与付费带来的装备优势后，统一配装如何让胜负更取决于瞄准、走位与决策。",
+  "en_title": "Designing fair-play PvP: why equal loadouts change how a fight plays out",
+  "en_oneliner": "An exploration of how equal loadouts, removing gear advantages from playtime or spending, make PvP outcomes hinge more on aim, positioning, and decisions."
+ },
+ "https://dev.to/slickrp/what-makes-classic-gang-rp-work-persistence-consequences-and-a-shared-world-2oab": {
+  "zh_title": "经典黑帮角色扮演为何成立：持久性、后果与共享世界",
+  "zh_oneliner": "分析经典黑帮角色扮演服务器靠持久进度、行为后果与共享世界维持沉浸感的设计要点。",
+  "en_title": "What makes classic gang-RP work: persistence, consequences and a shared world",
+  "en_oneliner": "An analysis of how classic gang roleplay servers sustain immersion through persistent progress, meaningful consequences, and a shared world."
+ },
+ "https://forum.cocos.org/t/topic/178524": {
+  "zh_title": "有时候Pink预览内嵌的浏览器下载的文件缓存无法更新",
+  "zh_oneliner": "Cocos 论坛用户反馈 Pink 预览内嵌浏览器下载的文件缓存无法更新，希望增加清除缓存的按钮。",
+  "en_title": "Sometimes Files Downloaded by the Pink Preview Embedded Browser Cannot Refresh Their Cache",
+  "en_oneliner": "A Cocos forum user reports that files downloaded in the Pink preview embedded browser stay cached and asks for a button to clear that cache."
+ },
+ "https://dev.to/dentakugamenotes/burauzadeyou-berudian-zhuo-gemudentakugameme-noshi-zu-mitoyin-sigimitukujie-shuo-4p83": {
+  "zh_title": "浏览器计算器游戏《dentakugame.me》的机制与隐藏彩蛋解析",
+  "zh_oneliner": "开发者拆解一款伪装成普通计算器的浏览器游戏，介绍其熟悉界面下藏着的玩法与隐藏机关。",
+  "en_title": "How the Browser Calculator Game dentakugame.me Works and Its Hidden Gimmicks",
+  "en_oneliner": "The developer breaks down a browser game disguised as an ordinary calculator, covering the play and hidden tricks beneath its familiar interface."
+ },
+ "http://www.chuapp.com/article/291875.html": {
+  "zh_title": "触乐夜话：从平安果到苹果糖",
+  "zh_oneliner": "触乐夜话借圣诞节聊游戏里的节日版本如何从平安果、苹果糖等元素逐渐转向更泛化的冰雪季主题。",
+  "en_title": "Chuapp Night Talk: From Peace Apples to Candy Apples",
+  "en_oneliner": "Chuapp's night talk uses Christmas to discuss how in-game holiday events are shifting from peace apples and candy apples toward broader winter-season themes."
  }
 }
