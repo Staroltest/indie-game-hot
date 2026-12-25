@@ -74644,5 +74644,41 @@
   "zh_oneliner": "Richard Yot 浓缩梳理从光栅引擎到光线追踪再到全光谱渲染器的演进，帮助开发者理解现代渲染管线背后的技术取舍。",
   "en_title": "How Ray Tracing Works in Blender – 50 Years of Rendering Explained",
   "en_oneliner": "Richard Yot gives a condensed tour from raster engines to ray tracing and full spectral renderers, helping developers understand the trade-offs behind modern rendering pipelines."
+ },
+ "https://www.gameres.com/901204037.html": {
+  "zh_title": "游游多携手《异人之下》游戏开展首发合作，三城主题门店与百家网吧同步开放",
+  "zh_oneliner": "腾讯应用宝游游多与《异人之下》做首发联动，线上活动之外还在沈阳、广州、雄安落地主题门店并覆盖上百家网吧，是观察线下发行触点打法的一个样本。",
+  "en_title": "Youyouduo Teams Up with The Outcast Game for Launch, Opening Themed Stores in Three Cities and 100 Internet Cafes",
+  "en_oneliner": "Tencent's Youyouduo partnered with The Outcast game for its launch, pairing online events with themed stores in Shenyang, Guangzhou and Xiong'an plus coverage across a hundred internet cafes, a useful sample of offline distribution touchpoints."
+ },
+ "https://dev.to/shp518/exactly-one-solution-generating-queens-style-logic-puzzles-in-the-browser-eho": {
+  "zh_title": "唯一解：在浏览器里生成 Queens 式逻辑谜题",
+  "zh_oneliner": "作者拆解如何生成只有一个解、且能靠推理而非猜测解开的放置类谜题棋盘，难点不在渲染，而在唯一性与可推导性的双重保证。",
+  "en_title": "Exactly One Solution: Generating Queens-Style Logic Puzzles in the Browser",
+  "en_oneliner": "The author breaks down how to generate placement-puzzle boards with exactly one solution that players can reach by deduction rather than guessing, where the hard part is guaranteeing both uniqueness and deducibility, not rendering."
+ },
+ "https://dev.to/sergheipogor/losing-is-a-design-choice-rethinking-the-game-over-screen-3f11": {
+  "zh_title": "输也是一种设计选择：重新思考 Game Over 界面",
+  "zh_oneliner": "文章把游戏结束界面看作产品与商业决策，追溯这一惯例的由来，并讨论开发者可以如何重新设计失败时刻。",
+  "en_title": "Losing Is a Design Choice: Rethinking the Game Over Screen",
+  "en_oneliner": "The piece treats the game over screen as a product and business decision, tracing where the convention came from and how developers might redesign the moment of failure."
+ },
+ "https://forum.cocos.org/t/topic/178522": {
+  "zh_title": "悄悄路过",
+  "zh_oneliner": "Cocos 论坛一篇简短帖子，内容为用户留言路过，暂无技术信息。",
+  "en_title": "Just Passing By",
+  "en_oneliner": "A brief Cocos forum post in which a user simply leaves a passing comment, with no technical information."
+ },
+ "https://www.gameres.com/901204036.html": {
+  "zh_title": "0707kf开服表：传奇页游玩家找新服的第一站",
+  "zh_oneliner": "0707kf 开服表汇总传奇、仙侠、三国等页游的新服信息并支持搜索筛选，是页游玩家寻找新服的聚合入口。",
+  "en_title": "0707kf Server Schedule: The First Stop for Legend Browser-Game Players Hunting New Servers",
+  "en_oneliner": "The 0707kf server schedule aggregates new-server listings for Legend, xianxia and Three Kingdoms browser games with search and filtering, serving as a hub for players looking for fresh servers."
+ },
+ "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers": {
+  "zh_title": "社论：祝所有可爱的 Nintendo Life 读者圣诞快乐、节日愉快",
+  "zh_oneliner": "Nintendo Life 编辑部发出的圣诞与节日祝福社论，面向其读者群体致以节日问候。",
+  "en_title": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+  "en_oneliner": "A Christmas and holiday greeting editorial from the Nintendo Life team, addressed to its reader community."
  }
 }
