@@ -75076,5 +75076,59 @@
   "zh_oneliner": "开发者分享其 Roblox 新作的开发日志：用可调角度的物理大炮把玩家发射过浮空岛，取代传统逐块跳台的障碍跑玩法。",
   "en_title": "I Built a Physics Cannon-Launch Obby on Roblox: Obby Cannon Blast! [BETA] (+100% Friend EXP Boost)",
   "en_oneliner": "A devlog for a new Roblox game that replaces slow platform-by-platform jumping with physics cannons you aim to launch across floating sky islands."
+ },
+ "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026": {
+  "zh_title": "RPS 精选盒：Julian 的 2026 年度加选游戏",
+  "zh_oneliner": "Rock Paper Shotgun 编辑 Julian 补选了几款未进入团队降临历推荐的年度游戏，分享他个人的年度偏好。",
+  "en_title": "The RPS Selection Box: Julian's bonus games of the year 2026",
+  "en_oneliner": "Rock Paper Shotgun editor Julian picks a few extra games of the year that missed the team's Advent Calendar list and shares his personal favourites."
+ },
+ "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call": {
+  "zh_title": "《薛定谔的电话》评测（Switch 2）：叙事出色，怪异而沉重",
+  "zh_oneliner": "Nintendo Life 补评这款叙事游戏的 Switch 2 版，称其故事讲述出色，氛围怪异而沉重。",
+  "en_title": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
+  "en_oneliner": "Nintendo Life reviews the Switch 2 version of this narrative game, praising its storytelling and its weird, heavy atmosphere."
+ },
+ "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers": {
+  "zh_title": "我发现迷上 NAS、晚上和周末折腾 Docker 容器，永远不算太晚",
+  "zh_oneliner": "PC Gamer 作者分享今年最喜欢的硬件 Ugreen NASync DXP4800 Pro，以及在家中 NAS 上折腾 Docker 的乐趣。",
+  "en_title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+  "en_oneliner": "A PC Gamer writer shares their favourite hardware of the year, the Ugreen NASync DXP4800 Pro, and the joys of tinkering with Docker on a home NAS."
+ },
+ "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment": {
+  "zh_title": "2026 年，AI 迎来了它的“资本主义下无道德消费”时刻",
+  "zh_oneliner": "PC Gamer 探讨在游戏中避开 AI 越来越难的现实，以及作者仍不愿放弃抵制的态度。",
+  "en_title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+  "en_oneliner": "PC Gamer looks at how avoiding AI in games has become almost impossible, and why the author still refuses to give up resisting it."
+ },
+ "https://dev.to/conflicters_370f6b7ea6f25/synthesizing-psychological-horror-audio-in-0-kb-of-web-audio-api-10-locale-nuxt-4-ssr-on-5cno": {
+  "zh_title": "用 0 KB 音频文件合成心理恐怖音效（附 Cloudflare Workers 上的 10 语言 Nuxt 4 SSR）",
+  "zh_oneliner": "作者为浏览器恐怖游戏用 Web Audio API 实时合成氛围音效，避免加载 MP3 或 OGG 带来的延迟，并分享多语言站点的实现。",
+  "en_title": "Synthesizing Psychological Horror Audio in 0 KB of Web Audio API (+ 10-Locale Nuxt 4 SSR on Cloudflare Workers)",
+  "en_oneliner": "The author synthesizes ambience in real time with the Web Audio API for a browser horror game, avoiding MP3 or OGG loading delays, and shares a multilingual site setup."
+ },
+ "https://dev.to/juliyankelly66/high-ping-lag-spikes-in-windows-1110-games-5-built-in-network-fixes-863": {
+  "zh_title": "Windows 11/10 游戏高延迟与卡顿？5 个系统内置网络修复方法",
+  "zh_oneliner": "文章梳理 Windows 系统默认设置可能造成的游戏延迟尖峰，并给出五种内置的网络修复办法。",
+  "en_title": "High Ping & Lag Spikes in Windows 11/10 Games? 5 Built-In Network Fixes",
+  "en_oneliner": "The article looks at Windows default settings that can cause game lag spikes and offers five built-in network fixes."
+ },
+ "https://dev.to/mzee04/wishcake-blow-out-your-birthday-candles-with-one-real-breath-4069": {
+  "zh_title": "Wishcake：用真实的一口气吹灭生日蜡烛",
+  "zh_oneliner": "这款桌面生日蛋糕游戏不用鼠标和麦克风，而是靠玩家的呼吸与面部动作来吹蜡烛。",
+  "en_title": "Wishcake: blow out your birthday candles with one real breath",
+  "en_oneliner": "This desktop birthday-cake game uses the player's breath and facial movements, not a mouse or microphone, to blow out the candles."
+ },
+ "https://dev.to/toolreel_55/i-built-a-color-matching-game-with-eight-virtual-paints-80a": {
+  "zh_title": "我用八种虚拟颜料做了一款配色游戏",
+  "zh_oneliner": "作者做了一款浏览器配色游戏，玩家凭肉眼调色去匹配目标颜色，并探讨并置对比带来的感知偏差。",
+  "en_title": "I Built a Color Matching Game With Eight Virtual Paints",
+  "en_oneliner": "The author built a browser colour-matching game where players mix paint by eye, and explores how side-by-side comparison shifts perception."
+ },
+ "https://gamedev.net/blogs/entry/2298906-all-gameplay-so-far-compilation": {
+  "zh_title": "迄今全部玩法演示合集",
+  "zh_oneliner": "开发者把至今所有展示片段剪成一段视频，集中呈现多项技能与场景效果。",
+  "en_title": "All Gameplay So Far Compilation",
+  "en_oneliner": "The developer compiled every showcase clip so far into one video, presenting a range of skills and scene effects."
  }
 }
