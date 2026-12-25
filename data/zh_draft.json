@@ -75202,5 +75202,41 @@
   "zh_oneliner": "Kenan Proffitt 的入门教程讲解如何为 2D Grease Pencil 角色搭建骨骼并准备动画。",
   "en_title": "Rigging Grease Pencil Characters in Blender",
   "en_oneliner": "Kenan Proffitt's starter tutorial shows how to build a rig for a 2D Grease Pencil character and prepare it for animation."
+ },
+ "https://dev.to/dlecentral/building-a-length-based-daily-word-trivia-game-with-forgiving-fuzzy-matching-and-client-side-score-4g5b": {
+  "zh_title": "用宽容模糊匹配和客户端成绩海报做一款按长度计分的每日单词问答游戏",
+  "zh_oneliner": "作者分享每日单词问答的设计：答错一个字母也不全盘否定，用模糊匹配判分，并在浏览器端生成可分享的成绩海报。",
+  "en_title": "Building a Length-Based Daily Word Trivia Game with Forgiving Fuzzy Matching and Client-Side Score Posters",
+  "en_oneliner": "A daily word trivia design that forgives one-letter mistakes with fuzzy matching and generates shareable score posters in the browser."
+ },
+ "https://dev.to/smolabuilds/i-directed-ai-built-my-zombie-game-in-one-evening-16l0": {
+  "zh_title": "我来指挥，AI 一晚上做出了我的僵尸游戏",
+  "zh_oneliner": "一位做了二十多年业务系统的开发者，试着只下指令不写代码，看一个人一晚上能把一款僵尸游戏推进到什么程度。",
+  "en_title": "I Directed, AI Built My Zombie Game in One Evening",
+  "en_oneliner": "A developer with over twenty years in business software tests how far one person can get in an evening by directing AI instead of writing the code for a zombie game."
+ },
+ "https://dev.to/andystanly/modeling-25-second-open-ended-trivia-recall-loops-without-leaking-daily-answers-692": {
+  "zh_title": "建模 25 秒开放式问答回忆循环，又不泄露每日答案",
+  "zh_oneliner": "讨论按稀有度计分的每日问答如何在 25 秒限时下安排题目节奏，同时避免客户端把当天答案提前暴露给玩家。",
+  "en_title": "Modeling 25-Second Open-Ended Trivia Recall Loops Without Leaking Daily Answers",
+  "en_oneliner": "How rarity-scored daily trivia can pace 25-second prompts without exposing the day's answers on the client."
+ },
+ "https://dev.to/husband_sk/when-a-player-gets-stuck-tell-them-what-to-do-right-now-27k1": {
+  "zh_title": "玩家卡住时，直接告诉他现在该做什么",
+  "zh_oneliner": "独立开发者复盘武侠放置 RPG《Murim Gaeup》1.5.0 的小改动：玩家撞墙时给出明确的下一步提示，比让其自己摸索更有效。",
+  "en_title": "When a player gets stuck, tell them what to do right now",
+  "en_oneliner": "The solo developer of martial-arts idle RPG Murim Gaeup explains why version 1.5.0 tells stuck players exactly what to do next instead of leaving them to guess."
+ },
+ "https://dev.to/claravance/stop-playing-ambiguous-daily-sudoku-bitmask-verification-in-js-1ag3": {
+  "zh_title": "别再玩有歧义的每日数独：用 JS 位掩码验证唯一解",
+  "zh_oneliner": "介绍 TileClue 这类确定性客户端引擎：以 UTC 日期为种子生成题目，并用 9 位位掩码证明每道数独只有一个解。",
+  "en_title": "Stop Playing Ambiguous Daily Sudoku: Bitmask Verification in JS",
+  "en_oneliner": "TileClue-style deterministic client engines seed puzzles by UTC date and use 9-bit bitmasks to prove each Sudoku has a single solution."
+ },
+ "https://dev.to/flikgai/how-joltarcade-built-12-ai-games-with-claude-a-prompt-and-play-pipeline-5ll": {
+  "zh_title": "JoltArcade 如何用 Claude 做出 12 款 AI 游戏：提示即玩流水线",
+  "zh_oneliner": "JoltArcade 已上线 12 款用 Claude 制作、可在浏览器游玩的原创游戏，涵盖体育、单词、问答、数字与动作，展示一套可重复的提示词生产流程。",
+  "en_title": "How JoltArcade Built 12 AI Games With Claude: A Prompt-and-Play Pipeline",
+  "en_oneliner": "JoltArcade has shipped 12 original Claude-built browser games across sports, word, trivia, numbers and action, showing a repeatable prompt-driven pipeline."
  }
 }
