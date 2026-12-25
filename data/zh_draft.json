@@ -74950,5 +74950,59 @@
   "zh_oneliner": "这是为 Presage SmartSpectra SDK 挑战赛做的参赛作品，玩家靠呼吸节奏驱动一台发条时间机器，在桥梁垮塌、锅炉濒临过载的场景里把时间往回拨来解谜。",
   "en_title": "One Breath Back: a 3D clockwork time-puzzle you steer with your breath",
   "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this entry has players drive a clockwork time machine with their breathing, rewinding scenes of a fallen bridge and an overloading boiler to solve its puzzles."
+ },
+ "https://gameworldobserver.com/2026/12/25/the-creators-of-the-failed-thick-as-thieves-have-released-the-games-source-code": {
+  "zh_title": "失利作品 Thick As Thieves 的创作者公开了游戏源码",
+  "zh_oneliner": "OtherSide Entertainment 在结束这款潜行动作游戏的开发后公开源码，希望社区能延续它的生命，对想研究潜行系统实现的开发者是一份可直接翻看的素材。",
+  "en_title": "The creators of the failed Thick As Thieves have released the game’s source code",
+  "en_oneliner": "OtherSide Entertainment has open-sourced its stealth action game after wrapping up development, hoping the community will carry it forward — a hands-on reference for developers studying stealth systems."
+ },
+ "https://dev.to/fancy39_9841cbc02f99f729c/i-sorted-44718-yu-gi-oh-printings-by-rarity-40-are-common-and-the-rest-is-a-foil-taxonomy-5fla": {
+  "zh_title": "我按稀有度整理了 44,718 个游戏王卡牌印刷版本，四成是普通卡，其余是闪卡分类学",
+  "zh_oneliner": "作者用数据拆解游戏王卡牌的稀有度分布与闪面工艺分类，对做卡牌游戏稀有度体系和收藏品设计的开发者有参考价值。",
+  "en_title": "I sorted 44,718 Yu-Gi-Oh! printings by rarity. 40% are Common, and the rest is a foil taxonomy",
+  "en_oneliner": "A data-driven breakdown of Yu-Gi-Oh! rarity distribution and foil treatments, useful reference for developers designing card rarity systems and collectibles."
+ },
+ "https://dev.to/tnaruto/one-rust-core-7-engines-shipping-2d-motion-blending-in-spritestudio-33o8": {
+  "zh_title": "一个 Rust 核心、7 个引擎：在 SpriteStudio 中落地 2D 动作混合",
+  "zh_oneliner": "作者分享如何用单一 Rust 运行时核心为多个引擎统一实现 2D 动画混合功能，跨引擎工具链维护者可借鉴这种架构取舍。",
+  "en_title": "One Rust Core, 7 Engines: Shipping 2D Motion Blending in SpriteStudio",
+  "en_oneliner": "How a single Rust runtime core delivered 2D motion blending across multiple engines, a useful architecture case for cross-engine tool maintainers."
+ },
+ "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2": {
+  "zh_title": "PC Gamer 硬件奖：2026 年最佳 PC 手柄是 GameSir Nova Lite 2",
+  "zh_oneliner": "一款平价手柄拿下年度最佳，提醒开发者做手柄适配时别只盯着旗舰型号，玩家手里的平价设备同样值得兼容测试。",
+  "en_title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
+  "en_oneliner": "A budget controller taking the yearly crown is a reminder for developers to include affordable gamepads, not just flagships, in compatibility testing."
+ },
+ "https://forum.cocos.org/t/topic/178525": {
+  "zh_title": "女开发花了近200大洋做了个这，大家看值吗",
+  "zh_oneliner": "一位开发者用两天时间仿做热门小游戏并分享 AI 工具成本与回本疑问，是独立开发者评估 AI 辅助开发投入的真实样本。",
+  "en_title": "A developer spent nearly 200 yuan making this — was it worth it?",
+  "en_oneliner": "A developer recreated a trending mini-game in two days and shared her AI tooling costs, a real-world sample for indies weighing AI-assisted development spend."
+ },
+ "https://dev.to/duomika/i-built-12-free-zero-ad-60-second-coding-ai-games-regex-sniper-sqli-waf-flexbox-architect--2pnj": {
+  "zh_title": "我做了 12 款免费、无广告的 60 秒编程与 AI 小游戏",
+  "zh_oneliner": "作者用几天时间批量做出可即点即玩的编程主题小游戏合集，展示了小体量网页游戏快速验证玩法的低成本打法。",
+  "en_title": "I Built 12 Free, Zero-Ad 60-Second Coding & AI Games (Regex Sniper, SQLi WAF, Flexbox Architect & Big-O Arena)",
+  "en_oneliner": "A collection of instantly playable coding mini-games built in days, showing a low-cost way to prototype small web game ideas quickly."
+ },
+ "https://dev.to/corestrap/roblox-fast-flags-explained-how-local-configuration-overrides-work-4mll": {
+  "zh_title": "Roblox Fast Flags 详解：本地配置覆盖如何工作",
+  "zh_oneliner": "文章拆解 Roblox 引擎内部配置项 Fast Flags 的本地覆盖机制，Roblox 平台开发者可借此理解引擎开关的调试方式。",
+  "en_title": "Roblox Fast Flags Explained: How Local Configuration Overrides Work",
+  "en_oneliner": "A breakdown of how Roblox's internal Fast Flags configuration overrides work locally, helpful for platform developers debugging engine switches."
+ },
+ "https://dev.to/lhiro/building-a-3d-endoscopic-ear-canal-in-threejs-seamless-procedural-skin-92-instancedmesh-hairs-2imk": {
+  "zh_title": "用 Three.js 构建 3D 内窥镜耳道：无缝程序化皮肤、92 根实例化毛发与双耳音频",
+  "zh_oneliner": "作者分享在浏览器里用程序化纹理、实例化渲染和零素材音频做 3D 小游戏的技术细节，WebGL 开发者可参考其性能取舍。",
+  "en_title": "Building a 3D Endoscopic Ear Canal in Three.js: Seamless Procedural Skin, 92 InstancedMesh Hairs, and Binaural Web Audio ASMR",
+  "en_oneliner": "Technical notes on building a browser 3D game with procedural textures, instancing and zero-asset audio, a handy performance reference for WebGL developers."
+ },
+ "https://www.blendernation.com/2026/12/25/holiday-cookies-tutorial": {
+  "zh_title": "节日饼干教程",
+  "zh_oneliner": "用 Blender 建模技巧加物理模拟做一盘节日主题饼干，适合独立开发者练习食物类道具的快速建模流程。",
+  "en_title": "Holiday Cookies Tutorial",
+  "en_oneliner": "Modeling tricks plus physics simulation in Blender to build a holiday cookie plate, good practice for fast food-prop modeling workflows."
  }
 }
