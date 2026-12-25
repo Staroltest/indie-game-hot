@@ -75364,5 +75364,35 @@
   "zh_oneliner": "PC Gamer 汇总了节礼日期间值得关注的 PC 游戏装备折扣，供玩家年末选购参考。",
   "en_title": "Boxing Day PC gaming deals 2026",
   "en_oneliner": "PC Gamer rounds up notable Boxing Day discounts on PC gaming gear for end-of-year shoppers."
+ },
+ "https://dev.to/almighty3d/fixing-non-t-pose-quadruped-auto-rigging-pbr-texturing-and-blend-exports-for-indie-3d-games-11hp": {
+  "zh_title": "修复非 T-Pose 与四足动物自动绑定、PBR 贴图和 .blend 导出问题，面向独立 3D 游戏",
+  "zh_oneliner": "针对 Mixamo 拒绝非标准姿势角色等常见卡点，梳理自动绑定、PBR 材质与 Blender 导出到主流引擎的排查办法。",
+  "en_title": "Fixing Non-T-Pose & Quadruped Auto-Rigging, PBR Texturing, and .blend Exports for Indie 3D Games",
+  "en_oneliner": "A troubleshooting guide for auto-rigging, PBR materials and Blender exports to major engines when tools like Mixamo reject non-standard character poses."
+ },
+ "https://dev.to/ashraf_badawy/how-to-build-procedural-fireworks-trauma-camera-shake-gold-shimmer-shaders-in-godot-4-unity-6-3p89": {
+  "zh_title": "在 Godot 4 与 Unity 6 中制作程序化烟花、受击镜头震动与金色微光着色器",
+  "zh_oneliner": "用少量着色器与脚本代码实现庆典烟花、镜头震动和金属光泽 UI，为成就与奖励时刻增添打击感。",
+  "en_title": "How to Build Procedural Fireworks, Trauma Camera Shake & Gold Shimmer Shaders in Godot 4 & Unity 6",
+  "en_oneliner": "A compact shader and scripting walkthrough for celebration fireworks, camera shake and metallic UI shimmer that add juice to reward moments."
+ },
+ "https://dev.to/ashraf_badawy/how-to-build-a-4-season-16x16-cozy-town-in-godot-4-unity-6-with-free-112-tile-starter-pack-17g2": {
+  "zh_title": "在 Godot 4 与 Unity 6 中搭建四季 16x16 温馨小镇（附免费 112 块图块入门包）",
+  "zh_oneliner": "通过动态季节调色让同一座俯视角小镇在春日、秋暮与夜景之间切换，并附一套可直接上手的图块素材。",
+  "en_title": "How to Build a 4-Season 16x16 Cozy Town in Godot 4 & Unity 6 (With Free 112-Tile Starter Pack)",
+  "en_oneliner": "A guide to dynamic seasonal palettes that shift one top-down town between spring, autumn and night moods, with a starter tile set included."
+ },
+ "https://dev.to/benedictsoto/windows-games-on-mac-guide-how-to-play-windows-games-on-a-mac-in-2026-2n6f": {
+  "zh_title": "Mac 上玩 Windows 游戏指南：2026 年如何在 Mac 上运行 Windows 游戏",
+  "zh_oneliner": "盘点 Apple 芯片 Mac 上借助成熟转译层运行 Windows 游戏的现行方案，告别双系统重启的老办法。",
+  "en_title": "Windows Games on Mac Guide: How to Play Windows Games on a Mac in 2026",
+  "en_oneliner": "An overview of current translation-layer options for running Windows games on Apple silicon Macs without rebooting into a second system."
+ },
+ "https://dev.to/merutolabs/why-unity-6-readwrite-textures-silently-double-your-vram-free-1-file-c-editor-scanner-o5m": {
+  "zh_title": "为什么 Unity 6 的 Read/Write 纹理会悄悄让显存翻倍（附免费单文件 C# 编辑器扫描工具）",
+  "zh_oneliner": "指出纹理导入设置中两个默认勾选项是内存超支的常见元凶，并提供一个单文件编辑器工具来批量排查。",
+  "en_title": "Why Unity 6 Read/Write Textures Silently Double Your VRAM (Free 1-File C# Editor Scanner)",
+  "en_oneliner": "A look at two default texture import settings that quietly inflate memory use, plus a single-file editor tool to scan a project for them."
  }
 }
