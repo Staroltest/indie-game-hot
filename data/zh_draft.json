@@ -74230,5 +74230,17 @@
   "zh_oneliner": "开发者受侄女玩彩色磁力积木拼搭世界的启发，只用原生 HTML、CSS 与 JavaScript 做了一款适合 iPad 触控的 3D 网页积木游戏。",
   "en_title": "Turning My Nieces' Favorite Magnetic Blocks into an iPad-Friendly 3D Web Game (Plain HTML, CSS & JS)",
   "en_oneliner": "Inspired by watching their nieces build worlds from colorful magnetic blocks, a developer built an iPad-friendly 3D web block game using only plain HTML, CSS, and JavaScript."
+ },
+ "https://www.gcores.com/articles/223953": {
+  "zh_title": "白金工作室暂停Project G.G.开发",
+  "zh_oneliner": "白金工作室确认已暂停 Project G.G. 的开发，称项目并未彻底放弃但暂无重启计划，开发者可借此观察大型新 IP 在流程与规模上的取舍。",
+  "en_title": "PlatinumGames Pauses Development on Project G.G.",
+  "en_oneliner": "PlatinumGames has confirmed that development on Project G.G. is paused, saying the project is not fully abandoned but has no restart plan yet, a case developers can study for process and scope trade-offs on large new IPs."
+ },
+ "https://gamedev.net/blogs/entry/2298901-rome-war-of-empires-major-update-6-languages-4-civilizations-tuned-150v150-3d-browser-battles": {
+  "zh_title": "《Rome: War of Empires》大更新：新增 6 种语言与 4 个文明，优化 150v150 浏览器 3D 对战",
+  "zh_oneliner": "这款免下载的浏览器实时 3D 古代策略游戏推出大更新，扩展语言与文明并调校大规模对战，适合关注 Web 游戏性能与多人同步的开发者参考。",
+  "en_title": "Rome: War of Empires — Major Update: 6 Languages, 4 Civilizations & Tuned 150v150 3D Browser Battles",
+  "en_oneliner": "The no-download, real-time 3D ancient strategy game for browsers has shipped a major update expanding languages and civilizations and tuning large-scale battles, a useful reference for developers interested in web game performance and multiplayer sync."
  }
 }
