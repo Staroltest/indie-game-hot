@@ -75472,5 +75472,23 @@
   "zh_oneliner": "文章提醒双人合作冒险远不止多加一个角色，谜题设计与镜头方案等关键决策应在开发早期就明确下来。",
   "en_title": "Scoping a Co-Op Adventure Game: Puzzle and Camera Decisions to Lock Early",
   "en_oneliner": "The article warns that a two-player co-op adventure is far more than adding a second character, and that key decisions on puzzle design and camera approach should be locked down early in development."
+ },
+ "https://dev.to/_9848c5582063b42abecb7/nova-drift-when-a-shield-break-becomes-part-of-your-build-5fl7": {
+  "zh_title": "Nova Drift：当护盾破碎成为构筑的一部分",
+  "zh_oneliner": "拆解 Nova Drift 如何用几项升级把护盾破碎从失误惩罚变成主动打法，为 roguelite 构筑设计提供可借鉴的思路",
+  "en_title": "Nova Drift: When a Shield Break Becomes Part of Your Build",
+  "en_oneliner": "A breakdown of how Nova Drift uses a few upgrades to turn a shield break from a punishment for mistakes into a deliberate playstyle, with takeaways for roguelite build design"
+ },
+ "https://dev.to/miruko_miruko/how-i-built-real-time-living-water-weapons-with-swimming-koi-in-unreal-engine-59-unity-6-urp-2cdk": {
+  "zh_title": "我如何在 Unreal Engine 5.9 与 Unity 6 URP 中做出带游动锦鲤的实时活水武器",
+  "zh_oneliner": "作者分享 Koi Tide 四件活水武器的实现过程，在折扇与油纸伞中实时模拟游动跃出的锦鲤，横跨 Unreal 与 Unity 两套渲染管线",
+  "en_title": "How I Built Real-Time Living Water Weapons with Swimming Koi in Unreal Engine 5.9 & Unity 6 URP",
+  "en_oneliner": "The author walks through building Koi Tide's four living-water weapons, simulating koi swimming and leaping in real time inside a folding fan and a parasol across both Unreal and Unity pipelines"
+ },
+ "https://dev.to/benedictsoto/windows-games-on-mac-guide-play-pc-titles-on-apple-silicon-without-dual-booting-5250": {
+  "zh_title": "Mac 玩 Windows 游戏指南：在 Apple Silicon 上免双系统运行 PC 游戏",
+  "zh_oneliner": "梳理 Apple Silicon 上运行 Windows 游戏的现有方案，不再依赖 Boot Camp 双系统分区与重启切换",
+  "en_title": "Windows Games on Mac Guide: Play PC Titles on Apple Silicon Without Dual-Booting",
+  "en_oneliner": "A rundown of the current options for running Windows games on Apple Silicon, without Boot Camp partitions or rebooting to switch systems"
  }
 }
