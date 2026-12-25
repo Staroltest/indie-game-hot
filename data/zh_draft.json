@@ -75004,5 +75004,29 @@
   "zh_oneliner": "用 Blender 建模技巧加物理模拟做一盘节日主题饼干，适合独立开发者练习食物类道具的快速建模流程。",
   "en_title": "Holiday Cookies Tutorial",
   "en_oneliner": "Modeling tricks plus physics simulation in Blender to build a holiday cookie plate, good practice for fast food-prop modeling workflows."
+ },
+ "https://dev.to/egyphs/show-dev-webtopia-a-game-for-practising-html-css-and-javascript-4p0k": {
+  "zh_title": "Show DEV：Webtopia——一款练习 HTML、CSS 与 JavaScript 的游戏",
+  "zh_oneliner": "作者介绍了一款安卓游戏 Webtopia，玩家要依次闯过 HTML、CSS 和 JavaScript 三座神殿，靠亲手写出题目要求的代码来过关。",
+  "en_title": "Show DEV: Webtopia, a game for practising HTML, CSS and JavaScript",
+  "en_oneliner": "The author introduces Webtopia, an Android game where players clear HTML, CSS and JavaScript temples by writing the code each challenge asks for."
+ },
+ "https://dev.to/triplestonegroup/building-one-million-humans-and-dont-be-greedy-two-small-sites-26-30-languages-21h6": {
+  "zh_title": "做 ONE MILLION HUMANS 与 DON'T BE GREEDY：两个小站，本地化到 26-30 种语言",
+  "zh_oneliner": "Triple Stone Group 的作者分享了两个体量很小却做了远超其规模本地化的小网站，语言版本多达 26 到 30 种。",
+  "en_title": "Building ONE MILLION HUMANS and DON'T BE GREEDY: two small sites, 26-30 languages",
+  "en_oneliner": "An author at Triple Stone Group shares two small, focused websites localized far beyond what their size would suggest, into 26 to 30 languages."
+ },
+ "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj": {
+  "zh_title": "《The Third Cup》：定格动画熬夜赶工 vs 期末第三章",
+  "zh_oneliner": "作者一边逐帧打磨 2.5D 定格森林动画熬夜赶工，一边应付大二期末复习的第三章，记录了开发与学业两头烧的日常。",
+  "en_title": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
+  "en_oneliner": "The author pulls all-nighters tuning a 2.5D stop-motion forest animation frame by frame while trying to survive chapter three of sophomore finals review."
+ },
+ "https://dev.to/jiuranya/replacing-scissor-cuts-with-grid-safe-mesh-reshaping-in-a-threejs-browser-puzzle-14f3": {
+  "zh_title": "用网格安全的网格重塑替代剪刀切割：一个 Three.js 浏览器谜题的做法",
+  "zh_oneliner": "为 3D 空间浏览器谜题 Utopia Mode 开发时，团队把剪刀切片换成了更温和的玩法：用木槌敲打不规则木块，把它们重塑进 4x4 网格。",
+  "en_title": "Replacing Scissor Cuts with Grid-Safe Mesh Reshaping in a Three.js Browser Puzzle",
+  "en_oneliner": "For the 3D spatial browser puzzle Utopia Mode, the team replaced scissor slicing with tapping irregular wooden blocks with a mallet to reshape them into a 4x4 grid."
  }
 }
