@@ -75418,5 +75418,29 @@
   "zh_oneliner": "实测对比显示，低延迟直连路径的丢包率远高于中继，玩家会出现频繁回弹，说明联机选路不能只看 ping 值。",
   "en_title": "64-Tick UDP Playout Loss: A 44 ms Direct Path Drops 6.71% While a 60 ms Relay Drops 0.10%",
   "en_oneliner": "Measurements show a lower-latency direct path losing far more packets than a relay and causing rubber-banding, so multiplayer routing cannot rely on ping alone."
+ },
+ "https://dev.to/zesbcogjmqyw/malinguo-structured-ai-mahjong-training-across-13-regional-rulesets-and-a-five-dimension-skill-ko0": {
+  "zh_title": "Malinguo：覆盖 13 种地方规则与五维技能模型的结构化 AI 麻将训练",
+  "zh_oneliner": "一款由 KoiMind 引擎驱动的麻将训练应用，以结构化练习替代手写启发式规则，帮助玩家按不同地方规则提升决策能力。",
+  "en_title": "Malinguo: Structured AI Mahjong Training Across 13 Regional Rulesets and a Five-Dimension Skill Model",
+  "en_oneliner": "A mahjong training app powered by the KoiMind engine that replaces hand-written heuristics with structured practice, helping players improve decision-making across regional rulesets."
+ },
+ "https://dev.to/zesbcogjmqyw/koimind-deterministic-rule-computation-and-layered-ai-reasoning-for-multi-ruleset-mahjong-1ng": {
+  "zh_title": "KoiMind：面向多规则麻将的确定性规则计算与分层 AI 推理",
+  "zh_oneliner": "一套多规则麻将 AI 架构，将规则判定与分层推理拆开处理，为不同地方玩法提供可复用的智能对手与训练基础。",
+  "en_title": "KoiMind: Deterministic Rule Computation and Layered AI Reasoning for Multi-Ruleset Mahjong",
+  "en_oneliner": "A multi-ruleset mahjong AI architecture that separates rule adjudication from layered reasoning, providing a reusable foundation for smart opponents and training across regional variants."
+ },
+ "https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941": {
+  "zh_title": "用 BFS 穷举每个标准步数：645,120 个局面教会我的翻旗谜题经验",
+  "zh_oneliner": "作者对一款翻旗谜题的全部局面做广度优先搜索，验证每关的最优步数，并分享穷举分析对关卡设计的启发。",
+  "en_title": "Checking every par with BFS: what 645,120 positions taught me about a flag-flipping puzzle",
+  "en_oneliner": "The author runs breadth-first search over every position of a flag-flipping puzzle to verify each level's optimal move count, sharing what exhaustive analysis teaches about level design."
+ },
+ "https://dev.to/minhaiamepassou/counting-steps-stops-while-true-it-doesnt-stop-sumrange109-3m7n": {
+  "zh_title": "数步数能拦住 while True，却拦不住 sum(range(10**9))",
+  "zh_oneliner": "一篇文章剖析用步数限制沙箱代码的盲区，指出单条表达式也能造成巨额计算，并给出实测数据与应对思路。",
+  "en_title": "Counting steps stops \"while True\". It doesn't stop sum(range(10**9))",
+  "en_oneliner": "An article dissects the blind spot of step-counting limits for sandboxed code, showing how a single expression can still trigger enormous computation, with measured data and mitigation ideas."
  }
 }
