@@ -74596,5 +74596,35 @@
   "zh_oneliner": "文章拆解给重型 HTML5/WebGL 游戏配静态攻略站时的性能陷阱，重点是别让视频嵌入、统计和多语言脚本压垮游戏 iframe。",
   "en_title": "Building a Zero-Bloat Astro 5 Companion Hub for a 2D Physics Destruction Sandbox (and .wmod Modding)",
   "en_oneliner": "A breakdown of the performance traps in wrapping a heavy HTML5/WebGL game in a static guide site, keeping embeds, analytics and scripts from crushing the game iframe."
+ },
+ "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026": {
+  "zh_title": "节日期间我们打算玩什么——“实在太有意思，没法忽略”",
+  "zh_oneliner": "Eurogamer 编辑团队在圣诞特辑里各自分享假期想玩的游戏，既有每年重温的舒适之选，也有一直积压待玩的作品，可作独立开发者观察玩家节日口味的参考。",
+  "en_title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+  "en_oneliner": "In a Christmas special, the Eurogamer team shares the games they hope to play over the holidays, from annual comfort picks to long-backlogged titles, offering indie developers a glimpse of festive player tastes."
+ },
+ "https://dev.to/andy_andy/vale-free-drive-pick-a-car-and-take-the-long-way-through-the-forest-3lhl": {
+  "zh_title": "《Vale Free Drive》：挑一辆车，绕远路穿过森林",
+  "zh_oneliner": "这款可在浏览器免费游玩的 3D 驾驶游戏让玩家在三辆车中任选其一，沿山谷公路、通往锯木厂的土路或山间弯道自由行驶。",
+  "en_title": "Vale Free Drive: Pick a Car and Take the Long Way Through the Forest",
+  "en_oneliner": "This free browser-based 3D driving game lets players choose one of three cars and roam a valley loop, a dirt road to a sawmill, or winding mountain bends."
+ },
+ "https://dev.to/showayzun/how-an-ai-pipeline-ships-solver-verified-puzzle-games-5g9p": {
+  "zh_title": "AI 流水线如何交付经求解器验证的益智游戏",
+  "zh_oneliner": "作者用全自动 AI 流水线做实验，逐关验证益智游戏确实可解，目前已交付六款游戏但收入为零，并坦承分享了整套流程与真实数据。",
+  "en_title": "How an AI pipeline ships solver-verified puzzle games",
+  "en_oneliner": "The author experiments with a fully automated AI pipeline that verifies each puzzle level is provably solvable, having shipped six games with zero revenue so far and sharing the process and honest numbers."
+ },
+ "https://www.gameres.com/901204032.html": {
+  "zh_title": "瀚海狂沙，双旦剪彩！《远征OL》12月25日争霸赛新区盛大开启！",
+  "zh_oneliner": "《远征OL》12月25日开放“流沙”争霸赛新区，主打荒漠题材三人小队竞技与双端互通，并配合双旦活动推出首周多倍奖励等福利。",
+  "en_title": "Expedition OL Opens Its Dec 25 Competitive Server with a Desert-Themed Launch",
+  "en_oneliner": "Expedition OL opens its new competitive server on December 25, featuring desert-themed three-player squad battles, cross-platform play, and holiday bonuses with multiplied first-week rewards."
+ },
+ "https://www.gameres.com/901204031.html": {
+  "zh_title": "《无限大》在 TapTap 独家开启线下试玩招募，1月10日上海见",
+  "zh_oneliner": "网易都市开放世界 RPG《无限大》将在全球上线前于1月10日在上海举办 TapTap 独家移动端线下试玩，报名截至2027年1月5日。",
+  "en_title": "NetEase Urban Open-World RPG Opens TapTap-Exclusive Offline Playtest Signups for Jan 10 in Shanghai",
+  "en_oneliner": "Ahead of its global launch, NetEase's urban open-world RPG will hold a TapTap-exclusive mobile offline playtest in Shanghai on January 10, with signups open until January 5, 2027."
  }
 }
