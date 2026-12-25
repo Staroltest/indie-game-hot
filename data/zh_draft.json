@@ -74200,5 +74200,35 @@
   "zh_oneliner": "indienova 汇总 12 月 14 日至 20 日 itch.io 上值得一试的新独立游戏上半部分，方便开发者快速浏览同行新作。",
   "en_title": "itch weekly game roundup: December 14-20 (part 1)",
   "en_oneliner": "indienova rounds up the first half of notable new indie games on itch.io from December 14 to 20, a quick way for developers to browse peers' latest work."
+ },
+ "https://www.gcores.com/articles/223958": {
+  "zh_title": "《牧场物语来吧！风之繁华市集》销量突破一百万",
+  "zh_oneliner": "Marvelous 宣布《牧场物语 来吧！风之繁华集市》全球累计出货量突破 100 万套，这款 2008 年原作的重制版延续了亲手把牧场收获带到集市售卖的玩法，并在画面与体验上全面升级。",
+  "en_title": "Story of Seasons: Grand Bazaar sales pass one million copies",
+  "en_oneliner": "Marvelous announced that Story of Seasons: Grand Bazaar has shipped over one million copies worldwide, with the remake of the 2008 original keeping its sell-your-harvest-at-the-bazaar gameplay while upgrading the visuals and overall experience."
+ },
+ "https://dev.to/brianna__555_9a69b0af3cbe/i-shipped-my-first-android-game-memory-match-is-live-on-google-play-3kp8": {
+  "zh_title": "我上架了第一款安卓游戏：Memory Match 已登陆 Google Play",
+  "zh_oneliner": "开发者分享首款安卓卡牌游戏 Memory Match 上架 Google Play 的经历，游戏包含 1500 个关卡、季节主题、可装扮的头像与可喂养打扮的宠物。",
+  "en_title": "I shipped my first Android game: Memory Match is live on Google Play",
+  "en_oneliner": "A developer shares the launch of their first Android card game, Memory Match, on Google Play, featuring 1,500 levels, seasonal themes, a dress-up avatar, and pets you can feed and outfit."
+ },
+ "https://dev.to/cybermax/roblox-sledding-games-4-free-sled-games-compared-hkm": {
+  "zh_title": "Roblox 雪橇游戏：4 款免费雪橇游戏对比",
+  "zh_oneliner": "文章对比了 4 款免费 Roblox 雪橇游戏，涵盖竞速滑行、自建雪橇与障碍赛道等不同玩法。",
+  "en_title": "Roblox sledding games: 4 free sled games compared",
+  "en_oneliner": "A comparison of four free Roblox sledding games covering downhill racing, building your own sled, and obstacle-course sledding."
+ },
+ "https://dev.to/seoulsmith/20000-parts-per-chunk-rendering-a-haystack-on-phones-54k5": {
+  "zh_title": "每区块 20000 个部件：在手机上渲染一座草垛",
+  "zh_oneliner": "开发者拆解 Roblox 游戏 One Haystack 如何在手机上渲染填满屏幕的共享草垛，单区块多达 20000 个部件，玩家要在其中翻找一根针。",
+  "en_title": "20,000 Parts per chunk: rendering a haystack on phones",
+  "en_oneliner": "A developer breaks down how the Roblox game One Haystack renders a screen-filling shared haystack on phones at 20,000 parts per chunk while players dig through it for a single needle."
+ },
+ "https://dev.to/nadinev/turning-my-nieces-favorite-magnetic-blocks-into-an-ipad-friendly-3d-web-game-plain-html-css-js-35en": {
+  "zh_title": "把侄女最爱的磁力积木做成适合 iPad 的 3D 网页游戏（纯 HTML、CSS 与 JS）",
+  "zh_oneliner": "开发者受侄女玩彩色磁力积木拼搭世界的启发，只用原生 HTML、CSS 与 JavaScript 做了一款适合 iPad 触控的 3D 网页积木游戏。",
+  "en_title": "Turning My Nieces' Favorite Magnetic Blocks into an iPad-Friendly 3D Web Game (Plain HTML, CSS & JS)",
+  "en_oneliner": "Inspired by watching their nieces build worlds from colorful magnetic blocks, a developer built an iPad-friendly 3D web block game using only plain HTML, CSS, and JavaScript."
  }
 }
