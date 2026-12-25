@@ -74704,5 +74704,29 @@
   "zh_oneliner": "从时长、形式与提交规则对比 Trijam、Gamedev.js Jam、js13kGames 和 Game Off，并用同一创意演示四种取向。",
   "en_title": "Which web game jam should I enter?",
   "en_oneliner": "A comparison of Trijam, Gamedev.js Jam, js13kGames and Game Off by duration, format and submission rules, illustrated with four takes on one game idea."
+ },
+ "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026": {
+  "zh_title": "RPS 2026 圣诞拉炮第一弹",
+  "zh_oneliner": "Rock Paper Shotgun 的年度圣诞玩笑栏目开篇，编辑部在节日前后凑出一则节日笑话。",
+  "en_title": "The first RPS Christmas Cracker 2026",
+  "en_oneliner": "The opening entry in Rock Paper Shotgun's annual Christmas joke series, with the team pulling together a festive gag for the holidays."
+ },
+ "https://dev.to/bieber_justin/how-we-stream-a-3d-tab-target-mmorpg-directly-in-desktop-and-ios-safari-with-webgl2-wasm-zero-575h": {
+  "zh_title": "用 WebGL2 与 WASM 把 3D Tab 选中式 MMORPG 直接流式跑进桌面与 iOS Safari（零下载）",
+  "zh_oneliner": "Multiverse: Astral Era 团队复盘如何让带组队副本与 40 人世界 Boss 的持久化 3D MMORPG 在普通浏览器标签页里免安装运行，并分享跨平台上线中真正有效的浏览器工程做法。",
+  "en_title": "How We Stream a 3D Tab-Target MMORPG Directly in Desktop and iOS Safari with WebGL2 & WASM (Zero Download)",
+  "en_oneliner": "The Multiverse: Astral Era team explains how its persistent 3D MMORPG, with group dungeons and 40-player world bosses, runs install-free in an ordinary browser tab, and shares the browser engineering that worked across platforms in production."
+ },
+ "https://dev.to/dillon9games/testing-an-ice-sliding-puzzle-bfs-edges-should-match-player-moves-3ilb": {
+  "zh_title": "测试冰面滑行解谜：BFS 的边应与玩家的操作一致",
+  "zh_oneliner": "以 Python 与 Tkinter 原型 FROSTLINE 为例说明，求解器若按相邻格子建图会算错步数，图的边必须对应一次按键滑行到停点的真实操作。",
+  "en_title": "Testing an ice-sliding puzzle: BFS edges should match player moves",
+  "en_oneliner": "Using the Python and Tkinter prototype FROSTLINE as an example, this shows why a solver that builds its graph from adjacent cells miscounts moves, and why each edge must match one key press that slides the player to a stop."
+ },
+ "https://www.gcores.com/radios/223970": {
+  "zh_title": "在QQ群里搬波澜壮阔的屎，在现实里茫然无措地快乐，录音笔VOL.856",
+  "zh_oneliner": "机核会员节目《录音笔》第 856 期，记录办公室日常里的闲聊、碎碎念与临时起意的暴言。",
+  "en_title": "Hauling grandiose crap around in a QQ group, happily at a loss in real life — Recorder VOL.856",
+  "en_oneliner": "Episode 856 of Gcores' members-only Recorder, capturing office small talk, ramblings and off-the-cuff outbursts from everyday work life."
  }
 }
