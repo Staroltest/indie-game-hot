@@ -74626,5 +74626,23 @@
   "zh_oneliner": "网易都市开放世界 RPG《无限大》将在全球上线前于1月10日在上海举办 TapTap 独家移动端线下试玩，报名截至2027年1月5日。",
   "en_title": "NetEase Urban Open-World RPG Opens TapTap-Exclusive Offline Playtest Signups for Jan 10 in Shanghai",
   "en_oneliner": "Ahead of its global launch, NetEase's urban open-world RPG will hold a TapTap-exclusive mobile offline playtest in Shanghai on January 10, with signups open until January 5, 2027."
+ },
+ "https://dev.to/markjeff/hands-free-gaming-and-accessibility-an-honest-look-at-playing-without-touching-a-keyboard-4f7j": {
+  "zh_title": "免手操作游戏与无障碍：不用键盘玩游戏的真实体验",
+  "zh_oneliner": "作者用摄像头手势识别做了免费 Chrome 扩展 Hello Hand，探讨浏览器游戏如何靠手掌动作实现免手操作，对考虑无障碍输入方案的开发者有参考价值。",
+  "en_title": "Hands-Free Gaming and Accessibility: An Honest Look at Playing Without Touching a Keyboard",
+  "en_oneliner": "The author built Hello Hand, a free Chrome extension that reads hand gestures through a webcam, exploring how browser games can be played hands-free — a useful reference for developers considering accessible input options."
+ },
+ "https://dev.to/tribgames/how-i-track-daily-mobile-game-rankings-across-5-markets-as-a-static-site-1hj9": {
+  "zh_title": "我如何用静态站追踪 5 个市场的每日手游排行榜",
+  "zh_oneliner": "作者介绍 GamerScroll 的做法，用静态站归档五大市场的 App Store 与 Google Play 每日 Top 200 以及 Steam 在线人数与畅销榜，适合想低成本做竞品监测的独立开发者借鉴。",
+  "en_title": "How I Track Daily Mobile Game Rankings Across 5 Markets as a Static Site",
+  "en_oneliner": "The author explains how GamerScroll archives daily App Store and Google Play Top 200 charts plus Steam concurrent-player and top-seller rankings across five markets as a static site, a low-cost model for competitor tracking."
+ },
+ "https://www.blendernation.com/2026/12/25/how-ray-tracing-works-in-blender-50-years-of-rendering-explained": {
+  "zh_title": "Blender 光线追踪原理：50 年渲染技术演进速览",
+  "zh_oneliner": "Richard Yot 浓缩梳理从光栅引擎到光线追踪再到全光谱渲染器的演进，帮助开发者理解现代渲染管线背后的技术取舍。",
+  "en_title": "How Ray Tracing Works in Blender – 50 Years of Rendering Explained",
+  "en_oneliner": "Richard Yot gives a condensed tour from raster engines to ray tracing and full spectral renderers, helping developers understand the trade-offs behind modern rendering pipelines."
  }
 }
