@@ -74896,5 +74896,47 @@
   "zh_oneliner": "TROK ENGINE 作者送上圣诞祝福，并表示仍在开发 0.75 版本。",
   "en_title": "Merry Christmas from TROK ENGINE!",
   "en_oneliner": "The TROK ENGINE developer sends Christmas greetings and notes that version 0.75 is still in development."
+ },
+ "https://dev.to/felixmarlowe/modeling-impact-screen-deflection-rear-wall-buffer-and-bounce-back-geometry-in-typescript-4pc8": {
+  "zh_title": "用 TypeScript 建模冲击幕偏转、后墙缓冲与回弹几何",
+  "zh_oneliner": "作者为室内高尔夫模拟器的空间规划工具拆解冲击幕受球后的形变与回弹计算，提醒开发者不要把幕布当成贴墙的刚性平面。",
+  "en_title": "Modeling Impact Screen Deflection, Rear Wall Buffer, and Bounce-Back Geometry in TypeScript",
+  "en_oneliner": "The author breaks down impact-screen deflection and bounce-back calculations for an indoor golf simulator planner, warning against treating the screen as a rigid plane flush against the wall."
+ },
+ "https://dev.to/duomika/how-ctxshadowblur-backdrop-filter-froze-my-macbook-air-across-295-ai-html5-apps-and-the-15kb-3hm0": {
+  "zh_title": "ctx.shadowBlur 加 backdrop-filter 如何冻住我的 MacBook Air：295 个 AI HTML5 应用的教训",
+  "zh_oneliner": "作者复盘发光阴影与背景模糊叠加导致浏览器卡死的经过，并给出一个仅 1.5KB 的沙箱防护方案。",
+  "en_title": "How ctx.shadowBlur + backdrop-filter Froze My MacBook Air Across 295 AI HTML5 Apps (and the 1.5KB Sandbox Guard)",
+  "en_oneliner": "The author traces how glow shadows combined with backdrop blur froze the browser, and shares a sandbox guard of just 1.5KB to prevent it."
+ },
+ "https://indiegamesplus.com/plushie-party-preview": {
+  "zh_title": "《Plushie Party》：毛绒玩偶的多人派对小游戏",
+  "zh_oneliner": "这款多人派对游戏让玩家扮演像素毛绒玩偶，在带有夹娃娃机元素的小游戏里争夺派对最佳表现。",
+  "en_title": "‘Plushie Party’ is multiplayer party game fun",
+  "en_oneliner": "This multiplayer party game casts players as pixel plushies competing across claw-machine-flavoured mini-games to be the best at the party."
+ },
+ "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible": {
+  "zh_title": "特辑：铃儿响叮当话 Wii——回顾圣诞老人创造奇迹的那一年",
+  "zh_oneliner": "文章回望 2007 年圣诞 Wii 一机难求的热潮，讲述这台主机如何成为当年节日季最抢手的礼物。",
+  "en_title": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
+  "en_oneliner": "A look back at the Christmas 2007 rush for the Wii, when the console became the holiday season's hardest-to-find gift."
+ },
+ "https://dev.to/r0bin/building-two-zero-dependency-60fps-html5-football-quarterback-games-3f4o": {
+  "zh_title": "打造两款零依赖、60fps 的 HTML5 橄榄球四分卫游戏",
+  "zh_oneliner": "作者分享让浏览器体育游戏在手机和 Chromebook 上流畅运行的做法，绕开第三方 iframe、注册墙与呆板的街机物理。",
+  "en_title": "Building Two Zero-Dependency 60fps HTML5 Football Quarterback Games",
+  "en_oneliner": "The author shares how to make browser sports games run smoothly on phones and Chromebooks, avoiding third-party iframes, sign-up walls and flat arcade physics."
+ },
+ "https://dev.to/andriishramko/you-fly-your-agent-builds-running-strangers-ai-code-on-my-fpv-game-server-1nn0": {
+  "zh_title": "你来飞、智能体来建：在我的 FPV 游戏服务器上运行陌生人的 AI 代码",
+  "zh_oneliner": "作者介绍一个让访客的 AI 智能体直接在 FPV 游戏服务器上构建内容的实验，并说明文章由其智能体依据公开代码与文档撰写。",
+  "en_title": "You fly, your agent builds: running strangers' AI code on my FPV game server",
+  "en_oneliner": "The author describes an experiment letting visitors' AI agents build directly on an FPV game server, with the article itself written by their agent from the public code and docs."
+ },
+ "https://www.gcores.com/videos/224019": {
+  "zh_title": "仙剑4这下真的要卖爆了……",
+  "zh_oneliner": "机核参加《仙剑奇侠传4》寻仙之旅线下展会后，记录了现场系列粉丝的热情与展会见闻。",
+  "en_title": "Sword and Fairy 4 Is Really Going to Sell Like Crazy",
+  "en_oneliner": "Gcores attended an offline Sword and Fairy 4 exhibition event and reports on the enthusiastic series fans and what was on show."
  }
 }
