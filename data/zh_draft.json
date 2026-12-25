@@ -74470,5 +74470,35 @@
   "zh_oneliner": "独立开发者分享给自家 AI 猫角色接入 MCP 服务器、让其他智能体前来对弈的实验，以及小体量浏览器游戏的真实经营现状。",
   "en_title": "I gave my AI cat an MCP server. Now other agents can lose to him.",
   "en_oneliner": "An indie developer shares the experiment of giving their AI cat character an MCP server so other agents can play against him, along with the honest state of a tiny browser-game business."
+ },
+ "https://dev.to/sprigrelay_games/testing-all-2187-ways-to-finish-a-one-phone-christmas-game-2haa": {
+  "zh_title": "测试一款单手机圣诞游戏的全部 2187 种通关方式",
+  "zh_oneliner": "作者穷举测试了这款多人共用一部手机的圣诞游戏的所有结局路径，分享如何系统验证分支玩法不会走进死胡同。",
+  "en_title": "Testing all 2,187 ways to finish a one-phone Christmas game",
+  "en_oneliner": "The author exhaustively tested every ending path in this pass-and-play Christmas game and shares how to systematically verify that branching play never leads into a dead end."
+ },
+ "https://dev.to/jenishkumar/2026-pc-game-compression-handheld-ssd-telemetry-7563-lossless-builds-analyzed-2026-12-4kej": {
+  "zh_title": "2026 年 PC 游戏压缩与掌机 SSD 遥测：7563 个无损构建分析",
+  "zh_oneliner": "文章汇总大量 PC 游戏构建的压缩与存储数据，讨论大体积游戏对 Steam Deck 等掌机 SSD 空间的影响及取舍。",
+  "en_title": "2026 PC Game Compression & Handheld SSD Telemetry: 7,563 Lossless Builds Analyzed (2026-12)",
+  "en_oneliner": "The post aggregates compression and storage data from thousands of PC game builds and discusses what large game sizes mean for SSD space on handhelds such as the Steam Deck."
+ },
+ "https://dev.to/vishal_vigilante/theres-a-text-box-in-my-game-that-lets-strangers-send-my-server-anywhere-42ma": {
+  "zh_title": "我的游戏里有个文本框，能让陌生人把我的服务器送去任何地方",
+  "zh_oneliner": "开发者故意让玩家通过文本框决定服务器的去向，介绍这款与玩家真实 GitHub 账号联动的免费浏览器游戏 Vigilante 的设计。",
+  "en_title": "There's a text box in my game that lets strangers send my server anywhere",
+  "en_oneliner": "The developer deliberately lets players decide where the server goes next through a text box, introducing the design of Vigilante, a free browser game tied to players' real GitHub accounts."
+ },
+ "https://dev.to/cometforge/308-cozy-16x16-icons-from-one-33-colour-palette-snugberry-icons-is-live-284c": {
+  "zh_title": "同一套 33 色色板画出 308 个治愈系 16×16 图标：Snugberry Icons 上线",
+  "zh_oneliner": "作者在 itch.io 发布首套像素图标包，全部 308 个物品图标共用一套 33 色固定色板，可作独立游戏美术资源参考。",
+  "en_title": "308 cozy 16x16 icons from one 33-colour palette: Snugberry Icons is live",
+  "en_oneliner": "The author released a first pixel icon pack on itch.io, with all 308 item icons sharing one fixed 33-colour palette, as a handy art resource reference for indie games."
+ },
+ "https://dev.to/whitecubestudios/mastering-gpu-performance-in-unity-unreal-a-deep-dive-34gb": {
+  "zh_title": "掌握 Unity 与 Unreal 的 GPU 性能优化：深度解析",
+  "zh_oneliner": "文章深入讲解 Unity 与 Unreal 中 GPU 性能瓶颈的成因与优化思路，帮助开发者在画面表现与帧率之间取得平衡。",
+  "en_title": "Mastering GPU Performance in Unity & Unreal: A Deep Dive",
+  "en_oneliner": "The post digs into what causes GPU performance bottlenecks in Unity and Unreal and how to optimize them, helping developers balance visual fidelity against frame rate."
  }
 }
