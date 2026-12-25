@@ -5,8 +5,8 @@
  "date": "December 26, 2026",
  "date_iso": "2026-12-26",
  "issue": 48,
- "generated_at": "2026-12-25T22:06:16.715632+00:00",
- "summary": "215 items collected in the past 24 hours, 10 picks (Engine & Tools 3, Reviews & Postmortems 3, Industry & Funding 3, Devlog 1). Headline: First screen loads in a second but levels stutter like a slideshow? Four hidden Unity mini-game performance traps.",
+ "generated_at": "2026-12-25T23:50:36.495522+00:00",
+ "summary": "215 items collected in the past 24 hours, 10 picks (Engine & Tools 2, Reviews & Postmortems 1, Industry & Funding 3, Devlog 4). Headline: First screen loads in a second but levels stutter like a slideshow? Four hidden Unity mini-game performance traps.",
  "items": [
   {
    "id": "6dbc651fea8e5717ad021c832b3af130e7486e20",
@@ -28,9 +28,9 @@
    "reason": "Covers Optimization and Performance · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 67.2,
-   "prev_rank": 6,
-   "prev_hot_score": 67.2
+   "hot_score": 66.1,
+   "prev_rank": 7,
+   "prev_hot_score": 66.2
   },
   {
    "id": "c050f36d3dd546c982b51a78ddb6a28fcfddeb82",
@@ -52,9 +52,9 @@
    "reason": "Covers Tutorial and Guide · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 75.6,
+   "hot_score": 74.4,
    "prev_rank": 1,
-   "prev_hot_score": 75.6
+   "prev_hot_score": 74.5
   },
   {
    "id": "40f5f467ecfd1f5dca765eea2fa3cb93af9c9611",
@@ -75,9 +75,9 @@
    "reason": "Covers Revenue · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 63.3,
+   "hot_score": 62.3,
    "prev_rank": 15,
-   "prev_hot_score": 63.3
+   "prev_hot_score": 62.4
   },
   {
    "id": "618b55fac80fd494a47466202a834ead99f2b411",
@@ -98,32 +98,9 @@
    "reason": "Covers Engine · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.8,
-   "prev_rank": 7,
-   "prev_hot_score": 65.8
-  },
-  {
-   "id": "a14c57f1a97f5a00b226d3a41e19e4469d71769d",
-   "title": "Merry Christmas from TROK ENGINE!",
-   "link": "https://gamedev.net/blogs/entry/2298903-merry-christmas-from-trok-engine",
-   "source": "GameDev.net",
-   "source_id": "gamedev-net",
-   "published": "2026-12-25T11:46:17+00:00",
-   "en_title": "Merry Christmas from TROK ENGINE!",
-   "en_oneliner": "The TROK ENGINE developer sends Christmas greetings and notes that version 0.75 is still in development.",
-   "category": "engine",
-   "category_label": "Engine & Tools",
-   "tier": "T2",
-   "tags": [
-    "Engine"
-   ],
-   "score": 75,
-   "reason": "Covers Engine · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 68.1,
-   "prev_rank": 5,
-   "prev_hot_score": 68.2
+   "hot_score": 64.7,
+   "prev_rank": 9,
+   "prev_hot_score": 64.9
   },
   {
    "id": "7b04aec8872ae4025ead3c6c34d9557db3446085",
@@ -144,53 +121,30 @@
    "reason": "Covers Source Code · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.6,
-   "prev_rank": 3,
-   "prev_hot_score": 69.6
-  },
-  {
-   "id": "4d9f5e99a6abfc7d476b7bdaf6ac4d2c31b811f3",
-   "title": "Holiday Cookies Tutorial",
-   "link": "https://www.blendernation.com/2026/12/25/holiday-cookies-tutorial",
-   "source": "BlenderNation",
-   "source_id": "blendernation",
-   "published": "2026-12-25T12:00:05+00:00",
-   "en_title": "Holiday Cookies Tutorial",
-   "en_oneliner": "Modeling tricks plus physics simulation in Blender to build a holiday cookie plate, good practice for fast food-prop modeling workflows.",
-   "category": "reviews",
-   "category_label": "Reviews & Postmortems",
-   "tier": "T2",
-   "tags": [
-    "Tutorial"
-   ],
-   "score": 75,
-   "reason": "Covers Tutorial · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 68.3,
+   "hot_score": 68.4,
    "prev_rank": 4,
-   "prev_hot_score": 68.3
+   "prev_hot_score": 68.6
   },
   {
-   "id": "127c9ceafa6e016a154edc6a7fbb367af6eeb8c5",
-   "title": "Following up on previous question, I understand the importance of understanding social cues and all, but is it necessary for me to be more “friendly and outgoing”? Moreover, where’s the line between “this is social concession that I have to put up with” vs “this is a toxic environment that I have to get away with”?",
-   "link": "https://askagamedev.tumblr.com/post/836990520138039296",
-   "source": "Ask a Game Dev",
-   "source_id": "ask-a-game-dev",
-   "published": "2026-12-25T16:32:42+00:00",
-   "en_title": "Following up on previous question, I understand the importance of understanding social cues and all, but is it necessary for me to be more “friendly and outgoing”? Moreover, where’s the line between “this is social concession that I have to put up with” vs “this is a toxic environment that I have to get away with”?",
-   "en_oneliner": "Ask a Game Dev separates basic workplace friendliness from a truly toxic environment, noting you need not be outgoing but should keep professional standards.",
-   "category": "reviews",
-   "category_label": "Reviews & Postmortems",
+   "id": "5edd6e5003536a0dc7b080086a68db4e44615ef4",
+   "title": "Scoping a Co-Op Adventure Game: Puzzle and Camera Decisions to Lock Early",
+   "link": "https://gamedev.net/blogs/entry/2298908-scoping-a-co-op-adventure-game-puzzle-and-camera-decisions-to-lock-early",
+   "source": "GameDev.net",
+   "source_id": "gamedev-net",
+   "published": "2026-12-25T21:50:23+00:00",
+   "en_title": "Scoping a Co-Op Adventure Game: Puzzle and Camera Decisions to Lock Early",
+   "en_oneliner": "The article warns that a two-player co-op adventure is far more than adding a second character, and that key decisions on puzzle design and camera approach should be locked down early in development.",
+   "category": "devlog",
+   "category_label": "Devlog",
    "tier": "T2",
    "tags": [],
    "score": 75,
    "reason": "Published within 6 hours · Relevant to indie game development",
    "is_new": true,
    "trend": "same",
-   "hot_score": 71.2,
+   "hot_score": 73.6,
    "prev_rank": 2,
-   "prev_hot_score": 71.3
+   "prev_hot_score": 73.8
   },
   {
    "id": "a1d28060fc7a53c0ab293915fcfb35f9f2c315f5",
@@ -209,19 +163,19 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 57.8,
+   "hot_score": 56.8,
    "prev_rank": null,
    "prev_hot_score": null
   },
   {
-   "id": "db363e484a8db356e15da22aea364df7a74eea5d",
-   "title": "字节下场 AI 3D模型生成！朱诗敏：Seed3D 3.0如何搞定3D美术资产生成？",
-   "link": "http://www.gamelook.com.cn/2026/12/609516",
-   "source": "GameLook",
-   "source_id": "gamelook",
-   "published": "2026-12-25T01:55:30+00:00",
-   "en_title": "ByteDance Enters AI 3D Model Generation: How Seed3D 3.0 Tackles 3D Art Asset Production",
-   "en_oneliner": "The article looks at how ByteDance's Seed3D 3.0 brings AI 3D generation into industrial game-art pipelines, a useful reference for indie teams evaluating modeling tools.",
+   "id": "f4c700ef6f51e8fc515c91a1a52f66d4127b1364",
+   "title": "冰山下的航道：《黑神话：悟空》棍法与《CHEMISTRIS》算法的启示",
+   "link": "https://indienova.com/indie-game-development/insights-from-black-myth-wukong-s-staff-stances-and-the-chemistris-algorithm",
+   "source": "indienova 独立精神",
+   "source_id": "indienova",
+   "published": "2026-12-25T06:00:00+00:00",
+   "en_title": "The Channel Beneath the Iceberg: Lessons from Black Myth: Wukong's Staff Stances and the CHEMISTRIS Algorithm",
+   "en_oneliner": "Drawing on the underlying solutions in two games, this piece explores how developers can chart their own path when a design problem has no ready-made reference.",
    "category": "devlog",
    "category_label": "Devlog",
    "tier": "T2",
@@ -230,9 +184,51 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 58.0,
-   "prev_rank": 18,
-   "prev_hot_score": 58.1
+   "hot_score": 59.3,
+   "prev_rank": 16,
+   "prev_hot_score": 59.4
+  },
+  {
+   "id": "20355405cff535cf1faadeaeef8f074722abdb4d",
+   "title": "Devlog: A 12-Day Holiday Challenge for Perfect Pause Using Only Existing Mechanics",
+   "link": "https://gamedev.net/blogs/entry/2298902-devlog-a-12-day-holiday-challenge-for-perfect-pause-using-only-existing-mechanics",
+   "source": "GameDev.net",
+   "source_id": "gamedev-net",
+   "published": "2026-12-25T06:38:33+00:00",
+   "en_title": "Devlog: A 12-Day Holiday Challenge for Perfect Pause Using Only Existing Mechanics",
+   "en_oneliner": "Real TechnoLab shares how it runs a 12-day holiday community challenge on existing mechanics instead of new levels, leaning on the timing of a one-tap pause.",
+   "category": "devlog",
+   "category_label": "Devlog",
+   "tier": "T2",
+   "tags": [],
+   "score": 70,
+   "reason": "Published within 24 hours · Relevant to indie game development",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 59.7,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "1ca89defae2a74c948c64256c0c6f731141f7afe",
+   "title": "Replicube turns a few lines of Lua into voxel art",
+   "link": "https://gamedevjs.com/games/replicube",
+   "source": "Gamedev.js Weekly",
+   "source_id": "gamedevjs-weekly",
+   "published": "2026-12-25T15:16:00+00:00",
+   "en_title": "Replicube turns a few lines of Lua into voxel art",
+   "en_oneliner": "A programming puzzle game that asks you to recreate voxel models with Lua rules, then keep making the code shorter and faster, one for developers who enjoy code golf.",
+   "category": "devlog",
+   "category_label": "Devlog",
+   "tier": "T2",
+   "tags": [],
+   "score": 70,
+   "reason": "Published within 24 hours · Relevant to indie game development",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 64.6,
+   "prev_rank": 10,
+   "prev_hot_score": 64.8
   }
  ]
 }
