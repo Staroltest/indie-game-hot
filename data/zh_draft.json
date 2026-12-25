@@ -75286,5 +75286,23 @@
   "zh_oneliner": "一篇评论文章称赞独立生活模拟游戏 Paralives 的温暖气质，认为它为该品类带来了新的活力。",
   "en_title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
   "en_oneliner": "A commentary praising indie life sim Paralives for its warmth and charm, framing it as fresh hope for the genre."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/how-to-build-60-fps-2d-particle-explosions-in-10-lines-of-vanilla-js-with-ai-prompt-1e5b": {
+  "zh_title": "用 10 行原生 JS 做出 60 FPS 的 2D 粒子爆炸效果（附 AI 提示词）",
+  "zh_oneliner": "一篇实操教程，讲如何用扁平数组等轻量写法在原生 JavaScript 里实现流畅的 2D 粒子爆炸，避免臃肿类带来的垃圾回收卡顿。",
+  "en_title": "How to Build 60 FPS 2D Particle Explosions in 10 Lines of Vanilla JS (With AI Prompt)",
+  "en_oneliner": "A hands-on tutorial on building smooth 2D particle explosions in vanilla JavaScript with lightweight flat-array techniques that avoid garbage-collection hitches from bloated classes."
+ },
+ "https://dev.to/yaotao3000/godot-47-unity-6-urp-2k-pbr-pipeline-exact-uv-density-rigging-music-crossfade-setup-with-3-b8j": {
+  "zh_title": "Godot 4.7 与 Unity 6 URP 的 2K PBR 流水线：精确 UV 密度、绑定与音乐交叉淡入设置（附 3 个免费商用起步包）",
+  "zh_oneliner": "作者复盘了一次纹理密度检查未过关的修复过程，并分享 Godot 与 Unity 双引擎下 UV、绑定和音乐过渡的完整设置经验。",
+  "en_title": "Godot 4.7 + Unity 6 URP 2K PBR Pipeline: Exact UV Density, Rigging & Music Crossfade Setup (With 3 Free Commercial Starters)",
+  "en_oneliner": "The author recounts fixing a failed texture-density check and shares a full Godot and Unity setup covering UV work, rigging, and music crossfades."
+ },
+ "https://dev.to/spacebar3677creator/i-built-cosmo-drop-v4100-a-free-cosmic-merge-puzzle-and-the-android-open-beta-is-looking-for-25jh": {
+  "zh_title": "我做了 COSMO DROP v4.10.0——一款免费宇宙合成益智游戏，安卓公开测试正面向全球招募测试者",
+  "zh_oneliner": "一位独立开发者介绍自己单人开发的单手宇宙合成益智游戏，并邀请玩家参与其安卓版公开测试。",
+  "en_title": "I built COSMO DROP v4.10.0 — a free cosmic merge puzzle, and the Android open beta is looking for testers worldwide",
+  "en_oneliner": "A solo indie developer introduces a one-thumb cosmic merge puzzle game and invites players to join its Android open beta."
  }
 }
