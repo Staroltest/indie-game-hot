@@ -75130,5 +75130,17 @@
   "zh_oneliner": "开发者把至今所有展示片段剪成一段视频，集中呈现多项技能与场景效果。",
   "en_title": "All Gameplay So Far Compilation",
   "en_oneliner": "The developer compiled every showcase clip so far into one video, presenting a range of skills and scene effects."
+ },
+ "https://dev.to/itshelloaudio/building-taloria-bringing-traditional-percussion-from-lampung-indonesia-into-modern-daws-vst3-9kc": {
+  "zh_title": "打造 Taloria：把印尼楠榜传统打击乐带进现代 DAW（VST3、AU 与独立版）",
+  "zh_oneliner": "一款把印尼楠榜地区传统打击乐做成可演奏虚拟乐器的插件，面向游戏与影视配乐，支持 VST3、AU 和独立运行。",
+  "en_title": "Building Taloria: Bringing Traditional Percussion from Lampung, Indonesia into Modern DAWs (VST3, AU & Standalone)",
+  "en_oneliner": "A plugin that turns traditional percussion from Indonesia's Lampung region into a playable virtual instrument for game and film scoring, available as VST3, AU and standalone."
+ },
+ "https://dev.to/guessinggamesorg/synthesizing-audio-puzzles-and-migrating-browser-state-without-accounts-49bb": {
+  "zh_title": "合成音频谜题，以及无账号迁移浏览器存档",
+  "zh_oneliner": "一个零登录、无广告的浏览器街机项目分享了两点做法：用合成而非 MP3 文件生成音乐关卡，并让玩家在没有账号的情况下迁移本地进度。",
+  "en_title": "Synthesizing Audio Puzzles and Migrating Browser State Without Accounts",
+  "en_oneliner": "A zero-login, ad-free browser arcade shares two techniques: synthesizing music rounds instead of shipping MP3 files, and letting players migrate local progress without accounts."
  }
 }
