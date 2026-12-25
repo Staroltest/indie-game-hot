@@ -75442,5 +75442,17 @@
   "zh_oneliner": "一篇文章剖析用步数限制沙箱代码的盲区，指出单条表达式也能造成巨额计算，并给出实测数据与应对思路。",
   "en_title": "Counting steps stops \"while True\". It doesn't stop sum(range(10**9))",
   "en_oneliner": "An article dissects the blind spot of step-counting limits for sandboxed code, showing how a single expression can still trigger enormous computation, with measured data and mitigation ideas."
+ },
+ "https://dev.to/georgeonweb3/my-ai-agent-wrote-a-tank-commander-362-ranked-games-later-here-is-what-actually-mattered-27ec": {
+  "zh_title": "我的 AI 智能体写了个坦克指挥官：362 场排位赛后，真正重要的是什么",
+  "zh_oneliner": "作者让 AI 编程智能体从单个文件出发写出坦克对战机器人，并用 362 场公开排位赛的实测结果复盘哪些设计决策真正影响胜负。",
+  "en_title": "My AI agent wrote a tank commander. 362 ranked games later, here is what actually mattered",
+  "en_oneliner": "The author had an AI coding agent build a tank battle bot from a single file, then reviewed which design decisions actually drove results across 362 public ranked games."
+ },
+ "https://dev.to/zesbcogjmqyw/embodied-ai-meets-table-games-architecting-auditable-human-robot-competition-with-vision-ar-134a": {
+  "zh_title": "具身 AI 遇上桌面游戏：用视觉、AR 遥测与确定性裁判构建可审计的人机竞赛",
+  "zh_oneliner": "文章提出一套人机实体桌游竞赛架构，把物理对弈、视觉状态采集、观众遥测与确定性裁判严格分离，以保证比赛过程可审计。",
+  "en_title": "Embodied AI Meets Table Games: Architecting Auditable Human-Robot Competition with Vision, AR Telemetry, and Deterministic Referees",
+  "en_oneliner": "The post proposes an architecture for human-versus-robot physical table games that strictly separates physical play, visual state capture, spectator telemetry, and deterministic refereeing so matches stay auditable."
  }
 }
