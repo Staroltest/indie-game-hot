@@ -74566,5 +74566,11 @@
   "zh_oneliner": "机核本期节目以狮王对蝠王的午夜对决为主题，聊萨拉马斯远征中的这场交锋。",
   "en_title": "Vol.279 Midnight Showdown! The Saramas Expedition",
   "en_oneliner": "This Gcores episode centers on a midnight showdown between the Lion King and the Bat King during the Saramas expedition."
+ },
+ "https://dev.to/codingbootcampguides/how-to-make-a-platformer-in-javascript-play-it-then-build-it-3km2": {
+  "zh_title": "如何用 JavaScript 做一款平台跳跃游戏（先玩，再动手做）",
+  "zh_oneliner": "一篇面向初学者的 JavaScript 平台跳跃游戏教程，先体验可玩的成品，再一步步拆解角色移动与平台跳跃的实现。",
+  "en_title": "How to Make a Platformer in JavaScript (Play It, Then Build It)",
+  "en_oneliner": "A beginner-friendly JavaScript platformer tutorial that lets you play the finished game first, then walks through character movement and platform jumping step by step."
  }
 }
