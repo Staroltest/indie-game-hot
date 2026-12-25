@@ -74524,5 +74524,47 @@
   "zh_oneliner": "一位自称不会写代码的韩国创作者分享用自然语言指挥 Claude、三天做出一款首尔通勤主题游戏的经历。",
   "en_title": "AI game-dev update from Korea: I built a Seoul commute game by talking to Claude",
   "en_oneliner": "A Korean creator who says they cannot code shares how they built a Seoul commute game in three days by directing Claude in plain words."
+ },
+ "https://indienova.com/indie-game-development/insights-from-black-myth-wukong-s-staff-stances-and-the-chemistris-algorithm": {
+  "zh_title": "冰山下的航道：《黑神话：悟空》棍法与《CHEMISTRIS》算法的启示",
+  "zh_oneliner": "从两款作品的底层解法出发，谈当一个设计问题没有现成参考时，开发者如何自己开辟解决路径。",
+  "en_title": "The Channel Beneath the Iceberg: Lessons from Black Myth: Wukong's Staff Stances and the CHEMISTRIS Algorithm",
+  "en_oneliner": "Drawing on the underlying solutions in two games, this piece explores how developers can chart their own path when a design problem has no ready-made reference."
+ },
+ "https://dev.to/crucigrid/membuat-teka-teki-silang-harian-di-atas-peta-dunia-catatan-pengembang-crucigrid-53ob": {
+  "zh_title": "在世界地图上做每日填字游戏：Crucigrid 开发笔记",
+  "zh_oneliner": "Crucigrid 团队把每日填字挑战放上世界地图，让玩家代表不同国家按地区语言答题并争夺分数，以此制造每天回访的理由。",
+  "en_title": "Membuat Teka-Teki Silang Harian di Atas Peta Dunia: Catatan Pengembang Crucigrid",
+  "en_oneliner": "The Crucigrid team puts a daily crossword challenge on a world map, letting players represent countries, solve puzzles in regional languages, and compete for points to give people a reason to return each day."
+ },
+ "https://www.gcores.com/articles/223995": {
+  "zh_title": "《神鬼寓言》允许玩家与所有NPC结婚，但离婚费用可能导致破产",
+  "zh_oneliner": "Playground Games 介绍新作中与上千名 NPC 的婚姻系统如何用离婚分产和敲诈风险，把多段关系做成经济与声望上的取舍。",
+  "en_title": "Fable Lets Players Marry Any NPC, but Divorce Costs Could Bankrupt Them",
+  "en_oneliner": "Playground Games explains how its new game's marriage system for over a thousand NPCs uses divorce settlements and blackmail risks to turn multiple relationships into economic and reputational trade-offs."
+ },
+ "https://dev.to/zengzizhao/my-sprite-checkers-first-catch-was-a-bug-i-had-already-shipped-1k8a": {
+  "zh_title": "我的精灵检查工具第一次抓到的，是我已经发布出去的 bug",
+  "zh_oneliner": "一位工具开发者为 AI 视频转 2D 精灵动画写了质量检查脚本，结果它先在自家示例角色的循环衔接处发现了肉眼漏看的跳帧问题。",
+  "en_title": "My sprite checker's first catch was a bug I had already shipped",
+  "en_oneliner": "A tool developer wrote a quality-check script for AI-video-to-2D sprite animation, only for it to first find a loop-jump flaw in their own example character that visual inspection had missed."
+ },
+ "https://dev.to/gameoptim/3-ways-to-optimize-any-game-mechanic-plus-a-surprise-15-gb-unity-memory-bug-2c14": {
+  "zh_title": "优化任何游戏机制的三种方法（外加一个意外的 1.5 GB Unity 内存 bug）",
+  "zh_oneliner": "文章借 Donut Panic 中实时计算清洁度的昂贵机制为例，主张先用简单可重复的取舍方法优化，而不是一上来就上复杂着色器或多线程。",
+  "en_title": "3 Ways to Optimize Any Game Mechanic (Plus a Surprise 1.5 GB Unity Memory Bug)",
+  "en_oneliner": "Using Donut Panic's costly real-time cleanliness calculation as an example, this article argues for starting with simple, repeatable optimization trade-offs instead of jumping straight to complex shaders or multithreading."
+ },
+ "https://dev.to/shen_david_c3b516b7a40aae/stress-testing-a-logic-puzzle-game-where-every-player-gets-their-own-puzzles-145f": {
+  "zh_title": "为每个玩家生成专属题目的逻辑谜题游戏压力测试",
+  "zh_oneliner": "开发者把此前数解的 Python 求解思路自动化放大，用逻辑求解器按人类推理顺序批量验证 Paws & Bits 生成的 Takuzu 谜题。",
+  "en_title": "Stress-testing a logic puzzle game where every player gets their own puzzles",
+  "en_oneliner": "The developer scales up an earlier Python solution-counting approach, using a logic solver that follows human deduction order to batch-verify Takuzu puzzles generated for Paws & Bits."
+ },
+ "https://www.gcores.com/radios/223988": {
+  "zh_title": "Vol.279 午夜对决！萨拉马斯远征记",
+  "zh_oneliner": "机核本期节目以狮王对蝠王的午夜对决为主题，聊萨拉马斯远征中的这场交锋。",
+  "en_title": "Vol.279 Midnight Showdown! The Saramas Expedition",
+  "en_oneliner": "This Gcores episode centers on a midnight showdown between the Lion King and the Bat King during the Saramas expedition."
  }
 }
