@@ -75352,5 +75352,17 @@
   "zh_oneliner": "文章提醒季节性更新很容易给原本稳定的手游引入内存溢出崩溃，建议在节日内容发布前先做内存剖析。",
   "en_title": "Profiling a Unity Mobile Game's Memory Before a Holiday Content Drop",
   "en_oneliner": "Seasonal updates can easily introduce out-of-memory crashes into a stable mobile game, so profile memory before the holiday content ships."
+ },
+ "https://dev.to/markjeff/what-happens-when-your-hand-leaves-the-frame-34lg": {
+  "zh_title": "当你的手离开画面时会发生什么",
+  "zh_oneliner": "文章探讨网络摄像头控制器在玩家手离开画面时应如何处理输入中断，避免游戏误判或失控。",
+  "en_title": "What happens when your hand leaves the frame",
+  "en_oneliner": "The article explores how a webcam controller should handle input when the player's hand leaves the frame, avoiding misreads or loss of control."
+ },
+ "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love": {
+  "zh_title": "2026 年节礼日 PC 游戏装备优惠汇总",
+  "zh_oneliner": "PC Gamer 汇总了节礼日期间值得关注的 PC 游戏装备折扣，供玩家年末选购参考。",
+  "en_title": "Boxing Day PC gaming deals 2026",
+  "en_oneliner": "PC Gamer rounds up notable Boxing Day discounts on PC gaming gear for end-of-year shoppers."
  }
 }
