@@ -74854,5 +74854,47 @@
   "zh_oneliner": "作者借 Singularity News CCG 说明这款卡牌作品更像一次概念实验，并分享了过度解释设计意图的思考。",
   "en_title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
   "en_oneliner": "The author uses Singularity News CCG to explain why the card project is really a concept experiment and reflects on over-explaining design intent."
+ },
+ "https://dev.to/adigoat2005tech/a-free-open-source-javascript-football-simulation-engine-2aio": {
+  "zh_title": "免费开源的 JavaScript 足球模拟引擎",
+  "zh_oneliner": "Road to Legend Football Engine v0.1.0 发布，含比赛模拟、战术、足球规则与门将物理四个可复用模块，零依赖并采用 MIT 协议。",
+  "en_title": "A free, open-source JavaScript football simulation engine",
+  "en_oneliner": "Road to Legend Football Engine v0.1.0 is out with four reusable modules for match simulation, tactics, football rules and goalkeeper physics, dependency-free under the MIT license."
+ },
+ "https://www.gcores.com/articles/224016": {
+  "zh_title": "无骨鸡和和珅的关联｜机事本12.19-12.25",
+  "zh_oneliner": "机核「机事本」本周编辑小作文合集，题材随意，本期聊到奥特曼等话题。",
+  "en_title": "Boneless Chicken and Heshen | Jishiben, Dec 19-25",
+  "en_oneliner": "This week's Jishiben roundup of short editor essays from Gcores, ranging freely across topics including Ultraman."
+ },
+ "https://dev.to/hl_93140715eed7c83a782f/procedural-glass-shatter-oled-ink-bleed-zero-asset-web-audio-sfx-in-12kb-of-vanilla-html5-canvas-3eg1": {
+  "zh_title": "12KB 原生 HTML5 Canvas 实现程序化玻璃破碎、OLED 墨迹扩散与零资源 Web 音效",
+  "zh_oneliner": "用极小的原生 Canvas 代码实现程序化玻璃裂纹与零延迟撞击音效，为浏览器小游戏增添触感反馈。",
+  "en_title": "Procedural Glass Shatter, OLED Ink Bleed & Zero-Asset Web Audio SFX in 12KB of Vanilla HTML5 Canvas",
+  "en_oneliner": "Tiny vanilla Canvas code delivers procedural glass fractures and zero-latency impact audio, adding tactile feedback to browser mini-games."
+ },
+ "https://dev.to/tomhundley/two-quick-taps-two-screens-a-game-bug-that-got-past-review-2kfd": {
+  "zh_title": "两次快速点按、两个画面：一个漏过审核的游戏 Bug",
+  "zh_oneliner": "Pocket Orbit 中快速双击「下一关」会同时打开下一港口并发射月亮，复盘这个漏过审核的输入 Bug。",
+  "en_title": "Two quick taps, two screens: a game bug that got past review",
+  "en_oneliner": "In Pocket Orbit, a quick double tap on Next opened the next harbor and fired the moon at once — a postmortem on an input bug that slipped past review."
+ },
+ "https://dev.to/dottechsolution/what-the-godot-editor-does-not-tell-you-before-export-4e8a": {
+  "zh_title": "导出前 Godot 编辑器不会告诉你的事",
+  "zh_oneliner": "Godot 项目在编辑器里一切正常，导出后仍可能损坏，本文梳理编辑器测试覆盖不到的发布风险。",
+  "en_title": "What the Godot Editor Does Not Tell You Before Export",
+  "en_oneliner": "A Godot project can feel healthy in the editor and still produce a broken release, so here are the export risks editor testing does not cover."
+ },
+ "https://gamedev.net/blogs/entry/2298904-alis-300-the-world-breathes-official-trailer": {
+  "zh_title": "ALIS 3.0.0《世界在呼吸》官方预告片",
+  "zh_oneliner": "ALIS 3.0.0 预告展示地理昼夜光照、实时程序化音频与视觉效果、GPU 生成纹理和重建地形。",
+  "en_title": "ALIS 3.0.0 — The World Breathes | Official Trailer",
+  "en_oneliner": "The ALIS 3.0.0 trailer shows geographic daylight, real-time procedural audio and visual effects, GPU-generated textures and rebuilt terrain."
+ },
+ "https://gamedev.net/blogs/entry/2298903-merry-christmas-from-trok-engine": {
+  "zh_title": "TROK ENGINE 祝大家圣诞快乐",
+  "zh_oneliner": "TROK ENGINE 作者送上圣诞祝福，并表示仍在开发 0.75 版本。",
+  "en_title": "Merry Christmas from TROK ENGINE!",
+  "en_oneliner": "The TROK ENGINE developer sends Christmas greetings and notes that version 0.75 is still in development."
  }
 }
