@@ -74938,5 +74938,17 @@
   "zh_oneliner": "机核参加《仙剑奇侠传4》寻仙之旅线下展会后，记录了现场系列粉丝的热情与展会见闻。",
   "en_title": "Sword and Fairy 4 Is Really Going to Sell Like Crazy",
   "en_oneliner": "Gcores attended an offline Sword and Fairy 4 exhibition event and reports on the enthusiastic series fans and what was on show."
+ },
+ "https://dev.to/snugpoly/catch-swapped-stereo-channels-with-a-five-frame-wav-in-python-2pn": {
+  "zh_title": "用五帧 WAV 在 Python 里抓出左右声道接反的问题",
+  "zh_oneliner": "作者用几个只有 64 字节的极小 WAV 文件做对照测试，演示如何自动检测立体声音频的左右声道是否被交换、静音或截断，适合给游戏音频管线加一道廉价的自检。",
+  "en_title": "Catch swapped stereo channels with a five-frame WAV in Python",
+  "en_oneliner": "The author uses a handful of tiny 64-byte WAV files as control cases to show how to automatically detect swapped, muted, or truncated stereo channels, a cheap self-check worth adding to a game audio pipeline."
+ },
+ "https://dev.to/pritam_patra_429a25dedae6/one-breath-back-a-3d-clockwork-time-puzzle-you-steer-with-your-breath-4599": {
+  "zh_title": "《One Breath Back》：用呼吸操控的 3D 发条时间谜题",
+  "zh_oneliner": "这是为 Presage SmartSpectra SDK 挑战赛做的参赛作品，玩家靠呼吸节奏驱动一台发条时间机器，在桥梁垮塌、锅炉濒临过载的场景里把时间往回拨来解谜。",
+  "en_title": "One Breath Back: a 3D clockwork time-puzzle you steer with your breath",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this entry has players drive a clockwork time machine with their breathing, rewinding scenes of a fallen bridge and an overloading boiler to solve its puzzles."
  }
 }
