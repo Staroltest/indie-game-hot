@@ -74728,5 +74728,29 @@
   "zh_oneliner": "机核会员节目《录音笔》第 856 期，记录办公室日常里的闲聊、碎碎念与临时起意的暴言。",
   "en_title": "Hauling grandiose crap around in a QQ group, happily at a loss in real life — Recorder VOL.856",
   "en_oneliner": "Episode 856 of Gcores' members-only Recorder, capturing office small talk, ramblings and off-the-cuff outbursts from everyday work life."
+ },
+ "https://www.gcores.com/articles/223984": {
+  "zh_title": "任天堂成为图像识别公司 PUX 的多数股东",
+  "zh_oneliner": "任天堂计划把 AI 图像识别公司 PUX 的持股增至 70% 并纳入合并报表，以强化集团的软件开发与技术研发基础。",
+  "en_title": "Nintendo to become majority shareholder in image-recognition firm PUX",
+  "en_oneliner": "Nintendo plans to raise its stake in AI image-recognition firm PUX to 70% and consolidate it, strengthening the group's software development and R&D base."
+ },
+ "https://dev.to/blackheadgame/sound-design-for-a-calm-asmr-style-browser-game-41i8": {
+  "zh_title": "为一款治愈系 ASMR 风格浏览器游戏做声音设计",
+  "zh_oneliner": "一位开发者拆解治愈系浏览器游戏的音效思路，强调每个动作都该有专属声音，并靠控制音量与停止时机营造舒适感。",
+  "en_title": "Sound design for a calm, ASMR-style browser game",
+  "en_oneliner": "A developer breaks down sound design for a cozy browser game, arguing each action needs its own sound with careful control of volume and when it stops."
+ },
+ "https://forum.cocos.org/t/topic/178523": {
+  "zh_title": "从 2019 年跑到现在的老游戏，个人开发者拉着 AI 重构了一波，它能逆袭翻盘吗？",
+  "zh_oneliner": "一位个人开发者借助 AI，把运营多年的微信小游戏《火柴人羽毛球》在 Cocos Creator 3.8.8 上全面重构翻新，并邀请同行试玩反馈。",
+  "en_title": "A solo developer rebuilt his game from 2019 with AI — can it make a comeback?",
+  "en_oneliner": "A solo developer used AI to rebuild and refresh his long-running WeChat mini game Stickman Badminton on Cocos Creator 3.8.8, and is inviting fellow developers to try it and share feedback."
+ },
+ "https://dev.to/ricco020/a-chimp-test-as-a-small-state-machine-with-tests-nk5": {
+  "zh_title": "把黑猩猩记忆测试做成一个带测试的小型状态机",
+  "zh_oneliner": "作者把经典的数字记忆测试拆成一个小型状态机实现并配上测试，演示如何管理数字显隐与按序点击等状态。",
+  "en_title": "A chimp test as a small state machine, with tests",
+  "en_oneliner": "The author implements the classic chimp number-memory test as a small state machine with tests, showing how to manage hidden cells and tap order."
  }
 }
