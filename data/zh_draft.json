@@ -75142,5 +75142,65 @@
   "zh_oneliner": "一个零登录、无广告的浏览器街机项目分享了两点做法：用合成而非 MP3 文件生成音乐关卡，并让玩家在没有账号的情况下迁移本地进度。",
   "en_title": "Synthesizing Audio Puzzles and Migrating Browser State Without Accounts",
   "en_oneliner": "A zero-login, ad-free browser arcade shares two techniques: synthesizing music rounds instead of shipping MP3 files, and letting players migrate local progress without accounts."
+ },
+ "https://dev.to/jay_rerollmylife/life-simulator-countries-ranked-by-noise-375-lives-said-nigeria-1375-said-otherwise-62i": {
+  "zh_title": "按噪声给人生模拟器国家排名：375 次人生说尼日利亚，1375 次说不然",
+  "zh_oneliner": "作者用大量模拟人生的顶级评分占比给 18 个国家排名，并提醒小样本会让榜首位置很不稳定。",
+  "en_title": "Life Simulator Countries, Ranked by Noise: 375 Lives Said Nigeria, 1,375 Said Otherwise",
+  "en_oneliner": "The author ranks 18 countries by top-grade share across simulated lives and warns that small samples make the top spot unstable."
+ },
+ "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027": {
+  "zh_title": "James 最期待的 2027 年 PC 游戏",
+  "zh_oneliner": "Rock Paper Shotgun 的年度最期待系列盘点了作者明年最想玩的 PC 游戏。",
+  "en_title": "James' most anticipated PC games for 2027",
+  "en_oneliner": "Rock Paper Shotgun's annual most-anticipated series rounds up the PC games the author most wants to play next year."
+ },
+ "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much": {
+  "zh_title": "我今年最喜欢的合作游戏缺乏重玩性，但这正是我爱它的原因",
+  "zh_oneliner": "作者认为 Big Walk 若一味追求重玩价值，反而会失去它最打动人的那份一次性体验。",
+  "en_title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+  "en_oneliner": "The author argues Big Walk would lose what makes it special if it chased replay value above all else."
+ },
+ "https://dev.to/valgulnecron/scaling-game-servers-to-zero-without-losing-the-player-who-wakes-them-3f7o": {
+  "zh_title": "把游戏服务器缩容到零，又不丢掉唤醒它的玩家",
+  "zh_oneliner": "开源项目 Gameplane 探讨如何让空闲游戏服务器休眠省资源，同时在玩家连接时可靠唤醒。",
+  "en_title": "Scaling game servers to zero without losing the player who wakes them",
+  "en_oneliner": "The open-source Gameplane project explores letting idle game servers sleep to save resources while waking reliably when a player connects."
+ },
+ "https://dev.to/booyoughurt/i-made-blender-files-readable-in-git-24p2": {
+  "zh_title": "我让 Blender 文件能在 Git 里读懂了",
+  "zh_oneliner": "作者做了 blend-textconv 工具，让 Git 能以文本形式展示 Blender 文件在材质、几何与变换上的变化。",
+  "en_title": "I made Blender files readable in Git",
+  "en_oneliner": "The author built blend-textconv so Git can show Blender file changes to materials, geometry and transforms as readable text."
+ },
+ "https://dev.to/malek_aitouaret_f026758c/what-is-a-verified-language-for-writing-a-tetris-obviously-4di9": {
+  "zh_title": "验证式语言有什么用？当然是写俄罗斯方块",
+  "zh_oneliner": "作者用自研语言 Quod 写俄罗斯方块，展示编译器如何要求函数先证明自己兑现承诺才放行。",
+  "en_title": "What is a verified language for? Writing a Tetris, obviously",
+  "en_oneliner": "The author writes Tetris in the Quod language, showing how its compiler requires functions to prove they keep their promises."
+ },
+ "https://askagamedev.tumblr.com/post/836990520138039296": {
+  "zh_title": "在游戏行业，真的必须更友善外向吗？社交让步与有毒环境的界线在哪",
+  "zh_oneliner": "Ask a Game Dev 区分了职场基本的友善礼貌与真正有毒的环境，提醒不必外向但要守住职业底线。",
+  "en_title": "Following up on previous question, I understand the importance of understanding social cues and all, but is it necessary for me to be more “friendly and outgoing”? Moreover, where’s the line between “this is social concession that I have to put up with” vs “this is a toxic environment that I have to get away with”?",
+  "en_oneliner": "Ask a Game Dev separates basic workplace friendliness from a truly toxic environment, noting you need not be outgoing but should keep professional standards."
+ },
+ "https://dev.to/wizcodes/how-to-add-replays-to-mobile-game-without-breaking-30k7": {
+  "zh_title": "如何给手游加回放功能而不把它弄坏",
+  "zh_oneliner": "文章讲解用事件记录加随机种子在同一引擎里回放对局，是手游实现回放的稳妥做法。",
+  "en_title": "How to Add Replays to Mobile Game (Without Breaking)",
+  "en_oneliner": "The article explains recording match events plus the random seed and replaying them through the same engine as a reliable approach for mobile replays."
+ },
+ "https://dev.to/mcbuildingtools/budgeting-a-15x15-round-tower-walls-openings-and-floors-as-separate-counts-8hg": {
+  "zh_title": "给 15x15 圆塔做预算：墙体、开口和楼层分开计数",
+  "zh_oneliner": "作者把圆塔材料预算拆成墙环、开口与楼层三部分，避免一个总数掩盖不同部位的用量。",
+  "en_title": "Budgeting a 15x15 Round Tower: Walls, Openings, and Floors as Separate Counts",
+  "en_oneliner": "The author splits a round tower's material budget into wall ring, openings and floors so one total does not hide different needs."
+ },
+ "https://www.blendernation.com/2026/12/25/rigging-grease-pencil-characters-in-blender": {
+  "zh_title": "在 Blender 里给 Grease Pencil 角色绑骨骼",
+  "zh_oneliner": "Kenan Proffitt 的入门教程讲解如何为 2D Grease Pencil 角色搭建骨骼并准备动画。",
+  "en_title": "Rigging Grease Pencil Characters in Blender",
+  "en_oneliner": "Kenan Proffitt's starter tutorial shows how to build a rig for a 2D Grease Pencil character and prepare it for animation."
  }
 }
