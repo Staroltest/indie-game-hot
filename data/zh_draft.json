@@ -74242,5 +74242,53 @@
   "zh_oneliner": "这款免下载的浏览器实时 3D 古代策略游戏推出大更新，扩展语言与文明并调校大规模对战，适合关注 Web 游戏性能与多人同步的开发者参考。",
   "en_title": "Rome: War of Empires — Major Update: 6 Languages, 4 Civilizations & Tuned 150v150 3D Browser Battles",
   "en_oneliner": "The no-download, real-time 3D ancient strategy game for browsers has shipped a major update expanding languages and civilizations and tuning large-scale battles, a useful reference for developers interested in web game performance and multiplayer sync."
+ },
+ "http://www.gamelook.com.cn/2026/12/609505": {
+  "zh_title": "三角洲爆红，天美J3总经理姚远：“每天花一小时逛社区，核心玩家要认真对待”",
+  "zh_oneliner": "天美J3总经理姚远分享《三角洲行动》走红背后的运营思路，强调每天花一小时看社区、认真对待核心玩家，对做长线运营的团队有参考价值。",
+  "en_title": "Delta Force's breakout: TiMi J3 GM Yao Yuan on spending an hour a day in the community and taking core players seriously",
+  "en_oneliner": "TiMi J3 general manager Yao Yuan shares the live-ops thinking behind Delta Force's breakout, stressing an hour a day in the community and taking core players seriously, a useful reference for teams running long-term live games."
+ },
+ "https://www.gcores.com/articles/223977": {
+  "zh_title": "《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线",
+  "zh_oneliner": "《索尼克赛车 交叉世界》将与《新世纪福音战士》联动，绫波零、明日香等角色与主题赛道将于1月13日上线。",
+  "en_title": "Sonic Racing: CrossWorlds Evangelion crossover launches on January 13",
+  "en_oneliner": "Sonic Racing: CrossWorlds is teaming up with Evangelion, bringing Rei Ayanami, Asuka and a themed track to the game on January 13."
+ },
+ "https://dev.to/conflicters_370f6b7ea6f25/building-live-1v1-pvp-12s-ai-backfill-on-cloudflare-durable-objects-zero-db-migrations-53dh": {
+  "zh_title": "用 Cloudflare Durable Objects 做实时 1v1 PvP 与 12 秒 AI 补位（零数据库迁移）",
+  "zh_oneliner": "作者复盘如何为浏览器游戏 Zangeki Tofu 在 Cloudflare Durable Objects 上搭建实时对战与 AI 补位，并避开数据库迁移。",
+  "en_title": "Building Live 1v1 PvP & 12s AI Backfill on Cloudflare Durable Objects (Zero DB Migrations)",
+  "en_oneliner": "The author walks through building real-time matches and AI backfill for the browser game Zangeki Tofu on Cloudflare Durable Objects while avoiding database migrations."
+ },
+ "https://dev.to/member_ecae9f8e/keeping-gold-when-the-wall-falls-designing-elder-tree-progression-in-dark-lords-castle-171k": {
+  "zh_title": "墙倒了金币还在：《Dark Lord's Castle》古树成长系统设计",
+  "zh_oneliner": "针对塔防打到最后失败就颗粒无收的挫败感，作者介绍如何用古树成长让失败也能保留金币与长期进度。",
+  "en_title": "Keeping Gold When the Wall Falls: Designing Elder Tree Progression in Dark Lord's Castle",
+  "en_oneliner": "To soften the frustration of losing a tower-defense run at the final wave and gaining nothing, the author uses an elder tree progression system so failed runs still keep gold and long-term progress."
+ },
+ "https://dev.to/member_ecae9f8e/balancing-100-relics-without-infinite-loops-why-shatter-crystal-never-chains-in-monster-mart-42jh": {
+  "zh_title": "平衡 100 件遗物而不出无限循环：为什么 Monster Mart 的碎裂水晶永不连锁",
+  "zh_oneliner": "作者拆解离线 Roguelite 自走棋中怪物与遗物组合的平衡方法，重点是防止连锁触发滚成无限循环。",
+  "en_title": "Balancing 100 Relics Without Infinite Loops: Why Shatter Crystal Never Chains in Monster Mart",
+  "en_oneliner": "The author breaks down how to balance monster and relic combinations in an offline roguelite auto-battler, focusing on stopping chain triggers from snowballing into infinite loops."
+ },
+ "https://dev.to/siddhesh_surve/openai-just-moved-beyond-video-inside-gpt-adas-code-driven-animating-worlds-29c7": {
+  "zh_title": "OpenAI 不止做视频了：走进 GPT-Ada 用代码驱动的「动画世界」",
+  "zh_oneliner": "文章介绍 OpenAI 的 GPT-Ada 如何用代码而非逐帧生成来构建可交互的动画世界，并与 Sora 等生成式视频路线做对比。",
+  "en_title": "🚨 OpenAI Just Moved Beyond Video: Inside GPT-Ada’s Code-Driven \"Animating Worlds\"",
+  "en_oneliner": "The article looks at how OpenAI's GPT-Ada builds interactive animated worlds with code rather than frame-by-frame generation, contrasting it with generative video approaches like Sora."
+ },
+ "https://www.gameres.com/901204022.html": {
+  "zh_title": "前作十年长青后，心动给自己选了条最费劲的迭代路线",
+  "zh_oneliner": "心动在《仙境传说》IP 前作运营十年后，为续作选择了开发难度更高的无缝开放世界路线，试图从世界与自由度上重构这一经典 IP。",
+  "en_title": "After a decade-long hit, XD chose the hardest iteration path for itself",
+  "en_oneliner": "After running its Ragnarok IP predecessor for a decade, XD chose the harder seamless open-world route for the sequel, rebuilding the classic IP around world and freedom."
+ },
+ "https://www.gameres.com/901204021.html": {
+  "zh_title": "策略升维、门槛下探，B站新游首日杀进了畅销榜前四",
+  "zh_oneliner": "B站新游《三国志：王道天下》公测首日冲进国区 iOS 畅销榜前四，走的是高规格研发、低入局门槛并升级战场策略的路线。",
+  "en_title": "Deeper strategy, lower barrier: Bilibili's new game hit the top-grossing top four on day one",
+  "en_oneliner": "Bilibili's new title Romance of the Three Kingdoms: Path of Kings reached the top four of China's iOS top-grossing chart on launch day, pairing high production values and a low entry barrier with deeper battlefield strategy."
  }
 }
