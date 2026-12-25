@@ -75064,5 +75064,17 @@
   "zh_oneliner": "多位知名游戏创作者回忆起与 PC 游戏相伴的圣诞往事，聊起他们意识到游戏不只是游戏的那个瞬间。",
   "en_title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
   "en_oneliner": "Creators behind Doom, Duke Nukem, Esoteric Ebb and more recall their fondest PC gaming Christmas memories and the moment games became more than just games to them."
+ },
+ "https://gamedevjs.com/games/replicube": {
+  "zh_title": "Replicube 用几行 Lua 代码拼出体素美术",
+  "zh_oneliner": "一款编程解谜游戏，要求用 Lua 规则复刻体素模型，并不断把代码写得更短、运行得更快，适合喜欢代码高尔夫的开发者。",
+  "en_title": "Replicube turns a few lines of Lua into voxel art",
+  "en_oneliner": "A programming puzzle game that asks you to recreate voxel models with Lua rules, then keep making the code shorter and faster, one for developers who enjoy code golf."
+ },
+ "https://dev.to/austinbloxgames/i-built-a-physics-cannon-launch-obby-on-roblox-obby-cannon-blast-beta-100-friend-exp-boost-3noc": {
+  "zh_title": "我在 Roblox 上做了一款物理大炮发射障碍跑：Obby Cannon Blast！",
+  "zh_oneliner": "开发者分享其 Roblox 新作的开发日志：用可调角度的物理大炮把玩家发射过浮空岛，取代传统逐块跳台的障碍跑玩法。",
+  "en_title": "I Built a Physics Cannon-Launch Obby on Roblox: Obby Cannon Blast! [BETA] (+100% Friend EXP Boost)",
+  "en_oneliner": "A devlog for a new Roblox game that replaces slow platform-by-platform jumping with physics cannons you aim to launch across floating sky islands."
  }
 }
