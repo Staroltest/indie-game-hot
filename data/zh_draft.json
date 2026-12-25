@@ -74572,5 +74572,29 @@
   "zh_oneliner": "一篇面向初学者的 JavaScript 平台跳跃游戏教程，先体验可玩的成品，再一步步拆解角色移动与平台跳跃的实现。",
   "en_title": "How to Make a Platformer in JavaScript (Play It, Then Build It)",
   "en_oneliner": "A beginner-friendly JavaScript platformer tutorial that lets you play the finished game first, then walks through character movement and platform jumping step by step."
+ },
+ "https://gamedev.net/blogs/entry/2298902-devlog-a-12-day-holiday-challenge-for-perfect-pause-using-only-existing-mechanics": {
+  "zh_title": "开发日志：只用现有机制为 Perfect Pause 做 12 天节日挑战",
+  "zh_oneliner": "Real TechnoLab 分享不做新节日关卡、改用现有玩法跑 12 天社区挑战的思路，靠一键暂停的时机感撑起节日活动。",
+  "en_title": "Devlog: A 12-Day Holiday Challenge for Perfect Pause Using Only Existing Mechanics",
+  "en_oneliner": "Real TechnoLab shares how it runs a 12-day holiday community challenge on existing mechanics instead of new levels, leaning on the timing of a one-tap pause."
+ },
+ "https://dev.to/hl_93140715eed7c83a782f/how-we-safely-self-host-260-open-source-twine-ink-and-visual-novels-in-browser-sandboxes-pk7": {
+  "zh_title": "如何在浏览器沙箱中安全自托管 260 多部开源 Twine、Ink 与视觉小说",
+  "zh_oneliner": "文章介绍把散落在 GitHub 仓库里的开源互动小说搬进浏览器沙箱安全运行的做法，覆盖 Twine、Ink、Monogatari 等多种格式。",
+  "en_title": "How We Safely Self-Host 260+ Open-Source Twine, Ink, and Visual Novels in Browser Sandboxes",
+  "en_oneliner": "A walkthrough of running open-source interactive fiction from GitHub repositories safely in browser sandboxes, covering Twine, Ink, Monogatari and more."
+ },
+ "https://dev.to/hl_93140715eed7c83a782f/why-we-pruned-our-sitemap-from-621-to-234-pages-to-protect-an-open-source-browser-game-directory-4abi": {
+  "zh_title": "为何把站点地图从 621 页砍到 234 页：保护开源浏览器游戏目录的 SEO 教训",
+  "zh_oneliner": "作者复盘一次真实的 SEO 实验，说明页面过多如何拖累一个无广告开源 HTML5 游戏目录的收录表现。",
+  "en_title": "Why We Pruned Our Sitemap from 621 to 234 Pages to Protect an Open-Source Browser Game Directory",
+  "en_oneliner": "A postmortem of a real SEO experiment showing how too many pages hurt indexing for an ad-free directory of open-source HTML5 browser games."
+ },
+ "https://dev.to/a353551071/building-a-zero-bloat-astro-5-companion-hub-for-a-2d-physics-destruction-sandbox-and-wmod-modding-3i1b": {
+  "zh_title": "为 2D 物理破坏沙盒打造零臃肿的 Astro 5 配套站点（含 .wmod 模组支持）",
+  "zh_oneliner": "文章拆解给重型 HTML5/WebGL 游戏配静态攻略站时的性能陷阱，重点是别让视频嵌入、统计和多语言脚本压垮游戏 iframe。",
+  "en_title": "Building a Zero-Bloat Astro 5 Companion Hub for a 2D Physics Destruction Sandbox (and .wmod Modding)",
+  "en_oneliner": "A breakdown of the performance traps in wrapping a heavy HTML5/WebGL game in a static guide site, keeping embeds, analytics and scripts from crushing the game iframe."
  }
 }
