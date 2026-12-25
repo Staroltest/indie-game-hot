@@ -75334,5 +75334,23 @@
   "zh_oneliner": "讲解为何仅靠速度做不出 Lo-fi 律动，并演示如何在浏览器中为游戏 Jam 或副项目快速编排带摇摆感的鼓组循环。",
   "en_title": "Programming Swung Lofi Drums at 80-90 BPM in the Browser",
   "en_oneliner": "An explanation of why tempo alone does not create a lo-fi groove, with a browser-based approach to programming swung drum loops for game jams and side projects."
+ },
+ "https://dev.to/idlecultivation/a-browser-cultivation-game-teaches-its-quests-to-speak-2p0o": {
+  "zh_title": "一款浏览器修仙游戏让它的任务学会了开口说话",
+  "zh_oneliner": "开发日志记录了这款浏览器修仙游戏在一天内落地的三十处改动，多数源于玩家站到了开发者没预料到的位置。",
+  "en_title": "A browser cultivation game teaches its quests to speak",
+  "en_oneliner": "A devlog covering thirty changes landed in a single day, most of them prompted by players standing where the developer never expected."
+ },
+ "https://dev.to/craftdesk/a-deduction-game-with-no-model-at-runtime-judging-25-statement-clue-pairs-with-a-table-27i5": {
+  "zh_title": "一款运行时不用模型的推理游戏：用一张表判定 25 组陈述与线索",
+  "zh_oneliner": "这款推理游戏不调用任何 AI 模型，而是靠一张判定表处理玩家收集的线索与提问之间的组合关系。",
+  "en_title": "A deduction game with no model at runtime: judging 25 statement-clue pairs with a table",
+  "en_oneliner": "This deduction game calls no AI model at runtime, instead using a lookup table to judge combinations of collected clues and questions."
+ },
+ "https://dev.to/juegostudiosofficial/profiling-a-unity-mobile-games-memory-before-a-holiday-content-drop-5c9j": {
+  "zh_title": "节日内容上线前，先给 Unity 手游做一次内存剖析",
+  "zh_oneliner": "文章提醒季节性更新很容易给原本稳定的手游引入内存溢出崩溃，建议在节日内容发布前先做内存剖析。",
+  "en_title": "Profiling a Unity Mobile Game's Memory Before a Holiday Content Drop",
+  "en_oneliner": "Seasonal updates can easily introduce out-of-memory crashes into a stable mobile game, so profile memory before the holiday content ships."
  }
 }
