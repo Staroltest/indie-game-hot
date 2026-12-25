@@ -75394,5 +75394,29 @@
   "zh_oneliner": "指出纹理导入设置中两个默认勾选项是内存超支的常见元凶，并提供一个单文件编辑器工具来批量排查。",
   "en_title": "Why Unity 6 Read/Write Textures Silently Double Your VRAM (Free 1-File C# Editor Scanner)",
   "en_oneliner": "A look at two default texture import settings that quietly inflate memory use, plus a single-file editor tool to scan a project for them."
+ },
+ "https://dev.to/sajadp/what-i-learned-building-a-live-wallpaper-that-reacts-to-real-desktop-icons-6ln": {
+  "zh_title": "做一款能响应真实桌面图标的动态壁纸，我学到了什么",
+  "zh_oneliner": "作者分享实验项目 DeskAlive 的开发心得：拖动桌面文件夹就能重塑海岸线，并复盘用 C# 与 WinForms 实现桌面交互的经验。",
+  "en_title": "What I Learned Building a Live Wallpaper That Reacts to Real Desktop Icons",
+  "en_oneliner": "The author shares lessons from DeskAlive, an experiment where moving desktop folders reshapes a coastline, built with C# and WinForms."
+ },
+ "https://dev.to/joshua_isla_560439b549285/item-spotlight-dragonblood-elixir-1dk8": {
+  "zh_title": "道具聚焦：龙血灵药",
+  "zh_oneliner": "一篇浏览器游戏道具介绍，展示神话级深红药剂龙血灵药的属性与图鉴入口。",
+  "en_title": "Item Spotlight: dragonblood elixir",
+  "en_oneliner": "A browser-game item spotlight presenting the mythic crimson dragonblood elixir and its guide entry."
+ },
+ "https://dev.to/crowdict/weighting-questions-so-the-end-of-a-quiz-still-matters-5f2k": {
+  "zh_title": "给测验题目加权，让结尾依然有悬念",
+  "zh_oneliner": "作者探讨十题等分测验过早失去悬念的问题，以及用题目权重让后段答题仍影响结果的设计思路。",
+  "en_title": "Weighting Questions So the End of a Quiz Still Matters",
+  "en_oneliner": "The author explores why equal-weight ten-question quizzes lose tension early, and how weighting keeps later answers meaningful."
+ },
+ "https://dev.to/ggrouteshq/64-tick-udp-playout-loss-a-44-ms-direct-path-drops-671-while-a-60-ms-relay-drops-010-4i4o": {
+  "zh_title": "64 tick UDP 播放丢包：44 毫秒直连丢 6.71%，60 毫秒中继仅丢 0.10%",
+  "zh_oneliner": "实测对比显示，低延迟直连路径的丢包率远高于中继，玩家会出现频繁回弹，说明联机选路不能只看 ping 值。",
+  "en_title": "64-Tick UDP Playout Loss: A 44 ms Direct Path Drops 6.71% While a 60 ms Relay Drops 0.10%",
+  "en_oneliner": "Measurements show a lower-latency direct path losing far more packets than a relay and causing rubber-banding, so multiplayer routing cannot rely on ping alone."
  }
 }
