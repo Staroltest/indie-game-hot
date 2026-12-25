@@ -74752,5 +74752,23 @@
   "zh_oneliner": "作者把经典的数字记忆测试拆成一个小型状态机实现并配上测试，演示如何管理数字显隐与按序点击等状态。",
   "en_title": "A chimp test as a small state machine, with tests",
   "en_oneliner": "The author implements the classic chimp number-memory test as a small state machine with tests, showing how to manage hidden cells and tap order."
+ },
+ "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition": {
+  "zh_title": "读者来信：钥匙卡争议、圣诞氛围与纳克鲁斯（Chaotix）——Nintendo Life 圣诞特辑",
+  "zh_oneliner": "Nintendo Life 发布第 43 期读者来信圣诞特辑，汇总玩家围绕钥匙卡与节日游戏氛围等话题的来信讨论。",
+  "en_title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+  "en_oneliner": "Nintendo Life has published the holiday edition of its 43rd letters column, gathering reader discussion on key cards and festive gaming."
+ },
+ "https://dev.to/o_het/why-your-sprite-sheet-cutter-skips-the-last-frame-and-how-to-fix-it-b56": {
+  "zh_title": "为什么你的精灵图切割工具会跳过最后一帧（以及如何修复）",
+  "zh_oneliner": "文章以一张 270 像素宽、包含 8 帧的精灵图为例，剖析 JavaScript 网格切割工具漏掉末帧的计算原因与修复方法。",
+  "en_title": "Why Your Sprite Sheet Cutter Skips the Last Frame (And How to Fix It)",
+  "en_oneliner": "Using a 270-pixel-wide sprite sheet with eight frames as an example, the article explains why a JavaScript grid cutter can miss the last frame and how to fix the calculation."
+ },
+ "https://www.blendernation.com/2026/12/25/blender-jobs-for-december-25-2026": {
+  "zh_title": "2026 年 12 月 25 日 Blender 职位汇总",
+  "zh_oneliner": "BlenderNation 汇总了 Blender Artists、ArtStation 等平台近期发布的 Blender 相关职位信息。",
+  "en_title": "Blender Jobs for December 25, 2026",
+  "en_oneliner": "BlenderNation rounds up recent Blender job listings from platforms including Blender Artists and ArtStation."
  }
 }
