@@ -74680,5 +74680,29 @@
   "zh_oneliner": "Nintendo Life 编辑部发出的圣诞与节日祝福社论，面向其读者群体致以节日问候。",
   "en_title": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
   "en_oneliner": "A Christmas and holiday greeting editorial from the Nintendo Life team, addressed to its reader community."
+ },
+ "https://dev.to/bhj_hghb/pokerface-os-negotiate-a-150k-salary-without-letting-your-pulse-betray-your-bluff-480l": {
+  "zh_title": "PokerFace OS：谈 15 万美元年薪，别让脉搏出卖你的虚张声势",
+  "zh_oneliner": "一款把薪资谈判做成扑克式博弈的实验游戏，玩家的心率与呼吸等生理信号会成为谈判中的破绽或筹码。",
+  "en_title": "PokerFace OS: Negotiate a $150k Salary Without Letting Your Pulse Betray Your Bluff",
+  "en_oneliner": "An experimental game that turns salary negotiation into a poker-style bluffing match, where signals such as heart rate and breathing become tells or leverage."
+ },
+ "https://dev.to/avengersbrawl/building-a-two-player-browser-fighting-game-keyboard-input-without-conflicts-483b": {
+  "zh_title": "做双人浏览器格斗游戏：让共用键盘的输入互不冲突",
+  "zh_oneliner": "以同机双人对战为例，梳理同时按键、按键重复与焦点变化等键盘输入处理要点。",
+  "en_title": "Building a Two-Player Browser Fighting Game: Keyboard Input Without Conflicts",
+  "en_oneliner": "Using same-device versus play as the example, this piece covers keyboard input handling such as simultaneous presses, key repeat and focus changes."
+ },
+ "https://dev.to/mateen75/will-your-cpu-hold-back-your-gpu-a-practical-guide-to-pc-bottlenecks-85l": {
+  "zh_title": "CPU 会拖累 GPU 吗？PC 性能瓶颈实用指南",
+  "zh_oneliner": "讲解如何区分 CPU 与 GPU 瓶颈，并说明分辨率等因素如何改变两者的负载关系。",
+  "en_title": "Will Your CPU Hold Back Your GPU? A Practical Guide to PC Bottlenecks",
+  "en_oneliner": "A guide to telling CPU and GPU bottlenecks apart and how factors such as resolution shift the balance of load between them."
+ },
+ "https://gamedevjs.com/guides/which-web-game-jam": {
+  "zh_title": "该参加哪个 Web 游戏 Jam？",
+  "zh_oneliner": "从时长、形式与提交规则对比 Trijam、Gamedev.js Jam、js13kGames 和 Game Off，并用同一创意演示四种取向。",
+  "en_title": "Which web game jam should I enter?",
+  "en_oneliner": "A comparison of Trijam, Gamedev.js Jam, js13kGames and Game Off by duration, format and submission rules, illustrated with four takes on one game idea."
  }
 }
