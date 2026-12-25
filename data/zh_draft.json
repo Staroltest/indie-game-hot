@@ -74500,5 +74500,29 @@
   "zh_oneliner": "文章深入讲解 Unity 与 Unreal 中 GPU 性能瓶颈的成因与优化思路，帮助开发者在画面表现与帧率之间取得平衡。",
   "en_title": "Mastering GPU Performance in Unity & Unreal: A Deep Dive",
   "en_oneliner": "The post digs into what causes GPU performance bottlenecks in Unity and Unreal and how to optimize them, helping developers balance visual fidelity against frame rate."
+ },
+ "https://dev.to/wangxiaoxiang5599_57/i-brute-forced-a-17-type-chart-to-find-the-skills-that-hit-the-most-195i": {
+  "zh_title": "我用暴力枚举跑遍 17 种属性克制表，找出打击面最广的技能组合",
+  "zh_oneliner": "作者以 Roblox 抓宠游戏 Eleons 为例，枚举双属性攻击组合的覆盖情况，为道馆战前的配招选择提供数据参考。",
+  "en_title": "I brute-forced a 17-type chart to find the skills that hit the most",
+  "en_oneliner": "Using the Roblox creature-catching game Eleons as an example, the author enumerates dual-type attacking combinations to see which pairing covers the most matchups before a gym battle."
+ },
+ "https://dev.to/victorknight/building-happymerge-designing-a-lightweight-card-synthesis-character-progression-loop-for-web-533h": {
+  "zh_title": "打造 HappyMerge：为网页与移动端设计轻量卡牌合成与角色养成循环",
+  "zh_oneliner": "作者分享卡牌收集合成游戏 HappyMerge 的设计思路，探讨如何在不强迫玩家无休止刷取的前提下，让合成与角色成长依然有回报感。",
+  "en_title": "Building HappyMerge: Designing a Lightweight Card Synthesis & Character Progression Loop for Web and Mobile",
+  "en_oneliner": "The author walks through the design of HappyMerge, a card collection and merge game, focusing on making synthesis and character growth feel rewarding without endless grinding."
+ },
+ "https://dev.to/its2pawan/minecraft-paper-plugin-configs-that-dont-break-on-update-my-checklist-4dkn": {
+  "zh_title": "Minecraft Paper 插件配置更新不崩：我的检查清单",
+  "zh_oneliner": "一份面向 Minecraft Paper 插件开发者的配置维护清单，聚焦版本更新时如何避免配置失效与兼容问题。",
+  "en_title": "Minecraft Paper Plugin Configs That Don't Break on Update: My Checklist",
+  "en_oneliner": "A config maintenance checklist for Minecraft Paper plugin developers, focused on avoiding breakage and compatibility issues when versions update."
+ },
+ "https://dev.to/promptgongbang/ai-game-dev-update-from-korea-i-built-a-seoul-commute-game-by-talking-to-claude-1pf8": {
+  "zh_title": "韩国 AI 游戏开发近况：我靠和 Claude 对话做出了首尔通勤游戏",
+  "zh_oneliner": "一位自称不会写代码的韩国创作者分享用自然语言指挥 Claude、三天做出一款首尔通勤主题游戏的经历。",
+  "en_title": "AI game-dev update from Korea: I built a Seoul commute game by talking to Claude",
+  "en_oneliner": "A Korean creator who says they cannot code shares how they built a Seoul commute game in three days by directing Claude in plain words."
  }
 }
