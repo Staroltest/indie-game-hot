@@ -74290,5 +74290,53 @@
   "zh_oneliner": "B站新游《三国志：王道天下》公测首日冲进国区 iOS 畅销榜前四，走的是高规格研发、低入局门槛并升级战场策略的路线。",
   "en_title": "Deeper strategy, lower barrier: Bilibili's new game hit the top-grossing top four on day one",
   "en_oneliner": "Bilibili's new title Romance of the Three Kingdoms: Path of Kings reached the top four of China's iOS top-grossing chart on launch day, pairing high production values and a low entry barrier with deeper battlefield strategy."
+ },
+ "http://www.gamelook.com.cn/2026/12/609516": {
+  "zh_title": "字节下场 AI 3D模型生成！朱诗敏：Seed3D 3.0如何搞定3D美术资产生成？",
+  "zh_oneliner": "文章介绍字节的 Seed3D 3.0 如何把 AI 3D 生成带入游戏美术资产的工业化生产管线，对评估建模提效工具的独立团队有参考价值。",
+  "en_title": "ByteDance Enters AI 3D Model Generation: How Seed3D 3.0 Tackles 3D Art Asset Production",
+  "en_oneliner": "The article looks at how ByteDance's Seed3D 3.0 brings AI 3D generation into industrial game-art pipelines, a useful reference for indie teams evaluating modeling tools."
+ },
+ "http://www.gamelook.com.cn/2026/12/609528": {
+  "zh_title": "买量大佬发力！点点第四款休闲SLG出炉，三七下场3D消除",
+  "zh_oneliner": "报道梳理点点互动推出第四款休闲 SLG、三七互娱入局 3D 消除的动作，呈现头部买量厂商在休闲品类上的新一轮布局。",
+  "en_title": "User-Acquisition Giants Make Their Move: DianDian's Fourth Casual SLG Arrives as 37 Interactive Enters 3D Match-3",
+  "en_oneliner": "The report tracks DianDian Interactive's fourth casual SLG and 37 Interactive's entry into 3D match-3, showing how top user-acquisition publishers are repositioning in casual genres."
+ },
+ "https://dev.to/member_ecae9f8e/ingan-gundaneul-magneun-mawang-sijeom-dark-lords-castleyi-yeog-taweodipenseuwa-gongjung-hwasal-yogyeog-seolgye-1fa3": {
+  "zh_title": "以魔王视角抵挡人类军团：Dark Lord's Castle 的逆塔防与空中截箭设计",
+  "zh_oneliner": "开发日志拆解这款逆塔防如何用战前阵容锁定和魔王亲自截落箭矢，把静态布防与实时干预分成两种乐趣。",
+  "en_title": "Holding Off the Human Legion as the Dark Lord: Dark Lord's Castle's Reverse Tower Defense and Mid-Air Arrow Interception Design",
+  "en_oneliner": "This devlog breaks down how the reverse tower defense splits static pre-battle formation locking from real-time intervention, with the Dark Lord personally swatting arrows out of the air."
+ },
+ "https://dev.to/member_ecae9f8e/jungbog-bbobgiga-jjajeungnaji-anhneun-beob-monseuteo-mateumonster-martyi-20goldeu-opeuninggwa-24jong-monseuteo-seongjang-seolgye-jkk": {
+  "zh_title": "让重复抽取不惹人烦：Monster Mart 的 20 金币开局与 24 种怪物养成设计",
+  "zh_oneliner": "开发日志讲述这款离线策略 Roguelite 队伍构筑游戏如何用首夜有限的 20 金币制造即时抉择，并支撑后续的怪物收集与成长。",
+  "en_title": "Making Duplicate Pulls Less Annoying: Monster Mart's 20-Gold Opening and 24-Monster Progression Design",
+  "en_oneliner": "The devlog explains how this offline strategy roguelite team-builder uses a tight 20-gold first night to force immediate trade-offs while supporting longer-term monster collection and growth."
+ },
+ "https://dev.to/atd_digital/make-hud-warnings-readable-without-relying-on-color-3hip": {
+  "zh_title": "不靠颜色也能读懂 HUD 警告",
+  "zh_oneliner": "文章提醒仅用红绿区分状态会让部分玩家只能猜测，建议为每种警告状态设计可辨识的形状或标识。",
+  "en_title": "Make HUD warnings readable without relying on color",
+  "en_oneliner": "The article warns that distinguishing states by red versus green alone leaves some players guessing, and suggests giving each warning state a recognizable shape or mark."
+ },
+ "https://dev.to/member_ecae9f8e/chu-ji-qian-rotukutokong-zhong-shi-ji-tiluo-tosini-tawadeihuensudark-lords-castle-nozhan-dou-she-ji-8ph": {
+  "zh_title": "出击前锁定与空中截箭：逆塔防 Dark Lord's Castle 的战斗设计",
+  "zh_oneliner": "这篇开发笔记说明游戏如何明确区分战前编队锁定带来的静态策略，与战斗中实时介入带来的动态操作。",
+  "en_title": "Pre-Battle Lock-In and Mid-Air Arrow Interception: The Combat Design of Reverse Tower Defense Dark Lord's Castle",
+  "en_oneliner": "This dev note explains how the game clearly separates the static strategy of locking your formation before battle from the dynamic action of intervening in real time during combat."
+ },
+ "https://dev.to/member_ecae9f8e/roguraitono1tanmu-she-ji-nazemonster-mart-nochu-qi-suo-chi-jin-ha20koinnanoka-3ojb": {
+  "zh_title": "Roguelite 第一回合设计：Monster Mart 的初始资金为何是 20 枚金币",
+  "zh_oneliner": "开发日志解释首夜恰好 20 枚金币的设定如何定下整局节奏，并影响玩家构筑队伍时的取舍。",
+  "en_title": "Designing a Roguelite's First Turn: Why Monster Mart Starts You With Exactly 20 Coins",
+  "en_oneliner": "The devlog explains how starting the first night with exactly 20 coins sets the pace of the whole run and shapes the trade-offs players make while building their team."
+ },
+ "https://www.youxituoluo.com/535183.html": {
+  "zh_title": "首日畅销TOP3，又一款SLG突围，首战告捷背后是“玩家关系”长线布局",
+  "zh_oneliner": "报道复盘 B 站发行的《三国志：王道天下》公测首日登上 iOS 免费榜第一、畅销榜第三的表现，以及其长线运营玩家关系的布局。",
+  "en_title": "Top 3 Grossing on Day One: Another SLG Breaks Through, With a Long-Term Player-Relationship Play Behind the Win",
+  "en_oneliner": "The report reviews how Bilibili-published Sangokushi: Oudou Tenka topped the iOS free chart and hit No. 3 grossing on its open-beta debut, and the long-term player-relationship strategy behind it."
  }
 }
