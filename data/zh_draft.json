@@ -74188,5 +74188,17 @@
   "zh_oneliner": "一位独立开发者复盘战术 RPG 中百分比陷阱伤害的调校问题，说明改成固定数值后解决了哪些平衡难题。",
   "en_title": "Cutting trap damage to 5-8 flat per hit: what broke, and what fixed it",
   "en_oneliner": "An indie developer recounts the tuning problems caused by percentage-based trap damage in a tactical RPG and what switching to flat values fixed."
+ },
+ "https://dev.to/flikgai/how-claude-opus-56-built-a-3d-ukiyo-e-racing-game-in-31-minutes-for-938-e6": {
+  "zh_title": "Claude Opus 5.6 用 31 分钟、9.38 美元做出一款 3D 浮世绘竞速游戏",
+  "zh_oneliner": "作者记录用 Claude Opus 5.6 在半小时内生成一款浮世绘风格的 3D 街机竞速游戏，整个游戏装进单个 HTML 文件，画面与音乐都靠程序生成。",
+  "en_title": "How Claude Opus 5.6 built a 3D ukiyo-e racing game in 31 minutes for $9.38",
+  "en_oneliner": "The author documents generating a ukiyo-e-styled 3D arcade racing game with Claude Opus 5.6 in half an hour, packed into a single HTML file with procedural graphics and music."
+ },
+ "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1214-1220-part1": {
+  "zh_title": "itch 一周游戏汇：12月14日-12月20日（上）",
+  "zh_oneliner": "indienova 汇总 12 月 14 日至 20 日 itch.io 上值得一试的新独立游戏上半部分，方便开发者快速浏览同行新作。",
+  "en_title": "itch weekly game roundup: December 14-20 (part 1)",
+  "en_oneliner": "indienova rounds up the first half of notable new indie games on itch.io from December 14 to 20, a quick way for developers to browse peers' latest work."
  }
 }
