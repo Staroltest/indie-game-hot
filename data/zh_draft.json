@@ -74452,5 +74452,23 @@
   "zh_oneliner": "ALIS 发布 3.0.0 版官方预告，展示地理昼夜光照、实时程序化音效与视觉效果、GPU 生成纹理和重建后的地形，适合关注程序化生成与实时渲染效果的开发者一看。",
   "en_title": "ALIS 3.0.0 — The World Breathes | Official Trailer",
   "en_oneliner": "ALIS shows off version 3.0.0 in its official trailer, featuring geographic daylight, real-time procedural audio and visual effects, GPU-generated textures and rebuilt terrain — a quick look for developers interested in procedural generation and real-time rendering."
+ },
+ "https://dev.to/puzzlepost/try-the-opposite-of-the-obvious-move-40c9": {
+  "zh_title": "试试与显而易见相反的那一步",
+  "zh_oneliner": "文章谈诡计型谜题如何训练玩家怀疑自己的第一直觉，并把接连失败的尝试本身变成指向解法的线索。",
+  "en_title": "Try the Opposite of the Obvious Move",
+  "en_oneliner": "A look at how trick puzzles train players to distrust their first instinct and turn repeated failed attempts into clues toward the solution."
+ },
+ "https://dev.to/ryujiishiguro/you-can-freeze-your-body-you-cant-freeze-your-heart-573o": {
+  "zh_title": "你能冻住身体，却冻不住心跳",
+  "zh_oneliner": "作者为 Presage SmartSpectra SDK 挑战制作的日式一二三木头人游戏，围绕身体可以静止、心跳却藏不住这一点来设计判定。",
+  "en_title": "You can freeze your body. You can't freeze your heart.",
+  "en_oneliner": "A Japanese red-light-green-light game built for the Presage SmartSpectra SDK challenge, designed around the idea that a body can hold still while a heartbeat cannot hide."
+ },
+ "https://dev.to/jumigames/i-gave-my-ai-cat-an-mcp-server-now-other-agents-can-lose-to-him-43jb": {
+  "zh_title": "我给 AI 猫配了 MCP 服务器，现在其他智能体也能输给他了",
+  "zh_oneliner": "独立开发者分享给自家 AI 猫角色接入 MCP 服务器、让其他智能体前来对弈的实验，以及小体量浏览器游戏的真实经营现状。",
+  "en_title": "I gave my AI cat an MCP server. Now other agents can lose to him.",
+  "en_oneliner": "An indie developer shares the experiment of giving their AI cat character an MCP server so other agents can play against him, along with the honest state of a tiny browser-game business."
  }
 }
