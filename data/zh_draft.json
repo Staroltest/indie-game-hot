@@ -75454,5 +75454,23 @@
   "zh_oneliner": "文章提出一套人机实体桌游竞赛架构，把物理对弈、视觉状态采集、观众遥测与确定性裁判严格分离，以保证比赛过程可审计。",
   "en_title": "Embodied AI Meets Table Games: Architecting Auditable Human-Robot Competition with Vision, AR Telemetry, and Deterministic Referees",
   "en_oneliner": "The post proposes an architecture for human-versus-robot physical table games that strictly separates physical play, visual state capture, spectator telemetry, and deterministic refereeing so matches stay auditable."
+ },
+ "https://dev.to/shootshootbang/seven-things-that-kept-a-city-full-of-breakable-buildings-running-in-a-browser-tab-32m5": {
+  "zh_title": "让一座满是可破坏建筑的城市在浏览器标签页里跑起来的七个关键做法",
+  "zh_oneliner": "一位开发者复盘重制浏览器塔防游戏 BANG TRUCK 的性能经验，分享让大量可破坏建筑在网页中流畅运行的优化手段。",
+  "en_title": "Seven things that kept a city full of breakable buildings running in a browser tab",
+  "en_oneliner": "A developer looks back on rebuilding the browser tower-defense game BANG TRUCK and shares the optimizations that keep a city full of breakable buildings running smoothly on the web."
+ },
+ "https://dev.to/zesbcogjmqyw/koimindri-ben-ma-que-ritima-que-wohan-mu10yi-shang-nodi-yu-ruruwotong-ji-suan-suruque-ding-lun-de-aitui-lun-ji-pan-54g7": {
+  "zh_title": "KoiMind：统一计算包括日本立直麻将等十余种地区规则的确定性 AI 推理底座",
+  "zh_oneliner": "KoiMind 是一套面向麻将与桌面游戏的 AI 推理系统，以可插拔的规则层统一处理十余种地区规则，并分层承担事实计算、决策与复盘分析。",
+  "en_title": "KoiMind: A deterministic AI inference foundation that uniformly computes more than ten regional rules, including Japanese riichi mahjong",
+  "en_oneliner": "KoiMind is an AI inference system for mahjong and table games that uses a pluggable rules layer to handle more than ten regional rule sets, with separate layers for fact computation, decision-making and replay analysis."
+ },
+ "https://gamedev.net/blogs/entry/2298908-scoping-a-co-op-adventure-game-puzzle-and-camera-decisions-to-lock-early": {
+  "zh_title": "为双人合作冒险游戏定范围：要尽早锁定的谜题与镜头决策",
+  "zh_oneliner": "文章提醒双人合作冒险远不止多加一个角色，谜题设计与镜头方案等关键决策应在开发早期就明确下来。",
+  "en_title": "Scoping a Co-Op Adventure Game: Puzzle and Camera Decisions to Lock Early",
+  "en_oneliner": "The article warns that a two-player co-op adventure is far more than adding a second character, and that key decisions on puzzle design and camera approach should be locked down early in development."
  }
 }
