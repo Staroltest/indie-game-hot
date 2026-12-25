@@ -75304,5 +75304,35 @@
   "zh_oneliner": "一位独立开发者介绍自己单人开发的单手宇宙合成益智游戏，并邀请玩家参与其安卓版公开测试。",
   "en_title": "I built COSMO DROP v4.10.0 — a free cosmic merge puzzle, and the Android open beta is looking for testers worldwide",
   "en_oneliner": "A solo indie developer introduces a one-thumb cosmic merge puzzle game and invites players to join its Android open beta."
+ },
+ "https://dev.to/hl_93140715eed7c83a782f/12-verified-open-source-interactive-fiction-visual-novels-you-can-play-in-your-browser-right-now-3g6j": {
+  "zh_title": "12 款可在浏览器直接游玩的开源互动小说与视觉小说",
+  "zh_oneliner": "盘点 GitHub 上以 MIT、GPL 等开源协议发布的互动小说与视觉小说作品，涵盖 Twine 与 Ren'Py 等工具制作的项目，可供独立开发者参考叙事游戏的开源实践。",
+  "en_title": "12 Verified Open-Source Interactive Fiction & Visual Novels You Can Play in Your Browser Right Now",
+  "en_oneliner": "A roundup of interactive fiction and visual novels released on GitHub under open-source licenses such as MIT and GPL, including projects built with Twine and Ren'Py, offering indie developers a reference for open narrative-game practice."
+ },
+ "https://dev.to/kehinde_owolabi_e2e54567a/i-built-cmjs-a-drop-in-visual-gameplay-plugin-for-limn-engine-16dp": {
+  "zh_title": "我为 Limn Engine 做了一个即插即用的视觉与玩法插件 cm.js",
+  "zh_oneliner": "作者为浏览器 2D 游戏引擎 Limn Engine 开发了插件 cm.js，为单文件快速搭建的项目补充画面淡入淡出、速度拖尾等打磨效果。",
+  "en_title": "I Built cm.js: A Drop-In Visual & Gameplay Plugin for Limn Engine",
+  "en_oneliner": "The author built cm.js, a plugin for the browser 2D game engine Limn Engine, adding polish such as screen fades and speed trails to projects set up from a single script file."
+ },
+ "https://dev.to/lyknj_harod/resolution-independent-canvas-typography-genre-style-tokens-for-game-thumbnails-in-typescript-2ck9": {
+  "zh_title": "用 TypeScript 实现与分辨率无关的 Canvas 排版与游戏缩略图风格令牌",
+  "zh_oneliner": "介绍在浏览器缩略图编辑器中用相对坐标与类型风格令牌管理文字层，使同一设计能适配横幅、视频封面与方形图标等多种导出尺寸。",
+  "en_title": "Resolution-Independent Canvas Typography & Genre Style Tokens for Game Thumbnails in TypeScript",
+  "en_oneliner": "A look at managing text layers in a browser thumbnail editor with relative coordinates and genre style tokens, so one design can adapt to banners, video covers and square icons."
+ },
+ "https://dev.to/lyknj_harod/canvas-safe-zone-validation-high-contrast-title-rendering-for-169-and-11-game-assets-in-4049": {
+  "zh_title": "用 TypeScript 做 Canvas 安全区校验与高对比标题渲染，适配 16:9 与 1:1 游戏素材",
+  "zh_oneliner": "针对商店页同时展示宽屏缩略图与方形图标的场景，讲解如何校验标题安全区并保证高对比可读性，避免关键文字被裁切。",
+  "en_title": "Canvas Safe-Zone Validation & High-Contrast Title Rendering for 16:9 and 1:1 Game Assets in TypeScript",
+  "en_oneliner": "For storefronts that show both widescreen thumbnails and square icons, this explains how to validate title safe zones and keep text high-contrast and readable without clipping."
+ },
+ "https://dev.to/xjtumj/programming-swung-lofi-drums-at-80-90-bpm-in-the-browser-2c9d": {
+  "zh_title": "在浏览器里编排 80-90 BPM 的摇摆 Lo-fi 鼓点",
+  "zh_oneliner": "讲解为何仅靠速度做不出 Lo-fi 律动，并演示如何在浏览器中为游戏 Jam 或副项目快速编排带摇摆感的鼓组循环。",
+  "en_title": "Programming Swung Lofi Drums at 80-90 BPM in the Browser",
+  "en_oneliner": "An explanation of why tempo alone does not create a lo-fi groove, with a browser-based approach to programming swung drum loops for game jams and side projects."
  }
 }
