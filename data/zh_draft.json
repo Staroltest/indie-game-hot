@@ -74338,5 +74338,59 @@
   "zh_oneliner": "报道复盘 B 站发行的《三国志：王道天下》公测首日登上 iOS 免费榜第一、畅销榜第三的表现，以及其长线运营玩家关系的布局。",
   "en_title": "Top 3 Grossing on Day One: Another SLG Breaks Through, With a Long-Term Player-Relationship Play Behind the Win",
   "en_oneliner": "The report reviews how Bilibili-published Sangokushi: Oudou Tenka topped the iOS free chart and hit No. 3 grossing on its open-beta debut, and the long-term player-relationship strategy behind it."
+ },
+ "http://www.gamelook.com.cn/2026/12/609566": {
+  "zh_title": "《三体短篇集：平行之境》动画剧集发布，网友热议：“有爱死机那味儿”！",
+  "zh_oneliner": "国产科幻动画《三体短篇集：平行之境》上线后引发热议，不少网友将其观感与《爱，死亡和机器人》相提并论。",
+  "en_title": "Three-Body Shorts: Parallel Realms animated series launches, viewers say it has a Love, Death & Robots vibe",
+  "en_oneliner": "The Chinese sci-fi animated series Three-Body Shorts: Parallel Realms sparked lively discussion after launch, with many viewers comparing its feel to Love, Death & Robots."
+ },
+ "http://www.gamelook.com.cn/2026/12/609606": {
+  "zh_title": "与玩家一年共筑之后《传奇世界重制版》今日正式上线",
+  "zh_oneliner": "盛趣游戏《传奇世界》原班人马打造的重制版正式上线并同步开启新区，后续还将开放全新的跨服世界。",
+  "en_title": "After a year of co-building with players, The World of Legend Remake officially launches today",
+  "en_oneliner": "The remake of The World of Legend, built by the original Shanda Games team, has officially launched with a new server, and a cross-server world is set to follow."
+ },
+ "https://dev.to/lumiogames/chatgpt-and-codex-now-generate-native-game-sfx-and-music-here-is-my-51-second-live-test-2efn": {
+  "zh_title": "ChatGPT 与 Codex 现可生成原生游戏音效与音乐：51 秒实测",
+  "zh_oneliner": "作者实测用 ChatGPT 与 Codex 直接生成游戏音效和背景音乐，试图解决独立开发中音频资源迟迟不到位、拖慢进度的常见卡点。",
+  "en_title": "ChatGPT and Codex Now Generate Native Game SFX and Music—Here Is My 51-Second Live Test",
+  "en_oneliner": "The author tests generating game sound effects and background music directly with ChatGPT and Codex, aiming at the common indie bottleneck where missing audio stalls a build."
+ },
+ "https://www.gameres.com/901204023.html": {
+  "zh_title": "葫芦洞天，妖趣万千！《长安幻想》四周年资料片“妖灵洞天”今日重磅开启！",
+  "zh_oneliner": "《长安幻想》四周年资料片“妖灵洞天”上线，新增妖灵养成机制与可自定义成长的特殊妖灵，并配套达人共创与线下活动。",
+  "en_title": "Chang'an Fantasy fourth-anniversary expansion Yaoling Dongtian launches today",
+  "en_oneliner": "The fourth-anniversary expansion for Chang'an Fantasy adds a new spirit-raising system with a customizable special spirit, alongside creator co-creation and offline events."
+ },
+ "https://forum.cocos.org/t/topic/178519": {
+  "zh_title": "Spine 4.2 wasm 版本的 2 个 Bug，附 Demo 和解决方法",
+  "zh_oneliner": "开发者分享 Spine 4.2 wasm 版运行时出现的两个内存越界类 Bug，并附上可复现的 Demo 与相应的解决办法。",
+  "en_title": "Two bugs in the Spine 4.2 wasm build, with demo and fixes",
+  "en_oneliner": "A developer shares two out-of-bounds memory bugs found in the Spine 4.2 wasm runtime, along with a reproducible demo and workarounds."
+ },
+ "https://dev.to/xuanxu_yin_fa285069a81930/i-built-sheru-bhai-game-a-free-3d-open-world-life-simulator-multiplayer-browser-game-hub-2g81": {
+  "zh_title": "我做了 Sheru Bhai Game：免费 3D 开放世界生活模拟与多人浏览器游戏站",
+  "zh_oneliner": "作者把走红的 Sheru Bhai 梗做成可即开即玩的浏览器游戏站，包含 3D 开放世界生活模拟与多人玩法，而非静态图站或需要模拟器的 APK。",
+  "en_title": "I Built Sheru Bhai Game: A Free 3D Open-World Life Simulator & Multiplayer Browser Game Hub",
+  "en_oneliner": "The author turned the viral Sheru Bhai meme into an instantly playable browser game hub with a 3D open-world life simulator and multiplayer, instead of a static gallery or an emulator-locked APK."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/a-browser-game-is-an-input-problem-before-it-is-a-game-l9i": {
+  "zh_title": "浏览器游戏首先是输入问题，其次才是游戏",
+  "zh_oneliner": "作者认为免下载不只是分发技巧，浏览器游戏必须先解决鼠标、触控板等输入方式下的可玩性，才谈得上留住玩家。",
+  "en_title": "A browser game is an input problem before it is a game",
+  "en_oneliner": "No-download is not just a distribution trick: a browser game first has to play well with a mouse, trackpad and other everyday inputs before it can hold its audience."
+ },
+ "https://dev.to/leo_wong_12555ba8c901c8ce/a-puzzle-with-two-answers-is-not-a-puzzle-unique-solution-generation-3e6j": {
+  "zh_title": "有两个答案的谜题不算谜题：唯一解生成",
+  "zh_oneliner": "作者拆解 Star Battle 变体谜题的生成难点，指出保证唯一解正是多数业余实现最容易跳过、却最关键的一步。",
+  "en_title": "A puzzle with two answers is not a puzzle: unique-solution generation",
+  "en_oneliner": "The author breaks down generating Star Battle variant puzzles, arguing that guaranteeing a unique solution is the crucial step most hobby implementations skip."
+ },
+ "https://dev.to/craftdesk/making-a-free-cc0-vroid-eye-texture-pack-the-four-png-slots-sizes-and-what-to-credit-3c27": {
+  "zh_title": "制作免费 CC0 VRoid 眼睛贴图包：四个 PNG 槽位、尺寸与署名说明",
+  "zh_oneliner": "作者整理了一套免费的 VRoid Studio 眼睛贴图样本，并记录四个 PNG 槽位的布局、尺寸与授权署名要点，方便他人直接套用。",
+  "en_title": "Making a free CC0 VRoid eye texture pack: the four PNG slots, sizes, and what to credit",
+  "en_oneliner": "The author documents a free eye texture sample for VRoid Studio, covering the four PNG slot layout, sizes and licensing notes so others can reuse it directly."
  }
 }
