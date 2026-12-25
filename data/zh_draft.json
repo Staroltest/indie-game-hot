@@ -75238,5 +75238,53 @@
   "zh_oneliner": "JoltArcade 已上线 12 款用 Claude 制作、可在浏览器游玩的原创游戏，涵盖体育、单词、问答、数字与动作，展示一套可重复的提示词生产流程。",
   "en_title": "How JoltArcade Built 12 AI Games With Claude: A Prompt-and-Play Pipeline",
   "en_oneliner": "JoltArcade has shipped 12 original Claude-built browser games across sports, word, trivia, numbers and action, showing a repeatable prompt-driven pipeline."
+ },
+ "https://dev.to/aitoolsteps/how-to-use-roblox-build-for-beginners-free-ai-games-7oc": {
+  "zh_title": "Roblox Build 新手入门：免费 AI 生成游戏怎么用",
+  "zh_oneliner": "一篇面向新手的教程，介绍如何在 Roblox 应用里用一句话描述想法、让 AI 帮忙生成可玩的游戏。",
+  "en_title": "How to Use Roblox Build for Beginners (Free AI Games)",
+  "en_oneliner": "A beginner tutorial on describing a game idea in plain words inside the Roblox app and letting AI help generate a playable result."
+ },
+ "https://dev.to/nadinev/building-brickpop-a-lazy-loaded-threejs-brick-studio-with-ldrio-exports-part-2-7oc": {
+  "zh_title": "打造 BrickPop：懒加载的 Three.js 积木工作室与 .ldr/.io 导出（下篇）",
+  "zh_oneliner": "开发日志记录了一款浏览器端 3D 积木搭建工具的实现，涵盖懒加载、年龄分级套件与模型文件导出。",
+  "en_title": "Building BrickPop: A Lazy-Loaded Three.js Brick Studio with .ldr/.io Exports (Part 2)",
+  "en_oneliner": "A dev log on building a browser-based 3D brick studio, covering lazy loading, age-tiered kits, and model file exports."
+ },
+ "https://dev.to/perrinyong/webgl-webassembly-memory-profiling-snapshots-mobile-pss-b9n": {
+  "zh_title": "WebGL 与 WebAssembly 内存分析：快照与移动端 PSS",
+  "zh_oneliner": "一篇技术文章拆解浏览器 WebGL、Unity WebGL 与微信小游戏的运行时内存构成，以及如何用快照定位占用。",
+  "en_title": "WebGL & WebAssembly Memory Profiling: Snapshots & Mobile PSS",
+  "en_oneliner": "A technical piece breaking down runtime memory in browser WebGL, Unity WebGL, and WeChat Mini Games, and how snapshots help locate usage."
+ },
+ "https://dev.to/sranswal/i-built-a-3d-driving-game-where-your-pulse-shapes-the-traffic-vyro-2b1m": {
+  "zh_title": "我做了一款用脉搏塑造车流的 3D 驾驶游戏 VYRO",
+  "zh_oneliner": "开发者分享了一款把手机当方向盘、让心率影响交通节奏的 3D 驾驶游戏的制作过程。",
+  "en_title": "I Built a 3D Driving Game Where Your Pulse Shapes the Traffic | VYRO",
+  "en_oneliner": "A developer shares how they built a 3D driving game that uses a phone as the steering wheel and heart rate to shape the traffic."
+ },
+ "https://dev.to/antonioprosperi2svg/merry-christmas-dev-a-street-fighter-ii-memory-from-the-90s-gb6": {
+  "zh_title": "圣诞快乐，DEV！一段九十年代《街头霸王 II》的回忆",
+  "zh_oneliner": "一篇节日随笔，作者借圣诞向开发者社区分享自己对九十年代格斗游戏的怀旧记忆。",
+  "en_title": "Merry Christmas, DEV! A Street Fighter II Memory from the '90s 🎄🕹️",
+  "en_oneliner": "A holiday post sharing nostalgic memories of a 1990s fighting game with the developer community."
+ },
+ "https://www.youtube.com/watch?v=GLnhonvVacE": {
+  "zh_title": "Dev Mystery Hunt：复古 MMO 世界里的编程谜题",
+  "zh_oneliner": "一段介绍视频，宣布一组设在复古 MMO 世界中的八道编程谜题，可用任意语言按任意顺序解。",
+  "en_title": "Dev Mystery Hunt",
+  "en_oneliner": "An announcement video for eight programming puzzles set in a retro MMO world, solvable in any language and any order."
+ },
+ "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now": {
+  "zh_title": "真心一问：现在还有人在乎 DLSS 5 吗？",
+  "zh_oneliner": "一篇观点文章回顾 DLSS 5 从争议焦点到逐渐被淡忘的过程，讨论图形技术话题的热度消退。",
+  "en_title": "Genuine question: does anyone really care about DLSS 5 now?",
+  "en_oneliner": "An opinion piece tracing how DLSS 5 faded from controversy to an afterthought, and what that says about graphics tech hype cycles."
+ },
+ "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre": {
+  "zh_title": "Paralives 是我许久以来真正喜欢上的生活模拟游戏，像是品类的希望之光",
+  "zh_oneliner": "一篇评论文章称赞独立生活模拟游戏 Paralives 的温暖气质，认为它为该品类带来了新的活力。",
+  "en_title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+  "en_oneliner": "A commentary praising indie life sim Paralives for its warmth and charm, framing it as fresh hope for the genre."
  }
 }
