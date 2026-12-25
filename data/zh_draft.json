@@ -74392,5 +74392,29 @@
   "zh_oneliner": "作者整理了一套免费的 VRoid Studio 眼睛贴图样本，并记录四个 PNG 槽位的布局、尺寸与授权署名要点，方便他人直接套用。",
   "en_title": "Making a free CC0 VRoid eye texture pack: the four PNG slots, sizes, and what to credit",
   "en_oneliner": "The author documents a free eye texture sample for VRoid Studio, covering the four PNG slot layout, sizes and licensing notes so others can reuse it directly."
+ },
+ "https://forum.cocos.org/t/topic/178520": {
+  "zh_title": "现在AI发达，我又用AI把我的老游戏更新了，想通过副业赚点零花钱",
+  "zh_oneliner": "一位做了近十年休闲小游戏的程序员分享用 AI 补齐 UI 与美术短板、翻新三年前老游戏并尝试靠副业变现的经历。",
+  "en_title": "AI Is So Good Now That I Used It to Update My Old Game and Try to Earn Some Side Income",
+  "en_oneliner": "A programmer with nearly a decade in casual mini-games shares how AI helped cover his UI and art gaps to revive a three-year-old game as a side-income project."
+ },
+ "https://dev.to/edmondclaw/shipping-a-24-km-threejs-webgl-2-driving-game-to-mobile-browsers-shader-recovery-es5-boot-13l4": {
+  "zh_title": "把 24 公里 Three.js / WebGL 2 驾驶游戏送上移动浏览器：着色器恢复、ES5 启动门控与 4.6 秒启动",
+  "zh_oneliner": "作者复盘将开源的 24 公里意大利山路驾驶游戏适配移动浏览器的过程，重点讲着色器崩溃恢复、旧设备启动兼容与首屏加载优化。",
+  "en_title": "Shipping a 24 km Three.js / WebGL 2 Driving Game to Mobile Browsers: Shader Recovery, ES5 Boot Gates & 4.6 s Startup",
+  "en_oneliner": "A postmortem on adapting an open-source 24 km Italian mountain-road driving game for mobile browsers, covering shader crash recovery, legacy-device boot compatibility, and startup loading optimization."
+ },
+ "https://dev.to/streamentry/architecture-local-first-streamentry-puzzles-tini-apps-runlumi-windows-apps-et-outils-web-fr-56pb": {
+  "zh_title": "本地优先架构：Streamentry Puzzles、Tini Apps、RunLumi Windows 应用与法语 Web 工具",
+  "zh_oneliner": "作者介绍一套本地优先的应用架构，主张从逻辑游戏到文件转换工具都不必强制注册账号、常驻联网或塞入广告追踪。",
+  "en_title": "Local-first architecture: Streamentry Puzzles, Tini Apps, RunLumi Windows apps and French web tools",
+  "en_oneliner": "The author presents a local-first app architecture arguing that everything from logic games to file converters should work without forced accounts, constant connectivity, or ad trackers."
+ },
+ "http://www.gamelook.com.cn/2026/12/609617": {
+  "zh_title": "AI摧毁线上电竞？Cygame《影之诗》防AI作弊，强制选手“直播身体手部操作”",
+  "zh_oneliner": "Cygames 在 AI 作弊与服务器入侵风波后为《影之诗》线上赛事加码防作弊，要求选手直播露出手部操作以自证清白。",
+  "en_title": "Is AI Destroying Online Esports? Cygames Makes Shadowverse Players Stream Their Hands to Fight AI Cheating",
+  "en_oneliner": "After AI-cheating and server-intrusion incidents, Cygames tightened anti-cheat rules for online Shadowverse events, requiring players to stream their hand movements on camera."
  }
 }
