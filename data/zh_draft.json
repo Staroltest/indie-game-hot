@@ -77068,5 +77068,35 @@
   "zh_oneliner": "又一份 Flux Rec 非官方粉丝指南，这次以铜色暖光打造在雪景中依然轮廓清晰的温馨咖啡馆。",
   "en_title": "Heavy Snow, Winter Copper Glow: Build a Snow Café in Flux Rec",
   "en_oneliner": "Another unofficial fan-made Flux Rec guide, this time using copper-toned light for a cozy snow cafe that still reads clearly in the snow."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-gold-glow-build-a-snow-cafe-in-flux-rec-44dl": {
+  "zh_title": "大雪与冬日金光：在 Flux Rec 里建一间雪天咖啡馆",
+  "zh_oneliner": "一篇非官方社区建造指南，借室外大雪与室内暖金灯光的对比，示范如何在 Flux Rec 中搭出有氛围感的雪天咖啡馆。",
+  "en_title": "Heavy Snow, Winter Gold Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "An unofficial community build guide that uses the contrast between heavy snow outside and warm golden light inside to show how to create an atmospheric snow café in Flux Rec."
+ },
+ "https://dev.to/goutam_lambu_0a07d682a4ee/add-punchy-2d-screen-shake-hit-stop-in-pure-vanilla-js-with-ai-prompts-ml9": {
+  "zh_title": "用纯原生 JS 与 AI 提示词，为 2D 游戏加上有力的屏幕震动与打击停顿",
+  "zh_oneliner": "文章讲解如何不用第三方库、只靠原生 JavaScript 和 AI 提示词，给 HTML5 画布游戏加入屏幕震动与命中停顿，提升打击感。",
+  "en_title": "Add Punchy 2D Screen Shake & Hit-Stop in Pure Vanilla JS with AI Prompts",
+  "en_oneliner": "The post explains how to add screen shake and hit-stop to an HTML5 canvas game using only vanilla JavaScript and AI prompts, without third-party libraries."
+ },
+ "https://dev.to/ripoteamdev/build-challenge-a-winter-lilac-glow-snow-lantern-library-in-flux-rec-5hi6": {
+  "zh_title": "建造挑战：在 Flux Rec 里做一间冬日丁香光雪灯图书馆",
+  "zh_oneliner": "一个面向 Flux Rec 的冬季建造挑战，邀请玩家打造在大雪中依然清晰可读、带丁香色灯光的温馨图书馆角落。",
+  "en_title": "Build challenge: a winter lilac-glow snow lantern library in Flux Rec",
+  "en_oneliner": "A winter build challenge for Flux Rec inviting players to create a cozy library nook with lilac lighting that stays readable in heavy snow."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-brass-glow-build-a-snow-cafe-in-flux-rec-4m2b": {
+  "zh_title": "大雪与冬日黄铜光：在 Flux Rec 里建一间雪天咖啡馆",
+  "zh_oneliner": "一篇粉丝制作的建造指南，围绕冬日黄铜色暖光，介绍如何在 Flux Rec 中布置一间适合大雪天的温馨咖啡馆。",
+  "en_title": "Heavy Snow, Winter Brass Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "A fan-made build guide centered on warm winter brass lighting, showing how to arrange a cozy café for a heavy-snow day in Flux Rec."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-bronze-glow-build-a-snow-cafe-in-flux-rec-2h6d": {
+  "zh_title": "大雪与冬日青铜光：在 Flux Rec 里建一间雪天咖啡馆",
+  "zh_oneliner": "一篇非官方粉丝指南，以青铜色冬日灯光为主题，给出在 Flux Rec 里与朋友一起搭建雪天咖啡馆的思路。",
+  "en_title": "Heavy Snow, Winter Bronze Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "An unofficial fan guide themed around bronze winter lighting, offering ideas for building a snow café with friends in Flux Rec."
  }
 }
