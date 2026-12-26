@@ -75988,5 +75988,17 @@
   "zh_oneliner": "文章介绍如何借助 IPreprocessShaders 在 Unity 6 构建时剔除项目从未启用的着色器关键字变体，避免为无用变体白白耗费长时间编译。",
   "en_title": "How to Strip 60,000+ Unused Unity 6 Shader Variants With IPreprocessShaders (Without Breaking Your Materials)",
   "en_oneliner": "The article explains how to use IPreprocessShaders to strip shader keyword variants a Unity 6 project never enables, avoiding long build-time compilation of unused variants."
+ },
+ "https://dev.to/promptgongbang/seoul-commute-kartuli-upaso-windows-simulacia-680-marshrutit-4563": {
+  "zh_title": "《Seoul Commute》：680 条线路的免费 Windows 通勤模拟",
+  "zh_oneliner": "一款免费的 Windows 通勤模拟，收录首尔与京畿道 680 条路线，可步行或搭乘公交与地铁出行。",
+  "en_title": "Seoul Commute: A Free Windows Simulation with 680 Routes",
+  "en_oneliner": "A free Windows commuting simulation covering 680 routes across Seoul and Gyeonggi, traveled on foot or by bus and subway."
+ },
+ "https://www.blendernation.com/2026/12/26/how-does-high-bandwidth-memory-work-and-how-is-it-made": {
+  "zh_title": "高带宽内存如何工作，又是怎样制造的？",
+  "zh_oneliner": "一支视频拆解高带宽内存的工作原理与制造过程，并解释它为何如此难造且成本高昂。",
+  "en_title": "How does High Bandwidth Memory Work and How is it Made?",
+  "en_oneliner": "A video breaks down how High Bandwidth Memory works and is manufactured, and why it is so difficult and expensive to build."
  }
 }
