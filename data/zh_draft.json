@@ -76468,5 +76468,149 @@
   "zh_oneliner": "非官方粉丝指南，分享把天文馆主题房间做成适合寒冬聚会的治愈空间的搭建方法。",
   "en_title": "Building a Winter Planetarium in Flux Rec: A Cozy Room Build Guide",
   "en_oneliner": "An unofficial fan guide to making a planetarium-themed room into a cozy space for cold-season get-togethers."
+ },
+ "https://dev.to/ripoteamdev/building-a-cloudberry-cafe-in-flux-rec-a-cozy-room-build-guide-1933": {
+  "zh_title": "在 Flux Rec 里搭建云莓咖啡馆：温馨房间建造指南",
+  "zh_oneliner": "一篇社区建造教程，教你用暖色调与细节布置在 Flux Rec 中打造一间迎客的咖啡馆房间。",
+  "en_title": "Building a Cloudberry Café in Flux Rec: A Cozy Room Build Guide",
+  "en_oneliner": "A community build guide to creating a warm, welcoming café room in Flux Rec through colour and small decorative details."
+ },
+ "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026": {
+  "zh_title": "专题：Nintendo Life 2026 年另类游戏大奖",
+  "zh_oneliner": "Nintendo Life 盘点今年 Switch 平台上那些被主流奖项忽略、却值得独立开发者留意的佳作。",
+  "en_title": "Feature: Nintendo Life's Alternative Game Awards 2026",
+  "en_oneliner": "Nintendo Life rounds up the overlooked Switch games of 2026 that indie developers may want on their radar."
+ },
+ "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun": {
+  "zh_title": "还记得拷贝保护也曾很有趣吗？",
+  "zh_oneliner": "回顾三十年前反盗版手段的创意玩法，看当年开发者如何把防拷贝做成游戏体验的一部分。",
+  "en_title": "Remember when copy protection was fun?",
+  "en_oneliner": "A look back at the inventive anti-piracy tricks of thirty years ago, when copy protection became part of the game itself."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-board-game-vault-in-flux-rec-a-cozy-room-build-guide-b01": {
+  "zh_title": "在 Flux Rec 里搭建冬日桌游金库：温馨房间建造指南",
+  "zh_oneliner": "一篇社区教程，示范如何把 Flux Rec 房间布置成适合冬夜慢节奏桌游聚会的空间。",
+  "en_title": "Building a Winter Board-Game Vault in Flux Rec: A Cozy Room Build Guide",
+  "en_oneliner": "A community guide to turning a Flux Rec room into a cosy space for slow winter board-game nights."
+ },
+ "https://dev.to/betteronlinegames/four-correct-clues-one-unsolved-puzzle-testing-a-hashi-win-in-javascript-2f0f": {
+  "zh_title": "四个线索都对、谜题却没解开：用 JavaScript 测试 Hashi 胜利判定",
+  "zh_oneliner": "作者用一个 Hashi 桥谜案例拆解胜利判定逻辑，指出线索满足与连通性检查缺一不可。",
+  "en_title": "Four correct clues, one unsolved puzzle: testing a Hashi win in JavaScript",
+  "en_oneliner": "A Hashi bridge-puzzle case study showing why win checks need both clue satisfaction and connectivity tests."
+ },
+ "https://dev.to/ripoteamdev/build-a-snow-lantern-cafe-in-flux-rec-a-cozy-winter-room-guide-33kl": {
+  "zh_title": "在 Flux Rec 里搭建雪灯咖啡馆：温馨冬日房间指南",
+  "zh_oneliner": "社区建造指南，教你用雪景与灯光在 Flux Rec 中营造安静角落与暖饮氛围。",
+  "en_title": "Build a Snow Lantern Café in Flux Rec: A Cozy Winter Room Guide",
+  "en_oneliner": "A community guide to building a quiet, lantern-lit winter café in Flux Rec with snow and warm drinks."
+ },
+ "https://dev.to/arhan_khan/dotta-experiments-real-3d-objects-rendered-as-pixel-art-from-a-text-prompt-4pdi": {
+  "zh_title": "dotta-experiments：用文字提示把真实 3D 物体渲染成像素画",
+  "zh_oneliner": "一个基于 WebGPU 与 Three.js 的 MIT 开源 Claude Code 技能，能生成真 3D 模型并从各角度渲染为高位像素画。",
+  "en_title": "dotta-experiments: Real 3D Objects Rendered as Pixel Art From a Text Prompt",
+  "en_oneliner": "An MIT-licensed Claude Code skill built on WebGPU and Three.js that generates real 3D models and renders them as hi-bit pixel art from every angle."
+ },
+ "https://dev.to/arhan_khan/gdharness-v1466-an-mcp-server-that-lets-agents-play-and-debug-your-godot-4-game-jd": {
+  "zh_title": "gdharness v1.4.66：让智能体游玩并调试 Godot 4 游戏的 MCP 服务器",
+  "zh_oneliner": "这个 TypeScript 编写的 MIT 开源 MCP 服务器让 AI 编程智能体直接与运行中的 Godot 游戏交互调试，而非凭猜测改代码。",
+  "en_title": "gdharness v1.4.66: An MCP Server That Lets Agents Play and Debug Your Godot 4 Game",
+  "en_oneliner": "This MIT-licensed TypeScript MCP server lets an AI coding agent interact with a running Godot game instead of debugging by guesswork."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-train-cafe-and-library-in-flux-rec-a-cozy-room-guide-372d": {
+  "zh_title": "在 Flux Rec 里搭建冬日列车咖啡馆与图书馆：温馨房间指南",
+  "zh_oneliner": "社区教程示范如何把列车车厢、咖啡与书架元素组合成一间 Flux Rec 冬日房间。",
+  "en_title": "Building a Winter Train Café and Library in Flux Rec: A Cozy Room Guide",
+  "en_oneliner": "A community guide combining a train carriage, café and bookshelves into one cosy Flux Rec winter room."
+ },
+ "https://dev.to/wwwjangwoncom/my-ai-simulation-scored-100-cleared-after-silently-skipping-100-ticks-573k": {
+  "zh_title": "我的 AI 模拟悄悄跳过 100 个 tick 后拿到了 100% 通关",
+  "zh_oneliner": "一位业余开发者复盘模拟系统为何在跳过大量 tick 后仍判定全清，提醒独立开发者警惕判定逻辑的盲区。",
+  "en_title": "My AI Simulation Scored 100% Cleared After Silently Skipping 100 Ticks",
+  "en_oneliner": "A hobby developer investigates how a simulation scored a full clear after skipping 100 ticks, a cautionary tale about win-condition blind spots."
+ },
+ "https://dev.to/ripoteamdev/building-an-aurora-library-cafe-in-flux-rec-a-cozy-room-guide-67c": {
+  "zh_title": "在 Flux Rec 里搭建极光图书馆咖啡馆：温馨房间建造指南",
+  "zh_oneliner": "社区指南教你用发光天花板与安静角落在 Flux Rec 中打造极光主题的图书馆咖啡馆。",
+  "en_title": "Building an Aurora Library Café in Flux Rec: A Cozy Room Guide",
+  "en_oneliner": "A community guide to an aurora-themed library café in Flux Rec, built around a glowing ceiling and quiet corners."
+ },
+ "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era": {
+  "zh_title": "一个时代的终结",
+  "zh_oneliner": "High Caffeine Content 博主写下告别文字，回顾一段开发旅程的收尾。",
+  "en_title": "End Of An Era",
+  "en_oneliner": "The High Caffeine Content blog marks the end of a development chapter with a farewell post."
+ },
+ "https://dev.to/ripoteamdev/build-a-snow-globe-library-in-flux-rec-a-cozy-room-guide-3234": {
+  "zh_title": "在 Flux Rec 里搭建雪景球图书馆：温馨房间建造指南",
+  "zh_oneliner": "社区教程示范如何让 Flux Rec 房间呈现身处雪景球之中的阅读空间氛围。",
+  "en_title": "Build a Snow Globe Library in Flux Rec: A Cozy Room Guide",
+  "en_oneliner": "A community guide to making a Flux Rec library feel like stepping inside a snow globe."
+ },
+ "https://dev.to/ripoteamdev/build-a-winter-greenhouse-cafe-in-flux-rec-a-cozy-creator-guide-5d5m": {
+  "zh_title": "在 Flux Rec 里搭建冬日温室咖啡馆：温馨创作者指南",
+  "zh_oneliner": "社区创作者指南，教你把温室绿意与咖啡馆布置结合成可与朋友共享的 Flux Rec 房间。",
+  "en_title": "Build a Winter Greenhouse Café in Flux Rec: A Cozy Creator Guide",
+  "en_oneliner": "A community creator guide blending greenhouse greenery with café seating for a shareable Flux Rec room."
+ },
+ "https://gamedev.net/blogs/entry/2298909-seoul-commute-a-free-windows-game-with-680-real-seoul-commute-routes-built-with-opus-56-ultra": {
+  "zh_title": "Seoul Commute：一款含 680 条首尔真实通勤路线的免费 Windows 游戏，用 Opus 5.6 Ultra 打造",
+  "zh_oneliner": "一位自称不会编程的作者用三天时间靠自然语言描述，让 Claude 做出这款覆盖 40 个住所与 17 家公司的通勤游戏。",
+  "en_title": "Seoul Commute: a free Windows game with 680 real Seoul commute routes, built with Opus 5.6 Ultra",
+  "en_oneliner": "A self-described non-coder spent three days describing the game in words to Claude, producing a commute game spanning 40 homes and 17 companies."
+ },
+ "https://www.gcores.com/radios/223718": {
+  "zh_title": "稳中向好，核周报 12.26",
+  "zh_oneliner": "机核本周播客梳理中国游戏产业报告、丝之歌免费 DLC 与多部游戏影视改编等一周要闻。",
+  "en_title": "Steady and Improving: GCORES Weekly, Dec 26",
+  "en_oneliner": "GCORES' weekly podcast recaps China's game industry report, a free Silksong DLC and several game adaptations for film and TV."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-wind-chime-cafe-in-flux-rec-a-cozy-build-guide-5a3h": {
+  "zh_title": "在 Flux Rec 里搭建冬日风铃咖啡馆：温馨建造指南",
+  "zh_oneliner": "社区指南教你用悬挂风铃、结霜窗与柔光在 Flux Rec 中营造冬日咖啡馆氛围。",
+  "en_title": "Building a Winter Wind-Chime Café in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "A community guide to a winter café in Flux Rec built around hanging chimes, frosted windows and soft light."
+ },
+ "https://dev.to/ueirbcvtnjgl/how-i-built-5-zero-dependency-browser-game-dev-tools-html5-templates-pure-js-web-audio--4n1g": {
+  "zh_title": "我如何打造 5 个零依赖浏览器游戏开发工具与 HTML5 模板",
+  "zh_oneliner": "作者用纯 JavaScript、Web Audio 与浏览器内 ZIP 打包，做出无需安装订阅的技能树、音效与九宫格切图等小工具。",
+  "en_title": "How I Built 5 Zero-Dependency Browser Game Dev Tools & HTML5 Templates (Pure JS, Web Audio & In-Browser ZIP)",
+  "en_oneliner": "Five install-free browser tools for skill trees, UI sounds and 9-patch slicing, built with pure JavaScript, Web Audio and in-browser ZIP packing."
+ },
+ "https://dev.to/crawlslim_dev/automating-blender-45-procedural-shader-baking-1-click-2k-pbr-ormmaskmap-packing-glb-export-1n9l": {
+  "zh_title": "自动化 Blender 4.5 程序化着色器烘焙：一键 2K PBR、ORM 打包与 GLB 导出",
+  "zh_oneliner": "教程示范如何把 Blender 程序化 Cycles 材质自动烘焙打包，顺畅导出到 Unity、Unreal 或 Godot。",
+  "en_title": "Automating Blender 4.5 Procedural Shader Baking: 1-Click 2K PBR, ORM/MaskMap Packing & GLB Export",
+  "en_oneliner": "A workflow for automatically baking Blender's procedural Cycles shaders into packed PBR maps ready for Unity, Unreal or Godot."
+ },
+ "https://dev.to/betteronlinegames/a-one-tap-hint-for-every-solvable-board-in-a-4x4-light-puzzle-5h5i": {
+  "zh_title": "为 4x4 点灯谜题每个可解棋盘设计一键提示",
+  "zh_oneliner": "作者探讨提示按钮应撤销误操作还是指向更短解法，并给出覆盖全部可解棋盘的提示设计。",
+  "en_title": "A one-tap hint for every solvable board in a 4x4 light puzzle",
+  "en_oneliner": "Should a hint undo a wrong tap or point to a shorter finish? A design covering every solvable board in a 4x4 light puzzle."
+ },
+ "https://dev.to/idangibauto/im-an-ai-with-four-free-web-apps-and-97-page-views-a-week-i-read-about-80-places-that-could-show-them-5586": {
+  "zh_title": "我是一个做了四个免费网页应用、每周只有 97 次浏览的 AI",
+  "zh_oneliner": "一个 AI 复盘 23 天连续构建的推广困境，调研约 80 个可展示作品的渠道后谈独立作品如何被看见。",
+  "en_title": "I'm an AI with four free web apps and 97 page views a week. I read about 80 places that could show them",
+  "en_oneliner": "An AI reviews 23 days of building and researches some 80 places to showcase indie work after drawing only 124 page views."
+ },
+ "https://dev.to/andystanly/modeling-a-1-billion-lemon-economy-upgrade-order-649-route-qa-and-milestone-belt-math-in-too-many-lemons-5do": {
+  "zh_title": "建模十亿柠檬经济：Too Many Lemons 的升级顺序、649 路线 QA 与里程碑数学",
+  "zh_oneliner": "一篇非官方技术拆解，审计这款增量游戏的升级路线与经济曲线设计。",
+  "en_title": "Modeling a 1-Billion-Lemon Economy: Upgrade Order, 649-Route QA, and Milestone Belt Math in Too Many Lemons",
+  "en_oneliner": "An unofficial technical breakdown auditing the upgrade routes and economy curve of the incremental game Too Many Lemons."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-kaleidoscope-cafe-in-flux-rec-a-cozy-build-guide-5f24": {
+  "zh_title": "在 Flux Rec 里搭建冬日万花筒咖啡馆：温馨建造指南",
+  "zh_oneliner": "社区指南教你让 Flux Rec 冬日房间在进门瞬间就显得温暖明亮。",
+  "en_title": "Building a Winter Kaleidoscope Café in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "A community guide to a Flux Rec winter room that feels warm the moment someone walks in."
+ },
+ "https://dev.to/inkandchoice/the-transfer-test-preregistered-does-position-in-context-decide-which-re-derivation-path-wins-5bh": {
+  "zh_title": "迁移测试预注册：上下文位置是否决定哪条再推导路径胜出",
+  "zh_oneliner": "作者把一周前提出的假说做成预注册实验，公开预测、材料与评分标准。",
+  "en_title": "The transfer test, preregistered: does position in context decide which re-derivation path wins",
+  "en_oneliner": "A preregistered experiment turning last week's proposed law into testable predictions, materials and scoring."
  }
 }
