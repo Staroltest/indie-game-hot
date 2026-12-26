@@ -76108,5 +76108,29 @@
   "zh_oneliner": "文章介绍在浏览器本地解析 .mdl/.vtf、.blend 与 .pmx 等 3D 文件的方案，避免把大体积模型上传到云端转换服务。",
   "en_title": "Parsing Source Engine .mdl/.vtf, Blender .blend, and MMD .pmx Files Locally in Browser WebAssembly",
   "en_oneliner": "The article introduces parsing 3D files such as .mdl/.vtf, .blend and .pmx locally in the browser, avoiding uploads of large models to cloud conversion services."
+ },
+ "https://www.gcores.com/articles/224044": {
+  "zh_title": "《逃离塔科夫》第二赛季“UNTAR”之手上线，《逃离塔科夫：竞技场》0.7.0跨年版本同步更新",
+  "zh_oneliner": "Battlestate Games为《逃离塔科夫》开启第二赛季并同步更新《竞技场》0.7.0版本，新增地图、武器与赛季规则，其赛季化内容运营与光照优化做法值得独立开发者参考。",
+  "en_title": "Escape from Tarkov Season 2 “Hand of UNTAR” Launches, Arena 0.7.0 New Year Update Arrives Alongside",
+  "en_oneliner": "Battlestate Games has opened Season 2 of Escape from Tarkov alongside the Arena 0.7.0 update, adding maps, weapons and seasonal rules in a seasonal content and lighting-optimization approach indie developers can learn from."
+ },
+ "https://www.gcores.com/radios/224035": {
+  "zh_title": "对画·《记忆管理局》导演&制片丨幸好，还有人愿意花6年时间做7集这样的动画！",
+  "zh_oneliner": "机核对话《记忆管理局》的导演与制片，复盘这部耗时六年、共七集的动画从立项、预算到配乐的制作过程，对长周期独立创作颇有参考价值。",
+  "en_title": "In Conversation with the Directors and Producer of Memory Bureau: Six Years for Seven Episodes of Animation",
+  "en_oneliner": "Gcores talks with the directors and producer of Memory Bureau about making a seven-episode animated series over six years, from greenlight and budgets to scoring, a useful reference for long-cycle independent creation."
+ },
+ "https://dev.to/quanxs/shared-global-palette-vs-per-frame-quantization-on-5-frame-2d-sprite-gifs-pillow-benchmark-o37": {
+  "zh_title": "5帧2D精灵GIF：共享全局调色板与逐帧量化的对比（Pillow基准测试）",
+  "zh_oneliner": "作者用Pillow实测多帧2D角色精灵的GIF编码，指出逐帧独立量化会让调色板错位、削弱压缩并带来色彩闪烁，共享全局调色板更适合静态像素占比高的动画。",
+  "en_title": "Shared Global Palette vs. Per-Frame Quantization on 5-Frame 2D Sprite GIFs (Pillow Benchmark)",
+  "en_oneliner": "A Pillow benchmark of multi-frame 2D sprite GIF encoding shows that per-frame quantization misaligns palettes, weakens compression and causes color flicker, while a shared global palette suits animations with many static pixels."
+ },
+ "https://dev.to/kenny_zheng_d7ad93bf8df90/how-colormixing-aoi-works-playable-color-mixer-colormatching-and-controls-guide-pl9": {
+  "zh_title": "《Colormixing Aoi》玩法解析：可玩的混色器、配色挑战与操作指南",
+  "zh_oneliner": "这篇指南拆解了浏览器混色解谜游戏《Colormixing Aoi》的调色、目标配色评分与每日挑战等机制，并附带可直接试玩的混色工具。",
+  "en_title": "How Colormixing Aoi Works: Playable Color Mixer, Colormatching, and Controls Guide",
+  "en_oneliner": "This guide breaks down the paint-mixing, target-color scoring and daily challenge mechanics of the browser puzzle game Colormixing Aoi, and includes a playable color mixer to try."
  }
 }
