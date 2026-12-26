@@ -75916,5 +75916,35 @@
   "zh_oneliner": "作者在两款自家浏览器游戏上做小实验，复盘种子发牌与计分数字看似对不上、实则都正确的随机性问题。",
   "en_title": "Testing randomness in Block Puzzle Torture and Hearts Online",
   "en_oneliner": "The author ran a small experiment on two of their browser games, untangling how seeded deals and scoreboard numbers can look inconsistent yet both be right."
+ },
+ "https://dev.to/creagonlabs/stream-050-a-procedural-3d-node-workspace-in-rust-and-what-it-cannot-do-yet-31bj": {
+  "zh_title": "Stream 0.5.0：用 Rust 做的程序化 3D 节点工作台，以及它还做不到什么",
+  "zh_oneliner": "作者介绍自研桌面工具 Stream，以节点网络生成几何体，单进程 Rust 配合 egui 界面与 wgpu 视口，并坦承它离成熟的程序化建模工具还有差距。",
+  "en_title": "Stream 0.5.0: a procedural 3D node workspace in Rust, and what it cannot do yet",
+  "en_oneliner": "The author introduces Stream, a desktop tool that builds geometry in a node network with a single Rust process, an egui interface and a wgpu viewport, while being candid about how far it still is from a mature procedural modelling tool."
+ },
+ "https://dev.to/promptgongbang/building-seoul-commute-turning-680-real-routes-into-a-playable-windows-game-5djc": {
+  "zh_title": "首尔通勤：把 680 条真实路线做成一款可玩的 Windows 游戏",
+  "zh_oneliner": "开发者把通勤中的等待、步行与换乘变成核心玩法，将首尔 680 条真实路线做成一款免费 Windows 游戏，并分享从设计约束出发的开发过程。",
+  "en_title": "Building Seoul Commute: turning 680 real routes into a playable Windows game",
+  "en_oneliner": "A developer turned the waiting, walking and transferring of a commute into the core gameplay, building 680 real Seoul routes into a free Windows game and sharing the design process that started from that constraint."
+ },
+ "https://dev.to/almighty3d/shipping-one-3d-asset-across-shopify-webar-usdzglb-roblox-r15r6-godot-4-and-watertight-3d-1jkg": {
+  "zh_title": "一份 3D 资产如何同时交付 Shopify WebAR、Roblox、Godot 4 与 3D 打印",
+  "zh_oneliner": "文章拆解同一份 3D 模型跨 Shopify WebAR、Roblox R15/R6、Godot 4 与水密 3D 打印 STL 交付时，各格式容易踩的坑与对应的处理办法。",
+  "en_title": "Shipping One 3D Asset Across Shopify WebAR (USDZ/GLB), Roblox R15/R6, Godot 4, and Watertight 3D Print STLs",
+  "en_oneliner": "A breakdown of where a single 3D model tends to break when shipped across Shopify WebAR, Roblox R15/R6, Godot 4 and watertight 3D-print STLs, and how to handle each format."
+ },
+ "https://dev.to/almighty3d/free-blender-40-50-glb-mixamo-export-audit-add-on-triangles-z0-grounding-draco-embedded-355": {
+  "zh_title": "免费 Blender 插件：导出前审计 GLB 与 Mixamo 资产的常见问题",
+  "zh_oneliner": "一款免费的 Blender 4.0–5.0 插件，在把角色与道具导出到 Godot、Unity 等引擎之前，先检查三角面、地面归零、Draco 压缩与内嵌 FBX 等反复出现的易错项。",
+  "en_title": "Free Blender 4.0-5.0 GLB & Mixamo Export Audit Add-on (Triangles, Z=0 Grounding, Draco & Embedded FBX)",
+  "en_oneliner": "A free Blender 4.0–5.0 add-on that audits characters and props before export to engines like Godot and Unity, checking recurring pitfalls such as triangles, ground-level zeroing, Draco compression and embedded FBX."
+ },
+ "https://dev.to/shammas_saleem_qadri/keeping-game-trading-values-trustworthy-when-the-data-never-sits-still-261p": {
+  "zh_title": "数据一直在变时，如何让游戏交易估值保持可信",
+  "zh_oneliner": "文章讨论游戏物品交易里估值数字为何往往最不可靠，以及在行情不断变动的情况下维持交易价值可信度的做法。",
+  "en_title": "Keeping game trading values trustworthy when the data never sits still",
+  "en_oneliner": "A look at why the valuation number in game item trading is often the least trustworthy part, and how to keep trade values credible while the underlying data keeps moving."
  }
 }
