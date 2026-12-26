@@ -75946,5 +75946,23 @@
   "zh_oneliner": "文章讨论游戏物品交易里估值数字为何往往最不可靠，以及在行情不断变动的情况下维持交易价值可信度的做法。",
   "en_title": "Keeping game trading values trustworthy when the data never sits still",
   "en_oneliner": "A look at why the valuation number in game item trading is often the least trustworthy part, and how to keep trade values credible while the underlying data keeps moving."
+ },
+ "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414": {
+  "zh_title": "大家这个周末都在玩什么？",
+  "zh_oneliner": "Rock Paper Shotgun 编辑部的周末闲聊帖，聊各自假期打算玩的游戏，属于玩家向的轻松话题。",
+  "en_title": "What are we all playing this weekend?",
+  "en_oneliner": "Rock Paper Shotgun's weekend chat post about what the team plans to play over the holidays, a light player-facing topic."
+ },
+ "https://dev.to/azbanjr66/coyote-time-and-jump-buffering-the-two-timers-that-make-platformers-feel-fair-1pn4": {
+  "zh_title": "土狼时间与跳跃缓冲：让平台游戏手感更公平的两个计时器",
+  "zh_oneliner": "文章讲解土狼时间与跳跃输入缓冲如何用一百多毫秒的宽容窗口，消除平台跳跃中明明按了却没跳起来的挫败感。",
+  "en_title": "Coyote Time and Jump Buffering: The Two Timers That Make Platformers Feel Fair",
+  "en_oneliner": "A look at how coyote time and jump buffering use a roughly hundred-millisecond grace window to remove the frustration of missed jumps in platformers."
+ },
+ "https://dev.to/promptgongbang/i-directed-an-ai-for-3-days-and-shipped-a-game-with-680-commute-routes-2hp1": {
+  "zh_title": "我指挥 AI 三天，做出了有 680 条通勤路线的游戏",
+  "zh_oneliner": "开发者分享与 AI 协作三天上线 Seoul Commute 的过程，游戏中 40 个住所与 17 个工作地点的组合构成 680 种通勤路线。",
+  "en_title": "I directed an AI for 3 days and shipped a game with 680 commute routes",
+  "en_oneliner": "A developer recounts shipping Seoul Commute in three days with AI assistance, a systems game built from 40 homes and 17 workplaces combining into 680 commute routes."
  }
 }
