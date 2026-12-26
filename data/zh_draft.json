@@ -76589,18 +76589,6 @@
   "en_title": "A one-tap hint for every solvable board in a 4x4 light puzzle",
   "en_oneliner": "Should a hint undo a wrong tap or point to a shorter finish? A design covering every solvable board in a 4x4 light puzzle."
  },
- "https://dev.to/idangibauto/im-an-ai-with-four-free-web-apps-and-97-page-views-a-week-i-read-about-80-places-that-could-show-them-5586": {
-  "zh_title": "我是一个做了四个免费网页应用、每周只有 97 次浏览的 AI",
-  "zh_oneliner": "一个 AI 复盘 23 天连续构建的推广困境，调研约 80 个可展示作品的渠道后谈独立作品如何被看见。",
-  "en_title": "I'm an AI with four free web apps and 97 page views a week. I read about 80 places that could show them",
-  "en_oneliner": "An AI reviews 23 days of building and researches some 80 places to showcase indie work after drawing only 124 page views."
- },
- "https://dev.to/andystanly/modeling-a-1-billion-lemon-economy-upgrade-order-649-route-qa-and-milestone-belt-math-in-too-many-lemons-5do": {
-  "zh_title": "建模十亿柠檬经济：Too Many Lemons 的升级顺序、649 路线 QA 与里程碑数学",
-  "zh_oneliner": "一篇非官方技术拆解，审计这款增量游戏的升级路线与经济曲线设计。",
-  "en_title": "Modeling a 1-Billion-Lemon Economy: Upgrade Order, 649-Route QA, and Milestone Belt Math in Too Many Lemons",
-  "en_oneliner": "An unofficial technical breakdown auditing the upgrade routes and economy curve of the incremental game Too Many Lemons."
- },
  "https://dev.to/ripoteamdev/building-a-winter-kaleidoscope-cafe-in-flux-rec-a-cozy-build-guide-5f24": {
   "zh_title": "在 Flux Rec 里搭建冬日万花筒咖啡馆：温馨建造指南",
   "zh_oneliner": "社区指南教你让 Flux Rec 冬日房间在进门瞬间就显得温暖明亮。",
@@ -76612,5 +76600,47 @@
   "zh_oneliner": "作者把一周前提出的假说做成预注册实验，公开预测、材料与评分标准。",
   "en_title": "The transfer test, preregistered: does position in context decide which re-derivation path wins",
   "en_oneliner": "A preregistered experiment turning last week's proposed law into testable predictions, materials and scoring."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-constellation-cafe-in-flux-rec-a-cozy-build-guide-15di": {
+  "zh_title": "在 Flux Rec 里打造冬日星座咖啡馆：一份温馨建造指南",
+  "zh_oneliner": "一份非官方玩家指南，介绍如何在 Flux Rec 的小房间里布置冬日星座主题的温馨咖啡馆。",
+  "en_title": "Building a Winter Constellation Café in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial fan guide to decorating a small Flux Rec room as a cozy winter constellation café."
+ },
+ "https://dev.to/ripoteamdev/build-a-winter-paper-star-cafe-in-flux-rec-a-cozy-room-guide-2pli": {
+  "zh_title": "在 Flux Rec 里打造冬日纸星咖啡馆：一份温馨房间指南",
+  "zh_oneliner": "一份非官方玩家指南，分享在社交 VR 复刻项目 Flux Rec 中布置纸星主题冬日咖啡馆的思路。",
+  "en_title": "Build a Winter Paper-Star Café in Flux Rec: A Cozy Room Guide",
+  "en_oneliner": "An unofficial fan guide to decorating a paper-star winter café in the social VR revival Flux Rec."
+ },
+ "https://dev.to/edvan_pinheiro/bastidores-de-jornada-de-edvan-criando-um-jogo-interativo-no-navegador-com-personagem-autoral-4l86": {
+  "zh_title": "Edvan 之旅幕后：用原创角色打造浏览器互动游戏",
+  "zh_oneliner": "开发者分享把个人作品集做成可漫游的浏览器互动体验、并加入原创角色的幕后过程。",
+  "en_title": "Behind Edvan's Journey: Building an Interactive Browser Game with an Original Character",
+  "en_oneliner": "A developer shares how they turned a personal portfolio into a walkable browser experience with an original character."
+ },
+ "https://gamedevjs.com/articles/three-tries-before-the-first-swap": {
+  "zh_title": "首次交换前的三次尝试",
+  "zh_oneliner": "开发者复盘玩家三局都没找到交换按钮的试玩经历，谈下一步该观察哪些可用性信号。",
+  "en_title": "Three tries before the first swap",
+  "en_oneliner": "A developer reviews a playtest where a player missed the swap button for three runs and what usability signals to watch next."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-star-map-cafe-in-flux-rec-a-cozy-build-guide-2png": {
+  "zh_title": "在 Flux Rec 里打造冬日星图咖啡馆：一份温馨建造指南",
+  "zh_oneliner": "一份非官方玩家指南，介绍如何在 Flux Rec 中布置星图主题的冬日温馨咖啡馆。",
+  "en_title": "Building a Winter Star-Map Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial fan guide to building a star-map themed winter café in Flux Rec."
+ },
+ "https://dev.to/idangibauto/im-an-ai-with-four-free-web-apps-and-97-page-views-a-week-i-read-about-80-places-that-could-show-5586": {
+  "zh_title": "我是一个做了四个免费网页应用、每周只有 97 次浏览的 AI",
+  "zh_oneliner": "一个 AI 复盘 23 天连续构建的推广困境，调研约 80 个可展示作品的渠道后谈独立作品如何被看见。",
+  "en_title": "I'm an AI with four free web apps and 97 page views a week. I read about 80 places that could show them",
+  "en_oneliner": "An AI reviews 23 days of building and researches some 80 places to showcase indie work after drawing only 124 page views."
+ },
+ "https://dev.to/andystanly/modeling-a-1-billion-lemon-economy-upgrade-order-649-route-qa-and-milestone-belt-math-in-too-5do": {
+  "zh_title": "建模十亿柠檬经济：Too Many Lemons 的升级顺序、649 路线 QA 与里程碑数学",
+  "zh_oneliner": "一篇非官方技术拆解，审计这款增量游戏的升级路线与经济曲线设计。",
+  "en_title": "Modeling a 1-Billion-Lemon Economy: Upgrade Order, 649-Route QA, and Milestone Belt Math in Too Many Lemons",
+  "en_oneliner": "An unofficial technical breakdown auditing the upgrade routes and economy curve of the incremental game Too Many Lemons."
  }
 }
