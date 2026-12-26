@@ -76894,5 +76894,113 @@
   "zh_oneliner": "文章拆解爆炸骰的数学：掷出最高面就重掷并累加时，期望值、概率分布与不可能出现的总点数如何计算。",
   "en_title": "Exploding dice math in JavaScript: the average, the odds, and the totals you can never roll",
   "en_oneliner": "A breakdown of exploding-dice math in JavaScript, covering expected values, odds and totals that can never occur when max rolls explode and add up."
+ },
+ "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended": {
+  "zh_title": "特稿：四把剑、四夜、为荣耀——终于按本意打通任天堂最狂野的塞尔达冒险",
+  "zh_oneliner": "Nintendo Life 回顾团队凑齐联机条件、按原设计多人游玩这款塞尔达冒险的经历，聊靠联机线缆维系的玩法为何至今独特。",
+  "en_title": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
+  "en_oneliner": "Nintendo Life recounts finally playing this Zelda adventure the intended multiplayer way, and why its link-cable-driven design still feels unique."
+ },
+ "https://dev.to/dlecentral/building-a-3d-daily-globe-geography-game-with-haversine-scoring-and-zero-backend-utc-seeds-3f8j": {
+  "zh_title": "用 Haversine 计分和零后端 UTC 种子打造 3D 每日地球地理游戏",
+  "zh_oneliner": "作者不用后端、靠 UTC 日期种子生成每日题目，在 3D 地球上用 Haversine 公式按球面距离计分，避开平面投影在极地附近的畸变。",
+  "en_title": "Building a 3D Daily Globe Geography Game with Haversine Scoring and Zero-Backend UTC Seeds",
+  "en_oneliner": "A backend-free daily geography game that seeds puzzles from the UTC date and scores guesses by spherical distance on a 3D globe, avoiding polar map distortion."
+ },
+ "https://dev.to/ripoteamdev/building-a-heavy-snow-amber-resin-and-frosted-persimmon-winter-lantern-library-in-flux-rec-a-cozy-3c61": {
+  "zh_title": "在 Flux Rec 打造大雪、琥珀树脂与糖霜柿子的冬日灯笼图书馆：治愈系搭建指南",
+  "zh_oneliner": "这篇搭建指南把冬日灯笼图书馆搬进 Flux Rec，窗外大雪、室内暖光，琥珀色树脂与柿子元素营造适合久坐的氛围。",
+  "en_title": "Building a heavy-snow amber-resin and frosted persimmon winter lantern library in Flux Rec — a cozy build guide",
+  "en_oneliner": "A cozy Flux Rec build guide for a winter lantern library, pairing heavy snow outside with warm light, amber resin and persimmon details inside."
+ },
+ "https://dev.to/ripoteamdev/building-a-heavy-snow-winter-afterglow-snow-cafe-in-flux-rec-a-cozy-build-guide-4ojg": {
+  "zh_title": "在 Flux Rec 打造大雪冬日余晖雪咖啡馆：治愈系搭建指南",
+  "zh_oneliner": "指南讲解如何在 Flux Rec 里搭一间大雪天的小咖啡馆，用窗外深雪与室内暖色光影做出冬日黄昏的安静感。",
+  "en_title": "Building a heavy-snow winter afterglow snow cafe in Flux Rec — a cozy build guide",
+  "en_oneliner": "A guide to building a small snow cafe in Flux Rec, using deep snow outside and warm interior light for a quiet winter-evening mood."
+ },
+ "https://dev.to/andystanly/debugging-polyomino-ai-logic-grids-why-wire-order-and-undoredo-change-autologic-testing-1c2c": {
+  "zh_title": "调试 Polyomino AI 逻辑网格：为何连线顺序与撤销/重做会改变自动逻辑测试",
+  "zh_oneliner": "作者拆解战术自走棋式可视化节点编程的坑：网格里条件与动作的摆放顺序、撤销重做都会改变 AI 逻辑的实际执行结果。",
+  "en_title": "Debugging Polyomino AI Logic Grids: Why Wire Order and Undo/Redo Change Autologic Testing",
+  "en_oneliner": "A debugging write-up on visual node grids for tactical auto-battlers, where wire order and undo/redo quietly change how AI logic actually runs."
+ },
+ "https://dev.to/amrithesh_dev/this-5-billion-parameter-model-just-rewrites-real-time-rendering-4f9m": {
+  "zh_title": "这个 50 亿参数模型正在改写实时渲染",
+  "zh_oneliner": "PixRenderer 公开了无 VAE 的流式渲染器，号称能把引擎原始画面实时转成照片级视频，作者介绍了它在 GitHub 上的发布情况。",
+  "en_title": "This 5‑Billion‑Parameter Model Just Rewrites Real‑Time Rendering",
+  "en_oneliner": "PixRenderer's VAE-free streaming renderer is now public, promising to turn raw engine output into photorealistic video in real time."
+ },
+ "https://dev.to/ufeel/ufeel-a-c-library-for-game-inputs-such-as-emotions-gaze-voice-and-heart-rate-looking-for-1n89": {
+  "zh_title": "UFeel：把情绪、视线、语音与心率变成游戏输入的 C++ 库，正在招募贡献者",
+  "zh_oneliner": "UFeel 是一个 C++ 库，把眼动追踪、面部情绪识别、语音识别和心率打包成可接入游戏的输入信号，项目正在寻找贡献者。",
+  "en_title": "UFeel: a C++ library for game inputs such as emotions, gaze, voice and heart rate, looking for contributors",
+  "en_oneliner": "UFeel is a C++ library packaging eye tracking, facial emotion, speech and heart rate as game inputs, and it is looking for contributors."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-last-light-snow-cafe-in-flux-rec-during-heavy-snow-a-cozy-build-guide-2h8k": {
+  "zh_title": "大雪中在 Flux Rec 打造冬日最后一抹光的雪咖啡馆：治愈系搭建指南",
+  "zh_oneliner": "这篇粉丝搭建指南把安静房间改造成大雪天的冬日雪咖啡馆，抓住日落前最后一抹光的氛围来布置空间。",
+  "en_title": "Building a Winter Last-Light Snow Café in Flux Rec During Heavy Snow: A Cozy Build Guide",
+  "en_oneliner": "A fan-made Flux Rec guide turning a quiet room into a winter snow cafe built around the last light before dusk."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-first-light-building-a-winter-snow-cafe-in-flux-rec-37d1": {
+  "zh_title": "大雪与第一缕光：在 Flux Rec 打造冬日雪咖啡馆",
+  "zh_oneliner": "指南以窗外大雪、窗边晨光为核心概念，讲解如何在 Flux Rec 里搭出一间冬日雪咖啡馆的场景氛围。",
+  "en_title": "Heavy Snow, First Light: Building a Winter Snow Café in Flux Rec",
+  "en_oneliner": "A Flux Rec build guide for a winter snow cafe designed around heavy snow outside and first light at the windows."
+ },
+ "https://dev.to/flikgai/how-evensong-built-a-souls-like-boss-fight-in-ten-prompts-with-claude-kh0": {
+  "zh_title": "Evensong 如何用十条 Claude 提示词做出魂类 Boss 战",
+  "zh_oneliner": "Evensong 是可在浏览器游玩的 3D 黑暗奇幻魂类 Boss 战演示，含两个战斗阶段与开场过场，作者复盘用 Claude 十轮提示词做出的过程。",
+  "en_title": "How Evensong Built a Souls-like Boss Fight in Ten Prompts with Claude",
+  "en_oneliner": "Evensong is a browser-playable 3D dark-fantasy Souls-like boss demo with two phases and an opening cutscene, built through ten Claude prompts."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-blue-hour-snow-cafe-in-flux-rec-during-heavy-snow-a-cozy-build-guide-2d5o": {
+  "zh_title": "大雪中在 Flux Rec 打造冬日蓝调时刻雪咖啡馆：治愈系搭建指南",
+  "zh_oneliner": "指南讲解如何用蓝调时刻的冷色天光与室内暖光对比，在 Flux Rec 里搭一间大雪天的平静雪咖啡馆。",
+  "en_title": "Building a Winter Blue-Hour Snow Café in Flux Rec During Heavy Snow: A Cozy Build Guide",
+  "en_oneliner": "A Flux Rec guide using blue-hour light against warm interiors to build a calm snow cafe during heavy snowfall."
+ },
+ "https://dev.to/ripoteamdev/building-a-heavy-snow-golden-hour-snow-cafe-in-flux-rec-a-winter-build-guide-1bi": {
+  "zh_title": "在 Flux Rec 打造大雪金色时刻雪咖啡馆：冬日搭建指南",
+  "zh_oneliner": "这篇冬日搭建指南利用金色时刻的光线与大雪氛围，讲解如何在 Flux Rec 里布置一间小而温暖的雪咖啡馆。",
+  "en_title": "Building a Heavy Snow Golden-Hour Snow Café in Flux Rec: A Winter Build Guide",
+  "en_oneliner": "A winter Flux Rec build guide using golden-hour light and heavy snow to shape a small, warm snow cafe."
+ },
+ "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026": {
+  "zh_title": "玩 Doom 的昆虫大脑、双眼重叠与会跳舞的 Amazon 音箱：我们的 2026 硬件亮点回顾",
+  "zh_oneliner": "PC Gamer 回顾 2026 年的硬件名场面，从昆虫大脑玩 Doom 到会跳舞的 Amazon 音箱，并邀请读者分享各自的最爱。",
+  "en_title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+  "en_oneliner": "PC Gamer rounds up its 2026 hardware highlights, from insect brains playing Doom to dancing Amazon speakers, and asks readers for their favourites."
+ },
+ "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions": {
+  "zh_title": "《Thief: The Tarnished Mirror》是 26 年来最好的官方 Thief 内容，但功劳全在粉丝任务",
+  "zh_oneliner": "PC Gamer 认为这款官方新增内容是 26 年来最佳，而它能成立靠的是多年粉丝自制任务打下的基础。",
+  "en_title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+  "en_oneliner": "PC Gamer calls this the best official Thief addition in 26 years, crediting the fan missions that paved the way for it."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-pink-glow-build-a-snow-cafe-in-flux-rec-881": {
+  "zh_title": "大雪与冬日粉色光晕：在 Flux Rec 打造雪咖啡馆",
+  "zh_oneliner": "指南用窗外大雪与室内冬日粉色光晕的冷暖对比，讲解如何在 Flux Rec 里搭一间雪咖啡馆。",
+  "en_title": "Heavy Snow, Winter Pink Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "A Flux Rec guide contrasting heavy snow outside with a winter pink glow inside to build a snow cafe."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-rose-glow-build-a-snow-cafe-in-flux-rec-3o14": {
+  "zh_title": "大雪与冬日玫瑰光晕：在 Flux Rec 打造雪咖啡馆",
+  "zh_oneliner": "指南以深冬蓝色雪景配玫瑰色暖光为对位，讲解如何在 Flux Rec 里布置雪咖啡馆的氛围。",
+  "en_title": "Heavy Snow, Winter Rose Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "A Flux Rec build guide pairing deep winter blue snow with a rose-colored warm glow in a snow cafe."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-alpenglow-build-a-snow-cafe-in-flux-rec-4ka": {
+  "zh_title": "大雪与冬日高山余晖：在 Flux Rec 打造雪咖啡馆",
+  "zh_oneliner": "指南讲解大雪如何改变咖啡馆搭建：雪堆靠墙、高山余晖打进室内，在 Flux Rec 里做出冬日场景感。",
+  "en_title": "Heavy Snow, Winter Alpenglow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "A Flux Rec guide on how heavy snowdrifts and alpenglow light reshape a winter cafe build."
+ },
+ "https://dev.to/claravance/why-naive-sudoku-solver-algorithms-stall-without-bitmasks-57gh": {
+  "zh_title": "为什么朴素数独求解算法不用位掩码就会卡住",
+  "zh_oneliner": "作者以 C 语言项目为例，讲解朴素数独求解为何性能瓶颈明显，以及位掩码约束引擎如何解决，并推荐后续练手项目。",
+  "en_title": "Why Naive Sudoku Solver Algorithms Stall Without Bitmasks",
+  "en_oneliner": "Why naive Sudoku solvers stall in C, how bitmask constraint engines fix it, and which solver projects to build next."
  }
 }
