@@ -76000,5 +76000,11 @@
   "zh_oneliner": "一支视频拆解高带宽内存的工作原理与制造过程，并解释它为何如此难造且成本高昂。",
   "en_title": "How does High Bandwidth Memory Work and How is it Made?",
   "en_oneliner": "A video breaks down how High Bandwidth Memory works and is manufactured, and why it is so difficult and expensive to build."
+ },
+ "https://dev.to/promptgongbang/i-simulated-680-seoul-commute-routes-with-opus-56-ultra-free-windows-build-1iml": {
+  "zh_title": "我用 Opus 5.6 Ultra 模拟了 680 条首尔通勤路线——免费 Windows 版",
+  "zh_oneliner": "开发者把首尔与京畿道的日常通勤做成模拟游戏，用 40 个居住地乘 17 个工作区组合出 680 条路线逐日演算，并放出了免费的 Windows 版本。",
+  "en_title": "I simulated 680 Seoul commute routes with Opus 5.6 Ultra — free Windows build",
+  "en_oneliner": "A developer turned daily commuting across Seoul and Gyeonggi into a simulation, combining 40 home locations with 17 job districts into 680 routes played out day by day, and released a free Windows build."
  }
 }
