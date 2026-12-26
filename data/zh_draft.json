@@ -75826,5 +75826,29 @@
   "zh_oneliner": "一位中国独立开发者分享首款出海作品：一款像素动作 Roguelite，设定在西游五百年后，如今正在 Playgama 平台走资格审核。",
   "en_title": "I shipped my first game overseas — a dark Monkey King roguelite, now in Playgama qualification",
   "en_oneliner": "A solo indie developer from China shares a first overseas release: a pixel action roguelite set 500 years after Journey to the West, now in Playgama qualification."
+ },
+ "https://indienova.com/indie-game-news/steam-winter-sales-2026-2": {
+  "zh_title": "Steam 2026 冬季特卖推荐（第二波）",
+  "zh_oneliner": "indienova 推出第二波冬季特卖选单，从折扣堆里挑出一批值得入手的游戏，供关注同类作品定价与曝光的开发者参考。",
+  "en_title": "Steam Winter Sale 2026 Picks (Round Two)",
+  "en_oneliner": "indienova's second round of Winter Sale picks highlights games worth grabbing, a useful reference for developers watching pricing and visibility for similar titles."
+ },
+ "https://dev.to/promptgongbang/seoul-commute-gratis-windows-spel-met-680-woon-werkroutes-3142": {
+  "zh_title": "Seoul Commute：含 680 条通勤路线的免费 Windows 游戏",
+  "zh_oneliner": "这款免费游戏把首尔与京畿道的 40 处住所和 17 个工作地点组合成 680 条通勤路线，可步行或乘公交、地铁，并按真实时刻表运行。",
+  "en_title": "Seoul Commute: gratis Windows-spel met 680 woon-werkroutes",
+  "en_oneliner": "This free game combines 40 homes and 17 workplaces across Seoul and Gyeonggi into 680 commute routes on foot, by bus or by metro, running on real timetables."
+ },
+ "https://dev.to/knight9lin/building-a-120fps-hybrid-hd-2d-browser-game-in-vanilla-threejs-with-an-offline-ucb1-ai-director-b1b": {
+  "zh_title": "用原生 Three.js 打造 120fps 混合 HD-2D 浏览器游戏（含离线 UCB1 AI 导演）",
+  "zh_oneliner": "作者复盘六小时冲刺做浏览器游戏的取舍，认为纯 3D 角色网格多半是坑，低多边形胶囊人像粗糙原型，绑骨 GLTF 又太耗时间。",
+  "en_title": "Building a 120fps Hybrid HD-2D Browser Game in Vanilla Three.js (With an Offline UCB1 AI Director)",
+  "en_oneliner": "A six-hour browser-game sprint postmortem arguing that pure 3D character meshes are usually a trap, since low-poly capsule characters look like rough prototypes while rigged GLTF models eat too much time."
+ },
+ "https://dev.to/promptgongbang/seoul-commute-gem-windows-am-ddim-gyda-680-llwybr-cymudo-wedii-wneud-ag-opus-56-ultra-4apo": {
+  "zh_title": "Seoul Commute：用 Opus 5.6 Ultra 做的 680 条通勤路线免费 Windows 游戏",
+  "zh_oneliner": "这款免费 Windows 游戏让玩家在首尔与京畿道的 40 处住所和 17 个工作地点之间选出 680 条通勤路线，步行、公交与地铁都按真实地图和时刻表运行。",
+  "en_title": "Seoul Commute: gêm Windows am ddim gyda 680 llwybr cymudo, wedi'i wneud ag Opus 5.6 Ultra",
+  "en_oneliner": "This free Windows game lets players pick from 680 commute routes between 40 homes and 17 workplaces in Seoul and Gyeonggi, with walking, buses and metro running on real maps and timetables."
  }
 }
