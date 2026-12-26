@@ -75730,5 +75730,23 @@
   "zh_oneliner": "一款参加 Presage SmartSpectra SDK 挑战赛的作品，玩家要在圣诞老人转身时偷看、他回头时立刻闭眼装睡。",
   "en_title": "FakeAsleep: Pretend to Sleep on Christmas Eve Until Santa Drops the Big Gift",
   "en_oneliner": "A Presage SmartSpectra SDK Challenge entry where you peek while Santa looks away and slam your eyes shut when he turns back."
+ },
+ "https://dev.to/yhs0719yhs/drone-simulator-fly-over-seouls-han-river-and-jamsil-in-5-drones-windows-no-install-2bm": {
+  "zh_title": "Drone Simulator：用 5 架无人机飞越首尔汉江与蚕室（Windows，免安装）",
+  "zh_oneliner": "作者做了一款以首尔为舞台的 Windows 无人机模拟器，可在覆盖汉江一带的大地图上练习飞行与航拍，且无需安装即可游玩。",
+  "en_title": "Drone Simulator: fly over Seoul's Han River and Jamsil in 5 drones (Windows, no install)",
+  "en_oneliner": "The author built a Windows drone simulator set in Seoul, letting players practice flight and aerial photography across a large map around the Han River with no installation required."
+ },
+ "https://dev.to/hoangtuvungcao/playitgg-alternative-for-generic-tcp-udp-tunnels-free-34kl": {
+  "zh_title": "Playit.gg 通用 TCP + UDP 隧道免费替代方案",
+  "zh_oneliner": "文章介绍在 playit.gg 免费版调整通用 TCP 与 TCP+UDP 隧道政策后，联机游戏服务器可考虑的免费隧道替代选择。",
+  "en_title": "Playit.gg Alternative for Generic TCP + UDP Tunnels (Free)",
+  "en_oneliner": "The post looks at free tunnel alternatives for multiplayer game servers after playit.gg changed its free-tier policy for generic TCP and combined TCP+UDP tunnels."
+ },
+ "http://www.chuapp.com/article/291874.html": {
+  "zh_title": "触乐本周行业大事：2026年国内游戏市场收入3714.19亿元，OpenAI展示两周制作的游戏原型，《塞尔达传说》真人电影公布首支预告",
+  "zh_oneliner": "触乐汇总本周行业动态，涵盖 2026 年国内游戏市场收入、OpenAI 两周做出的游戏原型，以及《塞尔达传说》真人电影首支预告。",
+  "en_title": "Chuapp Weekly Industry Roundup: China's 2026 Game Market Revenue Hits 371.419 Billion Yuan, OpenAI Shows a Game Prototype Built in Two Weeks, and The Legend of Zelda Live-Action Film Debuts Its First Trailer",
+  "en_oneliner": "Chuapp rounds up the week's industry news, covering China's 2026 game market revenue, a game prototype OpenAI built in two weeks, and the first trailer for The Legend of Zelda live-action film."
  }
 }
