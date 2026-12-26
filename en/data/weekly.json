@@ -5,8 +5,8 @@
  "date": "December 27, 2026",
  "date_iso": "2026-12-27",
  "issue": 8,
- "generated_at": "2026-12-26T22:06:40.771043+00:00",
- "summary": "1874 items collected in the past 7 days, 10 picks (Industry & Funding 4, Engine & Tools 3, Reviews & Postmortems 1, Devlog 2). Headline: Real Curvature in Blender Eevee (Geometry Nodes).",
+ "generated_at": "2026-12-26T23:50:57.652778+00:00",
+ "summary": "1875 items collected in the past 7 days, 10 picks (Industry & Funding 3, Devlog 3, Engine & Tools 3, Reviews & Postmortems 1). Headline: Real Curvature in Blender Eevee (Geometry Nodes).",
  "items": [
   {
    "id": "c2bb0406c1e62c6a3bd60330c180a732a6305f23",
@@ -27,9 +27,30 @@
    "reason": "Covers Data · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 68.3,
+   "hot_score": 67.2,
    "prev_rank": 2,
-   "prev_hot_score": 68.3
+   "prev_hot_score": 67.4
+  },
+  {
+   "id": "9dd62428600394468a609fd4932c2580b80c4ede",
+   "title": "A Maya MCP alternative for Maya 2025: audit root motion before export",
+   "link": "https://gamedev.net/blogs/entry/2298911-a-maya-mcp-alternative-for-maya-2025-audit-root-motion-before-export",
+   "source": "GameDev.net",
+   "source_id": "gamedev-net",
+   "published": "2026-12-26T22:51:05+00:00",
+   "en_title": "",
+   "en_oneliner": "",
+   "category": "devlog",
+   "category_label": "Devlog",
+   "tier": "T2",
+   "tags": [],
+   "score": 75,
+   "reason": "Published within 6 hours · Relevant to indie game development",
+   "is_new": true,
+   "trend": "new",
+   "hot_score": 74.3,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "6dbc651fea8e5717ad021c832b3af130e7486e20",
@@ -51,7 +72,7 @@
    "reason": "Covers Optimization and Performance · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 47.0,
+   "hot_score": 46.3,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -75,7 +96,7 @@
    "reason": "Covers Tutorial and Guide · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 52.9,
+   "hot_score": 52.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -96,9 +117,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 57.0,
+   "hot_score": 56.1,
    "prev_rank": 14,
-   "prev_hot_score": 57.0
+   "prev_hot_score": 56.3
   },
   {
    "id": "43e26c81b0b3abddfca7fccafc5433136191fd51",
@@ -117,9 +138,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 57.9,
+   "hot_score": 57.0,
    "prev_rank": 10,
-   "prev_hot_score": 58.0
+   "prev_hot_score": 57.2
   },
   {
    "id": "a323d661875b201eaa25eed481b065b0eae597d0",
@@ -138,9 +159,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 63.7,
+   "hot_score": 62.6,
    "prev_rank": 6,
-   "prev_hot_score": 63.7
+   "prev_hot_score": 62.8
   },
   {
    "id": "ed5cf624b3acf8b224571441b8a4243f26d48138",
@@ -159,9 +180,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.7,
+   "hot_score": 64.6,
    "prev_rank": 3,
-   "prev_hot_score": 65.7
+   "prev_hot_score": 64.8
   },
   {
    "id": "8e0723249e2a6c0136f3fb75c8e5139b2397826d",
@@ -183,9 +204,9 @@
    "reason": "Covers Engine and Lessons Learned · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 69.5,
+   "hot_score": 68.3,
    "prev_rank": 1,
-   "prev_hot_score": 69.5
+   "prev_hot_score": 68.6
   },
   {
    "id": "11c402afb201bbc93f9d76aa4f38d2f7e03dbf0c",
@@ -206,30 +227,7 @@
    "reason": "Covers Case Study · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 34.5,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "967937ce6f17e70fa9dd53efba72c10eab4db195",
-   "title": "I crossed $2,000 in revenue from games: 2026 year in review",
-   "link": "https://fleon.com/blog/2026-year-in-review",
-   "source": "Fleon Labs",
-   "source_id": "fleon-labs",
-   "published": "2026-12-24T00:00:00+00:00",
-   "en_title": "I crossed $2,000 in revenue from games: 2026 year in review",
-   "en_oneliner": "An indie developer reviews 2026: reviving old games, shipping two new ones, a tip jar that did not work, and a surprise from Google Play.",
-   "category": "industry",
-   "category_label": "Industry & Funding",
-   "tier": "T2",
-   "tags": [
-    "Revenue"
-   ],
-   "score": 65,
-   "reason": "Covers Revenue · Relevant to indie game development",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 33.9,
+   "hot_score": 34.0,
    "prev_rank": null,
    "prev_hot_score": null
   }

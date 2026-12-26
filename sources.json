@@ -528,6 +528,13 @@
    "name": "AppTweak ASO 博客",
    "tier": "T3",
    "url": "https://www.apptweak.com/en/feed"
+  },
+  {
+   "category_hint": "engine",
+   "id": "gimp-blog",
+   "name": "GIMP 图像工具博客",
+   "tier": "T3",
+   "url": "https://www.gimp.org/feeds/atom.xml"
   }
  ]
 }

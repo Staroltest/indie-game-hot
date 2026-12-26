@@ -5,8 +5,8 @@
  "date": "December 27, 2026",
  "date_iso": "2026-12-27",
  "issue": 2,
- "generated_at": "2026-12-26T22:06:40.771043+00:00",
- "summary": "8145 items collected in the past 30 days, 10 picks (Engine & Tools 6, Industry & Funding 2, Reviews & Postmortems 1, Devlog 1). Headline: Unreal Engine 5.9 is now available.",
+ "generated_at": "2026-12-26T23:50:57.652778+00:00",
+ "summary": "8147 items collected in the past 30 days, 10 picks (Engine & Tools 6, Industry & Funding 1, Devlog 2, Reviews & Postmortems 1). Headline: Unreal Engine 5.9 is now available.",
  "items": [
   {
    "id": "ca328f862b864b2757f9234ca695b64a76cdd88e",
@@ -52,9 +52,30 @@
    "reason": "Covers Data · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 68.3,
+   "hot_score": 67.2,
    "prev_rank": 2,
-   "prev_hot_score": 68.3
+   "prev_hot_score": 67.4
+  },
+  {
+   "id": "9dd62428600394468a609fd4932c2580b80c4ede",
+   "title": "A Maya MCP alternative for Maya 2025: audit root motion before export",
+   "link": "https://gamedev.net/blogs/entry/2298911-a-maya-mcp-alternative-for-maya-2025-audit-root-motion-before-export",
+   "source": "GameDev.net",
+   "source_id": "gamedev-net",
+   "published": "2026-12-26T22:51:05+00:00",
+   "en_title": "",
+   "en_oneliner": "",
+   "category": "devlog",
+   "category_label": "Devlog",
+   "tier": "T2",
+   "tags": [],
+   "score": 75,
+   "reason": "Published within 6 hours · Relevant to indie game development",
+   "is_new": true,
+   "trend": "new",
+   "hot_score": 74.3,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "fd4bf59553c3dc89365476f51964297f76df0736",
@@ -148,7 +169,7 @@
    "reason": "Covers Optimization and Performance · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 47.0,
+   "hot_score": 46.3,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -172,7 +193,7 @@
    "reason": "Covers Tutorial and Guide · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 52.9,
+   "hot_score": 52.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -193,9 +214,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 57.0,
+   "hot_score": 56.1,
    "prev_rank": 14,
-   "prev_hot_score": 57.0
+   "prev_hot_score": 56.3
   },
   {
    "id": "43e26c81b0b3abddfca7fccafc5433136191fd51",
@@ -214,30 +235,9 @@
    "reason": "Published within 24 hours · Relevant to indie game development",
    "is_new": false,
    "trend": "same",
-   "hot_score": 57.9,
+   "hot_score": 57.0,
    "prev_rank": 10,
-   "prev_hot_score": 58.0
-  },
-  {
-   "id": "a323d661875b201eaa25eed481b065b0eae597d0",
-   "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
-   "link": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "published": "2026-12-26T11:55:00+00:00",
-   "en_title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
-   "en_oneliner": "GamesIndustry.biz revisits a 2026 interview in which Bulkhead CEO Joe Brammer reflects on the Wardogs studio's path to independence from Tencent.",
-   "category": "industry",
-   "category_label": "Industry & Funding",
-   "tier": "T2",
-   "tags": [],
-   "score": 70,
-   "reason": "Published within 24 hours · Relevant to indie game development",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 63.7,
-   "prev_rank": 6,
-   "prev_hot_score": 63.7
+   "prev_hot_score": 57.2
   }
  ]
 }
