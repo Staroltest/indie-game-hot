@@ -77368,5 +77368,35 @@
   "zh_oneliner": "作者分享纯前端贴纸包导出工具如何同时通过 LINE、WhatsApp、Telegram 等平台的自动校验，并兼顾 300 DPI 家用打印。",
   "en_title": "Client-Side Die-Cut Sticker Outlines, LINE 370x320 Packing & <100 KB WhatsApp WebP in Browser Canvas",
   "en_oneliner": "The author shares how a purely front-end sticker-pack exporter passes automated validation on LINE, WhatsApp, Telegram and other platforms while also covering 300 DPI home printing."
+ },
+ "https://dev.to/oxchanger_co/building-a-live-1024-1024-25d-medieval-rts-map-in-the-browser-at-60-fps-zero-ads-zero-2-gb-2fpn": {
+  "zh_title": "在浏览器里以 60 FPS 构建 1024×1024 的 2.5D 中世纪 RTS 地图：零广告、零 2 GB 下载",
+  "zh_oneliner": "一篇开发记录，介绍如何把大尺寸中世纪即时战略地图搬进浏览器流畅运行，避开静态网格与沉重的手游式下载。",
+  "en_title": "Building a Live 1024 1024 2.5D Medieval RTS Map in the Browser at 60 FPS (Zero Ads, Zero 2 GB Download)",
+  "en_oneliner": "A devlog on making a large medieval real-time strategy map run smoothly in the browser, avoiding static grids and heavy mobile-style downloads."
+ },
+ "https://dev.to/ricco020/shortest-is-not-best-why-my-darts-checkout-solver-said-43-t13-d2-3e6b": {
+  "zh_title": "最短不等于最优：我的飞镖结镖求解器为何给出 43 = T13 D2",
+  "zh_oneliner": "作者复盘 Flutter 飞镖计分应用的结镖提示算法，指出只寻找最短路线会给出并不实用的打法建议。",
+  "en_title": "Shortest is not best: why my darts checkout solver said 43 = T13 D2",
+  "en_oneliner": "A postmortem of the checkout-hint algorithm in a Flutter darts scoring app, showing how searching only for the shortest route produces impractical suggestions."
+ },
+ "https://dev.to/austinbloxgames/designing-a-zero-floor-360-sky-cannon-obby-in-roblox-luau-stage-999-sky-challenge-event-1dg8": {
+  "zh_title": "用 Roblox Luau 设计无地板 360 度天空炮 Obby 与 999 关天空挑战活动",
+  "zh_oneliner": "一款 Roblox 跑酷游戏的关卡设计拆解：去掉地板，用全向天空炮与连锁弹跳串起核心循环。",
+  "en_title": "Designing a Zero-Floor 360 Sky Cannon Obby in Roblox Luau + Stage 999 Sky Challenge Event",
+  "en_oneliner": "A level-design breakdown of a Roblox obby that removes the floor and builds its core loop around all-direction sky cannons and chained bounces."
+ },
+ "https://dev.to/maxxai/building-a-top-down-zombie-arena-with-pre-rendered-8-direction-sprites-4h15": {
+  "zh_title": "用预渲染八方向精灵图打造俯视角僵尸竞技场",
+  "zh_oneliner": "讲俯视角射击游戏如何用预渲染的八方向精灵，解决角色朝向与移动方向对不上的问题。",
+  "en_title": "Building a Top-Down Zombie Arena with Pre-Rendered 8-Direction Sprites",
+  "en_oneliner": "How a top-down shooter uses pre-rendered eight-direction sprites to fix the mismatch between a character's facing and movement direction."
+ },
+ "https://dev.to/markjeff/sit-further-back-the-cheapest-upgrade-for-webcam-hand-controls-59p0": {
+  "zh_title": "坐远一点：摄像头手势控制最便宜的升级方法",
+  "zh_oneliner": "讲用摄像头手势玩游戏时，玩家凑得太近反而让识别抖动，拉开距离就能明显改善体验。",
+  "en_title": "Sit further back: the cheapest upgrade for webcam hand controls",
+  "en_oneliner": "Why players leaning too close to the webcam makes hand-gesture game controls jittery, and how simply sitting further back improves the experience."
  }
 }
