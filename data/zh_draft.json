@@ -76132,5 +76132,41 @@
   "zh_oneliner": "这篇指南拆解了浏览器混色解谜游戏《Colormixing Aoi》的调色、目标配色评分与每日挑战等机制，并附带可直接试玩的混色工具。",
   "en_title": "How Colormixing Aoi Works: Playable Color Mixer, Colormatching, and Controls Guide",
   "en_oneliner": "This guide breaks down the paint-mixing, target-color scoring and daily challenge mechanics of the browser puzzle game Colormixing Aoi, and includes a playable color mixer to try."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-v1191-boxing-day-update-winter-build-challenge-radio-and-free-social-vr-30fl": {
+  "zh_title": "Flux Rec v1.1.91 节礼日更新：冬季建造挑战、电台与免费社交 VR",
+  "zh_oneliner": "免费社交 VR 游戏 Flux Rec 发布 v1.1.91 更新，加入冬季建造挑战与电台功能，鼓励玩家节日期间上线一起建造和社交。",
+  "en_title": "Flux Rec v1.1.91 Boxing Day Update: Winter Build Challenge, Radio, and Free Social VR",
+  "en_oneliner": "Free social VR game Flux Rec has released its v1.1.91 update, adding a winter building challenge and radio features to encourage players to build and socialize together over the holidays."
+ },
+ "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1": {
+  "zh_title": "RPS 100 读者版（2025）：你心目中的史上最佳游戏",
+  "zh_oneliner": "Rock Paper Shotgun 推出第四届 RPS 100 读者版榜单，邀请读者在编辑部评选之后投出自己心目中的史上最佳 PC 游戏。",
+  "en_title": "The RPS 100: Reader Edition (2025) - your favourite games of all time",
+  "en_oneliner": "Rock Paper Shotgun has launched the fourth RPS 100 Reader Edition, inviting readers to vote for their own all-time favourite PC games after the staff rundown."
+ },
+ "https://dev.to/ayush_shukla_3ca70aea09ec/hold-your-breath-a-biometric-survival-horror-game-5812": {
+  "zh_title": "Hold Your Breath：一款生物识别生存恐怖游戏",
+  "zh_oneliner": "开发者分享了一款用 React 与 Presage SmartSpectra SDK 制作的第一人称 PS1 风格生存恐怖游戏，把玩家的生物识别信号融入玩法。",
+  "en_title": "Hold Your Breath: A Biometric Survival Horror Game",
+  "en_oneliner": "A developer shares a first-person, PS1-style survival horror game built with React and the Presage SmartSpectra SDK that folds the player's biometric signals into the gameplay."
+ },
+ "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026": {
+  "zh_title": "Wardogs 开发商 Bulkhead CEO Joe Brammer 谈脱离腾讯走向独立｜2026 年度精选",
+  "zh_oneliner": "GamesIndustry.biz 重温 2026 年度访谈，Wardogs 开发商 Bulkhead 的 CEO Joe Brammer 回顾了工作室脱离腾讯、恢复独立运营的历程。",
+  "en_title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
+  "en_oneliner": "GamesIndustry.biz revisits a 2026 interview in which Bulkhead CEO Joe Brammer reflects on the Wardogs studio's path to independence from Tencent."
+ },
+ "https://dev.to/cocinando3d/mixamo-y-unreal-engine-5-en-los-dos-sentidos-mixamo-converter-e-ik-retargeter-lmm": {
+  "zh_title": "Mixamo 与 Unreal Engine 5 双向互通：Mixamo Converter 与 IK Retargeter",
+  "zh_oneliner": "教程讲解如何在 Mixamo 与 Unreal Engine 5 之间双向转换动画，处理骨骼结构、根骨骼缺失与静止姿势不一致等常见问题。",
+  "en_title": "Mixamo y Unreal Engine 5 en los dos sentidos: Mixamo Converter e IK Retargeter",
+  "en_oneliner": "A tutorial explains how to convert animations both ways between Mixamo and Unreal Engine 5, handling mismatched skeletons, missing root bones and differing rest poses."
+ },
+ "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8": {
+  "zh_title": "PC Gamer 硬件大奖：2026 年最佳游戏掌机是 Acer Predator Atlas 8",
+  "zh_oneliner": "PC Gamer 把 2026 年最佳游戏掌机奖颁给 Acer Predator Atlas 8，认为英特尔新一代掌机芯片的表现确实出色。",
+  "en_title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+  "en_oneliner": "PC Gamer has named the Acer Predator Atlas 8 its best gaming handheld of 2026, crediting Intel's new handheld chips for their strong performance."
  }
 }
