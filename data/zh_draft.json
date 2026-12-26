@@ -77266,5 +77266,59 @@
   "zh_oneliner": "这篇指南讲如何把绿松石色光作为唯一亮色，搭一间埋在大雪里的温馨 Flux Rec 冬日咖啡馆。",
   "en_title": "Heavy Snow in Flux Rec: Build a Winter Turquoise Glow Snow Cafe",
   "en_oneliner": "A guide to building a cozy Flux Rec winter café buried in heavy snow, using turquoise glow as the one bright color."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-fern-glow-a-snow-cafe-build-guide-for-flux-rec-f1i": {
+  "zh_title": "大雪与冬蕨微光：Flux Rec 雪景咖啡馆建造指南",
+  "zh_oneliner": "一篇场景搭建指南，讲如何在以大雪为视觉主角时，用冬蕨色调的微光让雪景咖啡馆依然层次清晰、氛围温暖。",
+  "en_title": "Heavy Snow, Winter Fern Glow: A Snow Cafe Build Guide for Flux Rec",
+  "en_oneliner": "A scene-building guide on using a winter fern glow palette to keep a snow cafe readable and cozy when heavy snow dominates the visuals."
+ },
+ "https://dev.to/topuprateshq/exact-gacha-soft-pity-and-5050-pull-math-in-039-ms-without-monte-carlo-5gfo": {
+  "zh_title": "不用蒙特卡洛，0.39 毫秒算准抽卡软保底与 50/50 概率",
+  "zh_oneliner": "拆解抽卡软保底与大小保底的精确概率计算，指出只用基础出率估算平均抽数会让运营收入和玩家预算测算明显失真。",
+  "en_title": "Exact Gacha Soft-Pity and 50/50 Pull Math in 0.39 ms Without Monte Carlo",
+  "en_oneliner": "A breakdown of exact soft-pity and 50/50 gacha probability math, showing how naive base-rate estimates skew live-ops revenue and player budget calculations."
+ },
+ "https://dev.to/almighty3d/unfolding-3d-meshes-into-printable-plush-patterns-and-papercraft-templates-in-browser-web-workers-1hjl": {
+  "zh_title": "在浏览器 Web Workers 里把 3D 网格展开成可打印的毛绒与纸模版型",
+  "zh_oneliner": "介绍如何直接在浏览器中把 3D 网格展开为可打印的毛绒玩具版型和低多边形纸模模板，并处理其中的几何难题。",
+  "en_title": "Unfolding 3D Meshes into Printable Plush Patterns and Papercraft Templates in Browser Web Workers",
+  "en_oneliner": "How to unfold 3D meshes directly in the browser into printable plush patterns and low-poly papercraft templates, and the geometry problems involved."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-moss-glow-build-a-snow-cafe-in-flux-rec-38ak": {
+  "zh_title": "大雪与冬苔微光：在 Flux Rec 里建一间雪景咖啡馆",
+  "zh_oneliner": "一篇 Flux Rec 建造指南，借冬苔色调的微光顺势放大大雪带来的氛围感，打造一间雪景咖啡馆。",
+  "en_title": "Heavy Snow, Winter Moss Glow: Build a Snow Cafe in Flux Rec",
+  "en_oneliner": "A Flux Rec build guide that leans into the mood heavy snow creates, using a winter moss glow palette for a snow cafe scene."
+ },
+ "https://dev.to/wilson_jesus/i-built-heartlight-isle-a-love-story-you-can-play-sent-by-link-1mik": {
+  "zh_title": "我做了一个 Heartlight Isle：一封能用链接发送、可以玩的情书",
+  "zh_oneliner": "开发者分享一款像素风小岛游戏，把情侣的故事做成可通过链接或二维码发送的礼物。",
+  "en_title": "I built Heartlight Isle — a love story you can play, sent by link 💡💗",
+  "en_oneliner": "A developer shares a tiny pixel-art island game that turns a couple's story into a gift sendable by link or QR code."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-olive-glow-a-flux-rec-snow-cafe-build-guide-6co": {
+  "zh_title": "大雪与冬橄榄微光：Flux Rec 雪景咖啡馆建造指南",
+  "zh_oneliner": "一篇场景搭建指南，用冬橄榄色调的微光在大雪环境里营造温暖的咖啡馆室内氛围。",
+  "en_title": "Heavy Snow, Winter Olive Glow: A Flux Rec Snow Cafe Build Guide",
+  "en_oneliner": "A scene-building guide using a winter olive glow palette to make a cafe interior feel warm amid heavy snow."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-sage-glow-build-a-snow-cafe-in-flux-rec-11p": {
+  "zh_title": "大雪与冬鼠尾草微光：在 Flux Rec 里建一间雪景咖啡馆",
+  "zh_oneliner": "一篇 Flux Rec 建造指南，用冬鼠尾草色调的微光让雪景咖啡馆在大雪纷飞时呈现最佳效果。",
+  "en_title": "Heavy Snow, Winter Sage Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "A Flux Rec build guide using a winter sage glow so a snow cafe looks its best while heavy snow is falling."
+ },
+ "https://dev.to/tunde_jonaholabanjo_f863/would-you-play-this-3-quick-questions-on-my-mobile-game-concept-162l": {
+  "zh_title": "你会玩这个吗？关于我的手游概念的 3 个小问题",
+  "zh_oneliner": "一位开发者就自己的机甲手游概念向社区征集反馈，询问玩家是否愿意玩、最喜欢哪台机甲以及对故事的猜测。",
+  "en_title": "Would you play this? 3 quick questions on my mobile game concept",
+  "en_oneliner": "A developer asks the community for feedback on a mech mobile game concept: would you play it, which mech stands out, and what story do you imagine."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-pine-glow-build-a-snow-cafe-in-flux-rec-54e6": {
+  "zh_title": "大雪与冬松微光：在 Flux Rec 里建一间雪景咖啡馆",
+  "zh_oneliner": "一篇 Flux Rec 建造指南，主张顺应大雪改变房间感受的特点，把降雪本身做成雪景咖啡馆的视觉主角。",
+  "en_title": "Heavy Snow, Winter Pine Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "A Flux Rec build guide that makes the snowfall itself the visual centerpiece of a snow cafe instead of fighting it."
  }
 }
