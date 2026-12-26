@@ -76006,5 +76006,47 @@
   "zh_oneliner": "开发者把首尔与京畿道的日常通勤做成模拟游戏，用 40 个居住地乘 17 个工作区组合出 680 条路线逐日演算，并放出了免费的 Windows 版本。",
   "en_title": "I simulated 680 Seoul commute routes with Opus 5.6 Ultra — free Windows build",
   "en_oneliner": "A developer turned daily commuting across Seoul and Gyeonggi into a simulation, combining 40 home locations with 17 job districts into 680 routes played out day by day, and released a free Windows build."
+ },
+ "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026": {
+  "zh_title": "RPS 2026 圣诞彩蛋第二弹",
+  "zh_oneliner": "Rock Paper Shotgun 在圣诞假期推出的第二期节日特辑，延续其年末盘点的轻松笔调。",
+  "en_title": "The second RPS Christmas Cracker 2026",
+  "en_oneliner": "Rock Paper Shotgun's second festive Christmas special, continuing its light-hearted year-end roundup tone."
+ },
+ "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december": {
+  "zh_title": "话题：这个周末你玩什么？（12月26日）",
+  "zh_oneliner": "Nintendo Life 的周末玩家话题栏目，聊聊圣诞假期后大家正在玩的游戏。",
+  "en_title": "Talking Point: What Are You Playing This Weekend? (26th December)",
+  "en_oneliner": "Nintendo Life's weekend community column asking readers what they are playing after the Christmas break."
+ },
+ "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026": {
+  "zh_title": "第一次听到《塞尔达传说：时之笛》的萨莉亚之歌，让我想住进科奇里森林",
+  "zh_oneliner": "Eurogamer 年末回顾系列中，作者回忆初次听到萨莉亚之歌时被游戏音乐打动的感受。",
+  "en_title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+  "en_oneliner": "In Eurogamer's year-end retrospective, the author recalls being moved by first hearing Saria's Song."
+ },
+ "https://dev.to/hollowpedia2026/ge-ren-dezenzeronogong-lue-detabesuwozuo-tutahua-gong-shi-niwu-ishu-zhi-wodouxi-uka-89": {
+  "zh_title": "个人搭建《绝区零》攻略数据库：如何处理官方未公开的数值",
+  "zh_oneliner": "作者分享独自搭建非官方角色数据库的经验，重点谈官方未公开数据应如何标注与取舍。",
+  "en_title": "Building a Zenless Zone Zero guide database solo: handling stats the official source does not publish",
+  "en_oneliner": "A solo developer shares how they built an unofficial character database and handled stats not published by the official source."
+ },
+ "https://dev.to/_94be737e156beb4d74df2/how-we-built-a-book-trivia-question-bank-and-found-a-problem-on-question-two-5h2a": {
+  "zh_title": "我们搭建图书问答题库，却在第二题就发现了问题",
+  "zh_oneliner": "一款每日图书问答游戏的复盘：第二题就暴露了答案判定过于严苛、玩家输入难以被识别的问题。",
+  "en_title": "How we built a book trivia question bank and found a problem on question two",
+  "en_oneliner": "A postmortem of a daily book trivia game whose second question exposed overly strict answer matching."
+ },
+ "https://dev.to/promptgongbang/en-esperanto-seoul-commute-senpaga-windows-simulajo-kun-680-itineroj-5cm8": {
+  "zh_title": "世界语版：Seoul Commute——一款含 680 条路线的免费 Windows 通勤模拟",
+  "zh_oneliner": "一款免费 Windows 通勤模拟游戏的世界语介绍，模拟首尔与京畿道之间 680 条通勤路线。",
+  "en_title": "In Esperanto: Seoul Commute — a free Windows simulation with 680 routes",
+  "en_oneliner": "An Esperanto introduction to a free Windows commuting simulation covering 680 routes across Seoul and Gyeonggi."
+ },
+ "https://dev.to/promptgongbang/seoul-commute-malti-loghba-windows-bxejn-b680-rotta-fseoul-2jaa": {
+  "zh_title": "Seoul Commute（马耳他语版）：一款含 680 条首尔路线的免费 Windows 游戏",
+  "zh_oneliner": "同一款首尔通勤模拟游戏的马耳他语介绍，玩家可从 40 个住所与 17 个工作地点组合出 680 条路线。",
+  "en_title": "Seoul Commute (Maltese): a free Windows game with 680 routes in Seoul",
+  "en_oneliner": "A Maltese introduction to the Seoul commuting simulation, combining 40 homes and 17 workplaces into 680 routes."
  }
 }
