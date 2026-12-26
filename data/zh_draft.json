@@ -76048,5 +76048,35 @@
   "zh_oneliner": "同一款首尔通勤模拟游戏的马耳他语介绍，玩家可从 40 个住所与 17 个工作地点组合出 680 条路线。",
   "en_title": "Seoul Commute (Maltese): a free Windows game with 680 routes in Seoul",
   "en_oneliner": "A Maltese introduction to the Seoul commuting simulation, combining 40 homes and 17 workplaces into 680 routes."
+ },
+ "https://dev.to/almighty3d/zero-dependency-glb-preflight-cli-for-archviz-webgl-shopify-ar-usdz-game-engines-29nd": {
+  "zh_title": "零依赖 GLB 预检 CLI，面向 ArchViz WebGL、Shopify AR（USDZ）与游戏引擎",
+  "zh_oneliner": "介绍一款无需额外依赖的命令行工具，可在发布前检查 GLB 模型，帮助建筑可视化、WebAR 与游戏团队提前发现交付问题。",
+  "en_title": "Zero-Dependency GLB Preflight CLI for ArchViz WebGL, Shopify AR (USDZ) & Game Engines",
+  "en_oneliner": "A zero-dependency command-line tool for checking GLB models before release, helping ArchViz, WebAR and game teams catch delivery problems early."
+ },
+ "https://dev.to/marcuslindqvist/what-is-the-best-ai-blockchain-for-building-complex-web3-apps-and-games-inside-the-rise-of-4nem": {
+  "zh_title": "构建复杂 Web3 应用与游戏，哪条 AI 区块链最合适？走进钱包原生 AI 的兴起",
+  "zh_oneliner": "文章讨论面向 Web3 应用与游戏开发的 AI 区块链选择，并介绍以钱包为核心的 AI 架构为何受到关注。",
+  "en_title": "What Is the Best AI Blockchain for Building Complex Web3 Apps and Games? Inside the Rise of Wallet-Native AI",
+  "en_oneliner": "The article discusses choosing an AI blockchain for Web3 apps and games, and why wallet-centered AI architectures are drawing attention."
+ },
+ "https://dev.to/k_ki/the-board-is-the-landing-page-my-daily-puzzle-first-screen-redesign-1kj8": {
+  "zh_title": "棋盘即落地页：我的每日益智游戏首屏改版",
+  "zh_oneliner": "作者分享每日益智游戏首屏改版思路，强调让玩家无需先阅读说明就能在最初几秒直接开始游玩。",
+  "en_title": "The board is the landing page: my daily puzzle first-screen redesign",
+  "en_oneliner": "The author shares a first-screen redesign for a daily puzzle game, emphasizing letting players start within seconds without reading instructions first."
+ },
+ "https://dev.to/toolguides/procedural-generation-in-minecraft-seeds-structures-and-end-cities-46i2": {
+  "zh_title": "《Minecraft》中的程序化生成：种子、结构与末地城",
+  "zh_oneliner": "文章拆解 Minecraft 如何用世界种子和确定性随机生成村庄、要塞与末地城等结构。",
+  "en_title": "Procedural Generation in Minecraft: Seeds, Structures and End Cities",
+  "en_oneliner": "The article breaks down how Minecraft uses world seeds and deterministic randomness to generate structures such as villages, strongholds and End Cities."
+ },
+ "https://dev.to/akguzel/midnight-freeze-five-blinks-until-2027-121m": {
+  "zh_title": "《Midnight Freeze》：距离 2027 只剩五次眨眼",
+  "zh_oneliner": "这是一款为 Presage SmartSpectra SDK 挑战赛开发的时机类游戏，玩家需要在恰当时刻控制眨眼完成挑战。",
+  "en_title": "Midnight Freeze: Five Blinks Until 2027",
+  "en_oneliner": "A timing game built for the Presage SmartSpectra SDK Challenge, where players must blink at exactly the right moment to complete the challenge."
  }
 }
