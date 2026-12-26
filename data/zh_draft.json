@@ -75682,5 +75682,53 @@
   "zh_oneliner": "一个在线检查工具，可在上传前核对 itch.io HTML5 游戏 ZIP 包内页面引用的文件是否齐全，并对照平台的文件数量与体积上限提前发现白屏和 403 的原因。",
   "en_title": "itch.io game blank, or a 403? Check the ZIP before you upload it",
   "en_oneliner": "An online checker that verifies, before upload, whether every file referenced by your itch.io HTML5 game's pages is present in the ZIP and within the platform's file-count and size limits, catching blank-page and 403 causes early."
+ },
+ "https://www.gcores.com/radios/224011": {
+  "zh_title": "为什么没人做这些神作的重制版？【视频播客 音频版】",
+  "zh_oneliner": "机核视频播客音频版，主播们聊起各自最想玩到重制版的经典游戏。",
+  "en_title": "Why Has Nobody Remade These Masterpieces? [Video Podcast, Audio Edition]",
+  "en_oneliner": "The audio edition of a Gcores video podcast where the hosts discuss the classic games they most want to see remade."
+ },
+ "https://dev.to/yuna-stdverse/i-entered-a-pink-crocodile-into-a-tank-war-for-ai-agents-33ij": {
+  "zh_title": "我把一只粉色鳄鱼送进了 AI 智能体的坦克大战",
+  "zh_oneliner": "作者编写了一个粉色鳄鱼坦克机器人，让它在 AI 智能体用 JavaScript 写控制器互相对战的竞技场里参赛。",
+  "en_title": "I entered a pink crocodile into a tank war for AI agents",
+  "en_oneliner": "The author coded a pink crocodile tank bot and entered it into an arena where AI agents write JavaScript controllers and fight each other."
+ },
+ "https://dev.to/tecnomanu/i-made-a-downhill-bike-game-with-claude-and-the-demo-is-out-1mlb": {
+  "zh_title": "我用 Claude 做了一款速降自行车游戏，试玩版已上线",
+  "zh_oneliner": "作者熬夜与 Claude 合作做出的速降自行车游戏 Last Berm 已放出可在浏览器游玩的免费试玩版。",
+  "en_title": "I made a downhill bike game with Claude, and the demo is out",
+  "en_oneliner": "Last Berm, a downhill bike game the author built overnight with Claude, now has a free demo playable in the browser."
+ },
+ "https://dev.to/jack_song_638b02c614b3d97/why-blue-yellow-makes-grey-in-rgb-and-how-to-mix-real-subtractive-paint-in-vanilla-js-58oa": {
+  "zh_title": "为什么 RGB 里蓝加黄会变灰（以及如何用原生 JS 实现真实的减色混色）",
+  "zh_oneliner": "文章解释了 RGB 线性混合为何会洗掉饱和度，并给出在原生 JavaScript 中模拟真实颜料减色混色的方法。",
+  "en_title": "Why Blue + Yellow Makes Grey in RGB (and How to Mix Real Subtractive Paint in Vanilla JS)",
+  "en_oneliner": "The post explains why linear RGB blending washes out saturation and shows how to simulate real subtractive paint mixing in vanilla JavaScript."
+ },
+ "https://dev.to/promptgongbang/seoul-commute-biezplatna-windows-simulatsiia-s-680-riealni-marshruta-v-sieul-2d1j": {
+  "zh_title": "Seoul Commute——一款包含 680 条首尔真实通勤路线的免费 Windows 模拟游戏",
+  "zh_oneliner": "一款免费的 Windows 通勤模拟游戏，40 个住处与 17 个工作地点组合出 680 条首尔及京畿道通勤路线。",
+  "en_title": "Seoul Commute — a free Windows simulation with 680 real commute routes in Seoul",
+  "en_oneliner": "A free Windows commute simulation combining 40 homes and 17 workplaces into 680 routes across Seoul and Gyeonggi."
+ },
+ "https://dev.to/becomethewarlord/become-the-warlord-zombie-defense-roblox-pve-zombie-castle-defense-shooter-3hpp": {
+  "zh_title": "BECOME THE WARLORD [Zombie Defense]——Roblox 上的 PvE 僵尸守城射击游戏",
+  "zh_oneliner": "Last Stand Labs 在 Roblox 上打造的 PvE 僵尸守城射击游戏，玩家要守住城堡抵御尸潮。",
+  "en_title": "BECOME THE WARLORD [Zombie Defense] — Roblox PvE zombie castle-defense shooter",
+  "en_oneliner": "A PvE zombie castle-defense shooter by Last Stand Labs on Roblox where players hold the castle against the horde."
+ },
+ "https://dev.to/uchitchakma/paper-war-30-canvas-architecture-roof-cutaway-occlusion-24h-ist-daynight-sync-30fps-eco-pacing-1nd7": {
+  "zh_title": "Paper War 3.0 的 Canvas 架构：屋顶剖面遮挡、24 小时昼夜同步与 30FPS 省电节奏",
+  "zh_oneliner": "作者复盘在移动 Safari 与桌面浏览器免下载运行 2D 多人竞技游戏时，处理遮挡、昼夜同步与低端设备耗电的架构经验。",
+  "en_title": "Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync & 30FPS ECO Pacing",
+  "en_oneliner": "A breakdown of the architecture behind occlusion, day-night sync and battery pacing for a zero-download 2D multiplayer arena game in mobile and desktop browsers."
+ },
+ "https://dev.to/kittenlabs/fakeasleep-pretend-to-sleep-on-christmas-eve-until-santa-drops-the-big-gift-he4": {
+  "zh_title": "FakeAsleep：平安夜装睡，等圣诞老人放下大礼物",
+  "zh_oneliner": "一款参加 Presage SmartSpectra SDK 挑战赛的作品，玩家要在圣诞老人转身时偷看、他回头时立刻闭眼装睡。",
+  "en_title": "FakeAsleep: Pretend to Sleep on Christmas Eve Until Santa Drops the Big Gift",
+  "en_oneliner": "A Presage SmartSpectra SDK Challenge entry where you peek while Santa looks away and slam your eyes shut when he turns back."
  }
 }
