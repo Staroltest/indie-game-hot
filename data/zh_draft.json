@@ -77332,5 +77332,29 @@
   "zh_oneliner": "这份搭建指南讲解如何在 Flux Rec 里用雪松、暖色窗光和厚雪营造一间在雪景中依然清晰可读的温馨小咖啡馆。",
   "en_title": "Flux Rec Winter Cedar Glow Snow Cafe Build Guide: Heavy Snow, Warm Windows",
   "en_oneliner": "This build guide explains how to use cedar, warm window light, and heavy snow in Flux Rec to create a cozy cafe that still reads clearly in a snowy scene."
+ },
+ "https://dev.to/idlecultivation/idle-game-updates-ranged-combat-and-six-newcomer-runs-cok": {
+  "zh_title": "放置游戏更新：远程战斗与六局新手流程",
+  "zh_oneliner": "一篇开发日志复盘了三天内 119 次提交如何为放置游戏加入远程战斗，并打磨六局新手引导流程。",
+  "en_title": "Idle game updates: ranged combat and six newcomer runs",
+  "en_oneliner": "A devlog recaps how 119 commits over three days added ranged combat to an idle game and polished six newcomer onboarding runs."
+ },
+ "https://dev.to/cx858888prog/solvable-by-construction-easy-by-accident-measuring-a-solitaire-deal-generator-with-a-001-ms-5eg9": {
+  "zh_title": "构造上可解、却意外太简单：用 0.01 毫秒求解器测量接龙发牌生成器",
+  "zh_oneliner": "作者为一款小型接龙解谜游戏写了极快的求解器，用来检验发牌生成器是否既保证可解又不会把难度降得太低。",
+  "en_title": "Solvable by construction, easy by accident: measuring a solitaire deal generator with a 0.01 ms solver",
+  "en_oneliner": "The author built an extremely fast solver for a small solitaire puzzle to check whether its deal generator guarantees solvability without making puzzles too easy."
+ },
+ "https://dev.to/peter_68/designing-multilingual-zero-login-interactive-web-apps-4-practical-lessons-34n5": {
+  "zh_title": "设计多语言、免登录的互动 Web 应用：4 条实用经验",
+  "zh_oneliner": "文章总结了让互动 Web 应用跨语言、跨设备即开即用且无需账号墙的四条架构经验。",
+  "en_title": "Designing Multilingual, Zero-Login Interactive Web Apps: 4 Practical Lessons",
+  "en_oneliner": "The article sums up four architecture lessons for making interactive web apps work instantly across languages and devices without an account wall."
+ },
+ "https://dev.to/metrix187/night-desk-a-horror-game-that-knows-when-you-blink-fc2": {
+  "zh_title": "Night Desk：一款知道你何时眨眼的恐怖游戏",
+  "zh_oneliner": "这款五分钟 Windows 恐怖游戏把玩家的面部、呼吸和脉搏变成输入，眨眼本身也会成为玩法的一部分。",
+  "en_title": "Night Desk: a horror game that knows when you blink",
+  "en_oneliner": "This five-minute Windows horror game turns the player's face, breath and pulse into input, making blinking itself part of the gameplay."
  }
 }
