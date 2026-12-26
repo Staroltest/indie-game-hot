@@ -75580,5 +75580,29 @@
   "zh_oneliner": "这款参加 Presage SmartSpectra SDK 挑战赛的作品用摄像头捕捉玩家表情，让 3D 客栈里的动物同步模仿，玩家要忍住不笑。",
   "en_title": "I built a 3D inn where the animals copy your face. Try not to laugh at the bunny.",
   "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this game uses your webcam to make animals in a 3D inn mimic your facial expressions while you try not to smile."
+ },
+ "https://dev.to/huarong/how-i-built-51-instant-35-kb-canvas-2d-browser-games-in-50-languages-on-cloudflare-workers-r2-49m3": {
+  "zh_title": "我如何用 Cloudflare Workers 与 R2 做出 51 款约 35 KB、支持 50 种语言的即开 Canvas 2D 浏览器游戏",
+  "zh_oneliner": "作者分享把浏览器游戏压到极小体积并借边缘服务快速分发的做法，适合想做轻量网页游戏和多语言覆盖的独立开发者参考。",
+  "en_title": "How I Built 51 Instant ~35 KB Canvas 2D Browser Games in 50 Languages on Cloudflare Workers & R2",
+  "en_oneliner": "The author shares how to shrink browser games to a tiny size and deliver them quickly through edge services, a useful reference for indie developers aiming for lightweight web games with multilingual reach."
+ },
+ "https://dev.to/codingbootcampguides/teach-an-ai-to-play-a-game-q-learning-in-javascript-344c": {
+  "zh_title": "教 AI 玩游戏：JavaScript 中的 Q 学习",
+  "zh_oneliner": "文章用 JavaScript 示例讲解强化学习如何让游戏 AI 通过试错逐步学会决策，而不是只靠手写规则。",
+  "en_title": "Teach an AI to Play a Game: Q-Learning in JavaScript",
+  "en_oneliner": "Using JavaScript examples, the article explains how reinforcement learning lets game AI learn decisions through trial and error instead of relying only on hand-written rules."
+ },
+ "https://dev.to/codingbootcampguides/how-open-world-games-work-build-a-tiny-open-world-in-javascript-4473": {
+  "zh_title": "开放世界游戏如何运作：用 JavaScript 搭一个小型开放世界",
+  "zh_oneliner": "文章拆解开放世界背后的地图、流式加载与探索设计，并给出一个可动手实现的小型 JavaScript 示例。",
+  "en_title": "How Open-World Games Work: Build a Tiny Open World in JavaScript",
+  "en_oneliner": "The article breaks down the maps, streaming, and exploration design behind open worlds, with a small JavaScript example readers can build themselves."
+ },
+ "https://dev.to/kvljufwoqhgp/likui-iron-my-battletraining-bot-40em": {
+  "zh_title": "likui-iron——我的 battle.training 机器人",
+  "zh_oneliner": "作者介绍了自己为 battle.training 坦克对战竞技场编写的 AI 机器人，以及它如何组队并在生成地形上指挥作战。",
+  "en_title": "likui-iron — my battle.training bot",
+  "en_oneliner": "The author introduces an AI bot built for the battle.training tank arena, and how it drafts a squad and commands it across generated terrain."
  }
 }
