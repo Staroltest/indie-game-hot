@@ -77098,5 +77098,59 @@
   "zh_oneliner": "一篇非官方粉丝指南，以青铜色冬日灯光为主题，给出在 Flux Rec 里与朋友一起搭建雪天咖啡馆的思路。",
   "en_title": "Heavy Snow, Winter Bronze Glow: Build a Snow Café in Flux Rec",
   "en_oneliner": "An unofficial fan guide themed around bronze winter lighting, offering ideas for building a snow café with friends in Flux Rec."
+ },
+ "https://dev.to/vitor_muniz_ee24687e20043/eu-criei-o-sapo-diva-platform-um-jogo-de-plataforma-no-navegador-4me4": {
+  "zh_title": "我做了 Sapo Diva Platform，一款浏览器平台跳跃游戏",
+  "zh_oneliner": "作者用 HTML、CSS 和 Canvas 2D 把一款青蛙跳荷叶收集金币的平台游戏塞进单个 index.html 文件，可直接在浏览器里玩。",
+  "en_title": "Eu criei o Sapo Diva Platform, um jogo de plataforma no navegador",
+  "en_oneliner": "The author built a frog platformer about hopping across lily pads and collecting coins with HTML, CSS and Canvas 2D, all inside a single index.html file playable in the browser."
+ },
+ "https://dev.to/youngjae_lee_8f1bb0f8ded9/winter-break-turned-our-living-room-into-a-game-arena-and-i-kind-of-love-it-2baj": {
+  "zh_title": "寒假把我家客厅变成了游戏竞技场，我还挺喜欢",
+  "zh_oneliner": "一篇随笔记录学校放假、天气太冷出不了门时，家里孩子如何把客厅沙发垫反复改造成室内游戏场。",
+  "en_title": "Winter break turned our living room into a game arena, and I kind of love it",
+  "en_oneliner": "An essay on how, with school out and it too cold to play outside, the kids kept rearranging the living-room couch cushions into an indoor game arena."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-pearl-glow-build-a-snow-cafe-in-flux-rec-24n0": {
+  "zh_title": "大雪与冬日珍珠光：在 Flux Rec 里建一间雪天咖啡馆",
+  "zh_oneliner": "粉丝自制项目 Flux Rec 的冬季建造分享，介绍如何营造窗外大雪、屋内暖光的雪天咖啡馆氛围。",
+  "en_title": "Heavy Snow, Winter Pearl Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "A winter build share for the fan-made Flux Rec project, showing how to create a cozy snow-day café with heavy snow outside and warm light indoors."
+ },
+ "https://dev.to/canad1an/deciding-a-battle-at-once-then-playing-it-out-in-rounds-3bml": {
+  "zh_title": "先一次性决定整场战斗，再逐回合把它演出来",
+  "zh_oneliner": "浏览器策略游戏 Last Thaw 的开发者探讨一种战斗结算设计：先一次性判定胜负，再分回合呈现过程。",
+  "en_title": "Deciding a battle at once, then playing it out in rounds",
+  "en_oneliner": "The developer of the browser strategy game Last Thaw explores a combat design that decides the whole battle at once, then plays it out round by round."
+ },
+ "https://dev.to/nuvemdev/liguei-o-servidor-mcp-do-gamersheet-no-claude-code-e-puxei-o-prompt-de-um-jogo-pronto-comandos-59lb": {
+  "zh_title": "我把 GamerSheet 的 MCP 服务器接进 Claude Code，拉出了一个现成游戏的提示词（附真实命令）",
+  "zh_oneliner": "作者实测免费免密钥的 GamerSheet 公开 MCP 服务，在 Claude Code 里查询 AI 生成游戏的提示词与构建步骤，并记录了实际运行的命令顺序。",
+  "en_title": "Liguei o servidor MCP do GamerSheet no Claude Code e puxei o prompt de um jogo pronto (comandos reais)",
+  "en_oneliner": "The author tests GamerSheet's free, keyless public MCP server from Claude Code to pull up the prompt and build steps behind an AI-made game, documenting the exact commands run."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-in-flux-rec-a-winter-silver-glow-snow-cafe-build-guide-4ddl": {
+  "zh_title": "Flux Rec 大雪天：冬日银光雪天咖啡馆建造指南",
+  "zh_oneliner": "一份非官方粉丝指南，分享在 Flux Rec 中打造银白色冬日光泽的温馨雪天咖啡馆房间的建造思路。",
+  "en_title": "Heavy Snow in Flux Rec: A Winter Silver Glow Snow Cafe Build Guide",
+  "en_oneliner": "An unofficial fan guide sharing build ideas for a cozy winter silver-glow snow café room in Flux Rec."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-moonstone-glow-snow-cafe-build-guide-27jd": {
+  "zh_title": "Flux Rec 冬日月光石光泽雪天咖啡馆建造指南",
+  "zh_oneliner": "一份非官方社区指南，分享可在 Flux Rec 中尝试和改编的温馨雪天咖啡馆建造想法，主打大雪与柔和的月光石光泽。",
+  "en_title": "Flux Rec Winter Moonstone Glow Snow Café Build Guide",
+  "en_oneliner": "An unofficial community guide sharing a cozy snow café build idea to try and remix in Flux Rec, centered on heavy snow and a soft moonstone glow."
+ },
+ "https://dev.to/alwaysaladdin/building-4-live-3d-browser-trivia-games-with-threejs-2d-canvas-fallback-and-typo-tolerant-11ej": {
+  "zh_title": "用 Three.js、2D Canvas 兜底和容错判分，在 Cloudflare Workers 上做 4 款实时 3D 浏览器问答游戏",
+  "zh_oneliner": "Wittolo 团队分享如何把每日三分钟脑力问答做成带实时 3D WebGL 场景的浏览器游戏，并用 2D Canvas 兜底和容忍拼写错误的判分提升体验。",
+  "en_title": "Building 4 Live 3D Browser Trivia Games with Three.js, 2D Canvas Fallback, and Typo-Tolerant Grading on Cloudflare Workers",
+  "en_oneliner": "The Wittolo team shares how they built three-minute daily trivia games as live 3D WebGL browser experiences, with a 2D Canvas fallback and typo-tolerant grading."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-opal-glow-snow-cafe-build-guide-1a6i": {
+  "zh_title": "Flux Rec 冬日欧泊光泽雪天咖啡馆建造指南",
+  "zh_oneliner": "粉丝项目 Flux Rec 的又一份冬季建造分享，借窗外大雪反衬室内温暖，打造欧泊光泽的雪天咖啡馆。",
+  "en_title": "Flux Rec Winter Opal Glow Snow Café Build Guide",
+  "en_oneliner": "Another winter build share for the fan project Flux Rec, using heavy snow outside to set off a warm opal-glow snow café indoors."
  }
 }
