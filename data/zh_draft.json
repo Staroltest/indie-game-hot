@@ -75676,5 +75676,11 @@
   "zh_oneliner": "作者发布免费 3D Windows 游戏《Seoul Commute》，灵感来自首尔与京畿道之间的日常通勤，玩家可从家中出发并在 680 条公交线路中选择出行。",
   "en_title": "Transformei o trajeto casa-trabalho de Seul em um jogo gratuito para Windows com 680 linhas de ônibus",
   "en_oneliner": "The creator has released Seoul Commute, a free 3D Windows game inspired by daily commuting between Seoul and Gyeonggi, where players start at home and choose from 680 bus routes."
+ },
+ "https://dev.to/bananafestdestiny/itchio-game-blank-or-a-403-check-the-zip-before-you-upload-it-3da6": {
+  "zh_title": "itch.io 游戏白屏或报 403？上传前先检查 ZIP 包",
+  "zh_oneliner": "一个在线检查工具，可在上传前核对 itch.io HTML5 游戏 ZIP 包内页面引用的文件是否齐全，并对照平台的文件数量与体积上限提前发现白屏和 403 的原因。",
+  "en_title": "itch.io game blank, or a 403? Check the ZIP before you upload it",
+  "en_oneliner": "An online checker that verifies, before upload, whether every file referenced by your itch.io HTML5 game's pages is present in the ZIP and within the platform's file-count and size limits, catching blank-page and 403 causes early."
  }
 }
