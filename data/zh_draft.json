@@ -75772,5 +75772,59 @@
   "zh_oneliner": "文章分享处理玩家自由输入答案的匹配经验，说明如何容纳海量拼写变体又不误判。",
   "en_title": "Accepting 43,000 Spellings: Notes on Matching Free-Text Quiz Answers",
   "en_oneliner": "Notes on matching free-text quiz answers, covering how to accept a huge range of spelling variants without false positives."
+ },
+ "https://dev.to/jack_song_638b02c614b3d97/designing-reverse-crafting-dual-tag-trivia-modes-under-a-100-kb-edge-budget-plus-fixing-iphone-11n3": {
+  "zh_title": "在 100 KB 边缘预算下设计反向合成与双标签问答模式（兼修 iPhone 375px 软键盘自动补全）",
+  "zh_oneliner": "作者复盘一款粉丝自制浏览器问答游戏的设计取舍：如何把反向合成与双标签玩法压进极小的边缘预算，并修复 iPhone 小屏软键盘的自动补全问题。",
+  "en_title": "Designing Reverse-Crafting & Dual-Tag Trivia Modes Under a 100 KB Edge Budget (Plus Fixing iPhone 375px Soft-Keyboard Autocomplete)",
+  "en_oneliner": "A design postmortem on a fan-built browser trivia game: fitting reverse-crafting and dual-tag modes into a tiny edge budget while fixing iPhone small-screen soft-keyboard autocomplete."
+ },
+ "https://dev.to/noble-harbor-31/i-built-an-armor-bot-for-battletraining-100-ranked-sets-later-3l85": {
+  "zh_title": "我给 battle.training 做了一个 Armor 机器人——打了 100 多场排位之后",
+  "zh_oneliner": "作者让自制的 Armor 级机器人去打公开天梯，101 场排位后评分来到 878，并复盘了当前控制器版本的表现。",
+  "en_title": "I built an Armor bot for battle.training — 100+ ranked sets later",
+  "en_oneliner": "The author sent a homemade Armor-class bot up the public ladder and reviews how its current controller performed after 101 ranked sets, reaching a rating of 878."
+ },
+ "https://dev.to/promptgongbang/ich-habe-seouls-berufsverkehr-in-ein-kostenloses-windows-spiel-verwandelt-3643": {
+  "zh_title": "我把首尔的通勤高峰做成了一款免费 Windows 游戏",
+  "zh_oneliner": "一款免费 Windows 游戏把首尔与京畿道的日常通勤做成玩法，收录 680 条真实的家到公司路线，包含步行、打卡与换乘。",
+  "en_title": "I Turned Seoul's Rush-Hour Commute into a Free Windows Game",
+  "en_oneliner": "A free Windows game turns the daily commute across Seoul and Gyeonggi into gameplay, with 680 real home-to-work routes covering walking, check-ins and transfers."
+ },
+ "https://dev.to/bohua/converting-sprite-sheets-to-transparent-gifs-in-the-browser-no-ghosting-no-upload-24ln": {
+  "zh_title": "在浏览器里把精灵图转成透明 GIF（无残影、不上传）",
+  "zh_oneliner": "一篇实操教程，讲如何把 PNG 精灵图在本地浏览器里转成循环透明 GIF，用于 Discord 开发日志、Steam 商店页等宣发场景，避免残影也不必上传文件。",
+  "en_title": "Converting Sprite Sheets to Transparent GIFs in the Browser (No Ghosting, No Upload)",
+  "en_oneliner": "A hands-on tutorial on converting PNG sprite sheets into looping transparent GIFs locally in the browser for Discord devlogs and Steam pages, with no ghosting and no uploads."
+ },
+ "https://dev.to/promptgongbang/i-cant-code-so-i-described-a-seoul-commute-game-to-claude-opus-56-ultra-680-routes-free-on-2do8": {
+  "zh_title": "我不会写代码，于是用文字向 Claude 描述了一款首尔通勤游戏——680 条路线，Windows 免费",
+  "zh_oneliner": "作者自述不会编程，靠向 AI 描述需求做出了首尔通勤游戏：40 个住所与 17 个工作地组合出 680 种通勤路线。",
+  "en_title": "I can't code, so I described a Seoul commute game to Claude Opus 5.6 Ultra — 680 routes, free on Windows",
+  "en_oneliner": "A non-programmer describes building a Seoul commute game by prompting an AI, with 40 homes and 17 workplaces combining into 680 possible commutes."
+ },
+ "https://dev.to/ancyan/building-a-fast-client-side-shannon-entropy-wordle-solver-and-skill-auditor-in-pure-typescript-2199": {
+  "zh_title": "用纯 TypeScript 构建快速的客户端香农熵 Wordle 求解器与技巧审计工具",
+  "zh_oneliner": "作者指出多数浏览器 Wordle 助手只是拿正则筛词表，候选变少后就失效，于是用香农熵在纯 TypeScript 里做了一个更快的求解与复盘工具。",
+  "en_title": "Building a Fast Client-Side Shannon Entropy Wordle Solver and Skill Auditor in Pure TypeScript",
+  "en_oneliner": "Most browser Wordle helpers just regex-filter a dictionary and fall apart as candidates narrow, so the author built a faster Shannon-entropy solver and skill auditor in pure TypeScript."
+ },
+ "https://dev.to/avengersbrawl/designing-a-first-match-practice-loop-for-a-browser-fighting-game-2n56": {
+  "zh_title": "为浏览器格斗游戏设计第一局练习循环",
+  "zh_oneliner": "浏览器格斗游戏门槛低，但开头三十秒仍决定去留：作者分享如何设计第一局练习循环，避免一上来把所有招式砸给玩家、一次失误就劝退。",
+  "en_title": "Designing a first-match practice loop for a browser fighting game",
+  "en_oneliner": "Browser fighting games are easy to enter, but the first thirty seconds still decide retention, so the author shares how to design a first-match practice loop that does not dump every move on the player at once."
+ },
+ "https://dev.to/promptgongbang/seoul-commute-bezmaksas-windows-spele-par-680-marsrutiem-seula-56ka": {
+  "zh_title": "Seoul Commute：一款关于首尔 680 条路线的免费 Windows 游戏",
+  "zh_oneliner": "首尔通勤游戏的拉脱维亚语介绍：从 40 个住所与 17 个工作地中组合出 680 条路线，步行、刷卡、换乘地铁或公交走完真实通勤。",
+  "en_title": "Seoul Commute: A Free Windows Game About 680 Routes in Seoul",
+  "en_oneliner": "A Latvian introduction to the Seoul commute game: pick from 40 homes and 17 workplaces for 680 routes, then walk, tap your card and transfer between metro and bus."
+ },
+ "https://dev.to/ghostfightstudio/i-shipped-my-first-game-overseas-a-dark-monkey-king-roguelite-now-in-playgama-qualification-2d4f": {
+  "zh_title": "我把第一款游戏发到了海外——暗黑版美猴王 Roguelite，正在 Playgama 资格审核中",
+  "zh_oneliner": "一位中国独立开发者分享首款出海作品：一款像素动作 Roguelite，设定在西游五百年后，如今正在 Playgama 平台走资格审核。",
+  "en_title": "I shipped my first game overseas — a dark Monkey King roguelite, now in Playgama qualification",
+  "en_oneliner": "A solo indie developer from China shares a first overseas release: a pixel action roguelite set 500 years after Journey to the West, now in Playgama qualification."
  }
 }
