@@ -76168,5 +76168,23 @@
   "zh_oneliner": "PC Gamer 把 2026 年最佳游戏掌机奖颁给 Acer Predator Atlas 8，认为英特尔新一代掌机芯片的表现确实出色。",
   "en_title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
   "en_oneliner": "PC Gamer has named the Acer Predator Atlas 8 its best gaming handheld of 2026, crediting Intel's new handheld chips for their strong performance."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-creator-rooms-guide-build-your-first-room-to-share-3of9": {
+  "zh_title": "Flux Rec 创作者房间指南：打造你的第一个可分享房间",
+  "zh_oneliner": "一篇面向创作者的入门指南，介绍如何在免费的非官方项目 Flux Rec 中搭建并分享自己的第一个房间。",
+  "en_title": "Flux Rec Creator Rooms Guide: Build Your First Room to Share",
+  "en_oneliner": "A beginner guide for creators on building and sharing a first room in Flux Rec, a free unofficial project."
+ },
+ "https://dev.to/edwardlorian/why-enginetimescale-hitstop-breaks-your-godot-43-combat-timers-and-the-clean-gdscript-fix-55e7": {
+  "zh_title": "为什么 Engine.time_scale 的顿帧会弄坏 Godot 4.3 的战斗计时器（以及干净的 GDScript 修法）",
+  "zh_oneliner": "文章剖析用 Engine.time_scale 做打击停顿为何会干扰 Godot 4.3 的战斗计时，并给出经过实机验证的 GDScript 解决方案。",
+  "en_title": "Why Engine.time_scale Hitstop Breaks Your Godot 4.3 Combat Timers (and the Clean GDScript Fix)",
+  "en_oneliner": "The post explains why Engine.time_scale hitstop disrupts combat timers in Godot 4.3 and offers a runtime-verified GDScript fix."
+ },
+ "https://www.pcgamer.com/gaming-laptop-deals": {
+  "zh_title": "游戏笔记本电脑优惠精选",
+  "zh_oneliner": "PC Gamer 定期更新的游戏笔记本优惠清单，汇总当日值得关注的折扣机型。",
+  "en_title": "Best deals on gaming laptops",
+  "en_oneliner": "PC Gamer's regularly updated roundup of gaming laptop deals worth checking today."
  }
 }
