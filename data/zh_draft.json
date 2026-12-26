@@ -75964,5 +75964,29 @@
   "zh_oneliner": "开发者分享与 AI 协作三天上线 Seoul Commute 的过程，游戏中 40 个住所与 17 个工作地点的组合构成 680 种通勤路线。",
   "en_title": "I directed an AI for 3 days and shipped a game with 680 commute routes",
   "en_oneliner": "A developer recounts shipping Seoul Commute in three days with AI assistance, a systems game built from 40 homes and 17 workplaces combining into 680 commute routes."
+ },
+ "https://dev.to/dillon9games/testing-cancellation-without-changing-the-selected-object-in-a-godot-game-5fg7": {
+  "zh_title": "在 Godot 游戏中测试取消操作而不改变已选对象",
+  "zh_oneliner": "Dillon9 Games 分享其 2D 航海叙事游戏的一次原型回归教训，说明取消选择时如何避免误改玩家已选中的处理对象。",
+  "en_title": "Testing cancellation without changing the selected object in a Godot game",
+  "en_oneliner": "Dillon9 Games shares a prototype regression lesson from its 2D nautical story game, explaining how cancelling a selection can avoid accidentally changing the object the player already chose."
+ },
+ "https://dev.to/promptgongbang/seoul-commute-gratis-windows-spel-med-680-pendlingsrutter-i-seoul-och-gyeonggi-bl7": {
+  "zh_title": "《Seoul Commute》——一款包含首尔与京畿道 680 条通勤路线的免费 Windows 游戏",
+  "zh_oneliner": "开发者介绍这款免费 Windows 通勤游戏，玩家可在首尔与京畿道的 40 个住所和 17 个工作地点之间组合出 680 条步行、公交或地铁路线。",
+  "en_title": "🚇 Seoul Commute — gratis Windows-spel med 680 pendlingsrutter i Seoul och Gyeonggi",
+  "en_oneliner": "The developer introduces this free Windows commuting game, where players combine 40 homes and 17 workplaces across Seoul and Gyeonggi into 680 walking, bus or subway routes."
+ },
+ "https://dev.to/noble-harbor-31/i-built-an-armor-bot-for-battletraining-100-ranked-sets-later-2b81": {
+  "zh_title": "我为 battle.training 做了一个 Armor 机器人——打了 100 多场排位之后",
+  "zh_oneliner": "开发者复盘其为 battle.training 打造的 Armor 级机器人 noble-harbor，介绍它在 101 场排位对局后以当前控制器升至 878 分的爬梯过程。",
+  "en_title": "I built an Armor bot for battle.training — 100+ ranked sets later",
+  "en_oneliner": "The developer recaps noble-harbor, an Armor-class bot built for battle.training, and how its current controller reached a rating of 878 after 101 ranked sets on the public ladder."
+ },
+ "https://dev.to/merutolabs/how-to-strip-60000-unused-unity-6-shader-variants-with-ipreprocessshaders-without-breaking-your-588d": {
+  "zh_title": "如何用 IPreprocessShaders 剔除 6 万多个未使用的 Unity 6 着色器变体（且不破坏材质）",
+  "zh_oneliner": "文章介绍如何借助 IPreprocessShaders 在 Unity 6 构建时剔除项目从未启用的着色器关键字变体，避免为无用变体白白耗费长时间编译。",
+  "en_title": "How to Strip 60,000+ Unused Unity 6 Shader Variants With IPreprocessShaders (Without Breaking Your Materials)",
+  "en_oneliner": "The article explains how to use IPreprocessShaders to strip shader keyword variants a Unity 6 project never enables, avoiding long build-time compilation of unused variants."
  }
 }
