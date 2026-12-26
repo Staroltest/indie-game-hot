@@ -75604,5 +75604,23 @@
   "zh_oneliner": "作者介绍了自己为 battle.training 坦克对战竞技场编写的 AI 机器人，以及它如何组队并在生成地形上指挥作战。",
   "en_title": "likui-iron — my battle.training bot",
   "en_oneliner": "The author introduces an AI bot built for the battle.training tank arena, and how it drafts a squad and commands it across generated terrain."
+ },
+ "https://dev.to/headzoo/how-i-ended-up-building-splat-labs-41jd": {
+  "zh_title": "我如何走上创建 Splat Labs 之路",
+  "zh_oneliner": "作者受家长用 AI 陪孩子做游戏的乐趣启发，讲述自己创办 Splat Labs 的起因与过程。",
+  "en_title": "How I Ended Up Building Splat Labs",
+  "en_oneliner": "Inspired by parents having fun making games with their kids using AI, the author recounts how and why they founded Splat Labs."
+ },
+ "https://dev.to/xxlin1022/a-tank-battle-arena-where-your-coding-agent-writes-the-bot-3pdj": {
+  "zh_title": "让编程智能体编写坦克对战机器人",
+  "zh_oneliner": "这是一个付费推广项目，battle.training 让 Claude Code、Codex 或 Cursor 等编程智能体编写策略代码，并在坦克竞技场中对战检验。",
+  "en_title": "A tank-battle arena where your coding agent writes the bot",
+  "en_oneliner": "In this paid placement, battle.training has coding agents such as Claude Code, Codex or Cursor write strategy code and test it in tank-arena battles."
+ },
+ "https://dev.to/riverbuilds/shipping-three-zero-dependency-html5-browser-games-with-frame-ancestors-embeds-and-a-single-file-3nhl": {
+  "zh_title": "以零依赖交付三款 HTML5 浏览器游戏：frame-ancestors 嵌入与单文件离线库",
+  "zh_oneliner": "Crowlatch Studio 分享三款零第三方引擎运行时的浏览器游戏，如何兼顾低配设备快速加载、嵌入与离线使用。",
+  "en_title": "Shipping Three Zero-Dependency HTML5 Browser Games With frame-ancestors Embeds and a Single-File Offline Vault",
+  "en_oneliner": "Crowlatch Studio shares how three browser games with zero third-party engine runtimes balance fast loading on low-spec devices, embedding and offline use."
  }
 }
