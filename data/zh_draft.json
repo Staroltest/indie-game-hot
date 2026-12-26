@@ -75748,5 +75748,29 @@
   "zh_oneliner": "触乐汇总本周行业动态，涵盖 2026 年国内游戏市场收入、OpenAI 两周做出的游戏原型，以及《塞尔达传说》真人电影首支预告。",
   "en_title": "Chuapp Weekly Industry Roundup: China's 2026 Game Market Revenue Hits 371.419 Billion Yuan, OpenAI Shows a Game Prototype Built in Two Weeks, and The Legend of Zelda Live-Action Film Debuts Its First Trailer",
   "en_oneliner": "Chuapp rounds up the week's industry news, covering China's 2026 game market revenue, a game prototype OpenAI built in two weeks, and the first trailer for The Legend of Zelda live-action film."
+ },
+ "https://dev.to/spriteai/3-silent-sprite-sheet-bugs-that-break-godot-4-rpg-maker-mz-imports-with-free-cc0-test-fixtures-j6n": {
+  "zh_title": "3 个让 Godot 4 与 RPG Maker MZ 导入悄悄出错的精灵图问题（附免费 CC0 测试素材）",
+  "zh_oneliner": "文章拆解精灵图导入时不易察觉的命名与帧时序陷阱，并提供可直接复现问题的 CC0 测试素材。",
+  "en_title": "3 Silent Sprite Sheet Bugs That Break Godot 4 & RPG Maker MZ Imports (With Free CC0 Test Fixtures)",
+  "en_oneliner": "The post breaks down hard-to-spot naming and frame-timing traps in sprite sheet imports, with CC0 test fixtures to reproduce each issue."
+ },
+ "https://dev.to/riverbuilds/fixing-a-hidden-wcag-243-focus-bug-and-cutting-one-tap-on-our-browser-food-geography-game-1kfd": {
+  "zh_title": "修复浏览器美食地理游戏里隐藏的 WCAG 2.4.3 焦点问题，并少点一次",
+  "zh_oneliner": "团队从会话漏斗发现流失后，修复了 FoodGuessr Unlimited 的键盘焦点顺序问题，同时简化了开局操作。",
+  "en_title": "Fixing a Hidden WCAG 2.4.3 Focus Bug and Cutting One Tap on Our Browser Food Geography Game",
+  "en_oneliner": "After spotting drop-off in session funnels, the team fixed FoodGuessr Unlimited's keyboard focus order and simplified the start flow."
+ },
+ "https://dev.to/crowdict/the-button-that-asks-should-this-count-48kj": {
+  "zh_title": "那个会问“这算对吗？”的按钮",
+  "zh_oneliner": "一款每日问答游戏加入自助申诉式按钮，让玩家对未被收录的合理答案提出异议，弥补人工答案表的遗漏。",
+  "en_title": "The Button That Asks 'Should This Count?'",
+  "en_oneliner": "A daily quiz game adds a self-service appeal button so players can flag reasonable answers missing from the hand-written answer list."
+ },
+ "https://dev.to/crowdict/accepting-43000-spellings-notes-on-matching-free-text-quiz-answers-1nk1": {
+  "zh_title": "接受 43,000 种拼写：自由文本问答答案匹配笔记",
+  "zh_oneliner": "文章分享处理玩家自由输入答案的匹配经验，说明如何容纳海量拼写变体又不误判。",
+  "en_title": "Accepting 43,000 Spellings: Notes on Matching Free-Text Quiz Answers",
+  "en_oneliner": "Notes on matching free-text quiz answers, covering how to accept a huge range of spelling variants without false positives."
  }
 }
