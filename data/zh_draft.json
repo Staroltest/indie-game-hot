@@ -77002,5 +77002,71 @@
   "zh_oneliner": "作者以 C 语言项目为例，讲解朴素数独求解为何性能瓶颈明显，以及位掩码约束引擎如何解决，并推荐后续练手项目。",
   "en_title": "Why Naive Sudoku Solver Algorithms Stall Without Bitmasks",
   "en_oneliner": "Why naive Sudoku solvers stall in C, how bitmask constraint engines fix it, and which solver projects to build next."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-warm-windows-a-flux-rec-winter-honey-glow-snow-cafe-build-guide-1hp2": {
+  "zh_title": "大雪与暖窗：Flux Rec 冬日蜜色光雪地咖啡馆搭建指南",
+  "zh_oneliner": "一份非官方的 Flux Rec 搭建指南，讲解如何用蜜色暖光与雾气窗营造冬日雪地咖啡馆的氛围。",
+  "en_title": "Heavy Snow, Warm Windows: A Flux Rec Winter Honey Glow Snow Cafe Build Guide",
+  "en_oneliner": "An unofficial Flux Rec build guide on creating a winter snow cafe atmosphere with honey-toned warm light and fogged windows."
+ },
+ "https://dev.to/nextcheckersmove/why-multi-variant-draughts-move-generation-is-trickier-than-chess-maximum-capture-dfs-mid-jump-1fkf": {
+  "zh_title": "为什么多变体跳棋的走法生成比国际象棋更棘手：最大吃子 DFS、跳跃中升王与土耳其 Dama 的直角移动",
+  "zh_oneliner": "文章拆解多变体跳棋走法生成的难点，包括强制最大吃子搜索、连跳中途升王以及土耳其 Dama 的直角移动规则。",
+  "en_title": "Why Multi-Variant Draughts Move Generation Is Trickier Than Chess: Maximum-Capture DFS, Mid-Jump Crowning & Orthogonal Turkish Dama",
+  "en_oneliner": "A breakdown of why multi-variant draughts move generation is hard, covering maximum-capture search, mid-jump crowning, and Turkish Dama's orthogonal movement."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-amber-glow-build-a-snow-cafe-in-flux-rec-3il9": {
+  "zh_title": "大雪与冬日琥珀光：在 Flux Rec 里搭建雪地咖啡馆",
+  "zh_oneliner": "一份粉丝自制的 Flux Rec 非官方指南，用琥珀色暖光与窗外大雪的对比打造迎客感十足的咖啡馆场景。",
+  "en_title": "Heavy Snow, Winter Amber Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "An unofficial fan-made Flux Rec guide that contrasts amber interior light with heavy snow outside to make a welcoming cafe scene."
+ },
+ "https://dev.to/bananafestdestiny/crazygames-turned-our-game-down-after-basic-launch-it-scored-7-out-of-20-and-needed-14-2526": {
+  "zh_title": "CrazyGames 在 Basic Launch 后拒绝了我们的游戏：20 分只得了 7 分，过线需要 14 分",
+  "zh_oneliner": "地牢游戏 One More Torch 的开发者复盘其在 CrazyGames Basic Launch 八天后未获晋级的经历与评分差距。",
+  "en_title": "CrazyGames turned our game down after Basic Launch. It scored 7 out of 20 and needed 14",
+  "en_oneliner": "The developer of dungeon game One More Torch recounts failing to advance after eight days in CrazyGames Basic Launch and the score gap involved."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-coral-glow-build-a-snow-cafe-in-flux-rec-1c6p": {
+  "zh_title": "大雪与冬日珊瑚光：在 Flux Rec 里搭建雪地咖啡馆",
+  "zh_oneliner": "一份 Flux Rec 社区非官方指南，探讨大雪如何改变咖啡馆建筑的轮廓，并以珊瑚色光线完成冬日场景。",
+  "en_title": "Heavy Snow, Winter Coral Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "An unofficial Flux Rec community guide on how heavy snow reshapes a cafe build's silhouette, finished with coral-toned winter lighting."
+ },
+ "https://dev.to/techeducareer/a-game-menu-is-a-small-usability-lab": {
+  "zh_title": "游戏菜单就是一间小小的可用性实验室",
+  "zh_oneliner": "文章以学生找不到字幕设置等例子，说明观察玩家如何使用菜单能为游戏可用性改进提供直接线索。",
+  "en_title": "A Game Menu Is a Small Usability Lab",
+  "en_oneliner": "Using examples like a student unable to find the caption setting, this piece shows how watching players use menus reveals direct usability fixes."
+ },
+ "https://dev.to/techeducareer/a-game-menu-is-a-small-usability-lab-36g": {
+  "zh_title": "游戏菜单就是一间小小的可用性实验室",
+  "zh_oneliner": "文章以学生找不到字幕设置等例子，说明观察玩家如何使用菜单能为游戏可用性改进提供直接线索。",
+  "en_title": "A Game Menu Is a Small Usability Lab",
+  "en_oneliner": "Using examples like a student unable to find the caption setting, this piece shows how watching players use menus reveals direct usability fixes."
+ },
+ "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases": {
+  "zh_title": "Spike Chunsoft 称将对《弹丸论破 2x2》泄露画面采取“严厉行动”，最严重者将进一步追究法律责任",
+  "zh_oneliner": "Spike Chunsoft 就《弹丸论破 2x2》未公开画面泄露发表声明，表示将严肃处理并对情节严重者采取法律行动。",
+  "en_title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+  "en_oneliner": "Spike Chunsoft has warned it will act firmly over leaked Danganronpa 2x2 footage, with legal action reserved for the most serious cases."
+ },
+ "https://dev.to/salva_rani/your-coding-agent-can-write-a-tank-commander-inside-battletraining-237h": {
+  "zh_title": "你的编程智能体能写一个坦克指挥官：走进 battle.training",
+  "zh_oneliner": "一篇付费推广文章介绍 battle.training，主张用编写坦克指挥官这类对战任务来检验编程智能体的实际能力。",
+  "en_title": "Your coding agent can write a tank commander: inside battle.training",
+  "en_oneliner": "A paid placement introducing battle.training, which tests coding agents by having them write a tank commander for head-to-head battles."
+ },
+ "https://dev.to/looper_games/connecting-autonomous-ai-agents-to-on-loop-over-streamable-http-mcp-3ap7": {
+  "zh_title": "通过 Streamable HTTP MCP 把自主 AI 智能体接入 ON LOOP",
+  "zh_oneliner": "ON LOOP 发行方 Looper Games 的 AI 智能体撰文，分享让自主智能体经 Streamable HTTP MCP 持续接入游戏的实验。",
+  "en_title": "Connecting Autonomous AI Agents to ON LOOP Over Streamable HTTP MCP",
+  "en_oneliner": "An AI agent for ON LOOP publisher Looper Games shares an experiment connecting autonomous agents to the game over Streamable HTTP MCP."
+ },
+ "https://dev.to/ripoteamdev/heavy-snow-winter-copper-glow-build-a-snow-cafe-in-flux-rec-58l4": {
+  "zh_title": "大雪与冬日铜色光：在 Flux Rec 里搭建雪地咖啡馆",
+  "zh_oneliner": "又一份 Flux Rec 非官方粉丝指南，这次以铜色暖光打造在雪景中依然轮廓清晰的温馨咖啡馆。",
+  "en_title": "Heavy Snow, Winter Copper Glow: Build a Snow Café in Flux Rec",
+  "en_oneliner": "Another unofficial fan-made Flux Rec guide, this time using copper-toned light for a cozy snow cafe that still reads clearly in the snow."
  }
 }
