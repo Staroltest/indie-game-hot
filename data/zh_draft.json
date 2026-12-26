@@ -77356,5 +77356,17 @@
   "zh_oneliner": "这款五分钟 Windows 恐怖游戏把玩家的面部、呼吸和脉搏变成输入，眨眼本身也会成为玩法的一部分。",
   "en_title": "Night Desk: a horror game that knows when you blink",
   "en_oneliner": "This five-minute Windows horror game turns the player's face, breath and pulse into input, making blinking itself part of the gameplay."
+ },
+ "https://dev.to/keithwy1030/i-track-mmo-gold-prices-across-27-games-every-hour-heres-the-open-dataset-2m2d": {
+  "zh_title": "我每小时追踪 27 款游戏的 MMO 金币价格——这是开放数据集",
+  "zh_oneliner": "作者把分散在交易站与游戏内兑换渠道的虚拟经济价格按小时汇总成可下载的历史数据，供研究游戏经济波动参考。",
+  "en_title": "I track MMO gold prices across 27 games every hour — here's the open dataset",
+  "en_oneliner": "The author aggregates virtual-economy prices scattered across listing sites and in-game exchange channels into hourly, downloadable history for studying game-economy swings."
+ },
+ "https://dev.to/almighty3d/client-side-die-cut-sticker-outlines-line-370x320-packing-100-kb-whatsapp-webp-in-browser-canvas-5ki": {
+  "zh_title": "在浏览器 Canvas 里做模切贴纸描边、LINE 370x320 打包与小于 100 KB 的 WhatsApp WebP",
+  "zh_oneliner": "作者分享纯前端贴纸包导出工具如何同时通过 LINE、WhatsApp、Telegram 等平台的自动校验，并兼顾 300 DPI 家用打印。",
+  "en_title": "Client-Side Die-Cut Sticker Outlines, LINE 370x320 Packing & <100 KB WhatsApp WebP in Browser Canvas",
+  "en_oneliner": "The author shares how a purely front-end sticker-pack exporter passes automated validation on LINE, WhatsApp, Telegram and other platforms while also covering 300 DPI home printing."
  }
 }
