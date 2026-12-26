@@ -76642,5 +76642,95 @@
   "zh_oneliner": "一篇非官方技术拆解，审计这款增量游戏的升级路线与经济曲线设计。",
   "en_title": "Modeling a 1-Billion-Lemon Economy: Upgrade Order, 649-Route QA, and Milestone Belt Math in Too Many Lemons",
   "en_oneliner": "An unofficial technical breakdown auditing the upgrade routes and economy curve of the incremental game Too Many Lemons."
+ },
+ "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026": {
+  "zh_title": "RPS 精选盒：Callum 的 2026 年度游戏加选",
+  "zh_oneliner": "Rock Paper Shotgun 编辑 Callum 补选了一批今年玩过却没来得及细说的心头好，作为年终推荐的加餐。",
+  "en_title": "The RPS Selection Box: Callum's bonus games of the year 2026",
+  "en_oneliner": "Rock Paper Shotgun's Callum rounds up favourite games he played this year but never got to write about, as a bonus to the year-end picks."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-galaxy-cafe-in-flux-rec-a-cozy-build-guide-do1": {
+  "zh_title": "在 Flux Rec 里建一间冬日星系咖啡馆：治愈系搭建指南",
+  "zh_oneliner": "一篇非官方社区搭建指南，教你用暖光与深色星空感在 Flux Rec 里搭一间冬夜主题的小咖啡馆。",
+  "en_title": "Building a Winter Galaxy Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial community build guide to creating a small winter-night café in Flux Rec, pairing warm interior light with a deep starry backdrop."
+ },
+ "https://dev.to/bi_phcminhtm_173b617/generating-2d-sprite-normal-maps-in-plain-javascript-and-the-y-axis-mistake-to-avoid-4bia": {
+  "zh_title": "用原生 JavaScript 生成 2D 精灵法线贴图（以及要避开的 Y 轴坑）",
+  "zh_oneliner": "作者用纯 JavaScript 从精灵图推导法线贴图，并特别提醒不同引擎对 Y 轴方向的约定差异是常见翻车点。",
+  "en_title": "Generating 2D Sprite Normal Maps in Plain JavaScript (and the Y-Axis Mistake to Avoid)",
+  "en_oneliner": "A walkthrough of deriving normal maps from 2D sprites in plain JavaScript, with a warning about differing Y-axis conventions between engines."
+ },
+ "https://dev.to/inbo_scripts/three-robloxluau-source-packages-and-a-bundle-round-framework-validation-kit-discord-bot-49-h45": {
+  "zh_title": "三个 Roblox/Luau 源码包加一个捆绑包：回合框架、校验工具包与 Discord 机器人，售价 49 美元",
+  "zh_oneliner": "作者把自家的 Roblox 源码包打包出售，包含服务器权威的回合系统框架等可直接复用的 Luau 模块。",
+  "en_title": "Three Roblox/Luau source packages and a bundle: round framework, validation kit, Discord bot, $49 bundle",
+  "en_oneliner": "A bundle of the author's Roblox source packages, including a server-authoritative round framework and other reusable Luau modules."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-star-cafe-in-flux-rec-a-cozy-build-guide-jdk": {
+  "zh_title": "在 Flux Rec 里建一间冬日星光咖啡馆：治愈系搭建指南",
+  "zh_oneliner": "非官方粉丝指南，分享如何让玩家一进门就感到温暖的冬日星光咖啡馆布局思路。",
+  "en_title": "Building a Winter Star Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial fan guide to a winter star café in Flux Rec, focused on a layout that feels warm the moment players walk in."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-moon-cafe-in-flux-rec-a-cozy-build-guide-5627": {
+  "zh_title": "在 Flux Rec 里建一间冬日月亮咖啡馆：治愈系搭建指南",
+  "zh_oneliner": "一篇非官方搭建指南，带你做一间安静、带雪意氛围的冬日月亮主题咖啡馆。",
+  "en_title": "Building a Winter Moon Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial build guide to a quiet, snow-dusted winter moon café in Flux Rec."
+ },
+ "https://dev.to/sicksect/why-i-made-players-wash-dishes-in-a-godot-horror-game-41af": {
+  "zh_title": "为什么我让玩家在 Godot 恐怖游戏里洗碗",
+  "zh_oneliner": "开发者复盘了一个海绵总从手里掉落的 bug，聊日常家务动作如何被塞进恐怖游戏的交互里。",
+  "en_title": "Why I made players wash dishes in a Godot horror game",
+  "en_oneliner": "A Godot horror developer recounts fixing a sponge that kept dropping from the player's hand, and why dishwashing belongs in the game at all."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-solstice-cafe-build-guide-long-night-layout-warm-light-and-cozy-social-flow-j6k": {
+  "zh_title": "Flux Rec 冬至咖啡馆搭建指南：长夜布局、暖光与治愈社交动线",
+  "zh_oneliner": "非官方指南把冬至咖啡馆做成长夜里的一盏暖灯，重点在布局、灯光与方便聊天的社交空间。",
+  "en_title": "Flux Rec Winter Solstice Cafe Build Guide: Long-Night Layout, Warm Light, and Cozy Social Flow",
+  "en_oneliner": "An unofficial guide that turns a winter solstice café in Flux Rec into a warm lantern for the longest night, covering layout, lighting and social flow."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-eclipse-cafe-build-guide-cm7": {
+  "zh_title": "Flux Rec 冬日月食咖啡馆搭建指南",
+  "zh_oneliner": "非官方搭建指南，教你做一间外表神秘、内里温暖的冬日月食主题咖啡馆。",
+  "en_title": "Flux Rec Winter Eclipse Cafe Build Guide",
+  "en_oneliner": "An unofficial build guide to a winter eclipse café in Flux Rec that feels mysterious outside and warm inside."
+ },
+ "https://dev.to/cleanlabs/how-to-turn-a-sprite-sheet-into-an-animation-2lmp": {
+  "zh_title": "如何把精灵表变成动画",
+  "zh_oneliner": "入门向讲解精灵表如何把多帧动画收进一张图，常见于像素画与 2D 游戏开发。",
+  "en_title": "How to Turn a Sprite Sheet Into an Animation",
+  "en_oneliner": "A beginner-friendly explainer on how sprite sheets pack multiple animation frames into one image for pixel art and 2D games."
+ },
+ "https://dev.to/hexgamedev/bypassing-skyrim-161170s-enchanting-cap-modded-save-flag-without-skse-521k": {
+  "zh_title": "不用 SKSE 绕过 Skyrim 1.6.1170 的附魔上限与 Mod 存档标记",
+  "zh_oneliner": "针对 Steam 更新后 SKSE 失效的痛点，作者分享了在新版 Skyrim 里绕过附魔上限与 Mod 存档标记的办法。",
+  "en_title": "Bypassing Skyrim 1.6.1170's Enchanting Cap & Modded Save Flag Without SKSE",
+  "en_oneliner": "A workaround for Skyrim's enchanting cap and modded-save flag on version 1.6.1170 for players whose SKSE setup breaks after Steam updates."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-meteor-cafe-in-flux-rec-a-cozy-build-guide-5bo8": {
+  "zh_title": "在 Flux Rec 里建一间冬日流星咖啡馆：治愈系搭建指南",
+  "zh_oneliner": "非官方指南分享冬日流星咖啡馆的搭法，让玩家聚在一起看窗外划过的亮色轨迹。",
+  "en_title": "Building a Winter Meteor Café in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial guide to a winter meteor café in Flux Rec, built as a cozy spot to gather while bright streaks cross outside."
+ },
+ "https://dev.to/bananafestdestiny/keyboard-not-working-in-your-itchio-game-its-usually-one-line-2o4g": {
+  "zh_title": "itch.io 游戏里键盘没反应？通常只差一行代码",
+  "zh_oneliner": "作者指出 itch.io 页面里键盘失灵多半是焦点问题，一行 pointerdown 时聚焦窗口的代码就能解决，并附防页面滚动的处理。",
+  "en_title": "Keyboard not working in your itch.io game? It's usually one line",
+  "en_oneliner": "Keyboard input failing in an itch.io game is usually a focus problem, fixable with one line that focuses the window on pointerdown, plus a guard against page scrolling."
+ },
+ "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot": {
+  "zh_title": "Razer Wolverine V4 Pro 是我 2026 年测过最好的手柄，在旧款基础上又加了大量自定义选项",
+  "zh_oneliner": "PC Gamer 评测认为 Wolverine V4 Pro 在前代基础上进一步强化自定义，是今年测过的手柄里最出色的一款。",
+  "en_title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+  "en_oneliner": "PC Gamer calls the Wolverine V4 Pro the best controller it tested in 2026, building on its predecessor with much deeper customisation."
+ },
+ "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually": {
+  "zh_title": "《星露谷物语》依然是治愈游戏之王，这其实很健康",
+  "zh_oneliner": "PC Gamer 观点文认为《星露谷物语》长年稳坐治愈游戏头把交椅，对整个品类反而是件好事。",
+  "en_title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+  "en_oneliner": "PC Gamer argues that Stardew Valley remaining the king of cozy games is actually healthy for the genre."
  }
 }
