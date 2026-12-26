@@ -75622,5 +75622,35 @@
   "zh_oneliner": "Crowlatch Studio 分享三款零第三方引擎运行时的浏览器游戏，如何兼顾低配设备快速加载、嵌入与离线使用。",
   "en_title": "Shipping Three Zero-Dependency HTML5 Browser Games With frame-ancestors Embeds and a Single-File Offline Vault",
   "en_oneliner": "Crowlatch Studio shares how three browser games with zero third-party engine runtimes balance fast loading on low-spec devices, embedding and offline use."
+ },
+ "https://dev.to/rivermountainstudio/turning-a-real-metar-into-a-playable-night-shift-unity-c-2hda": {
+  "zh_title": "把真实 METAR 天气报文做成可玩的夜班（Unity、C#）",
+  "zh_oneliner": "一款手机塔台小游戏的开发分享，讲如何把机场真实天气接入进港排序、放行与跑道调度的夜班玩法。",
+  "en_title": "Turning a real METAR into a playable night shift (Unity, C#)",
+  "en_oneliner": "A devlog for a small mobile tower-control game on wiring an airport's real weather into arrival sequencing, departures, and runway management during a night shift."
+ },
+ "https://dev.to/neosoulmini/hot-pot-order-plate-slot-design-lessons-from-wechat-2-popular-puzzle-lao-huo-guo-a-dec-26-radar-47p9": {
+  "zh_title": "火锅订单与盘位设计：微信热门榜第 2 名益智游戏《捞火锅啊》拆解",
+  "zh_oneliner": "拆解微信小游戏热门榜前列的《捞火锅啊》，看它的订单与盘位槽设计如何支撑益智玩法的流量表现。",
+  "en_title": "Hot-Pot Order & Plate-Slot Design: Lessons from WeChat #2 Popular Puzzle 捞火锅啊 (Dec 26 Radar)",
+  "en_oneliner": "A teardown of the WeChat mini-game hit 捞火锅啊, examining how its order and plate-slot design supports the puzzle gameplay behind its chart performance."
+ },
+ "https://dev.to/jathon/play-block-puzzle-torture-in-your-browser-fan-site-and-level-guides-2b7k": {
+  "zh_title": "在浏览器里玩 Block Puzzle Torture：粉丝站与关卡攻略",
+  "zh_oneliner": "作者为方块益智游戏 Block Puzzle Torture 建了粉丝站，可直接在浏览器游玩并查阅关卡攻略。",
+  "en_title": "Play Block Puzzle Torture in Your Browser: Fan Site and Level Guides",
+  "en_oneliner": "The author built a fan site for the block puzzle game Block Puzzle Torture where it can be played in the browser alongside level guides."
+ },
+ "https://dev.to/lumiogames/unityroom-alternatives-in-2026-5-free-web-game-hosting-monetization-platforms-compared-1ig3": {
+  "zh_title": "2026 年 unityroom 替代方案：5 个免费网页游戏托管与变现平台对比",
+  "zh_oneliner": "对比 5 个可替代 unityroom 的免费网页游戏托管与变现平台，供发布 Unity WebGL 作品与 Game Jam 游戏的开发者参考。",
+  "en_title": "unityroom Alternatives in 2026: 5 Free Web Game Hosting & Monetization Platforms Compared",
+  "en_oneliner": "A comparison of five free web game hosting and monetization platforms as alternatives to unityroom for developers publishing Unity WebGL and game jam titles."
+ },
+ "https://dev.to/simulatedsphere/unreal-for-beginners-how-to-start-making-your-first-game-354a": {
+  "zh_title": "Unreal 新手入门：如何开始做你的第一款游戏",
+  "zh_oneliner": "面向新手的 Unreal Engine 入门指南，说明不必先学编程也能靠可视化脚本做出第一款游戏。",
+  "en_title": "Unreal for Beginners: How to Start Making Your First Game",
+  "en_oneliner": "A beginner's guide to Unreal Engine showing that a first game can be built with visual scripting before learning to code."
  }
 }
