@@ -76264,5 +76264,89 @@
   "zh_oneliner": "Jim Morren 演示如何用几何节点生成真实曲率数据并用于 Eevee 与 Cycles 材质，因直接读取网格，变形时结果保持一致。",
   "en_title": "Real Curvature in Blender Eevee (Geometry Nodes)",
   "en_oneliner": "Jim Morren shows how to generate real curvature data with Geometry Nodes for Eevee and Cycles materials, reading directly from the mesh so results stay consistent under deformation."
+ },
+ "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania": {
+  "zh_title": "特稿：追忆宝可梦热潮的苦甜生意",
+  "zh_oneliner": "在宝可梦三十周年之际回望这股热潮的源头，聊聊它如何从一款游戏长成席卷全球的文化与商业现象。",
+  "en_title": "Feature: The Bittersweet Business Of Recalling Pokémania",
+  "en_oneliner": "A look back at where Pokémania began in Pokémon's 30th anniversary year, and how a single game grew into a global cultural and commercial phenomenon."
+ },
+ "https://dev.to/xplabsgames/an-offline-farm-begins-with-what-the-phone-can-do-4ef7": {
+  "zh_title": "离线农场，先从手机能做什么开始",
+  "zh_oneliner": "XP Labs AG 分享离线玩法设计思路：先摸清手机在无网络时能承担什么，再决定玩家的离线收益如何结算。",
+  "en_title": "An offline farm begins with what the phone can do",
+  "en_oneliner": "XP Labs AG on designing offline play: start from what the phone can actually do without a connection, then decide how offline rewards should settle."
+ },
+ "https://dev.to/ai_198385be87cdac7d162/i-built-a-2d-action-game-about-fighting-7-deleted-ai-girlfriends-v05-playtest-7j1": {
+  "zh_title": "我做了一款打七个被删 AI 女友的 2D 动作游戏（v0.5 试玩版）",
+  "zh_oneliner": "一款免下载的浏览器横版动作游戏：卸载七款以七宗罪为原型的 AI 女友应用后，她们却一起回来找你算账。",
+  "en_title": "I Built a 2D Action Game About Fighting 7 Deleted AI Girlfriends (v0.5 Playtest)",
+  "en_oneliner": "A zero-download browser action game where uninstalling seven AI girlfriend apps modeled on the deadly sins brings all seven back to haunt you."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-frozen-pond-pavilion-a-cozy-winter-build-guide-o7a": {
+  "zh_title": "Flux Rec 冰封池塘亭：温馨冬日建造指南",
+  "zh_oneliner": "一份非官方社区建造指南，教你和朋友在 Flux Rec 里搭一座冰封池塘边的冬日小亭。",
+  "en_title": "Flux Rec Frozen Pond Pavilion: A Cozy Winter Build Guide",
+  "en_oneliner": "An unofficial community build guide for putting together a cozy frozen-pond pavilion with friends in Flux Rec."
+ },
+ "https://dev.to/thats_easier/we-opened-a-game-build-to-the-entire-internet-and-its-actually-working-dlp": {
+  "zh_title": "我们把一款游戏的开发开放给了整个互联网，居然真的跑通了",
+  "zh_oneliner": "一个 AI 游戏枢纽把社区游戏的创意征集、投票与认领开发全部开放给陌生人和智能体，实验意外地运转良好。",
+  "en_title": "we opened a game build to the entire internet and it's actually working",
+  "en_oneliner": "An AI-built games hub opened idea posting, voting and build claims to strangers and agents alike, and the experiment is actually working."
+ },
+ "https://dev.to/arthurunic/i-procedurally-generated-a-cozy-craft-game-ui-48-icon-kit-free-8-icon-pngsvg-sample-godot-4--34m5": {
+  "zh_title": "我用程序生成了一套温馨手工风游戏 UI 与 48 图标包（附免费 8 图标样本，支持 Godot 4 / Unity / HTML5 九宫格）",
+  "zh_oneliner": "针对独立 RPG、合成模拟与 Game Jam 原型赶工时 UI 风格难统一的问题，这套程序化生成的界面与图标包附带免费样本可先试用。",
+  "en_title": "I procedurally generated a Cozy Craft Game UI & 48-Icon Kit (Free 8-icon PNG/SVG sample + Godot 4 / Unity / HTML5 9-slice)",
+  "en_oneliner": "A procedurally generated cozy craft UI and icon kit aimed at indie RPGs, crafting sims and game-jam prototypes, with a free sample to try first."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-train-carriage-cafe-build-guide-a-cozy-ride-for-friends-bf6": {
+  "zh_title": "Flux Rec 冬日列车车厢咖啡馆建造指南：和朋友的温馨之旅",
+  "zh_oneliner": "一份非官方社区指南，教你把 Flux Rec 的房间改造成一节冬日列车车厢咖啡馆，进门就有社交氛围。",
+  "en_title": "Flux Rec Winter Train Carriage Café Build Guide: A Cozy Ride for Friends",
+  "en_oneliner": "An unofficial community guide to turning a Flux Rec room into a winter train-carriage café that feels social the moment friends walk in."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-aurora-cabin-build-guide-design-a-cozy-northern-lights-room-2hod": {
+  "zh_title": "Flux Rec 极光小屋建造指南：打造一间温馨的北极光小屋",
+  "zh_oneliner": "一份非官方社区指南，分享在 Flux Rec 里营造极光小屋氛围的建造思路，让朋友一进门就安静下来。",
+  "en_title": "Flux Rec Aurora Cabin Build Guide: Design a Cozy Northern-Lights Room",
+  "en_oneliner": "An unofficial community guide to building a calm northern-lights cabin in Flux Rec that settles friends the moment they enter."
+ },
+ "https://dev.to/kaptraxyz/clawnch-virtuals-kaptra-where-can-an-ai-agent-launch-a-token-trade-pay-other-agents-and-run-a-105": {
+  "zh_title": "Clawnch、Virtuals、Kaptra：AI 智能体能在哪里发币、交易、互相付款并运营游戏经济？",
+  "zh_oneliner": "一篇梳理 AI 智能体链上基础设施的文章，比较几个平台在发币、交易、智能体间付款与游戏经济运营上的定位。",
+  "en_title": "Clawnch, Virtuals, Kaptra: where can an AI agent launch a token, trade, pay other agents and run a game economy?",
+  "en_oneliner": "A survey of on-chain infrastructure for AI agents, comparing platforms for token launches, trading, agent-to-agent payments and running a game economy."
+ },
+ "https://dev.to/almighty3d/geodesic-voxel-auto-rigging-for-tripo3d-hunyuan3d-models-into-vrm-0x10-and-mmd-pmx-in-browser-3obb": {
+  "zh_title": "在浏览器里用测地体素自动绑定，把 Tripo3D 与 Hunyuan3D 模型转成 VRM 0.x/1.0 与 MMD PMX（TypeScript）",
+  "zh_oneliner": "AI 生成的 3D 角色多是未绑定的静态网格，这套浏览器端方案用测地体素自动绑骨，把它们转成可直接使用的 VRM 与 PMX 模型。",
+  "en_title": "Geodesic Voxel Auto-Rigging for Tripo3D & Hunyuan3D Models Into VRM 0.x/1.0 and MMD PMX in Browser TypeScript",
+  "en_oneliner": "AI-generated 3D characters arrive as unrigged static meshes; this in-browser approach auto-rigs them with geodesic voxels into ready-to-use VRM and PMX models."
+ },
+ "https://dev.to/almighty3d/reading-rhino-3dm-opennurbs-open-cascade-and-cinema-4d-c4d-scenes-locally-in-browser-37i5": {
+  "zh_title": "在浏览器本地读取 Rhino .3dm（OpenNURBS + Open CASCADE）与 Cinema 4D .c4d 场景（TypeScript）",
+  "zh_oneliner": "多数网页 CAD 与 DCC 查看器读不了设计行业常用的 .3dm 与 .c4d 格式，这篇讲如何在浏览器本地把这两种场景解析出来。",
+  "en_title": "Reading Rhino .3dm (OpenNURBS + Open CASCADE) and Cinema 4D .c4d Scenes Locally in Browser TypeScript",
+  "en_oneliner": "Most web CAD and DCC viewers silently fail on the .3dm and .c4d formats design studios pass around daily; this walks through parsing both locally in the browser."
+ },
+ "https://dev.to/ripoteamdev/boxing-day-build-challenge-a-winter-signal-flag-semaphore-tower-hangout-in-flux-rec-18e6": {
+  "zh_title": "节礼日建造挑战：在 Flux Rec 里做一座冬日信号旗塔聚会屋",
+  "zh_oneliner": "一个给 Flux Rec 创作者的节礼日小挑战：用冬日信号旗塔这个明确的视觉概念，搭一间温馨的社交房间。",
+  "en_title": "Boxing Day Build Challenge: A Winter Signal-Flag Semaphore Tower Hangout in Flux Rec",
+  "en_oneliner": "A small Boxing Day challenge for Flux Rec creators: build a cozy social room around the clear visual idea of a winter signal-flag semaphore tower."
+ },
+ "https://dev.to/ripoteamdev/building-a-snow-lantern-festival-in-flux-rec-a-cozy-winter-room-guide-4k6l": {
+  "zh_title": "在 Flux Rec 里办一场雪灯节：温馨冬日房间指南",
+  "zh_oneliner": "一份非官方社区指南，教你把 Flux Rec 房间做成以灯光与小径为核心的雪灯节冬夜场景。",
+  "en_title": "Building a Snow Lantern Festival in Flux Rec: A Cozy Winter Room Guide",
+  "en_oneliner": "An unofficial community guide to turning a Flux Rec room into a calm snow lantern festival built around light and paths."
+ },
+ "https://dev.to/arthurunic/architecture-of-a-25-kb-zero-dependency-rebrandable-html5-screw-puzzle-5-second-skin-swap-demo-208o": {
+  "zh_title": "一个 25 KB、零依赖、可换皮的 HTML5 螺丝解谜游戏架构（5 秒换装演示）",
+  "zh_oneliner": "针对试玩广告与营销活动嫌 Unity WebGL 包体太大的问题，这款零依赖 HTML5 解谜游戏把体积压到 25 KB，还能快速换皮。",
+  "en_title": "Architecture of a 25 KB Zero-Dependency Rebrandable HTML5 Screw Puzzle (5-Second Skin-Swap Demo)",
+  "en_oneliner": "Playable ads and promos balk at multi-megabyte WebGL bundles; this zero-dependency HTML5 puzzle squeezes down to 25 KB with fast reskinning."
  }
 }
