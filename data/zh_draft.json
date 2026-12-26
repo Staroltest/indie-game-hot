@@ -76804,5 +76804,95 @@
   "zh_oneliner": "一份非官方 Flux Rec 搭建指南，围绕冬日流星主题布置咖啡馆，让玩家在雪夜里边喝热饮边看星空。",
   "en_title": "Building a Winter Shooting-Star Cafe in Flux Rec: A Cozy Build Guide",
   "en_oneliner": "An unofficial Flux Rec build guide themes a cafe around winter shooting stars, pairing hot drinks with a snowy night sky."
+ },
+ "https://dev.to/ashraf_badawy/how-to-build-crisp-9-slice-pixel-art-ui-panels-in-godot-4-unity-6-l34": {
+  "zh_title": "如何在 Godot 4 与 Unity 6 中制作清晰的九宫格像素风 UI 面板",
+  "zh_oneliner": "教程演示用九宫格缩放让一张小像素图撑起对话框、背包与 HUD 面板，同时避免边缘发糊和边角拉伸。",
+  "en_title": "How to Build Crisp 9-Slice Pixel Art UI Panels in Godot 4 & Unity 6",
+  "en_oneliner": "A tutorial showing how 9-slice scaling lets one small pixel sprite power dialogue boxes, inventory windows and HUD panels without blurry edges or stretched corners."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-sunset-snow-cafe-in-flux-rec-during-heavy-snow-a-cozy-build-guide-5e0j": {
+  "zh_title": "在 Flux Rec 的大雪中建造冬日落雪咖啡馆：温馨搭建指南",
+  "zh_oneliner": "一篇玩家自制的 Flux Rec 搭建指南，分享在大雪与落日氛围里布置一间冬日咖啡馆的思路。",
+  "en_title": "Building a Winter Sunset Snow Cafe in Flux Rec During Heavy Snow: A Cozy Build Guide",
+  "en_oneliner": "A fan-made Flux Rec build guide sharing ideas for arranging a winter cafe amid heavy snow and sunset light."
+ },
+ "https://dev.to/ki_taits/designing-roblox-thumbnails-and-icons-for-an-obstacle-course-or-obby-game-4mln": {
+  "zh_title": "为 Roblox 障碍跑酷（obby）游戏设计缩略图与图标",
+  "zh_oneliner": "文章谈 obby 游戏在 Roblox 上如何靠缩略图与图标在同类作品中脱颖而出、抓住玩家的点击。",
+  "en_title": "Designing Roblox thumbnails and icons for an obstacle course or obby game",
+  "en_oneliner": "A look at how obby games on Roblox can stand out among similar titles through thumbnails and icons that earn the click."
+ },
+ "https://dev.to/ripoteamdev/build-a-winter-sunrise-snow-cafe-in-flux-rec-a-heavy-snow-morning-guide-2225": {
+  "zh_title": "在 Flux Rec 建造冬日日出雪景咖啡馆：大雪清晨指南",
+  "zh_oneliner": "玩家自制的 Flux Rec 指南，讲述如何把大雪当作场景的一部分，营造清晨日出时分的冬日咖啡馆。",
+  "en_title": "Build a Winter Sunrise Snow Cafe in Flux Rec: A Heavy-Snow Morning Guide",
+  "en_oneliner": "A fan-made Flux Rec guide on treating heavy snow as part of the scene to create a winter cafe at sunrise."
+ },
+ "https://dev.to/spryarcade/why-laptop-trackpads-break-most-3d-browser-games-and-how-we-audited-57-webgl-canvas-builds-for-2972": {
+  "zh_title": "为什么笔记本触控板会毁掉大多数 3D 浏览器游戏（以及我们如何审计 57 个 WebGL 与 Canvas 版本）",
+  "zh_oneliner": "作者审计了 57 个 WebGL 与 Canvas 游戏，指出指针锁定等设计在 Chromebook 与超极本触控板上普遍失效的问题。",
+  "en_title": "Why Laptop Trackpads Break Most 3D Browser Games (And How We Audited 57 WebGL & Canvas Builds for Chromebooks)",
+  "en_oneliner": "An audit of 57 WebGL and Canvas games showing how pointer-lock style designs commonly break on Chromebook and ultrabook trackpads."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-dawn-cafe-in-flux-rec-a-cozy-build-guide-enn": {
+  "zh_title": "在 Flux Rec 建造冬日黎明咖啡馆：温馨搭建指南",
+  "zh_oneliner": "一篇非官方玩家指南，分享在 Flux Rec 里打造黎明时分冬日咖啡馆场景的布置想法。",
+  "en_title": "Building a Winter Dawn Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial fan guide sharing layout ideas for a winter dawn cafe scene in Flux Rec."
+ },
+ "https://dev.to/jay_rerollmylife/how-i-built-the-life-simulator-events-engine-behind-rerollmylife-2ai7": {
+  "zh_title": "我如何打造人生模拟游戏 RerollMyLife 背后的事件引擎",
+  "zh_oneliner": "开发者复盘浏览器人生模拟游戏 RerollMyLife 的事件引擎设计，讲清一年一抉择的玩法如何由系统驱动。",
+  "en_title": "How I built the life simulator events engine behind RerollMyLife",
+  "en_oneliner": "The developer breaks down the event engine behind the browser life simulator RerollMyLife and how its one-choice-per-year loop is driven."
+ },
+ "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year": {
+  "zh_title": "PC Gamer FPS 专家 Morgan Park 的年度十佳游戏",
+  "zh_oneliner": "PC Gamer 的 FPS 编辑列出个人年度十佳，榜单里的射击游戏比你预想的要少。",
+  "en_title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+  "en_oneliner": "PC Gamer's FPS editor lists a personal top 10 of the year, with fewer shooters than you might expect."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-dusk-cafe-in-flux-rec-a-cozy-build-guide-4do2": {
+  "zh_title": "在 Flux Rec 建造冬日黄昏咖啡馆：温馨搭建指南",
+  "zh_oneliner": "玩家自制指南，分享如何在 Flux Rec 里营造黄昏时分温暖冬日咖啡馆的氛围。",
+  "en_title": "Building a Winter Dusk Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "A fan-made guide to creating the warm atmosphere of a winter dusk cafe in Flux Rec."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-twilight-cafe-in-flux-rec-a-cozy-build-guide-52mm": {
+  "zh_title": "在 Flux Rec 建造冬日暮光咖啡馆：温馨搭建指南",
+  "zh_oneliner": "玩家自制指南，讲述如何利用暮光时分的深蓝天色与暖色灯光布置 Flux Rec 冬日咖啡馆。",
+  "en_title": "Building a Winter Twilight Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "A fan-made guide on using twilight's deep blue sky and warm lighting to arrange a winter cafe in Flux Rec."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-midnight-sun-cafe-in-flux-rec-a-cozy-build-guide-4048": {
+  "zh_title": "在 Flux Rec 建造冬日午夜太阳咖啡馆：温馨搭建指南",
+  "zh_oneliner": "玩家自制指南，分享以午夜太阳为灵感在 Flux Rec 里搭建冬日咖啡馆的想法。",
+  "en_title": "Building a Winter Midnight Sun Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "A fan-made guide sharing midnight-sun-inspired ideas for building a winter cafe in Flux Rec."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-polar-night-cafe-in-flux-rec-a-cozy-build-guide-3pjn": {
+  "zh_title": "在 Flux Rec 建造冬日极夜咖啡馆：温馨搭建指南",
+  "zh_oneliner": "玩家自制指南，分享可借鉴到自己房间的极夜主题冬日咖啡馆搭建思路。",
+  "en_title": "Building a Winter Polar Night Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "A fan-made guide sharing polar-night winter cafe ideas you can adapt to your own room in Flux Rec."
+ },
+ "https://dev.to/1x200red/x-bet-promo-code-uganda-2027-1x200red-bonus-up-to-eu130-4642": {
+  "zh_title": "乌干达 x Bet 2027 优惠码：1X200RED，奖金最高 130 欧元",
+  "zh_oneliner": "一篇介绍博彩优惠码资格与条款的推广文，与独立游戏开发无关。",
+  "en_title": "x Bet Promo Code Uganda 2027: 1X200RED - Bonus up to €130",
+  "en_oneliner": "A promotional post about a betting bonus code's eligibility and terms, unrelated to indie game development."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-aurora-ribbon-cafe-in-flux-rec-a-cozy-build-guide-1n4p": {
+  "zh_title": "在 Flux Rec 建造冬日极光咖啡馆：温馨搭建指南",
+  "zh_oneliner": "玩家自制指南，分享以极光为主题在 Flux Rec 里搭建冬日咖啡馆的布置想法。",
+  "en_title": "Building a Winter Aurora Ribbon Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "A fan-made guide sharing aurora-themed layout ideas for a winter cafe in Flux Rec."
+ },
+ "https://dev.to/ricco020/exploding-dice-math-in-javascript-the-average-the-odds-and-the-totals-you-can-never-roll-1fn1": {
+  "zh_title": "JavaScript 中的爆炸骰数学：平均值、概率与永远掷不出的总点数",
+  "zh_oneliner": "文章拆解爆炸骰的数学：掷出最高面就重掷并累加时，期望值、概率分布与不可能出现的总点数如何计算。",
+  "en_title": "Exploding dice math in JavaScript: the average, the odds, and the totals you can never roll",
+  "en_oneliner": "A breakdown of exploding-dice math in JavaScript, covering expected values, odds and totals that can never occur when max rolls explode and add up."
  }
 }
