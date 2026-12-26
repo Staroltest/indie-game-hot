@@ -75850,5 +75850,71 @@
   "zh_oneliner": "这款免费 Windows 游戏让玩家在首尔与京畿道的 40 处住所和 17 个工作地点之间选出 680 条通勤路线，步行、公交与地铁都按真实地图和时刻表运行。",
   "en_title": "Seoul Commute: gêm Windows am ddim gyda 680 llwybr cymudo, wedi'i wneud ag Opus 5.6 Ultra",
   "en_oneliner": "This free Windows game lets players pick from 680 commute routes between 40 homes and 17 workplaces in Seoul and Gyeonggi, with walking, buses and metro running on real maps and timetables."
+ },
+ "https://dev.to/almighty3d/3d-model-prep-benchmarks-why-an-8k-tri-glb-is-45-mb-while-a-60k-tri-character-is-13-mb-521j": {
+  "zh_title": "3D 模型预处理基准：为什么 8K 三角面的 GLB 有 4.5 MB，60K 三角面的角色却只有 1.3 MB",
+  "zh_oneliner": "实测对比说明模型文件体积主要被贴图等数据撑大而非面数，并给出面向网页与引擎交付的瘦身思路。",
+  "en_title": "3D Model-Prep Benchmarks: Why an 8K-Tri GLB Is 4.5 MB While a 60K-Tri Character Is 1.3 MB",
+  "en_oneliner": "Benchmarks show texture and related data, not triangle count, dominate model file size, with practical slimming ideas for web and engine delivery."
+ },
+ "https://dev.to/dundunup/how-i-built-an-unlimited-graph-drawing-puzzle-game-with-nextjs-14e": {
+  "zh_title": "我如何用 Next.js 做了一款无限关卡的连线绘图益智游戏",
+  "zh_oneliner": "作者分享用 Next.js 纯前端实现一笔画类益智游戏的做法，刻意避开重型图表库以换取近乎即时的加载和零托管成本。",
+  "en_title": "How I Built an Unlimited Graph-Drawing Puzzle Game with Next.js",
+  "en_oneliner": "The author built a one-stroke style puzzle game entirely on the client with Next.js, skipping heavy charting libraries for near-instant loads and zero hosting cost."
+ },
+ "https://dev.to/edwardlorian/how-to-fix-sprite-sheet-outline-bleeding-in-godot-4-webgl-2d-shaders-atlas-uv-safe-clamping-bmm": {
+  "zh_title": "如何修复 Godot 4 与 WebGL 2D 着色器中精灵图集的描边溢色（图集 UV 安全钳制）",
+  "zh_oneliner": "文章给出在着色器里钳制图集 UV 的方法，解决精灵描边采样到相邻图块颜色的溢色问题，兼顾 Godot 4 与 WebGL。",
+  "en_title": "How to Fix Sprite-Sheet Outline Bleeding in Godot 4 & WebGL 2D Shaders (Atlas UV-Safe Clamping)",
+  "en_oneliner": "A shader technique clamps atlas UVs to stop sprite outlines from sampling neighbouring tiles, covering both Godot 4 and WebGL."
+ },
+ "https://dev.to/planchest/how-i-packed-a-100-sector-retro-stealth-rpg-into-a-single-offline-html-file-with-zero-dependencies-377i": {
+  "zh_title": "我如何把一款 100 区域的复古潜行 RPG 塞进单个零依赖的离线 HTML 文件",
+  "zh_oneliner": "开发者复盘把潜行小游戏扩成 100 个区域的 RPG 后，仍将其打包为单个可离线运行的 HTML 文件的取舍与做法。",
+  "en_title": "How I packed a 100-sector retro stealth RPG into a single offline HTML file with zero dependencies",
+  "en_oneliner": "A developer explains how a stealth game grew into a 100-sector RPG yet still ships as one self-contained HTML file that runs offline."
+ },
+ "https://dev.to/husband_sk/in-our-hide-and-seek-game-the-more-you-carry-the-louder-you-get-5114": {
+  "zh_title": "在我们的捉迷藏游戏里，背得越多，动静越大",
+  "zh_oneliner": "以首尔明洞为舞台的捉迷藏游戏把携带宝物数量与发出的声响挂钩，背得越满越容易暴露行踪。",
+  "en_title": "In our hide-and-seek game, the more you carry, the louder you get",
+  "en_oneliner": "A hide-and-seek game set in Seoul's Myeongdong ties how much treasure you carry to how much noise you make, so a fuller bag means easier detection."
+ },
+ "https://dev.to/bm_lm_a5b33702d6aa3271c49/shipping-27-powered-armor-suits-and-3d-city-flight-in-an-1886-mib-single-file-webgl-2-game-3npc": {
+  "zh_title": "在 18.86 MiB 的单文件 WebGL 2 游戏里塞进 27 套动力装甲与 3D 城市飞行",
+  "zh_oneliner": "一款开源浏览器游戏用不到 19 MiB 的单文件实现了多套动力装甲和城市上空自由飞行，挑战网页 3D 游戏的体积惯例。",
+  "en_title": "Shipping 27 Powered-Armor Suits and 3D City Flight in an 18.86 MiB Single-File WebGL 2 Game",
+  "en_oneliner": "An open-source browser game packs many powered-armor suits and free city flight into a single file under 19 MiB, defying web 3D size norms."
+ },
+ "http://www.gamelook.com.cn/2026/12/609563": {
+  "zh_title": "腾讯 Hy3D+ Astra 6.3，我找到了性价比最高的 3D 游戏开发组合【附3个玩法】",
+  "zh_oneliner": "作者实测把腾讯 Hy3D 与 Astra 6.3 搭配用于 3D 游戏开发，称其为性价比很高的组合并演示了三种玩法。",
+  "en_title": "Tencent Hy3D + Astra 6.3: the best-value combo I found for 3D game development, with three demos",
+  "en_oneliner": "The author tested pairing Tencent Hy3D with Astra 6.3 for 3D game development, calling it a high value-for-money combo and showing three demo uses."
+ },
+ "https://dev.to/zoomygames/our-phone-fps-test-said-60-the-explosions-ran-at-43-52dm": {
+  "zh_title": "我们的手机帧率测试显示 60 帧，爆炸时却只有 43 帧",
+  "zh_oneliner": "一款 2D 布娃娃沙盒游戏在手机上帧率计数看似满帧、爆炸时却明显卡顿，作者复盘计数与实际体感不一致的原因。",
+  "en_title": "Our phone fps test said 60. The explosions ran at 43.",
+  "en_oneliner": "A 2D ragdoll sandbox looked like a steady 60 fps on a phone yet stuttered during explosions, and the author digs into why the counter and the feel disagreed."
+ },
+ "https://dev.to/ayush_gade/i-made-a-murder-mystery-that-only-happens-while-you-blink-3mb7": {
+  "zh_title": "我做了一款只在你眨眼时发生的谋杀悬疑游戏",
+  "zh_oneliner": "这款参赛作品把谋杀线索藏进玩家眨眼的瞬间，世界每次短暂变黑时剧情才向前推进。",
+  "en_title": "I made a murder mystery that only happens while you blink",
+  "en_oneliner": "This contest entry hides a murder inside the player's blinks, advancing the story only in the brief moments the world goes dark."
+ },
+ "https://dev.to/promptgongbang/seoul-commute-en-occitan-un-joc-windows-gratuit-amb-680-itineraris-reals-a-seol-2o8a": {
+  "zh_title": "《首尔通勤》奥克语版：一款含 680 条真实首尔路线的免费 Windows 游戏",
+  "zh_oneliner": "这款免费 Windows 游戏让玩家在首尔与京畿道间选住所和工作地，用地铁、公交等真实路线通勤，共 680 种组合。",
+  "en_title": "Seoul Commute in Occitan: a free Windows game with 680 real routes in Seoul",
+  "en_oneliner": "A free Windows game lets players pick a home and workplace across Seoul and Gyeonggi and commute by metro, bus and other real routes, with 680 combinations."
+ },
+ "https://dev.to/stayyym/testing-randomness-in-block-puzzle-torture-and-hearts-online-3aef": {
+  "zh_title": "在《Block Puzzle Torture》和《Hearts Online》里测试随机性",
+  "zh_oneliner": "作者在两款自家浏览器游戏上做小实验，复盘种子发牌与计分数字看似对不上、实则都正确的随机性问题。",
+  "en_title": "Testing randomness in Block Puzzle Torture and Hearts Online",
+  "en_oneliner": "The author ran a small experiment on two of their browser games, untangling how seeded deals and scoreboard numbers can look inconsistent yet both be right."
  }
 }
