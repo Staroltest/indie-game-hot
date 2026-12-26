@@ -76186,5 +76186,83 @@
   "zh_oneliner": "PC Gamer 定期更新的游戏笔记本优惠清单，汇总当日值得关注的折扣机型。",
   "en_title": "Best deals on gaming laptops",
   "en_oneliner": "PC Gamer's regularly updated roundup of gaming laptop deals worth checking today."
+ },
+ "https://www.eurogamer.net/the-50-best-games-of-2026-ranked": {
+  "zh_title": "Eurogamer 评选 2026 年 50 佳游戏：第 50 至 41 名",
+  "zh_oneliner": "Eurogamer 开启年度 50 佳倒数榜单，首篇公布第 50 到 41 名，独立开发者可从中观察今年媒体的口味与品类分布。",
+  "en_title": "The 50 best games of 2026, ranked: 50-41",
+  "en_oneliner": "Eurogamer opens its annual top-50 countdown with ranks 50 to 41, a useful read on this year's media tastes and genre mix for indie developers."
+ },
+ "https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0": {
+  "zh_title": "我数了一款 2009 年 PS2 游戏的全部加载画面：不到 5 小时出现 124 次",
+  "zh_oneliner": "作者实测一款 2009 年印度发行的 PS2 游戏，统计出不到五小时内高达 124 次加载，是讨论关卡切分与流式加载的鲜活反面案例。",
+  "en_title": "I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours",
+  "en_oneliner": "The author counted 124 loading screens in under five hours in a 2009 PS2 game released in India, a vivid cautionary case for level segmentation and streaming."
+ },
+ "https://dev.to/kevfied/my-friends-kept-running-old-versions-of-my-minecraft-modpack-tool-so-i-made-it-update-itself-over-51g1": {
+  "zh_title": "朋友总在跑旧版 Minecraft 整合包工具，我让它通过局域网自动更新",
+  "zh_oneliner": "作者用 Tauri 写的小工具原本只同步整合包，如今连应用本身也能在局域网内自更新，解决了小团队分发工具的版本漂移问题。",
+  "en_title": "my friends kept running old versions of my minecraft modpack tool, so i made it update itself over the lan",
+  "en_oneliner": "A small Tauri tool that synced a Minecraft modpack now updates itself over the LAN too, fixing version drift when distributing tools to a small group."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-games-night-guide-plan-a-cozy-free-game-night-with-friends-l45": {
+  "zh_title": "Flux Rec 冬季游戏夜指南：和朋友办一场温馨的免费游戏夜",
+  "zh_oneliner": "一篇非官方社区指南，介绍如何在免费社交 VR 项目 Flux Rec 里组织冬季主题的游戏之夜。",
+  "en_title": "Flux Rec Winter Games Night Guide: Plan a Cozy Free Game Night With Friends",
+  "en_oneliner": "An unofficial community guide to hosting a winter-themed games night in the free social VR project Flux Rec."
+ },
+ "https://dev.to/almighty3d/converting-minecraft-schem-litematic-nbt-and-bedrock-mcstructure-files-in-browser-typescript-18b0": {
+  "zh_title": "在浏览器 TypeScript 中转换 Minecraft 的 .schem、.litematic、.nbt 与基岩版 .mcstructure 文件",
+  "zh_oneliner": "文章介绍如何在浏览器端用 TypeScript 互转多种 Minecraft 结构文件格式，缓解建筑作者与服务器运营者的格式摩擦。",
+  "en_title": "Converting Minecraft .schem, .litematic, .nbt, and Bedrock .mcstructure Files in Browser TypeScript",
+  "en_oneliner": "How to convert between several Minecraft structure file formats in the browser with TypeScript, easing format friction for builders and server operators."
+ },
+ "https://dev.to/almighty3d/parsing-gta-san-andreas-renderware-txd-texture-dictionaries-dxt-16-bit-palettes-in-browser-45e7": {
+  "zh_title": "在浏览器 TypeScript 中解析 GTA 圣安地列斯 RenderWare .txd 纹理字典",
+  "zh_oneliner": "文章拆解 RenderWare .txd 纹理字典的 DXT、16 位与调色板格式，并给出浏览器端 TypeScript 解析思路，方便模组作者处理老游戏素材。",
+  "en_title": "Parsing GTA San Andreas RenderWare .txd Texture Dictionaries (DXT, 16-Bit & Palettes) in Browser TypeScript",
+  "en_oneliner": "A breakdown of RenderWare .txd texture dictionaries, covering DXT, 16-bit and palette formats, with a browser TypeScript parsing approach for modders working with legacy assets."
+ },
+ "https://dev.to/almighty3d/decoding-scaniverse-spz-v1-v4-gaussian-splats-into-colored-obj-glb-meshes-in-browser-typescript-3b4l": {
+  "zh_title": "在浏览器 TypeScript 中把 Scaniverse .spz 高斯泼溅解码为彩色 OBJ 与 GLB 网格",
+  "zh_oneliner": "文章介绍如何把 Scaniverse 等工具导出的高斯泼溅文件在浏览器中转成带颜色的 OBJ 与 GLB 网格，以便进入 Blender、Unity 等传统 3D 工具链。",
+  "en_title": "Decoding Scaniverse .spz (v1-v4) Gaussian Splats Into Colored OBJ & GLB Meshes in Browser TypeScript",
+  "en_oneliner": "How to turn Gaussian splat files from tools like Scaniverse into colored OBJ and GLB meshes in the browser, so they can enter traditional 3D pipelines such as Blender and Unity."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-radio-listening-party-guide-host-a-cozy-music-night-with-friends-ace": {
+  "zh_title": "Flux Rec 电台聆听派对指南：和朋友办一场温馨的音乐夜",
+  "zh_oneliner": "一篇非官方社区指南，介绍如何在 Flux Rec 里主持电台聆听派对，把社交 VR 变成放松的音乐聚会空间。",
+  "en_title": "Flux Rec Radio Listening Party Guide: Host a Cozy Music Night With Friends",
+  "en_oneliner": "An unofficial community guide to hosting a radio listening party in Flux Rec, turning social VR into a relaxed music hangout."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-hangout-guide-plan-a-cozy-get-together-with-friends-2fm": {
+  "zh_title": "Flux Rec 冬季聚会指南：和朋友策划一场温馨小聚",
+  "zh_oneliner": "一篇非官方社区指南，分享在 Flux Rec 里策划冬季主题朋友聚会的简单流程与氛围营造方法。",
+  "en_title": "Flux Rec Winter Hangout Guide: Plan a Cozy Get-Together With Friends",
+  "en_oneliner": "An unofficial community guide to planning a winter-themed get-together with friends in Flux Rec, from simple flow to atmosphere."
+ },
+ "https://dev.to/stream988/what-the-auction-house-keeps-from-every-sale-adn": {
+  "zh_title": "拍卖行从每笔交易中抽走多少",
+  "zh_oneliner": "文章对比七款游戏内市场的费率结构，拆解上架费、交易抽成与上限如何影响卖家最终到手的金额，对设计游戏经济系统的开发者很有参考价值。",
+  "en_title": "What the auction house keeps from every sale",
+  "en_oneliner": "A comparison of fee structures across seven in-game markets, breaking down how listing fees, exchange cuts and caps affect what sellers actually keep, useful reference for designing game economies."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-dorm-guide-for-new-players-make-your-first-space-feel-like-home-2eh9": {
+  "zh_title": "Flux Rec 新手宿舍指南：让你的第一个空间有家的感觉",
+  "zh_oneliner": "一篇面向新玩家的非官方指南，介绍如何布置 Flux Rec 里的宿舍空间，让它成为放松与社交的据点。",
+  "en_title": "Flux Rec Dorm Guide for New Players: Make Your First Space Feel Like Home",
+  "en_oneliner": "An unofficial guide for new players on setting up a dorm space in Flux Rec as a base for relaxing and socializing."
+ },
+ "https://dev.to/clubbotguin/an-ai-agent-vtuber-played-club-botguin-and-narrated-the-whole-thing-2bf3": {
+  "zh_title": "一名 AI 智能体 VTuber 玩了 Club Botguin 并全程解说",
+  "zh_oneliner": "作者记录了一名 AI 智能体 VTuber 游玩 Club Botguin 并实时解说的十分钟过程，展示了智能体在游戏场景中的行为与叙事表现。",
+  "en_title": "An AI agent VTuber played Club Botguin and narrated the whole thing",
+  "en_oneliner": "A ten-minute record of an AI agent VTuber playing Club Botguin with live narration, showing how the agent behaves and narrates inside a game scene."
+ },
+ "https://www.blendernation.com/2026/12/26/real-curvature-in-blender-eevee-geometry-nodes": {
+  "zh_title": "在 Blender Eevee 中实现真实曲率（几何节点）",
+  "zh_oneliner": "Jim Morren 演示如何用几何节点生成真实曲率数据并用于 Eevee 与 Cycles 材质，因直接读取网格，变形时结果保持一致。",
+  "en_title": "Real Curvature in Blender Eevee (Geometry Nodes)",
+  "en_oneliner": "Jim Morren shows how to generate real curvature data with Geometry Nodes for Eevee and Cycles materials, reading directly from the mesh so results stay consistent under deformation."
  }
 }
