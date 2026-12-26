@@ -75490,5 +75490,59 @@
   "zh_oneliner": "梳理 Apple Silicon 上运行 Windows 游戏的现有方案，不再依赖 Boot Camp 双系统分区与重启切换",
   "en_title": "Windows Games on Mac Guide: Play PC Titles on Apple Silicon Without Dual-Booting",
   "en_oneliner": "A rundown of the current options for running Windows games on Apple Silicon, without Boot Camp partitions or rebooting to switch systems"
+ },
+ "https://dev.to/flikgai/how-claude-fable-52-built-a-complete-stealth-game-end-to-end-g7f": {
+  "zh_title": "Claude Fable 5.2 如何端到端做完一款潜行游戏",
+  "zh_oneliner": "一位 AI 研究者用 Claude Fable 5.2 独立完成了一款喜剧潜行策略游戏，展示了大模型全程参与游戏制作的实际边界。",
+  "en_title": "How Claude Fable 5.2 Built a Complete Stealth Game End to End",
+  "en_oneliner": "An AI researcher shipped a comedic stealth-strategy game built entirely with Claude Fable 5.2, showing how far a large model can go in end-to-end game production."
+ },
+ "https://indienova.com/indie-game-news/gdc-a-decade-unveiled-the-brazilian-indie-game-scene-s-transformative-journey": {
+  "zh_title": "巴西独立游戏十年发展记",
+  "zh_oneliner": "十年间巴西游戏工作室从约百家增至千余家、从业者过万，回顾这片独立游戏社群的成长轨迹。",
+  "en_title": "A Decade of Brazilian Indie Game Development",
+  "en_oneliner": "Over ten years Brazil's game studios grew from around a hundred to more than a thousand with over ten thousand practitioners, tracing the rise of its indie community."
+ },
+ "https://dev.to/astromc/where-players-look-first-status-pages-and-one-news-channel-for-a-minecraft-network-3pf3": {
+  "zh_title": "玩家先看哪里：为 Minecraft 服务器网络设状态页与单一消息渠道",
+  "zh_oneliner": "开发中的 Minecraft 服务器网络把运行状态和后续动态放在固定位置发布，能减少玩家反复追问与信息混乱。",
+  "en_title": "Where players look first: status pages and one news channel for a Minecraft network",
+  "en_oneliner": "A Minecraft network in development can cut repeated questions and confusion by keeping server status and upcoming news in predictable places."
+ },
+ "https://dev.to/armedrz/zone-capture-in-a-redzone-positioning-when-everyone-starts-equal-a3f": {
+  "zh_title": "红区夺点战：所有人同等开局时的站位博弈",
+  "zh_oneliner": "夺点模式在枪法之外加入守点目标，让站位与时机变得同样关键，而同等装备让胜负更取决于团队配合。",
+  "en_title": "Zone Capture in a redzone: positioning when everyone starts equal",
+  "en_oneliner": "Zone Capture adds a hold-the-point objective on top of gunplay, making positioning and timing matter as much as aim while equal loadouts reward teamwork."
+ },
+ "https://dev.to/slickrp/why-housing-matters-in-classic-gang-roleplay": {
+  "zh_title": "为什么住房在经典帮派角色扮演里很重要",
+  "zh_oneliner": "在地盘与冲突之外，一个属于角色自己的住所能让帮派角色扮演的故事更连贯、更有归属感。",
+  "en_title": "Why housing matters in classic gang roleplay",
+  "en_oneliner": "Beyond turf and conflict, a home that belongs to the character gives gang roleplay stories coherence and a sense of belonging."
+ },
+ "https://www.apptweak.com/en/aso-blog/how-to-increase-your-conversion-rate-with-apple-search-ads": {
+  "zh_title": "如何提升 Apple Ads 的转化率",
+  "zh_oneliner": "一组可直接落地的技巧与策略，帮助应用和游戏提升 Apple Ads 广告的转化表现。",
+  "en_title": "How to improve your Apple Ads conversion rate",
+  "en_oneliner": "Practical tips and strategies to help apps and games improve conversion rates on Apple Ads."
+ },
+ "https://www.apptweak.com/en/aso-blog/apptweaks-2026-product-highlights-win-the-app-stores-and-ai-search": {
+  "zh_title": "AppTweak 2026 产品亮点：赢下应用商店与 AI 搜索",
+  "zh_oneliner": "AppTweak 回顾 2026 年推出的 ASO 与 Apple Ads AI 智能体、AI 可见度等新功能，瞄准商店与 AI 搜索双入口。",
+  "en_title": "AppTweak’s 2026 product highlights: Win the app stores and AI search",
+  "en_oneliner": "AppTweak recaps its 2026 launches including AI agents for ASO and Apple Ads and AI visibility tools, targeting both app stores and AI search."
+ },
+ "https://www.apptweak.com/en/aso-blog/best-aso-tools": {
+  "zh_title": "2026 年最佳 ASO 工具：14 款按价格与用途横评",
+  "zh_oneliner": "横向比较 14 款 ASO 工具的入门价、功能与商店覆盖，帮开发者按预算和需求选型。",
+  "en_title": "Best ASO tools 2026: 14 tools compared by price and use",
+  "en_oneliner": "A comparison of 14 ASO tools by entry price, features and store coverage to help developers pick by budget and needs."
+ },
+ "https://www.apptweak.com/en/aso-blog/stability-chatgpt-app-recommendations": {
+  "zh_title": "ChatGPT 应用推荐的稳定性如何",
+  "zh_oneliner": "一项研究考察 AI 应用推荐结果的稳定程度，并给出衡量应用 AI 可见度的方法。",
+  "en_title": "The stability of ChatGPT’s app recommendations",
+  "en_oneliner": "Research into how stable AI app recommendations are and how developers can measure their app's AI visibility."
  }
 }
