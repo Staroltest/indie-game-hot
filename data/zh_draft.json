@@ -75568,5 +75568,17 @@
   "zh_oneliner": "文章介绍如何通过清晰的契约边界，让已上线的 Unreal Engine 游戏安全地向社区开放 Mod 创作。",
   "en_title": "UnrealModFramework: Building a Contract-First Modding Framework for Unreal Engine Games",
   "en_oneliner": "The article shows how clear contract boundaries let a live Unreal Engine game open up safely to community mod creation."
+ },
+ "https://dev.to/jeon_pilgoo_e3b2c5df94af8/generating-1000-verified-shikaku-polyiamond-tangram-puzzles-in-nodejs-mrv-triangle-parity-1le7": {
+  "zh_title": "用 Node.js 生成 1000 道已验证的 Shikaku 与 Polyiamond 七巧板谜题（MRV + 三角奇偶性）",
+  "zh_oneliner": "作者分享了用 Node.js 批量生成上千道保证可解、能在移动浏览器里即时加载的谜题关卡的工程方法，重点在求解验证与生成效率。",
+  "en_title": "Generating 1,000 Verified Shikaku & Polyiamond Tangram Puzzles in Node.js (MRV + Triangle Parity)",
+  "en_oneliner": "The author shares an engineering approach to generating a thousand guaranteed-solvable puzzle stages in Node.js that load instantly in mobile browsers, focusing on solver verification and generation efficiency."
+ },
+ "https://dev.to/c0demafia/i-built-a-3d-inn-where-the-animals-copy-your-face-try-not-to-laugh-at-the-bunny-d09": {
+  "zh_title": "我做了一家 3D 客栈，里面的动物会模仿你的表情——试试别被兔子逗笑",
+  "zh_oneliner": "这款参加 Presage SmartSpectra SDK 挑战赛的作品用摄像头捕捉玩家表情，让 3D 客栈里的动物同步模仿，玩家要忍住不笑。",
+  "en_title": "I built a 3D inn where the animals copy your face. Try not to laugh at the bunny.",
+  "en_oneliner": "Built for the Presage SmartSpectra SDK Challenge, this game uses your webcam to make animals in a 3D inn mimic your facial expressions while you try not to smile."
  }
 }
