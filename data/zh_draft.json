@@ -76732,5 +76732,77 @@
   "zh_oneliner": "PC Gamer 观点文认为《星露谷物语》长年稳坐治愈游戏头把交椅，对整个品类反而是件好事。",
   "en_title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
   "en_oneliner": "PC Gamer argues that Stardew Valley remaining the king of cozy games is actually healthy for the genre."
+ },
+ "https://dev.to/saranjithkrishnan/how-i-check-2000-brick-breaker-levels-without-playing-them-all-2bh2": {
+  "zh_title": "不用逐个玩，我如何检查 2000 多个打砖块关卡",
+  "zh_oneliner": "一位独立开发者用脚本批量校验 iPhone 打砖块游戏的两千多关，检查关卡可达性等问题，避免每次改规则都重玩约七十小时。",
+  "en_title": "How I check 2,000+ brick breaker levels without playing them all",
+  "en_oneliner": "An indie developer uses scripts to validate more than 2,000 iPhone brick-breaker levels, checking things like reachability instead of replaying roughly seventy hours after every rule change."
+ },
+ "https://dev.to/husband_sk/what-happens-to-new-story-content-when-players-have-already-passed-it-1b5a": {
+  "zh_title": "玩家已经错过的新剧情内容，该怎么处理？",
+  "zh_oneliner": "3D 骑行游戏 Mallang Island 把玩家已越过区域的新剧情信件做成“错过信件”，免去隔夜等待并单独命名，方便回头补看。",
+  "en_title": "What happens to new story content when players have already passed it?",
+  "en_oneliner": "The 3D riding game Mallang Island delivers new story letters from already-restored regions as missed letters, with no overnight wait and a distinct name so players can catch up."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-meteor-shower-cafe-in-flux-rec-a-cozy-build-guide-4mfg": {
+  "zh_title": "在 Flux Rec 里建一间冬日流星雨咖啡馆：舒适搭建指南",
+  "zh_oneliner": "一份非官方 Flux Rec 搭建指南，介绍如何用大窗、暖光和雪景布置一间适合和朋友一起看流星雨的冬日咖啡馆。",
+  "en_title": "Building a Winter Meteor Shower Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial Flux Rec build guide shows how to use large windows, warm lighting and snow to create a cozy winter cafe for watching a meteor shower with friends."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-asteroid-cafe-in-flux-rec-a-cozy-build-guide-dad": {
+  "zh_title": "在 Flux Rec 里建一间冬日小行星咖啡馆：舒适搭建指南",
+  "zh_oneliner": "一份非官方 Flux Rec 搭建指南，把咖啡馆藏进布满积雪的小行星内部，用暖色灯光与窗外寒冷太空形成对比。",
+  "en_title": "Building a Winter Asteroid Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial Flux Rec build guide tucks a cafe inside a snow-covered asteroid, contrasting warm interior light with the cold space outside its windows."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-comet-tail-cafe-build-guide-2913": {
+  "zh_title": "Flux Rec 冬日彗尾咖啡馆搭建指南",
+  "zh_oneliner": "一份非官方 Flux Rec 搭建指南，以彗星头部为咖啡馆主体、发光彗尾为延伸景观，打造冬日观景去处。",
+  "en_title": "Flux Rec Winter Comet-Tail Cafe Build Guide",
+  "en_oneliner": "An unofficial Flux Rec build guide places the cafe at a comet head and stretches a glowing tail behind it as a winter viewing landmark."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-supernova-cafe-in-flux-rec-a-cozy-build-guide-4j5h": {
+  "zh_title": "在 Flux Rec 里建一间冬日超新星咖啡馆：舒适搭建指南",
+  "zh_oneliner": "一份非官方 Flux Rec 搭建指南，围绕超新星星爆景观布置咖啡馆座位与吧台，营造雪夜观星的聚集空间。",
+  "en_title": "Building a Winter Supernova Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial Flux Rec build guide arranges cafe seating and a counter around a supernova starburst for gathering on a snowy night."
+ },
+ "https://dev.to/hex_builder/exact-straight-cut-polyomino-packing-for-4x4-7x7-grids-roblox-cut-to-fit-run-home-5cap": {
+  "zh_title": "4x4 到 7x7 网格的精确直切多联骨牌装箱（Roblox《Cut to Fit》与《Run Home》）",
+  "zh_oneliner": "作者拆解 Roblox 游戏 Cut to Fit 的直切装箱与 Run Home 的箭头滑出机制，并说明为何用确定性回溯求解更可靠。",
+  "en_title": "Exact Straight-Cut Polyomino Packing for 4x4–7x7 Grids (Roblox Cut to Fit & Run Home)",
+  "en_oneliner": "The author breaks down the straight-cut packing in Roblox game Cut to Fit and the arrow-sliding mechanic in Run Home, explaining why deterministic backtracking makes for a more reliable solver."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-nebula-cafe-in-flux-rec-a-cozy-build-guide-2heb": {
+  "zh_title": "在 Flux Rec 里建一间冬日星云咖啡馆：舒适搭建指南",
+  "zh_oneliner": "一份非官方 Flux Rec 搭建指南，用深靛蓝与紫色星云窗景配暖琥珀灯光，布置一间适合冬夜小聚的咖啡馆。",
+  "en_title": "Building a Winter Nebula Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial Flux Rec build guide pairs deep indigo and violet nebula window views with warm amber lighting for a cafe suited to winter gatherings."
+ },
+ "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria": {
+  "zh_title": "用 Blender 5.2 Cycles 渲染亚历山大图书馆 240 帧 1080p 飞越动画",
+  "zh_oneliner": "一座程序化重建的亚历山大图书馆在 Blender 中完成 Cycles 飞越渲染，并附带可交互的浏览器漫游与技术拆解。",
+  "en_title": "Rendering a 240-Frame 1080p Blender 5.2 Cycles Flythrough of the Library of Alexandria",
+  "en_oneliner": "A procedural reconstruction of the Great Library of Alexandria gets a Blender Cycles flythrough render, an interactive browser walkthrough and a technical breakdown."
+ },
+ "https://dev.to/trytex/165-billion-tokens-for-29-swarming-a-game-with-deepseek-vs-claude-351k": {
+  "zh_title": "29 美元用掉 16.5 亿 token：用 DeepSeek 与 Claude 的智能体群做游戏对比",
+  "zh_oneliner": "作者让两群 AI 智能体各做一款太空游戏，对比 DeepSeek 与 Claude 在 token 花费和成品效果上的差异，其中一群只花了 29 美元。",
+  "en_title": "1.65 billion tokens for $29: Swarming a game with DeepSeek vs. Claude",
+  "en_oneliner": "The author had two swarms of AI agents each build a space game, comparing DeepSeek and Claude on token cost and results, with one swarm spending only $29."
+ },
+ "https://dev.to/ripoteamdev/build-a-winter-northern-lights-cafe-in-flux-rec-a-cozy-room-guide-3867": {
+  "zh_title": "在 Flux Rec 里建一间冬日北极光咖啡馆：舒适房间指南",
+  "zh_oneliner": "一份非官方 Flux Rec 搭建指南，介绍如何把冬日北极光景观融入咖啡馆房间布置，营造温暖的观景角落。",
+  "en_title": "Build a Winter Northern Lights Cafe in Flux Rec: A Cozy Room Guide",
+  "en_oneliner": "An unofficial Flux Rec build guide shows how to work a winter northern-lights view into a cafe room for a warm viewing corner."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-shooting-star-cafe-in-flux-rec-a-cozy-build-guide-46l5": {
+  "zh_title": "在 Flux Rec 里建一间冬日流星咖啡馆：舒适搭建指南",
+  "zh_oneliner": "一份非官方 Flux Rec 搭建指南，围绕冬日流星主题布置咖啡馆，让玩家在雪夜里边喝热饮边看星空。",
+  "en_title": "Building a Winter Shooting-Star Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial Flux Rec build guide themes a cafe around winter shooting stars, pairing hot drinks with a snowy night sky."
  }
 }
