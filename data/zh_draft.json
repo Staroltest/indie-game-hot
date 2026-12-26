@@ -75652,5 +75652,29 @@
   "zh_oneliner": "面向新手的 Unreal Engine 入门指南，说明不必先学编程也能靠可视化脚本做出第一款游戏。",
   "en_title": "Unreal for Beginners: How to Start Making Your First Game",
   "en_oneliner": "A beginner's guide to Unreal Engine showing that a first game can be built with visual scripting before learning to code."
+ },
+ "https://dev.to/devil_petty/how-we-keep-roblox-code-lists-honest-check-dates-expired-codes-and-source-checks-5b56": {
+  "zh_title": "我们如何保证 Roblox 兑换码列表可信：核查日期、过期码与来源",
+  "zh_oneliner": "作者分享维护 Roblox 兑换码列表的方法，强调标注核查日期、及时移除过期码并核实来源，避免玩家复制到早已失效的代码。",
+  "en_title": "How we keep Roblox code lists honest: check dates, expired codes, and source checks",
+  "en_oneliner": "The author shares how they maintain Roblox code lists by recording check dates, removing expired codes promptly, and verifying sources so players do not copy codes that stopped working long ago."
+ },
+ "https://dev.to/wilson_jesus/i-built-a-free-roguelike-deckbuilder-that-runs-in-the-browser-gilded-grove-204f": {
+  "zh_title": "我做了一款可在浏览器免费游玩的 Roguelike 卡牌构筑游戏《Gilded Grove》",
+  "zh_oneliner": "作者介绍其免安装、打开浏览器即可游玩的免费 Roguelike 卡牌构筑游戏《Gilded Grove》及创作初衷。",
+  "en_title": "I built a free roguelike deckbuilder that runs in the browser — Gilded Grove",
+  "en_oneliner": "The creator introduces Gilded Grove, a free roguelike deckbuilder designed to be opened and played directly in the browser with no installation."
+ },
+ "https://dev.to/frank_kigozi/building-doubletap-and-bouncenpass-in-saskatchewan-1n2k": {
+  "zh_title": "在萨斯喀彻温开发《Doubletap》与《BounceNPass》",
+  "zh_oneliner": "Frank Kigozi 介绍他在萨斯喀彻温省 North Battleford 创办 Family Fun Games，并开发面向家庭共同游玩的《Doubletap》与《BounceNPass》。",
+  "en_title": "Building Doubletap and BounceNPass in Saskatchewan",
+  "en_oneliner": "Frank Kigozi introduces Family Fun Games in North Battleford, Saskatchewan, and his family-oriented games Doubletap and BounceNPass."
+ },
+ "https://dev.to/promptgongbang/transformei-o-trajeto-casa-trabalho-de-seul-em-um-jogo-gratuito-para-windows-com-680-linhas-de-27jl": {
+  "zh_title": "我把首尔的通勤路线做成了一款含 680 条公交线路的免费 Windows 游戏",
+  "zh_oneliner": "作者发布免费 3D Windows 游戏《Seoul Commute》，灵感来自首尔与京畿道之间的日常通勤，玩家可从家中出发并在 680 条公交线路中选择出行。",
+  "en_title": "Transformei o trajeto casa-trabalho de Seul em um jogo gratuito para Windows com 680 linhas de ônibus",
+  "en_oneliner": "The creator has released Seoul Commute, a free 3D Windows game inspired by daily commuting between Seoul and Gyeonggi, where players start at home and choose from 680 bus routes."
  }
 }
