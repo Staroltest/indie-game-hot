@@ -76414,5 +76414,59 @@
   "zh_oneliner": "这篇入门指南教你做一座冰面旋转装置，给冬日房间添一个醒目的中心摆件。",
   "en_title": "Building a Winter Ice Carousel in Flux Rec: A Beginner-Friendly Build Guide",
   "en_oneliner": "This beginner guide builds a spinning ice carousel as a standout centerpiece for a winter room."
+ },
+ "https://dev.to/muazashraf/deadpan-a-comedian-who-learns-what-makes-you-laugh-then-uses-it-against-you-2aek": {
+  "zh_title": "《Deadpan》：会摸清你的笑点、再反过来逗你的喜剧演员",
+  "zh_oneliner": "一款参加 Presage SmartSpectra SDK 挑战赛的作品，玩家要在猫咪脱口秀演员 Milo 的 90 秒表演里忍住不笑，而它会根据你的反应调整包袱。",
+  "en_title": "Deadpan: a comedian who learns what makes you laugh, then uses it against you",
+  "en_oneliner": "A Presage SmartSpectra SDK Challenge entry where you must keep a straight face through 90 seconds of stand-up from Milo the cat, who adapts his jokes to your reactions."
+ },
+ "https://dev.to/ripoteamdev/building-an-aurora-observatory-cafe-in-flux-rec-a-cozy-build-guide-442p": {
+  "zh_title": "在 Flux Rec 里搭建极光天文台咖啡馆：治愈系建造指南",
+  "zh_oneliner": "一篇非官方粉丝建造指南，教你在这个免费的 Rec Room 复刻项目里搭一间能看极光的天文台咖啡馆。",
+  "en_title": "Building an Aurora Observatory Cafe in Flux Rec: A Cozy Build Guide",
+  "en_oneliner": "An unofficial fan build guide for creating an aurora-viewing observatory cafe inside this free Rec Room revival project."
+ },
+ "https://dev.to/zuhalsicim/breathweave-hands-free-murano-glassblowing-sculpted-live-by-presage-smartspectra-sdk-v350-4nk4": {
+  "zh_title": "《BREATHWEAVE》：用 Presage SmartSpectra SDK v3.5.0 免手势吹制穆拉诺玻璃",
+  "zh_oneliner": "参赛作品把普通摄像头变成免手势的威尼斯玻璃吹制工坊，用呼吸节奏实时塑造玻璃作品。",
+  "en_title": "BREATHWEAVE: Hands-Free Murano Glassblowing Sculpted Live by Presage SmartSpectra SDK v3.5.0",
+  "en_oneliner": "A challenge entry that turns an ordinary webcam into a hands-free Venetian glassblowing studio, shaping glass live with your breathing rhythm."
+ },
+ "https://dev.to/almighty3d/converting-alembic-abc-vertex-caches-and-magicavoxel-vox-scenes-to-gltffbx-in-browser-typescript-5d0n": {
+  "zh_title": "在浏览器里用 TypeScript 把 Alembic .abc 顶点缓存与 MagicaVoxel .vox 场景转成 glTF/FBX",
+  "zh_oneliner": "讲如何把 VFX 布料模拟的 Alembic 缓存和体素场景导入 WebGL、Unity、Unreal 或 Godot 管线，转换在浏览器端完成。",
+  "en_title": "Converting Alembic .abc Vertex Caches and MagicaVoxel .vox Scenes to glTF/FBX in Browser TypeScript",
+  "en_oneliner": "How to bring Alembic caches from VFX cloth simulations and voxel scenes into WebGL, Unity, Unreal or Godot pipelines, converting them in the browser."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-carousel-market-build-guide-a-cozy-snowy-fair-for-friends-5f89": {
+  "zh_title": "Flux Rec 冬日旋转木马市集建造指南：一场适合朋友同游的雪地集市",
+  "zh_oneliner": "非官方粉丝指南，分享在这个免费复刻项目里搭建雪地旋转木马市集房间的思路。",
+  "en_title": "Flux Rec Winter Carousel Market Build Guide: A Cozy Snowy Fair for Friends",
+  "en_oneliner": "An unofficial fan guide to building a snowy carousel market room in this free revival project."
+ },
+ "https://dev.to/kaka071121/i-pointed-my-coding-agent-at-a-tank-arena-it-came-back-with-a-rating-559f": {
+  "zh_title": "我让编程智能体去打坦克竞技场，它带着评级回来了",
+  "zh_oneliner": "作者试用了一个用对战来给编程智能体打分的平台，并坦言这是付费推广内容，聊了它与常规基准测试的不同。",
+  "en_title": "I Pointed My Coding Agent at a Tank Arena. It Came Back With a Rating.",
+  "en_oneliner": "The author tries a platform that rates coding agents through arena battles, disclosing it as a paid placement and contrasting it with conventional benchmarks."
+ },
+ "https://dev.to/deus_rat/ten-small-godot-games-into-google-play-closed-testing-what-the-console-taught-me-5dpk": {
+  "zh_title": "把十款 Godot 小游戏送进 Google Play 封闭测试：控制台教会我的事",
+  "zh_oneliner": "开发者复盘把十款 Godot 4 安卓小游戏走完 Google Play 封闭测试流程的经验，并说明文章与部分发行准备借助了 AI 助手。",
+  "en_title": "Ten small Godot games into Google Play closed testing: what the console taught me",
+  "en_oneliner": "A developer recounts taking ten small Godot 4 Android games through Google Play closed testing, noting that an AI assistant helped with the article and release prep."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-ice-sculpture-theatre-build-guide-a-frosty-stage-for-friends-3oge": {
+  "zh_title": "Flux Rec 冰雕剧场建造指南：为朋友搭一座结霜的舞台",
+  "zh_oneliner": "非官方社区指南，教你搭一座带发光舞台和冰雕装饰的冬日剧场房间。",
+  "en_title": "Flux Rec Ice Sculpture Theatre Build Guide: A Frosty Stage for Friends",
+  "en_oneliner": "An unofficial community guide to building a winter theatre room with a glowing stage framed by ice sculptures."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-planetarium-in-flux-rec-a-cozy-room-build-guide-4ieo": {
+  "zh_title": "在 Flux Rec 里建一座冬日天文馆：治愈系房间建造指南",
+  "zh_oneliner": "非官方粉丝指南，分享把天文馆主题房间做成适合寒冬聚会的治愈空间的搭建方法。",
+  "en_title": "Building a Winter Planetarium in Flux Rec: A Cozy Room Build Guide",
+  "en_oneliner": "An unofficial fan guide to making a planetarium-themed room into a cozy space for cold-season get-togethers."
  }
 }
