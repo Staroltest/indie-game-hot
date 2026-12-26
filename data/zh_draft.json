@@ -76348,5 +76348,71 @@
   "zh_oneliner": "针对试玩广告与营销活动嫌 Unity WebGL 包体太大的问题，这款零依赖 HTML5 解谜游戏把体积压到 25 KB，还能快速换皮。",
   "en_title": "Architecture of a 25 KB Zero-Dependency Rebrandable HTML5 Screw Puzzle (5-Second Skin-Swap Demo)",
   "en_oneliner": "Playable ads and promos balk at multi-megabyte WebGL bundles; this zero-dependency HTML5 puzzle squeezes down to 25 KB with fast reskinning."
+ },
+ "https://dev.to/tecnomanu/godot-crashed-on-my-sons-old-tablet-so-i-made-an-engine-with-claude-3694": {
+  "zh_title": "Godot 在儿子的旧平板上崩了，于是我用 Claude 做了一个引擎",
+  "zh_oneliner": "作者为旧平板做游戏却被 Godot 兼容问题卡住，转而借助 Claude 自研引擎，记录了从受挫到另起炉灶的过程。",
+  "en_title": "Godot crashed on my son's old tablet, so I made an engine with Claude",
+  "en_oneliner": "After Godot compatibility issues blocked a game for an old tablet, the author used Claude to build a custom engine instead and recounts starting over."
+ },
+ "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus": {
+  "zh_title": "PC Gamer 硬件奖：2026 年最佳游戏 CPU 是 Intel Core Ultra 7 270K Plus",
+  "zh_oneliner": "PC Gamer 把年度游戏处理器奖给了 Intel 的这款芯片，聊它为何能在众多竞品中胜出。",
+  "en_title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
+  "en_oneliner": "PC Gamer gave its gaming CPU of the year award to this Intel chip and explains why it beat the competition."
+ },
+ "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns": {
+  "zh_title": "我就是喜欢我的 Steam Machine，不管网上怎么说，希望 Valve 坚持下去",
+  "zh_oneliner": "作者力挺 Steam Machine 的使用体验，认为外界的唱衰过头了，也希望 Valve 别轻易放弃这条产品线。",
+  "en_title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+  "en_oneliner": "The author defends the Steam Machine experience, argues the online backlash is overblown, and hopes Valve keeps the product line going."
+ },
+ "https://dev.to/ricco020/advantage-and-disadvantage-on-a-d20-the-exact-odds-in-a-few-lines-of-javascript-2n64": {
+  "zh_title": "d20 优势与劣势：用几行 JavaScript 算清确切概率",
+  "zh_oneliner": "文章拆解 D&D 5e 优势掷骰到底值多少加值，并用简短代码给出各目标值下的精确概率。",
+  "en_title": "Advantage and disadvantage on a d20: the exact odds in a few lines of JavaScript",
+  "en_oneliner": "This breakdown shows what advantage rolls in D&D 5e are really worth, with short code for exact odds at each target number."
+ },
+ "https://dev.to/ripoteamdev/building-a-snow-globe-theatre-in-flux-rec-a-winter-room-guide-5c2j": {
+  "zh_title": "在 Flux Rec 里建一座雪球剧场：冬季房间指南",
+  "zh_oneliner": "这篇玩家指南教你把小舞台装进雪球造型房间，营造温馨的冬日演出空间。",
+  "en_title": "Building a Snow Globe Theatre in Flux Rec: A Winter Room Guide",
+  "en_oneliner": "This fan guide shows how to fit a tiny stage inside a snow-globe room for a cozy winter performance space."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-ice-rink-theatre-build-guide-skate-sit-and-watch-the-show-1aj": {
+  "zh_title": "Flux Rec 冰场剧场搭建指南：滑冰、就座、看演出",
+  "zh_oneliner": "指南把冰场和剧场座席拼在同一房间里，让玩家既能滑冰也能围观表演。",
+  "en_title": "Flux Rec Ice Rink Theatre Build Guide: Skate, Sit, and Watch the Show",
+  "en_oneliner": "The guide combines an ice rink with theatre seating so players can skate and watch a show in the same room."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-ferris-wheel-build-guide-create-a-cozy-snowy-landmark-4g30": {
+  "zh_title": "Flux Rec 冬季摩天轮搭建指南：打造温馨的雪景地标",
+  "zh_oneliner": "作者分享在冬日房间里搭摩天轮地标的思路，适合做拍照点和聚会中心。",
+  "en_title": "Flux Rec Winter Ferris Wheel Build Guide: Create a Cozy Snowy Landmark",
+  "en_oneliner": "The author shares ideas for building a Ferris wheel landmark in a winter room, suited as a photo spot and gathering point."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-snow-maze-build-guide-design-a-cozy-winter-puzzle-room-56d9": {
+  "zh_title": "Flux Rec 雪迷宫搭建指南：设计一间温馨的冬季解谜房",
+  "zh_oneliner": "这篇指南带你用雪墙和转角做一座小型迷宫，给朋友留一条边走边猜的路线。",
+  "en_title": "Flux Rec Snow Maze Build Guide: Design a Cozy Winter Puzzle Room",
+  "en_oneliner": "This guide walks through building a small maze from snowy walls and turns, giving friends a route to explore and guess through."
+ },
+ "https://dev.to/ripoteamdev/flux-rec-winter-hot-air-balloon-build-guide-create-a-cozy-snowy-flight-scene-12o4": {
+  "zh_title": "Flux Rec 冬季热气球搭建指南：营造温馨的雪景飞行场景",
+  "zh_oneliner": "指南教你把热气球做成房间的视觉中心，兼作拍照点和朋友碰头的地方。",
+  "en_title": "Flux Rec Winter Hot Air Balloon Build Guide: Create a Cozy Snowy Flight Scene",
+  "en_oneliner": "The guide turns a hot air balloon into the room's visual centerpiece, doubling as a photo spot and meetup point."
+ },
+ "https://dev.to/felixmarlowe/validating-dual-handed-overhead-golf-launch-monitor-geometry-and-projector-shadow-cones-in-4n0j": {
+  "zh_title": "用 TypeScript 验证双手位高尔夫发射监测仪的几何与投影仪阴影锥",
+  "zh_oneliner": "文章处理左右手球手共用地面监测仪时的硬件位移问题，用几何计算验证投影阴影是否会遮挡测量。",
+  "en_title": "Validating Dual-Handed Overhead Golf Launch Monitor Geometry and Projector Shadow Cones in TypeScript",
+  "en_oneliner": "The piece tackles hardware shifting when left- and right-handed golfers share a floor monitor, using geometry to check projector shadows against measurement."
+ },
+ "https://dev.to/ripoteamdev/building-a-winter-ice-carousel-in-flux-rec-a-beginner-friendly-build-guide-9b5": {
+  "zh_title": "在 Flux Rec 里建一座冬季冰上旋转木马：新手友好的搭建指南",
+  "zh_oneliner": "这篇入门指南教你做一座冰面旋转装置，给冬日房间添一个醒目的中心摆件。",
+  "en_title": "Building a Winter Ice Carousel in Flux Rec: A Beginner-Friendly Build Guide",
+  "en_oneliner": "This beginner guide builds a spinning ice carousel as a standout centerpiece for a winter room."
  }
 }
