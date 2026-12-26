@@ -75544,5 +75544,29 @@
   "zh_oneliner": "一项研究考察 AI 应用推荐结果的稳定程度，并给出衡量应用 AI 可见度的方法。",
   "en_title": "The stability of ChatGPT’s app recommendations",
   "en_oneliner": "Research into how stable AI app recommendations are and how developers can measure their app's AI visibility."
+ },
+ "https://dev.to/slickrp/why-housing-matters-in-classic-gang-roleplay-4kl4": {
+  "zh_title": "为什么住房在经典帮派角色扮演中重要",
+  "zh_oneliner": "文章探讨住房如何为帮派角色扮演提供归属与叙事支点，让地盘与冲突之外的故事更稳固。",
+  "en_title": "Why housing matters in classic gang roleplay",
+  "en_oneliner": "The article explores how housing gives gang roleplay a sense of belonging and a narrative anchor that steadies stories beyond turf and conflict."
+ },
+ "https://dev.to/bananafestdestiny/can-you-charge-for-an-html5-game-on-itchio-not-at-the-door-three-ways-round-it-48dm": {
+  "zh_title": "itch.io 的 HTML5 游戏能收费吗？门口不行，但有三种绕法",
+  "zh_oneliner": "作者梳理 itch.io 浏览器游戏只能接受捐赠的限制，并给出三种变通的收费思路供独立开发者参考。",
+  "en_title": "Can you charge for an HTML5 game on itch.io? Not at the door. Three ways round it",
+  "en_oneliner": "The author outlines itch.io's donation-only limit for browser games and offers three workaround approaches to charging that indie developers can consider."
+ },
+ "https://dev.to/ben_sivan_94f68a633875c91/arcade-deterministic-60-hz-2d-game-simulation-and-fuzzable-arc-replays-19jd": {
+  "zh_title": "arcade：确定性的 60 Hz 2D 游戏模拟与可模糊测试的 .arc 回放",
+  "zh_oneliner": "该项目用确定性模拟与可回放记录，解决 2D 游戏逐帧复现 bug 和无头自动验证困难的问题。",
+  "en_title": "arcade: Deterministic 60 Hz 2D Game Simulation and Fuzzable .arc Replays",
+  "en_oneliner": "The project uses deterministic simulation and replay records to tackle frame-exact bug reproduction and headless automated verification in 2D games."
+ },
+ "https://dev.to/liukaizhi/unrealmodframework-building-a-contract-first-modding-framework-for-unreal-engine-games-3f1j": {
+  "zh_title": "UnrealModFramework：为 Unreal Engine 游戏构建契约优先的 Mod 框架",
+  "zh_oneliner": "文章介绍如何通过清晰的契约边界，让已上线的 Unreal Engine 游戏安全地向社区开放 Mod 创作。",
+  "en_title": "UnrealModFramework: Building a Contract-First Modding Framework for Unreal Engine Games",
+  "en_oneliner": "The article shows how clear contract boundaries let a live Unreal Engine game open up safely to community mod creation."
  }
 }
