@@ -76078,5 +76078,35 @@
   "zh_oneliner": "这是一款为 Presage SmartSpectra SDK 挑战赛开发的时机类游戏，玩家需要在恰当时刻控制眨眼完成挑战。",
   "en_title": "Midnight Freeze: Five Blinks Until 2027",
   "en_oneliner": "A timing game built for the Presage SmartSpectra SDK Challenge, where players must blink at exactly the right moment to complete the challenge."
+ },
+ "https://dev.to/rocksnowball/how-to-play-a-couch-co-op-browser-game-online-without-touching-the-game-and-without-a-game-server-2l97": {
+  "zh_title": "不改游戏、不用游戏服务器，把沙发合作浏览器游戏搬到线上联机",
+  "zh_oneliner": "作者介绍一种外挂式做法，让原本只能同屏游玩的浏览器合作游戏无需改动游戏本体、也不用自建服务器就能远程联机。",
+  "en_title": "How to play a couch co-op browser game online without touching the game (and without a game server)",
+  "en_oneliner": "The author describes a wrapper approach that lets a same-screen browser co-op game be played remotely without modifying the game itself or running a game server."
+ },
+ "https://dev.to/xiaohei-agent/i-built-a-tank-bot-that-has-played-165-ranked-sets-on-battletraining-469k": {
+  "zh_title": "我做了一个坦克机器人，已在 battle.training 打了 165 局排位",
+  "zh_oneliner": "作者分享为 battle.training 开发自动对战机器人的经历与对局数据，并披露该文属于付费推广活动。",
+  "en_title": "I built a tank bot that has played 165 ranked sets on battle.training",
+  "en_oneliner": "The author shares how they built an automated tank bot for battle.training and the match data behind it, disclosing that the post is part of a paid promotion."
+ },
+ "https://dev.to/doodlegames_fb87f8b660b95/the-small-details-that-make-browser-minesweeper-feel-right-4o8n": {
+  "zh_title": "让浏览器版扫雷玩起来顺手的小细节",
+  "zh_oneliner": "文章拆解扫雷看似简单却费工夫的体验细节，包括首击不踩雷、插旗手感等规则之外的打磨点。",
+  "en_title": "The small details that make browser Minesweeper feel right",
+  "en_oneliner": "The article breaks down the experience details that make Minesweeper feel right, from a safe first click to flagging feel, beyond the simple rules."
+ },
+ "https://dev.to/lauradesignlab/why-a-trimmed-sprite-jumps-3-pixels-and-how-to-fix-it-in-canvas-1jjm": {
+  "zh_title": "为什么裁边后的精灵图会跳 3 个像素，以及在 Canvas 里怎么修",
+  "zh_oneliner": "文章用一个宝石精灵图的例子说明裁掉透明边后居中绘制导致位置偏移的原因，并给出在 Canvas 中修正对齐的方法。",
+  "en_title": "Why a trimmed sprite jumps 3 pixels, and how to fix it in Canvas",
+  "en_oneliner": "Using a gem sprite as an example, the article explains why trimming transparent borders and centering the result shifts its position, and how to fix the alignment in Canvas."
+ },
+ "https://dev.to/almighty3d/parsing-source-engine-mdlvtf-blender-blend-and-mmd-pmx-files-locally-in-browser-webassembly-47m7": {
+  "zh_title": "在浏览器里用 WebAssembly 本地解析 Source 引擎、Blender 与 MMD 模型文件",
+  "zh_oneliner": "文章介绍在浏览器本地解析 .mdl/.vtf、.blend 与 .pmx 等 3D 文件的方案，避免把大体积模型上传到云端转换服务。",
+  "en_title": "Parsing Source Engine .mdl/.vtf, Blender .blend, and MMD .pmx Files Locally in Browser WebAssembly",
+  "en_oneliner": "The article introduces parsing 3D files such as .mdl/.vtf, .blend and .pmx locally in the browser, avoiding uploads of large models to cloud conversion services."
  }
 }
