@@ -77752,5 +77752,47 @@
   "zh_oneliner": "为 Garry's Mod、军团要塞 2、半条命 2 等 Source 游戏做网页工具时绕不开 .vtf 纹理格式，作者给出了一套纯 TypeScript 的读写实现。",
   "en_title": "Reading & Writing Valve Source Engine .VTF Textures (v7.0-7.5 + DXT1/DXT5) in Pure TypeScript Without VTFLib",
   "en_oneliner": "Anyone building web tools for Source games like Garry's Mod, Team Fortress 2 or Half-Life 2 hits the .vtf texture format fast, and this post offers a pure TypeScript implementation for reading and writing it."
+ },
+ "https://indienova.com/indie-game-development/liangxie-beginners-guide-to-godot-and-gdscript-part-17": {
+  "zh_title": "Godot 4 入门教程：匿名函数&信号、匹配&while 循环",
+  "zh_oneliner": "这篇 Godot 4 与 GDScript 入门教程用示例讲解匿名函数、信号、match 匹配和 while 循环的用法。",
+  "en_title": "Godot 4 Beginner Tutorial: Anonymous Functions and Signals, Match and While Loops",
+  "en_oneliner": "This Godot 4 and GDScript beginner tutorial uses examples to explain anonymous functions, signals, match statements, and while loops."
+ },
+ "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential": {
+  "zh_title": "《塞尔达传说》制作人青沼英二称 Switch 2 仍有大量未开发的潜力",
+  "zh_oneliner": "青沼英二谈到任天堂仍在思考如何进一步发挥 Switch 2 的硬件能力，这对关注新主机性能上限的开发者值得留意。",
+  "en_title": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
+  "en_oneliner": "Eiji Aonuma says Nintendo is still thinking about how to further leverage the Switch 2 hardware, a useful signal for developers watching the console's performance ceiling."
+ },
+ "https://dev.to/isleestudio/my-browser-games-soundtrack-is-brahms-lullaby-as-a-list-of-numbers-213d": {
+  "zh_title": "我把勃拉姆斯《摇篮曲》做成一串数字，当作浏览器游戏的配乐",
+  "zh_oneliner": "作者分享小游戏 Sleep Till 7 的做法，玩家要在整点迎战接连来袭的 Boss，而配乐则由数字序列编码的摇篮曲构成。",
+  "en_title": "My browser game's soundtrack is Brahms' Lullaby as a list of numbers",
+  "en_oneliner": "The developer shares how Sleep Till 7 pits players against hourly bosses while its soundtrack encodes Brahms' Lullaby as a sequence of numbers."
+ },
+ "https://dev.to/codingbootcampguides/a-pathfinding-in-javascript-draw-walls-and-watch-it-search-6f0": {
+  "zh_title": "JavaScript 中的 A* 寻路：画上墙壁，看它如何自己找路",
+  "zh_oneliner": "这篇教程演示敌人如何绕过墙壁追踪玩家，并拆解 A* 算法在游戏寻路中的实际工作方式。",
+  "en_title": "A* Pathfinding in JavaScript: Draw Walls and Watch It Search",
+  "en_oneliner": "This tutorial shows how enemies route around walls to reach the player and breaks down how the A* algorithm works in game pathfinding."
+ },
+ "https://dev.to/egiesem99/membedah-game-nyelip-threejs-webgl-cloudflare-dan-jawaban-jujur-soal-ai-1l5i": {
+  "zh_title": "拆解《Nyelip!》：Three.js、WebGL、Cloudflare 与对 AI 的坦诚回答",
+  "zh_oneliner": "作者复盘一款在雅加达堵车场景中穿行的 3D 浏览器游戏，谈其技术选型以及开发中如何看待 AI 的作用。",
+  "en_title": "Breaking Down Nyelip!: Three.js, WebGL, Cloudflare, and Honest Answers About AI",
+  "en_oneliner": "The developer reflects on a 3D browser game about weaving through Jakarta traffic, covering its tech choices and an honest take on AI's role in development."
+ },
+ "https://dev.to/xiaomangdev/capturing-unity-boss-fights-without-losing-the-hud-in-the-fog-4b60": {
+  "zh_title": "拍摄 Unity Boss 战截图时，如何不让 HUD 被雾效吞掉",
+  "zh_oneliner": "作者在重做 Steam 页面截图时发现雾效会洗掉 Boss 的血条与倒计时，并分享保住 HUD 可读性的处理办法。",
+  "en_title": "Capturing Unity boss fights without losing the HUD in the fog",
+  "en_oneliner": "While rebuilding Steam page screenshots, the developer found fog washing out the boss health bar and countdown, and shares how to keep the HUD readable."
+ },
+ "https://dev.to/lumiogames/gpt-ada-vs-claude-opus-56-benchmarks-voyager-access-limits-and-what-stands-out-for-game-devs-5di0": {
+  "zh_title": "GPT-Ada 对比 Claude Opus 5.6：基准测试、Voyager 访问限制与对游戏开发者的看点",
+  "zh_oneliner": "文章对比 OpenAI 与 Anthropic 同日发布的两款模型，从性能表现和访问门槛角度分析它们对游戏开发的实际影响。",
+  "en_title": "GPT-Ada vs Claude Opus 5.6: Benchmarks, Voyager Access Limits, and What Stands Out for Game Devs",
+  "en_oneliner": "This comparison weighs same-day model releases from OpenAI and Anthropic by performance and access limits, focusing on what matters for game development."
  }
 }
