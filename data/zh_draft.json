@@ -77512,5 +77512,35 @@
   "zh_oneliner": "儿童搜索引擎 Suchpanda 迁到独立域名后，扩展为可搜索、阅读、手工和游玩的德语儿童站点，且不投放广告、不要求注册账号。",
   "en_title": "What's new on Suchpanda: games, comics and more for kids, without ads or accounts",
   "en_oneliner": "After moving to its own domain, the Suchpanda kids' search engine has grown into a German-language place to search, read, craft, and play, with no ads and no user accounts."
+ },
+ "https://dev.to/astromc/writing-clear-server-rules-before-a-minecraft-network-opens-25lj": {
+  "zh_title": "Minecraft 服务器网络开服前，先写清服务器规则",
+  "zh_oneliner": "社区成形前先立好简短易读的规则，能让玩家清楚预期，也让管理团队处理纠纷时有据可依。",
+  "en_title": "Writing clear server rules before a Minecraft network opens",
+  "en_oneliner": "Setting short, readable rules before a community forms tells players what to expect and gives staff a fair basis for decisions."
+ },
+ "https://dev.to/armedrz/rotations-in-a-redzone-moving-early-when-the-active-zone-changes-48h6": {
+  "zh_title": "红区模式中的转移：活动区域变化时提前移动",
+  "zh_oneliner": "红区模式里活动区域决定交战位置，区域移动或收缩时提前转移的时机往往比枪法更关键。",
+  "en_title": "Rotations in a redzone: moving early when the active zone changes",
+  "en_oneliner": "In a redzone mode the active area decides where fights happen, and rotating early when it moves or shrinks often matters more than raw aim."
+ },
+ "https://dev.to/slickrp/consequences-that-carry-forward-planning-long-stories-in-classic-gang-rp-1km": {
+  "zh_title": "让后果延续下去：经典帮派 RP 的长线故事规划",
+  "zh_oneliner": "经典帮派角色扮演最怕冲突下线即重置，让行动后果跨场景延续，玩家的抉择才真正有分量。",
+  "en_title": "Consequences that carry forward: planning long stories in classic gang RP",
+  "en_oneliner": "Classic gang roleplay works best when consequences last beyond a single scene, so player decisions keep their weight instead of resetting at logoff."
+ },
+ "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN": {
+  "zh_title": "Hidden Palace 圣诞 2026：从未曝光的游戏资料",
+  "zh_oneliner": "Hidden Palace 在圣诞档期放出一批此前从未公开过的游戏相关资料，值得关注游戏保存与未发行内容的人一看。",
+  "en_title": "News/Merry Christmas 2026! NEVER SEEN",
+  "en_oneliner": "Hidden Palace has released a batch of previously unseen game material for Christmas 2026, of interest to anyone following game preservation and unreleased content."
+ },
+ "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update": {
+  "zh_title": "《指环王》将进入 Fortnite 下一次更新",
+  "zh_oneliner": "Fortnite 宣布与《指环王》联动，继《猎杀咕噜》首支预告后，这次跨界把中土世界带进大逃杀。",
+  "en_title": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
+  "en_oneliner": "Fortnite has announced a Lord of the Rings crossover for its next update, bringing Middle-earth into the battle royale."
  }
 }
