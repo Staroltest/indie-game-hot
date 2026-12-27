@@ -77932,5 +77932,53 @@
   "zh_oneliner": "Duomika 复盘其 AI Game Jam 遭住宅代理机器人刷赞攻击的经过，并分享用 HMAC 签名在不做限流的情况下堵住刷票的修复方案。",
   "en_title": "How a Residential Proxy Bot Sent 576 Fake Likes to Our $100 AI Game Jam (And Our Zero-Rate-Limit HMAC Fix)",
   "en_oneliner": "Duomika reviews how a residential proxy bot flooded its AI Game Jam with fake likes, and shares an HMAC-signing fix that stops vote manipulation without rate limiting."
+ },
+ "https://dev.to/pranta/my-snake-game-hit-50000-downloads-the-bot-is-still-my-most-loyal-player-32h0": {
+  "zh_title": "我的贪吃蛇游戏下载量破 5 万，最忠诚的玩家仍是机器人",
+  "zh_oneliner": "作者复盘一款贪吃蛇游戏持续迭代联机对战、锦标赛与回放功能后下载量突破五万的经历，坦言机器人仍是最稳定的玩家来源。",
+  "en_title": "My Snake Game Hit 50,000 Downloads. The Bot Is Still My Most Loyal Player.",
+  "en_oneliner": "A developer looks back on growing a Snake game with online multiplayer, tournaments and replays past 50,000 downloads, admitting the bot remains its most reliable player."
+ },
+ "https://dev.to/0xgollum/i-gave-my-puzzle-bottles-faces-and-they-watch-your-finger-14g1": {
+  "zh_title": "我给益智游戏的瓶子安上了脸，它们会盯着你的手指",
+  "zh_oneliner": "一款倒水排序益智游戏给瓶子加上会追随手指移动的眼睛，用拟人化表情为熟悉的玩法增添趣味与反馈感。",
+  "en_title": "I gave my puzzle bottles faces, and they watch your finger",
+  "en_oneliner": "A color-sorting puzzle gives its bottles eyes that follow your finger, using personified expressions to add charm and feedback to a familiar formula."
+ },
+ "https://dev.to/pranta/my-snake-game-made-104-from-ads-in-a-month-first-i-had-to-follow-my-own-advice-2km7": {
+  "zh_title": "我的贪吃蛇游戏靠广告月入 104 美元，前提是先践行自己的建议",
+  "zh_oneliner": "作者分享贪吃蛇游戏按自己此前总结的广告展示原则调整后，广告月收入提升至 104 美元的实测复盘。",
+  "en_title": "My Snake Game Made $104 From Ads in a Month. First I Had to Follow My Own Advice.",
+  "en_oneliner": "A developer shares how applying their own earlier advice on ad placement lifted a Snake game's monthly ad revenue to $104."
+ },
+ "https://www.blendernation.com/2026/12/27/orthographic-plotter-match-blender-cameras-to-isometric-and-technical-drawings": {
+  "zh_title": "Orthographic Plotter：让 Blender 相机对齐等距与技术图纸",
+  "zh_oneliner": "Mark Kingsnorth 推出的 Blender 插件可将正交相机与等距、二等角或三等角图纸对齐，方便按技术绘图视角构图渲染。",
+  "en_title": "Orthographic Plotter: Match Blender Cameras to Isometric and Technical Drawings",
+  "en_oneliner": "Mark Kingsnorth's Blender add-on aligns an orthographic camera to isometric, dimetric or trimetric drawings for technical-illustration style renders."
+ },
+ "https://www.blendernation.com/2026/12/27/fdmfier-make-your-blender-models-look-3d-printed": {
+  "zh_title": "FDMfier：让 Blender 模型呈现 3D 打印效果",
+  "zh_oneliner": "免费开源的 Blender 插件 FDMfier 用真实几何结构还原 FDM 熔融沉积 3D 打印的层纹外观，适合做打印质感的模型展示。",
+  "en_title": "FDMfier – Make your Blender models look 3D printed",
+  "en_oneliner": "FDMfier is a free, open-source Blender add-on that recreates the layered look of FDM 3D prints with real geometry for print-style model showcases."
+ },
+ "https://dev.to/mammaadtehseen/one-ai-agent-wrote-the-tests-junie-wrote-the-game-4b1g": {
+  "zh_title": "一个 AI 智能体写测试，Junie 写游戏",
+  "zh_oneliner": "作者分享在 Cloud9 与 JetBrains 黑客松中用不同 AI 工具分工开发展会小游戏 Draft Duel 的工作流，一方负责测试、一方负责游戏本体。",
+  "en_title": "One AI agent wrote the tests. Junie wrote the game.",
+  "en_oneliner": "A developer shares a hackathon workflow for the event-booth game Draft Duel, splitting work between AI tools so one wrote the tests and Junie wrote the game."
+ },
+ "https://dev.to/cero_notes/the-2d-game-art-i-buy-instead-of-drawing-and-why-it-saves-a-jam-h0m": {
+  "zh_title": "我宁愿购买也不自己画的 2D 游戏美术，以及它为何能救一场 Game Jam",
+  "zh_oneliner": "作者认为 Game Jam 最容易拖垮进度的往往不是代码而是美术，分享购买现成 2D 素材替代手绘动画、图块集与界面以保住开发节奏的经验。",
+  "en_title": "the 2d game art i buy instead of drawing, and why it saves a jam",
+  "en_oneliner": "A jam developer argues art, not code, is what usually kills a jam project, and explains how buying ready-made 2D assets keeps the schedule alive."
+ },
+ "https://dev.to/circuittrace/save-the-shuffle-not-just-the-board-resuming-a-card-game-exactly-in-godot-4-4n8a": {
+  "zh_title": "保存洗牌结果而不仅是棋盘：在 Godot 4 中精确恢复卡牌游戏",
+  "zh_oneliner": "作者为 Android 棋盘竞速游戏 Tumblepawns 设计存档方案，保存牌堆洗牌顺序以便玩家中断后能精确恢复对局进度。",
+  "en_title": "Save the shuffle, not just the board: resuming a card game exactly in Godot 4",
+  "en_oneliner": "A Godot 4 developer shows how saving the shuffled deck order, not just the board, lets players resume a card-driven board game exactly where they left off."
  }
 }
