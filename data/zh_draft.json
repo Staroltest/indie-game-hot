@@ -77638,5 +77638,29 @@
   "zh_oneliner": "开发者把南美民间传说 El Silbón 做成恐怖小游戏，用摄像头监测胸口起伏判断玩家是否屏息，哨声越远反而意味着它已站在身旁。",
   "en_title": "When He Sounds Far, a ghost game you get through by holding your breath",
   "en_oneliner": "A developer turned the South American folktale of El Silbón into a horror game that uses your webcam to detect chest movement, where a distant whistle means he is already standing beside you."
+ },
+ "https://dev.to/almighty3d/macdewu-liao-insutorubu-yao-stlglbkarapepakurahutozhan-kai-tu-pdfto-li-tihui-karakokohuoriayong-trpgju-wozuo-rufang-fa-1h24": {
+  "zh_title": "Mac 免费免安装：从 STL/GLB 生成纸模型展开图 PDF，并用立绘制作 Cocofolia 用 TRPG 棋子",
+  "zh_oneliner": "介绍在 Mac 上免安装把 3D 模型展开成可打印纸模型、再用角色立绘做 TRPG 棋子的方法，绕开 Windows 专属工具与付费软件的限制。",
+  "en_title": "Free on Mac, No Install: Papercraft Net PDFs from STL/GLB and TRPG Tokens from Character Art for Cocofolia",
+  "en_oneliner": "How to unfold 3D models into printable papercraft and turn character art into TRPG tokens on a Mac without installs, sidestepping Windows-only tools and paid apps."
+ },
+ "https://dev.to/almighty3d/ilreoseuteu-han-jangeuro-umjigineun-beotyubeo-vrmmmd-3d-model-mandeulgi-oeju-vroid-ai-jejag-biyong-bigyo-1889": {
+  "zh_title": "用一张插画做能动的 VTuber VRM·MMD 3D 模型：外包、VRoid 与 AI 制作成本对比",
+  "zh_oneliner": "对比四种把角色插画变成可直播、可跳 MMD 的 3D 模型的做法，从成本、耗时到绑骨与表情支持逐项拆解。",
+  "en_title": "Turning One Illustration into a Moving VTuber VRM/MMD 3D Model: Outsourcing, VRoid and AI Costs Compared",
+  "en_oneliner": "Four ways to turn character art into a stream-ready, MMD-ready 3D model, compared on cost, turnaround, rigging and facial-expression support."
+ },
+ "https://dev.to/almighty3d/zhang-cha-hua-zhuan-neng-dong-de-vrm-mmd-3d-jiao-se-mo-xing-wei-tuo-vroid-tripo-yu-almighty-fei-yong-he-liu-cheng-bi-jiao-2064": {
+  "zh_title": "一张插画转能动的 VRM / MMD 3D 角色模型：委托、VRoid、Tripo 与 Almighty 费用和流程对比",
+  "zh_oneliner": "面向已有立绘的创作者，对比四种把 2D 角色做成能眨眼对嘴的 VRM/PMX 模型的实际路线、费用与限制。",
+  "en_title": "Turning One Illustration into a Moving VRM / MMD 3D Character Model: Commission, VRoid, Tripo and Almighty Compared on Cost and Workflow",
+  "en_oneliner": "For creators who already have character art, four practical routes to a blink-and-lip-sync-ready VRM/PMX model, compared on cost, time and limits."
+ },
+ "https://dev.to/almighty3d/pure-typescript-11-tabletop-rpg-paper-miniature-pdfs-pop-out-vtt-tokens-in-the-browser-4ho5": {
+  "zh_title": "纯 TypeScript 在浏览器里生成 1:1 桌面 RPG 纸质小人 PDF 与立体 VTT 棋子",
+  "zh_oneliner": "面向线上线下混合开团的 TRPG 玩家，介绍在浏览器里同时生成实寸纸质小人与虚拟桌面棋子的做法。",
+  "en_title": "Pure TypeScript 1:1 Tabletop RPG Paper Miniature PDFs & Pop-Out VTT Tokens in the Browser",
+  "en_oneliner": "For hybrid tabletop RPG groups, generating true-scale paper miniatures and virtual-tabletop tokens side by side in the browser."
  }
 }
