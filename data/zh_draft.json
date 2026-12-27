@@ -77866,5 +77866,17 @@
   "zh_oneliner": "开发者推出一款免下载的网页中国象棋平台，桌面与手机都能直接在浏览器中与 Pikafish 引擎对弈。",
   "en_title": "Introducing SA Chinese Chess: free Xiangqi against Pikafish AI in your browser",
   "en_oneliner": "A developer has launched a no-download web Xiangqi platform where players can face the Pikafish engine right in the browser on desktop and mobile."
+ },
+ "https://dev.to/perrinyong/performance-optimization-controlling-cost-frequency-scope-28kh": {
+  "zh_title": "性能优化：控制开销的频率与范围",
+  "zh_oneliner": "从开销发生的频率、时机与影响范围三方面拆解性能优化，帮助开发者先定位真正值得优化的热点。",
+  "en_title": "Performance Optimization: Controlling Cost Frequency & Scope",
+  "en_oneliner": "A breakdown of performance optimization through how often costs occur, when they occur, and how far they reach, helping developers find the hotspots actually worth fixing."
+ },
+ "https://dev.to/austinbloxgames/building-a-zero-floor-sky-cannon-obby-in-roblox-arcs-terrain-and-live-configservice-events-5g90": {
+  "zh_title": "在 Roblox 中打造零地板天空大炮障碍关：抛物线、地形与实时 ConfigService 事件",
+  "zh_oneliner": "分享一款没有地面、靠天空大炮弹道衔接的 Roblox 障碍关设计，以及地形搭建与实时配置事件的实作经验。",
+  "en_title": "Building a Zero-Floor Sky Cannon Obby in Roblox: Arcs, Terrain, and Live ConfigService Events",
+  "en_oneliner": "How a floorless Roblox obby links floating sky cannons with ballistic arcs, covering terrain building and live ConfigService events in practice."
  }
 }
