@@ -77704,5 +77704,11 @@
   "zh_oneliner": "2026 中国移动校园电竞联赛年度总决赛在南京收官，七大赛项吸引线上线下超千万观众参与。",
   "en_title": "The 2026 China Mobile campus esports league finals and esports carnival night conclude in Nanjing",
   "en_oneliner": "The 2026 China Mobile campus esports league finals wrapped up in Nanjing across seven events with over ten million online and offline viewers."
+ },
+ "https://dev.to/almighty3d/4-ferramentas-gratuitas-em-typescript-no-navegador-para-criadores-emotes-twitchdiscord-28px-f79": {
+  "zh_title": "面向创作者的 4 款免费 TypeScript 浏览器工具：28px Twitch/Discord 表情、1:1 RPG 缩略图、亚克力立牌与拼豆",
+  "zh_oneliner": "作者开源了四款纯 TypeScript、MIT 许可的浏览器工具，可在本地处理表情缩放、RPG 缩略图、亚克力立牌和拼豆图纸，无需把图片上传到外部服务器。",
+  "en_title": "4 Ferramentas Gratuitas em TypeScript no Navegador para Criadores: Emotes Twitch/Discord 28px, Miniaturas RPG 1:1, Standees Acrílicos e Beads",
+  "en_oneliner": "The author open-sourced four pure TypeScript, MIT-licensed browser tools for resizing emotes, making RPG thumbnails, acrylic standees and bead patterns locally, with no need to upload images to an external server."
  }
 }
