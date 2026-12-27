@@ -77854,5 +77854,17 @@
   "zh_oneliner": "文章分享在浏览器中转换 Minecraft 皮肤与世界存档的做法，处理小尺寸皮肤贴图在 3D 引擎中发糊、以及 Java 版与基岩版存档互转等难题。",
   "en_title": "Building Browser-Native Minecraft Skin-to-3D/VRM/STL and Java-Bedrock World Converters",
   "en_oneliner": "The post shares how to convert Minecraft skins and world saves in the browser, tackling tiny skin textures turning blurry in 3D engines and Java-to-Bedrock save conversion."
+ },
+ "https://dev.to/quickrouter/sandboxing-localizing-1117-interactive-html5-games-60fps-gsap-motion-slide-decks-in-nextjs-2dgf": {
+  "zh_title": "在 Next.js 中沙箱化并本地化 1,117 款互动 HTML5 游戏，兼顾 60fps GSAP 动效与幻灯片",
+  "zh_oneliner": "作者分享把上千款可再创作的 HTML5 游戏、Three.js 场景与互动幻灯片安全嵌入 Next.js 应用时，在隔离运行、本地化和流畅动效上的工程取舍。",
+  "en_title": "Sandboxing & Localizing 1,117 Interactive HTML5 Games, 60fps GSAP Motion & Slide Decks in Next.js",
+  "en_oneliner": "The author shares the engineering trade-offs in safely embedding over a thousand remixable HTML5 games, Three.js scenes and interactive slide decks in a Next.js app, covering isolation, localization and smooth motion."
+ },
+ "https://dev.to/sachess/introducing-sa-chinese-chess-free-xiangqi-against-pikafish-ai-in-your-browser-98c": {
+  "zh_title": "SA Chinese Chess 发布：浏览器里免费与 Pikafish AI 对弈中国象棋",
+  "zh_oneliner": "开发者推出一款免下载的网页中国象棋平台，桌面与手机都能直接在浏览器中与 Pikafish 引擎对弈。",
+  "en_title": "Introducing SA Chinese Chess: free Xiangqi against Pikafish AI in your browser",
+  "en_oneliner": "A developer has launched a no-download web Xiangqi platform where players can face the Pikafish engine right in the browser on desktop and mobile."
  }
 }
