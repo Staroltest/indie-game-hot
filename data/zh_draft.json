@@ -77794,5 +77794,17 @@
   "zh_oneliner": "文章对比 OpenAI 与 Anthropic 同日发布的两款模型，从性能表现和访问门槛角度分析它们对游戏开发的实际影响。",
   "en_title": "GPT-Ada vs Claude Opus 5.6: Benchmarks, Voyager Access Limits, and What Stands Out for Game Devs",
   "en_oneliner": "This comparison weighs same-day model releases from OpenAI and Anthropic by performance and access limits, focusing on what matters for game development."
+ },
+ "https://dev.to/anand_krishnan_m_j/timing-a-3d-chess-capture-in-react-three-fiber-567m": {
+  "zh_title": "在 React Three Fiber 中为 3D 国际象棋吃子动画对时",
+  "zh_oneliner": "作者以吃过路兵为例，拆分攻击起点、打击落点与最终落点，并用动画片段的比例来同步棋盘节奏与命中时机。",
+  "en_title": "Timing a 3D chess capture in React Three Fiber",
+  "en_oneliner": "Using en passant as an example, the author separates the attack origin, contact point, and final destination, syncing board timing and the hit moment by animation-clip fraction."
+ },
+ "https://dev.to/almirgames/how-i-built-an-html5-arcade-game-where-your-only-enemy-is-your-own-past-1cfo": {
+  "zh_title": "我如何做了一款只能躲开自己过往轨迹的 HTML5 街机游戏",
+  "zh_oneliner": "作者不用随机敌人或 AI，而是逐帧记录每轮六秒的位置与角度，让过往的自己变成下一轮要躲开的幽灵障碍。",
+  "en_title": "How I Built an HTML5 Arcade Game Where Your Only Enemy Is Your Own Past",
+  "en_oneliner": "Instead of random enemies or AI, the author records position and angle every frame of each six-second round, turning past runs into ghost obstacles to dodge in the next round."
  }
 }
