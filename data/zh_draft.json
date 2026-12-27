@@ -77554,5 +77554,41 @@
   "zh_oneliner": "文章以游戏兑换码为例，讨论如何把过期时间作为核心字段来建模，处理那些生命周期只有几天的易逝内容。",
   "en_title": "Expiry as a First-Class Field: Data Modeling for Perishable Content",
   "en_oneliner": "Using game redemption codes as an example, this post explores modeling expiry as a core field for perishable content that may only live for a few days."
+ },
+ "https://www.gcores.com/articles/224049": {
+  "zh_title": "《碧蓝航线》2026港区冬日快闪圆满收官，线上活动迎新年",
+  "zh_oneliner": "碧蓝航线冬日快闪在上海与广州两站办完，线下见面与年末线上版本一起为新年造势，给做线下运营的团队一个活动节奏参考。",
+  "en_title": "Azur Lane's 2026 Winter Pop-Up Wraps Up With Online New Year Events",
+  "en_oneliner": "Azur Lane's winter pop-up finished its Shanghai and Guangzhou stops, pairing in-person meetups with year-end in-game content to build New Year momentum, a useful pacing reference for teams running offline events."
+ },
+ "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news": {
+  "zh_title": "洛克人团队希望以“许多好消息”庆祝系列40周年",
+  "zh_oneliner": "Capcom正为2027年洛克人40周年预热，除新作Dual Override外，团队暗示还会公布更多消息。",
+  "en_title": "Mega Man Team Hopes To Celebrate Series' 40th Anniversary With \"Lots Of Good News\"",
+  "en_oneliner": "Capcom is warming up for Mega Man's 40th anniversary in 2027, and beyond the new entry Dual Override the team hints that more announcements are coming."
+ },
+ "https://dev.to/super_lewis/apis-de-generacion-3d-en-la-nube-2026-seed3d-30-vs-hunyuan-3d-36-vs-tripo-para-glb-usdz-e-5hbg": {
+  "zh_title": "云端3D生成API对比（2026）：Seed3D 3.0、混元3D 3.6与Tripo的GLB、USDZ与3D打印STL表现",
+  "zh_oneliner": "文章对比三家云端图生3D服务的网格质量与导出格式，指出带地面阴影的实拍图容易让模型底座变形，选型前要先处理输入图。",
+  "en_title": "Cloud 3D Generation APIs (2026): Seed3D 3.0 vs Hunyuan 3D 3.6 vs Tripo for GLB, USDZ and 3D-Print STL",
+  "en_oneliner": "This comparison weighs three cloud image-to-3D services on mesh quality and export formats, warning that photos with floor shadows easily warp a model's base, so input images need cleanup before choosing a provider."
+ },
+ "https://dev.to/super_lewis/cloud-3d-mesh-apis-benchmarked-routing-seed3d-30-hunyuan-3d-36-tripo-for-glb-usdz-3d-print-48a2": {
+  "zh_title": "云端3D网格API实测：Seed3D 3.0、混元3D 3.6与Tripo在GLB、USDZ和3D打印STL上的分工",
+  "zh_oneliner": "实测指出单图生3D常败在输入图上，不透明JPEG的地面阴影会污染网格，作者按用途给三家服务做了路由建议。",
+  "en_title": "Cloud 3D Mesh APIs Benchmarked: Routing Seed3D 3.0, Hunyuan 3D 3.6 & Tripo for GLB, USDZ & 3D-Print STL ($0.14+)",
+  "en_oneliner": "Benchmarking shows single-image 3D often fails on the input image itself, since floor shadows in opaque JPEGs pollute the mesh, and the author routes each of the three services to the jobs it handles best."
+ },
+ "https://dev.to/k_ki/designing-a-fair-puzzle-competition-30-levels-top-10-win-real-prizes-22ep": {
+  "zh_title": "设计一场公平的益智竞赛：30关闯关，前10名赢真实奖品",
+  "zh_oneliner": "浏览器连星益智游戏One Earth, One Sky的作者复盘竞赛设计，聊如何让关卡难度与奖品排名对普通玩家也公平。",
+  "en_title": "Designing a fair puzzle competition: 30 levels, top 10 win real prizes",
+  "en_oneliner": "The maker of browser star-connecting puzzler One Earth, One Sky looks back on designing its competition so level difficulty and prize rankings stay fair for ordinary players."
+ },
+ "https://dev.to/strangersphone/show-dev-what-a-keypad-taught-me-about-building-a-browser-mystery-8al": {
+  "zh_title": "一个数字键盘教我的事：做浏览器解谜游戏的界面取舍",
+  "zh_oneliner": "Stranger's Phone作者复盘小屏幕排版，关键修复是调整线索与键盘的出现顺序，避免玩家在短屏上来回滚动找信息。",
+  "en_title": "Show DEV: What a keypad taught me about building a browser mystery",
+  "en_oneliner": "The maker of Stranger's Phone revisits small-screen layout, where the key fix was reordering clue and keypad so players on short screens stop scrolling back and forth for information."
  }
 }
