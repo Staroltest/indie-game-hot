@@ -77884,5 +77884,53 @@
   "zh_oneliner": "文章介绍用离线 CSV 对比工具，在浏览器 3D 驾驶游戏中以一致条件量化比较不同车辆的操控表现。",
   "en_title": "How to Compare Car Handling Fairly in a Browser 3D Driving Game (With an Offline CSV Comparator)",
   "en_oneliner": "The article shows how to use an offline CSV comparator to quantitatively compare vehicle handling in a browser 3D driving game under consistent conditions."
+ },
+ "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026": {
+  "zh_title": "RPS 2026 圣诞彩包第三期",
+  "zh_oneliner": "RPS 圣诞季专题来到第三期，延续其节日特辑传统，为玩家盘点和推荐值得一玩的游戏。",
+  "en_title": "The third RPS Christmas Cracker 2026",
+  "en_oneliner": "The third instalment of RPS's Christmas season special continues its holiday tradition of rounding up and recommending games worth playing."
+ },
+ "https://www.gcores.com/videos/224067": {
+  "zh_title": "《科隆在场》先导预告：大环境变了，好游戏该怎么做？",
+  "zh_oneliner": "机核纪录片先导预告走进科隆游戏展，采访多家海内外研发团队，探讨裁员与工作室关停频发之下好游戏该如何做。",
+  "en_title": "\"Present at Cologne\" teaser: as the industry shifts, how should good games be made?",
+  "en_oneliner": "A teaser for Gcores' documentary visits gamescom in Cologne to interview development teams from China and abroad on how to make good games amid frequent layoffs and studio closures."
+ },
+ "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026": {
+  "zh_title": "本以为《只狼》无人能及，但《鬼武者：剑之道》堪称完美的最终 Boss 战让我念念不忘",
+  "zh_oneliner": "Eurogamer 年度回顾专栏盛赞《鬼武者：剑之道》的最终 Boss 战，称其设计水准甚至超越了作者心中一直以来的标杆《只狼》。",
+  "en_title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+  "en_oneliner": "Eurogamer's year-in-review column praises the final boss fight in Onimusha: Way of the Sword, saying its design even surpasses Sekiro, the author's long-standing benchmark."
+ },
+ "https://dev.to/0xgollum/i-made-a-game-with-one-rule-dont-let-go-40ei": {
+  "zh_title": "我做了一款只有一条规则的游戏：别松手",
+  "zh_oneliner": "开发者分享极简玩法小游戏 HODL，玩家用手指按住并跟随屏幕上移动的物体，一旦松手游戏立刻结束。",
+  "en_title": "I made a game with one rule: don't let go",
+  "en_oneliner": "A developer shares HODL, a minimalist game where you keep your finger pressed down following a moving object on screen, and lifting it ends the game immediately."
+ },
+ "https://dev.to/cero_notes/the-tools-that-actually-survive-a-solo-game-project-mof": {
+  "zh_title": "那些真正能陪独立开发者走完一个项目的工具",
+  "zh_oneliner": "作者复盘众多小型游戏的成败，认为决定项目能否做完的往往不是才华，而是工具链是否顺手、设计是否真正落到了文件里。",
+  "en_title": "The tools that actually survive a solo game project",
+  "en_oneliner": "Looking back at many small games that shipped or were abandoned, the author argues completion usually comes down not to talent but to tooling and whether the design actually lived in a file."
+ },
+ "https://dev.to/physmatlab/postmortem-apology-we-fixed-3-checkout-bugs-that-blocked-real-buyers-72h-compensation-offer-20db": {
+  "zh_title": "复盘与致歉：我们修复了 3 个挡住真实买家的结账 Bug，并提供 72 小时补偿",
+  "zh_oneliner": "physmatlab 公开复盘结账故障，称过去 72 小时 52 次购买尝试无一成功，现已修复 3 个 Bug 并推出限时补偿方案。",
+  "en_title": "Postmortem & Apology: We Fixed 3 Checkout Bugs That Blocked Real Buyers — 72h Compensation Offer",
+  "en_oneliner": "physmatlab publicly reviews its checkout outage, saying none of 52 purchase attempts succeeded over the past 72 hours, and that three bugs are now fixed with a limited-time compensation offer."
+ },
+ "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best": {
+  "zh_title": "投票：2026 年任天堂哪款游戏的盒绘最好看？",
+  "zh_oneliner": "Nintendo Life 年终特别版盒绘对决开启投票，请玩家评选 2026 年任天堂游戏中最出色的封面设计。",
+  "en_title": "Poll: Which Nintendo 2026 Box Art Is The Best?",
+  "en_oneliner": "Nintendo Life opens a special year-end edition of its box art contest, asking readers to vote for the best Nintendo game cover design of 2026."
+ },
+ "https://dev.to/duomika/how-a-residential-proxy-bot-sent-576-fake-likes-to-our-100-ai-game-jam-and-our-zero-rate-limit-5cgd": {
+  "zh_title": "住宅代理机器人如何给我们的 100 美元 AI Game Jam 刷了 576 个假赞（以及我们零限流的 HMAC 修复）",
+  "zh_oneliner": "Duomika 复盘其 AI Game Jam 遭住宅代理机器人刷赞攻击的经过，并分享用 HMAC 签名在不做限流的情况下堵住刷票的修复方案。",
+  "en_title": "How a Residential Proxy Bot Sent 576 Fake Likes to Our $100 AI Game Jam (And Our Zero-Rate-Limit HMAC Fix)",
+  "en_oneliner": "Duomika reviews how a residential proxy bot flooded its AI Game Jam with fake likes, and shares an HMAC-signing fix that stops vote manipulation without rate limiting."
  }
 }
