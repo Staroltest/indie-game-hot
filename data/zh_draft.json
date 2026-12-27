@@ -77464,5 +77464,53 @@
   "zh_oneliner": "开发者发布 Pulse Capture v0.2.0，这款完全离线的 Windows 游戏与屏幕录制工具以纯 Rust 写成，主打零拷贝与低内存占用。",
   "en_title": "I Built a 100% Pure Rust Zero-Copy Windows Game Recorder (~25 MB RAM) — Now Live on Rustyard",
   "en_oneliner": "Pulse Capture v0.2.0 is a fully offline Windows game and screen recorder written entirely in Rust, built around zero-copy capture and low memory use."
+ },
+ "https://dev.to/oceanviewgames/planning-an-educational-game-for-2027-keep-the-player-in-mind-2nen": {
+  "zh_title": "为 2027 年规划教育游戏：始终把玩家放在心上",
+  "zh_oneliner": "教育游戏不能只盯着教学目标，规划时还要兼顾玩家的实际体验，才能让学习内容真正被玩进去。",
+  "en_title": "Planning an Educational Game for 2027: Keep the Player in Mind",
+  "en_oneliner": "An educational game should not focus only on teaching goals; planning must also account for the player's actual experience so the learning content truly lands through play."
+ },
+ "https://dev.to/oceanviewgames/testing-a-unity-upgrade-what-a-successful-build-does-not-prove-3e55": {
+  "zh_title": "测试 Unity 升级：构建成功并不能证明一切",
+  "zh_oneliner": "Unity 项目能在新版编辑器里打开、编译和运行只是起点，升级验证还要覆盖更完整的实际使用场景。",
+  "en_title": "Testing a Unity Upgrade: What a Successful Build Does Not Prove",
+  "en_oneliner": "A Unity project opening, compiling, and running in a newer editor is only the starting point; upgrade testing must cover fuller real-world usage."
+ },
+ "https://dev.to/oceanviewgames/webgl-or-native-app-which-suits-your-interactive-project-i1k": {
+  "zh_title": "WebGL 还是原生应用：哪种更适合你的互动项目？",
+  "zh_oneliner": "在 WebGL 与原生应用之间做选择前，应先想清用户会在什么设备和环境里打开这个互动项目。",
+  "en_title": "WebGL or Native App: Which Suits Your Interactive Project?",
+  "en_oneliner": "Before choosing between WebGL and a native app, work out which devices and environments people will actually use to open the interactive project."
+ },
+ "https://dev.to/oceanviewgames/games-non-developers-can-update-4j81": {
+  "zh_title": "让非开发者也能更新的游戏内容",
+  "zh_oneliner": "学习类游戏的内容量增长后，日常修正不应每次都依赖开发者，内容编辑流程需要为非技术人员留出入口。",
+  "en_title": "games-non-developers-can-update",
+  "en_oneliner": "As a learning game's content grows, routine corrections should not depend on a developer every time; the editing workflow needs an entry point for non-technical staff."
+ },
+ "https://dev.to/oceanviewgames/unity-60-lts-support-planning-the-next-move-3g01": {
+  "zh_title": "Unity 6.0 LTS 支持周期：规划下一步",
+  "zh_oneliner": "Unity 6 各版本的支持时间表应作为提前规划升级节奏的依据，而不是临近截止才仓促应对。",
+  "en_title": "Unity 6.0 LTS Support: Planning the Next Move",
+  "en_oneliner": "The Unity 6 support timetable should inform upgrade planning well in advance, rather than becoming a last-minute scramble near a deadline."
+ },
+ "https://dev.to/oceanviewgames/taking-over-an-existing-unity-project-our-first-checks-48e": {
+  "zh_title": "接手现有的 Unity 项目：我们的首轮检查",
+  "zh_oneliner": "接手已有 Unity 项目时，先建分支保护可运行的现状，再逐步打开项目做系统检查。",
+  "en_title": "Taking Over an Existing Unity Project: Our First Checks",
+  "en_oneliner": "When taking over an existing Unity project, first create a branch to protect the working state, then open the project for systematic checks."
+ },
+ "https://dev.to/oceanviewgames/mobile-game-development-in-2026-what-we-are-taking-into-2027-4gi2": {
+  "zh_title": "2026 年手游开发：我们带进 2027 年的经验",
+  "zh_oneliner": "2026 年手游市场竞争激烈，真正有价值的经验更多来自执行细节，以及对获客成本与留存的重视。",
+  "en_title": "Mobile Game Development in 2026: What We Are Taking Into 2027",
+  "en_oneliner": "With mobile stores crowded in 2026, the most valuable lessons come from execution details and close attention to acquisition costs and retention."
+ },
+ "https://dev.to/findnix/whats-new-on-suchpanda-games-comics-and-more-for-kids-without-ads-or-accounts-2o7i": {
+  "zh_title": "Suchpanda 新动态：无广告、无账号的儿童游戏与漫画等内容",
+  "zh_oneliner": "儿童搜索引擎 Suchpanda 迁到独立域名后，扩展为可搜索、阅读、手工和游玩的德语儿童站点，且不投放广告、不要求注册账号。",
+  "en_title": "What's new on Suchpanda: games, comics and more for kids, without ads or accounts",
+  "en_oneliner": "After moving to its own domain, the Suchpanda kids' search engine has grown into a German-language place to search, read, craft, and play, with no ads and no user accounts."
  }
 }
