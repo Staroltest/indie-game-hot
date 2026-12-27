@@ -77836,5 +77836,23 @@
   "zh_oneliner": "针对 Godot 4 中手动用 CanvasTexture 绑定法线贴图、逐帧切 AtlasTexture 的繁琐流程，作者介绍了一个纯浏览器 JS 工具来自动化 2D 动画的光照贴图处理。",
   "en_title": "Solving Godot 4's 2D Normal-Mapped SpriteFrames & 8-Direction Lighting Problem in Pure Browser JS",
   "en_oneliner": "To replace Godot 4's tedious manual CanvasTexture wiring and per-frame AtlasTexture slicing, the author introduces a pure browser JS tool that automates lighting-map handling for 2D animation."
+ },
+ "https://dev.to/trendzbetagames/4-basics-of-offroad-vehicle-physics-for-mobile-game-developers-4gmn": {
+  "zh_title": "移动游戏开发者必懂的越野车辆物理四项基础",
+  "zh_oneliner": "文章从逐轮悬挂建模等四项基础入手，讲解如何让越野车辆的攀爬、打滑与翻滚都显得可读、可控。",
+  "en_title": "4 Basics of Offroad Vehicle Physics for Mobile Game Developers",
+  "en_oneliner": "Starting from basics such as per-wheel suspension modeling, the post explains how to make an offroad vehicle’s climbing, sliding, and rolling feel readable and controllable."
+ },
+ "https://dev.to/almighty3d/parsing-multi-gb-valve-vpk-gmod-gma-and-bethesda-bsaba2-game-archives-in-the-browser-3i12": {
+  "zh_title": "在浏览器里解析数 GB 的 Valve VPK、GMod GMA 与 Bethesda BSA/BA2 游戏归档",
+  "zh_oneliner": "文章介绍如何在浏览器中直接解析 Valve、GMod 与 Bethesda 的大型游戏归档，免去依赖老旧的 Windows 桌面解包工具提取模型与贴图。",
+  "en_title": "Parsing Multi-GB Valve VPK, GMod GMA, and Bethesda BSA/BA2 Game Archives in the Browser",
+  "en_oneliner": "The post shows how to parse large Valve, GMod, and Bethesda game archives directly in the browser, without relying on aging Windows desktop extractors to pull out meshes and textures."
+ },
+ "https://dev.to/almighty3d/building-browser-native-minecraft-skin-to-3dvrmstl-and-java-bedrock-world-converters-pbe": {
+  "zh_title": "打造浏览器原生的 Minecraft 皮肤转 3D/VRM/STL 与 Java-基岩版世界转换工具",
+  "zh_oneliner": "文章分享在浏览器中转换 Minecraft 皮肤与世界存档的做法，处理小尺寸皮肤贴图在 3D 引擎中发糊、以及 Java 版与基岩版存档互转等难题。",
+  "en_title": "Building Browser-Native Minecraft Skin-to-3D/VRM/STL and Java-Bedrock World Converters",
+  "en_oneliner": "The post shares how to convert Minecraft skins and world saves in the browser, tackling tiny skin textures turning blurry in 3D engines and Java-to-Bedrock save conversion."
  }
 }
