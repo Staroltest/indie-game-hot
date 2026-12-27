@@ -77662,5 +77662,47 @@
   "zh_oneliner": "面向线上线下混合开团的 TRPG 玩家，介绍在浏览器里同时生成实寸纸质小人与虚拟桌面棋子的做法。",
   "en_title": "Pure TypeScript 1:1 Tabletop RPG Paper Miniature PDFs & Pop-Out VTT Tokens in the Browser",
   "en_oneliner": "For hybrid tabletop RPG groups, generating true-scale paper miniatures and virtual-tabletop tokens side by side in the browser."
+ },
+ "https://dev.to/almighty3d/why-single-pass-canvas-downscaling-ruins-28px-twitch-chzzk-emotes-and-how-progressive-halving--2lm3": {
+  "zh_title": "为什么单次 Canvas 缩小会毁掉 28px 的 Twitch 与 CHZZK 表情（以及渐进减半与 Alpha 扩张描边如何修复）",
+  "zh_oneliner": "文章拆解小尺寸表情在聊天里变得锯齿浑浊的原因，并给出用渐进式减半缩放配合 Alpha 扩张描边来保住眼睛等细节的做法。",
+  "en_title": "Why Single-Pass Canvas Downscaling Ruins 28px Twitch & CHZZK Emotes (and How Progressive Halving + Alpha-Dilated Outlines Fix It)",
+  "en_oneliner": "The post explains why small emotes turn aliased and muddy in chat and how progressive halving plus alpha-dilated outlines preserve details like eyes."
+ },
+ "https://dev.to/almighty3d/tai-wan-tong-ren-chang-ci-yu-vtuber-shi-yong-mian-fei-gong-ju-tou-ming-png-jian-chan-chu-ya-ke-li-li-pai-bai-mo-dao-mo-pin-dou-11-tu-zhi-yu-pao-tuan-zhi-li-pai-pdf-21of": {
+  "zh_title": "台湾同人场次与 VTuber 实用免费工具：透明 PNG 一键产出亚克力立牌白墨刀模、拼豆 1:1 图纸与跑团纸立牌 PDF",
+  "zh_oneliner": "作者把三套开源几何工具放在浏览器本地运行，可从透明 PNG 直接生成亚克力周边白墨与刀模、拼豆图纸和纸立牌 PDF，省去反复对印刷规格的功夫。",
+  "en_title": "Free tools for Taiwan doujin events and VTubers: turn a transparent PNG into acrylic-stand white-ink and die-cut files, 1:1 bead patterns, and paper-stand PDFs",
+  "en_oneliner": "Three open-source geometry tools run locally in the browser to turn a transparent PNG into acrylic merch print files, bead patterns, and paper-stand PDFs without manual spec wrangling."
+ },
+ "https://dev.to/agdsgdafer_dsfvedrhg/converting-binary-glb-models-to-clean-obj-meshes-in-browser-based-3d-workflows-1aep": {
+  "zh_title": "在浏览器 3D 工作流中把二进制 GLB 模型转换成干净的 OBJ 网格",
+  "zh_oneliner": "文章介绍在 WebGL 查看器、Blender 与老式 CAD 或切片工具之间流转资产时，如何把打包的 GLB 还原成标准 OBJ 几何。",
+  "en_title": "Converting Binary GLB Models to Clean OBJ Meshes in Browser-Based 3D Workflows",
+  "en_oneliner": "The post covers converting packed GLB files back into standard OBJ geometry for moving 3D assets between WebGL viewers, Blender, and legacy CAD or slicing tools."
+ },
+ "https://dev.to/almighty3d/kaerigteo-png-han-jangeuro-akeuril-seutaendeu-kalseonff00ffhwaiteu-inswae-reieobijeu-doaneul-beuraujeoeseo-muryo-saengseonghagi-13kn": {
+  "zh_title": "用一张角色 PNG 在浏览器里免费生成亚克力立牌刀模、白墨印刷层与拼豆图纸",
+  "zh_oneliner": "文章针对亚克力周边送印常被退稿的白墨露边与刀模问题，介绍在浏览器里从角色图直接生成刀模、白版和拼豆图样的方法。",
+  "en_title": "Generate acrylic-stand die lines, white print layers, and bead patterns for free in the browser from a single character PNG",
+  "en_oneliner": "The post shows how to generate die lines, white underbase layers, and bead patterns in the browser to avoid common acrylic-merch print rejections like white edges showing."
+ },
+ "https://dev.to/almighty3d/li-tihui-1mei-karavrmpngtuberakusutaru-gao-detabai-ban-katutorainmadeburauzadezuo-rushi-jian-gaido-51le": {
+  "zh_title": "从一张立绘在浏览器里做出 VRM、PNGTuber 与亚克力立牌送印数据的实战指南",
+  "zh_oneliner": "文章演示如何用同一张角色立绘分别准备 3D 直播用的 VRM、轻量 2D 直播用的 PNGTuber 包，以及亚克力周边的白版与刀模送印文件。",
+  "en_title": "A practical guide to making VRM, PNGTuber, and acrylic-stand print data in the browser from a single character illustration",
+  "en_oneliner": "The guide shows how one character illustration can be prepared as a VRM for 3D streaming, a lightweight PNGTuber pack, and acrylic-merch print files with white layers and cut lines."
+ },
+ "https://www.gameres.com/901204039.html": {
+  "zh_title": "《碧蓝航线》2026港区冬日快闪圆满收官 线上精彩活动喜迎新年！",
+  "zh_oneliner": "《碧蓝航线》在上海、广州办完港区冬日快闪后，又上线年末版本活动与新角色、限定换装等内容迎接新年。",
+  "en_title": "Azur Lane wraps up its 2026 port winter pop-up and rings in the new year with online events",
+  "en_oneliner": "Azur Lane closed its winter pop-up stops in Shanghai and Guangzhou and launched year-end version events with new characters and limited outfits."
+ },
+ "https://www.gameres.com/901204038.html": {
+  "zh_title": "2026中国移动校园电竞联赛年度总决赛暨电竞狂欢夜在南京收官",
+  "zh_oneliner": "2026 中国移动校园电竞联赛年度总决赛在南京收官，七大赛项吸引线上线下超千万观众参与。",
+  "en_title": "The 2026 China Mobile campus esports league finals and esports carnival night conclude in Nanjing",
+  "en_oneliner": "The 2026 China Mobile campus esports league finals wrapped up in Nanjing across seven events with over ten million online and offline viewers."
  }
 }
