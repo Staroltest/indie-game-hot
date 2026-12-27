@@ -77806,5 +77806,35 @@
   "zh_oneliner": "作者不用随机敌人或 AI，而是逐帧记录每轮六秒的位置与角度，让过往的自己变成下一轮要躲开的幽灵障碍。",
   "en_title": "How I Built an HTML5 Arcade Game Where Your Only Enemy Is Your Own Past",
   "en_oneliner": "Instead of random enemies or AI, the author records position and angle every frame of each six-second round, turning past runs into ghost obstacles to dodge in the next round."
+ },
+ "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores": {
+  "zh_title": "《漫威争锋》Switch 2 配件包疑似已在商店上架",
+  "zh_oneliner": "有玩家称在零售店看到《漫威争锋》的 Switch 2 配件包，但这款免费多人游戏的 Switch 2 版本至今仍未有官方消息。",
+  "en_title": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
+  "en_oneliner": "A Marvel Rivals accessory pack for Switch 2 has reportedly been spotted in retail stores, even though the free-to-play multiplayer game's Switch 2 version still has no official update."
+ },
+ "https://dev.to/husband_sk/six-characters-six-abilities-and-a-catch-on-every-one-of-them-pgd": {
+  "zh_title": "六个角色、六种能力，每种能力都藏着一个代价",
+  "zh_oneliner": "《Seoul Rush Hour》是一款四分钟一局的明洞捉迷藏游戏，作者拆解了六名角色各自的能力设计，以及每种强力技能背后刻意设置的反制代价。",
+  "en_title": "Six characters, six abilities, and a catch on every one of them",
+  "en_oneliner": "Seoul Rush Hour is a four-minute hide-and-seek game set in Myeongdong, and its developer breaks down how each of the six characters' abilities comes with a deliberately designed catch."
+ },
+ "https://dev.to/agnialto/designing-hiding-touch-controls-and-level-readability-in-wakeshaft-1o68": {
+  "zh_title": "《Wakeshaft》如何设计躲藏、触控与关卡可读性",
+  "zh_oneliner": "第一人称恐怖游戏《Wakeshaft》的开发者用三段实机片段，说明如何在躲藏、触屏操作和进入新楼层时，既给玩家足够信息做决定，又保留不确定感。",
+  "en_title": "Designing hiding, touch controls, and level readability in Wakeshaft",
+  "en_oneliner": "The developer of first-person horror game Wakeshaft uses three gameplay clips to show how hiding, touchscreen controls, and entering a new floor can give players enough information to decide while keeping the scene uncertain."
+ },
+ "https://dev.to/utkarsh_rastogi_2e63a7b09/i-changed-one-league-of-legends-pick-heres-what-broke-in-game-4-4l0o": {
+  "zh_title": "我只改了一个《英雄联盟》选角，第四局的计划就全崩了",
+  "zh_oneliner": "作者用自己做的 Fearless Draft Lab 演示：在第一局把 K'Sante 换成 Fiora，会连锁封死第四局依赖 Fiora 的阵容，同时打开围绕 K'Sante 的新方案。",
+  "en_title": "I Changed One League of Legends Pick. Here’s What Broke in Game 4.",
+  "en_oneliner": "Using their own Fearless Draft Lab demo, the author shows how swapping K'Sante for Fiora in Game 1 chain-blocks a Game 4 plan that needed Fiora while opening up a new plan built around K'Sante."
+ },
+ "https://dev.to/shiero_bts/solving-godot-4s-2d-normal-mapped-spriteframes-8-direction-lighting-problem-in-pure-browser-js-9el": {
+  "zh_title": "用纯浏览器 JS 解决 Godot 4 的 2D 法线贴图 SpriteFrames 与八方向光照难题",
+  "zh_oneliner": "针对 Godot 4 中手动用 CanvasTexture 绑定法线贴图、逐帧切 AtlasTexture 的繁琐流程，作者介绍了一个纯浏览器 JS 工具来自动化 2D 动画的光照贴图处理。",
+  "en_title": "Solving Godot 4's 2D Normal-Mapped SpriteFrames & 8-Direction Lighting Problem in Pure Browser JS",
+  "en_oneliner": "To replace Godot 4's tedious manual CanvasTexture wiring and per-frame AtlasTexture slicing, the author introduces a pure browser JS tool that automates lighting-map handling for 2D animation."
  }
 }
