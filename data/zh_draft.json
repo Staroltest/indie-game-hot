@@ -77590,5 +77590,23 @@
   "zh_oneliner": "Stranger's Phone作者复盘小屏幕排版，关键修复是调整线索与键盘的出现顺序，避免玩家在短屏上来回滚动找信息。",
   "en_title": "Show DEV: What a keypad taught me about building a browser mystery",
   "en_oneliner": "The maker of Stranger's Phone revisits small-screen layout, where the key fix was reordering clue and keypad so players on short screens stop scrolling back and forth for information."
+ },
+ "https://dev.to/pudir/one-24-colour-palette-133-icons-how-a-cozy-pixel-rpg-stays-consistent-235g": {
+  "zh_title": "一套 24 色调色板、133 个图标：一款治愈系像素 RPG 如何保持视觉统一",
+  "zh_oneliner": "作者分享用一套 24 色调色板约束 133 个图标配色的方法，避免背包界面里各物品颜色互相打架、破坏治愈系像素 RPG 的整体感。",
+  "en_title": "One 24-Colour Palette, 133 Icons: How a Cozy Pixel RPG Stays Consistent",
+  "en_oneliner": "The author shares how a single 24-colour palette keeps 133 icons consistent, so inventory items don't clash and break a cozy pixel RPG's visual unity."
+ },
+ "https://dev.to/mayankdevoss/how-we-taught-a-voice-game-to-tell-no-from-no-objection-1e1d": {
+  "zh_title": "如何让语音游戏分清“不”和“没意见”",
+  "zh_oneliner": "同一句否定回答在不同问法下含义相反，作者复盘了语音游戏里如何处理这种语义歧义、避免误判玩家意图。",
+  "en_title": "How we taught a voice game to tell “no” from “no objection”",
+  "en_oneliner": "The same negative reply can mean opposite things depending on how the question is phrased; the author explains how their voice game handles that ambiguity without misreading the player."
+ },
+ "https://dev.to/fathomdepth/shipping-fathom-depth-20-1300-rare-answer-trivia-prompts-live-multiplayer-adaptive-3d2d-3p23": {
+  "zh_title": "Fathom Depth 2.0 上线：1300 多道冷门答案问答题、实时联机与自适应 3D/2D WebGL2",
+  "zh_oneliner": "深海冷门答案问答网页游戏 Fathom Depth 发布 2.0 版，新增 1300 多道题目、实时联机和自适应 3D/2D WebGL2 渲染，作者复盘了这次大版本的上线过程。",
+  "en_title": "Shipping Fathom Depth 2.0: 1,300+ Rare-Answer Trivia Prompts, Live Multiplayer & Adaptive 3D/2D WebGL2",
+  "en_oneliner": "Fathom Depth, a deep-sea rare-answer trivia web game, ships its 2.0 release with 1,300+ prompts, live multiplayer and adaptive 3D/2D WebGL2 rendering, with a look back at the launch."
  }
 }
