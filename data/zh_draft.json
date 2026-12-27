@@ -77398,5 +77398,71 @@
   "zh_oneliner": "讲用摄像头手势玩游戏时，玩家凑得太近反而让识别抖动，拉开距离就能明显改善体验。",
   "en_title": "Sit further back: the cheapest upgrade for webcam hand controls",
   "en_oneliner": "Why players leaning too close to the webcam makes hand-gesture game controls jittery, and how simply sitting further back improves the experience."
+ },
+ "https://dev.to/flikgai/building-with-ai-world-models-and-game-playing-agents-lessons-from-genie-4-openai-five-and-sophy-2eop": {
+  "zh_title": "用 AI 世界模型与游戏智能体做开发：来自 Genie 4、OpenAI Five 与 Sophy 的经验",
+  "zh_oneliner": "文章梳理可探索环境生成与超人水平游戏智能体两条路线，讨论它们如今可实测的能力与仍难跨越的边界。",
+  "en_title": "Building with AI World Models and Game-Playing Agents: Lessons from Genie 4, OpenAI Five, and Sophy",
+  "en_oneliner": "The article maps two tracks, explorable world generation and superhuman game-playing agents, and discusses what can now be tested and where the hard limits remain."
+ },
+ "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1214-1220-part2": {
+  "zh_title": "itch 一周游戏汇：12月14日-12月20日（下）",
+  "zh_oneliner": "indienova 汇总 12 月 14 日至 20 日下半周在 itch 上架的新作，方便开发者快速浏览并试玩近期独立游戏。",
+  "en_title": "itch Weekly Games Roundup: December 14-20 (Part 2)",
+  "en_oneliner": "indienova rounds up new itch releases from the second half of December 14-20, making it easy for developers to browse and try recent indie games."
+ },
+ "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack": {
+  "zh_title": "Nintendo Music 迎假期上架 Wii U 原声",
+  "zh_oneliner": "Nintendo Music 应用在节日季加入 Nintendo Land 原声，延续了其 2026 年以来的定期更新节奏。",
+  "en_title": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
+  "en_oneliner": "The Nintendo Music app adds the Nintendo Land soundtrack for the holiday season, continuing its regular update cadence through 2026."
+ },
+ "https://dev.to/rudhesh_dhote/i-failed-my-german-driving-test-multiple-times-so-i-built-a-free-simulator-for-it-5fnl": {
+  "zh_title": "多次没过德国路考后，我做了一个免费模拟器",
+  "zh_oneliner": "一名德国开发者把自己屡次路考失利的经历做成免费练习工具 Fahrstadt，帮助考生在正式考试前熟悉驾驶考试流程。",
+  "en_title": "I failed my German driving test multiple times — so I built a free simulator for it",
+  "en_oneliner": "A developer in Germany turned repeated driving-test failures into Fahrstadt, a free practice tool that helps candidates get familiar with the exam before test day."
+ },
+ "https://dev.to/_9848c5582063b42abecb7/satisfactory-when-a-new-recipe-changes-the-factory-4j7": {
+  "zh_title": "《Satisfactory》：当一条新配方改变整座工厂",
+  "zh_oneliner": "文章借《Satisfactory》的合成系统讨论，好的制作奖励不只是数值变大，而是为玩家打开一种全新的生产方式。",
+  "en_title": "Satisfactory: When a New Recipe Changes the Factory",
+  "en_oneliner": "Using Satisfactory's crafting system, the article argues that a good crafting reward is not just a bigger number but a whole new way to make things."
+ },
+ "https://dev.to/bryanqirallc/i-built-pixelcanvas-11-free-pixel-games-that-run-in-the-browser-3i5k": {
+  "zh_title": "我做了 PixelCanvas：11 款可在浏览器里玩的免费像素游戏",
+  "zh_oneliner": "开发者分享了 PixelCanvas 的制作过程，这组免安装的浏览器像素小游戏共收录 11 款作品，并坦言开发中使用了 AI 协助。",
+  "en_title": "I built PixelCanvas, 11 free pixel games that run in the browser",
+  "en_oneliner": "The maker shares how PixelCanvas was built, a no-install collection of 11 browser pixel games, and discloses that AI assistance was used along the way."
+ },
+ "https://dev.to/dillon9games/rebuilding-shade-around-a-moving-ships-shadow-344e": {
+  "zh_title": "围绕移动船影重构《Shade》",
+  "zh_oneliner": "首次试玩后，开发者放弃把物品搬到固定点的解谜方式，改为让船的影子为玩家临时铺出一条可走的路径。",
+  "en_title": "Rebuilding Shade around a moving ship’s shadow",
+  "en_oneliner": "After the first playtest, the developer dropped fixed-point item puzzles and rebuilt Shade so the ship's shadow temporarily creates a walkable path."
+ },
+ "https://gamedev.net/blogs/entry/2298911-a-maya-mcp-alternative-for-maya-2025-audit-root-motion-before-export": {
+  "zh_title": "Maya 2025 的 Maya MCP 替代方案：导出前先审计根运动",
+  "zh_oneliner": "文章介绍如何在导出前核对骨骼实际携带的位移量，避免角色在 Maya 与游戏引擎中的移动距离对不上。",
+  "en_title": "A Maya MCP alternative for Maya 2025: audit root motion before export",
+  "en_oneliner": "The article shows how to check how much motion a skeleton actually carries before export, so travel distance matches between Maya and the game engine."
+ },
+ "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive": {
+  "zh_title": "WLBR 诞生：一起来支持 GIMP",
+  "zh_oneliner": "GIMP 背后的非营利组织 WLBR 正式成立，并发起募捐，呼吁用户为这款开源图像工具的持续开发出资。",
+  "en_title": "WLBR is born: help us fund GIMP!",
+  "en_oneliner": "WLBR, the non-profit behind GIMP, is officially born and launches a donation drive to fund continued development of the open-source image tool."
+ },
+ "https://www.gimp.org/news/2026/11/29/dev-update-shape-tool": {
+  "zh_title": "开发进展：形状工具",
+  "zh_oneliner": "GIMP 团队公布形状工具的最新开发进展，介绍这一常用绘图功能正在推进的改进。",
+  "en_title": "Development Update - Shape Tool",
+  "en_oneliner": "The GIMP team shares the latest development update on its shape tool and the improvements underway for this everyday drawing feature."
+ },
+ "https://dev.to/younesbdz/i-built-a-100-pure-rust-zero-copy-windows-game-recorder-25-mb-ram-now-live-on-rustyard-ihn": {
+  "zh_title": "我用纯 Rust 做了零拷贝 Windows 游戏录制器（约 25 MB 内存），已上架 Rustyard",
+  "zh_oneliner": "开发者发布 Pulse Capture v0.2.0，这款完全离线的 Windows 游戏与屏幕录制工具以纯 Rust 写成，主打零拷贝与低内存占用。",
+  "en_title": "I Built a 100% Pure Rust Zero-Copy Windows Game Recorder (~25 MB RAM) — Now Live on Rustyard",
+  "en_oneliner": "Pulse Capture v0.2.0 is a fully offline Windows game and screen recorder written entirely in Rust, built around zero-copy capture and low memory use."
  }
 }
