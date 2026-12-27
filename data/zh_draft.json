@@ -77542,5 +77542,17 @@
   "zh_oneliner": "Fortnite 宣布与《指环王》联动，继《猎杀咕噜》首支预告后，这次跨界把中土世界带进大逃杀。",
   "en_title": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
   "en_oneliner": "Fortnite has announced a Lord of the Rings crossover for its next update, bringing Middle-earth into the battle royale."
+ },
+ "https://forum.cocos.org/t/topic/178527": {
+  "zh_title": "快毕不了业了，拜求大佬们捞俺一把♥️",
+  "zh_oneliner": "一名学生在 Cocos 论坛求助填写毕业论文问卷，课题与程序从业者相关，并准备了小红包答谢参与者。",
+  "en_title": "I might not graduate — begging the pros to bail me out ♥️",
+  "en_oneliner": "A student is asking the Cocos forum to fill out a graduation thesis survey about programmers, offering a small red packet as thanks to respondents."
+ },
+ "https://dev.to/uwktlo/expiry-as-a-first-class-field-data-modeling-for-perishable-content-2783": {
+  "zh_title": "把过期时间做成一等字段：易逝内容的数据建模",
+  "zh_oneliner": "文章以游戏兑换码为例，讨论如何把过期时间作为核心字段来建模，处理那些生命周期只有几天的易逝内容。",
+  "en_title": "Expiry as a First-Class Field: Data Modeling for Perishable Content",
+  "en_oneliner": "Using game redemption codes as an example, this post explores modeling expiry as a core field for perishable content that may only live for a few days."
  }
 }
