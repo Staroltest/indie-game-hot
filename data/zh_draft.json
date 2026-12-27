@@ -77980,5 +77980,23 @@
   "zh_oneliner": "作者为 Android 棋盘竞速游戏 Tumblepawns 设计存档方案，保存牌堆洗牌顺序以便玩家中断后能精确恢复对局进度。",
   "en_title": "Save the shuffle, not just the board: resuming a card game exactly in Godot 4",
   "en_oneliner": "A Godot 4 developer shows how saving the shuffled deck order, not just the board, lets players resume a card-driven board game exactly where they left off."
+ },
+ "https://dev.to/enigma_architect/neon-racer-a-3d-browser-based-racing-game-28b7": {
+  "zh_title": "Neon Racer——一款 3D 浏览器赛车游戏",
+  "zh_oneliner": "作者介绍自己新做的浏览器赛车项目 Neon Racer，主打可直接在网页里游玩的 3D 竞速体验。",
+  "en_title": "Neon Racer – A 3D Browser-Based Racing Game!",
+  "en_oneliner": "The author introduces Neon Racer, a new browser racing project built around 3D driving that runs directly on the web."
+ },
+ "https://dev.to/austinbloxgames/balancing-38-studs-vs-5863-studs-in-a-zero-floor-roblox-cannon-obby-6ka": {
+  "zh_title": "在无地板 Roblox 大炮障碍关里平衡 38 与 5,863 studs 的发射距离",
+  "zh_oneliner": "文章复盘无地板障碍关的发射力度调校，说明距离数值如何影响关卡的可读性与公平感。",
+  "en_title": "Balancing 38 Studs vs. 5,863 Studs in a Zero-Floor Roblox Cannon Obby",
+  "en_oneliner": "A tuning postmortem on launch power in a floorless obby, showing how distance numbers shape readability and fairness."
+ },
+ "https://dev.to/wsceqjfrmiyb/local-midnight-daily-state-pass-the-phone-privacy-curtains-and-click-to-mount-game-iframes-in-1cn8": {
+  "zh_title": "TypeScript 里的本地午夜每日状态、传手机隐私幕与点击挂载游戏 iframe",
+  "zh_oneliner": "文章拆解每日浏览器谜题与同机派对文字游戏的三个前端边界情况：午夜时区重置、传手机时的隐私遮挡与 iframe 点击挂载。",
+  "en_title": "Local-Midnight Daily State, Pass-the-Phone Privacy Curtains, and Click-to-Mount Game Iframes in TypeScript",
+  "en_oneliner": "Three frontend edge cases for daily browser puzzles and pass-and-play word games: midnight timezone resets, privacy curtains, and click-to-mount iframes."
  }
 }
