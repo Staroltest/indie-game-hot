@@ -77878,5 +77878,11 @@
   "zh_oneliner": "分享一款没有地面、靠天空大炮弹道衔接的 Roblox 障碍关设计，以及地形搭建与实时配置事件的实作经验。",
   "en_title": "Building a Zero-Floor Sky Cannon Obby in Roblox: Arcs, Terrain, and Live ConfigService Events",
   "en_oneliner": "How a floorless Roblox obby links floating sky cannons with ballistic arcs, covering terrain building and live ConfigService events in practice."
+ },
+ "https://dev.to/lizhan/how-to-compare-car-handling-fairly-in-a-browser-3d-driving-game-with-an-offline-csv-comparator-4a9h": {
+  "zh_title": "如何在浏览器 3D 驾驶游戏中公平比较车辆操控（附离线 CSV 对比工具）",
+  "zh_oneliner": "文章介绍用离线 CSV 对比工具，在浏览器 3D 驾驶游戏中以一致条件量化比较不同车辆的操控表现。",
+  "en_title": "How to Compare Car Handling Fairly in a Browser 3D Driving Game (With an Offline CSV Comparator)",
+  "en_oneliner": "The article shows how to use an offline CSV comparator to quantitatively compare vehicle handling in a browser 3D driving game under consistent conditions."
  }
 }
